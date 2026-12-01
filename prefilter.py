@@ -26,6 +26,16 @@ RESCUE = re.compile(r"\b(canad\w*|ottawa|carney|federal|f[ée]d[ée]ral\w*|provi
                     r"government|gouvernement|council|conseil|mayor|maire\w*|funding|financement|tariff\w*|"
                     r"tarif\w*|trade|commerce|legislat\w*|l[ée]gislat\w*|parliament|parlement|court|tribunal)\b",
                     re.I)
+# Feed categories (Global News tags its items): dropped when one of these is present and nothing
+# marks the item as public affairs (a politics tag, or a RESCUE word in the title or description).
+DROP_TAGS = {"sports", "nhl", "nfl", "nba", "mlb", "cfl", "mls", "hockey", "soccer", "basketball", "baseball",
+             "football", "golf", "tennis", "entertainment", "celebrity", "music", "movies", "tv", "television",
+             "lifestyle", "horoscope", "obituaries", "weather"}
+KEEP_TAGS = re.compile(r"politic|government|legislat|health|education|economy|housing|transit|environment", re.I)
+# Emergencies are public safety, whatever they're tagged
+EMERGENCY = re.compile(r"\b(emergenc\w*|urgence|evacuat\w*|[ée]vacu\w*|flood\w*|inond\w*|wildfire\w*|"
+                       r"outage\w*|panne\w*|state of emergency|boil[- ]water)\b", re.I)
+
 # Titles that are never news, whatever the section
 DROP_TITLE = re.compile(r"cartoon|horoscope|crossword|sudoku|wordle|letters? to the editor|\| letters|"
                         r"\bobituar(y|ies)\b|sponsored|^watch:|^listen:|^in photos:|^photos:", re.I)
@@ -36,6 +46,12 @@ def drop_reason(it) -> str | None:
     title = it.get("title", "")
     if DROP_TITLE.search(title):
         return "title"
+    text = title + " " + it.get("description", "")
+    tags = {t.lower() for t in it.get("tags") or []}
+    bad_tags = tags & DROP_TAGS
+    if bad_tags and not any(KEEP_TAGS.search(t) for t in tags) and not RESCUE.search(text) \
+            and not EMERGENCY.search(text):
+        return "tag:" + sorted(bad_tags)[0]
     segs = {p for p in urlsplit(it.get("link", "")).path.lower().split("/")[:-1] if p}
     hit = segs & DROP_SECTIONS
     if not hit:

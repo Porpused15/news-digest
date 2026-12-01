@@ -171,6 +171,8 @@ def fetch_items(feeds: dict, lookback_hours: int):
                     "image": image,
                     "image_credit": credit,
                     "title_from_slug": bool(e.get("title_from_slug")),
+                    # the feed's own categories (Global News tags items; most feeds don't)
+                    "tags": [clean(t.get("term", "")) for t in e.get("tags", []) if t.get("term")][:12],
                 })
     return items, errors, counts
 

@@ -58,7 +58,9 @@ Level file (format 4):
    1,293 articles dropped (11%), 2 of which DeepSeek had kept (a Sudbury HIV-events piece filed
    under arts-life, a Vancouver Sun column). Video sections stay: Radio-Canada files public-affairs
    reports there. Most of the model's other drops (crime incidents, single-company business) are
-   judgement calls that path rules can't make safely.
+   judgement calls that path rules can't make safely. Feed categories are used too where a feed
+   has them (only Global News does: 48 items on Dec 1, 4 sports items dropped, none lost);
+   Radio-Canada, Journal de Québec and CTV send none.
 
 ## Parked: United States
 
