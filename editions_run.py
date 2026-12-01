@@ -14,11 +14,17 @@ Needs: feedparser (sudo apt install python3-feedparser) and DEEPSEEK_API_KEY in 
     read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY
     python3 editions_run.py                      # English and French
     python3 editions_run.py --languages en       # English only
+    # DeepSeek sorts and groups, the local Qwen (CODE mode) writes:
+    python3 editions_run.py --qwen http://127.0.0.1:8090
+    # write again with Qwen, reusing an earlier run's articles, sort and groups (no DeepSeek):
+    python3 editions_run.py --articles runs/<date>/articles.json --groups runs/<date>/stories.json \\
+        --qwen http://127.0.0.1:8090
 Working files (articles, sort answers, stories) go to runs/<date>/ for checking.
 """
 import argparse
 import json
 import os
+import shutil
 import sys
 import time
 import urllib.error
@@ -124,6 +130,34 @@ def deepseek(prompt: str, effort: str, max_tokens: int = 32000) -> list:
                 raise SystemExit(f"DeepSeek refused the request: HTTP {e.code} {e.read()[:300]!r}")
             print(f"  DeepSeek call failed ({e}); {'retrying' if attempt < 2 else 'giving up'}", file=sys.stderr)
             time.sleep(10 * (attempt + 1))
+    return []
+
+
+WRITE_SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "items": {
+    "type": "object", "properties": {
+        "story": {"type": "integer"}, "headline": {"type": "string"}, "summary": {"type": "string"},
+        "notes": {"type": "array", "items": {"type": "object", "properties": {
+            "id": {"type": "integer"}, "angle": {"type": "string"}}, "required": ["id", "angle"]}}},
+    "required": ["story", "headline", "summary", "notes"]}}}, "required": ["stories"]}
+
+
+def qwen(url: str, prompt: str) -> list:
+    """Writing on the local llama-server (thinking off, JSON schema enforced). Retries once."""
+    body = {"messages": [{"role": "user", "content": prompt}], "max_tokens": 24000,
+            "temperature": 0.7, "top_p": 0.8, "top_k": 20,
+            "response_format": {"type": "json_schema", "json_schema": {"name": "written", "strict": True,
+                                                                       "schema": WRITE_SCHEMA}},
+            "chat_template_kwargs": {"enable_thinking": False}}
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url.rstrip("/") + "/v1/chat/completions", json.dumps(body).encode(),
+                                         {"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=4 * 3600) as r:
+                resp = json.loads(r.read())
+            USAGE["local_out"] += (resp.get("timings") or {}).get("predicted_n") or 0
+            return json.loads(resp["choices"][0]["message"].get("content") or "{}").get("stories", [])
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError, AttributeError) as e:
+            print(f"  Qwen call failed ({e}); {'retrying' if not attempt else 'giving up'}", file=sys.stderr)
     return []
 
 
@@ -260,8 +294,9 @@ def fix_slug_titles(items, stories):
     return [st for st in stories if st["ids"]]
 
 
-def write(items, stories, lang):
-    """Fills st["text"][lang] = (headline, summary, {id: note}). One call per scope."""
+def write(items, stories, lang, qwen_url=None):
+    """Fills st["text"][lang] = (headline, summary, {id: note}). One call per scope: DeepSeek
+    (several at once), or the local Qwen when qwen_url is given (one at a time, slower)."""
     template = (PROMPTS / "write.txt").read_text(encoding="utf-8")
     by_scope = {}
     for st in stories:
@@ -272,8 +307,11 @@ def write(items, stories, lang):
         payload = [{"story": n, "articles": [
             {"id": i, "outlet": items[i]["outlet"], "author": items[i]["author"], "title": items[i]["title"],
              "description": items[i]["description"]} for i in st["ids"]]} for n, st in enumerate(sts)]
-        out = deepseek(template.format(stories=json.dumps(payload, ensure_ascii=False),
-                                       language=LANGUAGE_NAMES[lang]), "none")
+        prompt = template.format(stories=json.dumps(payload, ensure_ascii=False), language=LANGUAGE_NAMES[lang])
+        t = time.monotonic()
+        out = qwen(qwen_url, prompt) if qwen_url else deepseek(prompt, "none")
+        if qwen_url:
+            print(f"  {lang} {scope}: {len(sts)} stories, {round(time.monotonic() - t)} s", flush=True)
         got = {w.get("story"): w for w in out if isinstance(w, dict)}
         for n, st in enumerate(sts):
             w = got.get(n)
@@ -281,7 +319,7 @@ def write(items, stories, lang):
                 notes = {x.get("id"): x.get("angle", "") for x in w.get("notes") or [] if isinstance(x, dict)}
                 st.setdefault("text", {})[lang] = (w["headline"], w.get("summary", ""), notes)
 
-    with ThreadPoolExecutor(6) as pool:
+    with ThreadPoolExecutor(1 if qwen_url else 6) as pool:
         list(pool.map(run, list(by_scope)))
 
 
@@ -331,11 +369,15 @@ def main():
     ap.add_argument("--languages", default="en,fr")
     ap.add_argument("--batch", type=int, default=250)
     ap.add_argument("--articles", help="reuse a run's runs/<date>/articles.json instead of fetching")
-    ap.add_argument("--note", default="Live test run (DeepSeek), not reviewed",
+    ap.add_argument("--groups", help="reuse the sort and groups of a run's runs/<date>/stories*.json "
+                    "(no DeepSeek calls before writing)")
+    ap.add_argument("--qwen", metavar="URL", help="write with the local Qwen at URL (e.g. http://127.0.0.1:8090) "
+                    "instead of DeepSeek")
+    ap.add_argument("--note", default=None,
                     help='shown in the app\'s banner; "" for none')
     a = ap.parse_args()
     langs = [x.strip() for x in a.languages.split(",") if x.strip() in LANGUAGE_NAMES]
-    if not os.environ.get("DEEPSEEK_API_KEY"):
+    if not os.environ.get("DEEPSEEK_API_KEY") and not (a.groups and a.qwen):
         sys.exit("Set DEEPSEEK_API_KEY first (read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY)")
 
     regions = json.loads((ROOT / "regions" / "regions.json").read_text(encoding="utf-8"))["regions"]
@@ -359,22 +401,28 @@ def main():
     if len(items) < 200:
         sys.exit("Too few articles: not published.")
 
-    answers = classify(items, regions, a.batch)
-    placed = {i: p for i in range(len(items)) if (p := place(answers, items, i, regions_by_id))}
-    unanswered = sum(1 for i in range(len(items)) if i not in answers)
-    print(f"  kept {len(placed)} ({dict(Counter(p[0] for p in placed.values()))}), {unanswered} unanswered "
-          f"({round(time.monotonic() - t0)} s)", flush=True)
-    # A failed step must not publish: empty files would replace a good edition.
-    if unanswered > len(items) * 0.2:
-        sys.exit(f"{unanswered} of {len(items)} articles unanswered by the sort: not published.")
-
-    stories = group(items, placed, regions_by_id)
-    print(f"  {len(stories)} stories ({round(time.monotonic() - t0)} s)", flush=True)
+    writer = "qwen" if a.qwen else "deepseek"
+    if a.groups:
+        prev = json.loads(Path(a.groups).read_text(encoding="utf-8"))
+        answers, placed = prev["answers"], prev["placed"]
+        stories = [{k: v for k, v in st.items() if k != "text"} for st in prev["stories"]]
+        print(f"  reusing {len(stories)} stories from {a.groups}", flush=True)
+    else:
+        answers = classify(items, regions, a.batch)
+        placed = {i: p for i in range(len(items)) if (p := place(answers, items, i, regions_by_id))}
+        unanswered = sum(1 for i in range(len(items)) if i not in answers)
+        print(f"  kept {len(placed)} ({dict(Counter(p[0] for p in placed.values()))}), {unanswered} unanswered "
+              f"({round(time.monotonic() - t0)} s)", flush=True)
+        # A failed step must not publish: empty files would replace a good edition.
+        if unanswered > len(items) * 0.2:
+            sys.exit(f"{unanswered} of {len(items)} articles unanswered by the sort: not published.")
+        stories = group(items, placed, regions_by_id)
+        print(f"  {len(stories)} stories ({round(time.monotonic() - t0)} s)", flush=True)
     stories = fix_slug_titles(items, stories)
     for lang in langs:
-        print(f"Writing {lang} ...", flush=True)
-        write(items, stories, lang)
-    (run_dir / "stories.json").write_text(json.dumps(
+        print(f"Writing {lang} with {writer} ...", flush=True)
+        write(items, stories, lang, a.qwen)
+    (run_dir / f"stories-{writer}.json").write_text(json.dumps(
         {"answers": {str(k): v for k, v in answers.items()}, "placed": {str(k): v for k, v in placed.items()},
          "stories": stories}, ensure_ascii=False, indent=1, default=list), encoding="utf-8")
 
@@ -382,10 +430,18 @@ def main():
     if any(n > len(stories) * 0.2 for n in unwritten.values()):
         sys.exit(f"Unwritten stories {unwritten} of {len(stories)}: not published. "
                  f"Rerun with --articles {run_dir / 'articles.json'}")
-    publish(date, items, stories, regions, langs, len(items), a.note or None)
+    note = a.note if a.note is not None else f"Live test run (sorted by DeepSeek, written by {writer}), not reviewed"
+    day = OUT / date
+    if day.is_dir():  # keep what this run replaces, for comparison
+        dest = run_dir / f"replaced-{datetime.now(TZ).strftime('%H%M%S')}"
+        shutil.copytree(day, dest)
+        print(f"  previous editions/{date} kept in {dest}", flush=True)
+    publish(date, items, stories, regions, langs, len(items), note or None)
     print(f"Published editions/{date} ({', '.join(langs)}) in {round(time.monotonic() - t0)} s; "
           f"unwritten stories: {unwritten}")
     print("DeepSeek:", cost_estimate())
+    if a.qwen:
+        print(f"Qwen: {USAGE['local_out']:,} tokens written")
 
 
 if __name__ == "__main__":
