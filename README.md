@@ -43,18 +43,28 @@ Each run also saves `digests/<date>.json` (kept 90 days) and `digests/index.json
 A manual run (Actions -> Run workflow, or "Send digest now" in the app) always sends, and counts
 as that day's digest.
 
-## Companion app (DroidScript)
+## Android app
 
-1. In DroidScript, create a new **Hybrid** app and replace its code with `app/NewsDigest.js`.
-   Add a second file named exactly **`Service.js`** to the same project with the contents of
-   `app/Service.js`: the background check that posts the morning "today's digest" notification
-   (from 6:40, then every 30 min until noon if the digest is late; once a day; nothing if the
-   app already showed today's digest). The "Morning notification" switch in Settings turns it
-   off per phone. If notifications stop on a phone, set the app's battery use to Unrestricted.
-   After a reboot the check resumes the next time the app is opened.
-2. Reading digests needs nothing. To change settings or use "Send digest now", create a
-   fine-grained token (GitHub -> Settings -> Developer settings -> Fine-grained tokens) with access
-   to **only `news-digest-config`** and permissions **Contents: Read and write** and **Actions:
-   Read and write**, then paste it into the app's Settings tab. Don't give it access to this repo.
-   "Send digest now" runs a relay workflow in `news-digest-config`, which starts this repo's
-   digest workflow with its own Actions-only token (see that repo's README).
+Native Kotlin/Jetpack Compose app in `android/` (Material 3; replaces the DroidScript app in
+`app/`, which stays until the new one has proven itself).
+
+- **Reading:** one tab per level (International, Canada, Ontario, GTA), stories in order of
+  significance; a filter at the top of each tab narrows it to one topic or one outlet. The date
+  under the masthead picks earlier digests; pull down to refresh. Articles open in the phone's
+  browser inside the app (Custom Tabs).
+- **Morning notification:** WorkManager checks for today's digest from 6:40, then every 30 min
+  until noon if it's late; once a day; nothing if the app already showed today's digest. It
+  survives reboots. Turn it off per phone in Settings.
+- **Settings** (gear on the masthead): delivery options, sources, "Run digest now", and the
+  GitHub token. Reading needs no token. To change settings or run the digest, create a
+  fine-grained token (GitHub -> Settings -> Developer settings -> Fine-grained tokens) with
+  access to **only `news-digest-config`** and permissions **Contents: Read and write** and
+  **Actions: Read and write**, and paste it in. Don't give it access to this repo. "Run digest
+  now" runs a relay workflow in `news-digest-config`, which starts this repo's digest workflow
+  with its own Actions-only token (see that repo's README). The token stays on the phone
+  (excluded from backup and device transfer).
+
+Build: `cd android && ./gradlew assembleDebug` (JDK 17+, Android SDK with platform 37.2), or open
+`android/` in Android Studio. The APK is `android/app/build/outputs/apk/debug/app-debug.apk`.
+Tests: `./gradlew testDebugUnitTest` (logic against real digests and config);
+`./gradlew recordRoborazziDebug` renders the screens to `app/build/outputs/roborazzi/`.

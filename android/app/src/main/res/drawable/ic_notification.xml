@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status-bar icon: white silhouette of the launcher's folded newspaper. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M4,6 h36 a2,2 0 0 1 2,2 v32 a4,4 0 0 1 -4,4 H8 a4,4 0 0 1 -4,-4 Z
+                          M9,11 v5 h28 v-5 Z M9,20 v12 h13 v-12 Z M25,20 v2 h12 v-2 Z
+                          M25,25 v2 h12 v-2 Z M25,30 v2 h12 v-2 Z M9,35 v2 h28 v-2 Z" />
+</vector>
