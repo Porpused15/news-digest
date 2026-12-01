@@ -40,6 +40,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import feedparser
+import sitemap
 from google import genai
 from google.genai import types
 from typing import Literal
@@ -216,14 +217,38 @@ HOST_GAP = 5.0      # seconds between requests to the same site (the Star return
 _last_hit: dict[str, float] = {}
 
 
-def get_feed(url: str):
-    """feedparser.parse with per-host spacing and one retry on HTTP 429."""
+def _wait_for(host: str):
+    wait = HOST_GAP - (time.monotonic() - _last_hit.get(host, 0))
+    if wait > 0:
+        time.sleep(wait)
+
+
+def polite_get(url: str) -> tuple[int, bytes]:
+    """One GET with our user agent and the per-host gap (for sitemaps and article pages)."""
+    import urllib.error
+    import urllib.request
+    from urllib.parse import urlsplit
+    host = urlsplit(url).netloc
+    _wait_for(host)
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status, r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, b""
+    finally:
+        _last_hit[host] = time.monotonic()
+
+
+def get_feed(url: str, cutoff: datetime):
+    """feedparser.parse with per-host spacing and one retry on HTTP 429; sitemap URLs go to
+    sitemap.parse (outlets whose robots.txt blocks their RSS but allows their sitemaps)."""
+    if sitemap.is_sitemap(url):
+        return sitemap.parse(url, polite_get, cutoff)
     from urllib.parse import urlsplit
     host = urlsplit(url).netloc
     for attempt in range(2):
-        wait = HOST_GAP - (time.monotonic() - _last_hit.get(host, 0))
-        if wait > 0:
-            time.sleep(wait)
+        _wait_for(host)
         feed = feedparser.parse(url, agent=USER_AGENT)
         _last_hit[host] = time.monotonic()
         if getattr(feed, "status", None) != 429 or attempt:
@@ -241,7 +266,7 @@ def fetch_items(feeds: dict, lookback_hours: int):
     for outlet, urls in feeds.items():
         for url in urls:
             try:
-                feed = get_feed(url)
+                feed = get_feed(url, cutoff)
             except Exception as exc:  # network-level failure
                 errors.append(f"{outlet}: {url} ({exc})")
                 continue
@@ -288,8 +313,18 @@ def fetch_items(feeds: dict, lookback_hours: int):
                     "also_in": [],
                     "image": image,
                     "image_credit": credit,
+                    "title_from_slug": bool(e.get("title_from_slug")),
                 })
     return items, errors, counts
+
+
+def fix_slug_titles(stories):
+    """Torstar's sitemaps have no headlines (sorting used the URL slug): fetch the page's own
+    headline for the few articles that made it into the digest."""
+    for st in stories:
+        for a in st["articles"]:
+            if a.pop("title_from_slug", False):
+                a["title"] = sitemap.page_title(polite_get, a["link"]) or a["title"]
 
 
 THINKING = types.ThinkingLevel.MEDIUM  # main model only
@@ -565,6 +600,7 @@ def main():
     print(f"Fetched {len(items)} items; {len(errors)} feed errors", file=sys.stderr)
     save_input(items, errors, counts, now)
     stories = summarize(items, model, cfg["summary_language"])
+    fix_slug_titles(stories)
     save_json(feeds, stories, errors, len(items), now, counts)
     html_body, text_body = render(feeds, stories, errors, len(items), date_str, cfg["email_group_by"], counts)
 

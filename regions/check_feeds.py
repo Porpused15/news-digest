@@ -25,6 +25,18 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from feed_candidates import C  # noqa: E402
 
+sys.path.insert(0, str(HERE.parent))
+import sitemap  # noqa: E402
+
+
+def plain_get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": AGENT})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status, r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, b""
+
 AGENT = "Mozilla/5.0 (compatible; daily-news-digest/1.0)"
 FRESH_DAYS = 7
 ROBOTS_TEXT = {}
@@ -117,12 +129,16 @@ def check(url):
     forbids, blocked = ai_stance(url)
     if forbids:
         return {"ok": False, "why": "robots.txt forbids AI use of the content"}
-    f = feedparser.parse(url, agent=AGENT)
+    if sitemap.is_sitemap(url):
+        from datetime import datetime, timedelta, timezone
+        f = sitemap.parse(url, plain_get, datetime.now(timezone.utc) - timedelta(days=FRESH_DAYS))
+    else:
+        f = feedparser.parse(url, agent=AGENT)
     status = getattr(f, "status", None)
     if status and status >= 400:
         return {"ok": False, "why": f"HTTP {status}"}
     if not f.entries:
-        return {"ok": False, "why": f"no items (HTTP {status}, {type(f.get('bozo_exception')).__name__ if f.bozo else 'parsed'})"}
+        return {"ok": False, "why": f"no items (HTTP {status}, {type(f.get('bozo_exception')).__name__ if f.get('bozo') else 'parsed'})"}
     stamps = [calendar.timegm(t) for e in f.entries
               for t in [e.get("published_parsed") or e.get("updated_parsed")] if t]
     age = (time.time() - max(stamps)) / 86400 if stamps else None
