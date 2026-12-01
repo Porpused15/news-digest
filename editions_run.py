@@ -24,6 +24,7 @@ Needs: feedparser (sudo apt install python3-feedparser) and DEEPSEEK_API_KEY in 
 Working files (articles, sort answers, stories) go to runs/<date>/ for checking.
 """
 import argparse
+import http.client
 import json
 import os
 import shutil
@@ -89,6 +90,34 @@ TOPICS_FR = dict(zip(TOPICS, [
     "Environnement et énergie", "Travail", "Affaires autochtones", "Sécurité publique", "Autres sujets"]))
 LANGUAGE_NAMES = {"en": "English", "fr": "Canadian French"}
 SCOPE_NAMES = {"international": "International (Canada and the world)", "canada": "Canada (federal and national)"}
+NATIONAL_ID = "canada"       # the national level's file and the sort's level name
+COUNTRY = "Canada"
+REGIONS_FILE = ROOT / "regions" / "regions.json"
+STATE_WORD = "province"
+
+
+def use_us():
+    """Switch every country setting to the United States (us/: geography, feeds, prompts).
+    English only; editions go to editions-us/ (the app reads Canada's editions/ only, for now)."""
+    global OUT, PROMPTS, TZ, NATIONAL, BRANDS, PROVINCES, TOPICS, LANGUAGE_NAMES, SCOPE_NAMES
+    global NATIONAL_ID, COUNTRY, REGIONS_FILE, STATE_WORD
+    us = ROOT / "us"
+    OUT = ROOT / "editions-us"
+    PROMPTS = ROOT / "prompts" / "editions" / "us"
+    TZ = ZoneInfo("America/New_York")
+    national = {}
+    for f in json.loads((us / "national.json").read_text(encoding="utf-8")):
+        national.setdefault(f["outlet"].split(" (")[0], []).append(f["url"])  # "NBC News (world)" -> NBC News
+    NATIONAL = national
+    BRANDS = {}
+    PROVINCES = {p["code"]: p["name"] for p in json.loads((us / "regions.json").read_text(encoding="utf-8"))["provinces"]}
+    TOPICS = ["Federal politics", "State politics", "Local politics", "Foreign affairs & defense", "Economy & trade",
+              "Housing", "Transit & transportation", "Health", "Education", "Justice & policing",
+              "Environment & energy", "Labor", "Immigration", "Public safety", "Other public interest"]
+    LANGUAGE_NAMES = {"en": "American English"}
+    SCOPE_NAMES = {"international": "International (the United States and the world)",
+                   "us": "United States (federal and national)"}
+    NATIONAL_ID, COUNTRY, REGIONS_FILE, STATE_WORD = "us", "United States", us / "regions.json", "state"
 
 USAGE = Counter()
 
@@ -128,7 +157,7 @@ def deepseek(prompt: str, effort: str, max_tokens: int = 32000) -> list:
             if isinstance(data, dict):
                 data = next((v for v in data.values() if isinstance(v, list)), [])
             return data
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError) as e:
+        except (OSError, http.client.HTTPException, json.JSONDecodeError, KeyError) as e:  # URLError is an OSError
             if isinstance(e, urllib.error.HTTPError) and e.code in (400, 401, 402):
                 raise SystemExit(f"DeepSeek refused the request: HTTP {e.code} {e.read()[:300]!r}")
             print(f"  DeepSeek call failed ({e}); {'retrying' if attempt < 2 else 'giving up'}", file=sys.stderr)
@@ -159,7 +188,7 @@ def qwen(url: str, prompt: str) -> list:
                 resp = json.loads(r.read())
             USAGE["local_out"] += (resp.get("timings") or {}).get("predicted_n") or 0
             return json.loads(resp["choices"][0]["message"].get("content") or "{}").get("stories", [])
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError, AttributeError) as e:
+        except (OSError, http.client.HTTPException, json.JSONDecodeError, KeyError, AttributeError) as e:
             print(f"  Qwen call failed ({e}); {'retrying' if not attempt else 'giving up'}", file=sys.stderr)
     return []
 
@@ -196,7 +225,9 @@ def fetch(regions):
 
 
 def classify(items, regions, batch):
-    region_lines = "\n".join(f"{r['id']}: {r['name']}, {'/'.join(r['provinces'])}" for r in regions)
+    # (the US "statewide" choices aren't places to sort into: state-level is the province level)
+    region_lines = "\n".join(f"{r['id']}: {r['name']}, {'/'.join(r['provinces'])}" for r in regions
+                             if not r["id"].endswith("-statewide"))
     template = (PROMPTS / "classify.txt").read_text(encoding="utf-8")
 
     def run(chunk_ids):
@@ -231,9 +262,9 @@ def place(ans, items, i, regions_by_id):
         if not regs:
             level = "province"
     if level in ("province", "region") and prov not in PROVINCES:
-        level = "canada"
-    if level not in ("international", "canada", "province", "region"):
-        level = "canada"
+        level = NATIONAL_ID
+    if level not in ("international", NATIONAL_ID, "province", "region"):
+        level = NATIONAL_ID
     return level, (prov if level in ("province", "region") else ""), (regs if level == "region" else [])
 
 
@@ -241,14 +272,14 @@ def group(items, placed, regions_by_id):
     """Stories per scope, in significance order: {scope, files, topic, event, ids}."""
     scopes = {}
     for i, (level, prov, _) in placed.items():
-        scopes.setdefault(level if level in ("international", "canada") else prov, []).append(i)
+        scopes.setdefault(level if level in ("international", NATIONAL_ID) else prov, []).append(i)
     template = (PROMPTS / "group.txt").read_text(encoding="utf-8")
 
     def run(scope):
         ids = scopes[scope]
         arts = [{"id": i, "outlet": items[i]["outlet"], "level": placed[i][0], "regions": placed[i][2],
                  "title": items[i]["title"], "description": items[i]["description"]} for i in ids]
-        name = SCOPE_NAMES.get(scope) or f"{PROVINCES[scope]} (province and its regions)"
+        name = SCOPE_NAMES.get(scope) or f"{PROVINCES[scope]} ({STATE_WORD} and its regions)"
         out = deepseek(template.format(articles=json.dumps(arts, ensure_ascii=False), scope=name,
                                        topics=", ".join(TOPICS)), "low")
         stories, used = [], set()
@@ -273,7 +304,7 @@ def files_for(scope, ids, placed, regions_by_id):
     """Which level files a story goes into. In a province: a region story (most of its articles
     regional) goes into every region they name; a region that is the whole province (PEI, the
     territories) has no file of its own, so its stories go to the province's."""
-    if scope in ("international", "canada"):
+    if scope in ("international", NATIONAL_ID):
         return [scope]
     regional = [i for i in ids if placed[i][0] == "region"]
     if len(regional) * 2 <= len(ids):
@@ -328,9 +359,9 @@ def write(items, stories, lang, qwen_url=None):
 
 def publish(date, items, stories, regions, langs, scanned, note):
     """Every level's file for the day (empty when nothing), regions.json, then index.json."""
-    ids = ["international", "canada"] + [p.lower() for p in PROVINCES] + \
+    ids = ["international", NATIONAL_ID] + [p.lower() for p in PROVINCES] + \
           [r["id"] for r in regions if not r["whole_province"]]
-    names = {"international": "International", "canada": "Canada", **{p.lower(): n for p, n in PROVINCES.items()},
+    names = {"international": "International", NATIONAL_ID: COUNTRY, **{p.lower(): n for p, n in PROVINCES.items()},
              **{r["id"]: r["name"] for r in regions}}
     for lang in langs:
         day = OUT / date / lang
@@ -340,7 +371,7 @@ def publish(date, items, stories, regions, langs, scanned, note):
             if lang not in st.get("text", {}):
                 continue  # not written: left out rather than shown without a headline
             headline, summary, notes = st["text"][lang]
-            regs = [f for f in st["files"] if f not in ("international", "canada") and f.upper() not in PROVINCES]
+            regs = [f for f in st["files"] if f not in ("international", NATIONAL_ID) and f.upper() not in PROVINCES]
             doc = {"topic": TOPICS_FR.get(st["topic"], st["topic"]) if lang == "fr" else st["topic"],
                    "headline": headline, "summary": summary,
                    "articles": [{"outlet": items[i]["outlet"], "author": items[i]["author"],
@@ -383,7 +414,8 @@ def git_push(date, lang, writer):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--languages", default="en,fr")
+    ap.add_argument("--country", choices=["ca", "us"], default="ca")
+    ap.add_argument("--languages", default=None, help="default: en,fr for Canada, en for the US")
     ap.add_argument("--batch", type=int, default=250)
     ap.add_argument("--articles", help="reuse a run's runs/<date>/articles.json instead of fetching")
     ap.add_argument("--groups", help="reuse the sort and groups of a run's runs/<date>/stories*.json "
@@ -394,17 +426,20 @@ def main():
     ap.add_argument("--note", default=None,
                     help='shown in the app\'s banner; "" for none')
     a = ap.parse_args()
-    langs = [x.strip() for x in a.languages.split(",") if x.strip() in LANGUAGE_NAMES]
+    if a.country == "us":
+        use_us()
+    langs = [x.strip() for x in (a.languages or ",".join(LANGUAGE_NAMES)).split(",") if x.strip() in LANGUAGE_NAMES]
     if not os.environ.get("DEEPSEEK_API_KEY") and not (a.groups and a.qwen):
         sys.exit("Set DEEPSEEK_API_KEY first (read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY)")
 
-    regions = json.loads((ROOT / "regions" / "regions.json").read_text(encoding="utf-8"))["regions"]
+    regions = json.loads(REGIONS_FILE.read_text(encoding="utf-8"))["regions"]
     count = Counter(p for r in regions for p in r["provinces"])
     for r in regions:
-        r["whole_province"] = len(r["provinces"]) == 1 and count[r["provinces"][0]] == 1
+        # the province's only region, or marked as the state edition itself (US "statewide")
+        r["whole_province"] = r.get("whole_province") or (len(r["provinces"]) == 1 and count[r["provinces"][0]] == 1)
     regions_by_id = {r["id"]: r for r in regions}
     date = datetime.now(TZ).strftime("%Y-%m-%d")
-    run_dir = ROOT / "runs" / date
+    run_dir = ROOT / "runs" / (date if NATIONAL_ID == "canada" else f"{NATIONAL_ID}-{date}")
     run_dir.mkdir(parents=True, exist_ok=True)
     t0 = time.monotonic()
 
@@ -419,7 +454,7 @@ def main():
     if not a.groups:  # a reused run's ids refer to its full article list: leave it as it was
         reasons = Counter()
         for it in items:
-            r = prefilter.drop_reason(it)
+            r = prefilter.drop_reason(it, country=NATIONAL_ID)
             if r:
                 reasons[r] += 1
                 it["dropped"] = r
@@ -470,7 +505,7 @@ def main():
             sys.exit(f"{unwritten} of {len(stories)} stories unwritten in {lang}: not published. Rerun with "
                      f"--articles {run_dir / 'articles.json'} --groups {run_dir / f'stories-{writer}.json'}")
         publish(date, items, stories, regions, [lang], len(items), note or None)
-        print(f"Published editions/{date}/{lang} in {round(time.monotonic() - t0)} s ({unwritten} stories unwritten)",
+        print(f"Published {OUT.name}/{date}/{lang} in {round(time.monotonic() - t0)} s ({unwritten} stories unwritten)",
               flush=True)
         if a.push:
             git_push(date, lang, writer)

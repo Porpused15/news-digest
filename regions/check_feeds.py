@@ -5,7 +5,9 @@ A feed counts as working when robots.txt allows it, it parses, and it has at lea
 from the last 7 days. One request per URL (shared URLs are fetched once), hosts spaced 3 s apart.
 Writes regions/feed_report.md (every candidate and why it passed or failed).
 
-    python3 regions/check_feeds.py
+    python3 regions/check_feeds.py              # Canada: regions/
+    python3 regions/check_feeds.py --dir us     # another country's folder (same files)
+A "_national" key in the candidates is checked too and written to <dir>/national.json.
 """
 import calendar
 import json
@@ -22,8 +24,8 @@ from urllib.parse import urlsplit
 import feedparser
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))
-from feed_candidates import C  # noqa: E402
+C = {}  # region id -> {outlet: url}; loaded from <dir>/feed_candidates.py in main()
+CAP = 15  # most articles a feed contributes per day in the editions run (volume estimate)
 
 sys.path.insert(0, str(HERE.parent))
 import sitemap  # noqa: E402
@@ -153,6 +155,16 @@ def check(url):
 
 
 def main():
+    global C
+    import argparse
+    import importlib.util
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dir", default=str(HERE))
+    d = Path(ap.parse_args().dir).resolve()
+    spec = importlib.util.spec_from_file_location("feed_candidates", d / "feed_candidates.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    C = mod.C
     urls = sorted({u for feeds in C.values() for u in feeds.values()})
     by_host = defaultdict(list)
     for u in urls:
@@ -172,11 +184,14 @@ def main():
     with ThreadPoolExecutor(max_workers=12) as pool:
         list(pool.map(run_host, by_host.values()))
 
-    regions = json.loads((HERE / "regions.json").read_text(encoding="utf-8"))
+    regions = json.loads((d / "regions.json").read_text(encoding="utf-8"))
     lines = ["# Region feed check", "", f"Checked {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}. "
              f"{sum(r['ok'] for r in results.values())} of {len(urls)} URLs work.", ""]
     thin = []
-    for reg in regions["regions"] if isinstance(regions, dict) else regions:
+    region_list = regions["regions"] if isinstance(regions, dict) else regions
+    if "_national" in C:
+        region_list = [{"id": "_national", "name": "National and international"}] + region_list
+    for reg in region_list:
         cands = C.get(reg["id"], {})
         reg["feeds"] = [{"outlet": name, "url": u} for name, u in cands.items() if results[u]["ok"]]
         lines += [f"## {reg['name']} ({reg['id']}): {len(reg['feeds'])} of {len(cands)} work", ""]
@@ -188,13 +203,21 @@ def main():
                             + (f"; blocks AI crawlers ({len(r['blocks_ai_bots'])})" if r.get("blocks_ai_bots") else "")
                             if r["ok"] else r["why"]) + f" — {u}")
         lines.append("")
-        local = [f for f in reg["feeds"] if not f["url"].startswith("https://ici.radio-canada")]
         if len(reg["feeds"]) < 2:
             thin.append(reg["id"])
-    lines += ["## Thin regions (fewer than 2 working feeds)", "", ", ".join(thin) or "none", ""]
-    (HERE / "regions.json").write_text(json.dumps(regions, ensure_ascii=False, indent=1), encoding="utf-8")
-    (HERE / "feed_report.md").write_text("\n".join(lines), encoding="utf-8")
+    good = [u for u in urls if results[u]["ok"]]
+    per_day = sum(min(results[u]["last_24h"], CAP) for u in good)
+    lines += ["## Thin regions (fewer than 2 working feeds)", "", ", ".join(thin) or "none", "",
+              f"Daily volume: about {per_day} articles from the {len(good)} working feeds "
+              f"(last 24 h, at most {CAP} per feed; before removing copies of the same article).", ""]
+    if "_national" in C:
+        national = region_list.pop(0)
+        (d / "national.json").write_text(json.dumps(national["feeds"], ensure_ascii=False, indent=1),
+                                         encoding="utf-8")
+    (d / "regions.json").write_text(json.dumps(regions, ensure_ascii=False, indent=1), encoding="utf-8")
+    (d / "feed_report.md").write_text("\n".join(lines), encoding="utf-8")
     print(lines[2])
+    print(lines[-2])
     print("Thin regions:", ", ".join(thin) or "none")
 
 

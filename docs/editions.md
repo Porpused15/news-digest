@@ -62,9 +62,22 @@ Level file (format 4):
    has them (only Global News does: 48 items on Dec 1, 4 sports items dropped, none lost);
    Radio-Canada, Journal de Québec and CTV send none.
 
-## Parked: United States
+## United States (test)
 
-Same structure (country, state, region from Census metro areas or county groups), but its own
-scope rules (US angle; federal, state, county, city), a stricter incident rule for local TV, the
-code pre-filter (larger share there), its own feed and terms check (AP blocks its feeds), and
-about 10x Canada's volume: DeepSeek for sorting and writing, roughly $2 a day. Canada first.
+`python3 editions_run.py --country us` (English only) writes to `editions-us/`; the app doesn't
+read it yet. Built to Canada's size: about 690 articles a day before removing copies.
+
+- **Geography** (`us/build_us_regions.py`, from Census CBSA delineations and 2024 population
+  estimates): states and DC are the province level; the 30 largest metros (155M people) are
+  regions, ten of them across state lines. Everywhere else the state edition is the local edition
+  (a "statewide" choice per state, no region tab).
+- **Feeds** (`us/feed_candidates.py`, checked with `regions/check_feeds.py --dir us`): the States
+  Newsroom outlet or a state nonprofit (CalMatters, Texas Tribune...) per state; the NPR
+  member station's section feeds and local nonprofits per metro; national politics and world
+  sections. Excluded: NPR's and PBS's own feeds, Axios, AP, Reuters, and Gannett papers (robots.txt);
+  Seattle Times, Denver Post, Orlando Sentinel, San Diego Union-Tribune (robots.txt forbids AI use).
+- **Scope** (`prompts/editions/us/`): federal, state and local levels; local news outside the 30
+  metros goes to the state edition; a stricter incident rule (single shootings and crashes out).
+- Thin so far: 13 metros with one feed (Houston, South Florida, Atlanta, Phoenix, Boston, Inland
+  Empire, Denver, Orlando, Charlotte, Baltimore, St. Louis, Portland, Sacramento); New York has
+  no state-level feed.

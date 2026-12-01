@@ -1,0 +1,2937 @@
+{
+ "source": "US Census Bureau: CBSA delineation file (July 2023), Vintage 2024 population estimates",
+ "provinces": [
+  {
+   "code": "AL",
+   "name": "Alabama"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas"
+  },
+  {
+   "code": "CA",
+   "name": "California"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware"
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia"
+  },
+  {
+   "code": "FL",
+   "name": "Florida"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana"
+  },
+  {
+   "code": "ME",
+   "name": "Maine"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri"
+  },
+  {
+   "code": "MT",
+   "name": "Montana"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico"
+  },
+  {
+   "code": "NY",
+   "name": "New York"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee"
+  },
+  {
+   "code": "TX",
+   "name": "Texas"
+  },
+  {
+   "code": "UT",
+   "name": "Utah"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia"
+  },
+  {
+   "code": "WA",
+   "name": "Washington"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming"
+  }
+ ],
+ "regions": [
+  {
+   "id": "new-york",
+   "name": "New York-Newark-Jersey City, NY-NJ",
+   "short": "New York",
+   "provinces": [
+    "NY",
+    "NJ"
+   ],
+   "cbsa": "35620",
+   "population": 19940274,
+   "counties": [
+    {
+     "state": "NJ",
+     "name": "Middlesex County",
+     "fips": "34023"
+    },
+    {
+     "state": "NJ",
+     "name": "Monmouth County",
+     "fips": "34025"
+    },
+    {
+     "state": "NJ",
+     "name": "Ocean County",
+     "fips": "34029"
+    },
+    {
+     "state": "NJ",
+     "name": "Somerset County",
+     "fips": "34035"
+    },
+    {
+     "state": "NY",
+     "name": "Nassau County",
+     "fips": "36059"
+    },
+    {
+     "state": "NY",
+     "name": "Suffolk County",
+     "fips": "36103"
+    },
+    {
+     "state": "NJ",
+     "name": "Essex County",
+     "fips": "34013"
+    },
+    {
+     "state": "NJ",
+     "name": "Hunterdon County",
+     "fips": "34019"
+    },
+    {
+     "state": "NJ",
+     "name": "Morris County",
+     "fips": "34027"
+    },
+    {
+     "state": "NJ",
+     "name": "Sussex County",
+     "fips": "34037"
+    },
+    {
+     "state": "NJ",
+     "name": "Union County",
+     "fips": "34039"
+    },
+    {
+     "state": "NJ",
+     "name": "Bergen County",
+     "fips": "34003"
+    },
+    {
+     "state": "NJ",
+     "name": "Hudson County",
+     "fips": "34017"
+    },
+    {
+     "state": "NJ",
+     "name": "Passaic County",
+     "fips": "34031"
+    },
+    {
+     "state": "NY",
+     "name": "Bronx County",
+     "fips": "36005"
+    },
+    {
+     "state": "NY",
+     "name": "Kings County",
+     "fips": "36047"
+    },
+    {
+     "state": "NY",
+     "name": "New York County",
+     "fips": "36061"
+    },
+    {
+     "state": "NY",
+     "name": "Putnam County",
+     "fips": "36079"
+    },
+    {
+     "state": "NY",
+     "name": "Queens County",
+     "fips": "36081"
+    },
+    {
+     "state": "NY",
+     "name": "Richmond County",
+     "fips": "36085"
+    },
+    {
+     "state": "NY",
+     "name": "Rockland County",
+     "fips": "36087"
+    },
+    {
+     "state": "NY",
+     "name": "Westchester County",
+     "fips": "36119"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "Gothamist",
+     "url": "https://gothamist.com/feed"
+    },
+    {
+     "outlet": "THE CITY",
+     "url": "https://www.thecity.nyc/feed/"
+    }
+   ]
+  },
+  {
+   "id": "los-angeles",
+   "name": "Los Angeles-Long Beach-Anaheim, CA",
+   "short": "Los Angeles",
+   "provinces": [
+    "CA"
+   ],
+   "cbsa": "31080",
+   "population": 12927614,
+   "counties": [
+    {
+     "state": "CA",
+     "name": "Orange County",
+     "fips": "06059"
+    },
+    {
+     "state": "CA",
+     "name": "Los Angeles County",
+     "fips": "06037"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "LAist",
+     "url": "https://laist.com/index.atom"
+    },
+    {
+     "outlet": "Los Angeles Times",
+     "url": "https://www.latimes.com/california/rss2.0.xml"
+    }
+   ]
+  },
+  {
+   "id": "chicago",
+   "name": "Chicago-Naperville-Elgin, IL-IN",
+   "short": "Chicago",
+   "provinces": [
+    "IL",
+    "IN"
+   ],
+   "cbsa": "16980",
+   "population": 9408576,
+   "counties": [
+    {
+     "state": "IL",
+     "name": "Cook County",
+     "fips": "17031"
+    },
+    {
+     "state": "IL",
+     "name": "DuPage County",
+     "fips": "17043"
+    },
+    {
+     "state": "IL",
+     "name": "Grundy County",
+     "fips": "17063"
+    },
+    {
+     "state": "IL",
+     "name": "McHenry County",
+     "fips": "17111"
+    },
+    {
+     "state": "IL",
+     "name": "Will County",
+     "fips": "17197"
+    },
+    {
+     "state": "IL",
+     "name": "DeKalb County",
+     "fips": "17037"
+    },
+    {
+     "state": "IL",
+     "name": "Kane County",
+     "fips": "17089"
+    },
+    {
+     "state": "IL",
+     "name": "Kendall County",
+     "fips": "17093"
+    },
+    {
+     "state": "IL",
+     "name": "Lake County",
+     "fips": "17097"
+    },
+    {
+     "state": "IN",
+     "name": "Jasper County",
+     "fips": "18073"
+    },
+    {
+     "state": "IN",
+     "name": "Lake County",
+     "fips": "18089"
+    },
+    {
+     "state": "IN",
+     "name": "Newton County",
+     "fips": "18111"
+    },
+    {
+     "state": "IN",
+     "name": "Porter County",
+     "fips": "18127"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "Block Club Chicago",
+     "url": "https://blockclubchicago.org/feed/"
+    },
+    {
+     "outlet": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/rss/index.xml"
+    },
+    {
+     "outlet": "WBEZ",
+     "url": "https://www.wbez.org/rss/index.xml"
+    }
+   ]
+  },
+  {
+   "id": "dallas",
+   "name": "Dallas-Fort Worth-Arlington, TX",
+   "short": "Dallas–Fort Worth",
+   "provinces": [
+    "TX"
+   ],
+   "cbsa": "19100",
+   "population": 8344032,
+   "counties": [
+    {
+     "state": "TX",
+     "name": "Collin County",
+     "fips": "48085"
+    },
+    {
+     "state": "TX",
+     "name": "Dallas County",
+     "fips": "48113"
+    },
+    {
+     "state": "TX",
+     "name": "Denton County",
+     "fips": "48121"
+    },
+    {
+     "state": "TX",
+     "name": "Ellis County",
+     "fips": "48139"
+    },
+    {
+     "state": "TX",
+     "name": "Hunt County",
+     "fips": "48231"
+    },
+    {
+     "state": "TX",
+     "name": "Kaufman County",
+     "fips": "48257"
+    },
+    {
+     "state": "TX",
+     "name": "Rockwall County",
+     "fips": "48397"
+    },
+    {
+     "state": "TX",
+     "name": "Johnson County",
+     "fips": "48251"
+    },
+    {
+     "state": "TX",
+     "name": "Parker County",
+     "fips": "48367"
+    },
+    {
+     "state": "TX",
+     "name": "Tarrant County",
+     "fips": "48439"
+    },
+    {
+     "state": "TX",
+     "name": "Wise County",
+     "fips": "48497"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "Fort Worth Report",
+     "url": "https://fortworthreport.org/feed/"
+    },
+    {
+     "outlet": "Dallas Observer",
+     "url": "https://www.dallasobserver.com/dallas/Rss.xml"
+    }
+   ]
+  },
+  {
+   "id": "houston",
+   "name": "Houston-Pasadena-The Woodlands, TX",
+   "short": "Houston",
+   "provinces": [
+    "TX"
+   ],
+   "cbsa": "26420",
+   "population": 7796182,
+   "counties": [
+    {
+     "state": "TX",
+     "name": "Austin County",
+     "fips": "48015"
+    },
+    {
+     "state": "TX",
+     "name": "Brazoria County",
+     "fips": "48039"
+    },
+    {
+     "state": "TX",
+     "name": "Chambers County",
+     "fips": "48071"
+    },
+    {
+     "state": "TX",
+     "name": "Fort Bend County",
+     "fips": "48157"
+    },
+    {
+     "state": "TX",
+     "name": "Galveston County",
+     "fips": "48167"
+    },
+    {
+     "state": "TX",
+     "name": "Harris County",
+     "fips": "48201"
+    },
+    {
+     "state": "TX",
+     "name": "Liberty County",
+     "fips": "48291"
+    },
+    {
+     "state": "TX",
+     "name": "Montgomery County",
+     "fips": "48339"
+    },
+    {
+     "state": "TX",
+     "name": "San Jacinto County",
+     "fips": "48407"
+    },
+    {
+     "state": "TX",
+     "name": "Waller County",
+     "fips": "48473"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "Houston Public Media",
+     "url": "https://www.houstonpublicmedia.org/rsslatest.xml"
+    }
+   ]
+  },
+  {
+   "id": "miami",
+   "name": "Miami-Fort Lauderdale-West Palm Beach, FL",
+   "short": "South Florida",
+   "provinces": [
+    "FL"
+   ],
+   "cbsa": "33100",
+   "population": 6457988,
+   "counties": [
+    {
+     "state": "FL",
+     "name": "Broward County",
+     "fips": "12011"
+    },
+    {
+     "state": "FL",
+     "name": "Miami-Dade County",
+     "fips": "12086"
+    },
+    {
+     "state": "FL",
+     "name": "Palm Beach County",
+     "fips": "12099"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "WLRN (politics)",
+     "url": "https://www.wlrn.org/government-politics.rss"
+    }
+   ]
+  },
+  {
+   "id": "washington",
+   "name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+   "short": "Washington, D.C.",
+   "provinces": [
+    "DC",
+    "VA",
+    "MD",
+    "WV"
+   ],
+   "cbsa": "47900",
+   "population": 6436489,
+   "counties": [
+    {
+     "state": "VA",
+     "name": "Arlington County",
+     "fips": "51013"
+    },
+    {
+     "state": "VA",
+     "name": "Clarke County",
+     "fips": "51043"
+    },
+    {
+     "state": "VA",
+     "name": "Culpeper County",
+     "fips": "51047"
+    },
+    {
+     "state": "VA",
+     "name": "Fairfax County",
+     "fips": "51059"
+    },
+    {
+     "state": "VA",
+     "name": "Fauquier County",
+     "fips": "51061"
+    },
+    {
+     "state": "VA",
+     "name": "Loudoun County",
+     "fips": "51107"
+    },
+    {
+     "state": "VA",
+     "name": "Prince William County",
+     "fips": "51153"
+    },
+    {
+     "state": "VA",
+     "name": "Rappahannock County",
+     "fips": "51157"
+    },
+    {
+     "state": "VA",
+     "name": "Spotsylvania County",
+     "fips": "51177"
+    },
+    {
+     "state": "VA",
+     "name": "Stafford County",
+     "fips": "51179"
+    },
+    {
+     "state": "VA",
+     "name": "Warren County",
+     "fips": "51187"
+    },
+    {
+     "state": "VA",
+     "name": "Alexandria city",
+     "fips": "51510"
+    },
+    {
+     "state": "VA",
+     "name": "Fairfax city",
+     "fips": "51600"
+    },
+    {
+     "state": "VA",
+     "name": "Falls Church city",
+     "fips": "51610"
+    },
+    {
+     "state": "VA",
+     "name": "Fredericksburg city",
+     "fips": "51630"
+    },
+    {
+     "state": "VA",
+     "name": "Manassas city",
+     "fips": "51683"
+    },
+    {
+     "state": "VA",
+     "name": "Manassas Park city",
+     "fips": "51685"
+    },
+    {
+     "state": "WV",
+     "name": "Jefferson County",
+     "fips": "54037"
+    },
+    {
+     "state": "MD",
+     "name": "Frederick County",
+     "fips": "24021"
+    },
+    {
+     "state": "MD",
+     "name": "Montgomery County",
+     "fips": "24031"
+    },
+    {
+     "state": "DC",
+     "name": "District of Columbia",
+     "fips": "11001"
+    },
+    {
+     "state": "MD",
+     "name": "Charles County",
+     "fips": "24017"
+    },
+    {
+     "state": "MD",
+     "name": "Prince George's County",
+     "fips": "24033"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "Washington City Paper",
+     "url": "https://washingtoncitypaper.com/feed/"
+    },
+    {
+     "outlet": "The 51st",
+     "url": "https://51st.news/rss/"
+    }
+   ]
+  },
+  {
+   "id": "atlanta",
+   "name": "Atlanta-Sandy Springs-Roswell, GA",
+   "short": "Atlanta",
+   "provinces": [
+    "GA"
+   ],
+   "cbsa": "12060",
+   "population": 6411149,
+   "counties": [
+    {
+     "state": "GA",
+     "name": "Barrow County",
+     "fips": "13013"
+    },
+    {
+     "state": "GA",
+     "name": "Butts County",
+     "fips": "13035"
+    },
+    {
+     "state": "GA",
+     "name": "Carroll County",
+     "fips": "13045"
+    },
+    {
+     "state": "GA",
+     "name": "Clayton County",
+     "fips": "13063"
+    },
+    {
+     "state": "GA",
+     "name": "Coweta County",
+     "fips": "13077"
+    },
+    {
+     "state": "GA",
+     "name": "Dawson County",
+     "fips": "13085"
+    },
+    {
+     "state": "GA",
+     "name": "DeKalb County",
+     "fips": "13089"
+    },
+    {
+     "state": "GA",
+     "name": "Douglas County",
+     "fips": "13097"
+    },
+    {
+     "state": "GA",
+     "name": "Fayette County",
+     "fips": "13113"
+    },
+    {
+     "state": "GA",
+     "name": "Forsyth County",
+     "fips": "13117"
+    },
+    {
+     "state": "GA",
+     "name": "Fulton County",
+     "fips": "13121"
+    },
+    {
+     "state": "GA",
+     "name": "Gwinnett County",
+     "fips": "13135"
+    },
+    {
+     "state": "GA",
+     "name": "Heard County",
+     "fips": "13149"
+    },
+    {
+     "state": "GA",
+     "name": "Henry County",
+     "fips": "13151"
+    },
+    {
+     "state": "GA",
+     "name": "Jasper County",
+     "fips": "13159"
+    },
+    {
+     "state": "GA",
+     "name": "Lumpkin County",
+     "fips": "13187"
+    },
+    {
+     "state": "GA",
+     "name": "Meriwether County",
+     "fips": "13199"
+    },
+    {
+     "state": "GA",
+     "name": "Morgan County",
+     "fips": "13211"
+    },
+    {
+     "state": "GA",
+     "name": "Newton County",
+     "fips": "13217"
+    },
+    {
+     "state": "GA",
+     "name": "Pickens County",
+     "fips": "13227"
+    },
+    {
+     "state": "GA",
+     "name": "Pike County",
+     "fips": "13231"
+    },
+    {
+     "state": "GA",
+     "name": "Rockdale County",
+     "fips": "13247"
+    },
+    {
+     "state": "GA",
+     "name": "Spalding County",
+     "fips": "13255"
+    },
+    {
+     "state": "GA",
+     "name": "Walton County",
+     "fips": "13297"
+    },
+    {
+     "state": "GA",
+     "name": "Bartow County",
+     "fips": "13015"
+    },
+    {
+     "state": "GA",
+     "name": "Cherokee County",
+     "fips": "13057"
+    },
+    {
+     "state": "GA",
+     "name": "Cobb County",
+     "fips": "13067"
+    },
+    {
+     "state": "GA",
+     "name": "Haralson County",
+     "fips": "13143"
+    },
+    {
+     "state": "GA",
+     "name": "Paulding County",
+     "fips": "13223"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "Rough Draft Atlanta",
+     "url": "https://roughdraftatlanta.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "philadelphia",
+   "name": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+   "short": "Philadelphia",
+   "provinces": [
+    "PA",
+    "NJ",
+    "DE",
+    "MD"
+   ],
+   "cbsa": "37980",
+   "population": 6330422,
+   "counties": [
+    {
+     "state": "NJ",
+     "name": "Burlington County",
+     "fips": "34005"
+    },
+    {
+     "state": "NJ",
+     "name": "Camden County",
+     "fips": "34007"
+    },
+    {
+     "state": "NJ",
+     "name": "Gloucester County",
+     "fips": "34015"
+    },
+    {
+     "state": "PA",
+     "name": "Bucks County",
+     "fips": "42017"
+    },
+    {
+     "state": "PA",
+     "name": "Chester County",
+     "fips": "42029"
+    },
+    {
+     "state": "PA",
+     "name": "Montgomery County",
+     "fips": "42091"
+    },
+    {
+     "state": "PA",
+     "name": "Delaware County",
+     "fips": "42045"
+    },
+    {
+     "state": "PA",
+     "name": "Philadelphia County",
+     "fips": "42101"
+    },
+    {
+     "state": "DE",
+     "name": "New Castle County",
+     "fips": "10003"
+    },
+    {
+     "state": "MD",
+     "name": "Cecil County",
+     "fips": "24015"
+    },
+    {
+     "state": "NJ",
+     "name": "Salem County",
+     "fips": "34033"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "WHYY",
+     "url": "https://whyy.org/feed/"
+    },
+    {
+     "outlet": "Billy Penn",
+     "url": "https://billypenn.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "phoenix",
+   "name": "Phoenix-Mesa-Chandler, AZ",
+   "short": "Phoenix",
+   "provinces": [
+    "AZ"
+   ],
+   "cbsa": "38060",
+   "population": 5186958,
+   "counties": [
+    {
+     "state": "AZ",
+     "name": "Maricopa County",
+     "fips": "04013"
+    },
+    {
+     "state": "AZ",
+     "name": "Pinal County",
+     "fips": "04021"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "KJZZ",
+     "url": "https://www.kjzz.org/news.rss"
+    }
+   ]
+  },
+  {
+   "id": "boston",
+   "name": "Boston-Cambridge-Newton, MA-NH",
+   "short": "Boston",
+   "provinces": [
+    "MA",
+    "NH"
+   ],
+   "cbsa": "14460",
+   "population": 5025517,
+   "counties": [
+    {
+     "state": "MA",
+     "name": "Norfolk County",
+     "fips": "25021"
+    },
+    {
+     "state": "MA",
+     "name": "Plymouth County",
+     "fips": "25023"
+    },
+    {
+     "state": "MA",
+     "name": "Suffolk County",
+     "fips": "25025"
+    },
+    {
+     "state": "MA",
+     "name": "Essex County",
+     "fips": "25009"
+    },
+    {
+     "state": "MA",
+     "name": "Middlesex County",
+     "fips": "25017"
+    },
+    {
+     "state": "NH",
+     "name": "Rockingham County",
+     "fips": "33015"
+    },
+    {
+     "state": "NH",
+     "name": "Strafford County",
+     "fips": "33017"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "WBUR",
+     "url": "https://rss.wbur.org/wbur/rss"
+    }
+   ]
+  },
+  {
+   "id": "riverside",
+   "name": "Riverside-San Bernardino-Ontario, CA",
+   "short": "Inland Empire",
+   "provinces": [
+    "CA"
+   ],
+   "cbsa": "40140",
+   "population": 4744214,
+   "counties": [
+    {
+     "state": "CA",
+     "name": "Riverside County",
+     "fips": "06065"
+    },
+    {
+     "state": "CA",
+     "name": "San Bernardino County",
+     "fips": "06071"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "KVCR",
+     "url": "https://www.kvcrnews.org/local-news.rss"
+    }
+   ]
+  },
+  {
+   "id": "san-francisco",
+   "name": "San Francisco-Oakland-Fremont, CA",
+   "short": "Bay Area",
+   "provinces": [
+    "CA"
+   ],
+   "cbsa": "41860",
+   "population": 4648486,
+   "counties": [
+    {
+     "state": "CA",
+     "name": "Alameda County",
+     "fips": "06001"
+    },
+    {
+     "state": "CA",
+     "name": "Contra Costa County",
+     "fips": "06013"
+    },
+    {
+     "state": "CA",
+     "name": "San Francisco County",
+     "fips": "06075"
+    },
+    {
+     "state": "CA",
+     "name": "San Mateo County",
+     "fips": "06081"
+    },
+    {
+     "state": "CA",
+     "name": "Marin County",
+     "fips": "06041"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "KQED",
+     "url": "https://ww2.kqed.org/news/feed/"
+    },
+    {
+     "outlet": "San Francisco Standard",
+     "url": "https://sfstandard.com/feed/"
+    },
+    {
+     "outlet": "Mission Local",
+     "url": "https://missionlocal.org/feed/"
+    },
+    {
+     "outlet": "The Oaklandside",
+     "url": "https://oaklandside.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "detroit",
+   "name": "Detroit-Warren-Dearborn, MI",
+   "short": "Detroit",
+   "provinces": [
+    "MI"
+   ],
+   "cbsa": "19820",
+   "population": 4400578,
+   "counties": [
+    {
+     "state": "MI",
+     "name": "Wayne County",
+     "fips": "26163"
+    },
+    {
+     "state": "MI",
+     "name": "Lapeer County",
+     "fips": "26087"
+    },
+    {
+     "state": "MI",
+     "name": "Livingston County",
+     "fips": "26093"
+    },
+    {
+     "state": "MI",
+     "name": "Macomb County",
+     "fips": "26099"
+    },
+    {
+     "state": "MI",
+     "name": "Oakland County",
+     "fips": "26125"
+    },
+    {
+     "state": "MI",
+     "name": "St. Clair County",
+     "fips": "26147"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "BridgeDetroit",
+     "url": "https://www.bridgedetroit.com/feed/"
+    },
+    {
+     "outlet": "Outlier Media",
+     "url": "https://outliermedia.org/feed/"
+    },
+    {
+     "outlet": "WDET",
+     "url": "https://wdet.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "seattle",
+   "name": "Seattle-Tacoma-Bellevue, WA",
+   "short": "Seattle",
+   "provinces": [
+    "WA"
+   ],
+   "cbsa": "42660",
+   "population": 4145494,
+   "counties": [
+    {
+     "state": "WA",
+     "name": "Snohomish County",
+     "fips": "53061"
+    },
+    {
+     "state": "WA",
+     "name": "King County",
+     "fips": "53033"
+    },
+    {
+     "state": "WA",
+     "name": "Pierce County",
+     "fips": "53053"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "KUOW",
+     "url": "https://www.kuow.org/local.rss"
+    },
+    {
+     "outlet": "PubliCola",
+     "url": "https://publicola.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "minneapolis",
+   "name": "Minneapolis-St. Paul-Bloomington, MN-WI",
+   "short": "Twin Cities",
+   "provinces": [
+    "MN",
+    "WI"
+   ],
+   "cbsa": "33460",
+   "population": 3757952,
+   "counties": [
+    {
+     "state": "MN",
+     "name": "Anoka County",
+     "fips": "27003"
+    },
+    {
+     "state": "MN",
+     "name": "Carver County",
+     "fips": "27019"
+    },
+    {
+     "state": "MN",
+     "name": "Chisago County",
+     "fips": "27025"
+    },
+    {
+     "state": "MN",
+     "name": "Dakota County",
+     "fips": "27037"
+    },
+    {
+     "state": "MN",
+     "name": "Hennepin County",
+     "fips": "27053"
+    },
+    {
+     "state": "MN",
+     "name": "Isanti County",
+     "fips": "27059"
+    },
+    {
+     "state": "MN",
+     "name": "Le Sueur County",
+     "fips": "27079"
+    },
+    {
+     "state": "MN",
+     "name": "Mille Lacs County",
+     "fips": "27095"
+    },
+    {
+     "state": "MN",
+     "name": "Ramsey County",
+     "fips": "27123"
+    },
+    {
+     "state": "MN",
+     "name": "Scott County",
+     "fips": "27139"
+    },
+    {
+     "state": "MN",
+     "name": "Sherburne County",
+     "fips": "27141"
+    },
+    {
+     "state": "MN",
+     "name": "Washington County",
+     "fips": "27163"
+    },
+    {
+     "state": "MN",
+     "name": "Wright County",
+     "fips": "27171"
+    },
+    {
+     "state": "WI",
+     "name": "Pierce County",
+     "fips": "55093"
+    },
+    {
+     "state": "WI",
+     "name": "St. Croix County",
+     "fips": "55109"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "MPR News",
+     "url": "https://www.mprnews.org/feed/homepage"
+    },
+    {
+     "outlet": "MinnPost",
+     "url": "https://www.minnpost.com/feed/"
+    },
+    {
+     "outlet": "Sahan Journal",
+     "url": "https://sahanjournal.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "tampa",
+   "name": "Tampa-St. Petersburg-Clearwater, FL",
+   "short": "Tampa Bay",
+   "provinces": [
+    "FL"
+   ],
+   "cbsa": "45300",
+   "population": 3424560,
+   "counties": [
+    {
+     "state": "FL",
+     "name": "Pinellas County",
+     "fips": "12103"
+    },
+    {
+     "state": "FL",
+     "name": "Hernando County",
+     "fips": "12053"
+    },
+    {
+     "state": "FL",
+     "name": "Hillsborough County",
+     "fips": "12057"
+    },
+    {
+     "state": "FL",
+     "name": "Pasco County",
+     "fips": "12101"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "WUSF",
+     "url": "https://www.wusf.org/news.rss"
+    },
+    {
+     "outlet": "WUSF (politics)",
+     "url": "https://www.wusf.org/politics.rss"
+    },
+    {
+     "outlet": "Tampa Bay Times",
+     "url": "https://www.tampabay.com/arc/outboundfeeds/rss/category/news/?outputType=xml"
+    }
+   ]
+  },
+  {
+   "id": "san-diego",
+   "name": "San Diego-Chula Vista-Carlsbad, CA",
+   "short": "San Diego",
+   "provinces": [
+    "CA"
+   ],
+   "cbsa": "41740",
+   "population": 3298799,
+   "counties": [
+    {
+     "state": "CA",
+     "name": "San Diego County",
+     "fips": "06073"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "KPBS",
+     "url": "https://www.kpbs.org/index.rss"
+    },
+    {
+     "outlet": "Voice of San Diego",
+     "url": "https://voiceofsandiego.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "denver",
+   "name": "Denver-Aurora-Centennial, CO",
+   "short": "Denver",
+   "provinces": [
+    "CO"
+   ],
+   "cbsa": "19740",
+   "population": 3052498,
+   "counties": [
+    {
+     "state": "CO",
+     "name": "Adams County",
+     "fips": "08001"
+    },
+    {
+     "state": "CO",
+     "name": "Arapahoe County",
+     "fips": "08005"
+    },
+    {
+     "state": "CO",
+     "name": "Broomfield County",
+     "fips": "08014"
+    },
+    {
+     "state": "CO",
+     "name": "Clear Creek County",
+     "fips": "08019"
+    },
+    {
+     "state": "CO",
+     "name": "Denver County",
+     "fips": "08031"
+    },
+    {
+     "state": "CO",
+     "name": "Douglas County",
+     "fips": "08035"
+    },
+    {
+     "state": "CO",
+     "name": "Elbert County",
+     "fips": "08039"
+    },
+    {
+     "state": "CO",
+     "name": "Gilpin County",
+     "fips": "08047"
+    },
+    {
+     "state": "CO",
+     "name": "Jefferson County",
+     "fips": "08059"
+    },
+    {
+     "state": "CO",
+     "name": "Park County",
+     "fips": "08093"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "Colorado Sun",
+     "url": "https://coloradosun.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "orlando",
+   "name": "Orlando-Kissimmee-Sanford, FL",
+   "short": "Orlando",
+   "provinces": [
+    "FL"
+   ],
+   "cbsa": "36740",
+   "population": 2940513,
+   "counties": [
+    {
+     "state": "FL",
+     "name": "Lake County",
+     "fips": "12069"
+    },
+    {
+     "state": "FL",
+     "name": "Orange County",
+     "fips": "12095"
+    },
+    {
+     "state": "FL",
+     "name": "Osceola County",
+     "fips": "12097"
+    },
+    {
+     "state": "FL",
+     "name": "Seminole County",
+     "fips": "12117"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "Central Florida Public Media",
+     "url": "https://www.cfpublic.org/politics.rss"
+    }
+   ]
+  },
+  {
+   "id": "charlotte",
+   "name": "Charlotte-Concord-Gastonia, NC-SC",
+   "short": "Charlotte",
+   "provinces": [
+    "NC",
+    "SC"
+   ],
+   "cbsa": "16740",
+   "population": 2883370,
+   "counties": [
+    {
+     "state": "NC",
+     "name": "Anson County",
+     "fips": "37007"
+    },
+    {
+     "state": "NC",
+     "name": "Cabarrus County",
+     "fips": "37025"
+    },
+    {
+     "state": "NC",
+     "name": "Gaston County",
+     "fips": "37071"
+    },
+    {
+     "state": "NC",
+     "name": "Iredell County",
+     "fips": "37097"
+    },
+    {
+     "state": "NC",
+     "name": "Lincoln County",
+     "fips": "37109"
+    },
+    {
+     "state": "NC",
+     "name": "Mecklenburg County",
+     "fips": "37119"
+    },
+    {
+     "state": "NC",
+     "name": "Rowan County",
+     "fips": "37159"
+    },
+    {
+     "state": "NC",
+     "name": "Union County",
+     "fips": "37179"
+    },
+    {
+     "state": "SC",
+     "name": "Chester County",
+     "fips": "45023"
+    },
+    {
+     "state": "SC",
+     "name": "Lancaster County",
+     "fips": "45057"
+    },
+    {
+     "state": "SC",
+     "name": "York County",
+     "fips": "45091"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "WFAE",
+     "url": "https://www.wfae.org/news.rss"
+    }
+   ]
+  },
+  {
+   "id": "baltimore",
+   "name": "Baltimore-Columbia-Towson, MD",
+   "short": "Baltimore",
+   "provinces": [
+    "MD"
+   ],
+   "cbsa": "12580",
+   "population": 2859024,
+   "counties": [
+    {
+     "state": "MD",
+     "name": "Anne Arundel County",
+     "fips": "24003"
+    },
+    {
+     "state": "MD",
+     "name": "Baltimore County",
+     "fips": "24005"
+    },
+    {
+     "state": "MD",
+     "name": "Carroll County",
+     "fips": "24013"
+    },
+    {
+     "state": "MD",
+     "name": "Harford County",
+     "fips": "24025"
+    },
+    {
+     "state": "MD",
+     "name": "Howard County",
+     "fips": "24027"
+    },
+    {
+     "state": "MD",
+     "name": "Queen Anne's County",
+     "fips": "24035"
+    },
+    {
+     "state": "MD",
+     "name": "Baltimore city",
+     "fips": "24510"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "WYPR",
+     "url": "https://www.wypr.org/news.rss"
+    }
+   ]
+  },
+  {
+   "id": "st-louis",
+   "name": "St. Louis, MO-IL",
+   "short": "St. Louis",
+   "provinces": [
+    "MO",
+    "IL"
+   ],
+   "cbsa": "41180",
+   "population": 2811927,
+   "counties": [
+    {
+     "state": "IL",
+     "name": "Bond County",
+     "fips": "17005"
+    },
+    {
+     "state": "IL",
+     "name": "Calhoun County",
+     "fips": "17013"
+    },
+    {
+     "state": "IL",
+     "name": "Clinton County",
+     "fips": "17027"
+    },
+    {
+     "state": "IL",
+     "name": "Jersey County",
+     "fips": "17083"
+    },
+    {
+     "state": "IL",
+     "name": "Macoupin County",
+     "fips": "17117"
+    },
+    {
+     "state": "IL",
+     "name": "Madison County",
+     "fips": "17119"
+    },
+    {
+     "state": "IL",
+     "name": "Monroe County",
+     "fips": "17133"
+    },
+    {
+     "state": "IL",
+     "name": "St. Clair County",
+     "fips": "17163"
+    },
+    {
+     "state": "MO",
+     "name": "Franklin County",
+     "fips": "29071"
+    },
+    {
+     "state": "MO",
+     "name": "Jefferson County",
+     "fips": "29099"
+    },
+    {
+     "state": "MO",
+     "name": "Lincoln County",
+     "fips": "29113"
+    },
+    {
+     "state": "MO",
+     "name": "St. Charles County",
+     "fips": "29183"
+    },
+    {
+     "state": "MO",
+     "name": "St. Louis County",
+     "fips": "29189"
+    },
+    {
+     "state": "MO",
+     "name": "Warren County",
+     "fips": "29219"
+    },
+    {
+     "state": "MO",
+     "name": "St. Louis city",
+     "fips": "29510"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "St. Louis Public Radio",
+     "url": "https://www.stlpr.org/news.rss"
+    }
+   ]
+  },
+  {
+   "id": "san-antonio",
+   "name": "San Antonio-New Braunfels, TX",
+   "short": "San Antonio",
+   "provinces": [
+    "TX"
+   ],
+   "cbsa": "41700",
+   "population": 2763006,
+   "counties": [
+    {
+     "state": "TX",
+     "name": "Atascosa County",
+     "fips": "48013"
+    },
+    {
+     "state": "TX",
+     "name": "Bandera County",
+     "fips": "48019"
+    },
+    {
+     "state": "TX",
+     "name": "Bexar County",
+     "fips": "48029"
+    },
+    {
+     "state": "TX",
+     "name": "Comal County",
+     "fips": "48091"
+    },
+    {
+     "state": "TX",
+     "name": "Guadalupe County",
+     "fips": "48187"
+    },
+    {
+     "state": "TX",
+     "name": "Kendall County",
+     "fips": "48259"
+    },
+    {
+     "state": "TX",
+     "name": "Medina County",
+     "fips": "48325"
+    },
+    {
+     "state": "TX",
+     "name": "Wilson County",
+     "fips": "48493"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "San Antonio Report",
+     "url": "https://sanantonioreport.org/feed/"
+    },
+    {
+     "outlet": "Texas Public Radio",
+     "url": "https://www.tpr.org/government-politics.rss"
+    }
+   ]
+  },
+  {
+   "id": "austin",
+   "name": "Austin-Round Rock-San Marcos, TX",
+   "short": "Austin",
+   "provinces": [
+    "TX"
+   ],
+   "cbsa": "12420",
+   "population": 2550637,
+   "counties": [
+    {
+     "state": "TX",
+     "name": "Bastrop County",
+     "fips": "48021"
+    },
+    {
+     "state": "TX",
+     "name": "Caldwell County",
+     "fips": "48055"
+    },
+    {
+     "state": "TX",
+     "name": "Hays County",
+     "fips": "48209"
+    },
+    {
+     "state": "TX",
+     "name": "Travis County",
+     "fips": "48453"
+    },
+    {
+     "state": "TX",
+     "name": "Williamson County",
+     "fips": "48491"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "KUT",
+     "url": "https://www.kut.org/news.rss"
+    },
+    {
+     "outlet": "KUT (politics)",
+     "url": "https://www.kut.org/politics.rss"
+    }
+   ]
+  },
+  {
+   "id": "portland",
+   "name": "Portland-Vancouver-Hillsboro, OR-WA",
+   "short": "Portland",
+   "provinces": [
+    "OR",
+    "WA"
+   ],
+   "cbsa": "38900",
+   "population": 2537904,
+   "counties": [
+    {
+     "state": "OR",
+     "name": "Clackamas County",
+     "fips": "41005"
+    },
+    {
+     "state": "OR",
+     "name": "Columbia County",
+     "fips": "41009"
+    },
+    {
+     "state": "OR",
+     "name": "Multnomah County",
+     "fips": "41051"
+    },
+    {
+     "state": "OR",
+     "name": "Washington County",
+     "fips": "41067"
+    },
+    {
+     "state": "OR",
+     "name": "Yamhill County",
+     "fips": "41071"
+    },
+    {
+     "state": "WA",
+     "name": "Clark County",
+     "fips": "53011"
+    },
+    {
+     "state": "WA",
+     "name": "Skamania County",
+     "fips": "53059"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "OPB",
+     "url": "https://www.opb.org/arc/outboundfeeds/rss/?outputType=xml"
+    }
+   ]
+  },
+  {
+   "id": "sacramento",
+   "name": "Sacramento-Roseville-Folsom, CA",
+   "short": "Sacramento",
+   "provinces": [
+    "CA"
+   ],
+   "cbsa": "40900",
+   "population": 2463127,
+   "counties": [
+    {
+     "state": "CA",
+     "name": "El Dorado County",
+     "fips": "06017"
+    },
+    {
+     "state": "CA",
+     "name": "Placer County",
+     "fips": "06061"
+    },
+    {
+     "state": "CA",
+     "name": "Sacramento County",
+     "fips": "06067"
+    },
+    {
+     "state": "CA",
+     "name": "Yolo County",
+     "fips": "06113"
+    }
+   ],
+   "feeds": []
+  },
+  {
+   "id": "pittsburgh",
+   "name": "Pittsburgh, PA",
+   "short": "Pittsburgh",
+   "provinces": [
+    "PA"
+   ],
+   "cbsa": "38300",
+   "population": 2429917,
+   "counties": [
+    {
+     "state": "PA",
+     "name": "Allegheny County",
+     "fips": "42003"
+    },
+    {
+     "state": "PA",
+     "name": "Armstrong County",
+     "fips": "42005"
+    },
+    {
+     "state": "PA",
+     "name": "Beaver County",
+     "fips": "42007"
+    },
+    {
+     "state": "PA",
+     "name": "Butler County",
+     "fips": "42019"
+    },
+    {
+     "state": "PA",
+     "name": "Fayette County",
+     "fips": "42051"
+    },
+    {
+     "state": "PA",
+     "name": "Lawrence County",
+     "fips": "42073"
+    },
+    {
+     "state": "PA",
+     "name": "Washington County",
+     "fips": "42125"
+    },
+    {
+     "state": "PA",
+     "name": "Westmoreland County",
+     "fips": "42129"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "WESA",
+     "url": "https://www.wesanews.org/politics-government.rss"
+    },
+    {
+     "outlet": "PublicSource",
+     "url": "https://www.publicsource.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "las-vegas",
+   "name": "Las Vegas-Henderson-North Las Vegas, NV",
+   "short": "Las Vegas",
+   "provinces": [
+    "NV"
+   ],
+   "cbsa": "29820",
+   "population": 2398871,
+   "counties": [
+    {
+     "state": "NV",
+     "name": "Clark County",
+     "fips": "32003"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "KNPR",
+     "url": "https://knpr.org/local.rss"
+    },
+    {
+     "outlet": "Nevada Independent",
+     "url": "https://thenevadaindependent.com/feed"
+    },
+    {
+     "outlet": "Las Vegas Review-Journal",
+     "url": "https://www.reviewjournal.com/news/politics-and-government/feed/"
+    }
+   ]
+  },
+  {
+   "id": "cincinnati",
+   "name": "Cincinnati, OH-KY-IN",
+   "short": "Cincinnati",
+   "provinces": [
+    "OH",
+    "KY",
+    "IN"
+   ],
+   "cbsa": "17140",
+   "population": 2302815,
+   "counties": [
+    {
+     "state": "IN",
+     "name": "Dearborn County",
+     "fips": "18029"
+    },
+    {
+     "state": "IN",
+     "name": "Franklin County",
+     "fips": "18047"
+    },
+    {
+     "state": "IN",
+     "name": "Ohio County",
+     "fips": "18115"
+    },
+    {
+     "state": "KY",
+     "name": "Boone County",
+     "fips": "21015"
+    },
+    {
+     "state": "KY",
+     "name": "Bracken County",
+     "fips": "21023"
+    },
+    {
+     "state": "KY",
+     "name": "Campbell County",
+     "fips": "21037"
+    },
+    {
+     "state": "KY",
+     "name": "Gallatin County",
+     "fips": "21077"
+    },
+    {
+     "state": "KY",
+     "name": "Grant County",
+     "fips": "21081"
+    },
+    {
+     "state": "KY",
+     "name": "Kenton County",
+     "fips": "21117"
+    },
+    {
+     "state": "KY",
+     "name": "Pendleton County",
+     "fips": "21191"
+    },
+    {
+     "state": "OH",
+     "name": "Brown County",
+     "fips": "39015"
+    },
+    {
+     "state": "OH",
+     "name": "Butler County",
+     "fips": "39017"
+    },
+    {
+     "state": "OH",
+     "name": "Clermont County",
+     "fips": "39025"
+    },
+    {
+     "state": "OH",
+     "name": "Hamilton County",
+     "fips": "39061"
+    },
+    {
+     "state": "OH",
+     "name": "Warren County",
+     "fips": "39165"
+    }
+   ],
+   "feeds": [
+    {
+     "outlet": "WVXU",
+     "url": "https://www.wvxu.org/local-news.rss"
+    },
+    {
+     "outlet": "Signal Ohio",
+     "url": "https://signalohio.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "al-statewide",
+   "name": "Alabama (statewide)",
+   "short": "Alabama",
+   "provinces": [
+    "AL"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Alabama Reflector",
+     "url": "https://alabamareflector.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ak-statewide",
+   "name": "Alaska (statewide)",
+   "short": "Alaska",
+   "provinces": [
+    "AK"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Alaska Beacon",
+     "url": "https://alaskabeacon.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "az-statewide",
+   "name": "Arizona (statewide)",
+   "short": "Arizona",
+   "provinces": [
+    "AZ"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Arizona Mirror",
+     "url": "https://azmirror.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ar-statewide",
+   "name": "Arkansas (statewide)",
+   "short": "Arkansas",
+   "provinces": [
+    "AR"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Arkansas Advocate",
+     "url": "https://arkansasadvocate.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ca-statewide",
+   "name": "California (statewide)",
+   "short": "California",
+   "provinces": [
+    "CA"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "CalMatters",
+     "url": "https://calmatters.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "co-statewide",
+   "name": "Colorado (statewide)",
+   "short": "Colorado",
+   "provinces": [
+    "CO"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Colorado Newsline",
+     "url": "https://coloradonewsline.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ct-statewide",
+   "name": "Connecticut (statewide)",
+   "short": "Connecticut",
+   "provinces": [
+    "CT"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "CT Mirror",
+     "url": "https://ctmirror.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "de-statewide",
+   "name": "Delaware (statewide)",
+   "short": "Delaware",
+   "provinces": [
+    "DE"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Spotlight Delaware",
+     "url": "https://spotlightdelaware.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "dc-statewide",
+   "name": "District of Columbia (statewide)",
+   "short": "District of Columbia",
+   "provinces": [
+    "DC"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "The 51st",
+     "url": "https://51st.news/rss/"
+    }
+   ]
+  },
+  {
+   "id": "fl-statewide",
+   "name": "Florida (statewide)",
+   "short": "Florida",
+   "provinces": [
+    "FL"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Florida Phoenix",
+     "url": "https://floridaphoenix.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ga-statewide",
+   "name": "Georgia (statewide)",
+   "short": "Georgia",
+   "provinces": [
+    "GA"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Georgia Recorder",
+     "url": "https://georgiarecorder.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "hi-statewide",
+   "name": "Hawaii (statewide)",
+   "short": "Hawaii",
+   "provinces": [
+    "HI"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Honolulu Civil Beat",
+     "url": "https://www.civilbeat.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "id-statewide",
+   "name": "Idaho (statewide)",
+   "short": "Idaho",
+   "provinces": [
+    "ID"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Idaho Capital Sun",
+     "url": "https://idahocapitalsun.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "il-statewide",
+   "name": "Illinois (statewide)",
+   "short": "Illinois",
+   "provinces": [
+    "IL"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Capitol News Illinois",
+     "url": "https://capitolnewsillinois.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "in-statewide",
+   "name": "Indiana (statewide)",
+   "short": "Indiana",
+   "provinces": [
+    "IN"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Indiana Capital Chronicle",
+     "url": "https://indianacapitalchronicle.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ia-statewide",
+   "name": "Iowa (statewide)",
+   "short": "Iowa",
+   "provinces": [
+    "IA"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Iowa Capital Dispatch",
+     "url": "https://iowacapitaldispatch.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ks-statewide",
+   "name": "Kansas (statewide)",
+   "short": "Kansas",
+   "provinces": [
+    "KS"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Kansas Reflector",
+     "url": "https://kansasreflector.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ky-statewide",
+   "name": "Kentucky (statewide)",
+   "short": "Kentucky",
+   "provinces": [
+    "KY"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Kentucky Lantern",
+     "url": "https://kentuckylantern.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "la-statewide",
+   "name": "Louisiana (statewide)",
+   "short": "Louisiana",
+   "provinces": [
+    "LA"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Louisiana Illuminator",
+     "url": "https://lailluminator.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "me-statewide",
+   "name": "Maine (statewide)",
+   "short": "Maine",
+   "provinces": [
+    "ME"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Maine Morning Star",
+     "url": "https://mainemorningstar.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "md-statewide",
+   "name": "Maryland (statewide)",
+   "short": "Maryland",
+   "provinces": [
+    "MD"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Maryland Matters",
+     "url": "https://marylandmatters.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ma-statewide",
+   "name": "Massachusetts (statewide)",
+   "short": "Massachusetts",
+   "provinces": [
+    "MA"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "CommonWealth Beacon",
+     "url": "https://commonwealthbeacon.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "mi-statewide",
+   "name": "Michigan (statewide)",
+   "short": "Michigan",
+   "provinces": [
+    "MI"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Michigan Advance",
+     "url": "https://michiganadvance.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "mn-statewide",
+   "name": "Minnesota (statewide)",
+   "short": "Minnesota",
+   "provinces": [
+    "MN"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Minnesota Reformer",
+     "url": "https://minnesotareformer.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ms-statewide",
+   "name": "Mississippi (statewide)",
+   "short": "Mississippi",
+   "provinces": [
+    "MS"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Mississippi Today",
+     "url": "https://mississippitoday.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "mo-statewide",
+   "name": "Missouri (statewide)",
+   "short": "Missouri",
+   "provinces": [
+    "MO"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Missouri Independent",
+     "url": "https://missouriindependent.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "mt-statewide",
+   "name": "Montana (statewide)",
+   "short": "Montana",
+   "provinces": [
+    "MT"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Daily Montanan",
+     "url": "https://dailymontanan.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ne-statewide",
+   "name": "Nebraska (statewide)",
+   "short": "Nebraska",
+   "provinces": [
+    "NE"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Nebraska Examiner",
+     "url": "https://nebraskaexaminer.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "nv-statewide",
+   "name": "Nevada (statewide)",
+   "short": "Nevada",
+   "provinces": [
+    "NV"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Nevada Current",
+     "url": "https://nevadacurrent.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "nh-statewide",
+   "name": "New Hampshire (statewide)",
+   "short": "New Hampshire",
+   "provinces": [
+    "NH"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "New Hampshire Bulletin",
+     "url": "https://newhampshirebulletin.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "nj-statewide",
+   "name": "New Jersey (statewide)",
+   "short": "New Jersey",
+   "provinces": [
+    "NJ"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "New Jersey Monitor",
+     "url": "https://newjerseymonitor.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "nm-statewide",
+   "name": "New Mexico (statewide)",
+   "short": "New Mexico",
+   "provinces": [
+    "NM"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Source New Mexico",
+     "url": "https://sourcenm.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ny-statewide",
+   "name": "New York (statewide)",
+   "short": "New York",
+   "provinces": [
+    "NY"
+   ],
+   "whole_province": true,
+   "feeds": []
+  },
+  {
+   "id": "nc-statewide",
+   "name": "North Carolina (statewide)",
+   "short": "North Carolina",
+   "provinces": [
+    "NC"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "NC Newsline",
+     "url": "https://ncnewsline.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "nd-statewide",
+   "name": "North Dakota (statewide)",
+   "short": "North Dakota",
+   "provinces": [
+    "ND"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "North Dakota Monitor",
+     "url": "https://northdakotamonitor.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "oh-statewide",
+   "name": "Ohio (statewide)",
+   "short": "Ohio",
+   "provinces": [
+    "OH"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Ohio Capital Journal",
+     "url": "https://ohiocapitaljournal.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ok-statewide",
+   "name": "Oklahoma (statewide)",
+   "short": "Oklahoma",
+   "provinces": [
+    "OK"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Oklahoma Voice",
+     "url": "https://oklahomavoice.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "or-statewide",
+   "name": "Oregon (statewide)",
+   "short": "Oregon",
+   "provinces": [
+    "OR"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Oregon Capital Chronicle",
+     "url": "https://oregoncapitalchronicle.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "pa-statewide",
+   "name": "Pennsylvania (statewide)",
+   "short": "Pennsylvania",
+   "provinces": [
+    "PA"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Pennsylvania Capital-Star",
+     "url": "https://penncapital-star.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ri-statewide",
+   "name": "Rhode Island (statewide)",
+   "short": "Rhode Island",
+   "provinces": [
+    "RI"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Rhode Island Current",
+     "url": "https://rhodeislandcurrent.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "sc-statewide",
+   "name": "South Carolina (statewide)",
+   "short": "South Carolina",
+   "provinces": [
+    "SC"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "SC Daily Gazette",
+     "url": "https://scdailygazette.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "sd-statewide",
+   "name": "South Dakota (statewide)",
+   "short": "South Dakota",
+   "provinces": [
+    "SD"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "South Dakota Searchlight",
+     "url": "https://southdakotasearchlight.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "tn-statewide",
+   "name": "Tennessee (statewide)",
+   "short": "Tennessee",
+   "provinces": [
+    "TN"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Tennessee Lookout",
+     "url": "https://tennesseelookout.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "tx-statewide",
+   "name": "Texas (statewide)",
+   "short": "Texas",
+   "provinces": [
+    "TX"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Texas Tribune",
+     "url": "https://www.texastribune.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "ut-statewide",
+   "name": "Utah (statewide)",
+   "short": "Utah",
+   "provinces": [
+    "UT"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Utah News Dispatch",
+     "url": "https://utahnewsdispatch.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "vt-statewide",
+   "name": "Vermont (statewide)",
+   "short": "Vermont",
+   "provinces": [
+    "VT"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "VTDigger",
+     "url": "https://vtdigger.org/feed/"
+    }
+   ]
+  },
+  {
+   "id": "va-statewide",
+   "name": "Virginia (statewide)",
+   "short": "Virginia",
+   "provinces": [
+    "VA"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Virginia Mercury",
+     "url": "https://virginiamercury.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "wa-statewide",
+   "name": "Washington (statewide)",
+   "short": "Washington",
+   "provinces": [
+    "WA"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Washington State Standard",
+     "url": "https://washingtonstatestandard.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "wv-statewide",
+   "name": "West Virginia (statewide)",
+   "short": "West Virginia",
+   "provinces": [
+    "WV"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "West Virginia Watch",
+     "url": "https://westvirginiawatch.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "wi-statewide",
+   "name": "Wisconsin (statewide)",
+   "short": "Wisconsin",
+   "provinces": [
+    "WI"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "Wisconsin Examiner",
+     "url": "https://wisconsinexaminer.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "wy-statewide",
+   "name": "Wyoming (statewide)",
+   "short": "Wyoming",
+   "provinces": [
+    "WY"
+   ],
+   "whole_province": true,
+   "feeds": [
+    {
+     "outlet": "WyoFile",
+     "url": "https://wyofile.com/feed/"
+    }
+   ]
+  }
+ ]
+}

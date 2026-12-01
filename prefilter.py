@@ -41,21 +41,28 @@ DROP_TITLE = re.compile(r"cartoon|horoscope|crossword|sudoku|wordle|letters? to 
                         r"\bobituar(y|ies)\b|sponsored|^watch:|^listen:|^in photos:|^photos:", re.I)
 
 
-def drop_reason(it) -> str | None:
+# The US run rescues world and sports items by American public-affairs words instead
+RESCUE_US = re.compile(r"(\bu\.s\.|\bunited states\b|\bamerican\w*|\bwashington\b|\bcongress\w*|\bsenat\w*|"
+                       r"\bwhite house\b|\bpentagon\b|\bfederal\b|\bgovernor\b|\bstate legislat\w*|\bmayor\b|"
+                       r"\bcouncil\b|\btariff\w*|\btrade\b|\bfunding\b|\bcourt\b|\bsupreme court\b)", re.I)
+
+
+def drop_reason(it, country: str = "canada") -> str | None:
     """Why an item is dropped before the model, or None to keep it."""
+    rescue = RESCUE_US if country == "us" else RESCUE
     title = it.get("title", "")
     if DROP_TITLE.search(title):
         return "title"
     text = title + " " + it.get("description", "")
     tags = {t.lower() for t in it.get("tags") or []}
     bad_tags = tags & DROP_TAGS
-    if bad_tags and not any(KEEP_TAGS.search(t) for t in tags) and not RESCUE.search(text) \
+    if bad_tags and not any(KEEP_TAGS.search(t) for t in tags) and not rescue.search(text) \
             and not EMERGENCY.search(text):
         return "tag:" + sorted(bad_tags)[0]
     segs = {p for p in urlsplit(it.get("link", "")).path.lower().split("/")[:-1] if p}
     hit = segs & DROP_SECTIONS
     if not hit:
         return None
-    if hit <= RESCUABLE and RESCUE.search(title + " " + it.get("description", "")):
+    if hit <= RESCUABLE and rescue.search(text):
         return None
     return "section:" + sorted(hit)[0]
