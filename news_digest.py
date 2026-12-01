@@ -49,6 +49,7 @@ from pydantic import BaseModel
 
 TZ = ZoneInfo("America/Toronto")
 DIGEST_DIR = Path("digests")
+INPUT_DIR = Path("inputs")  # each run's full article list, kept for labelling (training data)
 KEEP_DAYS = 90
 
 
@@ -492,6 +493,20 @@ def save_json(feeds, stories, errors, total_scanned, now, counts):
     (DIGEST_DIR / "index.json").write_text(json.dumps({"dates": dates}, indent=1), encoding="utf-8")
 
 
+def save_input(items, errors, counts, now):
+    """Write inputs/<date>.json: every article the run saw, in the order Gemini saw them
+    (ids = positions), so a day can be labelled later. Same 90-day retention as digests."""
+    INPUT_DIR.mkdir(exist_ok=True)
+    date = now.strftime("%Y-%m-%d")
+    data = {"date": date, "generated_at": now.isoformat(timespec="seconds"),
+            "items": items, "errors": errors, "counts": counts}
+    (INPUT_DIR / f"{date}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    cutoff = (now - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
+    for f in INPUT_DIR.glob("????-??-??.json"):
+        if f.stem < cutoff:
+            f.unlink()
+
+
 def main():
     cfg = load_config(os.environ.get("CONFIG_PATH", "config.json"))
     model = MAIN_MODEL
@@ -501,6 +516,7 @@ def main():
 
     items, errors, counts = fetch_items(feeds, int(cfg["lookback_hours"]))
     print(f"Fetched {len(items)} items; {len(errors)} feed errors", file=sys.stderr)
+    save_input(items, errors, counts, now)
     stories = summarize(items, model, cfg["summary_language"])
     save_json(feeds, stories, errors, len(items), now, counts)
     html_body, text_body = render(feeds, stories, errors, len(items), date_str, cfg["email_group_by"], counts)
