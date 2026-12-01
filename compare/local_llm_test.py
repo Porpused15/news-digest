@@ -11,6 +11,7 @@ DeepSeek API (key read from an environment variable, never stored):
     read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY
     python3 compare/local_llm_test.py --deepseek --thinking-effort none
     python3 compare/local_llm_test.py --deepseek --thinking-effort low
+    python3 compare/local_llm_test.py --deepseek --prompt select --thinking-effort none   # sorting only
 """
 import argparse, json, os, time, urllib.error, urllib.request
 from pathlib import Path
@@ -22,6 +23,10 @@ SCHEMA = {"$defs": {"Note": {"properties": {"id": {"title": "Id", "type": "integ
 DEEPSEEK_FORMAT = """
 
 Return a JSON object of the form {"stories": [{"article_ids": [int, ...], "level": "...", "topic": "...", "headline": "...", "summary": "...", "notes": [{"id": int, "angle": "..."}]}, ...]}. level is one of: International, National, Ontario, Greater Toronto Area. topic is one of: Federal politics, Ontario politics, Toronto & GTA politics, Economy & trade, Housing, Transit & transportation, Health, Education, Justice & policing, Environment & energy, Labour, Indigenous affairs, Other public interest."""
+
+DEEPSEEK_GROUPS_FORMAT = """
+
+Return a JSON object of the form {"stories": [{"article_ids": [int, ...], "level": "...", "topic": "..."}, ...]}. level is one of: International, National, Ontario, Greater Toronto Area. topic is one of: Federal politics, Ontario politics, Toronto & GTA politics, Economy & trade, Housing, Transit & transportation, Health, Education, Justice & policing, Environment & energy, Labour, Indigenous affairs, Other public interest."""
 
 
 def post(url, body, timeout, key=None):
@@ -74,7 +79,8 @@ def main():
             raise SystemExit("Set DEEPSEEK_API_KEY first (read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY)")
         body = {
             "model": a.model,
-            "messages": [{"role": "user", "content": prompt + DEEPSEEK_FORMAT}],
+            "messages": [{"role": "user", "content": prompt + (DEEPSEEK_GROUPS_FORMAT if a.prompt.startswith("select")
+                                                                else DEEPSEEK_FORMAT)}],
             "max_tokens": max(a.max_tokens, 32000),
             "response_format": {"type": "json_object"},  # no JSON-schema mode on DeepSeek
         }
