@@ -51,6 +51,8 @@ def main():
     gold = importlib.import_module(sys.argv[2] if len(sys.argv) > 2 else "gold_2026-11-24")
     items = None
     inp = Path(sys.argv[1]).with_name("input.json")
+    if not inp.exists():  # local runs: the fixture the gold labels belong to
+        inp = Path(__file__).parent / "fixtures" / "2026-11-24.json"
     if inp.exists():
         items = json.loads(inp.read_text(encoding="utf-8"))["items"]
     for name, r in results.items():
