@@ -1,0 +1,45 @@
+"""Code-only first pass: drops items that are never public-affairs news (sports, entertainment,
+life, obituaries, horoscopes, cartoons, letters, opinion columns, world news with no Canadian
+mention) before any model sees them. Measured on the Dec 1 2026 run (1,293 articles): see
+docs/editions.md. A section rule can be rescued by a public-interest word in the title or
+description (a sports story about government funding, a world story about Canada).
+"""
+import re
+from urllib.parse import urlsplit
+
+# URL path words (any segment before the slug) whose items are dropped
+DROP_SECTIONS = {
+    "sports", "sport", "hockey", "football", "soccer", "basketball", "baseball", "golf", "nhl", "cfl",
+    "national-sports", "local-sports", "montreal-canadiens", "toronto-maple-leafs", "cape-breton-eagles",
+    "entertainment", "celebrity", "movies", "music", "television", "arts", "arts-life", "culture",
+    "life", "lifestyle", "living", "food", "travel", "style", "fashion", "health-wellness", "shopping",
+    "horoscopes", "obituaries", "obituary", "puzzles", "games", "comics",
+    "opinion", "columnists", "editorials", "letters", "editorial-cartoons", "cartoons",
+    "sponsored", "partner-content", "advertorial",
+    "world", "world-news", "international", "russia-ukraine-war", "us-news", "u-s",
+}
+# Sections dropped unless rescued (these sometimes carry Canadian public affairs)
+# (Not "video": Radio-Canada files much of its public-affairs reporting under /videos/.)
+RESCUABLE = {"sports", "sport", "national-sports", "local-sports", "world", "world-news", "international",
+             "russia-ukraine-war", "us-news", "u-s"}
+RESCUE = re.compile(r"\b(canad\w*|ottawa|carney|federal|f[ée]d[ée]ral\w*|provinc\w*|premier|minist\w*|"
+                    r"government|gouvernement|council|conseil|mayor|maire\w*|funding|financement|tariff\w*|"
+                    r"tarif\w*|trade|commerce|legislat\w*|l[ée]gislat\w*|parliament|parlement|court|tribunal)\b",
+                    re.I)
+# Titles that are never news, whatever the section
+DROP_TITLE = re.compile(r"cartoon|horoscope|crossword|sudoku|wordle|letters? to the editor|\| letters|"
+                        r"\bobituar(y|ies)\b|sponsored|^watch:|^listen:|^in photos:|^photos:", re.I)
+
+
+def drop_reason(it) -> str | None:
+    """Why an item is dropped before the model, or None to keep it."""
+    title = it.get("title", "")
+    if DROP_TITLE.search(title):
+        return "title"
+    segs = {p for p in urlsplit(it.get("link", "")).path.lower().split("/")[:-1] if p}
+    hit = segs & DROP_SECTIONS
+    if not hit:
+        return None
+    if hit <= RESCUABLE and RESCUE.search(title + " " + it.get("description", "")):
+        return None
+    return "section:" + sorted(hit)[0]

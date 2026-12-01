@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Editions run: today's articles for every edition, sorted, grouped and written by DeepSeek.
 
-  1. Fetch the national and international feeds and every region's feeds (regions/regions.json).
+  1. Fetch the national and international feeds and every region's feeds (regions/regions.json),
+     then drop by code what is never news here (prefilter.py: sports, entertainment, life,
+     obituaries, cartoons, letters, opinion, world news with no Canadian mention).
   2. Sort (prompts/editions/classify.txt, batches): keep or drop each article; level
      (international, canada, province, region), province, and every region it concerns.
   3. Group (group.txt): one call per scope (International, Canada, each province with its
@@ -36,6 +38,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import fetching
+import prefilter
 import sitemap
 
 ROOT = Path(__file__).resolve().parent
@@ -413,6 +416,19 @@ def main():
         (run_dir / "articles.json").write_text(json.dumps({"items": items, "errors": errors}, ensure_ascii=False,
                                                           indent=1), encoding="utf-8")
     print(f"  {len(items)} articles, {len(errors)} feed errors ({round(time.monotonic() - t0)} s)", flush=True)
+    if not a.groups:  # a reused run's ids refer to its full article list: leave it as it was
+        reasons = Counter()
+        for it in items:
+            r = prefilter.drop_reason(it)
+            if r:
+                reasons[r] += 1
+                it["dropped"] = r
+        kept_items = [it for it in items if "dropped" not in it]
+        print(f"  pre-filter dropped {len(items) - len(kept_items)}: "
+              f"{', '.join(f'{k} {n}' for k, n in reasons.most_common(8))}", flush=True)
+        (run_dir / "prefiltered.json").write_text(json.dumps(
+            [it for it in items if "dropped" in it], ensure_ascii=False, indent=1), encoding="utf-8")
+        items = kept_items
     if len(items) < 200:
         sys.exit("Too few articles: not published.")
 

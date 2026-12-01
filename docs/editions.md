@@ -52,3 +52,17 @@ Level file (format 4):
    download.
 7. **Torstar sitemaps have no headlines:** the digest fetches the article page's own headline
    for the articles it keeps; if that fails, the article is dropped (a URL slug isn't shown).
+8. **Code pre-filter before the model** (`prefilter.py`): sports, entertainment, arts and life,
+   obituaries, horoscopes, cartoons, letters, opinion columns, and world news without a Canadian
+   or public-affairs word are dropped by URL section and title. Measured on the Dec 1 run: 141 of
+   1,293 articles dropped (11%), 2 of which DeepSeek had kept (a Sudbury HIV-events piece filed
+   under arts-life, a Vancouver Sun column). Video sections stay: Radio-Canada files public-affairs
+   reports there. Most of the model's other drops (crime incidents, single-company business) are
+   judgement calls that path rules can't make safely.
+
+## Parked: United States
+
+Same structure (country, state, region from Census metro areas or county groups), but its own
+scope rules (US angle; federal, state, county, city), a stricter incident rule for local TV, the
+code pre-filter (larger share there), its own feed and terms check (AP blocks its feeds), and
+about 10x Canada's volume: DeepSeek for sorting and writing, roughly $2 a day. Canada first.
