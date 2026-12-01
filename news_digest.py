@@ -165,6 +165,34 @@ def clean_author(raw: str) -> str:
     return re.sub(r"\s+", " ", a).strip(" ,;")
 
 
+def entry_image(e) -> tuple[str, str]:
+    """(image URL, credit) the feed itself supplies for an entry: media:content/thumbnail,
+    an image enclosure, or the first <img> in the HTML summary. ("", "") if none."""
+    url = ""
+    for m in e.get("media_content", []) + e.get("media_thumbnail", []):
+        if m.get("url") and m.get("medium", "image") == "image":
+            url = m["url"]
+            break
+    if not url:
+        for link in e.get("links", []):
+            href = link.get("href", "")
+            if link.get("rel") == "enclosure" and (link.get("type", "").startswith("image")
+                                                  or re.search(r"\.(jpe?g|png|webp)\b", href, re.I)):
+                url = href
+                break
+    if not url:
+        html_ = e.get("summary", "") + "".join(c.get("value", "") for c in e.get("content", []))
+        m = re.search(r'<img[^>]+src="([^"]+)"', html_)
+        url = html.unescape(m.group(1)) if m else ""
+    if not url.startswith("https://"):
+        return "", ""
+    credit = e.get("media_credit")
+    if isinstance(credit, list):
+        credit = next((c.get("content", "") for c in credit if c.get("content")), "")
+    credit = clean(credit or "")
+    return url, credit[:120]
+
+
 def title_key(title: str) -> str:
     return " ".join(re.findall(r"\w+", title.lower()))
 
@@ -242,6 +270,7 @@ def fetch_items(feeds: dict, lookback_hours: int):
                 # Google News "descriptions" are only the headline again (sometimes with
                 # punctuation differences), never a teaser: treat its items as title-only.
                 desc = "" if "news.google.com" in url else clean(e.get("summary", ""))
+                image, credit = entry_image(e)
                 seen_titles[key] = len(items)
                 items.append({
                     "outlet": outlet,
@@ -250,6 +279,8 @@ def fetch_items(feeds: dict, lookback_hours: int):
                     "link": link,
                     "description": desc[:MAX_DESC_CHARS],
                     "also_in": [],
+                    "image": image,
+                    "image_credit": credit,
                 })
     return items, errors, counts
 
@@ -474,7 +505,8 @@ def save_json(feeds, stories, errors, total_scanned, now, counts):
             {"level": st["level"], "topic": st["topic"], "headline": st["headline"],
              "summary": st["summary"],
              "articles": [{"outlet": a["outlet"], "author": a["author"], "title": a["title"],
-                           "link": a["link"], "angle": a["angle"], "also_in": a["also_in"]}
+                           "link": a["link"], "angle": a["angle"], "also_in": a["also_in"],
+                           "image": a.get("image", ""), "image_credit": a.get("image_credit", "")}
                           for a in st["articles"]]}
             for st in stories
         ],
