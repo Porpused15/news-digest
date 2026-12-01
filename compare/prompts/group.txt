@@ -1,0 +1,11 @@
+Articles (JSON):
+{articles}
+
+These articles were selected for a morning digest for a reader in Toronto who follows politics and public affairs. Group them into stories, one story per event or issue. Put an event's follow-ups, reactions and analysis in the same story (for example, a report and a minister's reply to it), across outlets and languages. Keep different events in separate stories, even when they share a theme or the same politicians: two separate defence announcements are two stories. Every article belongs to exactly one story.
+
+For each story give:
+   - article_ids: the ids of its articles
+   - level: International = Canada's relations with other countries (trade, diplomacy, defence, summits) or international events that directly involve Canada or Canadians; National = federal politics and national issues; Ontario = provincial politics and Ontario-wide issues; Greater Toronto Area = municipal politics and local issues in Toronto and the GTA
+   - topic: the single best fit. Politics topics follow the level of government: Federal = Parliament, the federal government and parties, federal-provincial relations; Ontario = Queen's Park and the Ontario government; Toronto & GTA = municipal councils and mayors. Jails, courts and corrections go under Justice & policing.
+
+Order stories from most to least significant for the public.
