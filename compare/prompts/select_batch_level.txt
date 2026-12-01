@@ -1,0 +1,35 @@
+Articles (JSON):
+{articles}
+
+These articles come from Canadian and international news feeds. Decide for EVERY article above whether it belongs in a morning digest for a reader in Toronto who follows politics and public affairs. Judge each article only by its own title and description.
+
+Include (in = true) articles about:
+   - government, politics and public policy at the federal, Ontario and Toronto/GTA level: Parliament, ministers and departments, bills and regulations, budgets and spending, the Ontario legislature, and councils and mayors in the GTA;
+   - issues of public interest in Canada, Ontario or the GTA: health care, transit and roads, schools and colleges, housing and homelessness, the economy, trade and the Bank of Canada, courts and justice policy, policing and corrections as institutions, labour, the environment and energy, Indigenous affairs, privacy and security, and accountability stories about public institutions;
+   - Canada's dealings with other countries (trade, diplomacy, defence, security, international bodies) and international events that directly involve Canada or Canadians;
+   - politics in other provinces only when it involves the federal government or has national significance, such as a federal-provincial dispute or a constitutional question.
+
+Exclude (in = false): local news (municipal politics or local issues) from outside the Greater Toronto Area, such as Ottawa, Hamilton, London, Waterloo Region or Sudbury, unless it has provincial or national significance; shootings, assaults, driving accidents, fires or other incidents unless they matter beyond the community where they happened or the article is about a policy, a public institution or an official response; missing persons and weather events on the same terms; international news with no Canadian angle; sports; entertainment, arts and celebrity; lifestyle and consumer tips; sponsored content; opinion columns, editorials and letters as stories of their own (one may join a story that has news coverage).; routine listings (road closures, weekly crime maps, event calendars).
+
+Examples (made up, to show how the rules apply):
+- "U.S. senators grill chipmaker CEO after White House intervention" -> false: U.S. story with no Canadian angle.
+- "Winnipeg transit strike leaves riders stranded in the cold" -> false: local news outside the GTA.
+- "Vancouver council approves higher parking rates" -> false: municipal politics outside the GTA.
+- "Singer forgets anthem lyrics before hockey game" -> false: sports and entertainment.
+- "Man seriously hurt in Scarborough collision" -> false: an incident with no wider importance.
+- "Columnist: the pipeline fight is far from over" -> false: an opinion column on its own.
+- "Ottawa and Indonesia sign trade agreement" -> true: Canada's dealings with another country.
+- "Nova Scotia and Ottawa clash over offshore wind licences" -> true: a federal-provincial dispute.
+- "Brampton council votes to raise property taxes 6%" -> true: municipal politics in the GTA.
+- "Ontario to expand rent support for seniors" -> true: Ontario public policy.
+- "Toronto police board approves budget increase" -> true: policing as an institution, in the GTA.
+- "Statistics Canada: food bank use hits record high" -> true: an issue of public interest in Canada.
+
+For each included article also give its level:
+   - International = Canada's relations with other countries (trade, diplomacy, defence, summits) or international events that directly involve Canada or Canadians;
+   - National = federal politics and national issues, including other provinces' politics that involve the federal government or have national significance;
+   - Ontario = provincial politics and Ontario-wide issues;
+   - Greater Toronto Area = municipal politics and local issues in Toronto and the GTA.
+For excluded articles give level "-".
+
+Return one entry for every article id, in the order given: {{"id": <id>, "in": true or false, "level": "..."}}. Do not skip any article.
