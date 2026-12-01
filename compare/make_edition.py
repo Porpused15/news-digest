@@ -8,7 +8,9 @@ Edition files (read by android/editions):
                                  a province code in lower case (on, qc, ...) | a region id (toronto, ...)
 Each <id>.json: {"format": 4, "date", "edition": id, "name", "scanned", "topic_order",
 "test", "stories": [{topic, headline, summary, articles: [{outlet, author, title, link, angle,
-also_in, image, image_credit}]}]}. A missing file means nothing at that level that day.
+also_in, image, image_credit}]}]}. A level with no stories still gets a file (stories: []);
+a missing file means that level wasn't published for the day. Publish the day's files before
+index.json, so a reader never sees a date whose files aren't up yet.
 
 The test fixtures are the friend's four levels, so they map to one edition:
 International -> international, National -> canada, Ontario -> on, Greater Toronto Area -> toronto.
@@ -54,7 +56,8 @@ def write_edition(date, stories, scanned, test_note):
     day.mkdir(parents=True, exist_ok=True)
     for f in day.glob("*.json"):
         f.unlink()
-    by_file = {}
+    # every level gets a file, empty or not: a missing file then means "not published"
+    by_file = {v: [] for v in LEVEL_FILE.values()}
     for st in stories:
         fid, name = LEVEL_FILE.get(st.get("level"), LEVEL_FILE["National"])
         by_file.setdefault((fid, name), []).append(

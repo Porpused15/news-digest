@@ -53,10 +53,14 @@ object Net {
         }
     }
 
-    /** The reader's edition for a day: its level files fetched together. */
+    /** The reader's edition for a day: its level files fetched together. A level that fails
+     *  shows as a failed tab; only if every level fails does the whole edition fail. */
     suspend fun edition(date: String, choice: Choice, regions: RegionList): Edition = coroutineScope {
         val levels = levelsFor(choice, regions)
-        val files = levels.map { l -> async { l.id to level(date, l.id) } }.awaitAll().toMap()
+        val results = levels.map { l -> async { l.id to runCatching { level(date, l.id) } } }.awaitAll()
+        results.firstOrNull()?.second?.exceptionOrNull()
+            ?.takeIf { results.all { it.second.isFailure } }?.let { throw it }
+        val files = results.filter { it.second.isSuccess }.associate { it.first to it.second.getOrNull() }
         editionOf(date, levels, files)
     }
 }

@@ -57,6 +57,10 @@ class MainActivity : ComponentActivity() {
                         this, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED)
                     askNotify.launch(Manifest.permission.POST_NOTIFICATIONS)
             }
+            // The saved region was renamed or removed from the list: choose again.
+            LaunchedEffect(app.mustRepick) {
+                if (app.mustRepick) nav.navigate("picker") { launchSingleTop = true }
+            }
             LaunchedEffect(app.choice != null) { if (app.choice != null && app.notifyOn) requestNotifyPermission() }
 
             EditionsTheme(dark) {

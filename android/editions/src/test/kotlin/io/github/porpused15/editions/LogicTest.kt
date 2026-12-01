@@ -73,3 +73,22 @@ class LogicTest {
         assertNull(regionsFixture.region("nowhere"))
     }
 }
+
+class EdgeCaseTest {
+
+    @Test fun staleRegionMustBePickedAgain() {
+        assertTrue(regionsFixture.isStale(Choice("ON", "nowhere")))
+        assertTrue(regionsFixture.isStale(Choice("QC", "toronto")))     // region not in that province
+        assertTrue(!regionsFixture.isStale(Choice("QC", "ottawa-gatineau")))
+        assertTrue(AppUi(regions = regionsFixture, choice = Choice("XX", "toronto")).mustRepick)
+    }
+
+    @Test fun missingAndFailedLevelsAreTold() {
+        val levels = levelsFor(Choice("ON", "toronto"), regionsFixture)
+        val files = mapOf("international" to levelFixture("2026-11-30", "international"), "canada" to null)
+        val e = editionOf("2026-11-30", levels, files)  // on, toronto absent = failed
+        assertEquals(
+            listOf(SectionStatus.Loaded, SectionStatus.Missing, SectionStatus.Failed, SectionStatus.Failed),
+            e.sections.map { it.status })
+    }
+}

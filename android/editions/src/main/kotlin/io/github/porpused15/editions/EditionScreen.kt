@@ -54,6 +54,7 @@ import androidx.compose.material3.VerticalDivider
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -93,7 +94,10 @@ fun EditionScreen(
         Box(Modifier.padding(pad).fillMaxSize()) {
             when {
                 e != null -> PullToRefreshBox(isRefreshing = ui.loading, onRefresh = onRefresh) {
-                    Sections(e, ui.filters, onFilter, onOpen, onInfo = { showInfo = true })
+                    // A different edition can have a different number of tabs: fresh pager state.
+                    key(e.sections.map { it.key }) {
+                        Sections(e, ui.filters, onFilter, onOpen, onInfo = { showInfo = true })
+                    }
                 }
                 ui.loading -> CircularProgressIndicator(Modifier.align(Alignment.Center))
                 ui.error != null -> Message("Couldn't load the edition (${ui.error}).", "Try again", onRefresh)
@@ -212,7 +216,12 @@ private fun SectionPage(
         item(key = "filter") { FilterBar(s, filter, stories.size, onFilter) }
         if (stories.isEmpty()) item(key = "empty") {
             Text(
-                if (s.stories.isEmpty()) "Nothing at this level today." else "Nothing for this filter.",
+                when {
+                    s.status == SectionStatus.Failed -> "Couldn't load this section. Pull down to try again."
+                    s.status == SectionStatus.Missing -> "Not published for this day."
+                    s.stories.isEmpty() -> "Nothing at this level today."
+                    else -> "Nothing for this filter."
+                },
                 style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(vertical = 32.dp),
             )

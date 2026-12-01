@@ -91,6 +91,13 @@ data class RegionList(val provinces: List<Province> = emptyList(), val regions: 
 /** What the reader picked. */
 data class Choice(val province: String, val region: String)
 
+/** The choice no longer matches the published list (a region renamed, split or removed):
+ *  the reader has to pick again rather than silently lose the region tab. */
+fun RegionList.isStale(c: Choice): Boolean {
+    val r = region(c.region) ?: return true
+    return province(c.province) == null || c.province !in r.provinces
+}
+
 val json = Json { ignoreUnknownKeys = true; coerceInputValues = true; explicitNulls = false }
 
 // ------------------------------------------------------------------ Sections
@@ -110,8 +117,18 @@ fun levelsFor(choice: Choice, regions: RegionList): List<Level> {
     }
 }
 
-/** A tab's content. stories is empty when the level had nothing (or no file) that day. */
-data class Section(val key: String, val label: String, val stories: List<Story>, val topicOrder: List<String>)
+/** Loaded: the file is there (stories may be empty: nothing at that level that day).
+ *  Missing: no file for the day (not published). Failed: couldn't be downloaded. */
+enum class SectionStatus { Loaded, Missing, Failed }
+
+/** A tab's content. */
+data class Section(
+    val key: String,
+    val label: String,
+    val stories: List<Story>,
+    val topicOrder: List<String>,
+    val status: SectionStatus = SectionStatus.Loaded,
+)
 
 data class Edition(val date: String, val sections: List<Section>, val scanned: Int, val test: String?) {
     val storyCount: Int get() = sections.sumOf { it.stories.size }
@@ -120,10 +137,16 @@ data class Edition(val date: String, val sections: List<Section>, val scanned: I
     val headlinesLocalFirst: List<String> get() = sections.reversed().flatMap { s -> s.stories.map { it.headline } }
 }
 
+/** files: level id -> its file (null = no file that day); a level absent from files failed to load. */
 fun editionOf(date: String, levels: List<Level>, files: Map<String, LevelFile?>): Edition {
     val sections = levels.map { l ->
         val f = files[l.id]
-        Section(l.id, l.label, f?.stories.orEmpty(), f?.topicOrder.orEmpty())
+        val status = when {
+            l.id !in files -> SectionStatus.Failed
+            f == null -> SectionStatus.Missing
+            else -> SectionStatus.Loaded
+        }
+        Section(l.id, l.label, f?.stories.orEmpty(), f?.topicOrder.orEmpty(), status)
     }
     val present = files.values.filterNotNull()
     return Edition(date, sections, present.maxOfOrNull { it.scanned } ?: 0, present.firstNotNullOfOrNull { it.test })

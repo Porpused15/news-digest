@@ -3,6 +3,7 @@ package io.github.porpused15.editions
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.update
@@ -28,7 +29,10 @@ data class AppUi(
     val choice: Choice? = null,
     val theme: String = "System",
     val notifyOn: Boolean = true,
-)
+) {
+    /** The saved edition isn't in the published list any more: ask again. */
+    val mustRepick: Boolean get() = choice != null && regions != null && regions.isStale(choice)
+}
 
 class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val prefs = Prefs(app)
@@ -40,6 +44,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     val edition: StateFlow<EditionUi> = _edition
 
     private var lastRefresh = 0L
+    /** The edition load in flight; a newer one (other date or edition) cancels it. */
+    private var loadJob: Job? = null
 
     init {
         loadRegions()
@@ -77,8 +83,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         if (!force && now - lastRefresh < 5_000) return
         val regions = _app.value.regions ?: return loadRegions()
         val choice = _app.value.choice ?: return
+        if (regions.isStale(choice)) return  // the picker takes over (AppUi.mustRepick)
         lastRefresh = now
-        viewModelScope.launch {
+        loadJob?.cancel()
+        loadJob = viewModelScope.launch {
             _edition.update { it.copy(loading = true, error = null) }
             val dates = try {
                 Net.index().dates
@@ -99,7 +107,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         val regions = _app.value.regions ?: return
         val choice = _app.value.choice ?: return
         if (date == _edition.value.date && _edition.value.edition != null) return
-        viewModelScope.launch {
+        loadJob?.cancel()
+        loadJob = viewModelScope.launch {
             _edition.update { it.copy(loading = true, error = null) }
             load(date, choice, regions)
         }
@@ -108,9 +117,12 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private suspend fun load(date: String, choice: Choice, regions: RegionList) {
         try {
             val e = Net.edition(date, choice, regions)
+            if (choice != _app.value.choice) return  // edition changed while this was loading
             _edition.update { it.copy(loading = false, date = date, edition = e, filters = emptyMap()) }
             // Looking at today's edition: the morning check won't notify about it.
             if (date == LocalDate.now().toString()) prefs.notified = date
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e
         } catch (e: Exception) {
             _edition.update { it.copy(loading = false, error = describe(e)) }
         }
