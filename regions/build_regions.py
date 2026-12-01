@@ -103,12 +103,16 @@ def main():
     if missing:
         sys.exit("not assigned to any region: " + ", ".join(f"{cd} {cds[cd]}" for cd in missing))
 
+    # keep the feeds check_feeds.py verified (rebuilding the map shouldn't drop them)
+    prev = HERE / "regions.json"
+    old_feeds = ({r["id"]: r.get("feeds", []) for r in json.loads(prev.read_text(encoding="utf-8"))["regions"]}
+                 if prev.exists() else {})
     out = []
     for rid, (name, provs, divs) in REGIONS.items():
         places = sorted({n for cd, n in csds if cd in divs and not NOT_A_PLACE.search(n)})
         out.append({"id": rid, "name": name, "provinces": provs,
                     "census_divisions": [{"code": cd, "name": cds[cd]} for cd in sorted(divs)],
-                    "places": places, "feeds": []})
+                    "places": places, "feeds": old_feeds.get(rid, [])})
     (HERE / "regions.json").write_text(json.dumps({"source": "Statistics Canada SGC 2021; CRTC local broadcast markets",
                                                   "regions": out}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(out)} regions cover all {len(cds)} census divisions; "
