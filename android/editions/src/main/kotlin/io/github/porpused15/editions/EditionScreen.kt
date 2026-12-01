@@ -167,7 +167,8 @@ private fun Sections(
     val page = pager.currentPage.coerceAtMost(sections.lastIndex)
 
     Column(Modifier.fillMaxSize()) {
-        if (d.test != null) TestBanner(d.test)
+        if (d.saved) Banner("Offline · showing the saved copy")
+        if (d.test != null) Banner("TEST DATA · ${d.test}")
         if (sections.size > 1) {
             PrimaryScrollableTabRow(
                 selectedTabIndex = page,
@@ -361,11 +362,11 @@ private fun ArticleLink(a: Article, onOpen: (String) -> Unit) {
     }
 }
 
-/** Test data must never pass for a real edition. */
+/** A note above the tabs: offline copy, or test data (which must never pass for a real edition). */
 @Composable
-private fun TestBanner(note: String) {
+private fun Banner(text: String) {
     Text(
-        "TEST DATA · $note", style = Type.meta, color = MaterialTheme.colorScheme.onSecondaryContainer,
+        text, style = Type.meta, color = MaterialTheme.colorScheme.onSecondaryContainer,
         textAlign = TextAlign.Center,
         modifier = Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.secondaryContainer)
             .padding(horizontal = GUTTER, vertical = 6.dp),

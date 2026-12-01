@@ -71,15 +71,15 @@ fun SettingsScreen(
                     val r = ui.regions
                     val province = c?.let { r?.province(it.province)?.name ?: it.province } ?: "Not chosen"
                     val region = c?.let { ch -> r?.region(ch.region)?.let { if (it.wholeProvince) null else it.name } }
+                    val lang = LANGUAGES.firstOrNull { it.first == ui.language }?.second
+                    val detail = listOfNotNull(region, lang?.let { "Summaries in $it" }).joinToString(" · ")
                     Row(
                         Modifier.fillMaxWidth().clickable(onClick = onEdition).padding(vertical = 8.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Column(Modifier.weight(1f)) {
                             Text(province, style = MaterialTheme.typography.bodyLarge)
-                            if (region != null) {
-                                Text(region, style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                            }
+                            Text(detail, style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                         Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = "Change edition",
                             tint = MaterialTheme.colorScheme.onSurfaceVariant)

@@ -320,11 +320,20 @@ def fetch_items(feeds: dict, lookback_hours: int):
 
 def fix_slug_titles(stories):
     """Torstar's sitemaps have no headlines (sorting used the URL slug): fetch the page's own
-    headline for the few articles that made it into the digest."""
+    headline for the few articles that made it into the digest. An article whose headline
+    can't be fetched is dropped (a slug isn't fit to show), and so is a story left empty."""
     for st in stories:
+        kept = []
         for a in st["articles"]:
             if a.pop("title_from_slug", False):
-                a["title"] = sitemap.page_title(polite_get, a["link"]) or a["title"]
+                title = sitemap.page_title(polite_get, a["link"])
+                if not title:
+                    print(f"Dropped (no headline on the page): {a['link']}", file=sys.stderr)
+                    continue
+                a["title"] = title
+            kept.append(a)
+        st["articles"] = kept
+    stories[:] = [st for st in stories if st["articles"]]
 
 
 THINKING = types.ThinkingLevel.MEDIUM  # main model only

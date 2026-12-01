@@ -88,6 +88,9 @@ data class RegionList(val provinces: List<Province> = emptyList(), val regions: 
     fun regionsIn(code: String): List<Region> = regions.filter { code in it.provinces }
 }
 
+/** Summary languages a reader can choose (the edition is written in each). */
+val LANGUAGES = listOf("en" to "English", "fr" to "Français")
+
 /** What the reader picked. */
 data class Choice(val province: String, val region: String)
 
@@ -130,7 +133,14 @@ data class Section(
     val status: SectionStatus = SectionStatus.Loaded,
 )
 
-data class Edition(val date: String, val sections: List<Section>, val scanned: Int, val test: String?) {
+/** saved: shown from the phone's copy because there was no connection. */
+data class Edition(
+    val date: String,
+    val sections: List<Section>,
+    val scanned: Int,
+    val test: String?,
+    val saved: Boolean = false,
+) {
     val storyCount: Int get() = sections.sumOf { it.stories.size }
 
     /** Local first: what a notification should lead with. */

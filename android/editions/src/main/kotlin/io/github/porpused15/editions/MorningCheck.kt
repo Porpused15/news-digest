@@ -79,6 +79,7 @@ class CheckWorker(context: Context, params: WorkerParameters) : CoroutineWorker(
 
     override suspend fun doWork(): Result {
         val ctx = applicationContext
+        Net.init(ctx)
         val prefs = Prefs(ctx)
         val now = LocalDateTime.now()
         val today = now.toLocalDate().toString()
@@ -88,12 +89,13 @@ class CheckWorker(context: Context, params: WorkerParameters) : CoroutineWorker(
             MorningCheck.next(ctx, MorningCheck.nextMorning(now))
             return Result.success()
         }
-        val dates = runCatching { Net.index().dates }.getOrNull()
+        // a saved list means no connection: same as not out yet
+        val dates = runCatching { Net.index() }.getOrNull()?.takeIf { !it.second }?.first?.dates
         if (dates == null || today !in dates) {
             MorningCheck.next(ctx, MorningCheck.afterMiss(now))  // not out yet, or offline
             return Result.success()
         }
-        val edition = runCatching { Net.edition(today, choice, Net.regions()) }.getOrNull()
+        val edition = runCatching { Net.edition(today, choice, prefs.language, Net.regions()) }.getOrNull()
         notify(ctx, edition)
         prefs.notified = today
         MorningCheck.next(ctx, MorningCheck.nextMorning(now))

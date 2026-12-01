@@ -1,10 +1,12 @@
 package io.github.porpused15.editions
 
+import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.withContext
+import java.io.File
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
@@ -13,54 +15,91 @@ import java.net.URL
 // TEST HOSTING: the repo's raw files, while editions are test runs. The production host
 // replaces BASE before release (GitHub's terms don't cover serving a product).
 private const val BASE = "https://raw.githubusercontent.com/Porpused15/news-digest/main/editions/"
+private const val KEEP_DAYS = 7
 
 class HttpError(val code: Int) : IOException("HTTP $code")
 
-object Net {
+/** A file's text, and whether it came from the phone's saved copy (no connection). */
+private data class Body(val code: Int, val text: String, val saved: Boolean)
 
-    /** (status, body). raw.githubusercontent.com caches for minutes; the query string skips that. */
-    private suspend fun get(path: String): Pair<Int, String> = withContext(Dispatchers.IO) {
-        val c = URL("$BASE$path?t=${System.currentTimeMillis()}").openConnection() as HttpURLConnection
+object Net {
+    /** Saved copies of everything downloaded, for reading offline. Set by [init]. */
+    private var store: File? = null
+
+    fun init(context: Context) {
+        if (store == null) store = File(context.applicationContext.filesDir, "editions").apply { mkdirs() }
+    }
+
+    /**
+     * Download, saving each file as it arrives; with no connection, the saved copy if there is
+     * one. raw.githubusercontent.com caches for minutes; the query string skips that.
+     */
+    private suspend fun get(path: String): Body = withContext(Dispatchers.IO) {
+        val saved = store?.let { File(it, path) }
         try {
-            c.connectTimeout = 15_000
-            c.readTimeout = 30_000
-            c.useCaches = false
-            val code = c.responseCode
-            val stream = if (code in 200..299) c.inputStream else c.errorStream
-            code to (stream?.bufferedReader()?.use { it.readText() } ?: "")
-        } finally {
-            c.disconnect()
+            val c = URL("$BASE$path?t=${System.currentTimeMillis()}").openConnection() as HttpURLConnection
+            try {
+                c.connectTimeout = 15_000
+                c.readTimeout = 30_000
+                c.useCaches = false
+                val code = c.responseCode
+                val stream = if (code in 200..299) c.inputStream else c.errorStream
+                val text = stream?.bufferedReader()?.use { it.readText() } ?: ""
+                if (code == 200 && saved != null) {
+                    saved.parentFile?.mkdirs()
+                    saved.writeText(text)
+                }
+                Body(code, text, saved = false)
+            } finally {
+                c.disconnect()
+            }
+        } catch (e: IOException) {
+            if (saved != null && saved.isFile) Body(200, saved.readText(), saved = true) else throw e
         }
     }
 
-    private suspend fun required(path: String): String {
-        val (code, text) = get(path)
-        if (code != 200) throw HttpError(code)
-        return text
+    private suspend fun required(path: String): Body {
+        val b = get(path)
+        if (b.code != 200) throw HttpError(b.code)
+        return b
     }
 
-    suspend fun index(): EditionIndex = json.decodeFromString(required("index.json"))
+    /** Dates, newest first, and whether this is the saved list (offline). */
+    suspend fun index(): Pair<EditionIndex, Boolean> {
+        val b = required("index.json")
+        prune()
+        return json.decodeFromString<EditionIndex>(b.text) to b.saved
+    }
 
-    suspend fun regions(): RegionList = json.decodeFromString(required("regions.json"))
+    suspend fun regions(): RegionList = json.decodeFromString(required("regions.json").text)
 
-    /** null when that level has no file for the day (nothing there). */
-    suspend fun level(date: String, id: String): LevelFile? {
-        val (code, text) = get("$date/$id.json")
-        return when (code) {
-            200 -> json.decodeFromString(text)
-            404 -> null
-            else -> throw HttpError(code)
+    /** null when that level has no file for the day (not published). */
+    private suspend fun level(date: String, lang: String, id: String): Pair<LevelFile?, Boolean> {
+        val b = get("$date/$lang/$id.json")
+        return when (b.code) {
+            200 -> json.decodeFromString<LevelFile>(b.text) to b.saved
+            404 -> null to false
+            else -> throw HttpError(b.code)
         }
     }
 
     /** The reader's edition for a day: its level files fetched together. A level that fails
      *  shows as a failed tab; only if every level fails does the whole edition fail. */
-    suspend fun edition(date: String, choice: Choice, regions: RegionList): Edition = coroutineScope {
+    suspend fun edition(date: String, choice: Choice, lang: String, regions: RegionList): Edition = coroutineScope {
         val levels = levelsFor(choice, regions)
-        val results = levels.map { l -> async { l.id to runCatching { level(date, l.id) } } }.awaitAll()
+        val results = levels.map { l -> async { l.id to runCatching { level(date, lang, l.id) } } }.awaitAll()
         results.firstOrNull()?.second?.exceptionOrNull()
             ?.takeIf { results.all { it.second.isFailure } }?.let { throw it }
-        val files = results.filter { it.second.isSuccess }.associate { it.first to it.second.getOrNull() }
-        editionOf(date, levels, files)
+        val ok = results.filter { it.second.isSuccess }.map { it.first to it.second.getOrThrow() }
+        editionOf(date, levels, ok.associate { it.first to it.second.first })
+            .copy(saved = ok.any { it.second.second })
+    }
+
+    /** Saved days older than the newest KEEP_DAYS go. */
+    private fun prune() {
+        val dir = store ?: return
+        val days = dir.listFiles { f -> f.isDirectory && f.name.matches(Regex("\\d{4}-\\d{2}-\\d{2}")) }
+            ?.sortedByDescending { it.name }.orEmpty()
+        days.drop(KEEP_DAYS).forEach { it.deleteRecursively() }
     }
 }

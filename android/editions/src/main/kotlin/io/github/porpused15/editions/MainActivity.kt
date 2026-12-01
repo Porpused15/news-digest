@@ -31,6 +31,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Net.init(this)
         MorningCheck.arm(this)
 
         setContent {
@@ -67,8 +68,9 @@ class MainActivity : ComponentActivity() {
                 // First launch: the edition picker is the start screen.
                 NavHost(nav, startDestination = start) {
                     composable("welcome") {
-                        PickerScreen(app.regions, app.regionsError, null, vm::loadRegions, onBack = null) { c ->
-                            vm.setChoice(c)
+                        PickerScreen(app.regions, app.regionsError, null, app.language, vm::loadRegions,
+                            onBack = null) { c, lang ->
+                            vm.setChoice(c, lang)
                             nav.navigate("edition") { popUpTo("welcome") { inclusive = true } }
                         }
                     }
@@ -93,9 +95,9 @@ class MainActivity : ComponentActivity() {
                         )
                     }
                     composable("picker") {
-                        PickerScreen(app.regions, app.regionsError, app.choice, vm::loadRegions,
-                            onBack = { nav.popBackStack() }) { c ->
-                            vm.setChoice(c)
+                        PickerScreen(app.regions, app.regionsError, app.choice, app.language, vm::loadRegions,
+                            onBack = { nav.popBackStack() }) { c, lang ->
+                            vm.setChoice(c, lang)
                             nav.popBackStack("edition", inclusive = false)
                         }
                     }

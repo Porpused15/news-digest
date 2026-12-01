@@ -27,6 +27,7 @@ data class AppUi(
     val regionsError: String? = null,
     /** null until the reader has picked an edition (first launch). */
     val choice: Choice? = null,
+    val language: String = "en",
     val theme: String = "System",
     val notifyOn: Boolean = true,
 ) {
@@ -37,7 +38,8 @@ data class AppUi(
 class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val prefs = Prefs(app)
 
-    private val _app = MutableStateFlow(AppUi(choice = prefs.choice, theme = prefs.theme, notifyOn = prefs.notifyOn))
+    private val _app = MutableStateFlow(
+        AppUi(choice = prefs.choice, language = prefs.language, theme = prefs.theme, notifyOn = prefs.notifyOn))
     val app: StateFlow<AppUi> = _app
 
     private val _edition = MutableStateFlow(EditionUi())
@@ -48,6 +50,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private var loadJob: Job? = null
 
     init {
+        Net.init(app)
         loadRegions()
     }
 
@@ -65,10 +68,11 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun setChoice(c: Choice) {
-        val changed = c != prefs.choice
+    fun setChoice(c: Choice, language: String) {
+        val changed = c != prefs.choice || language != prefs.language
         prefs.choice = c
-        _app.update { it.copy(choice = c) }
+        prefs.language = language
+        _app.update { it.copy(choice = c, language = language) }
         if (changed) {
             _edition.update { it.copy(edition = null, filters = emptyMap()) }
             refresh(force = true)
@@ -89,7 +93,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         loadJob = viewModelScope.launch {
             _edition.update { it.copy(loading = true, error = null) }
             val dates = try {
-                Net.index().dates
+                Net.index().first.dates
             } catch (e: Exception) {
                 _edition.update { it.copy(loading = false, error = describe(e)) }
                 return@launch
@@ -99,7 +103,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             val date = if (keep && cur.edition != null) cur.date!! else dates.firstOrNull()
             _edition.update { it.copy(dates = dates) }
             if (date == null) _edition.update { it.copy(loading = false, edition = null, date = null) }
-            else load(date, choice, regions)
+            else load(date, choice, _app.value.language, regions)
         }
     }
 
@@ -110,14 +114,15 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         loadJob?.cancel()
         loadJob = viewModelScope.launch {
             _edition.update { it.copy(loading = true, error = null) }
-            load(date, choice, regions)
+            load(date, choice, _app.value.language, regions)
         }
     }
 
-    private suspend fun load(date: String, choice: Choice, regions: RegionList) {
+    private suspend fun load(date: String, choice: Choice, lang: String, regions: RegionList) {
         try {
-            val e = Net.edition(date, choice, regions)
-            if (choice != _app.value.choice) return  // edition changed while this was loading
+            val e = Net.edition(date, choice, lang, regions)
+            // edition or language changed while this was loading
+            if (choice != _app.value.choice || lang != _app.value.language) return
             _edition.update { it.copy(loading = false, date = date, edition = e, filters = emptyMap()) }
             // Looking at today's edition: the morning check won't notify about it.
             if (date == LocalDate.now().toString()) prefs.notified = date

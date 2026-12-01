@@ -26,6 +26,9 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.RadioButtonDefaults
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SegmentedButton
+import androidx.compose.material3.SegmentedButtonDefaults
+import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
@@ -53,10 +56,12 @@ fun PickerScreen(
     regions: RegionList?,
     error: String?,
     current: Choice?,
+    currentLanguage: String,
     onRetry: () -> Unit,
     onBack: (() -> Unit)?,
-    onDone: (Choice) -> Unit,
+    onDone: (Choice, String) -> Unit,
 ) {
+    var language by rememberSaveable { mutableStateOf(currentLanguage) }
     var province by rememberSaveable { mutableStateOf(current?.province) }
     var region by rememberSaveable { mutableStateOf(current?.region) }
     val inProvince = province?.let { regions?.regionsIn(it) }.orEmpty()
@@ -79,7 +84,7 @@ fun PickerScreen(
         bottomBar = {
             if (regions != null) Surface(color = MaterialTheme.colorScheme.background) {
                 Button(
-                    onClick = { onDone(Choice(province!!, chosenRegion!!)) },
+                    onClick = { onDone(Choice(province!!, chosenRegion!!), language) },
                     enabled = province != null && chosenRegion != null,
                     modifier = Modifier.fillMaxWidth().navigationBarsPadding()
                         .padding(horizontal = GUTTER, vertical = 12.dp),
@@ -100,6 +105,22 @@ fun PickerScreen(
                         "International and Canada news, plus your province and your region.",
                         style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
+                    Heading("Summaries in")
+                    Spacer(Modifier.height(12.dp))
+                    SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
+                        LANGUAGES.forEachIndexed { i, (code, name) ->
+                            SegmentedButton(
+                                selected = language == code,
+                                onClick = { language = code },
+                                shape = SegmentedButtonDefaults.itemShape(i, LANGUAGES.size),
+                                colors = SegmentedButtonDefaults.colors(
+                                    activeContainerColor = MaterialTheme.colorScheme.primary,
+                                    activeContentColor = MaterialTheme.colorScheme.onPrimary,
+                                ),
+                                icon = {},
+                            ) { Text(name) }
+                        }
+                    }
                     Heading("Province or territory")
                 }
                 val picked = province?.let { regions.province(it) }

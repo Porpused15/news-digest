@@ -57,12 +57,14 @@ class ScreenshotTest {
 
     @Test fun editionLight() = shot("edition_light", false) { edition(ui) }
 
+    @Test fun editionOffline() = shot("edition_offline", false) { edition(ui.copy(edition = e.copy(saved = true))) }
+
     @Test fun firstLaunchPicker() = shot("picker_first", false) {
-        PickerScreen(regionsFixture, null, null, {}, null) {}
+        PickerScreen(regionsFixture, null, null, "en", {}, null) { _, _ -> }
     }
 
     @Test fun pickerOntario() = shot("picker_ontario", true) {
-        PickerScreen(regionsFixture, null, Choice("ON", "toronto"), {}, {}) {}
+        PickerScreen(regionsFixture, null, Choice("ON", "toronto"), "fr", {}, {}) { _, _ -> }
     }
 
     @Test fun settings() = shot("settings_dark", true) {

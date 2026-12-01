@@ -4,8 +4,10 @@
 Edition files (read by android/editions):
   editions/index.json            {"dates": [newest first]}
   editions/regions.json          provinces and regions the app offers
-  editions/<date>/<id>.json      one level's stories: id = international | canada |
-                                 a province code in lower case (on, qc, ...) | a region id (toronto, ...)
+  editions/<date>/<lang>/<id>.json   one level's stories in one summary language (en, fr):
+                                 id = international | canada | a province code in lower case
+                                 (on, qc, ...) | a region id (toronto, ...)
+The full format and the rules for publishing it: docs/editions.md.
 Each <id>.json: {"format": 4, "date", "edition": id, "name", "scanned", "topic_order",
 "test", "stories": [{topic, headline, summary, articles: [{outlet, author, title, link, angle,
 also_in, image, image_credit}]}]}. A level with no stories still gets a file (stories: []);
@@ -50,9 +52,9 @@ def write_regions():
     (OUT / "regions.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def write_edition(date, stories, scanned, test_note):
+def write_edition(date, stories, scanned, test_note, lang="en"):
     """stories: [{level, topic, headline, summary, articles: [...]}] in significance order."""
-    day = OUT / date
+    day = OUT / date / lang
     day.mkdir(parents=True, exist_ok=True)
     for f in day.glob("*.json"):
         f.unlink()
@@ -68,7 +70,7 @@ def write_edition(date, stories, scanned, test_note):
         (day / f"{fid}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
     dates = sorted((p.name for p in OUT.iterdir() if p.is_dir()), reverse=True)
     (OUT / "index.json").write_text(json.dumps({"dates": dates}, indent=1), encoding="utf-8")
-    print(f"editions/{date}: " + ", ".join(f"{fid} {len(s)}" for (fid, _), s in by_file.items()))
+    print(f"editions/{date}/{lang}: " + ", ".join(f"{fid} {len(s)}" for (fid, _), s in by_file.items()))
 
 
 def article(it, angle=""):

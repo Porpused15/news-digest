@@ -16,6 +16,12 @@ class Prefs(context: Context) {
         }
         set(v) = p.edit { putString("province", v?.province.orEmpty()); putString("region", v?.region.orEmpty()) }
 
+    /** Summary language: "en" or "fr". Until chosen, the phone's language if it's French. */
+    var language: String
+        get() = p.getString("language", null)?.takeIf { l -> LANGUAGES.any { it.first == l } }
+            ?: if (java.util.Locale.getDefault().language == "fr") "fr" else "en"
+        set(v) = p.edit { putString("language", v) }
+
     /** "System", "Light" or "Dark". */
     var theme: String
         get() = p.getString("theme", "System")!!.takeIf { it in THEMES } ?: "System"

@@ -11,7 +11,7 @@ fun resource(name: String): String =
 val regionsFixture: RegionList by lazy { json.decodeFromString(resource("editions/regions.json")) }
 
 fun levelFixture(date: String, id: String): LevelFile? =
-    LogicTest::class.java.classLoader!!.getResource("editions/$date/$id.json")?.readText()
+    LogicTest::class.java.classLoader!!.getResource("editions/$date/en/$id.json")?.readText()
         ?.let { json.decodeFromString(it) }
 
 fun editionFixture(date: String, choice: Choice): Edition {
