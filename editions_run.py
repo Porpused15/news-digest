@@ -364,6 +364,20 @@ def publish(date, items, stories, regions, langs, scanned, note):
     (OUT / "index.json").write_text(json.dumps({"dates": dates}, indent=1), encoding="utf-8")  # last
 
 
+def git_push(date, lang, writer):
+    """Commit and push the day's editions, so the app has them without waiting for anyone."""
+    import subprocess
+    cmds = [["git", "add", "editions"],
+            ["git", "commit", "-q", "-m", f"Editions {date} ({lang}, written by {writer})"],
+            ["git", "pull", "-q", "--rebase"], ["git", "push", "-q"]]
+    for c in cmds:
+        r = subprocess.run(c, cwd=ROOT, capture_output=True, text=True)
+        if r.returncode:
+            print(f"  push failed at '{' '.join(c)}': {(r.stderr or r.stdout).strip()[:300]}", flush=True)
+            return
+    print(f"  pushed editions/{date}/{lang}", flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--languages", default="en,fr")
@@ -373,6 +387,7 @@ def main():
                     "(no DeepSeek calls before writing)")
     ap.add_argument("--qwen", metavar="URL", help="write with the local Qwen at URL (e.g. http://127.0.0.1:8090) "
                     "instead of DeepSeek")
+    ap.add_argument("--push", action="store_true", help="commit and push editions/ after each language")
     ap.add_argument("--note", default=None,
                     help='shown in the app\'s banner; "" for none')
     a = ap.parse_args()
@@ -419,26 +434,30 @@ def main():
         stories = group(items, placed, regions_by_id)
         print(f"  {len(stories)} stories ({round(time.monotonic() - t0)} s)", flush=True)
     stories = fix_slug_titles(items, stories)
-    for lang in langs:
-        print(f"Writing {lang} with {writer} ...", flush=True)
-        write(items, stories, lang, a.qwen)
-    (run_dir / f"stories-{writer}.json").write_text(json.dumps(
-        {"answers": {str(k): v for k, v in answers.items()}, "placed": {str(k): v for k, v in placed.items()},
-         "stories": stories}, ensure_ascii=False, indent=1, default=list), encoding="utf-8")
-
-    unwritten = {lang: sum(1 for st in stories if lang not in st.get("text", {})) for lang in langs}
-    if any(n > len(stories) * 0.2 for n in unwritten.values()):
-        sys.exit(f"Unwritten stories {unwritten} of {len(stories)}: not published. "
-                 f"Rerun with --articles {run_dir / 'articles.json'}")
     note = a.note if a.note is not None else f"Live test run (sorted by DeepSeek, written by {writer}), not reviewed"
     day = OUT / date
     if day.is_dir():  # keep what this run replaces, for comparison
         dest = run_dir / f"replaced-{datetime.now(TZ).strftime('%H%M%S')}"
         shutil.copytree(day, dest)
         print(f"  previous editions/{date} kept in {dest}", flush=True)
-    publish(date, items, stories, regions, langs, len(items), note or None)
-    print(f"Published editions/{date} ({', '.join(langs)}) in {round(time.monotonic() - t0)} s; "
-          f"unwritten stories: {unwritten}")
+
+    # One language at a time: each is published (and pushed, with --push) as soon as it's written,
+    # so the first language is readable while the next is still being written.
+    for lang in langs:
+        print(f"Writing {lang} with {writer} ...", flush=True)
+        write(items, stories, lang, a.qwen)
+        (run_dir / f"stories-{writer}.json").write_text(json.dumps(
+            {"answers": {str(k): v for k, v in answers.items()}, "placed": {str(k): v for k, v in placed.items()},
+             "stories": stories}, ensure_ascii=False, indent=1, default=list), encoding="utf-8")
+        unwritten = sum(1 for st in stories if lang not in st.get("text", {}))
+        if unwritten > len(stories) * 0.2:
+            sys.exit(f"{unwritten} of {len(stories)} stories unwritten in {lang}: not published. Rerun with "
+                     f"--articles {run_dir / 'articles.json'} --groups {run_dir / f'stories-{writer}.json'}")
+        publish(date, items, stories, regions, [lang], len(items), note or None)
+        print(f"Published editions/{date}/{lang} in {round(time.monotonic() - t0)} s ({unwritten} stories unwritten)",
+              flush=True)
+        if a.push:
+            git_push(date, lang, writer)
     print("DeepSeek:", cost_estimate())
     if a.qwen:
         print(f"Qwen: {USAGE['local_out']:,} tokens written")
