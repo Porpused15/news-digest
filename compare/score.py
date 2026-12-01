@@ -31,7 +31,8 @@ def score(stories, gold):
             if i in core_of:
                 spans.setdefault(core_of[i], set()).add(k)
     splits = {n: len(s) for n, s in spans.items() if len(s) > 1}
-    merges = [st["headline"] for st in stories if len({core_of[i] for i in st["ids"] if i in core_of}) > 1]
+    merges = [(st.get("headline") or "", sorted({core_of[i] for i in st["ids"] if i in core_of}))
+              for st in stories if len({core_of[i] for i in st["ids"] if i in core_of}) > 1]
     commentary = [st for st in stories if COMMENTARY.search(st.get("summary", ""))]
     return {
         "stories": len(stories),
@@ -70,8 +71,8 @@ def main():
             print(f"   false positive: {i} {items[i]['title'][:90] if items else ''}")
         for n, k in s["splits"].items():
             print(f"   split into {k}: {n}")
-        for h in s["merges"]:
-            print(f"   merged: {h}")
+        for h, names in s["merges"]:
+            print(f"   merged: {h + ' = ' if h else ''}{' + '.join(names)}")
         for h, words in s["commentary"]:
             print(f"   commentary ({', '.join(sorted({w.lower() for w in words}))}): {h}")
 
