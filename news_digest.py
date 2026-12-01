@@ -244,10 +244,10 @@ def fetch_items(feeds: dict, lookback_hours: int):
     return items, errors, counts
 
 
-THINKING = types.ThinkingLevel.MEDIUM  # main model only; compare_prompts.py varies it
+THINKING = types.ThinkingLevel.MEDIUM  # main model only
 
 
-def summarize(items, model: str, language: str):
+def summarize(items, model: str, language: str, prompt: str = PROMPT, thinking=None):
     """Ask Gemini to select, group into stories, categorize and summarize.
 
     Returns stories in significance order: {topic, headline, summary, articles: [item, ...]}.
@@ -259,7 +259,7 @@ def summarize(items, model: str, language: str):
          "description": it["description"]}
         for i, it in enumerate(items)
     ]
-    prompt = PROMPT.format(language=language, articles=json.dumps(payload, ensure_ascii=False))
+    prompt = prompt.format(language=language, articles=json.dumps(payload, ensure_ascii=False))
     # Per-request timeout: a hung call previously stalled the job until GitHub's 6-hour kill.
     # The SDK passes this to Google as the server deadline: at 4 minutes the main model
     # hit 504 DEADLINE_EXCEEDED grouping ~330 articles, so allow 7.
@@ -274,7 +274,7 @@ def summarize(items, model: str, language: str):
     # Main model: medium thinking (Gemini 3 Flash defaults to high, which ran past the
     # deadline). The fallback keeps its own default.
     main_config = config.model_copy(update={
-        "thinking_config": types.ThinkingConfig(thinking_level=THINKING)})
+        "thinking_config": types.ThinkingConfig(thinking_level=thinking or THINKING)})
 
     # Gemini often returns 503 "high demand" for minutes at a time. The main model gets two
     # tries before the lighter fallback (whose picks are noticeably thinner), then one more.

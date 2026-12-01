@@ -6,8 +6,11 @@ on:
   workflow_dispatch:
     inputs:
       variants:
-        description: "Variants to run (A = current, B = reworded, C = reworded + high thinking)"
-        default: "ABC"
+        description: "name:thinking pairs, comma-separated (name = current or a file in compare/prompts)"
+        default: "b:high,v2:medium,v2:high"
+      input:
+        description: "Saved input to use (empty = fetch the feeds now)"
+        default: "compare/fixtures/2026-11-24.json"
 
 permissions:
   contents: read
@@ -48,9 +51,10 @@ jobs:
           GOOGLE_CLOUD_LOCATION: global
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           VARIANTS: ${{ inputs.variants }}
+          INPUT: ${{ inputs.input }}
 
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: compare
-          path: compare/
+          path: compare/out/

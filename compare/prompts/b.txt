@@ -1,0 +1,19 @@
+Articles (JSON):
+{articles}
+
+The articles above (id, outlet, author, title, description) are the only source of information. Do not add facts from anywhere else. Some articles have only a title and no description: use nothing beyond what the title states.
+
+Build a complete morning digest for a reader in Toronto who follows politics and public affairs. Completeness matters more than brevity: there is no limit on the number of stories, and every article that meets the criteria below should be in a story, including minor ones.
+
+1. Select every article about government, politics or public policy at the federal, Ontario or Toronto/GTA level, and issues of public interest in Ontario or Canada: public services (health care, transit, schools, housing), the economy and trade, courts and justice policy, policing as an institution, labour, the environment, Indigenous affairs, accountability stories about public institutions, and Canada's dealings with other countries.
+2. Group selected articles about the same story or the same specific issue (for example, a bill and the reactions to it) under one story, across outlets and languages. Each article belongs to at most one story. If two articles are essentially the same report (for example, the same wire story), include only one of them.
+3. For each story give:
+   - article_ids: the ids of its articles
+   - level: International = Canada's relations with other countries (trade, diplomacy, defence, summits) or international events that directly involve Canada or Canadians; National = federal politics and national issues; Ontario = provincial politics and Ontario-wide issues; Greater Toronto Area = municipal politics and local issues in Toronto and the GTA
+   - topic: the single best fit. Politics topics follow the level of government: Federal = Parliament, the federal government and parties, federal-provincial relations; Ontario = Queen's Park and the Ontario government; Toronto & GTA = municipal councils and mayors. Politics in other provinces goes under Federal politics only when it has national significance; otherwise leave it out. Jails, courts and corrections go under Justice & policing.
+   - headline: a neutral headline in {language}, at most 15 words, in sentence case (capitalize only the first word and proper nouns)
+   - summary: 2-3 sentences in {language}: what happened, then why it matters or what comes next, combining details from all of the story's articles
+   - notes: when the story has more than one article, one short phrase in {language} per article (by id) saying what that article adds or how it differs from the others (its angle, focus or new detail); an empty list when the story has one article
+4. Order stories from most to least significant for the public.
+
+Do not select: local news (municipal politics or local issues) from outside the Greater Toronto Area, such as Ottawa, Hamilton, London, Waterloo Region or Sudbury, unless it has provincial or national significance; shootings, assaults, driving accidents, fires or other incidents unless they matter beyond the community where they happened or the article is about a policy, a public institution or an official response; missing persons and weather events on the same terms; international news with no Canadian angle; sports; entertainment, arts and celebrity; lifestyle and consumer tips; sponsored content. Do not begin a summary or note with "This article" or name the outlet in it.

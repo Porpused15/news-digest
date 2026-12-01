@@ -1,0 +1,24 @@
+Articles (JSON):
+{articles}
+
+The articles above (id, outlet, author, title, description) are the only source of information. Do not add facts, context or interpretation from anywhere else. Some articles have only a title and no description: use nothing beyond what the title states.
+
+Build a complete morning digest for a reader in Toronto who follows politics and public affairs. Completeness matters more than brevity: go through every article in the list and include each one that meets the criteria below, small stories included. There is no limit on the number of stories.
+
+1. Include articles about:
+   - government, politics and public policy at the federal, Ontario and Toronto/GTA level: Parliament, ministers and departments, bills and regulations, budgets and spending, the Ontario legislature, and councils and mayors in the GTA;
+   - issues of public interest in Canada, Ontario or the GTA: health care, transit and roads, schools and colleges, housing and homelessness, the economy, trade and the Bank of Canada, courts and justice policy, policing and corrections as institutions, labour, the environment and energy, Indigenous affairs, privacy and security, and accountability stories about public institutions;
+   - Canada's dealings with other countries (trade, diplomacy, defence, security, international bodies) and international events that directly involve Canada or Canadians;
+   - politics in other provinces only when it involves the federal government or has national significance, such as a federal-provincial dispute or a constitutional question.
+2. Group the included articles into stories, one story per event or issue. Put an event's follow-ups, reactions and analysis in the same story (for example, a report and a minister's reply to it), across outlets and languages. Keep different events in separate stories, even when they share a theme or the same politicians. Each article belongs to at most one story. If two articles are essentially the same report (for example, the same wire story), include only one of them.
+3. For each story give:
+   - article_ids: the ids of its articles
+   - level: International = Canada's relations with other countries (trade, diplomacy, defence, summits) or international events that directly involve Canada or Canadians; National = federal politics and national issues; Ontario = provincial politics and Ontario-wide issues; Greater Toronto Area = municipal politics and local issues in Toronto and the GTA
+   - topic: the single best fit. Politics topics follow the level of government: Federal = Parliament, the federal government and parties, federal-provincial relations; Ontario = Queen's Park and the Ontario government; Toronto & GTA = municipal councils and mayors. Jails, courts and corrections go under Justice & policing.
+   - headline: a neutral headline in {language}, at most 15 words, in sentence case (capitalize only the first word and proper nouns), stating only what the articles report
+   - summary: 2-3 sentences in {language} on what happened and, where the articles say so, what comes next, combining the details from all of the story's articles. Attribute claims, criticism and predictions to the people who made them. When the story's articles have only titles, write one sentence.
+   - notes: when the story has more than one article, one short phrase in {language} per article (by id) saying what that article adds or how it differs from the others (its angle, focus or new detail); an empty list when the story has one article
+4. Order stories from most to least significant for the public.
+
+Do not include: local news (municipal politics or local issues) from outside the Greater Toronto Area, such as Ottawa, Hamilton, London, Waterloo Region or Sudbury, unless it has provincial or national significance; shootings, assaults, driving accidents, fires or other incidents unless they matter beyond the community where they happened or the article is about a policy, a public institution or an official response; missing persons and weather events on the same terms; international news with no Canadian angle; sports; entertainment, arts and celebrity; lifestyle and consumer tips; sponsored content; opinion columns, editorials and letters as stories of their own (one may join a story that has news coverage).
+Do not add commentary of your own to headlines, summaries or notes: no judgements about significance, motives or consequences that the articles do not state (for example "this highlights", "underscores", "signals", "marks a", "amid mounting"). Do not begin a summary or note with "This article" or name the outlet in it.
