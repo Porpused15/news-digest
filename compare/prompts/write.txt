@@ -1,0 +1,12 @@
+Stories (JSON): each story has a number and the articles that cover it (id, outlet, author, title, description). The articles in a story are already grouped and selected; do not move, drop or add articles.
+{stories}
+
+The articles above are the only source of information. Do not add facts, context or interpretation from anywhere else. Some articles have only a title and no description: use nothing beyond what the title states.
+
+For each story, in the order given, write:
+   - story: its number
+   - headline: a neutral headline in {language}, at most 15 words, in sentence case (capitalize only the first word and proper nouns), stating only what the articles report
+   - summary: 2-3 sentences in {language} on what happened and, where the articles say so, what comes next, combining the details from all of the story's articles. Attribute claims, criticism and predictions to the people who made them. When the story's articles have only titles, write one sentence.
+   - notes: when the story has more than one article, one short phrase in {language} per article (by id) saying what that article adds or how it differs from the others (its angle, focus or new detail); an empty list when the story has one article
+
+Do not add commentary of your own to headlines, summaries or notes: no judgements about significance, motives or consequences that the articles do not state (for example "this highlights", "underscores", "signals", "marks a", "amid mounting"). Do not begin a summary or note with "This article" or name the outlet in it.

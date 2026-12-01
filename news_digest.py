@@ -139,6 +139,13 @@ class Note(BaseModel):
     angle: str
 
 
+class Group(BaseModel):
+    """Selection only (no writing): used to test splitting the work into sort + write."""
+    article_ids: list[int]
+    level: Level
+    topic: Topic
+
+
 class Story(BaseModel):
     article_ids: list[int]
     level: Level
@@ -288,7 +295,8 @@ def fetch_items(feeds: dict, lookback_hours: int):
 THINKING = types.ThinkingLevel.MEDIUM  # main model only
 
 
-def summarize(items, model: str, language: str, prompt: str = PROMPT, thinking=None):
+def summarize(items, model: str, language: str, prompt: str = PROMPT, thinking=None, schema=None,
+              usage: dict | None = None):
     """Ask Gemini to select, group into stories, categorize and summarize.
 
     Returns stories in significance order: {topic, headline, summary, articles: [item, ...]}.
@@ -310,7 +318,7 @@ def summarize(items, model: str, language: str, prompt: str = PROMPT, thinking=N
     # Temperature left at the default (1.0): Google advises against lowering it for Gemini 3.
     config = types.GenerateContentConfig(
         response_mime_type="application/json",
-        response_schema=list[Story],
+        response_schema=list[schema or Story],
     )
     # Main model: medium thinking (Gemini 3 Flash defaults to high, which ran past the
     # deadline). The fallback keeps its own default.
@@ -329,9 +337,15 @@ def summarize(items, model: str, language: str, prompt: str = PROMPT, thinking=N
                                                   config=main_config if m == model else config)
             raw = resp.parsed
             if raw is None:
-                raw = [Story(**p) for p in json.loads(resp.text)]
+                raw = [(schema or Story)(**p) for p in json.loads(resp.text)]
+            u = resp.usage_metadata
+            tok = dict(model=m, input=u.prompt_token_count or 0,
+                       output=u.candidates_token_count or 0, thinking=u.thoughts_token_count or 0)
+            if usage is not None:
+                usage.update(tok)
             print(f"Gemini answered: {m} via {'Agent Platform' if ENTERPRISE else 'Gemini API'} "
-                  f"(attempt {attempt + 1})", file=sys.stderr)
+                  f"(attempt {attempt + 1}); tokens: {tok['input']} in, {tok['output']} out, "
+                  f"{tok['thinking']} thinking", file=sys.stderr)
             break
         except Exception as exc:
             last_exc = exc
@@ -345,12 +359,13 @@ def summarize(items, model: str, language: str, prompt: str = PROMPT, thinking=N
         if not ids:
             continue
         used.update(ids)
-        angles = {n.id: n.angle.strip() for n in st.notes} if len(ids) > 1 else {}
+        notes = getattr(st, "notes", [])
+        angles = {n.id: n.angle.strip() for n in notes} if len(ids) > 1 else {}
         stories.append({
             "level": st.level if st.level in LEVELS else "National",
             "topic": st.topic if st.topic in TOPICS else "Other public interest",
-            "headline": st.headline.strip(),
-            "summary": st.summary.strip(),
+            "headline": getattr(st, "headline", "").strip(),
+            "summary": getattr(st, "summary", "").strip(),
             "articles": [dict(items[i], angle=angles.get(i, "")) for i in ids],
         })
     # Level first (international -> GTA); Gemini's significance order within each level.

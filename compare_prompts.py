@@ -7,7 +7,9 @@ No email, nothing committed. Writes compare/out/input.json and compare/out/resul
   INPUT     a saved input (e.g. compare/fixtures/2026-11-24.json); empty = fetch the feeds now
   VARIANTS  comma-separated name:thinking pairs, e.g. "current:medium,v2:high".
             name = "current" (the prompt in news_digest.py) or a file compare/prompts/<name>.txt
-            thinking = low | medium | high; add "#2" etc. to run the same variant again
+            thinking = low | medium | high; "@model" picks another model (default: main);
+            prompts named select* return groups only (no writing);
+            add "#2" etc. to run the same variant again
             (output varies run to run, so repeats show how much is noise)
 """
 import json
@@ -49,11 +51,14 @@ def main():
     variants = [v.strip() for v in os.environ.get("VARIANTS", "current:medium").split(",") if v.strip()]
 
     def run(variant):
-        name, _, level = variant.split("#")[0].partition(":")
+        spec, _, model = variant.split("#")[0].partition("@")
+        name, _, level = spec.partition(":")
         t0 = time.monotonic()
         try:
-            stories = nd.summarize(items, nd.MAIN_MODEL, cfg["summary_language"],
-                                   prompt=prompt_for(name), thinking=THINKING[level or "medium"])
+            usage = {}
+            stories = nd.summarize(items, model or nd.MAIN_MODEL, cfg["summary_language"],
+                                   prompt=prompt_for(name), thinking=THINKING[level or "medium"],
+                                   schema=nd.Group if name.startswith("select") else None, usage=usage)
         except Exception as exc:
             print(f"{variant}: failed: {exc}", file=sys.stderr)
             return variant, {"error": str(exc)}
@@ -62,6 +67,7 @@ def main():
         print(f"{variant}: {len(stories)} stories, {n} articles, {secs} s", file=sys.stderr)
         return variant, {
             "seconds": secs,
+            "usage": usage,
             "stories": [{"level": st["level"], "topic": st["topic"], "headline": st["headline"],
                          "summary": st["summary"], "ids": [a["_i"] for a in st["articles"]],
                          "notes": {a["_i"]: a["angle"] for a in st["articles"] if a["angle"]}}
