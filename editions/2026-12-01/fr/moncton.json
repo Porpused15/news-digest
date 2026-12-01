@@ -1,0 +1,97 @@
+{
+ "format": 4,
+ "date": "2026-12-01",
+ "edition": "moncton",
+ "name": "Moncton & Eastern/Northern New Brunswick",
+ "scanned": 1290,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Live test run (DeepSeek), not reviewed",
+ "stories": [
+  {
+   "topic": "Éducation",
+   "headline": "Dieppe demande à la province de choisir un autre site pour l'école anglophone",
+   "summary": "Selon des documents obtenus par Radio-Canada, Dieppe demande à la province de reconsidérer le site proposé pour une nouvelle école anglophone et d'envisager de la construire dans l'un de ses quartiers anglophones. La Ville demande aussi une école plus petite, consacrée à l'immersion française, construite ailleurs dans la ville.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jacques Poitras",
+     "title": "Dieppe urges province to choose new site for English school",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/dieppe-urges-province-to-choose-new-site-for-english-school-9.7442192?cmp=rss",
+     "angle": "rapporte la demande de la Ville de reconsidérer le site, documents à l'appui",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7253437,1720032704000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1200%2C675%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La Ville de Dieppe recommande un changement de site pour la nouvelle école anglophone",
+     "link": "https://ici.radio-canada.ca/article/info/2304009/ecole-anglophone-dieppe-position-helene-boudreau",
+     "angle": "précise la demande d'une école plus petite axée sur l'immersion française, ailleurs dans la ville",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/hotel-ville-dieppe-10803.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "moncton"
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Des coupes à Kouchibouguac inquiètent le député de Miramichi-Grand-Lake",
+   "summary": "Le député de Miramichi-Grand-Lake, Mike Dawson, craint que des Acadiens soient lésés si des emplois sont supprimés dans le parc national Kouchibouguac.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Kouchibouguac : les coupes nuiront-elles aux Acadiens?",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18049/defense-emplois-parc-national-kouchibouguac",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/kouchibouguac-nb-parc-plage-kelly.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "moncton"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Caraquet consulte sa population sur la démolition du Colisée Léopold-Foulem",
+   "summary": "La Municipalité de Caraquet présente au public lundi soir les raisons pour lesquelles elle veut démolir l'ancien aréna Colisée Léopold-Foulem.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Caraquet consulte sa population sur la démolition du Colisée Léopold-Foulem",
+     "link": "https://ici.radio-canada.ca/article/info/2303957/consultation-colisee-leopold-foulem",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/colisee-caraquet-nouveau-brunswick.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "moncton"
+   ]
+  }
+ ]
+}

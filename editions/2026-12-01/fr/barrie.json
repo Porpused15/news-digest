@@ -1,0 +1,89 @@
+{
+ "format": 4,
+ "date": "2026-12-01",
+ "edition": "barrie",
+ "name": "Barrie, Simcoe, Muskoka & Georgian Bay",
+ "scanned": 1290,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Live test run (DeepSeek), not reviewed",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Une fuite de gaz naturel ferme la route 93 à Midland",
+   "summary": "Un véhicule a frappé un bâtiment et rompu une conduite de gaz à Midland, entraînant la fermeture de la route 93 par l'OPP. Aucune blessure n'est signalée; les pompiers ont sécurisé les lieux en attendant l'arrivée de la compagnie de gaz, et un supermarché a été évacué.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Cheryl Browne",
+     "title": "Natural gas leak in Midland, Ont. closed Hwy 93",
+     "link": "https://www.ctvnews.ca/barrie/article/gas-leak-in-midland-in-progress/",
+     "angle": "fermeture de la route 93 par l'OPP après un véhicule ayant heurté un bâtiment",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LAVDQW5T6NDU7N3BTJTQXKEYPM.png?auth=fa1008f0e590dee1ebc4caa5174fe9911d20ce6a66b1b69c4e049df42c9331ba&smart=true&width=993&height=552",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BarrieToday",
+     "author": "Andrew Philips",
+     "title": "Midland grocery store evacuated after transport severs gas line",
+     "link": "https://www.barrietoday.com/police-beat/midland-grocery-store-evacuated-after-transport-hits-gas-line-13077320",
+     "angle": "évacuation d'un supermarché et sécurisation par les pompiers",
+     "also_in": [
+      "OrilliaMatters"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/police/928224237_955586167490926_3303014064995441904_n.jpeg;w=960",
+     "image_credit": "At the Scene Photography photo"
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le bureau de santé de Simcoe-Muskoka offre des conseils par texto aux nouveaux parents",
+   "summary": "Le bureau de santé du district de Simcoe-Muskoka offre un service de conseils par textos aux nouveaux et futurs parents. Les messages, envoyés selon l'âge de l'enfant, portent notamment sur l'alimentation, le sommeil, le développement, l'immunisation et la santé mentale.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Moosa Imran",
+     "title": "SMDHU now offers texted advice for new and expecting parents",
+     "link": "https://www.ctvnews.ca/barrie/article/smdhu-now-offers-texted-advice-for-new-and-expecting-parents/",
+     "angle": "annonce du service de textos adaptés à l'âge de l'enfant",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/TI5IPUS5RRD73KBXEHYC3WANWQ.jpg?auth=f2f7acdad335c87e470ab3f481f53b4534f22c45e91983762fd852af0f752ef3&smart=true&width=4592&height=2583",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BarrieToday",
+     "author": "BarrieToday Staff",
+     "title": "Health unit offers tips to new, expecting parents via text",
+     "link": "https://www.barrietoday.com/local-news/health-unit-offers-tips-to-new-expecting-parents-via-text-13073203",
+     "angle": "précise les sujets abordés dans les messages",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/cellphone_stock2.jpg;w=960",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  }
+ ]
+}

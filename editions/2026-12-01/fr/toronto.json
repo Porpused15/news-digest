@@ -1,0 +1,243 @@
+{
+ "format": 4,
+ "date": "2026-12-01",
+ "edition": "toronto",
+ "name": "Greater Toronto Area",
+ "scanned": 1290,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Live test run (DeepSeek), not reviewed",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "La police de York démantèle un réseau présumé de meurtres à forfait et arrête 11 personnes",
+   "summary": "La Police régionale de York affirme avoir arrêté 11 personnes et démantelé ce qu'elle décrit comme un réseau présumé de meurtres à forfait. Selon la police, des membres d'une organisation criminelle auraient utilisé des applications de messagerie chiffrée pour embaucher de jeunes personnes afin de commettre des meurtres, des enlèvements, des incendies criminels et des invasions de domicile en Ontario. Un homme déjà accusé dans l'enquête de corruption policière Project South figure parmi les personnes accusées.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Aaron D'Andrea",
+     "title": "Alleged murder-for-hire network dismantled, 11 arrested: York police",
+     "link": "https://globalnews.ca/news/12171195/york-police-project-playmaker-murder-for-hire/",
+     "angle": "annonce initiale de l'arrestation de 11 personnes par la police de York",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/11/Project-Playmaker-2.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "11 arrested as part of York police probe into alleged murder-for-hire network",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/11-arrested-as-part-of-york-police-probe-into-alleged-murder-for-hire-network/article_7d90f7c6-9354-5c74-8c8f-ab7905ff9ee5.html",
+     "angle": "version courte de l'annonce, sans détails",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Man arrested in Project South corruption probe among 11 charged in ‘murder-for-hire’ investigation",
+     "link": "https://www.thepeterboroughexaminer.com/news/crime/york-police-to-unveil-results-of-major-murder-for-hire-investigation-today/article_70b1dd9b-f967-563e-bf48-f0be07b8a2a6.html",
+     "angle": "insiste sur le lien avec l'enquête Project South",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Police charge 11 in murder-for-hire investigation, including man tied to Project South corruption probe",
+     "link": "https://www.cbc.ca/news/canada/toronto/police-project-playmaker-investigation-project-south-9.7442508?cmp=rss",
+     "angle": "précise les accusations et le lien avec Project South",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3ae4d7b6-a2d0-427f-b655-5d2a77698fb0,1796064135234/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Crimes aux enchères : jusqu’à 200 000 $ pour un meurtre dans un réseau où tout s’achetait",
+     "link": "https://ici.radio-canada.ca/article/info/2304118/marche-noir-crimes-vendus-encheres",
+     "angle": "détaille les sommes demandées, jusqu'à 200 000 $ pour un meurtre",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/meurtre-issam-saad-richmond-hill-2025.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Codi Wilson",
+     "title": "$5K for home invasions, $50K for kidnappings: Police detail how alleged murder-for-hire ring functioned",
+     "link": "https://www.ctvnews.ca/toronto/local/york/article/an-allege-murder-for-hire-network-paid-young-people-to-carry-out-violent-crimes-here-is-what-we-know/",
+     "angle": "détaille les tarifs par crime et le recours à de jeunes exécutants",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/GOLTABUBEZGWLIPXLH7JCMWNKU.jpg?auth=bccc79b53dbe9a85e5e18e8548ee83bccb22b671265a2f8d9f8ecd394ec08fd7&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "84 personnes arrêtées puis libérées lors d'un événement à Toronto organisé par un groupe sur la liste terroriste",
+   "summary": "La police de Toronto a mis fin à un événement au centre-ville et arrêté 84 personnes, qui ont ensuite été libérées, selon les autorités. L'événement aurait été organisé par le groupe Masar Badil, présenté comme un alias de Samidoun, ajouté à la liste des entités terroristes du Canada six jours plus tôt.",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Police arrest, release 84 at Toronto event allegedly organized by terrorist entity",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/police-arrest-release-84-at-toronto-event-allegedly-organized-by-terrorist-entity/article_59f32f8d-d353-5ba0-ab35-ae2f0255cf33.html",
+     "angle": "résumé de l'arrestation et de la libération des 84 personnes",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Rafle policière sur une conférence propalestinienne : qui est Masar Badil, alias Samidoun?",
+     "link": "https://ici.radio-canada.ca/article/info/2304135/rafle-conference-propalestinienne-toronto-masar-badil-samidoun",
+     "angle": "présente Masar Badil et sa désignation terroriste",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/horizontal-71854.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "C’est quoi Masar Badil?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10823495/c-est-quoi-masar-badil",
+     "angle": "explique ce qu'est Masar Badil",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/arrestation-masar-badil-toronto.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "84 personnes arrêtées à un événement qui aurait été organisé par une entité terroriste",
+     "link": "https://ici.radio-canada.ca/article/info/2304001/toronto-arrestations-masar-badil-samidoun-entite-terroriste",
+     "angle": "version francophone de l'annonce de la police de Toronto",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/arrestation-masar-badil-toronto.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Alex Arsenych",
+     "title": "84 arrested after police shut down Toronto event allegedly organized by group on Ottawa’s terrorist list",
+     "link": "https://www.ctvnews.ca/toronto/article/84-arrested-after-police-shut-down-toronto-event-allegedly-organized-by-group-on-ottawas-terrorist-list/",
+     "angle": "confirme les arrestations et libérations par la police",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/HS5P4JIMEZHQ7B52YTW6VGCVZ4.jpeg?auth=39425dceb5dc95fae1804624fbd65d83c000ae59bd4269d504345a85e975c05c&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "Uday Rana",
+     "title": "What is Masar Badil, group at the centre of disrupted Toronto event?",
+     "link": "https://globalnews.ca/news/12171413/masar-badil-toronto-police-event/",
+     "angle": "se concentre sur l'identité et le statut du groupe Masar Badil",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/11/Masar-Badil-Toronto-Police-event.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Les cours d'autodéfense de Toronto connaissent une hausse d'intérêt après des invasions de domicile",
+   "summary": "Des instructeurs d'autodéfense de Toronto disent constater un « pic soudain » de personnes cherchant à se protéger chez elles après deux invasions de domicile violentes dans la ville.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Alex Arsenych",
+     "title": "‘Felt unprotected’: Toronto self-defence instructors see rise in interest following home invasions",
+     "link": "https://www.ctvnews.ca/toronto/article/felt-unprotected-toronto-self-defence-instructors-see-rise-in-interest-following-home-invasions/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/K6LFJYWSEL32P43ETQJCXDY5VY.jpg?auth=2bcfaab7e66777fef813a95fd190a479c83ec625897a5659ea72380b20b4ad9e&smart=true&width=1400&height=933",
+     "image_credit": "Chris Young"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Toronto aurait besoin de plus de 100 employés supplémentaires pour gérer ses poubelles de rue",
+   "summary": "La Ville de Toronto se prépare à prendre en charge la gestion de ses poubelles de rue lorsque le contrat avec Astral Media Outdoor expirera l'an prochain. Un nouveau rapport du personnel indique que cette prise en charge nécessitera des véhicules spécialisés et l'embauche de plus de personnes, malgré un récent gel des embauches dû à des difficultés budgétaires.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Isaac Callan",
+     "title": "Toronto will need to add 100-plus more staff for its plan to take over litter bins: report",
+     "link": "https://www.cbc.ca/news/canada/toronto/toronto-street-bin-takeover-9.7442050?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/96d594cc-f695-4346-9646-140daf650056,1772586697477/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Sudine Riley affirme avoir été détenue violemment et injustement par des agents",
+   "summary": "Selon un titre, Sudine Riley affirme que des agents l'ont détenue de façon violente et injustifiée.",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Sudine Riley says officers violently and wrongly detained her",
+     "link": "https://www.thepeterboroughexaminer.com/news/drps-facing-7-1m-lawsuit-over-alleged-lawyer-assault/article_27cb9a0e-abc6-53d6-a1f3-fba527149359.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  }
+ ]
+}

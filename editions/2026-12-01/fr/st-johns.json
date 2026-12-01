@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-01",
+ "edition": "st-johns",
+ "name": "St. John's & Eastern Newfoundland",
+ "scanned": 1290,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Live test run (DeepSeek), not reviewed",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le courant est rétabli après une panne qui a touché plus de 40 000 clients dans la région de St. John's",
+   "summary": "Une panne non planifiée a privé d'électricité plus de 40 000 clients dans la région métropolitaine de St. John's pendant moins d'une heure avant que le courant ne soit rétabli. La cause de la panne fait toujours l'objet d'une enquête.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Power back online after trip caused widespread outage across St. John’s metro area",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/newfoundland-power-outage-9.7441970?cmp=rss",
+     "angle": "rapporte le rétablissement du courant et la durée de la panne de moins d'une heure",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4384980,1699615786000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "UPDATED: Power restored after outage affected tens of thousands of customers on the Avalon Peninsula",
+     "link": "https://thetelegram.com/news/significant-power-outage-affecting-tens-of-thousands-of-customers-on-the-avalon-peninsula/",
+     "angle": "souligne l'ampleur de la panne sur la péninsule d'Avalon et la mise à jour de la situation",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2017/12/power-lines-2610718.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Beth Fagan",
+     "title": "Update: Power Restored in Metro; Cause of Outage Under Investigation",
+     "link": "https://vocm.com/2026/11/30/major-power-outage-affecting-metro-mount-pearl/",
+     "angle": "précise que la cause est sous enquête",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/11/allandale-road-power-outage.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "st-johns"
+   ]
+  }
+ ]
+}
