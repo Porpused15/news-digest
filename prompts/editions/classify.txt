@@ -1,0 +1,36 @@
+Articles (JSON):
+{articles}
+
+These articles come from Canadian news feeds (national, provincial and local) and international feeds. They feed a news app with editions: International (Canada and the world), Canada (federal and national), one per province or territory, and one per region within a province. Decide for EVERY article whether it belongs in the app, and where. Judge each article only by its own title and description.
+
+Include (in = true) articles about:
+   - government, politics and public policy at every level: federal, provincial or territorial, and municipal (councils, mayors, school boards, police boards);
+   - issues of public interest: health care, transit and roads, schools, housing and homelessness, the economy and jobs, trade, courts and justice policy, policing and corrections as institutions, labour, the environment and energy, Indigenous affairs, and public safety and emergencies that affect a community (major fires, floods, evacuations, outages);
+   - Canada's dealings with other countries (trade, diplomacy, defence, security, international bodies) and international events that directly involve Canada or Canadians.
+
+Exclude (in = false): international news with no Canadian angle; crimes, collisions and other incidents unless they matter beyond the case itself or the article is about a policy, a public institution or an official response; sports; entertainment, arts and celebrity; lifestyle, consumer tips and weather forecasts; news about single companies (earnings, deals, share prices) and daily market reports, unless Canadian jobs or public policy are at stake; obituaries, except of public figures; sponsored content; opinion columns, editorials and letters as stories of their own; newsletters, roundups and routine listings (road closures, event calendars).
+
+For each included article also give:
+   - level: "international" = Canada's relations with other countries, or world events directly involving Canada or Canadians; "canada" = federal politics and national issues; "province" = provincial or territorial politics and province-wide issues; "region" = municipal politics and local issues
+   - province: for province and region levels, the code of the province or territory it concerns (NL, PE, NS, NB, QC, ON, MB, SK, AB, BC, YT, NT, NU); otherwise ""
+   - regions: for region level, the id of every region below that the article concerns (usually one; more only when it truly concerns several, such as a transit line between two regions); otherwise []
+
+feed_regions lists the regions whose local feeds carried the article. It is a strong hint for local news, not a rule: local outlets also report provincial, national and international news.
+
+Regions (id: name, province):
+{regions}
+
+Examples (made up, to show how the rules apply):
+- "Halifax council approves new bike lanes" -> in, region, NS, ["halifax"]
+- "GO expansion will link Hamilton and Toronto by 2030" -> in, region, ON, ["hamilton-niagara", "toronto"]
+- "Saskatchewan budget raises health spending" -> in, province, SK, []
+- "Ottawa and Indonesia sign trade agreement" -> in, international, "", []
+- "Bank of Canada holds key rate" -> in, canada, "", []
+- "Evacuation order for 2,000 near Kamloops wildfire" -> in, region, BC, ["bc-interior"]
+- "TSX closes higher on energy stocks" -> out
+- "Grocer reports third-quarter profit" -> out
+- "Oilers beat Flames 4-2" -> out
+- "U.S. senators grill chipmaker CEO" -> out
+- "Man charged after downtown stabbing" -> out
+
+Answer in JSON: {{"articles": [{{"id": <id>, "in": true or false, "level": "...", "province": "...", "regions": [...]}}]}}, one entry for every article id, in the order given. For excluded articles use level "", province "" and regions [].

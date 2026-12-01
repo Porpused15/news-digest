@@ -1,0 +1,13 @@
+Articles (JSON):
+{articles}
+
+These articles were selected for the {scope} part of a Canadian news app. Group them into stories, one story per event or issue. Put an event's follow-ups, reactions and analysis in the same story (for example, a report and a minister's reply to it), across outlets and languages. Keep different events in separate stories, even when they share a theme, a topic, a place or the same politicians: two separate defence announcements are two stories, and a bill and an unrelated announcement by the same minister are two stories. When unsure whether two articles report the same event, keep them apart. Every article belongs to exactly one story.
+
+For each story give:
+   - event: the one event or issue the story is about, in a few words (if you need "and" to describe it, it is probably two stories)
+   - article_ids: the ids of its articles
+   - topic: the single best fit from: {topics}. Politics topics follow the level of government. Canada's relations with other countries go under Foreign affairs & defence. Jails, courts and corrections go under Justice & policing. Fires, floods and other emergencies go under Public safety.
+
+Order stories from most to least significant for the public.
+
+Answer in JSON: {{"stories": [{{"event": "...", "article_ids": [...], "topic": "..."}}]}}

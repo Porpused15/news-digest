@@ -1,0 +1,392 @@
+#!/usr/bin/env python3
+"""Editions run: today's articles for every edition, sorted, grouped and written by DeepSeek.
+
+  1. Fetch the national and international feeds and every region's feeds (regions/regions.json).
+  2. Sort (prompts/editions/classify.txt, batches): keep or drop each article; level
+     (international, canada, province, region), province, and every region it concerns.
+  3. Group (group.txt): one call per scope (International, Canada, each province with its
+     regions); a story is a region story when most of its articles are regional, and then
+     goes into every region its articles name (docs/editions.md, decision 1).
+  4. Write (write.txt): headline, summary and per-article notes, once per story and language.
+  5. Publish into editions/: every level's file for the day, then regions.json, index.json last.
+
+Needs: feedparser (sudo apt install python3-feedparser) and DEEPSEEK_API_KEY in the environment
+    read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY
+    python3 editions_run.py                      # English and French
+    python3 editions_run.py --languages en       # English only
+Working files (articles, sort answers, stories) go to runs/<date>/ for checking.
+"""
+import argparse
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import fetching
+import sitemap
+
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / "editions"
+PROMPTS = ROOT / "prompts" / "editions"
+TZ = ZoneInfo("America/Toronto")
+API = os.environ.get("DEEPSEEK_API_URL", "https://api.deepseek.com/chat/completions")  # override: tests
+MODEL = "deepseek-flash"
+
+# National and international sources (each checked against robots.txt, Dec 1 2026).
+NATIONAL = {
+    "CBC News": ["https://www.cbc.ca/webfeed/rss/rss-canada", "https://www.cbc.ca/webfeed/rss/rss-politics",
+                 "https://www.cbc.ca/webfeed/rss/rss-world", "https://www.cbc.ca/webfeed/rss/rss-business"],
+    "CTV News": ["https://www.ctvnews.ca/arc/outboundfeeds/rss/category/canada/",
+                 "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/",
+                 "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/world/"],
+    "The Globe and Mail": ["https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/",
+                           "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/",
+                           "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/",
+                           "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/economy/"],
+    "Global News": ["https://globalnews.ca/canada/feed/", "https://globalnews.ca/politics/feed/",
+                    "https://globalnews.ca/world/feed/"],
+    "National Post": ["https://nationalpost.com/news-sitemap.xml"],
+    "The Hub": ["https://thehub.ca/feed/"],
+    "iPolitics": ["https://ipolitics.ca/feed/"],
+    "Radio-Canada": ["https://ici.radio-canada.ca/info/rss/politique/en-continu",
+                     "https://ici.radio-canada.ca/info/rss/info/a-la-une",
+                     "https://ici.radio-canada.ca/info/rss/international/en-continu"],
+    "The Trillium": ["https://www.thetrillium.ca/rss"],
+    "TVO": ["https://feed.tvo.org/politics"],
+    "BBC": ["https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"],
+    "NBC News": ["https://feeds.nbcnews.com/nbcnews/public/world"],
+}
+# Regional feeds are labelled by edition ("CBC NS"); readers see the outlet.
+BRANDS = {"CBC": "CBC News", "CTV": "CTV News", "Global": "Global News", "CityNews": "CityNews",
+          "Radio-Canada": "Radio-Canada"}
+
+PROVINCES = {"NL": "Newfoundland and Labrador", "PE": "Prince Edward Island", "NS": "Nova Scotia",
+             "NB": "New Brunswick", "QC": "Quebec", "ON": "Ontario", "MB": "Manitoba", "SK": "Saskatchewan",
+             "AB": "Alberta", "BC": "British Columbia", "YT": "Yukon", "NT": "Northwest Territories",
+             "NU": "Nunavut"}
+TOPICS = ["Federal politics", "Provincial politics", "Municipal politics", "Foreign affairs & defence",
+          "Economy & trade", "Housing", "Transit & transportation", "Health", "Education", "Justice & policing",
+          "Environment & energy", "Labour", "Indigenous affairs", "Public safety", "Other public interest"]
+TOPICS_FR = dict(zip(TOPICS, [
+    "Politique fédérale", "Politique provinciale", "Politique municipale", "Affaires étrangères et défense",
+    "Économie et commerce", "Logement", "Transports", "Santé", "Éducation", "Justice et police",
+    "Environnement et énergie", "Travail", "Affaires autochtones", "Sécurité publique", "Autres sujets"]))
+LANGUAGE_NAMES = {"en": "English", "fr": "Canadian French"}
+SCOPE_NAMES = {"international": "International (Canada and the world)", "canada": "Canada (federal and national)"}
+
+USAGE = Counter()
+
+
+def brand(label: str) -> str:
+    first = label.split(" ", 1)[0]
+    return BRANDS.get(first, label) if " " in label else label
+
+
+# ------------------------------------------------------------------------------ DeepSeek
+
+def deepseek(prompt: str, effort: str, max_tokens: int = 32000) -> list:
+    """One JSON-mode call; returns the list inside the answer's object. Retries twice."""
+    key = os.environ.get("DEEPSEEK_API_KEY")
+    if not key:
+        sys.exit("Set DEEPSEEK_API_KEY first (read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY)")
+    body = {"model": MODEL, "messages": [{"role": "user", "content": prompt}], "max_tokens": max_tokens,
+            "response_format": {"type": "json_object"}}
+    if effort == "none":
+        body["thinking"] = {"type": "disabled"}
+    else:
+        body["thinking"] = {"type": "enabled"}
+        body["reasoning_effort"] = effort
+    req_body = json.dumps(body).encode()
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(API, req_body, {"Content-Type": "application/json",
+                                                         "Authorization": f"Bearer {key}"})
+            with urllib.request.urlopen(req, timeout=900) as r:
+                resp = json.loads(r.read())
+            u = resp.get("usage") or {}
+            USAGE["in_miss"] += u.get("prompt_cache_miss_tokens", u.get("prompt_tokens", 0))
+            USAGE["in_hit"] += u.get("prompt_cache_hit_tokens", 0)
+            USAGE["out"] += u.get("completion_tokens", 0)
+            USAGE["calls"] += 1
+            data = json.loads(resp["choices"][0]["message"].get("content") or "{}")
+            if isinstance(data, dict):
+                data = next((v for v in data.values() if isinstance(v, list)), [])
+            return data
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError) as e:
+            if isinstance(e, urllib.error.HTTPError) and e.code in (400, 401, 402):
+                raise SystemExit(f"DeepSeek refused the request: HTTP {e.code} {e.read()[:300]!r}")
+            print(f"  DeepSeek call failed ({e}); {'retrying' if attempt < 2 else 'giving up'}", file=sys.stderr)
+            time.sleep(10 * (attempt + 1))
+    return []
+
+
+def cost_estimate() -> str:
+    """deepseek-flash list prices (USD per million): input 0.15 (cache hit 0.003), output 0.60;
+    double at peak (weekdays 01-04 and 06-10 UTC). An estimate: check the platform's billing."""
+    now = datetime.now(timezone.utc)
+    peak = now.weekday() < 5 and (1 <= now.hour < 4 or 6 <= now.hour < 10)
+    usd = (USAGE["in_miss"] * 0.15 + USAGE["in_hit"] * 0.003 + USAGE["out"] * 0.60) / 1e6 * (2 if peak else 1)
+    return (f"{USAGE['calls']} calls, {USAGE['in_miss'] + USAGE['in_hit']:,} tokens in "
+            f"({USAGE['in_hit']:,} cached), {USAGE['out']:,} out: about ${usd:.2f}{' (peak price)' if peak else ''}")
+
+
+# ------------------------------------------------------------------------------ Steps
+
+def fetch(regions):
+    feeds, hint = {}, {}
+    for r in regions:  # regional feeds first: an article both carry keeps its region hint
+        for f in r["feeds"]:
+            feeds.setdefault(f["outlet"], [])
+            if f["url"] not in feeds[f["outlet"]]:
+                feeds[f["outlet"]].append(f["url"])
+            hint.setdefault(f["outlet"], set()).add(r["id"])
+    for o, urls in NATIONAL.items():
+        feeds.setdefault(o, []).extend(u for u in urls if u not in feeds.get(o, []))
+    print(f"Fetching {sum(map(len, feeds.values()))} feeds from {len(feeds)} sources ...", flush=True)
+    items, errors, _ = fetching.fetch_items(feeds, 24)
+    for it in items:
+        it["feed_regions"] = sorted(hint.get(it["outlet"], ()))
+        it["outlet"] = brand(it["outlet"])
+        it["also_in"] = sorted({brand(o) for o in it["also_in"]} - {it["outlet"]})
+    return items, errors
+
+
+def classify(items, regions, batch):
+    region_lines = "\n".join(f"{r['id']}: {r['name']}, {'/'.join(r['provinces'])}" for r in regions)
+    template = (PROMPTS / "classify.txt").read_text(encoding="utf-8")
+
+    def run(chunk_ids):
+        arts = [{"id": i, "outlet": items[i]["outlet"], "feed_regions": items[i]["feed_regions"],
+                 "title": items[i]["title"], "description": items[i]["description"]} for i in chunk_ids]
+        out = deepseek(template.format(articles=json.dumps(arts, ensure_ascii=False), regions=region_lines), "low")
+        return {d.get("id"): d for d in out if isinstance(d, dict)}
+
+    chunks = [list(range(len(items)))[b:b + batch] for b in range(0, len(items), batch)]
+    print(f"Sorting {len(items)} articles in {len(chunks)} batches ...", flush=True)
+    answers = {}
+    with ThreadPoolExecutor(6) as pool:
+        for a in pool.map(run, chunks):
+            answers.update(a)
+    return answers
+
+
+def place(ans, items, i, regions_by_id):
+    """Clean up one sort answer: (level, province, region ids) or None when dropped."""
+    a = ans.get(i)
+    if not a or a.get("in") is not True:
+        return None
+    level = a.get("level")
+    prov = (a.get("province") or "").upper()
+    regs = [r for r in a.get("regions") or [] if r in regions_by_id]
+    if level == "region":
+        if not regs:  # fall back on the feeds that carried it, within the province
+            regs = [r for r in items[i]["feed_regions"] if prov in regions_by_id[r]["provinces"]]
+        if prov not in PROVINCES and regs:
+            prov = regions_by_id[regs[0]]["provinces"][0]
+        regs = [r for r in regs if prov in regions_by_id[r]["provinces"]]
+        if not regs:
+            level = "province"
+    if level in ("province", "region") and prov not in PROVINCES:
+        level = "canada"
+    if level not in ("international", "canada", "province", "region"):
+        level = "canada"
+    return level, (prov if level in ("province", "region") else ""), (regs if level == "region" else [])
+
+
+def group(items, placed, regions_by_id):
+    """Stories per scope, in significance order: {scope, files, topic, event, ids}."""
+    scopes = {}
+    for i, (level, prov, _) in placed.items():
+        scopes.setdefault(level if level in ("international", "canada") else prov, []).append(i)
+    template = (PROMPTS / "group.txt").read_text(encoding="utf-8")
+
+    def run(scope):
+        ids = scopes[scope]
+        arts = [{"id": i, "outlet": items[i]["outlet"], "level": placed[i][0], "regions": placed[i][2],
+                 "title": items[i]["title"], "description": items[i]["description"]} for i in ids]
+        name = SCOPE_NAMES.get(scope) or f"{PROVINCES[scope]} (province and its regions)"
+        out = deepseek(template.format(articles=json.dumps(arts, ensure_ascii=False), scope=name,
+                                       topics=", ".join(TOPICS)), "low")
+        stories, used = [], set()
+        for g in out:
+            sids = [i for i in dict.fromkeys(g.get("article_ids") or []) if i in ids and i not in used]
+            if sids:
+                used.update(sids)
+                stories.append({"event": g.get("event", ""), "ids": sids,
+                                "topic": g.get("topic") if g.get("topic") in TOPICS else "Other public interest"})
+        stories += [{"event": "", "ids": [i], "topic": "Other public interest"} for i in ids if i not in used]
+        for st in stories:
+            st["scope"] = scope
+            st["files"] = files_for(scope, st["ids"], placed, regions_by_id)
+        return stories
+
+    print(f"Grouping {len(placed)} kept articles in {len(scopes)} scopes ...", flush=True)
+    with ThreadPoolExecutor(6) as pool:
+        return [st for res in pool.map(run, list(scopes)) for st in res]
+
+
+def files_for(scope, ids, placed, regions_by_id):
+    """Which level files a story goes into. In a province: a region story (most of its articles
+    regional) goes into every region they name; a region that is the whole province (PEI, the
+    territories) has no file of its own, so its stories go to the province's."""
+    if scope in ("international", "canada"):
+        return [scope]
+    regional = [i for i in ids if placed[i][0] == "region"]
+    if len(regional) * 2 <= len(ids):
+        return [scope.lower()]
+    regs = list(dict.fromkeys(r for i in regional for r in placed[i][2]))
+    files = [r for r in regs if not regions_by_id[r]["whole_province"]]
+    return files or [scope.lower()]
+
+
+def fix_slug_titles(items, stories):
+    """Torstar's sitemaps have no headlines (sorting used the URL slug): fetch the page's own
+    headline for kept articles; drop an article whose headline can't be had, and an empty story."""
+    for st in stories:
+        for i in list(st["ids"]):
+            if items[i].pop("title_from_slug", False):
+                title = sitemap.page_title(fetching.polite_get, items[i]["link"])
+                if title:
+                    items[i]["title"] = title
+                else:
+                    st["ids"].remove(i)
+    return [st for st in stories if st["ids"]]
+
+
+def write(items, stories, lang):
+    """Fills st["text"][lang] = (headline, summary, {id: note}). One call per scope."""
+    template = (PROMPTS / "write.txt").read_text(encoding="utf-8")
+    by_scope = {}
+    for st in stories:
+        by_scope.setdefault(st["scope"], []).append(st)
+
+    def run(scope):
+        sts = by_scope[scope]
+        payload = [{"story": n, "articles": [
+            {"id": i, "outlet": items[i]["outlet"], "author": items[i]["author"], "title": items[i]["title"],
+             "description": items[i]["description"]} for i in st["ids"]]} for n, st in enumerate(sts)]
+        out = deepseek(template.format(stories=json.dumps(payload, ensure_ascii=False),
+                                       language=LANGUAGE_NAMES[lang]), "none")
+        got = {w.get("story"): w for w in out if isinstance(w, dict)}
+        for n, st in enumerate(sts):
+            w = got.get(n)
+            if w and w.get("headline"):
+                notes = {x.get("id"): x.get("angle", "") for x in w.get("notes") or [] if isinstance(x, dict)}
+                st.setdefault("text", {})[lang] = (w["headline"], w.get("summary", ""), notes)
+
+    with ThreadPoolExecutor(6) as pool:
+        list(pool.map(run, list(by_scope)))
+
+
+def publish(date, items, stories, regions, langs, scanned, note):
+    """Every level's file for the day (empty when nothing), regions.json, then index.json."""
+    ids = ["international", "canada"] + [p.lower() for p in PROVINCES] + \
+          [r["id"] for r in regions if not r["whole_province"]]
+    names = {"international": "International", "canada": "Canada", **{p.lower(): n for p, n in PROVINCES.items()},
+             **{r["id"]: r["name"] for r in regions}}
+    for lang in langs:
+        day = OUT / date / lang
+        day.mkdir(parents=True, exist_ok=True)
+        per_file = {fid: [] for fid in ids}
+        for st in stories:
+            if lang not in st.get("text", {}):
+                continue  # not written: left out rather than shown without a headline
+            headline, summary, notes = st["text"][lang]
+            regs = [f for f in st["files"] if f not in ("international", "canada") and f.upper() not in PROVINCES]
+            doc = {"topic": TOPICS_FR.get(st["topic"], st["topic"]) if lang == "fr" else st["topic"],
+                   "headline": headline, "summary": summary,
+                   "articles": [{"outlet": items[i]["outlet"], "author": items[i]["author"],
+                                 "title": items[i]["title"], "link": items[i]["link"],
+                                 "angle": notes.get(i, ""), "also_in": items[i]["also_in"],
+                                 "image": items[i].get("image", ""), "image_credit": items[i].get("image_credit", "")}
+                                for i in st["ids"]]}
+            if regs:
+                doc["regions"] = regs
+            for f in st["files"]:
+                per_file[f].append(doc)
+        topic_order = [TOPICS_FR[t] for t in TOPICS] if lang == "fr" else TOPICS
+        for fid, sts in per_file.items():
+            (day / f"{fid}.json").write_text(json.dumps(
+                {"format": 4, "date": date, "edition": fid, "name": names[fid], "scanned": scanned,
+                 "topic_order": topic_order, "test": note, "stories": sts}, ensure_ascii=False, indent=1),
+                encoding="utf-8")
+    (OUT / "regions.json").write_text(json.dumps({
+        "provinces": [{"code": c, "name": n} for c, n in PROVINCES.items()],
+        "regions": [{"id": r["id"], "name": r["name"], "short": r["short"], "provinces": r["provinces"],
+                     "whole_province": r["whole_province"]} for r in regions]},
+        ensure_ascii=False, indent=1), encoding="utf-8")
+    dates = sorted((p.name for p in OUT.iterdir() if p.is_dir()), reverse=True)
+    (OUT / "index.json").write_text(json.dumps({"dates": dates}, indent=1), encoding="utf-8")  # last
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--languages", default="en,fr")
+    ap.add_argument("--batch", type=int, default=250)
+    ap.add_argument("--articles", help="reuse a run's runs/<date>/articles.json instead of fetching")
+    ap.add_argument("--note", default="Live test run (DeepSeek), not reviewed",
+                    help='shown in the app\'s banner; "" for none')
+    a = ap.parse_args()
+    langs = [x.strip() for x in a.languages.split(",") if x.strip() in LANGUAGE_NAMES]
+    if not os.environ.get("DEEPSEEK_API_KEY"):
+        sys.exit("Set DEEPSEEK_API_KEY first (read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY)")
+
+    regions = json.loads((ROOT / "regions" / "regions.json").read_text(encoding="utf-8"))["regions"]
+    count = Counter(p for r in regions for p in r["provinces"])
+    for r in regions:
+        r["whole_province"] = len(r["provinces"]) == 1 and count[r["provinces"][0]] == 1
+    regions_by_id = {r["id"]: r for r in regions}
+    date = datetime.now(TZ).strftime("%Y-%m-%d")
+    run_dir = ROOT / "runs" / date
+    run_dir.mkdir(parents=True, exist_ok=True)
+    t0 = time.monotonic()
+
+    if a.articles:
+        saved = json.loads(Path(a.articles).read_text(encoding="utf-8"))
+        items, errors = saved["items"], saved["errors"]
+    else:
+        items, errors = fetch(regions)
+        (run_dir / "articles.json").write_text(json.dumps({"items": items, "errors": errors}, ensure_ascii=False,
+                                                          indent=1), encoding="utf-8")
+    print(f"  {len(items)} articles, {len(errors)} feed errors ({round(time.monotonic() - t0)} s)", flush=True)
+    if len(items) < 200:
+        sys.exit("Too few articles: not published.")
+
+    answers = classify(items, regions, a.batch)
+    placed = {i: p for i in range(len(items)) if (p := place(answers, items, i, regions_by_id))}
+    unanswered = sum(1 for i in range(len(items)) if i not in answers)
+    print(f"  kept {len(placed)} ({dict(Counter(p[0] for p in placed.values()))}), {unanswered} unanswered "
+          f"({round(time.monotonic() - t0)} s)", flush=True)
+    # A failed step must not publish: empty files would replace a good edition.
+    if unanswered > len(items) * 0.2:
+        sys.exit(f"{unanswered} of {len(items)} articles unanswered by the sort: not published.")
+
+    stories = group(items, placed, regions_by_id)
+    print(f"  {len(stories)} stories ({round(time.monotonic() - t0)} s)", flush=True)
+    stories = fix_slug_titles(items, stories)
+    for lang in langs:
+        print(f"Writing {lang} ...", flush=True)
+        write(items, stories, lang)
+    (run_dir / "stories.json").write_text(json.dumps(
+        {"answers": {str(k): v for k, v in answers.items()}, "placed": {str(k): v for k, v in placed.items()},
+         "stories": stories}, ensure_ascii=False, indent=1, default=list), encoding="utf-8")
+
+    unwritten = {lang: sum(1 for st in stories if lang not in st.get("text", {})) for lang in langs}
+    if any(n > len(stories) * 0.2 for n in unwritten.values()):
+        sys.exit(f"Unwritten stories {unwritten} of {len(stories)}: not published. "
+                 f"Rerun with --articles {run_dir / 'articles.json'}")
+    publish(date, items, stories, regions, langs, len(items), a.note or None)
+    print(f"Published editions/{date} ({', '.join(langs)}) in {round(time.monotonic() - t0)} s; "
+          f"unwritten stories: {unwritten}")
+    print("DeepSeek:", cost_estimate())
+
+
+if __name__ == "__main__":
+    main()
