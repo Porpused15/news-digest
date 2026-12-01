@@ -12,6 +12,10 @@ DeepSeek API (key read from an environment variable, never stored):
     python3 compare/local_llm_test.py --deepseek --thinking-effort none
     python3 compare/local_llm_test.py --deepseek --thinking-effort low
     python3 compare/local_llm_test.py --deepseek --prompt select --thinking-effort none   # sorting only
+
+DeepSeek through OpenRouter (same flags, key in OPENROUTER_API_KEY):
+    read -s OPENROUTER_API_KEY && export OPENROUTER_API_KEY
+    python3 compare/local_llm_test.py --openrouter --prompt select --thinking-effort none
 """
 import argparse, json, os, time, urllib.error, urllib.request
 from pathlib import Path
@@ -47,14 +51,18 @@ def main():
     ap.add_argument("--name", default=None, help="label in the results (default qwen-<prompt>[-think])")
     ap.add_argument("--max-tokens", type=int, default=16000)
     ap.add_argument("--deepseek", action="store_true", help="DeepSeek API instead of llama-server")
-    ap.add_argument("--model", default="deepseek-flash")
+    ap.add_argument("--openrouter", action="store_true", help="DeepSeek through OpenRouter")
+    ap.add_argument("--model", default=None, help="default deepseek-flash (DeepSeek) or "
+                    "~deepseek/deepseek-flash-latest (OpenRouter)")
     ap.add_argument("--thinking-effort", default="none", choices=["none", "low", "high", "max"],
                     help="DeepSeek only: none = thinking disabled")
     a = ap.parse_args()
-    if a.deepseek:
+    remote = a.deepseek or a.openrouter
+    if remote:
         if a.url == "http://127.0.0.1:8080":
-            a.url = "https://api.deepseek.com"
-        name = a.name or f"{a.model}-{a.prompt}-think-{a.thinking_effort}"
+            a.url = "https://openrouter.ai/api/v1" if a.openrouter else "https://api.deepseek.com"
+        a.model = a.model or ("~deepseek/deepseek-flash-latest" if a.openrouter else "deepseek-flash")
+        name = a.name or f"{'openrouter-' if a.openrouter else ''}deepseek-{a.prompt}-think-{a.thinking_effort}"
     else:
         name = a.name or f"qwen-{a.prompt}" + ("-think" if a.think else "")
 
@@ -73,10 +81,11 @@ def main():
         "chat_template_kwargs": {"enable_thinking": a.think},
     }
     key = None
-    if a.deepseek:
-        key = os.environ.get("DEEPSEEK_API_KEY")
+    if remote:
+        var = "OPENROUTER_API_KEY" if a.openrouter else "DEEPSEEK_API_KEY"
+        key = os.environ.get(var)
         if not key:
-            raise SystemExit("Set DEEPSEEK_API_KEY first (read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY)")
+            raise SystemExit(f"Set {var} first (read -s {var} && export {var})")
         body = {
             "model": a.model,
             "messages": [{"role": "user", "content": prompt + (DEEPSEEK_GROUPS_FORMAT if a.prompt.startswith("select")
@@ -84,12 +93,15 @@ def main():
             "max_tokens": max(a.max_tokens, 32000),
             "response_format": {"type": "json_object"},  # no JSON-schema mode on DeepSeek
         }
-        if a.thinking_effort == "none":
+        if a.openrouter:  # OpenRouter's own reasoning switch, passed on to the provider
+            body["reasoning"] = ({"enabled": False} if a.thinking_effort == "none"
+                                 else {"effort": a.thinking_effort if a.thinking_effort != "max" else "high"})
+        elif a.thinking_effort == "none":
             body["thinking"] = {"type": "disabled"}
         else:
             body["thinking"] = {"type": "enabled"}
             body["reasoning_effort"] = a.thinking_effort
-    endpoint = a.url.rstrip("/") + ("/chat/completions" if a.deepseek else "/v1/chat/completions")
+    endpoint = a.url.rstrip("/") + ("/chat/completions" if remote else "/v1/chat/completions")
     print(f"{len(items)} articles, prompt {len(prompt):,} chars, thinking {'on' if a.think else 'off'}; "
           f"sending to {endpoint} ...", flush=True)
     t0 = time.monotonic()
@@ -97,7 +109,7 @@ def main():
         resp = post(endpoint, body, timeout=3 * 3600, key=key)
     except urllib.error.HTTPError as e:
         print(f"HTTP {e.code}: {e.read().decode(errors='replace')[:500]}")
-        if a.deepseek:
+        if remote:
             return
         print("Retrying with the older schema form ...", flush=True)
         body["response_format"] = {"type": "json_object", "schema": SCHEMA}
@@ -108,7 +120,7 @@ def main():
     out = ROOT / "out"; out.mkdir(exist_ok=True)
     try:
         raw = json.loads(text)
-        if isinstance(raw, dict):  # DeepSeek's JSON mode returns an object: take its list
+        if isinstance(raw, dict):  # JSON-object mode returns an object: take its list
             raw = next((v for v in raw.values() if isinstance(v, list)), [])
     except Exception as e:
         (out / f"{name}_raw.txt").write_text(text, encoding="utf-8")
