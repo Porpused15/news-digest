@@ -1,0 +1,428 @@
+{
+ "provinces": [
+  {
+   "code": "NL",
+   "name": "Newfoundland and Labrador"
+  },
+  {
+   "code": "PE",
+   "name": "Prince Edward Island"
+  },
+  {
+   "code": "NS",
+   "name": "Nova Scotia"
+  },
+  {
+   "code": "NB",
+   "name": "New Brunswick"
+  },
+  {
+   "code": "QC",
+   "name": "Quebec"
+  },
+  {
+   "code": "ON",
+   "name": "Ontario"
+  },
+  {
+   "code": "MB",
+   "name": "Manitoba"
+  },
+  {
+   "code": "SK",
+   "name": "Saskatchewan"
+  },
+  {
+   "code": "AB",
+   "name": "Alberta"
+  },
+  {
+   "code": "BC",
+   "name": "British Columbia"
+  },
+  {
+   "code": "YT",
+   "name": "Yukon"
+  },
+  {
+   "code": "NT",
+   "name": "Northwest Territories"
+  },
+  {
+   "code": "NU",
+   "name": "Nunavut"
+  }
+ ],
+ "regions": [
+  {
+   "id": "st-johns",
+   "name": "St. John's & Eastern Newfoundland",
+   "short": "St. John's",
+   "provinces": [
+    "NL"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "western-nl-labrador",
+   "name": "Corner Brook, Western Newfoundland & Labrador",
+   "short": "Western NL & Labrador",
+   "provinces": [
+    "NL"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "pei",
+   "name": "Prince Edward Island",
+   "short": "Prince Edward Island",
+   "provinces": [
+    "PE"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "halifax",
+   "name": "Halifax & Mainland Nova Scotia",
+   "short": "Halifax",
+   "provinces": [
+    "NS"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "cape-breton",
+   "name": "Cape Breton",
+   "short": "Cape Breton",
+   "provinces": [
+    "NS"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "fredericton",
+   "name": "Fredericton & Western New Brunswick",
+   "short": "Fredericton",
+   "provinces": [
+    "NB"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "saint-john",
+   "name": "Saint John & Southern New Brunswick",
+   "short": "Saint John",
+   "provinces": [
+    "NB"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "moncton",
+   "name": "Moncton & Eastern/Northern New Brunswick",
+   "short": "Moncton",
+   "provinces": [
+    "NB"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "bas-saint-laurent-gaspesie",
+   "name": "Bas-Saint-Laurent & Gaspésie",
+   "short": "Bas-Saint-Laurent–Gaspésie",
+   "provinces": [
+    "QC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "quebec-city",
+   "name": "Québec City & Chaudière-Appalaches",
+   "short": "Québec City",
+   "provinces": [
+    "QC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "sherbrooke",
+   "name": "Sherbrooke & Eastern Townships",
+   "short": "Sherbrooke",
+   "provinces": [
+    "QC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "trois-rivieres",
+   "name": "Trois-Rivières, Mauricie & Centre-du-Québec",
+   "short": "Trois-Rivières",
+   "provinces": [
+    "QC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "montreal",
+   "name": "Greater Montréal, Montérégie, Laval, Lanaudière & Laurentides",
+   "short": "Montréal",
+   "provinces": [
+    "QC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "abitibi",
+   "name": "Abitibi-Témiscamingue & Nord-du-Québec",
+   "short": "Abitibi-Témiscamingue",
+   "provinces": [
+    "QC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "saguenay",
+   "name": "Saguenay–Lac-Saint-Jean",
+   "short": "Saguenay–Lac-Saint-Jean",
+   "provinces": [
+    "QC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "cote-nord",
+   "name": "Côte-Nord",
+   "short": "Côte-Nord",
+   "provinces": [
+    "QC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "ottawa-gatineau",
+   "name": "Ottawa–Gatineau & Eastern Ontario",
+   "short": "Ottawa–Gatineau",
+   "provinces": [
+    "ON",
+    "QC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "kingston",
+   "name": "Kingston & Quinte",
+   "short": "Kingston",
+   "provinces": [
+    "ON"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "peterborough",
+   "name": "Peterborough, Kawarthas & Northumberland",
+   "short": "Peterborough",
+   "provinces": [
+    "ON"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "toronto",
+   "name": "Greater Toronto Area",
+   "short": "GTA",
+   "provinces": [
+    "ON"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "hamilton-niagara",
+   "name": "Hamilton, Niagara & Brant",
+   "short": "Hamilton–Niagara",
+   "provinces": [
+    "ON"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "kitchener",
+   "name": "Kitchener-Waterloo, Guelph & Midwestern Ontario",
+   "short": "Kitchener-Waterloo",
+   "provinces": [
+    "ON"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "london",
+   "name": "London & Southwestern Ontario",
+   "short": "London",
+   "provinces": [
+    "ON"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "windsor",
+   "name": "Windsor-Essex & Chatham-Kent",
+   "short": "Windsor-Essex",
+   "provinces": [
+    "ON"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "barrie",
+   "name": "Barrie, Simcoe, Muskoka & Georgian Bay",
+   "short": "Barrie",
+   "provinces": [
+    "ON"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "northern-ontario",
+   "name": "Sudbury, North Bay, Timmins & Sault Ste. Marie",
+   "short": "Northeastern Ontario",
+   "provinces": [
+    "ON"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "thunder-bay",
+   "name": "Thunder Bay & Northwestern Ontario",
+   "short": "Thunder Bay",
+   "provinces": [
+    "ON"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "winnipeg",
+   "name": "Winnipeg, Interlake & Northern Manitoba",
+   "short": "Winnipeg",
+   "provinces": [
+    "MB"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "brandon",
+   "name": "Brandon & Westman",
+   "short": "Brandon",
+   "provinces": [
+    "MB"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "regina",
+   "name": "Regina & Southern Saskatchewan",
+   "short": "Regina",
+   "provinces": [
+    "SK"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "saskatoon",
+   "name": "Saskatoon & Northern Saskatchewan",
+   "short": "Saskatoon",
+   "provinces": [
+    "SK"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "calgary",
+   "name": "Calgary & Southern Alberta",
+   "short": "Calgary",
+   "provinces": [
+    "AB"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "red-deer",
+   "name": "Red Deer & Central Alberta",
+   "short": "Red Deer",
+   "provinces": [
+    "AB"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "edmonton",
+   "name": "Edmonton & Northern Alberta",
+   "short": "Edmonton",
+   "provinces": [
+    "AB"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "vancouver",
+   "name": "Metro Vancouver, Fraser Valley & Sea-to-Sky",
+   "short": "Vancouver",
+   "provinces": [
+    "BC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "victoria",
+   "name": "Victoria & Vancouver Island",
+   "short": "Victoria",
+   "provinces": [
+    "BC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "bc-interior",
+   "name": "Okanagan, Kamloops & Kootenays",
+   "short": "BC Interior",
+   "provinces": [
+    "BC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "northern-bc",
+   "name": "Prince George & Northern BC",
+   "short": "Northern BC",
+   "provinces": [
+    "BC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "yukon",
+   "name": "Yukon",
+   "short": "Yukon",
+   "provinces": [
+    "YT"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "nwt",
+   "name": "Northwest Territories",
+   "short": "Northwest Territories",
+   "provinces": [
+    "NT"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "nunavut",
+   "name": "Nunavut",
+   "short": "Nunavut",
+   "provinces": [
+    "NU"
+   ],
+   "whole_province": true
+  }
+ ]
+}

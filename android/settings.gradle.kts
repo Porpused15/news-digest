@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "NewsDigest"
-include(":app")
+include(":app", ":editions")

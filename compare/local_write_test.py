@@ -56,9 +56,12 @@ def main():
     if a.groups == "gold":
         sys.path.insert(0, str(ROOT))
         groups = list(importlib.import_module("gold_2026-11-24").CORE.values())
+        meta = [{} for _ in groups]
     else:
         res = json.loads(Path(a.groups).read_text(encoding="utf-8"))
         groups = [st["ids"] for st in res[a.variant]["stories"]]
+        # level and topic from the sorting run, carried through for make_edition.py
+        meta = [{"level": st.get("level"), "topic": st.get("topic")} for st in res[a.variant]["stories"]]
     name = a.name or ("qwen-write-" + ("gold" if a.groups == "gold" else a.variant)) + ("-think" if a.think else "")
 
     stories = [{"story": n, "articles": [
@@ -98,7 +101,7 @@ def main():
     result = []
     for n, ids in enumerate(groups):
         w = by_n.get(n, {})
-        result.append({"headline": w.get("headline", ""), "summary": w.get("summary", ""), "ids": ids,
+        result.append({**meta[n], "headline": w.get("headline", ""), "summary": w.get("summary", ""), "ids": ids,
                        "notes": {x["id"]: x["angle"] for x in w.get("notes", []) if "id" in x}})
     missing = [n for n in range(len(groups)) if n not in by_n]
     path = out / "local_results.json"

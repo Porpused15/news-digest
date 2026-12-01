@@ -4,6 +4,7 @@
   {
    "id": "st-johns",
    "name": "St. John's & Eastern Newfoundland",
+   "short": "St. John's",
    "provinces": [
     "NL"
    ],
@@ -237,6 +238,7 @@
   {
    "id": "western-nl-labrador",
    "name": "Corner Brook, Western Newfoundland & Labrador",
+   "short": "Western NL & Labrador",
    "provinces": [
     "NL"
    ],
@@ -382,6 +384,7 @@
   {
    "id": "pei",
    "name": "Prince Edward Island",
+   "short": "Prince Edward Island",
    "provinces": [
     "PE"
    ],
@@ -502,6 +505,7 @@
   {
    "id": "halifax",
    "name": "Halifax & Mainland Nova Scotia",
+   "short": "Halifax",
    "provinces": [
     "NS"
    ],
@@ -649,6 +653,7 @@
   {
    "id": "cape-breton",
    "name": "Cape Breton",
+   "short": "Cape Breton",
    "provinces": [
     "NS"
    ],
@@ -698,6 +703,7 @@
   {
    "id": "fredericton",
    "name": "Fredericton & Western New Brunswick",
+   "short": "Fredericton",
    "provinces": [
     "NB"
    ],
@@ -837,6 +843,7 @@
   {
    "id": "saint-john",
    "name": "Saint John & Southern New Brunswick",
+   "short": "Saint John",
    "provinces": [
     "NB"
    ],
@@ -915,6 +922,7 @@
   {
    "id": "moncton",
    "name": "Moncton & Eastern/Northern New Brunswick",
+   "short": "Moncton",
    "provinces": [
     "NB"
    ],
@@ -1067,6 +1075,7 @@
   {
    "id": "bas-saint-laurent-gaspesie",
    "name": "Bas-Saint-Laurent & Gaspésie",
+   "short": "Bas-Saint-Laurent–Gaspésie",
    "provinces": [
     "QC"
    ],
@@ -1326,6 +1335,7 @@
   {
    "id": "quebec-city",
    "name": "Québec City & Chaudière-Appalaches",
+   "short": "Québec City",
    "provinces": [
     "QC"
    ],
@@ -1623,6 +1633,7 @@
   {
    "id": "sherbrooke",
    "name": "Sherbrooke & Eastern Townships",
+   "short": "Sherbrooke",
    "provinces": [
     "QC"
    ],
@@ -1806,6 +1817,7 @@
   {
    "id": "trois-rivieres",
    "name": "Trois-Rivières, Mauricie & Centre-du-Québec",
+   "short": "Trois-Rivières",
    "provinces": [
     "QC"
    ],
@@ -1989,6 +2001,7 @@
   {
    "id": "montreal",
    "name": "Greater Montréal, Montérégie, Laval, Lanaudière & Laurentides",
+   "short": "Montréal",
    "provinces": [
     "QC"
    ],
@@ -2455,6 +2468,7 @@
   {
    "id": "abitibi",
    "name": "Abitibi-Témiscamingue & Nord-du-Québec",
+   "short": "Abitibi-Témiscamingue",
    "provinces": [
     "QC"
    ],
@@ -2607,6 +2621,7 @@
   {
    "id": "saguenay",
    "name": "Saguenay–Lac-Saint-Jean",
+   "short": "Saguenay–Lac-Saint-Jean",
    "provinces": [
     "QC"
    ],
@@ -2700,6 +2715,7 @@
   {
    "id": "cote-nord",
    "name": "Côte-Nord",
+   "short": "Côte-Nord",
    "provinces": [
     "QC"
    ],
@@ -2787,6 +2803,7 @@
   {
    "id": "ottawa-gatineau",
    "name": "Ottawa–Gatineau & Eastern Ontario",
+   "short": "Ottawa–Gatineau",
    "provinces": [
     "ON",
     "QC"
@@ -2998,6 +3015,7 @@
   {
    "id": "kingston",
    "name": "Kingston & Quinte",
+   "short": "Kingston",
    "provinces": [
     "ON"
    ],
@@ -3070,6 +3088,7 @@
   {
    "id": "peterborough",
    "name": "Peterborough, Kawarthas & Northumberland",
+   "short": "Peterborough",
    "provinces": [
     "ON"
    ],
@@ -3131,6 +3150,7 @@
   {
    "id": "toronto",
    "name": "Greater Toronto Area",
+   "short": "GTA",
    "provinces": [
     "ON"
    ],
@@ -3211,6 +3231,7 @@
   {
    "id": "hamilton-niagara",
    "name": "Hamilton, Niagara & Brant",
+   "short": "Hamilton–Niagara",
    "provinces": [
     "ON"
    ],
@@ -3279,6 +3300,7 @@
   {
    "id": "kitchener",
    "name": "Kitchener-Waterloo, Guelph & Midwestern Ontario",
+   "short": "Kitchener-Waterloo",
    "provinces": [
     "ON"
    ],
@@ -3368,6 +3390,7 @@
   {
    "id": "london",
    "name": "London & Southwestern Ontario",
+   "short": "London",
    "provinces": [
     "ON"
    ],
@@ -3476,6 +3499,7 @@
   {
    "id": "windsor",
    "name": "Windsor-Essex & Chatham-Kent",
+   "short": "Windsor-Essex",
    "provinces": [
     "ON"
    ],
@@ -3528,6 +3552,7 @@
   {
    "id": "barrie",
    "name": "Barrie, Simcoe, Muskoka & Georgian Bay",
+   "short": "Barrie",
    "provinces": [
     "ON"
    ],
@@ -3652,6 +3677,7 @@
   {
    "id": "northern-ontario",
    "name": "Sudbury, North Bay, Timmins & Sault Ste. Marie",
+   "short": "Northeastern Ontario",
    "provinces": [
     "ON"
    ],
@@ -3847,6 +3873,7 @@
   {
    "id": "thunder-bay",
    "name": "Thunder Bay & Northwestern Ontario",
+   "short": "Thunder Bay",
    "provinces": [
     "ON"
    ],
@@ -3993,6 +4020,7 @@
   {
    "id": "winnipeg",
    "name": "Winnipeg, Interlake & Northern Manitoba",
+   "short": "Winnipeg",
    "provinces": [
     "MB"
    ],
@@ -4232,6 +4260,7 @@
   {
    "id": "brandon",
    "name": "Brandon & Westman",
+   "short": "Brandon",
    "provinces": [
     "MB"
    ],
@@ -4365,6 +4394,7 @@
   {
    "id": "regina",
    "name": "Regina & Southern Saskatchewan",
+   "short": "Regina",
    "provinces": [
     "SK"
    ],
@@ -5010,6 +5040,7 @@
   {
    "id": "saskatoon",
    "name": "Saskatoon & Northern Saskatchewan",
+   "short": "Saskatoon",
    "provinces": [
     "SK"
    ],
@@ -5452,6 +5483,7 @@
   {
    "id": "calgary",
    "name": "Calgary & Southern Alberta",
+   "short": "Calgary",
    "provinces": [
     "AB"
    ],
@@ -5632,6 +5664,7 @@
   {
    "id": "red-deer",
    "name": "Red Deer & Central Alberta",
+   "short": "Red Deer",
    "provinces": [
     "AB"
    ],
@@ -5737,6 +5770,7 @@
   {
    "id": "edmonton",
    "name": "Edmonton & Northern Alberta",
+   "short": "Edmonton",
    "provinces": [
     "AB"
    ],
@@ -6050,6 +6084,7 @@
   {
    "id": "vancouver",
    "name": "Metro Vancouver, Fraser Valley & Sea-to-Sky",
+   "short": "Vancouver",
    "provinces": [
     "BC"
    ],
@@ -6267,6 +6302,7 @@
   {
    "id": "victoria",
    "name": "Victoria & Vancouver Island",
+   "short": "Victoria",
    "provinces": [
     "BC"
    ],
@@ -6473,6 +6509,7 @@
   {
    "id": "bc-interior",
    "name": "Okanagan, Kamloops & Kootenays",
+   "short": "BC Interior",
    "provinces": [
     "BC"
    ],
@@ -6745,6 +6782,7 @@
   {
    "id": "northern-bc",
    "name": "Prince George & Northern BC",
+   "short": "Northern BC",
    "provinces": [
     "BC"
    ],
@@ -7026,6 +7064,7 @@
   {
    "id": "yukon",
    "name": "Yukon",
+   "short": "Yukon",
    "provinces": [
     "YT"
    ],
@@ -7083,6 +7122,7 @@
   {
    "id": "nwt",
    "name": "Northwest Territories",
+   "short": "Northwest Territories",
    "provinces": [
     "NT"
    ],
@@ -7167,6 +7207,7 @@
   {
    "id": "nunavut",
    "name": "Nunavut",
+   "short": "Nunavut",
    "provinces": [
     "NU"
    ],

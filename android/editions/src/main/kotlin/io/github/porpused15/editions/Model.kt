@@ -1,0 +1,180 @@
+package io.github.porpused15.editions
+
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import java.time.LocalDate
+import java.time.format.DateTimeFormatter
+import java.util.Locale
+
+// Edition files (compare/make_edition.py now, the nightly pipeline later):
+//   editions/index.json          dates, newest first
+//   editions/regions.json        provinces and regions to choose from
+//   editions/<date>/<id>.json    one level's stories; id = international | canada |
+//                                province code in lower case | region id
+// A reader's edition is four of those files (three where the region is the whole province).
+// A file that isn't there means nothing at that level that day.
+
+@Serializable
+data class EditionIndex(val dates: List<String> = emptyList())
+
+@Serializable
+data class Article(
+    val outlet: String,
+    val title: String,
+    val link: String,
+    val author: String? = null,
+    val angle: String? = null,
+    @SerialName("also_in") val alsoIn: List<String> = emptyList(),
+    /** The picture the outlet's feed supplies for this article (loaded from the outlet). */
+    val image: String? = null,
+    @SerialName("image_credit") val imageCredit: String? = null,
+) {
+    /** A merged wire copy counts for every outlet that ran it. */
+    val outlets: List<String> get() = listOf(outlet) + alsoIn
+
+    /** "Outlet · Author (also in X, Y)". */
+    val byline: String
+        get() = buildString {
+            append(outlet)
+            if (!author.isNullOrBlank()) append(" · ").append(author)
+            if (alsoIn.isNotEmpty()) append(" (also in ").append(alsoIn.joinToString(", ")).append(")")
+        }
+}
+
+@Serializable
+data class Story(
+    val headline: String,
+    val summary: String,
+    val topic: String = "",
+    val articles: List<Article> = emptyList(),
+)
+
+/** A story's picture: the first of its articles whose feed supplied one. */
+val Story.picture: Article? get() = articles.firstOrNull { !it.image.isNullOrBlank() }
+
+/** One level's file. */
+@Serializable
+data class LevelFile(
+    val format: Int = 4,
+    val date: String,
+    val edition: String,
+    val name: String = "",
+    val scanned: Int = 0,
+    @SerialName("topic_order") val topicOrder: List<String> = emptyList(),
+    /** Set on test data: shown as a banner so nobody mistakes it for a real edition. */
+    val test: String? = null,
+    val stories: List<Story> = emptyList(),
+)
+
+@Serializable
+data class Province(val code: String, val name: String)
+
+@Serializable
+data class Region(
+    val id: String,
+    val name: String,
+    val short: String = name,
+    val provinces: List<String> = emptyList(),
+    /** The province's only region (PEI, the territories): no tab of its own. */
+    @SerialName("whole_province") val wholeProvince: Boolean = false,
+)
+
+@Serializable
+data class RegionList(val provinces: List<Province> = emptyList(), val regions: List<Region> = emptyList()) {
+    fun province(code: String): Province? = provinces.firstOrNull { it.code == code }
+    fun region(id: String): Region? = regions.firstOrNull { it.id == id }
+    /** Regions to offer under a province (Ottawa–Gatineau is under both Ontario and Quebec). */
+    fun regionsIn(code: String): List<Region> = regions.filter { code in it.provinces }
+}
+
+/** What the reader picked. */
+data class Choice(val province: String, val region: String)
+
+val json = Json { ignoreUnknownKeys = true; coerceInputValues = true; explicitNulls = false }
+
+// ------------------------------------------------------------------ Sections
+
+/** One tab of the edition: a level file's id and the label shown on the tab. */
+data class Level(val id: String, val label: String)
+
+/** The tabs for a reader's choice, broadest first. Unknown codes still get a tab. */
+fun levelsFor(choice: Choice, regions: RegionList): List<Level> {
+    val province = regions.province(choice.province)
+    val region = regions.region(choice.region)
+    return buildList {
+        add(Level("international", "International"))
+        add(Level("canada", "Canada"))
+        add(Level(choice.province.lowercase(), province?.name ?: choice.province))
+        if (region != null && !region.wholeProvince) add(Level(region.id, region.short))
+    }
+}
+
+/** A tab's content. stories is empty when the level had nothing (or no file) that day. */
+data class Section(val key: String, val label: String, val stories: List<Story>, val topicOrder: List<String>)
+
+data class Edition(val date: String, val sections: List<Section>, val scanned: Int, val test: String?) {
+    val storyCount: Int get() = sections.sumOf { it.stories.size }
+
+    /** Local first: what a notification should lead with. */
+    val headlinesLocalFirst: List<String> get() = sections.reversed().flatMap { s -> s.stories.map { it.headline } }
+}
+
+fun editionOf(date: String, levels: List<Level>, files: Map<String, LevelFile?>): Edition {
+    val sections = levels.map { l ->
+        val f = files[l.id]
+        Section(l.id, l.label, f?.stories.orEmpty(), f?.topicOrder.orEmpty())
+    }
+    val present = files.values.filterNotNull()
+    return Edition(date, sections, present.maxOfOrNull { it.scanned } ?: 0, present.firstNotNullOfOrNull { it.test })
+}
+
+// ------------------------------------------------------------------ Filters
+
+/** What a tab's list is narrowed to. */
+sealed interface StoryFilter {
+    data object All : StoryFilter
+    data class Topic(val name: String) : StoryFilter
+    data class Outlet(val name: String) : StoryFilter
+}
+
+val StoryFilter.label: String
+    get() = when (this) {
+        StoryFilter.All -> "All stories"
+        is StoryFilter.Topic -> name
+        is StoryFilter.Outlet -> name
+    }
+
+/** Topics (in the file's order) and outlets (in order of appearance) present in a tab. */
+fun filterChoices(s: Section): Pair<List<String>, List<String>> {
+    val topics = s.stories.map { it.topic }.filter { it.isNotBlank() }.toSet()
+    val ordered = s.topicOrder.filter { it in topics } + (topics - s.topicOrder.toSet()).sorted()
+    val outlets = s.stories.flatMap { st -> st.articles.flatMap { it.outlets } }.distinct()
+    return ordered to outlets
+}
+
+fun applyFilter(stories: List<Story>, f: StoryFilter): List<Story> = when (f) {
+    StoryFilter.All -> stories
+    is StoryFilter.Topic -> stories.filter { it.topic == f.name }
+    // Outlet: only that outlet's articles under each story it covered.
+    is StoryFilter.Outlet -> stories.mapNotNull { s ->
+        val arts = s.articles.filter { f.name in it.outlets }
+        if (arts.isEmpty()) null else s.copy(articles = arts)
+    }
+}
+
+/** Outlets in the whole edition with how many articles of theirs it links to, most first. */
+fun outletCounts(e: Edition): List<Pair<String, Int>> {
+    val n = mutableMapOf<String, Int>()
+    for (s in e.sections) for (st in s.stories) for (a in st.articles) for (o in a.outlets) n[o] = (n[o] ?: 0) + 1
+    return n.entries.sortedWith(compareByDescending<Map.Entry<String, Int>> { it.value }.thenBy { it.key })
+        .map { it.key to it.value }
+}
+
+// ---------------------------------------------------------------------------- Dates
+
+private val SHORT_DATE = DateTimeFormatter.ofPattern("EEE, MMM d", Locale.CANADA)
+private val LONG_DATE = DateTimeFormatter.ofPattern("EEEE, MMMM d", Locale.CANADA)
+
+fun shortDate(iso: String): String = runCatching { LocalDate.parse(iso).format(SHORT_DATE) }.getOrDefault(iso)
+fun longDate(iso: String): String = runCatching { LocalDate.parse(iso).format(LONG_DATE) }.getOrDefault(iso)
