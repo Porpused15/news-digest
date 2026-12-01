@@ -21,6 +21,9 @@ data class Article(
     val author: String? = null,
     val angle: String? = null,
     @SerialName("also_in") val alsoIn: List<String> = emptyList(),
+    /** The picture the outlet's feed supplies for this article (loaded from the outlet). */
+    val image: String? = null,
+    @SerialName("image_credit") val imageCredit: String? = null,
 ) {
     /** A merged wire copy counts for every outlet that ran it. */
     val outlets: List<String> get() = listOf(outlet) + alsoIn
@@ -42,6 +45,9 @@ data class Story(
     val level: String? = null,
     val articles: List<Article> = emptyList(),
 )
+
+/** A story's picture: the first of its articles whose feed supplied one. */
+val Story.picture: Article? get() = articles.firstOrNull { !it.image.isNullOrBlank() }
 
 @Serializable
 data class Digest(

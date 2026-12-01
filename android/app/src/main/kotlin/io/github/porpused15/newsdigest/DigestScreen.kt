@@ -1,6 +1,15 @@
 package io.github.porpused15.newsdigest
 
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.size
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.unit.sp
+import coil3.compose.AsyncImage
+import coil3.compose.LocalPlatformContext
+import coil3.request.ImageRequest
+import coil3.request.crossfade
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -272,16 +281,53 @@ private fun MenuHeading(text: String) {
 
 @Composable
 private fun StoryItem(s: Story, lead: Boolean, showTopic: Boolean, onOpen: (String) -> Unit) {
+    val pic = s.picture
     Column(Modifier.fillMaxWidth().padding(vertical = 20.dp)) {
         if (showTopic && s.topic.isNotBlank()) {
             Text(s.topic.uppercase(), style = Type.kicker, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Spacer(Modifier.height(6.dp))
         }
-        Text(s.headline, style = if (lead) Type.leadHeadline else Type.headline)
+        if (lead || pic == null) {
+            Text(s.headline, style = if (lead) Type.leadHeadline else Type.headline)
+        } else {
+            // Other stories: thumbnail beside the headline keeps a long list compact.
+            Row(verticalAlignment = Alignment.Top) {
+                Text(s.headline, style = Type.headline, modifier = Modifier.weight(1f))
+                StoryPicture(pic, Modifier.padding(start = 14.dp, top = 4.dp).size(88.dp))
+            }
+        }
         Spacer(Modifier.height(8.dp))
         Text(s.summary, style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (lead && pic != null) {
+            // Lead story of the tab: full-width picture with its credit, as in a newspaper.
+            Spacer(Modifier.height(16.dp))
+            StoryPicture(pic, Modifier.fillMaxWidth().aspectRatio(16f / 9f), credit = true)
+        }
         Spacer(Modifier.height(10.dp))
         s.articles.forEach { a -> ArticleLink(a, onOpen) }
+    }
+}
+
+/** The outlet's own picture, loaded from its server. Hidden if it fails to load. */
+@Composable
+private fun StoryPicture(a: Article, modifier: Modifier, credit: Boolean = false) {
+    var failed by remember(a.image) { mutableStateOf(false) }
+    if (failed) return
+    Column {
+        AsyncImage(
+            model = ImageRequest.Builder(LocalPlatformContext.current).data(a.image).crossfade(true).build(),
+            contentDescription = null,
+            contentScale = ContentScale.Crop,
+            onError = { failed = true },
+            modifier = modifier.background(MaterialTheme.colorScheme.surfaceVariant),
+        )
+        val c = a.imageCredit
+        if (credit && !c.isNullOrBlank()) {
+            Text(
+                c, style = Type.meta.copy(fontSize = 11.sp), color = MaterialTheme.colorScheme.onSurfaceVariant,
+                textAlign = TextAlign.End, modifier = Modifier.fillMaxWidth().padding(top = 4.dp),
+            )
+        }
     }
 }
 
