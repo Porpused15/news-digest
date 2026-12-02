@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Daily editions run, started by news-editions.service (which switches the server to CODE mode
+# before and back to voice after). Canada (English and French), then the US (English): DeepSeek
+# sorts and groups, the local Qwen writes, and each language is pushed as soon as it's written.
+# The DeepSeek key comes from ~/.config/news-digest/deepseek.key (see editions_run.py).
+# Logs: ~/editions-logs/<date>-<country>.log
+set -uo pipefail
+cd "$(dirname "$0")/.."
+logs="$HOME/editions-logs"
+mkdir -p "$logs"
+day=$(date +%F)
+qwen=http://127.0.0.1:8090
+
+# Start from the published state. A failed pull (local changes) stops here rather than
+# publishing on top of something unexpected.
+if ! git pull -q --rebase; then
+    echo "git pull failed; local changes:"; git status --short | head -20
+    exit 1
+fi
+
+# mode-code has just started the model; wait for it (up to 15 minutes).
+for _ in $(seq 90); do
+    curl -sf "$qwen/health" >/dev/null && break
+    sleep 10
+done
+if ! curl -sf "$qwen/health" >/dev/null; then
+    echo "Qwen on $qwen didn't come up"; exit 1
+fi
+
+status=0
+python3 editions_run.py --qwen "$qwen" --push --note "" >>"$logs/$day-ca.log" 2>&1 || status=1
+python3 editions_run.py --country us --qwen "$qwen" --push --note "" >>"$logs/$day-us.log" 2>&1 || status=1
+tail -3 "$logs/$day-ca.log" "$logs/$day-us.log"
+find "$logs" -name '*.log' -mtime +30 -delete
+exit $status

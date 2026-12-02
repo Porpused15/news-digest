@@ -1,0 +1,11 @@
+# DeepSeek's off-peak price starts at 10:00 UTC (5:00 Toronto in winter, 6:00 in summer); the
+# run takes about 3 hours (Canada's English and French writing is most of it).
+[Unit]
+Description=Daily news editions
+
+[Timer]
+OnCalendar=*-*-* 10:05:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

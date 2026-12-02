@@ -85,3 +85,13 @@ read it yet. Built to Canada's size: about 690 articles a day before removing co
 - Thin so far: 13 metros with one feed (Houston, South Florida, Atlanta, Phoenix, Boston, Inland
   Empire, Denver, Orlando, Charlotte, Baltimore, St. Louis, Portland, Sacramento); New York has
   no state-level feed.
+
+## Daily run (server)
+
+`systemd/news-editions.timer` starts `news-editions.service` at 10:05 UTC (DeepSeek's off-peak
+price starts at 10:00). The service switches the server to CODE mode, runs
+`scripts/daily_editions.sh` as jralf (Canada in English and French, then the US in English; each
+language is pushed to GitHub as soon as it's written, index last), and switches back to voice
+mode afterwards, also after a failure. Logs: `~/editions-logs/<date>-ca.log` and `-us.log`, and
+`journalctl -u news-editions`. The server pushes with a deploy key, so edition files are only
+ever committed there.

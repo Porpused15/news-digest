@@ -441,17 +441,20 @@ def publish(date, items, stories, regions, langs, scanned, note):
 
 
 def git_push(date, lang, writer):
-    """Commit and push the day's editions, so the app has them without waiting for anyone."""
+    """Commit and push this country's editions (editions/ or editions-us/), so the app has them
+    without waiting for anyone. Only the day's files and the lists are added."""
     import subprocess
-    cmds = [["git", "add", "editions"],
-            ["git", "commit", "-q", "-m", f"Editions {date} ({lang}, written by {writer})"],
+    folder = OUT.name
+    cmds = [["git", "add", folder],
+            ["git", "commit", "-q", "-m", f"Editions {date} {folder} ({lang}, written by {writer})"],
             ["git", "pull", "-q", "--rebase"], ["git", "push", "-q"]]
     for c in cmds:
         r = subprocess.run(c, cwd=ROOT, capture_output=True, text=True)
         if r.returncode:
             print(f"  push failed at '{' '.join(c)}': {(r.stderr or r.stdout).strip()[:300]}", flush=True)
-            return
-    print(f"  pushed editions/{date}/{lang}", flush=True)
+            return False
+    print(f"  pushed {folder}/{date}/{lang}", flush=True)
+    return True
 
 
 def main():
