@@ -5,7 +5,7 @@ These articles were selected for the {scope} part of an American news app. Group
 
 For each story give:
    - event: the one event or issue the story is about, in a few words (if you need "and" to describe it, it is probably two stories)
-   - article_ids: the ids of its articles
+   - article_ids: the ids of its articles, the most informative first (an outlet's own reporting before another outlet's copy of it)
    - topic: the single best fit from: {topics}. Politics topics follow the level of government. The United States' relations with other countries go under Foreign affairs & defense. Jails, courts and corrections go under Justice & policing. Fires, floods and other emergencies go under Public safety.
 
 Order stories from most to least significant for the public.

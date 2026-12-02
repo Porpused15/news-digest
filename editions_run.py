@@ -336,6 +336,20 @@ def files_for(scope, ids, placed, regions_by_id):
     return files or [scope.lower()]
 
 
+MAX_ARTICLES = 6  # links per story; the grouper lists the most informative first
+
+
+def pick_articles(items, ids):
+    """At most MAX_ARTICLES, one per outlet before a second from any outlet, in the grouper's order.
+    Done before writing, so the summary only draws on articles the reader can open."""
+    first, rest, seen = [], [], set()
+    for i in ids:
+        (rest if items[i]["outlet"] in seen else first).append(i)
+        seen.add(items[i]["outlet"])
+    keep = set((first + rest)[:MAX_ARTICLES])
+    return [i for i in ids if i in keep]
+
+
 def fix_slug_titles(items, stories):
     """Torstar's sitemaps have no headlines (sorting used the URL slug): fetch the page's own
     headline for kept articles; drop an article whose headline can't be had, and an empty story."""
@@ -530,6 +544,8 @@ def main():
         stories = group(items, placed, regions_by_id)
         print(f"  {len(stories)} stories ({round(time.monotonic() - t0)} s)", flush=True)
     stories = fix_slug_titles(items, stories)
+    for st in stories:  # (which files a story goes to was settled on all its articles)
+        st["ids"] = pick_articles(items, st["ids"])
     note = a.note if a.note is not None else f"Live test run (sorted by DeepSeek, written by {writer}), not reviewed"
     day = OUT / date
     if day.is_dir():  # keep what this run replaces, for comparison

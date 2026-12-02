@@ -86,6 +86,14 @@ read it yet. Built to Canada's size: about 690 articles a day before removing co
   Empire, Denver, Orlando, Charlotte, Baltimore, St. Louis, Portland, Sacramento); New York has
   no state-level feed.
 
+## Links per story
+
+At most 6 articles per story (`MAX_ARTICLES`), picked after grouping and before writing, so the
+summary only draws on articles the reader can open. The grouper lists a story's articles most
+informative first (an outlet's own reporting before another outlet's copy); the pick takes one per
+outlet in that order, then a second from an outlet only if there are fewer than 6 outlets. Which
+files a story goes to is settled on all its articles, before the pick.
+
 ## Daily run (server)
 
 `systemd/news-editions.timer` starts `news-editions.service` at 10:05 UTC (DeepSeek's off-peak
