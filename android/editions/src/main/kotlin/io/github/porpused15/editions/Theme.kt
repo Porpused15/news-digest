@@ -20,7 +20,7 @@ private val Light = lightColorScheme(
     secondaryContainer = Color(0xFFE6E6E6), onSecondaryContainer = Color(0xFF121212),
     background = Color.White, onBackground = Color(0xFF121212),
     surface = Color.White, onSurface = Color(0xFF121212),
-    surfaceVariant = Color(0xFFF0F0F0), onSurfaceVariant = Color(0xFF5E5E5E),
+    surfaceVariant = Color(0xFFF0F0F0), onSurfaceVariant = Color(0xFF424242),
     surfaceContainerLowest = Color.White, surfaceContainerLow = Color(0xFFF7F7F7),
     surfaceContainer = Color(0xFFF2F2F2), surfaceContainerHigh = Color(0xFFEDEDED),
     surfaceContainerHighest = Color(0xFFE6E6E6),
