@@ -12,8 +12,10 @@
   4. Write (write.txt): headline, summary and per-article notes, once per story and language.
   5. Publish into editions/: every level's file for the day, then regions.json, index.json last.
 
-Needs: feedparser (sudo apt install python3-feedparser) and DEEPSEEK_API_KEY in the environment
-    read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY
+Needs: feedparser (sudo apt install python3-feedparser) and the DeepSeek key, either in the
+environment (DEEPSEEK_API_KEY) or in a file only you can read, made once:
+    mkdir -p ~/.config/news-digest && install -m 600 /dev/null ~/.config/news-digest/deepseek.key
+    read -s k && printf %s "$k" > ~/.config/news-digest/deepseek.key && unset k
     python3 editions_run.py                      # English and French
     python3 editions_run.py --languages en       # English only
     # DeepSeek sorts and groups, the local Qwen (CODE mode) writes:
@@ -130,11 +132,30 @@ def brand(label: str) -> str:
 
 # ------------------------------------------------------------------------------ DeepSeek
 
+KEY_FILE = Path(os.environ.get("DEEPSEEK_API_KEY_FILE", Path.home() / ".config" / "news-digest" / "deepseek.key"))
+NO_KEY = (f"No DeepSeek key: set DEEPSEEK_API_KEY, or put the key in {KEY_FILE} (mode 600; see the top of "
+          f"editions_run.py)")
+
+
+def api_key() -> str | None:
+    """The environment first; else the key file, refused if anyone but its owner can read it.
+    A systemd service can pass it as a credential named "deepseek" (LoadCredential=)."""
+    if os.environ.get("DEEPSEEK_API_KEY"):
+        return os.environ["DEEPSEEK_API_KEY"].strip()
+    creds = os.environ.get("CREDENTIALS_DIRECTORY")
+    for f in ([Path(creds) / "deepseek"] if creds else []) + [KEY_FILE]:
+        if f.is_file():
+            if f.stat().st_mode & 0o077 and f == KEY_FILE:
+                sys.exit(f"{f} is readable by others: chmod 600 {f}")
+            return f.read_text(encoding="utf-8").strip() or None
+    return None
+
+
 def deepseek(prompt: str, effort: str, max_tokens: int = 32000) -> list:
     """One JSON-mode call; returns the list inside the answer's object. Retries twice."""
-    key = os.environ.get("DEEPSEEK_API_KEY")
+    key = api_key()
     if not key:
-        sys.exit("Set DEEPSEEK_API_KEY first (read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY)")
+        sys.exit(NO_KEY)
     body = {"model": MODEL, "messages": [{"role": "user", "content": prompt}], "max_tokens": max_tokens,
             "response_format": {"type": "json_object"}}
     if effort == "none":
@@ -450,8 +471,8 @@ def main():
     if a.country == "us":
         use_us()
     langs = [x.strip() for x in (a.languages or ",".join(LANGUAGE_NAMES)).split(",") if x.strip() in LANGUAGE_NAMES]
-    if not os.environ.get("DEEPSEEK_API_KEY") and not (a.groups and a.qwen):
-        sys.exit("Set DEEPSEEK_API_KEY first (read -s DEEPSEEK_API_KEY && export DEEPSEEK_API_KEY)")
+    if not api_key() and not (a.groups and a.qwen):
+        sys.exit(NO_KEY)
 
     regions = json.loads(REGIONS_FILE.read_text(encoding="utf-8"))["regions"]
     count = Counter(p for r in regions for p in r["provinces"])
