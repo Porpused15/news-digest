@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Transports",
-   "headline": "Des camions continuent de percuter les viaducs de Saskatoon et les réparations coûtent cher",
-   "summary": "Des camions transportant des charges hautes ont percuté des viaducs de Saskatoon sept fois cette année, et les coûts de réparation sont estimés à 1,25 million $, selon CBC News. Des dossiers judiciaires montrent qu'un conducteur a mesuré sa charge avec un ruban à mesurer et qu'un autre ne l'a pas mesurée, et aucune entreprise n'a encore payé d'amende; Radio-Canada rapporte que les réparations de dix incidents ont coûté environ 1,25 million $.",
+   "headline": "Des camions percutent des viaducs à Saskatoon, coûtant 1,25 million $",
+   "summary": "Des camions transportant des charges hautes ont percuté des viaducs à Saskatoon sept fois cette année, avec des réparations estimées à 1,25 million $. Les dossiers judiciaires indiquent qu'un conducteur a mesuré sa charge avec un mètre ruban et qu'un autre n'a rien mesuré, et aucune entreprise n'a encore payé d'amende.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Aishwarya Dudha",
      "title": "Why do trucks keep hitting Saskatoon's overpasses? And who's paying?",
      "link": "https://www.cbc.ca/news/canada/saskatoon/saskatoon-trucking-overpass-strikes-cost-prevention-9.7439443?cmp=rss",
-     "angle": "Détaille les accidents, les mesures des conducteurs et l'absence d'amendes",
+     "angle": "Fournit des détails sur les méthodes de mesure des conducteurs et le montant des amendes impayées.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/8ed631cc-ea78-44fa-91b2-90b09b2f10b4,1795817039983/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1296%2C3024%2C1701%29%3B",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "",
      "title": "Pourquoi des camions continuent-ils de percuter les viaducs à Saskatoon?",
      "link": "https://ici.radio-canada.ca/article/info/2303942/viaduc-transport-camions-accident-saskatoon",
-     "angle": "Chiffre les réparations de dix incidents",
+     "angle": "Confirme le coût total des réparations pour 10 incidents.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/viaduc-transport-camions-accident-saskatoon.png",
      "image_credit": ""
@@ -55,8 +55,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Le financement de 6,7 M$ de l'hôtel de ville de Saskatoon pour le Remai Modern examiné",
-   "summary": "Le conseiller Robert Pearce demande un examen plus poussé du financement annuel de 6,7 millions $ versé par les contribuables de Saskatoon au Remai Modern, et le conseil appuie une étude du financement de lieux semblables, selon CBC News.",
+   "headline": "Le financement de 6,7 M$ du Remai Modern à Saskatoon sous la loupe",
+   "summary": "Le conseiller municipal de Saskatoon Robert Pearce demande un examen plus approfondi du financement annuel de 6,7 millions de dollars provenant des contribuables pour la galerie d'art Remai Modern. Le conseil municipal soutient l'étude du financement des lieux similaires.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -75,8 +75,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Moins de contraventions routières à Saskatoon fait pression à la hausse sur les impôts fonciers",
-   "summary": "La police de Saskatoon remet beaucoup moins de contraventions routières qu'avant, ce qui a une incidence sur les impôts fonciers, rapporte CTV News.",
+   "headline": "La baisse des contraventions routières à Saskatoon pèse sur les taxes foncières",
+   "summary": "La police de Saskatoon émet moins de contraventions de circulation qu'auparavant, ce qui exerce une pression à la hausse sur les taxes foncières.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -95,15 +95,15 @@
   },
   {
    "topic": "Logement",
-   "headline": "Un juge décidera du sort d'un autre campement à Saskatoon",
-   "summary": "Un autre rassemblement de tentes s'est installé près du Station 20 West à Saskatoon, et un juge doit décider du sort de ce campement, selon CTV News. Le StarPhoenix rapporte que la Ville et le Station 20 West sont en impasse au sujet de l'« activité politique ».",
+   "headline": "Le sort d'un campement à Saskatoon sera tranché par un juge",
+   "summary": "Le sort d'un autre campement situé à Saskatoon, près de la Station 20 West, sera décidé par un juge. La ville et la Station 20 West sont en désaccord au sujet de l'activité politique sur le site.",
    "articles": [
     {
      "outlet": "CTV News",
      "author": "Hallee Mandryk",
      "title": "Fate of another Saskatoon encampment to be decided by a judge",
      "link": "https://www.ctvnews.ca/saskatoon/article/fate-of-another-saskatoon-encampment-to-be-decided-by-a-judge/",
-     "angle": "Situation du nouveau campement et décision judiciaire à venir",
+     "angle": "Indique que la décision finale reviendra à un juge.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/BLYDFICVLBBQNBAYIF2G3BANGQ.jpeg?auth=c050fb215d26c8fb216c8b98a72f0f11011e538eafccc65141a72148d38b2e01&smart=true&width=4032&height=3024",
      "image_credit": ""
@@ -113,7 +113,7 @@
      "author": "",
      "title": "City and Station 20 West in standoff over ‘political activity’",
      "link": "https://thestarphoenix.com/news/city-and-station-20-west-in-standoff-over-political-activity/",
-     "angle": "Impasse entre la Ville et le Station 20 West",
+     "angle": "Mentionne le désaccord entre la ville et la Station 20 West concernant l'activité politique.",
      "also_in": [],
      "image": "https://thestarphoenix.com/wp-content/uploads/sites/3/2026/11/1120-news-unhoused-3.sx_306385123.jpg",
      "image_credit": ""
@@ -125,15 +125,15 @@
   },
   {
    "topic": "Santé",
-   "headline": "Le nouveau centre de soins urgents de Saskatoon nommé en l'honneur d'un aîné cri",
-   "summary": "Le gouvernement de la Saskatchewan indique que le nouveau centre de soins urgents de Saskatoon portera le nom d'un aîné influent de la nation crie d'Ahtahkakoop, selon CTV News. Le StarPhoenix précise qu'il est nommé en l'honneur d'un dirigeant autochtone décédé.",
+   "headline": "Un nouveau centre d'urgence à Saskatoon porte le nom d'un aîné cri",
+   "summary": "Le gouvernement de la Saskatchewan annonce que le nouveau centre d'urgence de Saskatoon portera le nom d'un aîné influent de la Nation des Cris d'Ahtahkakoop. Ce centre est nommé en l'honneur d'un dirigeant des Premières Nations décédé.",
    "articles": [
     {
      "outlet": "CTV News",
      "author": "Rory MacLean",
      "title": "Saskatoon’s new urgent care centre named in honour of Cree elder, business leader",
      "link": "https://www.ctvnews.ca/saskatoon/article/saskatoons-new-urgent-care-centre-named-in-honour-of-cree-elder-business-leader/",
-     "angle": "Annonce du gouvernement et origine de l'aîné",
+     "angle": "Précise que l'aîné est de la Nation des Cris d'Ahtahkakoop.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/CKMPISTUCSPBVO4IQNSSUTBQR4.jpg?auth=0043a166125566a6cf8e79d3f0deb24c785407d400a94899bde5419a80b232bd&smart=true&width=1020&height=574",
      "image_credit": ""
@@ -143,7 +143,7 @@
      "author": "",
      "title": "New urgent care centre in Saskatoon named for late First Nations leader",
      "link": "https://thestarphoenix.com/news/health/new-urgent-care-centre-in-saskatoon-named-for-late-first-nations-leader/",
-     "angle": "Précise qu'il s'agit d'un dirigeant autochtone décédé",
+     "angle": "Identifie le défunt comme un dirigeant des Premières Nations.",
      "also_in": [],
      "image": "https://thestarphoenix.com/wp-content/uploads/sites/3/2026/11/1202-news-urgent-care-50.sx_306561341.jpg",
      "image_credit": ""
@@ -155,8 +155,8 @@
   },
   {
    "topic": "Éducation",
-   "headline": "L'ancien directeur d'une école chrétienne privée de Saskatoon à une audience disciplinaire",
-   "summary": "Lou Brunelle, ancien directeur d'une école chrétienne privée de Saskatoon, a comparu lundi devant le Saskatchewan Professional Teachers Regulatory Board, qui examine des plaintes sur sa conduite alors qu'il était administrateur de la Christian Centre Academy, rapporte CBC News.",
+   "headline": "Un ancien directeur d'école chrétienne compare devant le conseil des enseignants",
+   "summary": "Lou Brunelle, ancien directeur de l'école privée chrétienne Christian Centre Academy à Saskatoon, a comparu devant le conseil de discipline des enseignants de la Saskatchewan. Le conseil examine des plaintes concernant sa conduite alors qu'il était administrateur.",
    "articles": [
     {
      "outlet": "CBC News",

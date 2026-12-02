@@ -1,0 +1,385 @@
+{
+ "format": 4,
+ "date": "2026-11-24",
+ "edition": "toronto",
+ "name": "Greater Toronto Area",
+ "scanned": 529,
+ "topic_order": [
+  "Federal politics",
+  "Ontario politics",
+  "Toronto & GTA politics",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Other public interest"
+ ],
+ "test": "Test run: qwen-write-qwen-select-batch40-perlevel on the 2026-11-24 articles",
+ "stories": [
+  {
+   "topic": "Toronto & GTA politics",
+   "headline": "Toronto-area emissions see largest rise in decade, setting back climate goals",
+   "summary": "A more polluting energy grid and rising demand for gas heating during a colder winter drove the largest annual spike in planet-warming emissions in at least a decade across the Greater Toronto and Hamilton Area. This spike puts the region further off track of its climate goals, requiring about 16% annual cuts to meet 2030 targets.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Jordan Omstead",
+     "title": "Toronto-area emissions see largest rise in decade, setting back climate goals",
+     "link": "https://www.theglobeandmail.com/canada/toronto/article-toronto-area-emissions-see-largest-rise-in-decade/",
+     "angle": "Calculates that emissions would need to be cut by about 16% each year to meet local commitments.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Jordan Omstead",
+     "title": "Spike in emissions a major setback in GTA climate goals: report",
+     "link": "https://www.cbc.ca/news/canada/toronto/spike-emissions-hamilton-toronto-9.7433772?cmp=rss",
+     "angle": "Attributes the spike to a more polluting grid and rising gas heating demand during a cold winter.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Largest emissions spike in decade further sets back climate goals in Toronto area",
+     "link": "https://www.ctvnews.ca/toronto/article/largest-emissions-spike-in-decade-further-sets-back-climate-goals-in-toronto-area/",
+     "angle": "Reiterates that the largest spike in a decade further sets back the region's climate goals.",
+     "also_in": [
+      "CityNews"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Ontario politics",
+   "headline": "Stellantis takes Unifor to court over obstruction of environmental work",
+   "summary": "Stellantis has filed a lawsuit against Unifor, alleging that the union is impeding an environmental assessment necessary for the sale of its Brampton assembly plant. The ongoing dispute over the plant sale is heading to court.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sammy Hudes",
+     "title": "Stellantis taking Unifor to court over obstruction of environmental work",
+     "link": "https://www.cbc.ca/news/canada/toronto/stellantis-sues-unifor-brampton-assembly-plant-9.7434527?cmp=rss",
+     "angle": "Focuses on the lawsuit alleging obstruction of environmental work necessary for the transaction.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Stellantis sues Unifor, alleges ‘obstruction’ of environmental work at Brampton plant",
+     "link": "https://toronto.citynews.ca/2026/11/24/stellantis-sues-unifor-alleges-obstruction-of-environmental-work-at-brampton-plant/",
+     "angle": "Confirms the filing of the lawsuit and the allegation of obstruction at the Brampton plant.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Officer who shot Jamal Francique offers condolences to family at inquest",
+   "summary": "A police officer who shot Jamal Francique in the head nearly seven years ago offered condolences to his family as he began testifying at a coroner's inquest. A detective told the inquest that officers did not necessarily plan to arrest Francique that night, and would not have done so if he had stayed home.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Officer who shot Jamal Francique offers condolences to family, coroner's inquest hears",
+     "link": "https://www.cbc.ca/news/canada/toronto/officer-condolences-jamal-francique-inquest-9.7434350?cmp=rss",
+     "angle": "Focuses on the officer offering condolences to the family at the start of his testimony.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Sadeen Mohsen",
+     "title": "Police wouldn't have arrested Francique if he stayed home, detective tells inquest",
+     "link": "https://www.cbc.ca/news/canada/toronto/jamal-francique-inquest-no-plans-to-arrest-9.7433197?cmp=rss",
+     "angle": "Highlights the detective's testimony that the arrest was not necessarily planned and was contingent on Francique's actions.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Peel police officer who shot Jamal Francique offers condolences to family at inquest",
+     "link": "https://www.ctvnews.ca/toronto/local/peel/article/peel-police-officer-who-shot-jamal-francique-offers-condolences-to-family-at-inquest/",
+     "angle": "Reports on the officer's testimony and the condolences offered to the grieving family.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Patricia D'Cunha",
+     "title": "Constable who shot Jamal Francique offers condolences to family at inquest",
+     "link": "https://toronto.citynews.ca/2026/11/24/jamal-francique-inquest-latest/",
+     "angle": "Includes details from Constable Milan Ivkovic's testimony regarding the circumstances of the shooting.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Toronto & GTA politics",
+   "headline": "Ford backs Chow’s use of strong mayor powers to replace city manager",
+   "summary": "Ontario Premier Doug Ford gave a vote of confidence to Toronto Mayor Olivia Chow following her surprise decision to use strong mayor powers to replace the city manager. The city manager, the top-paid individual at city hall, was removed ahead of a budget fight.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Joshua Freeman",
+     "title": "Ford backs Chow’s use of strong mayor powers to replace Toronto’s city manager",
+     "link": "https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/ford-backs-chows-use-of-strong-mayor-powers-to-replace-torontos-city-manager/",
+     "angle": "Focuses on Ford's explicit backing of Chow's use of strong mayor powers.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "Mahdis Habibinia",
+     "title": "Toronto’s top bureaucrat is out as Olivia Chow shakes up city hall ahead of budget fight",
+     "link": "https://www.thestar.com/news/gta/toronto-s-top-bureaucrat-paul-johnson-leaving-role-with-the-city-sources/article_c181bd74-e05b-44fc-89e1-cb69aba32434.html",
+     "angle": "Notes the removal of the top bureaucrat and the timing ahead of the budget fight.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Toronto & GTA politics",
+   "headline": "Mississauga pauses all hiring until at least March 2027",
+   "summary": "The City of Mississauga is pausing all hiring until at least March 2027 to keep costs down. This follows Mayor Alvin Tedjo's directive to freeze property taxes for the 2027 and 2028 budgets.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Dana Roberts",
+     "title": "City of Mississauga to implement hiring restrictions effective immediately",
+     "link": "https://www.cbc.ca/news/canada/toronto/city-of-mississauga-restricting-hiring-until-march-2027-9.7433083?cmp=rss",
+     "angle": "Notes that hiring restrictions are effective immediately, one week into the new mayor's term.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Codi Wilson",
+     "title": "City of Mississauga pauses all hiring until at least March 2027",
+     "link": "https://www.ctvnews.ca/toronto/local/peel/article/city-of-mississauga-pauses-all-hiring-until-at-least-march-2027/",
+     "angle": "Specifies the hiring pause duration (until at least next spring) and links it to the zero per cent tax increase promise.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Toronto & GTA politics",
+   "headline": "Toronto proposes 911 fee on cellphones and commercial parking levy",
+   "summary": "The City of Toronto is proposing new revenue tools to address a $1.1 billion budget shortfall, including a $2 per month 911 fee on cellphone lines and a commercial parking levy. These measures are part of efforts to boost cash-strapped coffers amid financial pressures.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Codi Wilson",
+     "title": "A 911 fee on cellphone bills and a commercial parking levy among new revenue tools proposed for Toronto",
+     "link": "https://www.ctvnews.ca/toronto/article/a-911-fee-on-cellphone-bills-and-a-commercial-parking-levy-here-are-some-revenue-tools-city-staff-are-now-pitching-in-toronto/",
+     "angle": "Highlights the $1.1 billion budget shortfall and the proposal for a 911 fee and parking levy.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "Ben Spurr",
+     "title": "Toronto drivers and cellphone users could face new fees under a city staff proposal",
+     "link": "https://www.thestar.com/news/gta/toronto-drivers-and-cellphone-users-could-face-new-fees-under-a-city-staff-proposal/article_67b89faa-c77c-43bf-96e8-6f596d3fb9a7.html",
+     "angle": "Focuses on the specific impact on drivers and cellphone users under the staff proposal.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Toronto jail guard charged with impersonating police officer",
+   "summary": "A 21-year-old correctional officer at the Toronto South Detention Centre has been charged with impersonating a police officer. Toronto police arrested the officer for allegedly posing as an OPP officer.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Toronto jail guard charged with impersonating cop, police say",
+     "link": "https://www.cbc.ca/news/canada/toronto/toronto-correctional-officer-accused-impersonating-police-9.7434095?cmp=rss",
+     "angle": "States the charge of impersonating a police officer against the 21-year-old correctional officer.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Elianna Lev",
+     "title": "Toronto police arrest correctional officer for allegedly posing as a cop",
+     "link": "https://www.ctvnews.ca/toronto/article/toronto-police-arrest-correctional-officer-for-allegedly-posing-as-a-cop/",
+     "angle": "Notes the arrest and the specific allegation of posing as an OPP officer.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Toronto & GTA politics",
+   "headline": "Mayor calls for action after Scarborough shooting that left 2 teens dead",
+   "summary": "Toronto Mayor Olivia Chow called for more preventative measures after two 16-year-old boys were killed in a shooting in Scarborough. She stated that the city must invest more in youth violence prevention programs, noting that two deaths is too many.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Joshua McGinnis",
+     "title": "A ‘bright light:’ 16-year-old who was killed in double shooting in Scarborough remembered by school staff",
+     "link": "https://www.ctvnews.ca/toronto/article/heartbreaking-scarborough-shooting-prompts-call-for-renewed-action-on-youth-violence/",
+     "angle": "Focuses on the mayor's call for investment in youth violence prevention programs.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "Gabriel Hilty",
+     "title": "Mayor calls for action after Scarborough shooting that left 2 teens dead: 'Two deaths is too many'",
+     "link": "https://www.thestar.com/news/gta/mayor-calls-for-action-after-scarborough-shooting-that-left-2-teens-dead-two-deaths-is-too-many/article_82971a41-9987-4df2-80ec-c73123c62f08.html",
+     "angle": "Quotes the mayor saying 'Two deaths is too many' and calls for action.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Toronto & GTA politics",
+   "headline": "Tenants seek accountability after years of complaints at East York building",
+   "summary": "Tenants at a 14-storey rental building in East York are demanding accountability and an independent investigation by the ombudsman. They have endured years of issues including mold, infestation, and structural concerns, with complaints about delayed or insufficient responses from the city.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Joanna Lavoie, Mike Walker",
+     "title": "Toronto tenants group wants ombudsman to probe city’s handling of long-standing issues at East York building",
+     "link": "https://www.ctvnews.ca/toronto/article/toronto-tenants-group-wants-ombudsman-to-probe-citys-handling-of-long-standing-issues-at-east-york-building/",
+     "angle": "Details the long-standing issues (mold, broken elevators) and the tenants' request for an ombudsman probe.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Dee Burman",
+     "title": "Tenants seek accountability after years of complaints, repairs at 500 Dawes Road",
+     "link": "https://toronto.citynews.ca/2026/11/24/tenants-seek-accountability-after-years-of-complaints-repairs-at-500-dawes-road/",
+     "angle": "Highlights the tenants' demand for accountability regarding delayed or insufficient responses to safety concerns.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Health Canada seizes peptides from Toronto shop, warns of health risks",
+   "summary": "Health Canada confiscated and is testing unauthorized injectable peptides from a Toronto shop called Not Peptides. The agency warned of the health risks associated with the unregulated market for these substances.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Talia Ricci",
+     "title": "Health Canada seizes peptides from Toronto shop, warns of health risks of unregulated market",
+     "link": "https://www.cbc.ca/news/canada/toronto/toronto-peptide-shop-concerns-9.7428435?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Toronto & GTA politics",
+   "headline": "Toronto water and solid waste rates could be going up next year",
+   "summary": "Garbage and water costs for Toronto residents are expected to go up next year if city council adopts the latest rate recommendation. The increase is part of the upcoming budget process.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Joshua Freeman",
+     "title": "Toronto’s water and solid waste rates could be going up: Here’s how much",
+     "link": "https://www.ctvnews.ca/toronto/article/torontos-water-and-solid-waste-rates-could-be-going-up-heres-how-much/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Toronto & GTA politics",
+   "headline": "Hwy. 407 tolls to go up on Jan. 1",
+   "summary": "Drivers using Highway 407 can expect to pay more in the new year, as tolls are scheduled to go up on January 1.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Joshua Freeman",
+     "title": "Hwy. 407 tolls to go up on Jan. 1. Here is how much more drivers will have to pay",
+     "link": "https://www.ctvnews.ca/toronto/article/hwy-407-tolls-to-go-up-on-jan-1-here-is-how-much-more-drivers-will-have-to-pay/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Toronto & GTA politics",
+   "headline": "Brampton mayor sees cautious optimism as Stellantis weighs plant sale",
+   "summary": "Brampton Mayor Patrick Brown expressed cautious optimism as Stellantis weighs the sale of its plant. Officials met with federal, provincial, and union representatives who touted major movements in discussions, with changes in emissions standards potentially key to reopening the plant.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Brampton mayor sees 'crack of cautious optimism' as Stellantis weighs plant sale",
+     "link": "https://www.cbc.ca/player/play/9.7433312?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Toronto & GTA politics",
+   "headline": "Uneven Toronto sidewalk sent woman to hospital; city painted it orange",
+   "summary": "A woman was sent to the hospital after tripping on an uneven Toronto sidewalk. The city initially responded by painting an orange line along the edge, until it could no longer ignore the peril and shaved down the ridge.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "Jack Lakey",
+     "title": "An uneven Toronto sidewalk sent her to hospital. The city's response? Orange paint",
+     "link": "https://www.thestar.com/news/gta/the-fixer/an-uneven-toronto-sidewalk-sent-her-to-hospital-the-city-s-response-orange-paint/article_c19a0907-d974-4d8e-8aa8-63c162f0188d.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

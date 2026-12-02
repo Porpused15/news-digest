@@ -21,19 +21,19 @@
   "Public safety",
   "Other public interest"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Health",
-   "headline": "Manitoba HIV cases rise, with women disproportionately affected",
-   "summary": "Sex between women and men is now the most common cause of HIV transmission in Manitoba, and women make up a disproportionate number of new cases, according to the head of the Manitoba HIV Program. Ahead of World AIDS Day, health actors called for an ambitious strategy and investment to strengthen prevention, with projections of 1,000 new HIV cases in Manitoba by 2028 prompting health professionals to demand sustainable federal funding.",
+   "headline": "Manitoba HIV rates rise as women account for disproportionate new cases",
+   "summary": "The head of the Manitoba HIV Program states that sex between women and men is now the most common cause of HIV transmission in the province, with women making up a disproportionate number of new cases. Health actors are calling for an ambitious strategy and federal investments to strengthen prevention, citing projections of 1,000 new cases by 2028.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Bryce Hoye",
      "title": "New HIV cases in women help drive Manitoba's rising infection rates, expert says",
      "link": "https://www.cbc.ca/news/canada/manitoba/hiv-women-manitoba-infection-rates-9.7441609?cmp=rss",
-     "angle": "Expert says heterosexual transmission is now the leading cause and women are disproportionately affected",
+     "angle": "Identifies heterosexual transmission as the primary driver and highlights the disproportionate impact on women.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/32afa0a3-8620-4291-9875-57400d4ee1e6,1796068905498/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C156%2C3000%2C1687%29%3B",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "",
      "title": "VIH : des appels à renforcer la prévention au Manitoba",
      "link": "https://ici.radio-canada.ca/videos/1-10823497/vih-appels-a-renforcer-prevention-au-manitoba",
-     "angle": "Calls for a prevention strategy and investment ahead of World AIDS Day",
+     "angle": "Reports on calls from health actors for stronger prevention strategies and investments ahead of World AIDS Day.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hausse-cas-sida-vih-canada-quebec-virus-maladie.jpg",
      "image_credit": ""
@@ -53,7 +53,7 @@
      "author": "",
      "title": "1000 nouveaux cas de VIH projetés au Manitoba d’ici 2028",
      "link": "https://ici.radio-canada.ca/article/info/2304059/vih-epidemie-augmentation-sante-manitoba",
-     "angle": "Projects 1,000 new cases by 2028 and demands sustainable federal funding",
+     "angle": "Provides the specific projection of 1,000 new cases by 2028 and the demand for durable federal funding.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hausse-cas-sida-vih-canada-quebec-virus-maladie.jpg",
      "image_credit": ""
@@ -62,8 +62,8 @@
   },
   {
    "topic": "Provincial politics",
-   "headline": "Province overestimated homeowners saving under new school tax credit",
-   "summary": "The Manitoba government overestimated how many homeowners would save money under its new education property tax system, with roughly 45,000 fewer households coming out ahead than predicted, according to data provided to CBC in response to a freedom of information request.",
+   "headline": "Manitoba overestimated savings for homeowners under new school tax credit",
+   "summary": "Data provided to CBC in response to a freedom of information request shows that the Manitoba government overestimated how many homeowners would save money under its new education property tax system. Roughly 45,000 fewer households came out ahead than the province had predicted.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -79,8 +79,8 @@
   },
   {
    "topic": "Provincial politics",
-   "headline": "Sio Silica inquiry timing raises fairness questions, political scientist says",
-   "summary": "Premier Wab Kinew's intention to hold a public inquiry into the Sio Silica affair before the next provincial election raises questions about how fairly Manitoba's NDP government is considering the mining company's current environmental licence application, according to a political scientist described as the province's leading expert on provincial public inquiries.",
+   "headline": "Timing of Sio Silica inquiry raises fairness questions, expert says",
+   "summary": "A political scientist says Premier Wab Kinew's intention to hold a public inquiry into the Sio Silica affair before the next provincial election raises questions about how fairly the NDP government is considering the mining company's current environmental licence application. The expert describes themselves as the province's leading authority on provincial public inquiries.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -96,8 +96,8 @@
   },
   {
    "topic": "Provincial politics",
-   "headline": "Wab Kinew maintains criticism of law 21 despite backlash",
-   "summary": "Manitoba Premier Wab Kinew maintained his criticism of the secularism law despite negative reactions, calling it \"legislative racism.\"",
+   "headline": "Kinew maintains Quebec secularism law is legislative racism despite criticism",
+   "summary": "Manitoba Premier Wab Kinew affirmed that Quebec's secularism law constitutes \"legislative racism,\" maintaining his criticism of the law despite negative reactions to his comments.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -113,8 +113,8 @@
   },
   {
    "topic": "Health",
-   "headline": "Manitoba doctors report kidney injury after commercial plasma donation",
-   "summary": "Manitoba doctors say a serious case of acute kidney injury has been potentially linked to commercial plasma collection at a commercial plasma clinic.",
+   "headline": "Manitoba doctors link patient kidney injury to commercial plasma donation",
+   "summary": "Manitoba doctors report that a patient suffered an acute kidney injury potentially linked to donation at a commercial plasma collection clinic. The report highlights a serious case of kidney injury associated with the practice.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -130,8 +130,8 @@
   },
   {
    "topic": "Education",
-   "headline": "Manitoba school divisions asked to ban smart glasses",
-   "summary": "Manitoba school divisions were recently asked by the Education Department to ban smart glasses in their establishments.",
+   "headline": "Manitoba school divisions invited to ban smart glasses",
+   "summary": "The Ministry of Education recently invited Manitoba school divisions to ban smart glasses in their establishments.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -147,15 +147,15 @@
   },
   {
    "topic": "Transit & transportation",
-   "headline": "MPI uses infrared technology to detect unsafe driving habits",
-   "summary": "Drivers in some parts of Winnipeg are being watched by infrared technology to determine if they are holding a phone, speeding or not wearing a seatbelt. New smart signs caution drivers about rules of the road they might be breaking, in addition to showing their speed.",
+   "headline": "New technology and signs used to monitor unsafe driving in Winnipeg",
+   "summary": "Drivers in parts of Winnipeg are being monitored by infrared technology to detect if they are holding a phone, speeding, or not wearing a seatbelt. Additionally, new smart signs are being used to caution drivers to put down phones, buckle up, or slow down.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Darren Bernhardt",
      "title": "MPI taps technology to expose unsafe driving habits by Winnipeggers",
      "link": "https://www.cbc.ca/news/canada/manitoba/sign-technology-infrared-mpi-9.7441977?cmp=rss",
-     "angle": "Focuses on infrared technology monitoring phone use, speeding and seatbelt use",
+     "angle": "Describes the use of infrared technology to detect specific unsafe behaviors like phone use and seatbelt violations.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/20ecd697-fdb3-4644-9391-a4e764ea9917,1796065664901/full/max/0/default.jpg?im=Crop%2Crect%3D%2884%2C70%2C901%2C506%29%3B",
      "image_credit": ""
@@ -165,7 +165,7 @@
      "author": "Jeff Keele",
      "title": "New smart signs call out drivers to put their phone down, buckle up or slow down",
      "link": "https://www.ctvnews.ca/winnipeg/article/first-in-canada-pilot-project-to-encourage-safer-driving-in-manitoba/",
-     "angle": "Focuses on the new smart signs that caution drivers",
+     "angle": "Focuses on the deployment of new digital signs that actively caution drivers about rule violations.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/XS23LFPAWVFBTKHTY6JI2F5UUI.jpeg?auth=43d86efbaae6e7be0b413bb2c539684189bd38124c134a139a96ec777e218df1&smart=true&width=1083&height=609",
      "image_credit": ""
@@ -174,8 +174,8 @@
   },
   {
    "topic": "Justice & policing",
-   "headline": "Ex-chief psychiatrist abandons court challenge",
-   "summary": "Manitoba's former chief psychiatrist has abandoned his court challenge over the constitutionality of a controversial law allowing the province to detain intoxicated people for up to 72 hours.",
+   "headline": "Former chief psychiatrist abandons court challenge over detention law",
+   "summary": "Manitoba’s former chief psychiatrist has abandoned his court challenge regarding the constitutionality of a law that allows the province to detain intoxicated people for up to 72 hours.",
    "articles": [
     {
      "outlet": "Brandon Sun",

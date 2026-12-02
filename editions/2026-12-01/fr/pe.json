@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Politique provinciale",
-   "headline": "Le premier ministre de l'Î.-P.-É. dit n'avoir joué aucun rôle dans le refus d'une révision du leadership du PC",
-   "summary": "Le premier ministre de l'Île-du-Prince-Édouard affirme qu'il n'a joué aucun rôle dans la décision du Parti progressiste-conservateur de refuser une révision du leadership. Un ancien chef du PC de l'Î.-P.-É. s'est joint à ceux qui réclament une révision du leadership de Lantz.",
+   "headline": "Le premier ministre de l'Î.-P.-É. nie avoir joué un rôle dans le refus d'un examen",
+   "summary": "Le premier ministre de l'Î.-P.-É. affirme n'avoir joué aucun rôle dans le refus des Progressistes conservateurs d'accepter un examen de la direction. Un ancien chef du parti s'est joint à l'appel demandant cet examen.",
    "articles": [
     {
      "outlet": "The Guardian (PEI)",
      "author": "",
      "title": "P.E.I. premier says he took no role in PC denial of a leadership review",
      "link": "https://theguardian.ca/news/pei-premier-says-he-took-no-role-in-partys-denial-of-a-leadership-review/",
-     "angle": "Déclaration du premier ministre sur son absence de rôle dans le refus.",
+     "angle": "Déni du rôle du premier ministre",
      "also_in": [],
      "image": "https://theguardian.ca/wp-content/uploads/sites/4/2026/11/1127-gd-lantz-petitioners-3_306520027.jpg",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "",
      "title": "Former P.E.I. PC leader joins call for Lantz leadership review",
      "link": "https://theguardian.ca/news/former-pei-pc-leader-joins-call-for-lantz-leadership-review/",
-     "angle": "Un ancien chef du parti joint sa voix aux appels à une révision.",
+     "angle": "Appui d'un ancien chef à la demande d'examen",
      "also_in": [],
      "image": "https://theguardian.ca/wp-content/uploads/sites/4/2026/11/img_3827_306506157.jpg",
      "image_credit": ""
@@ -52,8 +52,8 @@
   },
   {
    "topic": "Environnement et énergie",
-   "headline": "Une défenseure réclame de meilleures protections des milieux humides sous la nouvelle politique de l'Î.-P.-É.",
-   "summary": "La politique mise à jour de conservation des milieux humides de l'Île-du-Prince-Édouard précise davantage dans quels cas un aménagement dans ou près d'un milieu humide peut être envisagé. Une défenseure affirme toutefois que la formulation vague soulève des questions sur l'efficacité de la protection des milieux humides.",
+   "headline": "Un défenseur estime que les mesures de protection des zones humides sont insuffisantes",
+   "summary": "La politique de conservation des zones humides mise à jour de l'Î.-P.-É. fournit plus de détails sur les conditions de développement, mais un défenseur affirme que la formulation vague soulève des questions sur son efficacité.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -69,8 +69,8 @@
   },
   {
    "topic": "Travail",
-   "headline": "Le salaire vital de l'Î.-P.-É. atteint 24,70 $ à Charlottetown, selon un nouveau rapport",
-   "summary": "Un nouveau rapport conclut que le salaire vital à Charlottetown s'élève maintenant à 24,70 $.",
+   "headline": "Le salaire vital à Charlottetown augmente à 24,70 $ selon un nouveau rapport",
+   "summary": "Un nouveau rapport indique que le salaire vital à Charlottetown augmente à 24,70 $.",
    "articles": [
     {
      "outlet": "The Guardian (PEI)",
@@ -86,8 +86,8 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Des changements à la loi sur les alcools de l'Î.-P.-É. facilitent l'accès des buveurs à l'alcool",
-   "summary": "L'Île-du-Prince-Édouard met à jour sa loi sur les alcools, ce qui facilite l'accès des brasseurs locaux auprès de leurs clients.",
+   "headline": "Les modifications à la Loi sur le contrôle de l'alcool facilitent la distribution",
+   "summary": "L'Î.-P.-É. met à jour sa loi sur l'alcool pour faciliter l'accès des produits des brasseurs locaux aux clients.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -104,7 +104,7 @@
   {
    "topic": "Politique municipale",
    "headline": "Le conseil sortant de Charlottetown rejette un règlement de zonage",
-   "summary": "Le conseil sortant de Charlottetown a rejeté un règlement de zonage.",
+   "summary": "Le conseil municipal sortant de Charlottetown a rejeté un règlement de zonage.",
    "articles": [
     {
      "outlet": "The Guardian (PEI)",
@@ -120,8 +120,8 @@
   },
   {
    "topic": "Transports",
-   "headline": "De longs travaux routiers pèsent sur des commerces de Charlottetown",
-   "summary": "La construction le long de la promenade Exhibition a réduit l'achalandage de certains commerces de Charlottetown. Des propriétaires se disent frustrés.",
+   "headline": "Les travaux routiers prolongés pèsent sur les entreprises de Charlottetown",
+   "summary": "Les travaux de construction le long de l'avenue Exhibition ont réduit le trafic piétonnier pour certaines entreprises de Charlottetown, ce qui laisse les propriétaires frustrés.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -137,8 +137,8 @@
   },
   {
    "topic": "Sécurité publique",
-   "headline": "Une firme de sécurité embauchée pour gérer les perturbations mineures dans les commerces du centre-ville de Charlottetown",
-   "summary": "Downtown Charlottetown Inc. a embauché un groupe de sécurité pour gérer les perturbations mineures autour des commerces locaux.",
+   "headline": "Une sécurité est engagée pour gérer les troubles mineurs au centre-ville",
+   "summary": "Downtown Charlottetown Inc. a engagé un groupe de sécurité pour gérer les troubles mineurs autour des entreprises locales.",
    "articles": [
     {
      "outlet": "CBC News",

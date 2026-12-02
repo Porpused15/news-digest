@@ -21,12 +21,12 @@
   "Public safety",
   "Other public interest"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Housing",
-   "headline": "Inside look at a Winnipeg homeless encampment",
-   "summary": "A walk through one of Winnipeg's homeless encampments shows tents set up around a corner, and one person told CityNews a woman allegedly died in one part of the camp about a month ago while she was living next door. The person said that although it has been a warmer fall, many have been [description truncated].",
+   "headline": "Inside look at Winnipeg homeless encampment reveals theft and death",
+   "summary": "A report from inside a Winnipeg homeless encampment describes an unsettling scene where tents are set up around a corner. One resident told CityNews that a woman allegedly died in the camp about a month ago and that people steal from residents constantly.",
    "articles": [
     {
      "outlet": "CityNews",
@@ -45,15 +45,15 @@
   },
   {
    "topic": "Municipal politics",
-   "headline": "Former Winnipeg mayoral candidate Klein sues union for defamation",
-   "summary": "Former Winnipeg mayoral candidate Kevin Klein is suing the Canadian Union of Public Employees, alleging it defamed him in a newspaper ad, news releases and a flyer distributed before the city's recent civic election. The suit names Manitoba's largest union and two of its leaders over statements Klein alleges falsely labelled him an extremist and implied he is a white nationalist.",
+   "headline": "Former mayoral candidate Klein sues union for defamation",
+   "summary": "Former Winnipeg mayoral candidate Kevin Klein is suing the Canadian Union of Public Employees and two of its leaders for defamation. Klein alleges the union falsely labelled him an extremist and implied he is a white nationalist through a newspaper ad, news releases, and a flyer distributed before the civic election.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Caitlyn Gowriluk",
      "title": "Former Winnipeg mayoral candidate Klein sues union for defamation over election statements",
      "link": "https://www.cbc.ca/news/canada/manitoba/kevin-klein-cupe-winnipeg-election-defamation-lawsuit-9.7442397?cmp=rss",
-     "angle": "Focuses on the newspaper ad, news releases and flyer cited in the suit",
+     "angle": "Focuses on the specific media channels (ad, releases, flyer) used by the union to allegedly defame Klein.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/ca0dde1b-2836-4706-9822-02168c981a72,1792628452033/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
      "image_credit": ""
@@ -63,7 +63,7 @@
      "author": "Milan Lukes",
      "title": "Klein sues union over alleged ‘extremist,’ ‘alt-right’ labels used in mayoral race",
      "link": "https://www.ctvnews.ca/winnipeg/article/klein-sues-union-over-alleged-extremist-alt-right-labels-used-in-mayoral-race/",
-     "angle": "Adds the specific 'extremist' and 'alt-right' labels and names two union leaders as defendants",
+     "angle": "Specifies the alleged labels used (\"extremist,\" \"alt-right\") and identifies the two union leaders as co-defendants.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/ED7TZYUKUFETLATYRH5RXWGQN4.jpeg?auth=c716dc3a53c400411c69ae2c0bc478e23f778d418e60634e22ad359455d75e6d&smart=true&width=1920&height=1080",
      "image_credit": ""
@@ -75,8 +75,8 @@
   },
   {
    "topic": "Municipal politics",
-   "headline": "Winnipeg police overtime budget projected $900K over budget",
-   "summary": "The Winnipeg Police Service's overtime budget is projected to be over budget by $900,000 this year.",
+   "headline": "Winnipeg Police Service overtime budget projected to exceed target by $900,000",
+   "summary": "The Winnipeg Police Service’s overtime budget is projected to be over by $900,000 this year.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -95,8 +95,8 @@
   },
   {
    "topic": "Health",
-   "headline": "Niverville clinic offers service to match residents with doctors",
-   "summary": "A non-profit clinic in Niverville has started its own service to help residents in the southeastern Manitoba town find a doctor faster.",
+   "headline": "Niverville clinic launches service to match residents with family doctors",
+   "summary": "A non-profit clinic in Niverville has started a new service to help residents in the southeastern Manitoba town find a family doctor faster.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -115,8 +115,8 @@
   },
   {
    "topic": "Municipal politics",
-   "headline": "Trevor LaForte appointed to Winnipeg Police Board",
-   "summary": "Trevor LaForte of the Winnipeg Aboriginal Sport Achievement Centre, an advocate for Indigenous youth sports, was appointed as a new provincial representative on the Winnipeg Police Board on Oct. 28.",
+   "headline": "Indigenous sports advocate appointed to Winnipeg Police Board",
+   "summary": "Trevor LaForte, an advocate for Indigenous youth sports from the Winnipeg Aboriginal Sport Achievement Centre, was appointed as a new provincial representative on the Winnipeg Police Board on October 28.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -135,8 +135,8 @@
   },
   {
    "topic": "Transit & transportation",
-   "headline": "Petition launched for park-and-ride system at Polo Park",
-   "summary": "A petition was launched for a park-and-ride system at Polo Park. A similar Winnipeg Transit proposal had previously been rejected in the past.",
+   "headline": "Petition launched for incentive parking system at Polo Park",
+   "summary": "A petition has been launched to implement an incentive parking system at Polo Park. A similar proposal from Winnipeg Transit was rejected in the past.",
    "articles": [
     {
      "outlet": "Radio-Canada",

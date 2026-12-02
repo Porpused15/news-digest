@@ -21,19 +21,19 @@
   "Public safety",
   "Other public interest"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Health",
-   "headline": "Guelph teen treated for invasive meningococcal disease",
-   "summary": "Wellington-Dufferin-Guelph Public Health has issued an alert about a confirmed case of invasive meningococcal disease in a Guelph teen who is being treated at McMaster Children's Hospital in Hamilton. Public health says the risk is low and preventable through routine vaccination, but the disease can progress rapidly so people need to know the symptoms.",
+   "headline": "Guelph teen hospitalized with invasive meningococcal disease",
+   "summary": "Wellington-Dufferin-Guelph Public Health is investigating a confirmed case of invasive meningococcal disease in a teenager from Guelph, who is being treated at McMaster Children’s Hospital in Hamilton. Public health officials say the risk is low and preventable through routine vaccination, but warn that the disease can progress rapidly.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Kate Bueckert",
      "title": "Guelph teen being treated for 'rare' but 'serious' invasive meningococcal disease, health unit says",
      "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/guelph-teen-invasive-meningococcal-disease-public-health-warning-9.7442072?cmp=rss",
-     "angle": "Public health alert with symptom advice",
+     "angle": "Notes the teen is being treated in Hamilton and advises on symptoms",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/1.4554416,1519766525000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C620%2C348%29%3B",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "Hannah Schmidt",
      "title": "Guelph teen hospitalized with invasive meningococcal disease: public health",
      "link": "https://www.ctvnews.ca/kitchener/guelph/article/guelph-teen-hospitalized-with-invasive-meningococcal-disease-public-health/",
-     "angle": "Names the treating hospital",
+     "angle": "Confirms the investigation and the hospital location",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/KZJJL7LVKZBDZLFLA2WNXEZWG4.jpeg?auth=c9ac12002026ce362a804a286108053f585a35588affd1cb1ec48009049e7b20&smart=true&width=1920&height=1080",
      "image_credit": ""
@@ -55,8 +55,8 @@
   },
   {
    "topic": "Municipal politics",
-   "headline": "Kitchener council approves $620K Kitchener Market makeover",
-   "summary": "Kitchener council approved a $620,000 makeover of the Kitchener Market as the facility continues to recover from a devastating electrical fire.",
+   "headline": "Kitchener council approves market makeover during fire restoration",
+   "summary": "Kitchener council approved a $620,000 makeover for the Kitchener Market while the facility continues to recover from a devastating electrical fire. The project will give the market a major facelift during the restoration work.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -76,7 +76,7 @@
   {
    "topic": "Environment & energy",
    "headline": "Guelph non-profit cleans rivers one piece of trash at a time",
-   "summary": "Tudor Costache and Julia Burke started the Great Lake Cleaners after finding three submerged tires while paddling Guelph's Speed River in March. The non-profit is dedicated to cleaning Guelph's waterways one piece of trash at a time.",
+   "summary": "Tudor Costache and Julia Burke started the Great Lake Cleaners, a non-profit dedicated to cleaning Guelph's waterways, after finding submerged tires in the Speed River. The group is currently cleaning rivers one piece of trash at a time.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -95,8 +95,8 @@
   },
   {
    "topic": "Justice & policing",
-   "headline": "Udo Haan requests ban on personal information, citing safety",
-   "summary": "Udo Haan, who killed his wife and then blew up their Kitchener home, has requested a publication ban of his personal information after receiving death threats online, citing safety concerns.",
+   "headline": "Udo Haan requests ban on personal information citing safety",
+   "summary": "Udo Haan, a man who killed his wife and blew up their Kitchener home, has requested a publication ban on his personal information. He cited safety concerns after receiving death threats online.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -116,7 +116,7 @@
   {
    "topic": "Transit & transportation",
    "headline": "Waterloo intercity transit struggles beyond the GTA",
-   "summary": "Waterloo intercity transit struggles beyond the GTA, according to the report title.",
+   "summary": "Waterloo intercity transit is struggling beyond the GTA.",
    "articles": [
     {
      "outlet": "Waterloo Region Record",
@@ -135,8 +135,8 @@
   },
   {
    "topic": "Municipal politics",
-   "headline": "Wellesley's slow growth in 2026 leads to larger tax burden",
-   "summary": "Wellesley's slow growth in 2026 leads to a larger tax burden on residents, according to the report title.",
+   "headline": "Wellesley’s slow growth leads to larger tax burden",
+   "summary": "Wellesley’s slow growth in 2026 has led to a larger tax burden on residents.",
    "articles": [
     {
      "outlet": "Waterloo Region Record",

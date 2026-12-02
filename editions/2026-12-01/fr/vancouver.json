@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Politique municipale",
-   "headline": "Des questions sur le salaire de la présidente de Metro Vancouver",
-   "summary": "Linda Buchanan, élue à la tête de Metro Vancouver, promet une réforme en profondeur de l'organisation, jugeant que celle-ci n'est plus à la hauteur de sa mission pour beaucoup. Des questions se posent sur son salaire, puisqu'elle est considérée comme la politicienne la mieux payée de la Colombie-Britannique, avec un salaire de mairesse de 160 000 $, plus 111 000 $ de Metro Vancouver et près de 18 000 $ de TransLink.",
+   "headline": "Linda Buchanan élue à la tête de Metro Vancouver, son salaire suscite des questions",
+   "summary": "Linda Buchanan, nouvellement élue à la présidence de Metro Vancouver, a promis une réforme en profondeur de l'organisation, qu'elle juge inadaptée à sa mission. Son salaire total, qui inclut son salaire de mairesse et ses indemnités de Metro Vancouver et TransLink, la rendrait la politicienne la mieux payée de la C.-B., dépassant celui du premier ministre, ce qui suscite des questions.",
    "articles": [
     {
      "outlet": "Radio-Canada",
      "author": "",
      "title": "Élue à la tête de Metro Vancouver, Linda Buchanan promet une réforme en profondeur",
      "link": "https://ici.radio-canada.ca/article/info/2304088/linda-buchanan-presidente-metro-vancouver",
-     "angle": "Promesse de réforme en profondeur de Linda Buchanan",
+     "angle": "Se concentre sur la promesse de réforme en profondeur et le constat d'inadéquation de l'organisation.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/linda-buchanan-north-vancouver-health.png",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "Amy Judd",
      "title": "Questions about salary for Metro Vancouver chair who now makes more than premier",
      "link": "https://globalnews.ca/news/12171629/questions-salary-metro-vancouver-chair-makes-more-premier/",
-     "angle": "Détail des salaires et questions sur la rémunération",
+     "angle": "Détaille le calcul du salaire de Buchanan et le compare à celui du premier ministre.",
      "also_in": [],
      "image": "https://globalnews.ca/wp-content/uploads/2026/11/web_metro_11.30.jpg?quality=65&strip=all",
      "image_credit": ""
@@ -55,8 +55,8 @@
   },
   {
    "topic": "Justice et police",
-   "headline": "Un expert en usage de la force contre-interrogé à l'audience sur la mort de Myles Gray",
-   "summary": "Un expert en usage de la force, initialement appelé par les policiers intimés à l'audience publique sur la mort par coups de la police de Myles Gray, a été contre-interrogé lundi.",
+   "headline": "Un expert en usage de la force croisé lors de l'audience publique sur Myles Gray",
+   "summary": "Lors de l'audience publique concernant le décès de Myles Gray, un expert en usage de la force, initialement appelé par la défense des policiers, a été interrogé au contre-interrogatoire lundi.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -75,8 +75,8 @@
   },
   {
    "topic": "Santé",
-   "headline": "L'assureur santé Pacific Blue Cross victime d'un cyberincident",
-   "summary": "Les services en ligne du prestataire d'assurance santé Pacific Blue Cross sont suspendus depuis mercredi dernier en raison d'un cyberincident.",
+   "headline": "Pacific Blue Cross suspend ses services en ligne après un cyberincident",
+   "summary": "Les services en ligne du prestataire d'assurance santé Pacific Blue Cross sont suspendus depuis mercredi dernier à la suite d'un cyberincident.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -95,8 +95,8 @@
   },
   {
    "topic": "Transports",
-   "headline": "Une conseillère de Vancouver veut 100 kilomètres de pistes cyclables protégées",
-   "summary": "La conseillère Lucy Maloney, de OneCity, propose une motion demandant 100 kilomètres de pistes cyclables protégées, notamment le long de Broadway. Sa motion soutient que la ville a la responsabilité d'offrir du transport actif, qui aide à réduire les gaz à effet de serre et favorise la sécurité routière.",
+   "headline": "Une conseillère de Vancouver propose 100 km de pistes cyclables protégées",
+   "summary": "La conseillère Lucy Maloney a présenté une motion proposant la création de 100 kilomètres de pistes cyclables protégées, y compris le long de Broadway. La motion souligne la responsabilité de la ville de livrer des transports actifs, qui aident à réduire les émissions de gaz à effet de serre et à encourager la sécurité routière.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -115,8 +115,8 @@
   },
   {
    "topic": "Économie et commerce",
-   "headline": "Le vélo de montagne rapporterait près de 73 M$ à la Rive-Nord",
-   "summary": "Selon une étude de North Shore Tourism menée en partenariat avec la North Shore Mountain Bike Association, le vélo de montagne rapporterait environ 73 millions de dollars par an aux municipalités de la Rive-Nord de Vancouver. Rachid Nayel, membre du conseil d'administration de l'association, discute des retombées économiques de cette activité.",
+   "headline": "Le vélo de montagne générerait 73 millions de dollars pour la Rive-Nord",
+   "summary": "Selon une étude menée par North Shore Tourism en partenariat avec la North Shore Mountain Bike Association, le vélo de montagne rapporterait environ 73 millions de dollars par an aux municipalités de la Rive-Nord de Vancouver. L'association, qui gère l'entretien des sentiers, regroupe entre 14 et 17 % des cyclistes locaux.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -135,8 +135,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Le parc Kensington jugé meilleur site pour un nouveau complexe récréatif à Vancouver",
-   "summary": "Le personnel du conseil des parcs a comparé le parc Kensington au parc communautaire Hastings comme sites possibles pour un nouveau centre récréatif comprenant une piscine, une patinoire et un centre communautaire. Le conseil des parcs a entendu que le parc Kensington est le meilleur site.",
+   "headline": "Le conseil des parcs de Vancouver privilégie Kensington Park pour un nouveau complexe",
+   "summary": "Le personnel du conseil des parcs a comparé Kensington Park et le parc communautaire Hastings comme sites possibles pour un nouveau centre de loisirs incluant une piscine, une patinoire et un centre communautaire. Le conseil a entendu que Kensington Park était le meilleur site pour ce projet.",
    "articles": [
     {
      "outlet": "Vancouver Sun",
@@ -155,8 +155,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Le futur « quartier créatif » de Vancouver ancré par un projet de six tours",
-   "summary": "Le « quartier créatif » en émergence de Vancouver, situé entre des zones industrielles, des quartiers résidentiels et des lignes ferroviaires, sera ancré par un projet de six tours d'un collège. Matt Shillito, directeur des projets spéciaux de la Ville de Vancouver, parle d'un « mélange vraiment inhabituel et riche » d'usages académiques, technologiques, commerciaux et résidentiels.",
+   "headline": "Un projet de six tours de l'université ancrera le nouveau quartier créatif de Vancouver",
+   "summary": "Le quartier émergent du « district créatif » de Vancouver, situé entre des espaces industriels, des résidences et des voies ferrées, sera ancré par un projet de six tours de l'université. Le directeur des projets spéciaux de la ville, Matt Shillito, décrit ce secteur comme ayant un mélange « vraiment inhabituel et riche » d'activités académiques, technologiques, commerciales et résidentielles.",
    "articles": [
     {
      "outlet": "Vancouver Sun",

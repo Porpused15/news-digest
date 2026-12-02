@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Environnement et énergie",
-   "headline": "Rankin Inlet pourrait retrouver son électricité complète en 24 heures, selon Qulliq Energy",
-   "summary": "Qulliq Energy Corporation a signalé des pannes de courant à Rankin Inlet à partir de samedi après qu'un de ses générateurs est tombé en panne. Les équipes effectuent des pannes tournantes pour gérer le système, les quartiers ayant du courant deux heures à la fois, et la société prévoit un rétablissement complet dans les 24 heures. Cedric Autut a cuisiné avec une cuisinière Coleman sur son porche pendant que les pannes répétées laissaient sa maison sans électricité pendant des heures.",
+   "headline": "La Qulliq Energy prévoit rétablir le courant à Rankin Inlet sous 24 heures",
+   "summary": "La Qulliq Energy Corporation a signalé des coupures de courant débutées samedi après la panne d'un de ses générateurs. Des équipes ont géré le système en effectuant des coupures tournantes, laissant divers quartiers sans électricité pendant des heures. L'entreprise affirme que le courant pourrait être entièrement rétabli dans les 24 heures.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Natalie Pressman",
      "title": "Rankin Inlet could see full power restored within 24 hours, says Qulliq Energy",
      "link": "https://www.cbc.ca/news/canada/north/rankin-inlet-rotating-power-outage-9.7441878?cmp=rss",
-     "angle": "Rapporte l'annonce de Qulliq Energy sur le rétablissement prévu et les pannes tournantes.",
+     "angle": "Présente l'explication technique de la panne et la prévision de rétablissement par l'entreprise.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/d17145ad-91c8-4d76-8096-ae4ec187d452,1796056434340/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "Nehaa Bimal",
      "title": "Power outage forces Rankin Inlet to find ways to stay warm",
      "link": "https://nunatsiaq.com/stories/article/power-outage-forces-rankin-inlet-to-find-ways-to-stay-warm/",
-     "angle": "Décrit l'impact des pannes sur un résident et sa façon de rester au chaud.",
+     "angle": "Mets l'accent sur l'impact direct sur les résidents et les méthodes improvisées pour rester au chaud.",
      "also_in": [],
      "image": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/11/A-14812.95_sidebar.gif?cache-bust=1796119480",
      "image_credit": ""
@@ -52,15 +52,15 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Le premier ministre du Nunavut n'a pas l'intention de restreindre les droits religieux",
-   "summary": "Le premier ministre John Main a déclaré que le gouvernement du Nunavut n'a « aucune intention de restreindre » le droit des résidents de porter des symboles religieux ou de pratiquer leur foi. Cela fait suite à la décision de la Cour suprême du Canada de maintenir l'interdiction du Québec sur les symboles religieux pour les employés du secteur public.",
+   "headline": "Le premier ministre du Nunavut exclut une interdiction des symboles religieux",
+   "summary": "Suite à la décision de la Cour suprême du Canada qui a validé l'interdiction des symboles religieux pour les employés du secteur public au Québec, le premier ministre John Main a déclaré que le gouvernement du Nunavut n'a « aucune intention de restreindre » le droit des résidents à porter des symboles religieux ou à pratiquer leur foi. Le Nunavut ne suivra donc pas cette mesure.",
    "articles": [
     {
      "outlet": "NNSL",
      "author": "none",
      "title": "Nunavut will not impose ban on religious headwear for public employees following Supreme Court ruling: premier",
      "link": "https://yellowknifer.com/2026/11/30/nunavut-will-not-impose-ban-on-religious-headwear-for-public-employees-following-supreme-court-ruling-premier/",
-     "angle": "Souligne que le Nunavut n'imposera pas d'interdiction à la suite de la décision de la Cour suprême.",
+     "angle": "Situe la décision dans le contexte de la validation de l'interdiction québécoise par la Cour suprême.",
      "also_in": [],
      "image": "",
      "image_credit": ""
@@ -70,7 +70,7 @@
      "author": "Lilli Akpaleeapik",
      "title": "Premier says he has no plan to restrict religious rights",
      "link": "https://nunatsiaq.com/stories/article/premier-says-he-has-no-plan-to-restrict-religious-rights/",
-     "angle": "Cite directement le premier ministre sur l'absence de projet de restriction.",
+     "angle": "Cite directement le premier ministre pour confirmer l'absence de plans de restriction au Nunavut.",
      "also_in": [],
      "image": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/11/A-14812.95_sidebar.gif?cache-bust=1796119480",
      "image_credit": ""
@@ -79,8 +79,8 @@
   },
   {
    "topic": "Justice et police",
-   "headline": "Le GN examine des services spécialisés pour les familles de victimes de tirs policiers mortels",
-   "summary": "Le ministère de la Santé du Nunavut examine une recommandation visant à créer des services de counseling spécialisés pour les familles des victimes abattues par la police.",
+   "headline": "Le gouvernement du Nunavut étudie des services spécialisés pour les familles de victimes de tir de police",
+   "summary": "Le ministère de la Santé du Nunavut examine une recommandation visant la création de services de counseling spécialisés pour les familles des victimes abattues par la police. Cette initiative fait suite à une recommandation spécifique pour soutenir ces familles.",
    "articles": [
     {
      "outlet": "Nunatsiaq News",
@@ -96,8 +96,8 @@
   },
   {
    "topic": "Environnement et énergie",
-   "headline": "Au Nunavut, la chasse au narval est un mode de vie, mais le système fait défaut à ceux qui en dépendent",
-   "summary": "L'application des lois canadiennes sur le commerce des espèces sauvages est faible, malgré les démarches que doivent faire les chasseurs respectueux des lois.",
+   "headline": "Le système de gestion de la récolte du narval échoue aux chasseurs au Nunavut",
+   "summary": "L'article rapporte que le système entourant la récolte du narval, une façon de vivre au Nunavut, échoue à ceux qui en dépendent. Il souligne la faiblesse de l'application des lois sur le commerce de la faune au Canada, malgré les exigences strictes auxquelles les chasseurs légaux doivent se conformer.",
    "articles": [
     {
      "outlet": "The Globe and Mail",

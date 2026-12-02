@@ -21,12 +21,12 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Logement",
-   "headline": "Un regard à l'intérieur d'un campement de sans-abri de Winnipeg",
-   "summary": "Un reportage décrit un campement de sans-abri de Winnipeg où des tentes sont installées. Une personne a affirmé à CityNews qu'une femme serait morte dans une partie du camp il y a environ un mois, alors qu'elle vivait tout près, et que malgré un automne plus doux, beaucoup y sont installés.",
+   "headline": "Regard sur un campement de sans-abri à Winnipeg",
+   "summary": "Une visite d'un campement de sans-abri à Winnipeg révèle une scène inquiétante, avec des tentes installées et des vols fréquents. Une résidente a déclaré qu'une femme aurait décédé dans une partie du camp il y a environ un mois, alors qu'elle vivait à côté.",
    "articles": [
     {
      "outlet": "CityNews",
@@ -45,15 +45,15 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Kevin Klein poursuit un syndicat pour diffamation au sujet de la campagne électorale",
-   "summary": "L'ancien candidat à la mairie de Winnipeg Kevin Klein poursuit le Syndicat canadien de la fonction publique, alléguant avoir été diffamé dans une annonce de journal, des communiqués et un dépliant distribués avant la récente élection municipale. Il allègue que le syndicat et deux de ses dirigeants l'ont faussement étiqueté d'extrémiste et laissé entendre qu'il est un nationaliste blanc.",
+   "headline": "Klein poursuit le syndicat CUPE pour diffamation",
+   "summary": "L'ancien candidat à la mairie de Winnipeg, Kevin Klein, poursuit le Canadian Union of Public Employees (CUPE) et deux de ses dirigeants pour diffamation. Il allègue que des déclarations faites avant les élections municipales l'ont faussement étiqueté comme un extrémiste et ont suggéré qu'il était un nationaliste blanc.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Caitlyn Gowriluk",
      "title": "Former Winnipeg mayoral candidate Klein sues union for defamation over election statements",
      "link": "https://www.cbc.ca/news/canada/manitoba/kevin-klein-cupe-winnipeg-election-defamation-lawsuit-9.7442397?cmp=rss",
-     "angle": "détaille les supports de la poursuite et la nomme contre le Syndicat canadien de la fonction publique",
+     "angle": "Présente la poursuite générale contre le syndicat pour des diffamations dans des annonces et communiqués.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/ca0dde1b-2836-4706-9822-02168c981a72,1792628452033/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
      "image_credit": ""
@@ -63,7 +63,7 @@
      "author": "Milan Lukes",
      "title": "Klein sues union over alleged ‘extremist,’ ‘alt-right’ labels used in mayoral race",
      "link": "https://www.ctvnews.ca/winnipeg/article/klein-sues-union-over-alleged-extremist-alt-right-labels-used-in-mayoral-race/",
-     "angle": "précise que la poursuite vise aussi deux dirigeants du syndicat et porte sur les termes « extrémiste » et « alt-right »",
+     "angle": "Précise les étiquettes spécifiques (« extrémiste », « alt-right ») et inclut les dirigeants du syndicat dans la poursuite.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/ED7TZYUKUFETLATYRH5RXWGQN4.jpeg?auth=c716dc3a53c400411c69ae2c0bc478e23f778d418e60634e22ad359455d75e6d&smart=true&width=1920&height=1080",
      "image_credit": ""
@@ -75,8 +75,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Le budget des heures supplémentaires de la police de Winnipeg dépasse les prévisions de 900 000 $",
-   "summary": "Le budget des heures supplémentaires du Service de police de Winnipeg devrait dépasser les prévisions de 900 000 $ cette année.",
+   "headline": "Budget des heures supplémentaires de la WPS en hausse",
+   "summary": "Le budget des heures supplémentaires du Service de police de Winnipeg est projeté pour dépasser sa prévision de 900 000 $ cette année.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -95,8 +95,8 @@
   },
   {
    "topic": "Santé",
-   "headline": "Une clinique de Niverville offre un nouveau service pour jumeler les résidents à des médecins",
-   "summary": "Une clinique à but non lucratif de Niverville a lancé son propre service pour aider les résidents de cette ville du sud-est du Manitoba à trouver un médecin plus rapidement.",
+   "headline": "Clinique de Niverville aide à trouver des médecins de famille",
+   "summary": "Une clinique à but non lucratif de Niverville a lancé un nouveau service pour aider les résidents de la ville à trouver un médecin de famille plus rapidement.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -116,7 +116,7 @@
   {
    "topic": "Politique municipale",
    "headline": "Trevor LaForte nommé au conseil de police de Winnipeg",
-   "summary": "Trevor LaForte, défenseur du sport chez les jeunes autochtones au Centre d'excellence sportive autochtone de Winnipeg, a été nommé nouveau représentant provincial au conseil de police de Winnipeg le 28 octobre.",
+   "summary": "Trevor LaForte, un défenseur des sports autochtones pour la jeunesse, a été nommé nouveau représentant provincial au conseil de police de Winnipeg le 28 octobre. Il est affilié au Winnipeg Aboriginal Sport Achievement Centre.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -135,8 +135,8 @@
   },
   {
    "topic": "Transports",
-   "headline": "Une pétition lancée pour un système de parcs de stationnement incitatifs à Polo Park",
-   "summary": "Une pétition a été lancée en faveur d'un système de parcs de stationnement incitatifs à Polo Park. Une proposition similaire de Winnipeg Transit avait déjà été rejetée dans le passé.",
+   "headline": "Pétition pour des stationnements incitatifs à Polo Park",
+   "summary": "Une pétition a été lancée pour instaurer un système de stationnements incitatifs à Polo Park. Une proposition similaire de Winnipeg Transit avait déjà été rejetée par le passé.",
    "articles": [
     {
      "outlet": "Radio-Canada",

@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Logement",
-   "headline": "Windsor octroie un contrat pour transformer le centre H4 pour sans-abri",
-   "summary": "La Ville de Windsor a octroyé le contrat de construction pour « transformer » le centre d'aide au logement et à l'itinérance (H4) au centre-ville. Les travaux porteront sa capacité à 150 lits et créeront plus d'espaces pour les services et les programmes.",
+   "headline": "Windsor awards contract to transform downtown homelessness hub",
+   "summary": "The City of Windsor has awarded a contract to transform the Homelessness and Housing Help Hub (H4) in downtown Windsor. The renovation will boost the hub's capacity to 150 beds and create more spaces for service delivery and programming.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Justin Fiacconi",
      "title": "Contract awarded for 'transformation' of H4 hub in downtown Windsor",
      "link": "https://www.cbc.ca/news/canada/windsor/homelessness-housing-hub-transformation-contract-awarded-9.7442084?cmp=rss",
-     "angle": "annonce de l'octroi du contrat et de la capacité de 150 lits",
+     "angle": "Details the contract award and the increase to 150 beds.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/7b318426-de5e-40f9-a486-127b6b6ee148,1796072686900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "Melanie Kentner",
      "title": "Windsor approves major renovation and expansion for Homelessness Hub",
      "link": "https://www.ctvnews.ca/windsor/article/windsor-approves-major-renovation-and-expansion-for-homelessness-hub/",
-     "angle": "précise l'adresse du centre et l'expansion approuvée",
+     "angle": "Confirms the city's approval of the major renovation and expansion.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/NBYV6ENCROAUALHWGOMWJEEY7Y.jpg?auth=a49ca50b23b55ee186277d394d793153d878a89f161e24beccaa38573b3345cd&smart=true&width=900&height=506",
      "image_credit": ""
@@ -55,8 +55,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Le conseil de Windsor réexaminera la limite de vitesse de 40 km/h dans les quartiers résidentiels",
-   "summary": "Le nouveau conseil municipal de Windsor se penchera de nouveau sur l'abaissement à 40 km/h de la limite de vitesse dans les quartiers résidentiels, une proposition rejetée par les conseils précédents.",
+   "headline": "Windsor council to reconsider 40 km/h residential speed limits",
+   "summary": "Windsor’s new city council will take another look at lowering residential speed limits to 40 km/h, a proposal that previous councils had rejected.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -75,8 +75,8 @@
   },
   {
    "topic": "Transports",
-   "headline": "Dix nouveaux radars photo aux feux rouges pourraient être installés à Windsor",
-   "summary": "Un comité municipal de Windsor a approuvé la semaine dernière une motion visant à installer 10 caméras supplémentaires aux feux de circulation; la motion doit maintenant être approuvée par le conseil municipal. Depuis 2022, la Ville a déjà installé une vingtaine de caméras semblables à des intersections jugées à risque élevé de collisions.",
+   "headline": "Windsor committee approves motion for 10 new red light cameras",
+   "summary": "A municipal committee in Windsor approved a motion to install 10 additional red light cameras at intersections considered high-risk for collisions. The motion must now be approved by the full city council.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -95,8 +95,8 @@
   },
   {
    "topic": "Logement",
-   "headline": "Un projet de deux immeubles à logements devant le comité de Windsor",
-   "summary": "Une demande de rezonage devant le comité d'urbanisme et de patrimoine de Windsor mardi permettrait de construire deux immeubles à logements de quatre étages comptant 102 unités sur un terrain vacant au coin sud-est de la rue Banwell et du chemin Mulberry.",
+   "headline": "Plan for two apartment buildings heads to Windsor committee",
+   "summary": "A rezoning application allowing two four-storey apartment buildings with 102 units is heading to Windsor’s Development and Heritage Standing Committee. The buildings would be located on vacant land at the southeast corner of Banwell Road and Mulberry Drive.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -115,15 +115,15 @@
   },
   {
    "topic": "Logement",
-   "headline": "Un effort communautaire pour aider les sans-abri suscite l'intérêt des responsables municipaux",
-   "summary": "Selon des titres, un effort communautaire pour aider les sans-abri suscite l'intérêt des responsables municipaux, et le Community Hope Centre dit chercher à « sauver des vies ».",
+   "headline": "Grassroots effort to help homeless in Chatham draws municipal interest",
+   "summary": "A grassroots effort in Chatham to help the homeless is drawing interest from municipal officials. The Community Hope Centre states it is \"looking to save lives.\"",
    "articles": [
     {
      "outlet": "Chatham Daily News",
      "author": "",
      "title": "Grassroots effort to help the homeless; municipal officials showing interest",
      "link": "https://www.chathamdailynews.ca/news/grassroots-effort-to-help-the-homeless-municipal-officials-showing-interest/",
-     "angle": "effort communautaire et intérêt municipal",
+     "angle": "Reports the grassroots effort and municipal interest.",
      "also_in": [],
      "image": "https://www.chathamdailynews.ca/wp-content/uploads/sites/11/2026/11/1203-cd-homeless1.cd_-e1796076123289.jpg",
      "image_credit": ""
@@ -133,7 +133,7 @@
      "author": "",
      "title": "Community Hope Centre ‘looking to save lives’",
      "link": "https://www.chathamdailynews.ca/news/community-hope-centre-looking-to-save-lives/",
-     "angle": "mission du Community Hope Centre",
+     "angle": "Quotes the Community Hope Centre's goal to save lives.",
      "also_in": [],
      "image": "https://www.chathamdailynews.ca/wp-content/uploads/sites/11/2026/11/1203-cd-hopecentre-e1796070956144.jpg",
      "image_credit": ""
@@ -145,8 +145,8 @@
   },
   {
    "topic": "Éducation",
-   "headline": "Le collège St. Clair prévoit un excédent de 3,6 M$ après un important revirement",
-   "summary": "Selon un titre, le collège St. Clair prévoit un excédent de 3,6 millions de dollars, un important revirement de sa situation financière.",
+   "headline": "St. Clair College predicts $3.6-million surplus",
+   "summary": "St. Clair College predicts a $3.6-million surplus, marking a major reversal of fortunes.",
    "articles": [
     {
      "outlet": "Windsor Star",
@@ -165,8 +165,8 @@
   },
   {
    "topic": "Justice et police",
-   "headline": "L'enquête de l'UES sur une arrestation à Windsor est terminée",
-   "summary": "L'Unité des enquêtes spéciales (UES) a mis fin à son enquête sur une arrestation à Windsor qui aurait causé des fractures au visage.",
+   "headline": "SIU investigation into Windsor arrest terminated",
+   "summary": "The Special Investigations Unit (SIU) has terminated its investigation into a Windsor arrest that reportedly caused facial fractures.",
    "articles": [
     {
      "outlet": "CTV News",

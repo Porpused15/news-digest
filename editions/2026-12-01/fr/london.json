@@ -21,12 +21,12 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Travail",
-   "headline": "Des discussions prévues avec le syndicat alors qu'une grève menace des travailleurs de la santé à London",
-   "summary": "La région de London se prépare à une possible grève de plus de 150 travailleurs de la santé, alors que des négociations contractuelles difficiles se poursuivent depuis des mois entre le syndicat OPSEU et une équipe de santé familiale locale.",
+   "headline": "Talks planned with union amid threat of London health workers strike",
+   "summary": "The London area is bracing for a potential strike by more than 150 local health-care workers as contract talks between OPSEU and a local family health team continue. Talks are planned with the union amid the looming threat of a strike.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -45,8 +45,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Un comité de London reporte sa décision sur les caméras de stationnement automatisées",
-   "summary": "Des élus municipaux de London ont mis en attente un plan visant à installer un système automatisé de lecture de plaques d'immatriculation pour faire respecter les règles dans les stationnements de la ville. Ils souhaitent mieux connaître les implications sur la vie privée avant de décider.",
+   "headline": "London delays decision on automated parking cameras over privacy",
+   "summary": "City politicians in London pressed pause on a plan to implement an automated licence plate reading system for parking enforcement. They cited a desire to know more about the privacy implications before making a decision.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -65,15 +65,15 @@
   },
   {
    "topic": "Santé",
-   "headline": "Des organismes marquent la Journée mondiale du sida en Ontario",
-   "summary": "À l'occasion de la Journée mondiale du sida, le Comité du sida d'Ottawa offre des soins complets aux personnes vivant avec le VIH. D'autres organismes en Ontario encouragent la sensibilisation et soulignent les progrès du traitement et de la prévention, tandis qu'un homme de Sault Ste. Marie raconte ses difficultés personnelles avec le VIH.",
+   "headline": "Ontario communities mark World AIDS Day with treatment and prevention focus",
+   "summary": "Communities across Ontario, including Ottawa, Huron-Perth, Sault Ste. Marie, and Sudbury, are marking World AIDS Day by highlighting progress in HIV treatment and prevention. Events include personal stories from those living with HIV and education campaigns for residents.",
    "articles": [
     {
      "outlet": "CTV News",
      "author": "Kimberley Johnson",
      "title": "‘This is my place’: AIDS Committee of Ottawa provides wrap around treatment",
      "link": "https://www.ctvnews.ca/ottawa/article/this-is-my-place-aids-committee-of-ottawa-provides-wrap-around-treatment/",
-     "angle": "présente les soins offerts par le Comité du sida d'Ottawa",
+     "angle": "Focuses on the AIDS Committee of Ottawa providing wrap-around treatment.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/HMXVPZRQ25DMJAGHRSOY6RK3RY.png?auth=e50b2e6a4d84c5130ec90ed2ae4b48dc7a4c68f206de5137d02bb9932685c3e8&smart=true&width=2016&height=1134",
      "image_credit": ""
@@ -83,7 +83,7 @@
      "author": "",
      "title": "Huron-Perth public health encourages residents to get educated about HIV",
      "link": "https://www.stratfordbeaconherald.com/news/huron-perth-public-health-encourages-residents-to-get-educated-about-hiv/",
-     "angle": "appel à la sensibilisation du bureau de santé de Huron-Perth",
+     "angle": "Mentions Huron-Perth public health encouraging residents to get educated.",
      "also_in": [],
      "image": "https://www.stratfordbeaconherald.com/wp-content/uploads/sites/16/2026/06/huron-perth-public-health.jpg",
      "image_credit": ""
@@ -93,7 +93,7 @@
      "author": "Alex Flood",
      "title": "Sault Ste. Marie, Ont. man shares personal hardships with HIV on World AIDS Day",
      "link": "https://www.cbc.ca/news/canada/sudbury/hiv-aids-day-sault-9.7442421?cmp=rss",
-     "angle": "témoignage personnel d'un homme vivant avec le VIH à Sault Ste. Marie",
+     "angle": "Shares the personal hardships of a Sault Ste. Marie man living with HIV.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/0438ec1a-efe1-422f-9b85-721ca848eadd,1796081646660/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C14%2C1574%2C885%29%3B",
      "image_credit": ""
@@ -103,7 +103,7 @@
      "author": "",
      "title": "Sudbury events spotlight progress in HIV treatment, prevention",
      "link": "https://www.thesudburystar.com/arts-life/sudbury-events-spotlight-progress-in-hiv/",
-     "angle": "événements à Sudbury sur les progrès du traitement et de la prévention",
+     "angle": "Highlights Sudbury events spotlighting progress in treatment and prevention.",
      "also_in": [],
      "image": "https://www.thesudburystar.com/wp-content/uploads/sites/12/2026/11/20261130jl1687.su_.jpg",
      "image_credit": ""
@@ -117,8 +117,8 @@
   },
   {
    "topic": "Éducation",
-   "headline": "Le conseil scolaire Thames Valley annule sa vitrine musicale annuelle après 54 ans",
-   "summary": "Le Thames Valley District School Board a annulé sa vitrine musicale annuelle « Variety Is », mettant fin à une tradition de 54 ans qui réunissait des musiciens du secondaire devant des milliers de personnes.",
+   "headline": "Thames Valley school board cancels annual high school music showcase",
+   "summary": "The Thames Valley District School Board has cancelled its annual 'Variety Is' music showcase, ending a 54-year tradition of bringing high school musicians together to perform.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -137,8 +137,8 @@
   },
   {
    "topic": "Logement",
-   "headline": "Des propriétaires coincés par des taux hypothécaires plus élevés et des prix plus bas",
-   "summary": "Un courtier immobilier et chercheur de London a utilisé des données de ventes pour modéliser la situation des propriétaires ayant acheté au début des années 2020 s'ils devaient vendre maintenant, alors que les prix sont plus bas et les taux de prêt plus coûteux.",
+   "headline": "Higher mortgage rates leave some London homeowners unable to move",
+   "summary": "A London realtor and researcher modeled how homeowners who bought during the early 2020s would fare if forced to sell now. The analysis suggests that higher mortgage rates and lower prices leave some homeowners unable to move.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -157,8 +157,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Un conseiller du centre-ville veut mieux connaître l'effet des difficultés du centre sur les entreprises",
-   "summary": "Selon un titre, un conseiller du centre-ville de London estime qu'il faut en savoir plus sur le coût des difficultés du centre-ville pour les entreprises.",
+   "headline": "Downtown councillor calls for more info on core's business toll",
+   "summary": "A downtown councillor in London says the city needs to know more about the toll of the downtown core's woes on businesses.",
    "articles": [
     {
      "outlet": "London Free Press",
@@ -177,8 +177,8 @@
   },
   {
    "topic": "Justice et police",
-   "headline": "Des caméras installées dans les voitures de police de London",
-   "summary": "Selon un titre, des caméras ont été installées dans les voitures de police de London.",
+   "headline": "Cameras installed in London police cruisers",
+   "summary": "Cameras have been installed in London police cruisers.",
    "articles": [
     {
      "outlet": "London Free Press",
@@ -197,8 +197,8 @@
   },
   {
    "topic": "Autres sujets",
-   "headline": "Les archives du comté d'Oxford fermeront jusqu'au nouvel an",
-   "summary": "Selon un titre, les archives du comté d'Oxford fermeront jusqu'au nouvel an.",
+   "headline": "Oxford County Archives to close until new year",
+   "summary": "The Oxford County Archives will close until the new year.",
    "articles": [
     {
      "outlet": "London Free Press",
@@ -217,8 +217,8 @@
   },
   {
    "topic": "Éducation",
-   "headline": "Des élèves paient le prix alors que les écoles secondaires Thames Valley coupent des cours, selon un syndicat",
-   "summary": "Selon un titre, un syndicat affirme que des élèves paient le prix alors que les écoles secondaires Thames Valley coupent des cours.",
+   "headline": "Students pay price as Thames Valley high schools chop courses",
+   "summary": "A union says students are paying the price as Thames Valley high schools cut courses.",
    "articles": [
     {
      "outlet": "London Free Press",

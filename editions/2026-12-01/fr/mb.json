@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Santé",
-   "headline": "Le Manitoba confronté à une hausse des cas de VIH, selon des experts",
-   "summary": "Selon la responsable du Programme manitobain de lutte contre le VIH, les rapports hétérosexuels sont désormais la principale cause de transmission du virus dans la province, les femmes représentant une part disproportionnée des nouveaux cas. À la veille de la Journée mondiale de lutte contre le sida, des acteurs de la santé réclament une stratégie ambitieuse et des investissements pour renforcer la prévention, le Manitoba demeurant la province la plus touchée. Des professionnels de la santé projettent 1000 nouveaux cas d'ici 2028 et exigent des investissements fédéraux durables.",
+   "headline": "Hausse des cas de VIH chez les femmes au Manitoba",
+   "summary": "Le directeur du programme VIH du Manitoba indique que les rapports hétérosexuels sont désormais la principale cause de transmission, les femmes représentant une part disproportionnée des nouveaux cas. À la veille de la Journée mondiale de la lutte contre le sida, les acteurs de la santé demandent des investissements fédéraux durables pour renforcer la prévention. Le Manitoba reste la province la plus touchée, avec 1 000 nouveaux cas projetés d'ici 2028.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Bryce Hoye",
      "title": "New HIV cases in women help drive Manitoba's rising infection rates, expert says",
      "link": "https://www.cbc.ca/news/canada/manitoba/hiv-women-manitoba-infection-rates-9.7441609?cmp=rss",
-     "angle": "donne les causes et le profil des nouveaux cas selon l'experte du programme provincial",
+     "angle": "Met l'accent sur le rôle des femmes dans la hausse des infections et le changement de mode de transmission principal.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/32afa0a3-8620-4291-9875-57400d4ee1e6,1796068905498/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C156%2C3000%2C1687%29%3B",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "",
      "title": "VIH : des appels à renforcer la prévention au Manitoba",
      "link": "https://ici.radio-canada.ca/videos/1-10823497/vih-appels-a-renforcer-prevention-au-manitoba",
-     "angle": "situe les appels à la prévention à la veille de la Journée mondiale et souligne que le Manitoba est la province la plus touchée",
+     "angle": "Se concentre sur les appels des professionnels de santé pour une stratégie de prévention ambitieuse et des investissements.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hausse-cas-sida-vih-canada-quebec-virus-maladie.jpg",
      "image_credit": ""
@@ -53,7 +53,7 @@
      "author": "",
      "title": "1000 nouveaux cas de VIH projetés au Manitoba d’ici 2028",
      "link": "https://ici.radio-canada.ca/article/info/2304059/vih-epidemie-augmentation-sante-manitoba",
-     "angle": "ajoute les projections de 1000 cas d'ici 2028 et la demande d'investissements fédéraux durables",
+     "angle": "Fournit la projection chiffrée de 1 000 nouveaux cas d'ici 2028 et la demande d'investissements fédéraux.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hausse-cas-sida-vih-canada-quebec-virus-maladie.jpg",
      "image_credit": ""
@@ -62,8 +62,8 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "La province a surestimé les propriétaires qui économiseraient grâce au crédit de taxe scolaire",
-   "summary": "Selon des données obtenues par CBC en réponse à une demande d'accès à l'information, le gouvernement manitobain a surestimé le nombre de propriétaires qui économiseraient de l'argent sous son nouveau régime de taxe scolaire foncière, environ 45 000 ménages de moins que prévu en sortant gagnants.",
+   "headline": "Sous-estimation des économies pour les propriétaires manitobains",
+   "summary": "Des données obtenues par voie d'accès à l'information montrent que le gouvernement du Manitoba a surestimé le nombre de propriétaires qui économiseraient de l'argent grâce au nouveau système de taxe scolaire. Environ 45 000 ménages de moins que prévu en sortiront gagnants.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -79,8 +79,8 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Une enquête sur Sio Silica avant les élections soulève des questions d'équité",
-   "summary": "Le premier ministre Wab Kinew a l'intention de tenir une enquête publique sur l'affaire Sio Silica avant la prochaine élection provinciale, ce qui soulève des questions sur l'équité avec laquelle le gouvernement néo-démocrate examine la demande de permis environnemental actuelle de l'entreprise minière, selon le principal expert provincial en enquêtes publiques.",
+   "headline": "Enquête sur Sio Silica avant les élections : questions d'équité",
+   "summary": "Un scientifique politique affirme que l'intention du premier ministre Wab Kinew de tenir une enquête publique sur l'affaire Sio Silica avant les prochaines élections provinciales soulève des questions sur l'équité du gouvernement NDP. Cette décision met en cause le traitement de la demande de permis environnemental actuel de la société minière.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -96,8 +96,8 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Wab Kinew maintient ses critiques envers la loi 21 malgré les réactions",
-   "summary": "Le premier ministre manitobain Wab Kinew a maintenu ses critiques envers la loi sur la laïcité, qu'il a qualifiée de « racisme législatif », malgré les réactions négatives.",
+   "headline": "Wab Kinew maintient ses critiques sur la loi 21",
+   "summary": "Le premier ministre manitobain a affirmé que la loi sur la laïcité constituait du « racisme législatif », et ce, malgré les réactions négatives suscitées par ses remarques.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -113,8 +113,8 @@
   },
   {
    "topic": "Santé",
-   "headline": "Une lésion rénale aiguë chez un donneur de plasma, selon des médecins manitobains",
-   "summary": "Des médecins manitobains signalent dans un rapport un cas grave de lésion rénale possiblement lié à la collecte commerciale de plasma.",
+   "headline": "Lésion rénale aiguë liée à une clinique de plasma",
+   "summary": "Des médecins manitobains affirment dans un rapport qu'un patient a subi une lésion rénale aiguë potentiellement liée à la collecte commerciale de plasma. Ce cas grave met en lumière les risques associés à ces cliniques.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -130,8 +130,8 @@
   },
   {
    "topic": "Éducation",
-   "headline": "L'enjeu des lunettes intelligentes dans les écoles manitobaines",
-   "summary": "Le ministère de l'Éducation a récemment invité les divisions scolaires du Manitoba à interdire les lunettes intelligentes dans leurs établissements.",
+   "headline": "Interdiction des lunettes intelligentes dans les écoles",
+   "summary": "Les divisions scolaires du Manitoba ont récemment été invitées par le ministère de l'Éducation à interdire les lunettes intelligentes dans leurs établissements.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -147,15 +147,15 @@
   },
   {
    "topic": "Transports",
-   "headline": "La SMA utilise la technologie pour détecter les mauvaises habitudes de conduite à Winnipeg",
-   "summary": "Dans certains quartiers de Winnipeg, des appareils infrarouges surveillent les conducteurs pour déterminer s'ils tiennent un téléphone, s'ils font des excès de vitesse ou s'ils ne portent pas de ceinture. De nouveaux panneaux intelligents rappellent aux conducteurs de poser leur téléphone, de boucler leur ceinture ou de ralentir.",
+   "headline": "Technologie infrarouge pour détecter les mauvais comportements au volant",
+   "summary": "Des conducteurs dans certaines parties de Winnipeg sont surveillés par une technologie infrarouge pour détecter l'utilisation du téléphone, le dépassement de la limite de vitesse ou le non-port de la ceinture de sécurité. Des panneaux intelligents affichent désormais des avertissements ciblés sur ces infractions.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Darren Bernhardt",
      "title": "MPI taps technology to expose unsafe driving habits by Winnipeggers",
      "link": "https://www.cbc.ca/news/canada/manitoba/sign-technology-infrared-mpi-9.7441977?cmp=rss",
-     "angle": "explique la technologie infrarouge utilisée par la Société d'assurance publique du Manitoba",
+     "angle": "Se concentre sur l'utilisation de la technologie infrarouge par le MPI pour détecter les infractions.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/20ecd697-fdb3-4644-9391-a4e764ea9917,1796065664901/full/max/0/default.jpg?im=Crop%2Crect%3D%2884%2C70%2C901%2C506%29%3B",
      "image_credit": ""
@@ -165,7 +165,7 @@
      "author": "Jeff Keele",
      "title": "New smart signs call out drivers to put their phone down, buckle up or slow down",
      "link": "https://www.ctvnews.ca/winnipeg/article/first-in-canada-pilot-project-to-encourage-safer-driving-in-manitoba/",
-     "angle": "met l'accent sur les nouveaux panneaux intelligents qui avertissent les conducteurs",
+     "angle": "Met l'accent sur les nouveaux panneaux intelligents qui affichent des avertissements directs aux conducteurs.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/XS23LFPAWVFBTKHTY6JI2F5UUI.jpeg?auth=43d86efbaae6e7be0b413bb2c539684189bd38124c134a139a96ec777e218df1&smart=true&width=1083&height=609",
      "image_credit": ""
@@ -174,8 +174,8 @@
   },
   {
    "topic": "Justice et police",
-   "headline": "L'ancien psychiatre en chef abandonne sa contestation judiciaire",
-   "summary": "L'ancien psychiatre en chef du Manitoba a abandonné sa contestation judiciaire portant sur la constitutionnalité d'une loi controversée qui permet à la province de détenir des personnes intoxiquées pendant jusqu'à 72 heures.",
+   "headline": "Ancien psychiatre en chef abandonne son recours",
+   "summary": "L'ancien psychiatre en chef du Manitoba a abandonné son recours judiciaire contestant la constitutionnalité d'une loi controversée. Cette loi permet à la province de détenter des personnes intoxiquées pendant jusqu'à 72 heures.",
    "articles": [
     {
      "outlet": "Brandon Sun",

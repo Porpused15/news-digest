@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Santé",
-   "headline": "Des organismes marquent la Journée mondiale du sida en Ontario",
-   "summary": "À l'occasion de la Journée mondiale du sida, le Comité du sida d'Ottawa offre des soins complets aux personnes vivant avec le VIH. D'autres organismes en Ontario encouragent la sensibilisation et soulignent les progrès du traitement et de la prévention, tandis qu'un homme de Sault Ste. Marie raconte ses difficultés personnelles avec le VIH.",
+   "headline": "Ontario communities mark World AIDS Day with treatment and prevention focus",
+   "summary": "Communities across Ontario, including Ottawa, Huron-Perth, Sault Ste. Marie, and Sudbury, are marking World AIDS Day by highlighting progress in HIV treatment and prevention. Events include personal stories from those living with HIV and education campaigns for residents.",
    "articles": [
     {
      "outlet": "CTV News",
      "author": "Kimberley Johnson",
      "title": "‘This is my place’: AIDS Committee of Ottawa provides wrap around treatment",
      "link": "https://www.ctvnews.ca/ottawa/article/this-is-my-place-aids-committee-of-ottawa-provides-wrap-around-treatment/",
-     "angle": "présente les soins offerts par le Comité du sida d'Ottawa",
+     "angle": "Focuses on the AIDS Committee of Ottawa providing wrap-around treatment.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/HMXVPZRQ25DMJAGHRSOY6RK3RY.png?auth=e50b2e6a4d84c5130ec90ed2ae4b48dc7a4c68f206de5137d02bb9932685c3e8&smart=true&width=2016&height=1134",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "",
      "title": "Huron-Perth public health encourages residents to get educated about HIV",
      "link": "https://www.stratfordbeaconherald.com/news/huron-perth-public-health-encourages-residents-to-get-educated-about-hiv/",
-     "angle": "appel à la sensibilisation du bureau de santé de Huron-Perth",
+     "angle": "Mentions Huron-Perth public health encouraging residents to get educated.",
      "also_in": [],
      "image": "https://www.stratfordbeaconherald.com/wp-content/uploads/sites/16/2026/06/huron-perth-public-health.jpg",
      "image_credit": ""
@@ -53,7 +53,7 @@
      "author": "Alex Flood",
      "title": "Sault Ste. Marie, Ont. man shares personal hardships with HIV on World AIDS Day",
      "link": "https://www.cbc.ca/news/canada/sudbury/hiv-aids-day-sault-9.7442421?cmp=rss",
-     "angle": "témoignage personnel d'un homme vivant avec le VIH à Sault Ste. Marie",
+     "angle": "Shares the personal hardships of a Sault Ste. Marie man living with HIV.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/0438ec1a-efe1-422f-9b85-721ca848eadd,1796081646660/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C14%2C1574%2C885%29%3B",
      "image_credit": ""
@@ -63,7 +63,7 @@
      "author": "",
      "title": "Sudbury events spotlight progress in HIV treatment, prevention",
      "link": "https://www.thesudburystar.com/arts-life/sudbury-events-spotlight-progress-in-hiv/",
-     "angle": "événements à Sudbury sur les progrès du traitement et de la prévention",
+     "angle": "Highlights Sudbury events spotlighting progress in treatment and prevention.",
      "also_in": [],
      "image": "https://www.thesudburystar.com/wp-content/uploads/sites/12/2026/11/20261130jl1687.su_.jpg",
      "image_credit": ""
@@ -77,15 +77,15 @@
   },
   {
    "topic": "Affaires autochtones",
-   "headline": "La Première Nation de Moose Cree appelle à conserver l'eau en raison de niveaux bas",
-   "summary": "Le chef de la Première Nation de Moose Cree dit que les efforts de conservation de l'eau doivent se poursuivre dans la communauté de la baie James, les réserves d'eau restant basses. Les responsables cherchent à comprendre pourquoi les réservoirs de la communauté ont des niveaux nettement inférieurs à la normale, ce qui affecte la pression d'eau.",
+   "headline": "Moose Cree First Nation deals with chronically low water levels",
+   "summary": "Officials in Moose Cree First Nation are working to determine why the community’s water tanks are at much lower levels than normal, affecting water pressure. The chief says water conservation efforts must continue as reserves remain low.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Martha Dillman",
      "title": "Water conservation encouraged as Moose Cree First Nation continues to deal with low levels",
      "link": "https://www.cbc.ca/news/canada/sudbury/moose-cree-first-nation-water-update-9.7441476?cmp=rss",
-     "angle": "appel du chef à poursuivre la conservation de l'eau",
+     "angle": "Quotes the chief on the need for continued conservation efforts.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/1.5093843,1554998131000/full/max/0/default.jpg?im=Crop%2Crect%3D%282%2C0%2C1171%2C658%29%3B",
      "image_credit": ""
@@ -95,7 +95,7 @@
      "author": "Darren MacDonald",
      "title": "Chronically low water levels persist in Moose Cree First Nation",
      "link": "https://www.ctvnews.ca/northern-ontario/article/chronically-low-water-levels-persist-in-moose-cree-first-nation/",
-     "angle": "enquête sur la cause des bas niveaux et effet sur la pression",
+     "angle": "Notes that officials are investigating the cause of the low levels.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/M34VZVPVPREDJDFJPVJ26KF3AI.jpg?auth=ea0ba68aabad8076769f28456a035037189b685b510115d879bd1c3f2b53407a&smart=true&width=1351&height=762",
      "image_credit": ""
@@ -107,15 +107,15 @@
   },
   {
    "topic": "Autres sujets",
-   "headline": "Un organisme de Timmins offre un logement sans loyer à de futurs parents d'accueil",
-   "summary": "Un organisme de protection de l'enfance de Timmins offre à une personne retenue comme famille d'accueil un logement gratuit pendant un an, en plus d'une allocation de 55 000 $. L'objectif est d'encourager davantage de personnes à devenir familles d'accueil.",
+   "headline": "Timmins agency offers free housing to future foster parent",
+   "summary": "A child welfare agency in Timmins is offering a successful foster parent candidate a free place to live for a year, along with a $55,000 per diem. The offer aims to encourage more people to become foster families.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Jonathan Migneault",
      "title": "Agency in Timmins, Ont., offers rent-free living to future foster parent",
      "link": "https://www.cbc.ca/news/canada/sudbury/foster-parent-rent-free-timmins-9.7438621?cmp=rss",
-     "angle": "détaille le logement gratuit et l'allocation de 55 000 $",
+     "angle": "Details the free housing and the $55,000 per diem.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/fa766239-9a9d-47eb-900c-e296502824f1,1795792471148/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C307%2C5901%2C3319%29%3B",
      "image_credit": ""
@@ -125,7 +125,7 @@
      "author": "",
      "title": "Un organisme d’aide à l’enfance offre un logement gratuit à des parents d’accueil",
      "link": "https://ici.radio-canada.ca/article/info/2303941/logement-gratuit-services-famille-enfance-nord-est-timmins",
-     "angle": "version francophone centrée sur l'objectif de recrutement",
+     "angle": "States the goal of encouraging more foster families.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/services-famille-kirkland-lake-nord-est.jpg",
      "image_credit": ""
@@ -137,8 +137,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "King prend la tête du groupe des gestionnaires de services du Nord de l'Ontario",
-   "summary": "Selon un titre, le conseiller de North Bay King assumera la présidence par intérim du groupe NOSDA jusqu'à l'élection d'un chef permanent en juin 2027.",
+   "headline": "King steps in to lead northern Ontario service managers' group",
+   "summary": "A North Bay councillor, King, will serve as the acting chair of the Northern Ontario Service Managers' Association (NOSDA). He will lead the group until members elect a permanent leader in June 2027.",
    "articles": [
     {
      "outlet": "BayToday",
@@ -157,8 +157,8 @@
   },
   {
    "topic": "Justice et police",
-   "headline": "La police de Sault Ste. Marie refuse de commenter le dysfonctionnement de son site web",
-   "summary": "Selon un titre, la police de Sault Ste. Marie n'a pas répondu ni reconnu les questions de SooToday sur un éventuel atteinte à la vie privée liée au dysfonctionnement de son site web.",
+   "headline": "Sudbury police silent on website privacy breach questions",
+   "summary": "City police have not responded to or acknowledged questions from SooToday about whether a privacy breach occurred on their website, which experienced a technical issue described as \"directile dysfunction.\"",
    "articles": [
     {
      "outlet": "SooToday",
@@ -177,8 +177,8 @@
   },
   {
    "topic": "Santé",
-   "headline": "Le HSN de Sudbury ajoute un traitement de stimulation magnétique cérébrale contre la dépression",
-   "summary": "Selon un titre, l'Hôpital régional de Sudbury (HSN) ajoute un traitement de stimulation magnétique cérébrale pour traiter la dépression.",
+   "headline": "HSN in Sudbury adds magnetic brain stimulation for depression",
+   "summary": "The Health Sciences North (HSN) in Sudbury has added magnetic brain stimulation treatment for depression.",
    "articles": [
     {
      "outlet": "Sudbury Star",

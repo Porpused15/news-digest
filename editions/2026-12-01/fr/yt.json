@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Environnement et énergie",
-   "headline": "Le Yukon annule la hausse des tarifs d'électricité prévue le 1er janvier",
-   "summary": "Les tarifs d'électricité du Yukon resteront les mêmes dans la nouvelle année. Un financement en infrastructure des gouvernements territorial et fédéral, totalisant jusqu'à 86 millions de dollars, élimine le besoin d'une hausse planifiée. Radio-Canada précise qu'il s'agissait de la dernière des quatre augmentations tarifaires prévues.",
+   "headline": "Le Yukon annule la hausse des tarifs d'électricité grâce à un financement fédéral et territorial",
+   "summary": "Yukon Energy a annulé l'augmentation des tarifs d'électricité prévue pour le 1er janvier, qui était la dernière d'une série de quatre hausses. Cette décision suit l'annonce d'un financement combiné de jusqu'à 86 millions de dollars provenant des gouvernements fédéral et territorial pour de nouvelles infrastructures.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Jackie Hong",
      "title": "Yukon Energy cancels Jan. 1 electricity rate hike after federal, territorial funding injection",
      "link": "https://www.cbc.ca/news/canada/north/yukon-electricity-rate-hike-cancelled-9.7442694?cmp=rss",
-     "angle": "Détaille le financement fédéral et territorial et le montant combiné",
+     "angle": "Précise le montant du financement (86 millions $) et le lien avec l'infrastructure.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/2f2a9a92-baac-4859-9d0e-486269469c7a,1796084408487/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C290%2C5568%2C3132%29%3B",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "",
      "title": "Le Yukon annule la hausse des tarifs d’électricité prévue en janvier",
      "link": "https://ici.radio-canada.ca/article/info/2304092/factures-electricite-augmentation-gouvernement-yukon",
-     "angle": "Précise qu'il s'agit de la dernière des quatre hausses prévues",
+     "angle": "Mentionne que cette hausse était la dernière d'une série de quatre augmentations.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/currie-dixon-yukon-electricite-tarifs.jpg",
      "image_credit": ""
@@ -52,8 +52,8 @@
   },
   {
    "topic": "Santé",
-   "headline": "La stratégie sur les substances du Yukon jugée insuffisante après des décès liés aux drogues toxiques",
-   "summary": "Selon le premier ministre, la stratégie du Yukon sur l'usage de substances ne suffit pas face aux décès liés aux drogues toxiques. Ces propos ont été tenus au Yukon Forum, au lendemain d'une conférence de presse portant sur 11 décès liés aux substances toxiques depuis juillet.",
+   "headline": "La stratégie du Yukon sur la consommation de substances ne donne pas de résultats, selon le premier ministre",
+   "summary": "Le premier ministre du Yukon a déclaré que la stratégie de la territoire concernant la consommation de substances ne donne pas de résultats satisfaisants. Ces commentaires ont été faits à la suite d'une conférence de presse annonçant 11 décès liés à des substances toxiques depuis juillet.",
    "articles": [
     {
      "outlet": "Yukon News",
@@ -69,8 +69,8 @@
   },
   {
    "topic": "Justice et police",
-   "headline": "La Loi sur les armes à feu du Yukon reçoit la sanction",
-   "summary": "La Loi sur les armes à feu du Yukon a reçu la sanction lors du dernier jour de la session d'automne du territoire. Elle créera notamment le nouveau poste de défenseur des armes à feu.",
+   "headline": "La loi sur les armes à feu du Yukon adoptée comme première étape face à l'empiètement fédéral",
+   "summary": "La loi sur les armes à feu du Yukon a reçu la sanction royale le dernier jour de la session d'automne de la territoire. Le projet de loi crée notamment le nouveau poste de défenseur des armes à feu et est présenté comme une première étape pour répondre à l'empiètement fédéral sur les questions d'armes.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -86,8 +86,8 @@
   },
   {
    "topic": "Logement",
-   "headline": "Les premiers logements du projet de logement abordable Winter Crossing ouvrent à Whitehorse",
-   "summary": "Les 15 premiers logements du projet de logement abordable Winter Crossing, à Whitehorse, sont offerts aux clients. Quelque 90 logements additionnels devraient ouvrir d'ici l'été 2027.",
+   "headline": "Premiers logements abordables ouverts au projet Winter Crossing à Whitehorse",
+   "summary": "Les premières 15 unités du projet de logements abordables Winter Crossing à Whitehorse sont maintenant disponibles pour les clients. Les 90 unités restantes sont attendues pour l'ouverture d'ici l'été 2027.",
    "articles": [
     {
      "outlet": "Yukon News",
@@ -103,8 +103,8 @@
   },
   {
    "topic": "Environnement et énergie",
-   "headline": "Le soutien de Carney au projet de Yukon Energy ne changera pas le rôle du YESAB, dit son directeur général",
-   "summary": "Le projet de Whitehorse Power Centres obtient un financement fédéral et un renvoi au Bureau des grands projets. Kent Bretzlaff, directeur général de l'Office d'évaluation environnementale et socioéconomique du Yukon (YESAB), affirme que cela ne changera pas le travail de son bureau visant à produire une évaluation indépendante des impacts potentiels du projet.",
+   "headline": "Le soutien de Carney au projet Yukon Energy ne changera pas le rôle de YESAB, dit le directeur",
+   "summary": "Le projet Whitehorse Power Centres reçoit un appui financier fédéral et une référence au Bureau des grands projets, mais Kent Bretzlaff, directeur exécutif de YESAB, affirme que cela ne modifiera pas le travail de son bureau. Son office produira une évaluation indépendante des impacts potentiels du projet.",
    "articles": [
     {
      "outlet": "CBC News",

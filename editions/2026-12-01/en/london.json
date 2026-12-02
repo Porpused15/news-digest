@@ -21,12 +21,12 @@
   "Public safety",
   "Other public interest"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Labour",
-   "headline": "Talks planned with union as London health team strike looms",
-   "summary": "The London area is bracing for a potential strike by more than 150 local health-care workers as contract talks grind on between OPSEU and a local family health team. Talks with the union are planned.",
+   "headline": "Talks planned amid looming strike by London health workers",
+   "summary": "The London area is bracing for a potential strike by more than 150 local health-care workers as contentious months-long contract talks continue between OPSEU and a local family health team. Talks are planned to address the looming threat of a strike.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -45,8 +45,8 @@
   },
   {
    "topic": "Municipal politics",
-   "headline": "London committee delays decision on automated parking cameras",
-   "summary": "London politicians paused a plan to implement an automated licence plate reading system to enforce rules in city parking lots. Committee members cited a desire to know more about the privacy implications before deciding.",
+   "headline": "London delays automated parking camera decision over privacy",
+   "summary": "City politicians in London paused a plan to implement an automated licence plate reading system to enforce rules in city parking lots. The decision was delayed due to a desire to understand more about the privacy implications before proceeding.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -65,15 +65,15 @@
   },
   {
    "topic": "Health",
-   "headline": "Groups mark World AIDS Day across Ontario",
-   "summary": "The AIDS Committee of Ottawa says it provides wrap-around treatment, and since World AIDS Day began in 1988 there have been medical breakthroughs and life-saving treatments for people living with HIV/AIDS. A Sault Ste. Marie man diagnosed with HIV in 2010 shared his hardships and said he has lost eight friends to the disease since the late 1980s, while Huron-Perth public health and Sudbury events encouraged education, prevention and progress.",
+   "headline": "World AIDS Day events highlight HIV treatment progress",
+   "summary": "Across Ontario, events are marking World AIDS Day by highlighting progress in HIV treatment and prevention. The AIDS Committee of Ottawa is providing wrap-around treatment, while public health units in Huron-Perth and Sudbury encourage residents to get educated about HIV. A Sault Ste. Marie man shared his personal hardships with the disease.",
    "articles": [
     {
      "outlet": "CTV News",
      "author": "Kimberley Johnson",
      "title": "‘This is my place’: AIDS Committee of Ottawa provides wrap around treatment",
      "link": "https://www.ctvnews.ca/ottawa/article/this-is-my-place-aids-committee-of-ottawa-provides-wrap-around-treatment/",
-     "angle": "Ottawa organization's wrap-around treatment",
+     "angle": "Focuses on the AIDS Committee of Ottawa's treatment services",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/HMXVPZRQ25DMJAGHRSOY6RK3RY.png?auth=e50b2e6a4d84c5130ec90ed2ae4b48dc7a4c68f206de5137d02bb9932685c3e8&smart=true&width=2016&height=1134",
      "image_credit": ""
@@ -83,7 +83,7 @@
      "author": "",
      "title": "Huron-Perth public health encourages residents to get educated about HIV",
      "link": "https://www.stratfordbeaconherald.com/news/huron-perth-public-health-encourages-residents-to-get-educated-about-hiv/",
-     "angle": "Huron-Perth public health education push",
+     "angle": "Notes Huron-Perth public health encouraging education about HIV",
      "also_in": [],
      "image": "https://www.stratfordbeaconherald.com/wp-content/uploads/sites/16/2026/06/huron-perth-public-health.jpg",
      "image_credit": ""
@@ -93,7 +93,7 @@
      "author": "Alex Flood",
      "title": "Sault Ste. Marie, Ont. man shares personal hardships with HIV on World AIDS Day",
      "link": "https://www.cbc.ca/news/canada/sudbury/hiv-aids-day-sault-9.7442421?cmp=rss",
-     "angle": "Personal account from a Sault Ste. Marie man",
+     "angle": "Features a personal story from a Sault Ste. Marie man diagnosed in 2010",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/0438ec1a-efe1-422f-9b85-721ca848eadd,1796081646660/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C14%2C1574%2C885%29%3B",
      "image_credit": ""
@@ -103,7 +103,7 @@
      "author": "",
      "title": "Sudbury events spotlight progress in HIV treatment, prevention",
      "link": "https://www.thesudburystar.com/arts-life/sudbury-events-spotlight-progress-in-hiv/",
-     "angle": "Sudbury events on treatment and prevention progress",
+     "angle": "Highlights Sudbury events spotlighting progress in treatment and prevention",
      "also_in": [],
      "image": "https://www.thesudburystar.com/wp-content/uploads/sites/12/2026/11/20261130jl1687.su_.jpg",
      "image_credit": ""
@@ -117,8 +117,8 @@
   },
   {
    "topic": "Education",
-   "headline": "Thames Valley school board cancels annual high school music showcase",
-   "summary": "The Thames Valley District School Board has cancelled its annual \"Variety Is\" music showcase after 54 years. The event had brought high school musicians together to perform in front of thousands of people.",
+   "headline": "Thames Valley school board cancels 54-year music showcase",
+   "summary": "The Thames Valley District School Board has cancelled its annual 'Variety Is' music showcase, ending a 54-year tradition of bringing high school musicians together to perform in front of thousands of people.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -137,8 +137,8 @@
   },
   {
    "topic": "Housing",
-   "headline": "Higher mortgage rates, lower prices leave some homeowners unable to move",
-   "summary": "A London realtor and researcher used sales data to model how homeowners who bought in the early 2020s would fare if forced to sell now, when prices are lower and lending rates more expensive. The findings describe homeowners stuck in place.",
+   "headline": "Higher rates, lower prices leave homeowners unable to move",
+   "summary": "Higher mortgage rates and lower prices are leaving some homeowners unable to move. A London realtor and researcher modeled how homeowners who bought during the early 2020s would fare if forced to sell now.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -157,8 +157,8 @@
   },
   {
    "topic": "Municipal politics",
-   "headline": "Downtown councillor: need to know more about core's toll on businesses",
-   "summary": "A downtown councillor says more needs to be known about the toll of the core's woes on businesses, according to the report title.",
+   "headline": "Councillor says more needed on toll of core's woes on businesses",
+   "summary": "A downtown councillor in London stated that the city needs to know more about the toll of the downtown core's woes on businesses.",
    "articles": [
     {
      "outlet": "London Free Press",
@@ -178,7 +178,7 @@
   {
    "topic": "Justice & policing",
    "headline": "Cameras installed in London police cruisers",
-   "summary": "Cameras have been installed in London police cruisers, according to the report title.",
+   "summary": "Cameras have been installed in London police cruisers.",
    "articles": [
     {
      "outlet": "London Free Press",
@@ -198,7 +198,7 @@
   {
    "topic": "Other public interest",
    "headline": "Oxford County Archives to close until new year",
-   "summary": "Oxford County Archives is to close until the new year, according to the report title.",
+   "summary": "The Oxford County Archives will close until the new year.",
    "articles": [
     {
      "outlet": "London Free Press",
@@ -217,8 +217,8 @@
   },
   {
    "topic": "Education",
-   "headline": "Students pay price as Thames Valley high schools chop courses: union",
-   "summary": "Students are paying the price as Thames Valley high schools chop courses, according to the union cited in the report title.",
+   "headline": "Students pay price as Thames Valley high schools chop courses",
+   "summary": "A union states that students are paying the price as Thames Valley high schools cut courses.",
    "articles": [
     {
      "outlet": "London Free Press",

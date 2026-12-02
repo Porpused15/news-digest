@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Économie et commerce",
-   "headline": "Le début de la saison commerciale du homard retardé dans le sud-ouest de la Nouvelle-Écosse",
-   "summary": "Le lancement de la saison du homard dans le sud-ouest de la Nouvelle-Écosse a été reporté en raison des vents forts et de la mer agitée. Il s'agit de la saison de homard la plus lucrative au Canada.",
+   "headline": "Le début de la saison commerciale du homard retardé en Nouvelle-Écosie",
+   "summary": "Le lancement de la saison de pêche au homard, la plus lucrative au Canada, a été reporté en raison de vents forts et de mers agitées au large de la côte sud-ouest de la Nouvelle-Écosie. La « Dumping Day » a été reportée dans le sud-ouest de la province.",
    "articles": [
     {
      "outlet": "CTV News",
      "author": "Natalie Lombard",
      "title": "Start of commercial lobster season delayed in southwest N.S.",
      "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/start-of-commercial-lobster-season-delayed-in-southwest-ns/",
-     "angle": "rapporte le report du jour du dépôt des casiers",
+     "angle": "Mentionne spécifiquement le report de la « Dumping Day » dans le sud-ouest de la province.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/27AO7S2BSRDQ3BTEDUWEKWUJEE.jpeg?auth=28b3a367909e591be5c81415718e18f2c9efd5f753ff83c3b602d26f3f1a4884&smart=true&width=4032&height=3024",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "globalnewsdigital",
      "title": "High winds and rough seas delay the launch of Canada’s most lucrative lobster season",
      "link": "https://globalnews.ca/news/12171408/lobster-season-delay-weather-nova-scotia/",
-     "angle": "précise les vents forts, la mer agitée et le caractère lucratif de la saison",
+     "angle": "Précise que les conditions météorologiques ont retardé l'ouverture de la saison la plus lucrative du Canada.",
      "also_in": [],
      "image": "https://globalnews.ca/wp-content/uploads/2026/11/554f272b8e94598245911e08a0761e62e236d584ec439fab9312dd5b61c2e119.jpg?quality=65&strip=all",
      "image_credit": ""
@@ -55,8 +55,8 @@
   },
   {
    "topic": "Santé",
-   "headline": "Un ancien combattant meurt entouré de souris au Centre des sciences de la santé QEII",
-   "summary": "Selon le reportage, un ancien combattant est mort entouré de souris au Centre des sciences de la santé QEII pour anciens combattants à Halifax, qui serait infesté de souris.",
+   "headline": "Un ancien combattant meurt entouré de souris dans un centre de Halifax",
+   "summary": "Un ancien combattant est décédé au Centre des sciences de la santé QEII pour anciens combattants à Halifax, un lieu qui serait infesté de souris. L'article rapporte les conditions dans lesquelles le décès est survenu.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -75,8 +75,8 @@
   },
   {
    "topic": "Politique fédérale",
-   "headline": "La fermeture d'un programme fédéral de réinstallation des réfugiés perturbe les plans d'un groupe d'Halifax",
-   "summary": "Un programme fédéral qui partageait les coûts de la réinstallation des réfugiés a fermé, perturbant les plans de parrainage d'un groupe d'Halifax.",
+   "headline": "La fermeture d'un programme fédéral perturbe les plans de parrainage de réfugiés",
+   "summary": "La fermeture d'un programme fédéral qui partageait les coûts de la réinstallation des réfugiés perturbe les plans de parrainage d'un groupe de Halifax.",
    "articles": [
     {
      "outlet": "Chronicle Herald",
@@ -95,8 +95,8 @@
   },
   {
    "topic": "Transports",
-   "headline": "Une autre fermeture du pont Macdonald soulève des questions sur les traversées du port d'Halifax",
-   "summary": "Une autre fermeture du pont Macdonald soulève des questions sur les traversées du port d'Halifax.",
+   "headline": "Une autre fermeture du pont Macdonald soulève des questions sur les traversées",
+   "summary": "La fermeture d'un autre pont Macdonald soulève des questions concernant les traversées du port de Halifax.",
    "articles": [
     {
      "outlet": "Chronicle Herald",
@@ -115,8 +115,8 @@
   },
   {
    "topic": "Environnement et énergie",
-   "headline": "Des citoyens inquiets discutent de centrales de pointe proposées dans le comté de Pictou",
-   "summary": "Environ 150 personnes se sont réunies au Community New Horizons Club de Pictou pour un événement intitulé « Let's talk about peaker plants ». Des citoyens inquiets y ont discuté des centrales de pointe alimentées aux combustibles fossiles proposées dans le comté de Pictou.",
+   "headline": "Des citoyens s'inquiètent des centrales à pic proposées dans le comté de Pictou",
+   "summary": "Environ 150 personnes se sont réunies au Club Community New Horizons de Pictou pour discuter des centrales à pic à combustibles fossiles proposées pour le comté. Les citoyens s'inquiètent de l'impact sur leurs factures d'électricité.",
    "articles": [
     {
      "outlet": "Halifax Examiner",
@@ -135,8 +135,8 @@
   },
   {
    "topic": "Santé",
-   "headline": "Une nouvelle étude de l'Université Dalhousie vise à améliorer la vie des personnes atteintes d'acouphènes",
-   "summary": "Une nouvelle étude de l'Université Dalhousie vise à améliorer la vie des personnes atteintes d'acouphènes.",
+   "headline": "Une étude de l'Université Dalhousie vise à améliorer la vie des personnes souffrant de tinnitus",
+   "summary": "Une nouvelle étude de l'Université Dalhousie vise à améliorer la vie des personnes souffrant de tinnitus.",
    "articles": [
     {
      "outlet": "Chronicle Herald",
@@ -155,8 +155,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Ce qui est à l'ordre du jour : revue des services municipaux, exigences minimales de planification et mémoriaux routiers",
-   "summary": "Un aperçu de certains points que le conseil régional d'Halifax débattra le mardi 1er décembre 2026, dont la revue des services municipaux, les exigences minimales de planification et les mémoriaux routiers.",
+   "headline": "Le conseil régional de Halifax débat de la révision des services municipaux",
+   "summary": "Le conseil régional de Halifax débattra de la révision des services municipaux, des exigences minimales de planification et des monuments routiers le mardi 1er décembre 2026.",
    "articles": [
     {
      "outlet": "Halifax Examiner",

@@ -21,19 +21,19 @@
   "Public safety",
   "Other public interest"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Provincial politics",
    "headline": "B.C. launches independent panel to review provincial finances",
-   "summary": "Finance Minister Peter Milobar announced an independent panel led by former B.C. Liberal finance minister Gary Collins to review the province's finances left by the previous NDP government. The panel is expected to conclude its work and make non-binding recommendations by February, and the budget will be delayed until April. The new Conservative government promised the review during the election.",
+   "summary": "B.C. Finance Minister Peter Milobar announced an independent panel chaired by former Liberal finance minister Gary Collins to review the province's fiscal situation left by the previous NDP government. The panel is expected to conclude its work and provide non-binding recommendations by February, while the provincial budget will be delayed until April.",
    "articles": [
     {
      "outlet": "GuelphToday",
      "author": "Wolfgang Depner, The Canadian Press",
      "title": "Former B.C. finance minister Gary Collins to lead panel to review books: Milobar",
      "link": "https://www.guelphtoday.com/national-news/former-bc-finance-minister-gary-collins-to-lead-panel-to-review-books-milobar-13076729",
-     "angle": "First report naming Collins as chair and Milobar's criticism of the previous NDP government.",
+     "angle": "Identifies Gary Collins as the panel chair.",
      "also_in": [
       "BarrieToday",
       "BayToday",
@@ -52,7 +52,7 @@
      "author": "Akshay Kulkarni",
      "title": "B.C. finance minister announces independent panel to review province's fiscals",
      "link": "https://www.cbc.ca/news/canada/british-columbia/peter-milobar-independent-panel-fiscal-situation-9.7442570?cmp=rss",
-     "angle": "Adds expected conclusion in February and Milobar's criticism of the former NDP government.",
+     "angle": "Notes Milobar's criticism of the previous government and the February deadline.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/d7785849-f937-4e9e-9529-11797d3de5b6,1796081476077/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C45%2C6143%2C3455%29%3B",
      "image_credit": ""
@@ -62,7 +62,7 @@
      "author": "",
      "title": "Le gouvernement de la C.-B. lance un examen indépendant des finances provinciales",
      "link": "https://ici.radio-canada.ca/article/info/2304123/examen-finances-publiques-cb",
-     "angle": "French-language report noting non-binding recommendations expected by end of February 2027.",
+     "angle": "Specifies the recommendations are non-binding and expected by the end of February 2027.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/peter-milobar-depute-kamloops-centre.jpg",
      "image_credit": ""
@@ -72,7 +72,7 @@
      "author": "The Canadian Press",
      "title": "Former B.C. Liberal finance minister Collins to chair panel to review books: Milobar",
      "link": "https://www.ctvnews.ca/vancouver/article/former-bc-liberal-finance-minister-collins-to-chair-panel-to-review-books-milobar/",
-     "angle": "Notes the review was a promise made during the election.",
+     "angle": "Contextualizes the review as a promise made during the election.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/A2QTZFJ6YFY36PKHMYOS3QKXTE.jpg?auth=aab42fb91afc1cb0edb4c2ead3e0e80afd20bbc5055ed1da0e07ad300a799ef8&smart=true&width=1400&height=933",
      "image_credit": "Chad Hipolito"
@@ -82,7 +82,7 @@
      "author": "Cindy E. Harnett",
      "title": "Financial review panel to go over the province's books",
      "link": "https://www.timescolonist.com/local-news/financial-review-panel-to-go-over-the-provinces-books-13076283",
-     "angle": "Focuses on assessing the province's debt and deficit status.",
+     "angle": "Focuses on the panel's assessment of debt and deficit status.",
      "also_in": [],
      "image": "https://www.vmcdn.ca/f/files/victoriatimescolonist/json/2026/11/web1_vka-finance-05688.jpg;w=960",
      "image_credit": ""
@@ -92,7 +92,7 @@
      "author": "Mark Page",
      "title": "B.C.’s new finance minister strikes panel to review province’s books",
      "link": "https://vicnews.com/2026/11/30/b-c-s-new-finance-minister-strikes-panel-to-review-provinces-books/",
-     "angle": "Adds that the budget will be delayed until April.",
+     "angle": "States the budget will be delayed until April due to the review.",
      "also_in": [
       "Nanaimo News Bulletin"
      ],
@@ -104,7 +104,7 @@
      "author": "",
      "title": "Financial review panel to go over the province's books (BC)",
      "link": "https://www.castanet.net/news/BC/639573/Financial-review-panel-to-go-over-the-province-s-books",
-     "angle": "Adds mention of a technical expert panel in January to recommend simplifying the province's business.",
+     "angle": "Mentions a follow-up technical expert panel on simplifying business rules.",
      "also_in": [],
      "image": "",
      "image_credit": ""
@@ -114,7 +114,7 @@
      "author": "Andrea Woo",
      "title": "B.C. launches panel to review province’s finances",
      "link": "https://www.theglobeandmail.com/canada/british-columbia/article-bc-launches-panel-to-review-provinces-finances/",
-     "angle": "Notes report expected in February.",
+     "angle": "Confirms the report is expected in February.",
      "also_in": [],
      "image": "https://www.theglobeandmail.com/resizer/v2/6JMS5LPMLJDHDOJ722SUKRNJCU.JPG?auth=e4f2a53a6357b768253c5bdf986e96ba0e60697c3f00382646af9db8265c68a5&smart=true&width=3000&height=2000",
      "image_credit": "Chad Hipolito"
@@ -123,15 +123,15 @@
   },
   {
    "topic": "Public safety",
-   "headline": "Tsunami sirens heard in B.C. after Alaska earthquakes, no threat",
-   "summary": "A series of earthquakes, including one of up to 7.4 magnitude, struck the Aleutian Islands of Alaska, and B.C. officials reported no tsunami risk to the province's coast. Some White Rock residents still heard tsunami sirens Sunday night, which officials said came from Washington State where warning sirens went off by mistake, and residents of Tofino also reported hearing them. A CBC article also examines whether the weekend's earthquakes mean the long-feared 'Big One' is closer.",
+   "headline": "Earthquakes in Alaska trigger false tsunami sirens in B.C.",
+   "summary": "A series of earthquakes, including a 7.4 magnitude quake in Alaska, rattled the Pacific Coast but posed no tsunami threat to British Columbia. Despite official statements that there was no risk, residents in White Rock and Tofino reported hearing tsunami sirens that officials said were issued in error by Washington State.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Kier Junos",
      "title": "Why some White Rock residents heard tsunami sirens after Alaska earthquake",
      "link": "https://www.cbc.ca/news/canada/british-columbia/why-some-white-rock-residents-heard-tsunami-sirens-after-alaska-earthquake-9.7442708?cmp=rss",
-     "angle": "Focuses on White Rock residents hearing sirens despite no threat.",
+     "angle": "Focuses on why White Rock residents heard sirens despite no threat.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/e50a1928-7678-473f-b527-c829f9baaa3d,1796085306009/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
      "image_credit": ""
@@ -141,7 +141,7 @@
      "author": "Catherine Zhu",
      "title": "A weekend of earthquakes rattled the Pacific Coast. Does that mean the 'Big One' is closer?",
      "link": "https://www.cbc.ca/news/canada/british-columbia/earthquake-pacific-coast-preparation-9.7442057?cmp=rss",
-     "angle": "Asks whether the weekend's earthquakes mean the 'Big One' is closer.",
+     "angle": "Addresses public speculation about whether the 'Big One' is closer.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/1.7382982,1731555673000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C760%2C4032%2C2268%29%3B",
      "image_credit": ""
@@ -151,7 +151,7 @@
      "author": "The Canadian Press",
      "title": "No tsunami risk in B.C. after strong quakes, up to 7.4 magnitude, strike Alaska",
      "link": "https://www.ctvnews.ca/vancouver/article/no-tsunami-risk-in-bc-after-strong-quakes-up-to-74-magnitude-strike-alaska/",
-     "angle": "Reports no tsunami risk after strong quakes up to 7.4 magnitude.",
+     "angle": "Confirms no tsunami risk for B.C. after quakes in the Aleutian Islands.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/5TJEYAEG74SR25TI7P2EW23WEQ.jpg?auth=5e684f039e6e24e8762a779489c46d3d770ed27deb1111a158921b976ef3594b&smart=true&width=1400&height=898",
      "image_credit": "Achmad Ibrahim"
@@ -161,7 +161,7 @@
      "author": "kyliestanton",
      "title": "Tsunami warning sirens came from U.S., no threat to B.C. coast: officials",
      "link": "https://globalnews.ca/news/12172175/tsunami-warning-sirens-us-no-threat-to-bc-coast/",
-     "angle": "Adds that sirens came from the U.S. by mistake and Tofino residents also heard them.",
+     "angle": "Explains the sirens came from Washington State by mistake.",
      "also_in": [],
      "image": "https://globalnews.ca/wp-content/uploads/2025/07/27054953bf04edfb9c4c8e4731bcdfed3481636008d805c80c36f130fbee9387_2e8d1b.jpg?quality=65&strip=all",
      "image_credit": ""
@@ -170,15 +170,15 @@
   },
   {
    "topic": "Education",
-   "headline": "Education advocates push back on B.C.'s new education mandate",
-   "summary": "Representatives from 14 B.C. school districts, including teachers and parents, are pushing back against the new education mandate, saying it lacks new school builds, funding promises and other measures. Anne Whitmore said the government has identified what it wants to change but has not adequately addressed what public education needs to succeed, and the coalition calls on Doerkson to fix 'chronic' issues. A coalition gathered in Vancouver also wants the government to support the public system more.",
+   "headline": "School district advocates criticize gaps in B.C. education mandate",
+   "summary": "Representatives from 14 B.C. school districts, including teachers and parents, argued that the new government's education mandate fails to address chronic issues such as funding and new school builds. Anne Whitmore stated that while the government identified desired changes, it did not adequately address what public education needs to succeed.",
    "articles": [
     {
      "outlet": "Radio-Canada",
      "author": "",
      "title": "Écoles de la C.-B. : embaucher et bâtir avant de réformer",
      "link": "https://ici.radio-canada.ca/article/info/2304148/conservateurs-cb-education-soutien",
-     "angle": "French-language report on a Vancouver coalition seeking more government support for public education.",
+     "angle": "Highlights the coalition's call to hire and build before reforming.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-whitmore-coalition-parents-education-cb.png",
      "image_credit": ""
@@ -188,7 +188,7 @@
      "author": "gracekeglobalbc",
      "title": "There are gaps in B.C.’s new education mandate, teaching professionals say",
      "link": "https://globalnews.ca/news/12172534/bc-education-mandate-gaps-teaching-professionals-say/",
-     "angle": "Quotes Anne Whitmore on gaps in the mandate.",
+     "angle": "Cites Anne Whitmore's criticism regarding unaddressed needs of public education.",
      "also_in": [],
      "image": "https://globalnews.ca/wp-content/uploads/2026/09/CP172989301.jpg?quality=65&strip=all",
      "image_credit": ""
@@ -198,7 +198,7 @@
      "author": "Sobia Moman",
      "title": "Education advocates representing 14 B.C. school districts push back against new mandate",
      "link": "https://vancouversun.com/news/education-advocates-representing-14-b-c-school-districts-push-back-against-new-mandates",
-     "angle": "Specifies 14 school districts and missing school builds and funding promises.",
+     "angle": "Notes the pushback from advocates representing 14 districts over missing promises.",
      "also_in": [],
      "image": "",
      "image_credit": ""
@@ -208,7 +208,7 @@
      "author": "Grace McLeod",
      "title": "Parents, teachers call for action on chronic B.C. school challenges",
      "link": "https://vicnews.com/2026/11/30/parents-teachers-call-for-action-on-chronic-b-c-school-challenges/",
-     "angle": "Calls on Doerkson to fix 'chronic' issues.",
+     "angle": "Mentions the call for action on 'chronic' issues by district representatives.",
      "also_in": [
       "Nanaimo News Bulletin"
      ],
@@ -219,15 +219,15 @@
   },
   {
    "topic": "Education",
-   "headline": "B.C. suspends student loan program for private online schools",
-   "summary": "Finance Minister Peter Milobar announced Monday that a B.C. student loan program for students at private online and online-hybrid schools has been suspended. The Globe and Mail reports the pause comes over 'serious concerns' and follows a similar move in Ontario; the minister provided little detail.",
+   "headline": "B.C. suspends loan program for private online schools",
+   "summary": "Finance Minister Peter Milobar announced the suspension of the student loan program for students at private online and online-hybrid schools. The pause, which follows a similar move in Ontario, was cited by the minister as being due to serious concerns, though little detail was provided.",
    "articles": [
     {
      "outlet": "CTV News",
      "author": "Andrew Weichel",
      "title": "B.C.’s student loan program for private online schools suspended",
      "link": "https://www.ctvnews.ca/vancouver/article/bcs-student-loan-program-for-private-online-schools-suspended/",
-     "angle": "First report of Milobar's announcement of the suspension.",
+     "angle": "Announces the suspension of loans for private online and hybrid schools.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/FLPFTY7V5FCNBHZ26WYW7OPKVI.jpeg?auth=49e6913fb8e17085bb3ed8e7f17ddbc75113d2f4ce743bb4121dc90e77425094&smart=true&width=1920&height=1080",
      "image_credit": ""
@@ -237,7 +237,7 @@
      "author": "Mark Page",
      "title": "B.C. suspends loan program for private, online post-secondary schools",
      "link": "https://vicnews.com/2026/11/30/b-c-suspends-loan-program-for-private-online-post-secondary-schools/",
-     "angle": "Notes B.C. follows other provinces in cracking down on these institutions.",
+     "angle": "Notes B.C. is following other provinces in cracking down on these institutions.",
      "also_in": [
       "Nanaimo News Bulletin"
      ],
@@ -249,7 +249,7 @@
      "author": "Kelly Grant",
      "title": "B.C. suspends loans for some programs at private postsecondary schools over ‘serious concerns’",
      "link": "https://www.theglobeandmail.com/canada/article-bc-student-loans-programs-private-postsecondary-schools-concerns/",
-     "angle": "Adds the pause is over 'serious concerns' and follows Ontario's similar move.",
+     "angle": "Mentions the minister provided few details and cites the Ontario precedent.",
      "also_in": [],
      "image": "https://www.theglobeandmail.com/resizer/v2/CSRCEQ4S4BFK5FQUWKVOY7S5TE.jpg?auth=628ebe30dade3afadc078da695af19bf328234fa629eb45caa588044c345f548&smart=true&width=3000&height=2000",
      "image_credit": "Chad Hipolito"
@@ -258,8 +258,8 @@
   },
   {
    "topic": "Provincial politics",
-   "headline": "Conservatives will have to wait to change ICBC's no-fault system",
-   "summary": "The new government has promised to bring in a hybrid model that will allow people with serious injuries to sue for damages, but it will have to wait to make changes to ICBC's no-fault system.",
+   "headline": "Changes to ICBC no-fault system will wait",
+   "summary": "The new B.C. government has promised to introduce a hybrid model for ICBC that would allow people with serious injuries to sue for damages, but changes to the current no-fault system will not be implemented immediately.",
    "articles": [
     {
      "outlet": "Vancouver Sun",
@@ -275,8 +275,8 @@
   },
   {
    "topic": "Labour",
-   "headline": "B.C. employers receive more than half of temporary foreign worker fines",
-   "summary": "A CBC analysis found that B.C. employers received more than half of temporary foreign worker fines in 2026, as the federal government ramps up penalties against employers who break the rules of the Temporary Foreign Worker program. B.C. agricultural companies are among the most heavily penalized.",
+   "headline": "B.C. employers face high fines for foreign worker violations",
+   "summary": "A CBC analysis found that B.C. employers, particularly in the agricultural sector, accounted for more than half of the temporary foreign worker fines issued by the federal government in 2026. The federal government is ramping up penalties against employers who break the rules of the Temporary Foreign Worker program.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -292,8 +292,8 @@
   },
   {
    "topic": "Public safety",
-   "headline": "First Nations experts point to food shortage after fatal grizzly attack",
-   "summary": "After a mother and daughter were killed by grizzly bears in B.C.'s Bella Coola Valley, First Nations bear experts say the attack points to a deeper problem: bears that aren't getting enough food, citing hungry bears and vanishing salmon.",
+   "headline": "Experts link fatal bear attack to food shortage",
+   "summary": "Following a fatal grizzly bear attack in Bella Coola Valley where a mother and daughter were killed, First Nations bear experts stated that the incident points to a deeper problem of bears not getting enough food. The experts cited hungry bears and vanishing salmon as contributing factors to the food shortage.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -309,8 +309,8 @@
   },
   {
    "topic": "Justice & policing",
-   "headline": "B.C. Supreme Court rules religious hospitals can refuse health care",
-   "summary": "The B.C. Supreme Court has ruled that religious hospitals can refuse health care to patients, in a case brought on behalf of Samantha O'Neill, a Vancouver patient at St. Paul's Hospital who had to change medical facilities to receive medical assistance in dying because the procedure went against the hospital's Catholic convictions. The court ruled Friday that the Catholic hospital's policies did not violate rights guaranteed by the Charter.",
+   "headline": "Court rules religious hospitals can refuse care",
+   "summary": "The Supreme Court of British Columbia ruled that religious hospitals can refuse healthcare services to patients, such as medical assistance in dying, if it conflicts with their religious convictions. The decision was part of a case brought by Samantha O'Neill, who had to change facilities to receive MAID because Saint Paul's Hospital, a Catholic institution, could not provide it.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -326,8 +326,8 @@
   },
   {
    "topic": "Indigenous affairs",
-   "headline": "Unfinished business: the history behind B.C.'s property rights anxiety",
-   "summary": "From Facebook discourse to election promises, issues surrounding First Nations land claims and private property rights continue to generate debate in B.C., even though few are familiar with the historic wrongs that brought the province to this point.",
+   "headline": "History behind B.C. property rights anxiety examined",
+   "summary": "The issues surrounding First Nations land claims and private property rights continue to generate debate in B.C., from Facebook discourse to election promises. Few people are familiar with the historic wrongs that have brought the province to this point, according to an article exploring the ugly history behind this anxiety.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -343,8 +343,8 @@
   },
   {
    "topic": "Public safety",
-   "headline": "What are B.C.'s needs around gender-based violence?",
-   "summary": "The international 16 Days of Activism against gender-based violence campaign runs from Nov. 25 to Dec. 10, and in Canada a woman or girl is killed in an act of gender-based violence every 2.5 days. Johanne Lamoureux, manager of community response at Vancouver's Battered Women's Support Services, discusses B.C.'s needs.",
+   "headline": "B.C. needs addressed during gender-based violence campaign",
+   "summary": "The international 16 Days of Activism against Gender-Based Violence began on November 25, highlighting that in Canada, a woman or girl is killed in an act of gender-based violence every 2.5 days. Johanne Lamoureux of Battered Women’s Support Services discussed the specific needs in British Columbia during this period.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -360,8 +360,8 @@
   },
   {
    "topic": "Provincial politics",
-   "headline": "B.C.'s new government 'pondering' change to permanent Pacific Time",
-   "summary": "The previous NDP government made the change to permanent Pacific Time, eliminating the twice-yearly clock change on Nov. 1, and B.C.'s new government is 'pondering' a change to it.",
+   "headline": "B.C. government considering change to permanent Pacific Time",
+   "summary": "B.C.'s new government is pondering a change to the province's permanent Pacific Time policy. The previous NDP government had eliminated the twice-yearly clock change on November 1, keeping the province on permanent Daylight Saving Time, which is now called Pacific Time.",
    "articles": [
     {
      "outlet": "Global News",
@@ -377,8 +377,8 @@
   },
   {
    "topic": "Municipal politics",
-   "headline": "UBCM hopeful new B.C. government will avoid NDP's top-down approach",
-   "summary": "The Union of B.C. Municipalities laid out its priorities for the new Conservative government, with a leadership hopeful saying it hopes the new government will avoid the NDP's top-down approach.",
+   "headline": "UBCM hopes new government avoids top-down approach",
+   "summary": "The Union of B.C. Municipalities laid out its priorities for the new Conservative government, expressing hope that it will avoid the top-down approach of the previous NDP government.",
    "articles": [
     {
      "outlet": "Victoria News",
@@ -394,8 +394,8 @@
   },
   {
    "topic": "Provincial politics",
-   "headline": "Former B.C. environment minister George Heyman dies at 77",
-   "summary": "Former B.C. environment minister George Heyman, a longtime labour leader, has died at 77 and is being remembered as a 'giant' and 'troublemaker.'",
+   "headline": "Former B.C. environment minister George Heyman dies",
+   "summary": "George Heyman, a former B.C. environment minister and longtime labour leader, has died at the age of 77. He is being remembered as a 'giant' and 'troublemaker' following his death.",
    "articles": [
     {
      "outlet": "The Globe and Mail",

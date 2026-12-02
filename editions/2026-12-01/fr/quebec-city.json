@@ -21,12 +21,12 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Santé",
-   "headline": "Un intervenant déplore l'ampleur de la crise des surdoses dans la Capitale-Nationale",
-   "summary": "Selon les plus récentes données de santé publique, 57 personnes sont décédées d'une surdose depuis le début de l'année dans la Capitale-Nationale et 144 autres surdoses n'ont pas été mortelles. Un intervenant déplore qu'on ne voie pas le bout, et un nouveau lieu de consommation supervisée tarde à voir le jour à Québec en raison de la difficulté à trouver un emplacement convenable.",
+   "headline": "Crise des surdoses : nouveau lieu de consommation supervisée retardé à Québec",
+   "summary": "À Québec, 57 personnes sont décédées d'une surdose depuis le début de l'année, et 144 autres surdoses non mortelles ont été enregistrées. Un intervenant déplore le manque de perspective, tandis qu'un nouveau lieu de consommation supervisée tarde à ouvrir en raison de la difficulté à trouver un emplacement convenable.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -45,15 +45,15 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "La hausse de taxes limitée à 3,2 % à Québec",
-   "summary": "Le maire de Québec, Bruno Marchand, a confirmé que la hausse moyenne des taxes sera de 3,2 % en 2027, soit le niveau de l'inflation. Il reconnaît que Québec a une situation plus enviable que Montréal et Longueuil.",
+   "headline": "Hausse des taxes limitée à 3,2 % à Québec",
+   "summary": "Le maire de Québec, Bruno Marchand, a confirmé que la hausse moyenne des taxes municipales sera de 3,2 % en 2027, un niveau correspondant à l'inflation. Il reconnaît que la situation de Québec est plus enviable que celle de Montréal et Longueuil.",
    "articles": [
     {
      "outlet": "Radio-Canada",
      "author": "",
      "title": "Hausse des taxes limitée à 3,2 % à Québec",
      "link": "https://ici.radio-canada.ca/article/info/2304089/hausse-taxes-municipales-quebec-inflation",
-     "angle": "Comparaison avec Montréal et Longueuil",
+     "angle": "Mentionne la comparaison favorable de la situation fiscale de Québec par rapport à d'autres villes.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/bruno-marchand-maire-de-quebec-img0445.jpeg",
      "image_credit": ""
@@ -63,7 +63,7 @@
      "author": "",
      "title": "Ville de Québec: Marchand confirme une hausse de taxes de 3,2%",
      "link": "https://www.journaldequebec.com/2026/11/30/ville-de-quebec-marchand-confirme-une-hausse-de-taxes-de-32",
-     "angle": "Confirmation du taux de 3,2 % par le maire",
+     "angle": "Confirme le chiffre exact de 3,2 % et son alignement avec l'inflation.",
      "also_in": [],
      "image": "https://m1.quebecormedia.com/emp/emp/1dacc1c0-ed00-11f1-bda2-51a3cea500f4_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=6414&h=4658&width=1440",
      "image_credit": ""
@@ -75,8 +75,8 @@
   },
   {
    "topic": "Transports",
-   "headline": "Le chantier du pont de l'Île-d'Orléans entre dans une phase bruyante",
-   "summary": "Des travaux préparatoires au nouvel échangeur avec l'autoroute Dufferin-Montmorency ont été lancés lundi, faisant entrer le chantier du pont de l'Île-d'Orléans dans une nouvelle phase bruyante.",
+   "headline": "Nouvelle phase bruyante des travaux du pont de l'Île-d'Orléans",
+   "summary": "Le chantier du pont de l'Île-d'Orléans entre dans une nouvelle phase bruyante avec le lancement des travaux préparatoires au nouvel échangeur avec l'autoroute Dufferin-Montmorency.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -95,15 +95,15 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Trois scénarios à l'étude pour la réfection du quai Paquet à Lévis",
-   "summary": "Lévis a lancé un appel d'offres pour évaluer l'ampleur des travaux au mur de soutènement du quai Paquet, qui a atteint la limite de sa vie utile, et ouvre la porte à la modification des usages du quai dans le cadre de sa réfection. Trois scénarios sont établis.",
+   "headline": "Trois scénarios pour la réfection du quai Paquet à Lévis",
+   "summary": "Lévis établit trois scénarios pour la réfection de son emblématique quai Paquet, dont le mur de soutènement a atteint la limite de sa vie utile. La ville ouvre la porte à la modification des usages du quai et a lancé un appel d'offres pour évaluer l'ampleur des travaux.",
    "articles": [
     {
      "outlet": "Radio-Canada",
      "author": "",
      "title": "Différentes options sur la table pour la réfection du quai Paquet à Lévis",
      "link": "https://ici.radio-canada.ca/article/info/2304014/levis-quai-paquet-ville-refection",
-     "angle": "Ouverture à la modification des usages du quai",
+     "angle": "Mentionne la possibilité de modifier les usages du quai.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/quai-paquet-levis-reconstruction-soutenement.jpg",
      "image_credit": ""
@@ -113,7 +113,7 @@
      "author": "",
      "title": "Lévis établit trois scénarios pour la réfection de son emblématique quai Paquet",
      "link": "https://www.journaldequebec.com/2026/11/30/levis-etablit-trois-scenarios-pour-la-refection-de-son-emblematique-quai-paquet",
-     "angle": "Précise l'appel d'offres et l'état du mur de soutènement",
+     "angle": "Précise le lancement d'un appel d'offres pour évaluer les travaux.",
      "also_in": [],
      "image": "https://m1.quebecormedia.com/emp/emp/439947_062753a7fcdfd9-b268-4541-abd0-80960145c35b_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=5268&h=2960&width=1440",
      "image_credit": ""

@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Santé",
-   "headline": "Un adolescent de Guelph traité pour une méningococcémie invasive « rare » mais « grave »",
-   "summary": "Le bureau de santé Wellington-Dufferin-Guelph a signalé un cas de méningococcémie invasive chez un adolescent de Guelph, traité à l'hôpital McMaster pour enfants à Hamilton. Les autorités sanitaires jugent le risque faible et évitable par la vaccination de routine, mais rappellent que la maladie peut évoluer rapidement.",
+   "headline": "Guelph teen hospitalized with invasive meningococcal disease",
+   "summary": "Wellington-Dufferin-Guelph Public Health is investigating a confirmed case of invasive meningococcal disease in a teenager from Guelph, who is being treated at McMaster Children’s Hospital in Hamilton. Public health officials say the risk is low and preventable through routine vaccination, but the disease can progress rapidly.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Kate Bueckert",
      "title": "Guelph teen being treated for 'rare' but 'serious' invasive meningococcal disease, health unit says",
      "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/guelph-teen-invasive-meningococcal-disease-public-health-warning-9.7442072?cmp=rss",
-     "angle": "alerte du bureau de santé et rappel des symptômes et de la vaccination",
+     "angle": "Notes the treatment at a Hamilton hospital and the low but rapid risk.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/1.4554416,1519766525000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C620%2C348%29%3B",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "Hannah Schmidt",
      "title": "Guelph teen hospitalized with invasive meningococcal disease: public health",
      "link": "https://www.ctvnews.ca/kitchener/guelph/article/guelph-teen-hospitalized-with-invasive-meningococcal-disease-public-health/",
-     "angle": "confirme l'hospitalisation à McMaster pour enfants",
+     "angle": "Confirms the investigation by WDG Public Health and the hospital location.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/KZJJL7LVKZBDZLFLA2WNXEZWG4.jpeg?auth=c9ac12002026ce362a804a286108053f585a35588affd1cb1ec48009049e7b20&smart=true&width=1920&height=1080",
      "image_credit": ""
@@ -55,8 +55,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Le conseil de Kitchener approuve une rénovation de 620 000 $ du marché Kitchener",
-   "summary": "Le conseil municipal de Kitchener a approuvé une importante rénovation de 620 000 $ du marché Kitchener, qui se remet encore d'un incendie électrique dévastateur.",
+   "headline": "Kitchener council approves $620K market makeover during fire restoration",
+   "summary": "Kitchener council approved a $620,000 makeover for the Kitchener Market as the facility continues to recover from a devastating electrical fire. The project is set to give the market a major facelift.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -75,8 +75,8 @@
   },
   {
    "topic": "Environnement et énergie",
-   "headline": "Un organisme de Guelph nettoie les rivières une pièce de déchets à la fois",
-   "summary": "Tudor Costache et Julia Burke ont lancé Great Lake Cleaners, un groupe dédié au nettoyage des cours d'eau de Guelph, après avoir trouvé trois pneus submergés dans la rivière Speed en mars.",
+   "headline": "Guelph non-profit cleans rivers one piece of trash at a time",
+   "summary": "A Guelph non-profit called Great Lake Cleaners is dedicated to cleaning the city's waterways. The group was started after two founders found three submerged tires in the Speed River.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -95,8 +95,8 @@
   },
   {
    "topic": "Justice et police",
-   "headline": "Udo Haan demande une interdiction de publication de ses renseignements personnels pour des raisons de sécurité",
-   "summary": "Un homme qui a tué sa femme puis fait exploser leur maison de Kitchener a demandé une interdiction de publication de ses renseignements personnels après avoir reçu des menaces de mort en ligne.",
+   "headline": "Kitchener man requests ban on personal info after death threats",
+   "summary": "Udo Haan, a man who killed his wife and then blew up their Kitchener home, has requested a publication ban on his personal information. He cited safety concerns after receiving death threats online.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -115,8 +115,8 @@
   },
   {
    "topic": "Transports",
-   "headline": "Le transport interurbain de Waterloo en difficulté au-delà de la région de Toronto",
-   "summary": "Selon un titre, le transport interurbain de Waterloo éprouve des difficultés au-delà de la région du Grand Toronto.",
+   "headline": "Waterloo intercity transit struggles beyond the GTA",
+   "summary": "Waterloo intercity transit is struggling beyond the GTA.",
    "articles": [
     {
      "outlet": "Waterloo Region Record",
@@ -135,8 +135,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "La croissance lente de Wellesley en 2026 alourdit le fardeau fiscal des résidents",
-   "summary": "Selon un titre, la croissance lente de Wellesley en 2026 entraîne un fardeau fiscal plus lourd pour les résidents.",
+   "headline": "Wellesley’s slow growth leads to larger tax burden in 2026",
+   "summary": "Wellesley’s slow growth in 2026 is leading to a larger tax burden on residents.",
    "articles": [
     {
      "outlet": "Waterloo Region Record",

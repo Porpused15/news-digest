@@ -1,0 +1,300 @@
+{
+ "format": 4,
+ "date": "2026-11-24",
+ "edition": "on",
+ "name": "Ontario",
+ "scanned": 529,
+ "topic_order": [
+  "Federal politics",
+  "Ontario politics",
+  "Toronto & GTA politics",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Other public interest"
+ ],
+ "test": "Test run: qwen-write-qwen-select-batch40-perlevel on the 2026-11-24 articles",
+ "stories": [
+  {
+   "topic": "Ontario politics",
+   "headline": "Ontario nurses report burnout and call for better protection from violence",
+   "summary": "A new report shares first-hand testimonies from Ontario nurses describing burnout, anxiety, and distress in understaffed hospitals. The nursing community is asking the government for better protection from violence and support for those impacted by trauma, following the suicide of a nurse.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Danielle Reid",
+     "title": "Ontario nurses at a breaking point share stories of stress and burnout in a new report",
+     "link": "https://www.cbc.ca/news/health/nursing-burnout-ontario-9.7430910?cmp=rss",
+     "angle": "Focuses on the new report detailing nurses' experiences of stress and burnout.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Trillium",
+     "author": "Tom Desormeaux",
+     "title": "Nursing community asks government for better protection from violence",
+     "link": "https://www.thetrillium.ca/insider-news/health/nursing-community-asks-government-for-better-protection-from-violence-13051055",
+     "angle": "Highlights the family of a nurse who died by suicide demanding better government support and protection from violence.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Ontario politics",
+   "headline": "Mortgage delinquency rate up 31% in Q3, driven by Ontario and B.C.",
+   "summary": "Equifax Canada's third-quarter report shows the national 90-plus day mortgage delinquency rate reached 0.32 per cent, the highest since 2013. The increase was driven by missed payments in Ontario and British Columbia, suggesting growing stress among homeowners as interest rates rise.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Ritika Dubey",
+     "title": "Missed Ontario mortgage payments help push delinquency rate up 31% in 3rd quarter: Equifax report",
+     "link": "https://www.cbc.ca/news/business/mortgage-delinquency-9.7433747?cmp=rss",
+     "angle": "Provides the specific delinquency rate (0.32%) and notes it is the highest since tracking began.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Mortgage delinquency rate up 31% in Q3, driven by Ontario and B.C.: Equifax report",
+     "link": "https://www.ctvnews.ca/toronto/local/article/mortgage-delinquency-rate-up-31-in-q3-driven-by-ontario-and-bc-equifax-report/",
+     "angle": "Identifies Ontario and B.C. as the drivers of the 31% increase and links it to rising interest rates.",
+     "also_in": [
+      "CityNews"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Ontario politics",
+   "headline": "Minister defends not initially cutting off college with skyrocketing OSAP usage",
+   "summary": "Ontario’s minister of colleges and universities defended not initially cutting off a career college with skyrocketing OSAP usage, citing the 'evolving nature of the data.' The province has referred allegations of criminal misuse of OSAP to provincial police, though the OPP has yet to follow up with the Ford government.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Minister defends not initially cutting off college with skyrocketing OSAP usage",
+     "link": "https://www.ctvnews.ca/toronto/politics/queens-park/article/minister-defends-not-initially-cutting-off-college-with-skyrocketing-osap-usage/",
+     "angle": "Focuses on the minister's defense regarding the specific college with thousands of percent growth in aid usage.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Trillium",
+     "author": "Katherine DeClerq",
+     "title": "OPP has yet to follow up with the Ford government about its ‘criminal’ OSAP claims: colleges minister",
+     "link": "https://www.thetrillium.ca/insider-news/education-and-training/opp-has-yet-to-follow-up-with-the-ford-government-about-its-criminal-osap-claims-colleges-minister-13055214",
+     "angle": "Notes that the OPP has not yet followed up with the government regarding the 'criminal' OSAP claims.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Ontario politics",
+   "headline": "Navdeep Bains defends record as PCs prepare attack ads linking him to Trudeau",
+   "summary": "New Ontario Liberal leader Navdeep Bains defended his record, calling it an honour to have served in Justin Trudeau’s cabinet. This comes as the Ford government's PCs prepare attack ads linking him to the carbon tax, and analysts note he faces challenges including a divided party and no seat in the legislature.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Laura Stone",
+     "title": "Bains defends record as PCs prepare attack ads linking him to Trudeau",
+     "link": "https://www.theglobeandmail.com/canada/article-ontario-liberals-navdeep-bains-progressive-conservative-attack-ads/",
+     "angle": "Focuses on Bains' defense of his record and his positive view of serving under Trudeau.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Trillium",
+     "author": "Steve Cornwell and Katherine DeClerq",
+     "title": "Navdeep Bains defends his Trudeau government era as Ford’s PCs aim to tie new Liberal leader to carbon tax",
+     "link": "https://www.thetrillium.ca/insider-news/politics/navdeep-bains-defends-his-trudeau-government-era-as-fords-pcs-aim-to-tie-new-liberal-leader-to-carbon-tax-13050702",
+     "angle": "Details the PC attack strategy linking Bains to the carbon tax and notes this is a recurring tactic by Ford.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "TVO",
+     "author": "John Michael McGrath",
+     "title": "The biggest challenges facing Navdeep Bains",
+     "link": "https://www.tvo.org/article/the-biggest-challenges-facing-navdeep-bains",
+     "angle": "Provides analysis of Bains' biggest challenges, including a divided party and lack of a legislative seat.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Ontario politics",
+   "headline": "Two cancer patients take Ontario to court after U.S. treatment requests denied",
+   "summary": "Two cancer patients are taking Ontario to court after their requests for treatment in the United States were denied. The patients claim that government delays slowed down their requests at a critical time.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Ha Tu Thanh",
+     "title": "Two cancer patients taking Ontario to court after requests for treatment in the U.S. denied",
+     "link": "https://www.theglobeandmail.com/canada/article-ontario-us-cancer-treatment-coverage-sabrina-apitz-grossman-kevin-nash/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Ontario politics",
+   "headline": "New report details longest emergency room wait times in GTHA hospitals",
+   "summary": "A new report indicates that Ontarians who visited an emergency room last year waited nearly four hours for care. The report identifies the GTHA hospitals with the longest emergency room wait times.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Alex Arsenych",
+     "title": "These are the GTHA hospitals with the longest emergency room wait times, according to a new report",
+     "link": "https://www.ctvnews.ca/toronto/article/these-are-the-gtha-hospitals-with-the-longest-emergency-room-wait-times-according-to-a-new-report/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Ontario politics",
+   "headline": "Critics charge Ford government ignoring crisis in dementia care",
+   "summary": "Opposition MPPs charge that the Ford government is ignoring a fast-growing population of older Ontarians by delaying promises to improve dementia care. They argue the government is neglecting a crisis in dementia care by not implementing legislation passed two years ago.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "Moira Welsh",
+     "title": "Ford government ignoring a 'crisis' in dementia care, critics charge",
+     "link": "https://www.thestar.com/politics/provincial/ford-government-ignoring-a-crisis-in-dementia-care-critics-charge/article_3de7d722-3bbe-4ef3-ae3b-2c9e7b9cc38c.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Ontario politics",
+   "headline": "Ford says ending homelessness in 10 years will be very challenging",
+   "summary": "Ontario Premier Doug Ford stated that ending homelessness in 10 years will be 'very challenging.'",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Ending homelessness will be 'very challenging,' Ontario Premier Doug Ford says",
+     "link": "https://www.ctvnews.ca/toronto/local/article/ending-homelessness-will-be-very-challenging-ontario-premier-doug-ford-says/",
+     "angle": "",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Deadline extended for DNA class-action lawsuit claims in Ontario",
+   "summary": "The deadline to make a claim in a DNA class-action lawsuit in Ontario has been extended. Anyone who voluntarily provided a DNA sample to police in Ontario during a 22-year period might be eligible for $1,000 in compensation.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Alex Arsenych",
+     "title": "Deadline extended to make claim in DNA class-action lawsuit in Ontario. Here’s who is eligible for $1K",
+     "link": "https://www.ctvnews.ca/toronto/article/deadline-extended-to-make-claim-in-dna-class-action-lawsuit-in-ontario-heres-who-is-eligible-for-1k/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Ontario faces class action over strip searches of children in custody",
+   "summary": "The Ontario government faces a proposed class action lawsuit over the strip searches of children in custody. The government stated in court filings that it is not liable for the actions of contracted organizations operating youth detention centres.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "Jennifer Pagliaro",
+     "title": "Ontario faces proposed class action over strip searches of children in custody",
+     "link": "https://www.thestar.com/news/ontario/ontario-faces-proposed-class-action-over-strip-searches-of-children-in-custody/article_4b1eb556-623a-4abd-a5b6-be8c39d05e04.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Amazon ruled to have discriminated against Toronto engineer over citizenship",
+   "summary": "The Human Rights Tribunal of Ontario ruled that Amazon discriminated against a Toronto engineer by stopping his hiring due to his Iranian citizenship. The tribunal issued a fine and ordered the company to amend its hiring practices.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "Ghada Alsharif",
+     "title": "Amazon ruled to have discriminated against Toronto engineer by stopping his hiring — over Iranian citizenship",
+     "link": "https://www.thestar.com/news/gta/amazon-ruled-to-have-discriminated-against-toronto-engineer-by-stopping-his-hiring-over-iranian-citizenship/article_2942e862-857f-4f76-a32c-af46468a15c8.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Ontario politics",
+   "headline": "Ford government proposes law changes to keep unauthorized people off provincial lands",
+   "summary": "The Ford government has proposed law changes to keep unauthorized people, vehicles, and structures off provincial lands. This proposal is part of Bill 155, the government’s latest omnibus legislation.",
+   "articles": [
+    {
+     "outlet": "The Trillium",
+     "author": "Charlie Pinkerton",
+     "title": "Ford government proposes law changes to keep unauthorized people, vehicles and structures off provincial lands",
+     "link": "https://www.thetrillium.ca/insider-news/indigenous-rural-and-northern-affairs/ford-government-proposes-law-changes-to-keep-unauthorized-people-vehicles-and-structures-off-provincial-lands-13050970",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Ontario politics",
+   "headline": "Queen’s Park Today: Daily report from Ontario provincial legislature",
+   "summary": "This is the daily report from the Ontario provincial legislature, titled 'What have you done?'",
+   "articles": [
+    {
+     "outlet": "The Trillium",
+     "author": "Steve Cornwell",
+     "title": "Queen’s Park Today: What have you done?",
+     "link": "https://www.thetrillium.ca/trillium-insiders/queens-park-today/queens-park-today-what-have-you-done-13051523",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

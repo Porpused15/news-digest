@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Environnement et énergie",
-   "headline": "L'Ontario fera payer l'électricité plus cher aux centres de données",
-   "summary": "Le ministre de l'Énergie de l'Ontario a annoncé un nouveau tarif obligeant les centres de données à payer 160 $ par mégawattheure, sans subvention provinciale de leurs factures. Ces changements s'inscrivent dans une stratégie industrielle sur l'intelligence artificielle dévoilée lundi. Le président-directeur général d'Hydro Ottawa affirme que les clients locaux ne paieront pas pour l'électricité massive requise par les nouveaux centres de données, tandis que l'opposition réclame un droit de veto municipal.",
+   "headline": "Ontario to charge data centres higher electricity rates",
+   "summary": "The Ontario government has announced a new rate category requiring data centres to pay $160 per megawatt hour for electricity, removing provincial subsidies for their energy bills. This measure is part of a wider AI industrial strategy aimed at covering the power-intensive operations of the sector. Hydro Ottawa's CEO stated that local electricity customers will not be left footing the bill for these new data centres.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Olivia Piercey",
      "title": "Ontario plans to charge data centres more for electricity under new industry framework",
      "link": "https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927?cmp=rss",
-     "angle": "annonce du tarif de 160 $ par mégawattheure et fin des subventions",
+     "angle": "Details the specific rate of $160 per megawatt hour and the end of subsidies.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/aa7f2fd1-a9f5-444b-af4e-8163134cd830,1796057318756/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "Leah Larocque",
      "title": "Hydro Ottawa CEO says data centres won’t drive up electricity bills for customers",
      "link": "https://www.ctvnews.ca/ottawa/article/hydro-ottawa-ceo-says-data-centres-wont-drive-up-electricity-bills-for-customers/",
-     "angle": "réaction du PDG d'Hydro Ottawa sur les factures des clients",
+     "angle": "Includes the Hydro Ottawa CEO's assurance that customer bills will not rise.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/N25THOSNERARRLZ7XSXKXEJEXU.jpg?auth=b99d0d6606c563926df957dc812bc4050de80727a88578035e533858d5e9aafe&smart=true&width=1920&height=1080",
      "image_credit": ""
@@ -53,7 +53,7 @@
      "author": "",
      "title": "Les centres de données paieront leur électricité plus cher, selon un plan de l’Ontario",
      "link": "https://ici.radio-canada.ca/article/info/2304030/centre-donnees-ontario-doug-ford",
-     "angle": "version francophone et demande d'un veto municipal par l'opposition",
+     "angle": "Notes that the opposition is demanding a municipal veto right.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-donnes-construction-data-center-70714.jpg",
      "image_credit": ""
@@ -63,7 +63,7 @@
      "author": "Joshua Freeman",
      "title": "Ontario moving ahead with plan to charge AI data centres more for electricity",
      "link": "https://www.ctvnews.ca/toronto/article/ontario-unveils-new-electricity-rate-category-for-ai-data-centres/",
-     "angle": "présente la stratégie industrielle en IA et la nouvelle catégorie tarifaire",
+     "angle": "Contextualizes the rate change within a new AI industrial strategy.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/BXMHW7IFMJEJBO6CA76T2W7WQI.jpg?auth=28290986e90c5747af87b368c9edbbf080547041df54c6458c4c33b016d51f56&smart=true&width=6016&height=3384",
      "image_credit": "Panumas Nik"
@@ -73,7 +73,7 @@
      "author": "",
      "title": "Ontario to charge data centres higher electricity rates as part of provincial strategy",
      "link": "https://www.theglobeandmail.com/canada/toronto/article-ontario-ai-industrial-strategy-data-centres-electricity-rates/",
-     "angle": "objectif d'attirer de grands projets et de stimuler l'adoption de l'IA",
+     "angle": "States the government's goal to attract large projects and boost AI adoption.",
      "also_in": [],
      "image": "https://www.theglobeandmail.com/resizer/v2/B54AGX3OLRHOJPIX4HLPKD7NR4.JPG?auth=e80f9b0357444a9338a5554cedb634686f5dda6a03c86d24ed57121f0508da47&smart=true&width=7965&height=5310",
      "image_credit": "Arlyn McAdorey"
@@ -82,15 +82,15 @@
   },
   {
    "topic": "Travail",
-   "headline": "L'Ontario fait marche arrière sur le paiement des uniformes par les employeurs",
-   "summary": "L'Ontario revient sur une politique qui aurait obligé les employeurs à payer les uniformes de leurs travailleurs, invoquant des préoccupations de l'industrie de la restauration. Le gouvernement Ford recule aussi sur des plans visant à élargir la WSIB et à interdire aux employeurs de facturer les uniformes, selon The Trillium.",
+   "headline": "Ontario reverses policy on employer-paid uniforms and WSIB changes",
+   "summary": "The Ontario government is reversing a policy that would have forced employers to pay for workers' uniforms, citing concerns from the restaurant industry. The province is also scaling back a bill proposed to support workers, including changes to WSIB. The PCs are set to whittle down the legislative proposal.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Liam Casey and Allison Jones",
      "title": "Ontario walks back policy requiring employers to pay for workers' uniforms",
      "link": "https://www.cbc.ca/news/canada/toronto/ontario-reverse-worker-uniform-policy-9.7442033?cmp=rss",
-     "angle": "annonce du recul et motif lié à l'industrie de la restauration",
+     "angle": "Reports the reversal of the uniform policy due to restaurant industry concerns.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/b74b4115-0807-4957-a6f5-f14da66324b3,1796061385798/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C400%2C7696%2C4329%29%3B",
      "image_credit": ""
@@ -100,7 +100,7 @@
      "author": "globalnewsdigital",
      "title": "Ontario reversing course on employers paying for workers’ uniforms, WSIB changes",
      "link": "https://globalnews.ca/news/12171845/ontario-wsib-changes-uniform-changes/",
-     "angle": "inclut le recul sur les changements à la WSIB",
+     "angle": "Mentions both the uniform policy reversal and WSIB changes.",
      "also_in": [],
      "image": "https://globalnews.ca/wp-content/uploads/2026/11/ef6d89a37ca1573a12b9e243f7509fffb997b4a8c5e5bc37da89667a1ebf7875.jpg?quality=65&strip=all",
      "image_credit": ""
@@ -110,7 +110,7 @@
      "author": "The Canadian Press",
      "title": "Ontario reversing course on requiring employers to pay for workers’ uniforms",
      "link": "https://www.ctvnews.ca/toronto/politics/queens-park/article/ontario-reversing-course-on-requiring-employers-to-pay-for-workers-uniforms/",
-     "angle": "reprise de l'annonce par La Presse canadienne",
+     "angle": "Confirms the reversal of the uniform payment requirement.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/AWQ665K2QYAYRCNIBGC2SIZDRE.jpg?auth=a826de577a4dcc0bc106153462f322c6620d88204ab6c543af8a9c8eb1e228ff&smart=true&width=1400&height=933",
      "image_credit": "Justin Tang"
@@ -120,7 +120,7 @@
      "author": "Charlie Pinkerton",
      "title": "Ford government retreats from plans to expand WSIB and ban employers from charging workers for uniforms",
      "link": "https://www.thetrillium.ca/insider-news/politics/ford-government-retreats-from-plans-to-expand-wsib-and-ban-employers-from-charging-workers-for-uniforms-13076269",
-     "angle": "précise que le gouvernement réduit un projet de loi et mentionne l'expansion de la WSIB",
+     "angle": "Notes that the government is whittling down the bill to support workers.",
      "also_in": [],
      "image": "https://www.vmcdn.ca/f/files/trillium/cp175185643.JPG;w=960",
      "image_credit": "Laura Proctor/The Canadian Press"
@@ -129,15 +129,15 @@
   },
   {
    "topic": "Autres sujets",
-   "headline": "Les banques alimentaires de l'Ontario atteignent un record de visites, portées par les travailleurs",
-   "summary": "Selon le rapport de Feed Ontario, les banques alimentaires de la province ont enregistré plus de 9 millions de visites en 2025-2026, un dixième record annuel consécutif. Près d'un million d'Ontariens y ont eu recours, et les visites de personnes ayant un emploi ont augmenté de 129 %. Un travailleur cité par la couverture dit que le fait d'avoir un emploi ne suffit plus à joindre les deux bouts.",
+   "headline": "Ontario food bank visits hit record, driven by employed workers",
+   "summary": "A new report by Feed Ontario shows that 969,000 people accessed food banks in Ontario over the past year, marking a record tenth consecutive year of increase. Visits by employed people rose by 129%, indicating that having a job is no longer a guarantee that households can afford food. The report highlights that working households are increasingly turning to food banks to make ends meet.",
    "articles": [
     {
      "outlet": "Global News",
      "author": "globalnewsdigital",
      "title": "Ontario food banks see stark 129% rise in visits by employed people: report",
      "link": "https://globalnews.ca/news/12171178/ontario-food-banks-employed-use/",
-     "angle": "met en avant la hausse de 129 % des visites de personnes employées",
+     "angle": "Highlights the 129% rise in visits by employed people.",
      "also_in": [
       "CTV News"
      ],
@@ -149,7 +149,7 @@
      "author": "",
      "title": "Ontario food bank visits hit record — and workers are driving demand",
      "link": "https://www.thepeterboroughexaminer.com/news/ontario-foodbanks-record-demand-hunger-report/article_3cd5c829-8c94-5661-804d-d37a61b0ec92.html",
-     "angle": "insiste sur les travailleurs comme moteur de la demande",
+     "angle": "States that workers are driving the record demand.",
      "also_in": [
       "Hamilton Spectator",
       "St. Catharines Standard",
@@ -163,7 +163,7 @@
      "author": "",
      "title": "3 chiffres sur le triste record des banques alimentaires",
      "link": "https://ici.radio-canada.ca/en-bref/90-18053/banques-alimentaires-toronto-visite-chiffres",
-     "angle": "présente trois chiffres clés du rapport",
+     "angle": "Provides three key figures on the record-breaking food bank visits.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/produits-alimentaires-boite-banque-alimentaire.jpg",
      "image_credit": ""
@@ -173,7 +173,7 @@
      "author": "",
      "title": "Banques alimentaires : record de 9 millions de visites en 1 an en Ontario",
      "link": "https://ici.radio-canada.ca/article/info/2303939/ontario-banques-alimentaires-hausse-2026",
-     "angle": "rapporte le record de 9 millions de visites et près d'un million de personnes",
+     "angle": "Reports the total of 9 million visits in one year.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/banque-alimentaire-toronto-daily-bread-27169.jpg",
      "image_credit": ""
@@ -183,7 +183,7 @@
      "author": "",
      "title": "Ontario food bank visits pass 9 million, report shows",
      "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-2026-hunger-report-9.7439366?cmp=rss",
-     "angle": "version courte du cap des 9 millions de visites",
+     "angle": "Confirms that visits passed the 9 million mark.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/1.4921313,1543264102000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C6%2C3456%2C1944%29%3B",
      "image_credit": ""
@@ -193,7 +193,7 @@
      "author": "Chris Campbell",
      "title": "Having a job no longer enough to make ends meet as food bank use rises: report",
      "link": "https://www.ctvnews.ca/windsor/article/having-a-job-no-longer-enough-to-make-ends-meet-as-food-bank-use-rises-report/",
-     "angle": "affirme qu'un emploi ne garantit plus de pouvoir se nourrir",
+     "angle": "Emphasizes that having a job no longer ensures food security.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/NVQC6EZGMV4NJLLPIZVVUHV664.jpg?auth=f1d7f5ae1c183a2418f4bd46d2162b9d855a993ba124f3628d963603d4fd8ae2&smart=true&width=940&height=705",
      "image_credit": ""
@@ -203,7 +203,7 @@
      "author": "Rob Cooper",
      "title": "Food banks assisting record number of working people in Ontario",
      "link": "https://www.ctvnews.ca/barrie/article/food-banks-assisting-record-number-of-working-people-in-ontario/",
-     "angle": "souligne le dixième record annuel consécutif",
+     "angle": "Notes the record number of working people assisted by food banks.",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/LI4RZ7YT4FG7LLVIE2CXFDOKNE.jpg?auth=963c60781271d47ba69409327e2bcfa0e6e326b735d56906cd7518e1cf190335&smart=true&width=4032&height=3024",
      "image_credit": ""
@@ -212,15 +212,15 @@
   },
   {
    "topic": "Éducation",
-   "headline": "Un collège professionnel ontarien licencie le tiers de son personnel en raison de la pause du RAFEO",
-   "summary": "Le PDG de Computek College a déclaré à un comité législatif que son collège avait licencié le tiers de son personnel et atteint un point critique pour sa viabilité, le gel de l'aide financière laissant des étudiants incapables de payer leurs droits de scolarité. Le collège reporte les frais de scolarité des étudiants touchés.",
+   "headline": "Ontario career college lays off a third of staff due to OSAP pause",
+   "summary": "An Ontario career college has laid off one-third of its workforce and reached a critical point in its future viability due to a government freeze on financial assistance (OSAP). The CEO stated that the freeze has left many students unable to pay tuition, forcing the school to defer payments for those who cannot afford them.",
    "articles": [
     {
      "outlet": "CityNews",
      "author": "News Staff",
      "title": "Career college lays off dozens of staff amid OSAP pause, CEO says",
      "link": "https://ottawa.citynews.ca/2026/11/30/career-college-lays-off-dozens-of-staff-amid-osap-pause-ceo-says/",
-     "angle": "témoignage du PDG devant un comité législatif",
+     "angle": "Reports the layoffs and the CEO's testimony to a legislative committee.",
      "also_in": [
       "CTV News"
      ],
@@ -232,7 +232,7 @@
      "author": "Allison Jones",
      "title": "Ontario career college lays off a third of workforce, citing OSAP pause",
      "link": "https://www.cbc.ca/news/canada/toronto/osap-carreer-college-layoffs-9.7442390?cmp=rss",
-     "angle": "détaille les licenciements et le point critique de viabilité",
+     "angle": "Details the one-third workforce reduction and the critical viability point.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/78919fc3-61a1-4949-91f3-48bd05512519,1796073241821/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C323%2C6190%2C3481%29%3B",
      "image_credit": ""
@@ -242,7 +242,7 @@
      "author": "",
      "title": "Aide financière : des dizaines de mises à pied dans un collège professionnel privé",
      "link": "https://ici.radio-canada.ca/article/info/2304081/rafeo-college-prive-financement-ontario",
-     "angle": "version francophone sur le gel de l'aide financière",
+     "angle": "Focuses on the inability of students to pay tuition due to the freeze.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nolan-quinn-ontario-ministre-91841.jpg",
      "image_credit": ""
@@ -252,7 +252,7 @@
      "author": "",
      "title": "Hamilton couple",
      "link": "https://www.thespec.com/news/hamilton-region/ontario-osap-pause-puts-private-college-students-at-risk/article_bae4ecb1-c7a7-548b-a98f-55fe48a1317a.html",
-     "angle": "titre seul, sans contenu détaillé",
+     "angle": "Title only, no additional detail provided.",
      "also_in": [],
      "image": "",
      "image_credit": ""
@@ -261,15 +261,15 @@
   },
   {
    "topic": "Santé",
-   "headline": "Une étude révèle l'épuisement et l'anxiété élevés des infirmières des hôpitaux ontariens",
-   "summary": "Une nouvelle étude révèle un niveau élevé d'anxiété et d'épuisement chez les infirmières et infirmiers des hôpitaux de l'Ontario. Selon la couverture, bon nombre d'entre eux sont en « mode survie » et prêts à quitter leur emploi.",
+   "headline": "Study finds Ontario nurses in 'survival mode' due to burnout",
+   "summary": "A new study reveals high levels of anxiety and burnout among nurses in Ontario hospitals. The findings indicate that nurses are in \"survival mode\" and are at risk of quitting their jobs.",
    "articles": [
     {
      "outlet": "Radio-Canada",
      "author": "",
      "title": "Des infirmiers à bout de souffle, prêts à quitter leur emploi",
      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/dans-la-mosaique/segments/rattrapage/2543446/etude-sur-niveau-anxiete-infirmieres-et-infirmiers-en-ontario",
-     "angle": "présente l'étude et l'intention de quitter l'emploi",
+     "angle": "Reports the high levels of anxiety and burnout revealed by the study.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sante-quebec-infirmier-infirmiere-personnel-soignant-generique.jpg",
      "image_credit": ""
@@ -279,7 +279,7 @@
      "author": "",
      "title": "Study reveals Ontario nurses in ‘survival mode’",
      "link": "https://windsorstar.com/news/health/study-reveals-nurses-in-survival-mode/",
-     "angle": "reprend l'étude sous l'angle du « mode survie »",
+     "angle": "Uses the phrase \"survival mode\" to describe the state of Ontario nurses.",
      "also_in": [],
      "image": "https://windsorstar.com/wp-content/uploads/sites/10/2026/11/meter1.wn_306471771.jpg",
      "image_credit": ""
@@ -288,15 +288,15 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Des leaders de la région 905 réclament plus de financement provincial pour les services sociaux",
-   "summary": "Des dirigeants des milieux des affaires, communautaire et municipal de la région 905 se sont réunis à Queen's Park pour demander à la province de corriger ce qu'ils considèrent comme un sous-financement des services sociaux. Ils estiment l'écart de financement à 1,4 milliard de dollars.",
+   "headline": "905 leaders call for $1.4B boost in social services funding",
+   "summary": "Business, not-for-profit, and municipal leaders from the 905 region gathered at Queen's Park to lobby for increased social services funding. They argue that the province is underfunding social services in the region by $1.4 billion compared to other jurisdictions.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Dana Roberts",
      "title": "905-area leaders call for Ontario to boost social services funding, citing $1.4B gap",
      "link": "https://www.cbc.ca/news/canada/toronto/905-businesses-not-for-profits-municipal-leaders-ask-province-for-social-services-funding-9.7442008?cmp=rss",
-     "angle": "rassemblement à l'occasion du 905 Day et écart de 1,4 milliard",
+     "angle": "",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/14c951a7-8d18-4a2e-8a6c-deeb8e4c9cf4,1796067566815/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C293%2C5625%2C3164%29%3B",
      "image_credit": ""
@@ -306,7 +306,7 @@
      "author": "Tom Desormeaux",
      "title": "Community leaders say province is underfunding the 905 by $1.4 billion",
      "link": "https://www.thetrillium.ca/news/government-finance-and-the-economy/community-leaders-say-province-is-underfunding-the-the-905-by-14-billion-13076208",
-     "angle": "précise la présence de plus de 100 militants des régions de Peel, York, Durham et Halton",
+     "angle": "Specifies that more than 100 advocates from Peel, York, Durham, and Halton were present.",
      "also_in": [],
      "image": "https://www.vmcdn.ca/f/files/trillium/img_2972.jpeg;w=960",
      "image_credit": "Tom Desormeaux / The Trillium"
@@ -315,15 +315,15 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Les libéraux de l'Ontario demandent d'interdire la publicité gouvernementale partisane avant le rapport du vérificateur",
-   "summary": "Les libéraux de l'Ontario demandent au gouvernement du premier ministre Doug Ford d'interdire la publicité gouvernementale partisane avant la publication mardi du rapport annuel de la vérificatrice générale. Le rapport doit notamment porter sur les tracés de métro, les services de bien-être animal et les immunisations infantiles.",
+   "headline": "Ontario Liberals call for ban on partisan ads before auditor report",
+   "summary": "Ontario’s Liberals are calling on the Ford government to ban partisan government advertising ahead of the release of the provincial auditor general’s annual report. The report is set to focus on issues including subway routes, animal welfare, and childhood immunizations.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Shawn Jeffords",
      "title": "Ontario Liberals call for partisan ad ban ahead of auditor's report",
      "link": "https://www.cbc.ca/news/canada/toronto/bowman-government-advertising-ban-9.7442223?cmp=rss",
-     "angle": "demande libérale d'interdire la publicité partisane",
+     "angle": "Reports the Liberal call for a partisan ad ban.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/40bed60f-1d91-4c0c-b658-c4148363b811,1795278429739/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C241%2C4630%2C2604%29%3B",
      "image_credit": ""
@@ -333,7 +333,7 @@
      "author": "Allison Jones and Liam Casey, The Canadian Press",
      "title": "Ontario auditor general releasing annual report on subway routes, animal welfare",
      "link": "https://www.guelphtoday.com/ontario-news/ontario-auditor-general-releasing-annual-report-on-subway-routes-animal-welfare-13077604",
-     "angle": "présente les sujets du rapport annuel du vérificateur",
+     "angle": "Lists the specific topics covered in the upcoming auditor general's report.",
      "also_in": [
       "BarrieToday",
       "BayToday",
@@ -352,8 +352,8 @@
   },
   {
    "topic": "Éducation",
-   "headline": "Peel risque de perdre 1 783 places de garderie prévues sous le plafond de construction ontarien",
-   "summary": "Selon un titre, Peel compte 1 783 places de garderie prévues qui seraient menacées par le plafond de construction imposé par l'Ontario.",
+   "headline": "Peel faces risk to 1,783 child-care spaces under construction cutoff",
+   "summary": "Peel has 1,783 planned child-care spaces at risk due to Ontario’s construction cutoff policy.",
    "articles": [
     {
      "outlet": "Peterborough Examiner",
@@ -373,15 +373,15 @@
   },
   {
    "topic": "Santé",
-   "headline": "Les foyers de soins de longue durée culturels de l'Ontario perdent la population pour laquelle ils ont été créés",
-   "summary": "La province compte environ 60 foyers de soins de longue durée dédiés à diverses communautés, dont italienne, ukrainienne, juive et autochtone. Selon les opérateurs, bon nombre de ces foyers perdent les personnes pour lesquelles ils ont été bâtis, ce qui inquiète sur leur survie.",
+   "headline": "Cultural long-term care homes in Ontario at risk of losing identity",
+   "summary": "Ontario has about 60 long-term care homes dedicated to specific communities, including Italian, Ukrainian, Jewish, and Indigenous groups. Operators are concerned that these homes are losing the very people they were built for, which could be the death knell for them following a recent bill.",
    "articles": [
     {
      "outlet": "CBC News",
      "author": "Liam Casey",
      "title": "Ontario's cultural long-term care homes in danger of losing culture after recent bill",
      "link": "https://www.cbc.ca/news/canada/toronto/long-term-care-homes-losing-culture-9.7441480?cmp=rss",
-     "angle": "décrit la perte de clientèle propre à chaque communauté et l'inquiétude des opérateurs",
+     "angle": "Mentions the specific cultural groups and the concern about the \"death knell\".",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/78dd606f-ea84-479a-8031-12eb5435409a,1796047262045/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C414%2C7950%2C4471%29%3B",
      "image_credit": ""
@@ -391,7 +391,7 @@
      "author": "globalnewsdigital",
      "title": "Cultural long-term care homes in Ontario are losing the people they were built for",
      "link": "https://globalnews.ca/news/12171188/ontario-cultural-long-term-care/",
-     "angle": "version courte centrée sur la perte de la population visée",
+     "angle": "Highlights that the homes are losing the people they were built for.",
      "also_in": [
       "CTV News",
       "Sudbury.com"
@@ -403,8 +403,8 @@
   },
   {
    "topic": "Logement",
-   "headline": "Des inquiétudes à Hamilton sur la pause des exemptions de taxe foncière pour le logement abordable",
-   "summary": "Le gouvernement de l'Ontario va de l'avant avec une pause sur les exemptions de taxe foncière pour les fournisseurs de logement abordable. Une coalition de fournisseurs de Hamilton affirme que cela pourrait compromettre des projets prévus et futurs et rendre les logements plus chers.",
+   "headline": "Pause on tax exemption could harm affordable housing, say providers",
+   "summary": "The Ontario government is pausing property tax exemptions for affordable housing providers. In Hamilton, a coalition of providers says this move could jeopardize planned and future projects and make homes more expensive, describing it as a \"nail in the coffin\" for affordable housing.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -420,8 +420,8 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Ford défend ses propos sur les armes à feu alors que ses critiques évoquent des échecs des tribunaux et des prisons",
-   "summary": "Le premier ministre Doug Ford défend ses commentaires sur les armes à feu. Les autres partis politiques ont tourné en dérision les actions du gouvernement Ford, soutenant que celles-ci ne correspondaient pas à ses déclarations.",
+   "headline": "Ford stands by gun comments amid criticism of court and jail failures",
+   "summary": "Premier Doug Ford stands by his comments regarding guns, despite critics pointing to failures in the court and jail systems. Other political parties have ridiculed the province's actions, suggesting they do not meet the political bluster.",
    "articles": [
     {
      "outlet": "Global News",
@@ -437,8 +437,8 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Un groupe municipal et des infirmières s'opposent au projet de prise de contrôle des conseils locaux de santé",
-   "summary": "L'Ontario a proposé des modifications à la Loi sur la protection et la promotion de la santé qui faciliteraient la prise de contrôle d'un conseil local de santé par la province. Un groupe municipal et des infirmières s'y opposent.",
+   "headline": "Municipal group and nurses oppose Ford bill on health board takeover",
+   "summary": "Ontario has proposed amendments to the Health Protection and Promotion Act that would make it easier for the province to assume control of a local health board. Municipal groups and nurses are pushing back against this legislation.",
    "articles": [
     {
      "outlet": "Global News",
@@ -454,8 +454,8 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Le gouvernement Ford blâme le gouvernement Trudeau pour les récentes invasions de domicile",
-   "summary": "Selon un titre, le premier ministre Doug Ford affirme que le gouvernement Trudeau est responsable des récentes invasions de domicile. Il déclare que le chef libéral ontarien Navdeep Bains « conduisait la voiture de fuite » en matière de mise en liberté sous caution.",
+   "headline": "Ford blames Trudeau government for recent home invasions",
+   "summary": "Premier Doug Ford blamed the Trudeau government for recent home invasions, stating that Ontario Liberal Leader Navdeep Bains was \"driving the getaway car\" on bail.",
    "articles": [
     {
      "outlet": "The Trillium",
@@ -471,8 +471,8 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Fedeli défend le chiffre de 330 M$ de coûts d'émissions de Stellantis",
-   "summary": "Le ministre Fedeli défend le chiffre de 330 millions de dollars de coûts d'émissions attribué à Stellantis. Il affirme que les critiques, y compris les groupes environnementaux, utilisent la « mauvaise formule » et ne s'appuient pas sur les faits.",
+   "headline": "Fedeli defends Stellantis emissions cost figure, says critics use wrong formula",
+   "summary": "Fedeli defended Stellantis’ $330 million emissions cost figure, stating that critics are using the \"wrong formula.\" He claimed that none of the pundits or environmental group reports have used the facts.",
    "articles": [
     {
      "outlet": "iPolitics",
@@ -488,8 +488,8 @@
   },
   {
    "topic": "Santé",
-   "headline": "Une députée de Hamilton présente la loi Chris pour renforcer les normes des traitements résidentiels",
-   "summary": "Une députée provinciale de Hamilton propose un projet de loi visant à établir des « normes plus solides » pour les traitements résidentiels de toxicomanie en Ontario. La loi Chris est nommée en hommage à un homme de Waterdown mort à 26 ans après avoir lutté contre la dépendance.",
+   "headline": "Hamilton MPP introduces Chris' Law for residential treatment standards",
+   "summary": "A Hamilton MPP has introduced Chris' Law, a bill aimed at setting \"stronger regulations\" for residential substance use treatment in Ontario. The bill is named in honour of a Waterdown man who died at age 26 after struggling with addiction.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -505,8 +505,8 @@
   },
   {
    "topic": "Éducation",
-   "headline": "Le ministre de l'Éducation de l'Ontario s'inquiète de la qualité des inspections des écoles privées autorisées",
-   "summary": "Le ministre de l'Éducation de l'Ontario se dit préoccupé par la qualité des inspections dans les écoles privées autorisées par la province. Une enquête du Globe and Mail a révélé des notes douteuses et des allégations de crédits scolaires frauduleux.",
+   "headline": "Education Minister concerned about inspections at private schools",
+   "summary": "The Ontario Education Minister expressed concern about the quality of inspections at provincially authorized private schools. A Globe investigation uncovered suspect grades and allegations of fraudulent high-school credits.",
    "articles": [
     {
      "outlet": "The Globe and Mail",
@@ -522,15 +522,15 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Des députés du Nord proposent une journée en mémoire des victimes des routes 11 et 17",
-   "summary": "Des députés néo-démocrates du Nord de l'Ontario proposent deux projets de loi d'initiative parlementaire visant à améliorer la sécurité sur les routes 11 et 17. Les mesures prévoient un meilleur entretien hivernal et une journée annuelle de sensibilisation en mémoire d'une femme de 28 ans de Kakabeka Falls morte dans une collision en janvier.",
+   "headline": "Northern MPPs propose bills for highway safety and remembrance day",
+   "summary": "Northern Ontario NDP MPPs introduced two private member’s bills to improve safety along Highways 11 and 17. The legislation includes changes for improved winter maintenance and an annual awareness day in memory of a woman who died in a collision this past January.",
    "articles": [
     {
      "outlet": "TimminsToday",
      "author": "Marissa Lentz-McGrath",
      "title": "Northern MPPs propose day honouring lives lost on Highways 11, 17",
      "link": "https://www.timminstoday.com/local-news/northern-mpps-propose-day-honouring-lives-lost-on-highways-11-17-13076519",
-     "angle": "met l'accent sur la journée commémorative proposée",
+     "angle": "Focuses on the proposal for a day honouring lives lost on the highways.",
      "also_in": [],
      "image": "https://www.vmcdn.ca/f/files/timminstoday/images/stock-images/2025-06-16-highway11-mh.jpeg;w=960",
      "image_credit": "Maija Hoggett/TimminsToday"
@@ -540,7 +540,7 @@
      "author": "Sarah Law",
      "title": "Northern Ontario NDP MPPs propose 2 new bills focused on highway safety improvements",
      "link": "https://www.cbc.ca/news/canada/thunder-bay/ndp-mpps-private-member-bills-highway-safety-9.7442499?cmp=rss",
-     "angle": "détaille les deux projets de loi et l'entretien hivernal",
+     "angle": "Details the specific bills for winter maintenance and the awareness day.",
      "also_in": [],
      "image": "https://i.cbc.ca/ais/94cd295f-4d24-4e0d-9e39-e2cebdc0ac79,1796079004558/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C732%2C5712%2C3213%29%3B",
      "image_credit": ""
@@ -549,8 +549,8 @@
   },
   {
    "topic": "Travail",
-   "headline": "Des livreurs craignent que les nouvelles règles ontariennes sur les vélos électriques leur nuisent financièrement",
-   "summary": "Selon un organisateur syndical, les nouvelles règles sur les vélos électriques qui entreront en vigueur en mai imposeront un fardeau financier aux livreurs de nourriture.",
+   "headline": "Delivery drivers say new electric bike rules will increase costs",
+   "summary": "New rules on electric bikes set to take effect in May will place a financial burden on food delivery drivers, a labour organizer says. Some delivery drivers say they will be punished by the cost of these new regulations.",
    "articles": [
     {
      "outlet": "CBC News",
@@ -566,8 +566,8 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Aucun échéancier pour l'application du code de conduite provincial aux conseillers municipaux",
-   "summary": "Alors que de nouveaux mandats de conseil commencent en Ontario, on ne sait pas quand les élus municipaux, nouveaux ou chevronnés, seront assujettis au nouveau code de conduite standardisé de la province.",
+   "headline": "No timeline for municipal councillors to follow provincial code of conduct",
+   "summary": "As new council terms begin across Ontario, it remains unclear when municipal councillors will be subject to the province's new standardized code of conduct. There is currently no timeline for the implementation of this code.",
    "articles": [
     {
      "outlet": "CTV News",
@@ -583,8 +583,8 @@
   },
   {
    "topic": "Politique municipale",
-   "headline": "Ce maire ontarien a utilisé les pouvoirs de maire fort de Doug Ford et a vécu les « pires 72 heures » de sa vie",
-   "summary": "Selon un titre, un maire ontarien qui a utilisé les pouvoirs de maire fort de Doug Ford dit avoir vécu les « pires 72 heures » de sa vie.",
+   "headline": "Ontario mayor's use of strong-mayor powers triggers 'worst 72 hours'",
+   "summary": "An Ontario mayor who used Doug Ford’s strong-mayor powers triggered the \"worst 72 hours\" of his life, according to the article.",
    "articles": [
     {
      "outlet": "Peterborough Examiner",
@@ -604,8 +604,8 @@
   },
   {
    "topic": "Politique provinciale",
-   "headline": "Ford « à l'écoute » des discussions sur l'amélioration des routes, selon Dumas",
-   "summary": "Selon un titre, des représentants municipaux du Nord-Ouest et du Nord-Est de l'Ontario ont récemment rencontré le premier ministre Doug Ford et d'autres ministres à Toronto, et le ministre Dumas affirme que Ford est « à l'écoute » des discussions sur l'amélioration des routes.",
+   "headline": "Ford 'in tune' with highway improvement talks, says Dumas",
+   "summary": "Municipal representatives from Northwestern and northeastern Ontario recently met with Premier Doug Ford and other senior ministers in Toronto. Dumas stated that Ford is \"in tune\" with the recent highway improvement talks.",
    "articles": [
     {
      "outlet": "TBNewsWatch",
@@ -621,8 +621,8 @@
   },
   {
    "topic": "Santé",
-   "headline": "Du curcuma vendu chez Sobeys, FreshCo, Foodland et sur Amazon rappelé",
-   "summary": "Selon un titre, du curcuma vendu chez Sobeys, FreshCo, Foodland et sur Amazon fait l'objet d'un rappel.",
+   "headline": "Turmeric recalled from Sobeys, FreshCo, Foodland, and Amazon",
+   "summary": "Turmeric sold at Sobeys, FreshCo, Foodland, and on Amazon has been recalled.",
    "articles": [
     {
      "outlet": "Peterborough Examiner",
@@ -642,8 +642,8 @@
   },
   {
    "topic": "Sécurité publique",
-   "headline": "Des fraudeurs ciblent les familles de hockey mineur en Ontario avec de faux courriels de tournois",
-   "summary": "Selon un titre, des fraudeurs ciblent les familles de hockey mineur en Ontario au moyen de faux courriels de tournois.",
+   "headline": "Scammers target minor hockey families with fake tournament emails",
+   "summary": "Scammers are targeting minor hockey families in Ontario with fake tournament emails.",
    "articles": [
     {
      "outlet": "Peterborough Examiner",

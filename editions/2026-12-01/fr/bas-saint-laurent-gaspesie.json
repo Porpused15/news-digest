@@ -21,19 +21,19 @@
   "Sécurité publique",
   "Autres sujets"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Santé",
-   "headline": "Les accouchements demeurent suspendus au Témiscouata cet hiver",
-   "summary": "Aucune femme ne pourra accoucher à l'hôpital de Notre-Dame-du-Lac, au Témiscouata, cet hiver, et Radio-Canada rapporte que la reprise du service d'obstétrique y est encore retardée, alors que Santé Québec laissait présager un retour à l'hiver 2027. Ce nouveau report suscite inquiétudes et impatience dans un milieu qui estime que des solutions existent.",
+   "headline": "Retard de la reprise du service d'obstétrique au Témiscouata",
+   "summary": "Aucun accouchement ne sera possible à l'hôpital de Notre-Dame-du-Lac, au Témiscouata, cet hiver, et la reprise du service est encore retardée. Le milieu s'inquiète de cette situation qui se répète dans les petits centres hospitaliers, tandis que Santé Québec laissait présager un retour à l'hiver 2027.",
    "articles": [
     {
      "outlet": "Radio-Canada",
      "author": "",
      "title": "Obstétrique : « Les solutions qu’on apporte devront vraiment être entendues »",
      "link": "https://ici.radio-canada.ca/article/info/2304108/obstetrique-solutions-temiscouata-retention-medecins-infirmieres",
-     "angle": "Inquiétudes et impatience du milieu",
+     "angle": "Mentionne l'attente et l'inquiétude du milieu face au nouveau report.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/service-obstetrique-rupture-femmes-enceinte-24543.png",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "",
      "title": "Pas d’accouchements au Témiscouata",
      "link": "https://ici.radio-canada.ca/en-bref/1-10823538/pas-accouchements-au-temiscouata",
-     "angle": "Contexte des interruptions dans les petits hôpitaux régionaux",
+     "angle": "Confirme l'absence d'accouchements à l'hôpital cet hiver.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/obstetrique-temiscouata-accoucher-maternite.jpg",
      "image_credit": ""
@@ -53,7 +53,7 @@
      "author": "",
      "title": "La reprise du service d’obstétrique à Notre-Dame-du-Lac encore retardée",
      "link": "https://ici.radio-canada.ca/article/info/2303565/sante-quebec-service-obstetrique-notre-dame-du-lac",
-     "angle": "Précise l'échéancier évoqué par Santé Québec",
+     "angle": "Précise que la reprise du service est retardée par rapport aux prévisions initiales.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/hopital-de-notre-dame-du-lac-temiscouata-sur-le-lac-quebec-centre-integre-de-sante-et-de-services-sociaux-du-bas-saint-laurent-cisss-bsl-25309.jpg",
      "image_credit": ""
@@ -65,15 +65,15 @@
   },
   {
    "topic": "Transports",
-   "headline": "Des militants se réjouissent des perspectives de retour du train en Gaspésie",
-   "summary": "Des acteurs locaux ont reçu l'assurance d'un retour du transporteur entre New Carlisle et Québec, et des militants pour le retour du train de passagers crient victoire. La rencontre du 26 novembre entre la Table d'échange et de mobilisation sur le transport ferroviaire et deux représentants de Via Rail est qualifiée de positive.",
+   "headline": "Rencontre positive pour le retour du train de passagers en Gaspésie",
+   "summary": "Des militants pour le retour du train de passagers en Gaspésie crient victoire après une rencontre avec des représentants de Via Rail. Ils ont reçu l'assurance d'un retour du transporteur entre New Carlisle et Québec.",
    "articles": [
     {
      "outlet": "Radio-Canada",
      "author": "",
      "title": "Une rencontre positive pour le retour du train en Gaspésie",
      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/plein-phare/segments/rattrapage/2543302/une-rencontre-positive-pour-retour-train-en-gaspesie",
-     "angle": "Retour sur la rencontre avec Via Rail du 26 novembre",
+     "angle": "Détaille la rencontre entre la table de mobilisation et Via Rail.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/micheline-st-onge-coalition-retour-train-gaspesie-passagers.jpg",
      "image_credit": ""
@@ -83,7 +83,7 @@
      "author": "",
      "title": "Les militants pour le retour du train de passagers crient victoire",
      "link": "https://ici.radio-canada.ca/article/info/2304050/retour-train-passagers-via-rail",
-     "angle": "Assurance d'un retour entre New Carlisle et Québec",
+     "angle": "Annonce la victoire des militants et l'assurance du retour du train.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/train-via-rail-wagon-ocean-gare-halifax.jpg",
      "image_credit": ""
@@ -95,15 +95,15 @@
   },
   {
    "topic": "Autres sujets",
-   "headline": "Des travaux de 2,5 M$ au quai de L'Anse-à-Beaufils",
-   "summary": "Le ministère des Pêches et des Océans reconstruit une partie du quai de L'Anse-à-Beaufils, à Percé, pour près de 2,5 M$, une infrastructure essentielle pour une vingtaine de pêcheurs de homard. Une partie du quai, qui a vieilli au fil des années, fait l'objet des travaux.",
+   "headline": "Travaux de 2,5 M$ au quai de L'Anse-à-Beaufils à Percé",
+   "summary": "Le ministère des Transports du Québec investit près de 2,5 millions de dollars dans la reconstruction d'une partie du quai de L'Anse-à-Beaufils, à Percé. Cette infrastructure, utilisée par une vingtaine de pêcheurs de homard, avait passablement vieilli au fil des années.",
    "articles": [
     {
      "outlet": "Radio-Canada",
      "author": "",
      "title": "Des travaux de 2,5 M$ au quai de L’Anse-à-Beaufils",
      "link": "https://ici.radio-canada.ca/article/info/2304105/quai-travaux-peche-homard-anse-beaufils",
-     "angle": "Précise le rôle du MPO et l'utilité pour les pêcheurs",
+     "angle": "Mentionne l'importance du quai pour les pêcheurs de homard.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/quai-anse-beaufils-perce-travaux-acier-corrosion.jpg",
      "image_credit": ""
@@ -113,7 +113,7 @@
      "author": "",
      "title": "Près de 2,5 M$ pour le quai de L’Anse-à-Beaufils",
      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-escale/segments/rattrapage/2542816/travaux-au-quai-anse-a-beaufil",
-     "angle": "",
+     "angle": "Précise le montant de l'investissement et l'état vieillissant de l'infrastructure.",
      "also_in": [],
      "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/homard-gaspesie-peche-anse-a-beaufils.jpg",
      "image_credit": ""
@@ -126,7 +126,7 @@
   {
    "topic": "Environnement et énergie",
    "headline": "L'odeur du havre de Shigawake éloigne la population locale",
-   "summary": "À Shigawake, l'odeur du goémon éloigne la population locale d'un havre où les gens du village avaient longtemps l'habitude de se retrouver l'été.",
+   "summary": "À Shigawake, l'odeur du goémon au havre, un lieu de rencontre traditionnel pour les villageois l'été, éloigne désormais la population locale.",
    "articles": [
     {
      "outlet": "Radio-Canada",
@@ -145,8 +145,8 @@
   },
   {
    "topic": "Autres sujets",
-   "headline": "Les accouchements prévus à Gaspé redirigés vers Chandler pendant une semaine",
-   "summary": "Les femmes qui devaient accoucher à l'hôpital de Gaspé entre le 1er et le 8 décembre seront dirigées vers Chandler.",
+   "headline": "Accouchements redirigés vers Chandler pendant une semaine à Gaspé",
+   "summary": "Les femmes qui devaient accoucher à l'hôpital de Gaspé entre le 1er et le 8 décembre seront dirigées vers Chandler pendant une semaine.",
    "articles": [
     {
      "outlet": "Radio-Canada",

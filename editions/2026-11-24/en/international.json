@@ -1,0 +1,281 @@
+{
+ "format": 4,
+ "date": "2026-11-24",
+ "edition": "international",
+ "name": "International",
+ "scanned": 529,
+ "topic_order": [
+  "Federal politics",
+  "Ontario politics",
+  "Toronto & GTA politics",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Other public interest"
+ ],
+ "test": "Test run: qwen-write-qwen-select-batch40-perlevel on the 2026-11-24 articles",
+ "stories": [
+  {
+   "topic": "Federal politics",
+   "headline": "Pentagon releases fact sheet criticizing Canada's defence spending and readiness",
+   "summary": "The Pentagon released a document accusing Canada of failing to meet NATO and NORAD obligations and prioritizing domestic economic interests over military effectiveness. Defence Minister David McGuinty dismissed the criticism, stating that Canada is a sovereign nation that does not report to the United States. The rebuke comes amid tensions over bilateral defence co-operation and the government’s review of the F-35 purchase.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Kelly Geraldine Malone",
+     "title": "Pentagon releases ‘fact sheet’ criticizing Canada’s defence spending",
+     "link": "https://www.theglobeandmail.com/canada/article-pentagon-hegseth-defence-spending-fact-sheet/",
+     "angle": "Frames the fact sheet as part of the Trump administration upending long-standing security norms.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Pentagon criticizes Canada’s defence spending priorities and military readiness",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdDZhSmRueHFrTGtkaEowbXZfQU9LSFc1Wk9MNjhQSlhuUE1vbjhxRUJiS29zT0dWTmdVWEhSaV9GUVlrY2QtRXVZN3lnSENkRUthMU0ySHpCRUJNek90S2JQWURDZ2Z6YmxZX1BDWTFoMlZLd0xSdWlJdmtOYTB6TGlfU0VpU0RObGg5Z1RYallFS3JCUVJj?oc=5",
+     "angle": "Focuses specifically on the criticism of defence spending priorities and military readiness.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Murray Brewster",
+     "title": "Pentagon takes fresh aim at Canada's military readiness, defence spending priorities",
+     "link": "https://www.cbc.ca/news/politics/pentagon-criticizes-canadian-military-readiness-9.7433335?cmp=rss",
+     "angle": "Details the accusations of failing NATO/NORAD obligations and links the rebuke to the F-35 review.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Spencer Van Dyk",
+     "title": "‘We don’t report to the United States’: Defence minister following Pentagon ‘fact sheet’",
+     "link": "https://www.ctvnews.ca/politics/article/we-dont-report-to-the-united-states-defence-minister-following-pentagon-defence-spending-fact-sheet/",
+     "angle": "Highlights Defence Minister McGuinty's dismissal of the criticism and his statement on sovereignty.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Pentagon criticizes Canada’s military in new ‘fact sheet’",
+     "link": "https://www.ctvnews.ca/canada/article/pentagon-criticizes-canada-in-new-fact-sheet-heres-what-it-says/",
+     "angle": "Points to specific operational readiness deficits in air, land, and sea operations cited in the document.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "La Presse",
+     "author": "Kelly Geraldine Malone",
+     "title": "Le Pentagone critique les dépenses de défense du Canada",
+     "link": "https://www.lapresse.ca/actualites/national/2026-11-23/le-pentagone-critique-les-depenses-de-defense-du-canada.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=national",
+     "angle": "Provides the French-language coverage of the Pentagon's fact sheet and its impact on continental security norms.",
+     "also_in": [
+      "Radio-Canada"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Guardian",
+     "author": "Leyland Cecco in Toronto",
+     "title": "Canada asserts it is a ‘sovereign nation’ after scathing Pentagon memo",
+     "link": "https://www.theguardian.com/world/2026/nov/24/canada-sovereign-nation-us-relations-defence-pentagon-memo",
+     "angle": "Quotes the Pentagon describing Canada's defence capabilities as 'atrophied' and Canada's response regarding sovereignty.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "author": "",
+     "title": "Pentagon sharply rebukes Canada over defense spending and the F-35 fighter jet review",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb1V4Q2RIZXNodGFmRE1kM214cmZ2eEFScHNJU0NhN21pQUJvTWQtTGZxXzBjYXpwNW5WN21kZ0tRdmc3VmRXNTJhckxrcmFZd0lESDZlYWFZZ05XRjNFQ05zSUpySEtqUC1yZGpTS1Rjb29QX0xXa2FucUFUelI0b0ZGcmVEaXlWZFR0VVplYjlUNS1YTlFtc0phTkFHaXVwTi04bjdn?oc=5",
+     "angle": "Notes the sharp nature of the rebuke regarding defense spending and the F-35 review.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "author": "",
+     "title": "Canada's defense minister says his country answers to no one in Washington after a Pentagon rebuke",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFhyZ21EQ3ZWMUluVmhCOFN3a1Z1OC1qTkM3Z1pqMzVZLWdqamstSThCM0xrMG1mTmpZaUtPUWNPelNUSnJLZGJjMFdGbTNoanlmSmw1bkNtUXdmd0NKTXVJQkRsbDJjaWdtaDZNSDFFZFNrdV94cnpsOV94TWdFYVVsMDNOZDdRVDdMT3Z6cDRqMjZVSHRHVlJBajJFMXM?oc=5",
+     "angle": "Focuses on the defence minister's statement that Canada answers to no one in Washington.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Canada and India negotiate defence and security pacts ahead of Modi visit",
+   "summary": "Canada and India are negotiating defence and information security agreements ahead of a visit by Prime Minister Modi. These prospective agreements indicate a new level of trust between Ottawa and New Delhi after a diplomatic rupture had sidelined relations for years.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Steven Chase",
+     "title": "Canada, India negotiate defence and information security pacts ahead of Modi visit",
+     "link": "https://www.theglobeandmail.com/politics/article-canada-india-defence-information-security-modi-carney/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Harvard economists suggest ways to make Canada harder to bully",
+   "summary": "Harvard economists have outlined strategies for Canada to make itself harder for the United States to bully.",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "How Canada can make itself harder for Trump to bully, according to Harvard economists",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3M5ZHBEblp4NF9Pa2l5R0NISFdyNzZrdDBEZl9mNldpUjQyT0JNdXVnVlEzU3A5bHNSOEJfWkdvSmo4TXY3ZFNDTDY1c1lHUEdQS1hYRnFqLS15RzJzeVhJaWpFOWlBTDJTZEM5R05keXhWRnc0Zi1iMlJXbEdFMGNpdUhsNUwtbng0RFNyb3dHc1V5cjNZVzdIU1FoSFlVZ3JLNTgyWWd4SmpTdFFyQ0pFc1JHdw?oc=5",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Ontario and Alberta premiers optimistic about imminent U.S. trade deal",
+   "summary": "Ontario Premier Doug Ford and Alberta Premier Danielle Smith expressed optimism that Canada could reach a trade deal with the United States before the end of the year. Ford stated he is very confident a deal could be seen soon.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Joshua Freeman",
+     "title": "Doug Ford ‘very confident’ Canada could see trade deal with U.S. soon",
+     "link": "https://www.ctvnews.ca/toronto/politics/queens-park/article/doug-ford-and-danielle-smith-express-optimism-canada-could-see-trade-deal-soon/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Ottawa calls UN ruling on Rohingya genocide binding but pledges no new action",
+   "summary": "The federal government stated that the UN court ruling finding Myanmar perpetrated a genocide against the Rohingya minority is binding. However, the Carney government has yet to announce any actions in response to the ruling.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Ottawa says UN court ruling on Rohingya genocide is 'binding,' pledges no new action",
+     "link": "https://www.ctvnews.ca/world/article/ottawa-says-un-court-ruling-on-rohingya-genocide-is-binding-pledges-no-new-action/",
+     "angle": "",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "German submarine CEO says Canadian firms benefit from tighter European ties",
+   "summary": "The CEO of a German company in talks to build Canada’s new submarine fleet stated that tighter ties with Europe offer Canadian defence firms a great opportunity to expand their businesses.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "German submarine CEO says Canadian business will benefit from tighter European ties",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/german-submarine-ceo-says-canadian-business-will-benefit-from-tighter-european-ties/",
+     "angle": "",
+     "also_in": [
+      "CityNews"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Taiwan envoy says proposed deal could shield Canada from Chinese coercion",
+   "summary": "Taiwan’s deputy foreign minister said a trade agreement with Canada, which has remained unsigned for months, could yield deeper co-operation in high-tech fields like AI. The envoy suggested the deal could help shield Canada from trade coercion by Beijing.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Taiwan envoy says proposed deal could help shield Canada from Chinese trade coercion",
+     "link": "https://www.ctvnews.ca/politics/article/taiwan-envoy-says-proposed-deal-could-help-shield-canada-from-chinese-trade-coercion/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "U.S. trade chief says Canada tariff deal is close, flags China concerns",
+   "summary": "The U.S. trade chief indicated that a tariff deal with Canada is close. He also flagged concern regarding a potential pact with China.",
+   "articles": [
+    {
+     "outlet": "The Hub",
+     "author": "The Hub Staff",
+     "title": "U.S. trade chief says Canada tariff deal is close, flags concern over China pact",
+     "link": "https://thehub.ca/2026/11/24/u-s-trade-chief-says-canada-tariff-deal-is-close-flags-concern-over-china-pact/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Canada and Qatar sign agreement to boost investment despite rights criticism",
+   "summary": "Canada and Qatar signed a new agreement aimed at encouraging increased investment. This occurred despite widespread criticism of Qatar's human rights record.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "Catherine Morrison The Canadian Press",
+     "title": "Canada and Qatar sign agreement to boost investment",
+     "link": "https://www.thestar.com/news/canada/canada-and-qatar-sign-agreement-to-boost-investment/article_c69dfe25-20c9-5385-b50d-ab34dcf93182.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Canada pushes to found global defence bank, courting new members",
+   "summary": "Canada is sprints to court new members in its push to found a global defence bank.",
+   "articles": [
+    {
+     "outlet": "Reuters",
+     "author": "",
+     "title": "Canada sprints to court new members in push to found global defence bank",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM2M0MVhfQ3FSSHRId2ZHOWNFcTVKeFgzMzhQbXBwZjNITGRwYXBCaG84bjRvQUU0X3BxcWxkMkFjZW1UbWV3M2FRdk16bDNiMGx0bE9HWmtBeE1sQ05QNFY0ZDZkc1ktTExfeGR1UWIxNEM1djUwR2pEQ1JxeFlTRXl6ek0xcnZ4YVZrdUVidnBwTGVXaEdzNXFjWEhpeXBDVmxCSGhXeEs?oc=5",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -21,11 +21,11 @@
   "Public safety",
   "Other public interest"
  ],
- "test": "Live test run (DeepSeek), not reviewed",
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
  "stories": [
   {
    "topic": "Labour",
-   "headline": "Niagara Region paramedics set to strike Tuesday if no deal",
+   "headline": "Niagara paramedics set to strike if no deal reached",
    "summary": "Niagara Region paramedics are set to go on strike Tuesday if a deal is not reached by Monday, according to CUPE officials.",
    "articles": [
     {
@@ -33,7 +33,7 @@
      "author": "Joshua McGinnis",
      "title": "Niagara Region paramedics set to strike Tuesday if deal is not reached",
      "link": "https://www.ctvnews.ca/toronto/local/niagara/article/niagara-region-paramedics-set-to-strike-tuesday-if-deal-is-not-reached/",
-     "angle": "Strike deadline and CUPE statement",
+     "angle": "States the strike deadline and union source",
      "also_in": [],
      "image": "https://www.ctvnews.ca/resizer/v2/H6X2U77IEZAXTI76WGWT7ZGYHM.png?auth=7efbe2e89cef89b013590e8313a95acbcdffdf2daef8386dbc91c7292cc52475&smart=true&width=983&height=556",
      "image_credit": ""
@@ -43,7 +43,7 @@
      "author": "",
      "title": "Niagara",
      "link": "https://www.stcatharinesstandard.ca/news/niagara-region/niagar-paramedics-strike-immenent-ems/article_7811c19d-e9f8-5873-98d2-80a8ad6ae037.html",
-     "angle": "Title-only brief on the labour dispute",
+     "angle": "Title only, no additional detail provided",
      "also_in": [],
      "image": "",
      "image_credit": ""
@@ -55,7 +55,7 @@
   },
   {
    "topic": "Labour",
-   "headline": "Stelco workers set to return to Hamilton plant Tuesday",
+   "headline": "Stelco workers to return to Hamilton plant after layoffs",
    "summary": "About 175 Stelco workers who were laid off earlier this fall are set to return to the Hamilton steelmaker on Tuesday, according to their union.",
    "articles": [
     {
@@ -75,15 +75,15 @@
   },
   {
    "topic": "Justice & policing",
-   "headline": "Family of injured man wants answers from police",
-   "summary": "The family of an injured man wants answers from police, according to the report titles. One report identifies him as a Six Nations man.",
+   "headline": "Family of injured Six Nations man wants answers from police",
+   "summary": "The family of an injured Six Nations man is asking for answers from police regarding the incident.",
    "articles": [
     {
      "outlet": "Hamilton Spectator",
      "author": "",
      "title": "Family of injured teen man wants answers from police",
      "link": "https://www.thespec.com/news/hamilton-region/sixnations-police-answers/article_8ded8b10-a60d-5127-98c4-c329f7bb2489.html",
-     "angle": "Brief local report on the family's demand",
+     "angle": "Identifies the family as that of an injured teen man",
      "also_in": [],
      "image": "",
      "image_credit": ""
@@ -93,7 +93,7 @@
      "author": "",
      "title": "Family of injured Six Nations man wants answers from police",
      "link": "https://www.brantfordexpositor.ca/news/family-of-injured-six-nations-man-wants-answers-from-police/",
-     "angle": "Identifies the man as from Six Nations",
+     "angle": "Identifies the injured person as a Six Nations man",
      "also_in": [],
      "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/11/1203-br-powless.br_.jpg",
      "image_credit": ""
@@ -105,8 +105,8 @@
   },
   {
    "topic": "Other public interest",
-   "headline": "Brantford pilot project aims to improve food access",
-   "summary": "A new Brantford pilot project aims to improve access to food for those in need, according to the report title.",
+   "headline": "New Brantford pilot project aims to improve food access",
+   "summary": "A new Brantford pilot project aims to improve access to food for those in need.",
    "articles": [
     {
      "outlet": "Brantford Expositor",
@@ -126,7 +126,7 @@
   {
    "topic": "Housing",
    "headline": "Welland council sends back Habitat land sale report",
-   "summary": "Welland council sent back a Habitat land sale report, according to the report title.",
+   "summary": "Welland council has sent back a report regarding a Habitat land sale.",
    "articles": [
     {
      "outlet": "St. Catharines Standard",
@@ -145,8 +145,8 @@
   },
   {
    "topic": "Municipal politics",
-   "headline": "Free parking returns to downtown Niagara Falls for December",
-   "summary": "Free parking is back in downtown Niagara Falls for the whole month of December, according to the report title.",
+   "headline": "Free parking returns to downtown Niagara Falls in December",
+   "summary": "Free parking is back in downtown Niagara Falls for the whole month of December.",
    "articles": [
     {
      "outlet": "St. Catharines Standard",
@@ -165,8 +165,8 @@
   },
   {
    "topic": "Municipal politics",
-   "headline": "He watched council give back his $1,000, then take it away again",
-   "summary": "A man watched council give back his $1,000 and then take it away again, according to the report title.",
+   "headline": "Resident says council gave back $1,000 then took it away",
+   "summary": "A resident watched council give back his $1,000, then take it away again.",
    "articles": [
     {
      "outlet": "St. Catharines Standard",
@@ -186,7 +186,7 @@
   {
    "topic": "Municipal politics",
    "headline": "Niagara Falls approves $59.5M Chippawa community centre",
-   "summary": "Niagara Falls has given the green light to a $59.5-million Chippawa community centre, according to the report title.",
+   "summary": "Niagara Falls has given the green light to a $59.5 million community centre in Chippawa.",
    "articles": [
     {
      "outlet": "St. Catharines Standard",
