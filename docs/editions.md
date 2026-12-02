@@ -62,6 +62,10 @@ Level file (format 4):
    has them (only Global News does: 48 items on Dec 1, 4 sports items dropped, none lost);
    Radio-Canada, Journal de Québec and CTV send none.
 
+9. **Writing calls hold at most 25 stories.** On Dec 1 Qwen's single 82-story French call for
+   Ontario slid into English partway (45 headlines); every other scope was clean. French stories
+   that come back in English, and missing ones, are retried once in their own calls.
+
 ## United States (test)
 
 `python3 editions_run.py --country us` (English only) writes to `editions-us/`; the app doesn't

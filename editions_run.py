@@ -27,6 +27,7 @@ import argparse
 import http.client
 import json
 import os
+import re
 import shutil
 import sys
 import time
@@ -328,16 +329,30 @@ def fix_slug_titles(items, stories):
     return [st for st in stories if st["ids"]]
 
 
-def write(items, stories, lang, qwen_url=None):
-    """Fills st["text"][lang] = (headline, summary, {id: note}). One call per scope: DeepSeek
-    (several at once), or the local Qwen when qwen_url is given (one at a time, slower)."""
-    template = (PROMPTS / "write.txt").read_text(encoding="utf-8")
-    by_scope = {}
-    for st in stories:
-        by_scope.setdefault(st["scope"], []).append(st)
+WRITE_CHUNK = 25  # stories per writing call: a long answer drifts (Qwen's 82-story French call slid into English)
+ENGLISH = re.compile(r"\b(the|and|with|which|said|would|were|has|have)\b", re.I)
 
-    def run(scope):
-        sts = by_scope[scope]
+
+def wrong_language(lang, headline, summary):
+    """A French story that came back in English (several common English words)."""
+    return lang == "fr" and len(ENGLISH.findall(headline + " " + summary)) >= 3
+
+
+def write(items, stories, lang, qwen_url=None):
+    """Fills st["text"][lang] = (headline, summary, {id: note}). Calls of at most WRITE_CHUNK
+    stories from one scope: DeepSeek several at once, the local Qwen one at a time. Stories that
+    come back missing or in the wrong language get one more try, in their own smaller calls."""
+    template = (PROMPTS / "write.txt").read_text(encoding="utf-8")
+
+    def chunks(sts):
+        by_scope = {}
+        for st in sts:
+            by_scope.setdefault(st["scope"], []).append(st)
+        return [(scope, ss[k:k + WRITE_CHUNK]) for scope, ss in by_scope.items()
+                for k in range(0, len(ss), WRITE_CHUNK)]
+
+    def run(job):
+        scope, sts = job
         payload = [{"story": n, "articles": [
             {"id": i, "outlet": items[i]["outlet"], "author": items[i]["author"], "title": items[i]["title"],
              "description": items[i]["description"]} for i in st["ids"]]} for n, st in enumerate(sts)]
@@ -349,12 +364,18 @@ def write(items, stories, lang, qwen_url=None):
         got = {w.get("story"): w for w in out if isinstance(w, dict)}
         for n, st in enumerate(sts):
             w = got.get(n)
-            if w and w.get("headline"):
+            if w and w.get("headline") and not wrong_language(lang, w["headline"], w.get("summary", "")):
                 notes = {x.get("id"): x.get("angle", "") for x in w.get("notes") or [] if isinstance(x, dict)}
                 st.setdefault("text", {})[lang] = (w["headline"], w.get("summary", ""), notes)
 
-    with ThreadPoolExecutor(1 if qwen_url else 6) as pool:
-        list(pool.map(run, list(by_scope)))
+    for attempt in range(2):
+        todo = [st for st in stories if lang not in st.get("text", {})]
+        if not todo:
+            break
+        if attempt:
+            print(f"  {lang}: retrying {len(todo)} missing or wrong-language stories", flush=True)
+        with ThreadPoolExecutor(1 if qwen_url else 6) as pool:
+            list(pool.map(run, chunks(todo)))
 
 
 def publish(date, items, stories, regions, langs, scanned, note):
