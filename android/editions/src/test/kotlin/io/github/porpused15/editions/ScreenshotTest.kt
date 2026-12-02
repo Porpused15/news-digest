@@ -6,6 +6,8 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeUp
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import coil3.ColorImage
 import coil3.annotation.ExperimentalCoilApi
@@ -56,6 +58,18 @@ class ScreenshotTest {
     @Test fun editionDark() = shot("edition_dark", true) { edition(ui) }
 
     @Test fun editionLight() = shot("edition_light", false) { edition(ui) }
+
+    /** Reading down: the masthead has slid away, the tabs stay. */
+    @Test fun editionScrolled() {
+        compose.setContent {
+            CompositionLocalProvider(LocalInspectionMode provides true, LocalAsyncImagePreviewHandler provides fakeImages) {
+                EditionsTheme(false) { edition(ui) }
+            }
+        }
+        compose.onRoot().performTouchInput { swipeUp(startY = bottom * 0.8f, endY = bottom * 0.3f) }
+        compose.waitForIdle()
+        compose.onRoot().captureRoboImage("build/outputs/roborazzi/edition_scrolled.png")
+    }
 
     @Test fun editionOffline() = shot("edition_offline", false) { edition(ui.copy(edition = e.copy(saved = true))) }
 

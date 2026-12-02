@@ -44,6 +44,13 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.PrimaryScrollableTabRow
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.material3.TopAppBarState
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.unit.Constraints
+import kotlin.math.roundToInt
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Tab
@@ -85,8 +92,14 @@ fun EditionScreen(
 ) {
     var showInfo by rememberSaveable { mutableStateOf(false) }
 
+    // The masthead slides away while reading down and comes back on any scroll up (Material's
+    // enter-always behaviour); the section tabs below it stay put.
+    val collapse = TopAppBarDefaults.enterAlwaysScrollBehavior()
     Scaffold(
-        topBar = { Masthead(ui, onSelectDate, onSettings) },
+        modifier = Modifier.nestedScroll(collapse.nestedScrollConnection),
+        topBar = {
+            Box(Modifier.statusBarsPadding()) { Collapsing(collapse.state) { Masthead(ui, onSelectDate, onSettings) } }
+        },
         snackbarHost = { SnackbarHost(snackbar) },
         containerColor = MaterialTheme.colorScheme.background,
     ) { pad ->
@@ -111,11 +124,23 @@ fun EditionScreen(
     }
 }
 
+/** Shows [content] at full height minus how far [state] says it has scrolled away (clipped). */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun Collapsing(state: TopAppBarState, content: @Composable () -> Unit) {
+    Layout(content, Modifier.clipToBounds()) { measurables, constraints ->
+        val p = measurables.first().measure(constraints.copy(minHeight = 0, maxHeight = Constraints.Infinity))
+        state.heightOffsetLimit = -p.height.toFloat()
+        val h = (p.height + state.heightOffset).roundToInt().coerceIn(0, p.height)
+        layout(p.width, h) { p.place(0, h - p.height) }
+    }
+}
+
 @Composable
 private fun Masthead(ui: EditionUi, onSelectDate: (String) -> Unit, onSettings: () -> Unit) {
     var open by remember { mutableStateOf(false) }
     Box(
-        Modifier.fillMaxWidth().statusBarsPadding().padding(top = 10.dp, bottom = 4.dp),
+        Modifier.fillMaxWidth().padding(top = 10.dp, bottom = 4.dp),
     ) {
         Column(Modifier.align(Alignment.Center), horizontalAlignment = Alignment.CenterHorizontally) {
             Text(stringResource(R.string.app_name), style = Type.masthead)
