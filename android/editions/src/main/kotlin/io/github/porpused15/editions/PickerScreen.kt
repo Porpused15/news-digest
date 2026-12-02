@@ -34,6 +34,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -53,21 +54,29 @@ private val GUTTER = 20.dp
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PickerScreen(
-    regions: RegionList?,
+    regions: Map<Country, RegionList>,
     error: String?,
     current: Choice?,
     currentLanguage: String,
-    onRetry: () -> Unit,
+    onLoad: (Country) -> Unit,
     onBack: (() -> Unit)?,
     onDone: (Choice, String) -> Unit,
 ) {
+    var countryCode by rememberSaveable { mutableStateOf((current?.country ?: Country.default).code) }
+    val country = Country.of(countryCode) ?: Country.CA
     var language by rememberSaveable { mutableStateOf(currentLanguage) }
     var province by rememberSaveable { mutableStateOf(current?.province) }
     var region by rememberSaveable { mutableStateOf(current?.region) }
-    val inProvince = province?.let { regions?.regionsIn(it) }.orEmpty()
-    // A province that is a single region (PEI, the territories) needs no second choice.
+    val list = regions[country]
+    LaunchedEffect(country, list == null) { if (list == null) onLoad(country) }
+
+    val inProvince = province?.let { list?.regionsIn(it) }.orEmpty()
+        .sortedBy { it.wholeProvince }  // "Elsewhere in <state>" after the metros
+    // A province that is a single region (PEI, the territories, a US state without a metro)
+    // needs no second choice.
     val chosenRegion = region?.takeIf { r -> inProvince.any { it.id == r } }
         ?: inProvince.singleOrNull()?.id
+    val languages = country.languages
 
     Scaffold(
         topBar = {
@@ -82,9 +91,12 @@ fun PickerScreen(
             )
         },
         bottomBar = {
-            if (regions != null) Surface(color = MaterialTheme.colorScheme.background) {
+            if (list != null) Surface(color = MaterialTheme.colorScheme.background) {
                 Button(
-                    onClick = { onDone(Choice(province!!, chosenRegion!!), language) },
+                    onClick = {
+                        val lang = language.takeIf { l -> languages.any { it.first == l } } ?: "en"
+                        onDone(Choice(province!!, chosenRegion!!, country), lang)
+                    },
                     enabled = province != null && chosenRegion != null,
                     modifier = Modifier.fillMaxWidth().navigationBarsPadding()
                         .padding(horizontal = GUTTER, vertical = 12.dp),
@@ -93,76 +105,88 @@ fun PickerScreen(
         },
         containerColor = MaterialTheme.colorScheme.background,
     ) { pad ->
-        when {
-            regions != null -> LazyColumn(
-                Modifier.padding(pad).fillMaxSize(),
-                contentPadding = PaddingValues(start = GUTTER, end = GUTTER, bottom = 24.dp),
-            ) {
-                item {
-                    Text("Your edition", style = Type.pageTitle)
-                    Spacer(Modifier.height(8.dp))
-                    Text(
-                        "International and Canada news, plus your province and your region.",
-                        style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
+        LazyColumn(
+            Modifier.padding(pad).fillMaxSize(),
+            contentPadding = PaddingValues(start = GUTTER, end = GUTTER, bottom = 24.dp),
+        ) {
+            item {
+                Text("Your edition", style = Type.pageTitle)
+                Spacer(Modifier.height(8.dp))
+                Text(country.blurb, style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Heading("Country")
+                Spacer(Modifier.height(12.dp))
+                Segments(Country.entries.map { it.code to it.title }, countryCode) {
+                    if (it != countryCode) { countryCode = it; province = null; region = null }
+                }
+                if (languages.size > 1) {
                     Heading("Summaries in")
                     Spacer(Modifier.height(12.dp))
-                    SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
-                        LANGUAGES.forEachIndexed { i, (code, name) ->
-                            SegmentedButton(
-                                selected = language == code,
-                                onClick = { language = code },
-                                shape = SegmentedButtonDefaults.itemShape(i, LANGUAGES.size),
-                                colors = SegmentedButtonDefaults.colors(
-                                    activeContainerColor = MaterialTheme.colorScheme.primary,
-                                    activeContentColor = MaterialTheme.colorScheme.onPrimary,
-                                ),
-                                icon = {},
-                            ) { Text(name) }
-                        }
-                    }
-                    Heading("Province or territory")
+                    Segments(languages, language) { language = it }
                 }
-                val picked = province?.let { regions.province(it) }
-                if (picked == null) {
-                    items(regions.provinces, key = { "p:" + it.code }) { p ->
-                        Choice(p.name, null, selected = false) { province = p.code; region = null }
+                Heading(country.stateWord)
+            }
+            when {
+                list == null && error != null -> item {
+                    Column(Modifier.fillMaxWidth().padding(vertical = 24.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text("Couldn't load the list of editions ($error).", style = Type.summary,
+                            textAlign = TextAlign.Center)
+                        Spacer(Modifier.height(16.dp))
+                        Button({ onLoad(country) }) { Text("Try again") }
                     }
-                } else {
-                    // Once chosen, the province folds to one row so its regions are on screen.
-                    item(key = "picked") {
-                        Row(
-                            Modifier.fillMaxWidth().clickable { province = null; region = null }.padding(vertical = 10.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            Text(picked.name, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-                            Text("Change", style = MaterialTheme.typography.labelLarge)
+                }
+                list == null -> item {
+                    Column(Modifier.fillMaxWidth().padding(vertical = 24.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally) { CircularProgressIndicator() }
+                }
+                else -> {
+                    val picked = province?.let { list.province(it) }
+                    if (picked == null) {
+                        items(list.provinces, key = { "p:" + it.code }) { p ->
+                            Choice(p.name, null, selected = false) { province = p.code; region = null }
                         }
-                    }
-                    if (inProvince.size > 1) {
-                        item { Heading("Region") }
-                        items(inProvince, key = { "r:" + it.id }) { r ->
-                            Choice(r.short, r.name.takeIf { it != r.short }, selected = chosenRegion == r.id) {
-                                region = r.id
+                    } else {
+                        // Once chosen, the province folds to one row so its regions are on screen.
+                        item(key = "picked") {
+                            Row(
+                                Modifier.fillMaxWidth().clickable { province = null; region = null }
+                                    .padding(vertical = 10.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Text(picked.name, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+                                Text("Change", style = MaterialTheme.typography.labelLarge)
+                            }
+                        }
+                        if (inProvince.size > 1) {
+                            item { Heading(country.regionWord) }
+                            items(inProvince, key = { "r:" + it.id }) { r ->
+                                // the state edition alone, for everywhere outside its metro areas
+                                val label = if (r.wholeProvince) "Elsewhere in ${picked.name}" else r.short
+                                val detail = r.name.takeIf { !r.wholeProvince && it != r.short }
+                                Choice(label, detail, selected = chosenRegion == r.id) { region = r.id }
                             }
                         }
                     }
                 }
             }
-            error != null -> Column(
-                Modifier.padding(pad).fillMaxSize().padding(32.dp),
-                verticalArrangement = Arrangement.Center,
-                horizontalAlignment = Alignment.CenterHorizontally,
-            ) {
-                Text("Couldn't load the list of editions ($error).", style = Type.summary, textAlign = TextAlign.Center)
-                Spacer(Modifier.height(16.dp))
-                Button(onRetry) { Text("Try again") }
-            }
-            else -> Column(
-                Modifier.padding(pad).fillMaxSize(),
-                verticalArrangement = Arrangement.Center,
-                horizontalAlignment = Alignment.CenterHorizontally,
-            ) { CircularProgressIndicator() }
+        }
+    }
+}
+
+@Composable
+private fun Segments(options: List<Pair<String, String>>, selected: String, onSelect: (String) -> Unit) {
+    SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
+        options.forEachIndexed { i, (code, name) ->
+            SegmentedButton(
+                selected = selected == code,
+                onClick = { onSelect(code) },
+                shape = SegmentedButtonDefaults.itemShape(i, options.size),
+                colors = SegmentedButtonDefaults.colors(
+                    activeContainerColor = MaterialTheme.colorScheme.primary,
+                    activeContentColor = MaterialTheme.colorScheme.onPrimary,
+                ),
+                icon = {},
+            ) { Text(name) }
         }
     }
 }

@@ -60,14 +60,23 @@ class ScreenshotTest {
     @Test fun editionOffline() = shot("edition_offline", false) { edition(ui.copy(edition = e.copy(saved = true))) }
 
     @Test fun firstLaunchPicker() = shot("picker_first", false) {
-        PickerScreen(regionsFixture, null, null, "en", {}, null) { _, _ -> }
+        PickerScreen(mapOf(Country.CA to regionsFixture), null, null, "en", {}, null) { _, _ -> }
     }
 
     @Test fun pickerOntario() = shot("picker_ontario", true) {
-        PickerScreen(regionsFixture, null, Choice("ON", "toronto"), "fr", {}, {}) { _, _ -> }
+        PickerScreen(mapOf(Country.CA to regionsFixture), null, Choice("ON", "toronto"), "fr", {}, {}) { _, _ -> }
+    }
+
+    @Test fun pickerTexas() = shot("picker_us_texas", false) {
+        PickerScreen(mapOf(Country.US to usRegionsFixture), null, Choice("TX", "houston", Country.US), "en", {}, {}) { _, _ -> }
+    }
+
+    @Test fun settingsUs() = shot("settings_us", false) {
+        SettingsScreen(AppUi(regions = mapOf(Country.US to usRegionsFixture), choice = Choice("TX", "houston", Country.US)),
+            {}, {}, {}, {})
     }
 
     @Test fun settings() = shot("settings_dark", true) {
-        SettingsScreen(AppUi(regions = regionsFixture, choice = Choice("ON", "toronto")), {}, {}, {}, {})
+        SettingsScreen(AppUi(regions = mapOf(Country.CA to regionsFixture), choice = Choice("ON", "toronto")), {}, {}, {}, {})
     }
 }

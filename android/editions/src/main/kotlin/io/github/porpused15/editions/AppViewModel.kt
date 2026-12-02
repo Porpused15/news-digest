@@ -22,8 +22,8 @@ data class EditionUi(
 )
 
 data class AppUi(
-    /** null while the list hasn't loaded. */
-    val regions: RegionList? = null,
+    /** Each country's list of provinces/states and regions, once loaded. */
+    val regions: Map<Country, RegionList> = emptyMap(),
     val regionsError: String? = null,
     /** null until the reader has picked an edition (first launch). */
     val choice: Choice? = null,
@@ -31,8 +31,11 @@ data class AppUi(
     val theme: String = "System",
     val notifyOn: Boolean = true,
 ) {
+    /** The chosen country's list (null while it loads). */
+    val chosenRegions: RegionList? get() = choice?.let { regions[it.country] }
+
     /** The saved edition isn't in the published list any more: ask again. */
-    val mustRepick: Boolean get() = choice != null && regions != null && regions.isStale(choice)
+    val mustRepick: Boolean get() = choice != null && chosenRegions?.isStale(choice) == true
 }
 
 class AppViewModel(app: Application) : AndroidViewModel(app) {
@@ -51,28 +54,31 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     init {
         Net.init(app)
-        loadRegions()
+        loadRegions(prefs.choice?.country ?: Country.default)
     }
 
-    fun loadRegions() {
+    /** A country's list; once it's the chosen country's, the edition loads. */
+    fun loadRegions(country: Country) {
         viewModelScope.launch {
             _app.update { it.copy(regionsError = null) }
             try {
-                val r = Net.regions()
-                _app.update { it.copy(regions = r) }
-                refresh(force = true)
+                val r = Net.regions(country)
+                _app.update { it.copy(regions = it.regions + (country to r)) }
+                if (country == _app.value.choice?.country) refresh(force = true)
             } catch (e: Exception) {
                 _app.update { it.copy(regionsError = describe(e)) }
-                _edition.update { it.copy(loading = false, error = describe(e)) }
+                if (country == _app.value.choice?.country) _edition.update { it.copy(loading = false, error = describe(e)) }
             }
         }
     }
 
     fun setChoice(c: Choice, language: String) {
-        val changed = c != prefs.choice || language != prefs.language
+        // a language the country doesn't publish in falls back to English
+        val lang = language.takeIf { l -> c.country.languages.any { it.first == l } } ?: "en"
+        val changed = c != prefs.choice || lang != prefs.language
         prefs.choice = c
-        prefs.language = language
-        _app.update { it.copy(choice = c, language = language) }
+        prefs.language = lang
+        _app.update { it.copy(choice = c, language = lang) }
         if (changed) {
             _edition.update { it.copy(edition = null, filters = emptyMap()) }
             refresh(force = true)
@@ -85,15 +91,15 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun refresh(force: Boolean = false) {
         val now = System.currentTimeMillis()
         if (!force && now - lastRefresh < 5_000) return
-        val regions = _app.value.regions ?: return loadRegions()
         val choice = _app.value.choice ?: return
+        val regions = _app.value.regions[choice.country] ?: return loadRegions(choice.country)
         if (regions.isStale(choice)) return  // the picker takes over (AppUi.mustRepick)
         lastRefresh = now
         loadJob?.cancel()
         loadJob = viewModelScope.launch {
             _edition.update { it.copy(loading = true, error = null) }
             val dates = try {
-                Net.index().first.dates
+                Net.index(choice.country).first.dates
             } catch (e: Exception) {
                 _edition.update { it.copy(loading = false, error = describe(e)) }
                 return@launch
@@ -108,8 +114,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun selectDate(date: String) {
-        val regions = _app.value.regions ?: return
         val choice = _app.value.choice ?: return
+        val regions = _app.value.regions[choice.country] ?: return
         if (date == _edition.value.date && _edition.value.edition != null) return
         loadJob?.cancel()
         loadJob = viewModelScope.launch {

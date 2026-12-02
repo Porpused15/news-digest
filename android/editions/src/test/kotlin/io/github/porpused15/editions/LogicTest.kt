@@ -9,6 +9,7 @@ fun resource(name: String): String =
     LogicTest::class.java.classLoader!!.getResource(name)!!.readText()
 
 val regionsFixture: RegionList by lazy { json.decodeFromString(resource("editions/regions.json")) }
+val usRegionsFixture: RegionList by lazy { json.decodeFromString(resource("editions-us/regions.json")) }
 
 fun levelFixture(date: String, id: String): LevelFile? =
     LogicTest::class.java.classLoader!!.getResource("editions/$date/en/$id.json")?.readText()
@@ -80,7 +81,7 @@ class EdgeCaseTest {
         assertTrue(regionsFixture.isStale(Choice("ON", "nowhere")))
         assertTrue(regionsFixture.isStale(Choice("QC", "toronto")))     // region not in that province
         assertTrue(!regionsFixture.isStale(Choice("QC", "ottawa-gatineau")))
-        assertTrue(AppUi(regions = regionsFixture, choice = Choice("XX", "toronto")).mustRepick)
+        assertTrue(AppUi(regions = mapOf(Country.CA to regionsFixture), choice = Choice("XX", "toronto")).mustRepick)
     }
 
     @Test fun missingAndFailedLevelsAreTold() {
@@ -90,5 +91,34 @@ class EdgeCaseTest {
         assertEquals(
             listOf(SectionStatus.Loaded, SectionStatus.Missing, SectionStatus.Failed, SectionStatus.Failed),
             e.sections.map { it.status })
+    }
+}
+
+class CountryTest {
+
+    @Test fun usMetroEditionHasFourTabs() {
+        val l = levelsFor(Choice("TX", "houston", Country.US), usRegionsFixture)
+        assertEquals(listOf("international", "us", "tx", "houston"), l.map { it.id })
+        assertEquals(listOf("International", "U.S.", "Texas", "Houston"), l.map { it.label })
+    }
+
+    @Test fun elsewhereInAStateIsTheStateEdition() {
+        val l = levelsFor(Choice("TX", "tx-statewide", Country.US), usRegionsFixture)
+        assertEquals(listOf("international", "us", "tx"), l.map { it.id })
+    }
+
+    @Test fun multiStateMetroIsOfferedInEachState() {
+        for (st in listOf("NY", "NJ")) assertTrue(usRegionsFixture.regionsIn(st).any { it.id == "new-york" })
+        assertTrue(!usRegionsFixture.isStale(Choice("NJ", "new-york", Country.US)))
+    }
+
+    @Test fun everyStateHasAStatewideChoice() {
+        assertEquals(51, usRegionsFixture.provinces.size)
+        assertTrue(usRegionsFixture.provinces.all { p -> usRegionsFixture.regionsIn(p.code).any { it.wholeProvince } })
+    }
+
+    @Test fun canadaStaysTheDefaultForOldSaves() {
+        assertEquals(Country.CA, Choice("ON", "toronto").country)
+        assertEquals("canada", levelsFor(Choice("ON", "toronto"), regionsFixture)[1].id)
     }
 }

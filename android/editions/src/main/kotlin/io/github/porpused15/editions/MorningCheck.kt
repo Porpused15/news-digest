@@ -90,12 +90,14 @@ class CheckWorker(context: Context, params: WorkerParameters) : CoroutineWorker(
             return Result.success()
         }
         // a saved list means no connection: same as not out yet
-        val dates = runCatching { Net.index() }.getOrNull()?.takeIf { !it.second }?.first?.dates
+        val dates = runCatching { Net.index(choice.country) }.getOrNull()?.takeIf { !it.second }?.first?.dates
         if (dates == null || today !in dates) {
             MorningCheck.next(ctx, MorningCheck.afterMiss(now))  // not out yet, or offline
             return Result.success()
         }
-        val edition = runCatching { Net.edition(today, choice, prefs.language, Net.regions()) }.getOrNull()
+        val edition = runCatching {
+            Net.edition(today, choice, prefs.language, Net.regions(choice.country))
+        }.getOrNull()
         notify(ctx, edition)
         prefs.notified = today
         MorningCheck.next(ctx, MorningCheck.nextMorning(now))

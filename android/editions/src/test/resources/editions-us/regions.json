@@ -1,0 +1,954 @@
+{
+ "provinces": [
+  {
+   "code": "AL",
+   "name": "Alabama"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas"
+  },
+  {
+   "code": "CA",
+   "name": "California"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware"
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia"
+  },
+  {
+   "code": "FL",
+   "name": "Florida"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana"
+  },
+  {
+   "code": "ME",
+   "name": "Maine"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri"
+  },
+  {
+   "code": "MT",
+   "name": "Montana"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico"
+  },
+  {
+   "code": "NY",
+   "name": "New York"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee"
+  },
+  {
+   "code": "TX",
+   "name": "Texas"
+  },
+  {
+   "code": "UT",
+   "name": "Utah"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia"
+  },
+  {
+   "code": "WA",
+   "name": "Washington"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming"
+  }
+ ],
+ "regions": [
+  {
+   "id": "new-york",
+   "name": "New York-Newark-Jersey City, NY-NJ",
+   "short": "New York",
+   "provinces": [
+    "NY",
+    "NJ"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "los-angeles",
+   "name": "Los Angeles-Long Beach-Anaheim, CA",
+   "short": "Los Angeles",
+   "provinces": [
+    "CA"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "chicago",
+   "name": "Chicago-Naperville-Elgin, IL-IN",
+   "short": "Chicago",
+   "provinces": [
+    "IL",
+    "IN"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "dallas",
+   "name": "Dallas-Fort Worth-Arlington, TX",
+   "short": "Dallas–Fort Worth",
+   "provinces": [
+    "TX"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "houston",
+   "name": "Houston-Pasadena-The Woodlands, TX",
+   "short": "Houston",
+   "provinces": [
+    "TX"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "miami",
+   "name": "Miami-Fort Lauderdale-West Palm Beach, FL",
+   "short": "South Florida",
+   "provinces": [
+    "FL"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "washington",
+   "name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+   "short": "Washington, D.C.",
+   "provinces": [
+    "DC",
+    "VA",
+    "MD",
+    "WV"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "atlanta",
+   "name": "Atlanta-Sandy Springs-Roswell, GA",
+   "short": "Atlanta",
+   "provinces": [
+    "GA"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "philadelphia",
+   "name": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+   "short": "Philadelphia",
+   "provinces": [
+    "PA",
+    "NJ",
+    "DE",
+    "MD"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "phoenix",
+   "name": "Phoenix-Mesa-Chandler, AZ",
+   "short": "Phoenix",
+   "provinces": [
+    "AZ"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "boston",
+   "name": "Boston-Cambridge-Newton, MA-NH",
+   "short": "Boston",
+   "provinces": [
+    "MA",
+    "NH"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "riverside",
+   "name": "Riverside-San Bernardino-Ontario, CA",
+   "short": "Inland Empire",
+   "provinces": [
+    "CA"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "san-francisco",
+   "name": "San Francisco-Oakland-Fremont, CA",
+   "short": "Bay Area",
+   "provinces": [
+    "CA"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "detroit",
+   "name": "Detroit-Warren-Dearborn, MI",
+   "short": "Detroit",
+   "provinces": [
+    "MI"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "seattle",
+   "name": "Seattle-Tacoma-Bellevue, WA",
+   "short": "Seattle",
+   "provinces": [
+    "WA"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "minneapolis",
+   "name": "Minneapolis-St. Paul-Bloomington, MN-WI",
+   "short": "Twin Cities",
+   "provinces": [
+    "MN",
+    "WI"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "tampa",
+   "name": "Tampa-St. Petersburg-Clearwater, FL",
+   "short": "Tampa Bay",
+   "provinces": [
+    "FL"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "san-diego",
+   "name": "San Diego-Chula Vista-Carlsbad, CA",
+   "short": "San Diego",
+   "provinces": [
+    "CA"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "denver",
+   "name": "Denver-Aurora-Centennial, CO",
+   "short": "Denver",
+   "provinces": [
+    "CO"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "orlando",
+   "name": "Orlando-Kissimmee-Sanford, FL",
+   "short": "Orlando",
+   "provinces": [
+    "FL"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "charlotte",
+   "name": "Charlotte-Concord-Gastonia, NC-SC",
+   "short": "Charlotte",
+   "provinces": [
+    "NC",
+    "SC"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "baltimore",
+   "name": "Baltimore-Columbia-Towson, MD",
+   "short": "Baltimore",
+   "provinces": [
+    "MD"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "st-louis",
+   "name": "St. Louis, MO-IL",
+   "short": "St. Louis",
+   "provinces": [
+    "MO",
+    "IL"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "san-antonio",
+   "name": "San Antonio-New Braunfels, TX",
+   "short": "San Antonio",
+   "provinces": [
+    "TX"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "austin",
+   "name": "Austin-Round Rock-San Marcos, TX",
+   "short": "Austin",
+   "provinces": [
+    "TX"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "portland",
+   "name": "Portland-Vancouver-Hillsboro, OR-WA",
+   "short": "Portland",
+   "provinces": [
+    "OR",
+    "WA"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "sacramento",
+   "name": "Sacramento-Roseville-Folsom, CA",
+   "short": "Sacramento",
+   "provinces": [
+    "CA"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "pittsburgh",
+   "name": "Pittsburgh, PA",
+   "short": "Pittsburgh",
+   "provinces": [
+    "PA"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "las-vegas",
+   "name": "Las Vegas-Henderson-North Las Vegas, NV",
+   "short": "Las Vegas",
+   "provinces": [
+    "NV"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "cincinnati",
+   "name": "Cincinnati, OH-KY-IN",
+   "short": "Cincinnati",
+   "provinces": [
+    "OH",
+    "KY",
+    "IN"
+   ],
+   "whole_province": false
+  },
+  {
+   "id": "al-statewide",
+   "name": "Alabama (statewide)",
+   "short": "Alabama",
+   "provinces": [
+    "AL"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ak-statewide",
+   "name": "Alaska (statewide)",
+   "short": "Alaska",
+   "provinces": [
+    "AK"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "az-statewide",
+   "name": "Arizona (statewide)",
+   "short": "Arizona",
+   "provinces": [
+    "AZ"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ar-statewide",
+   "name": "Arkansas (statewide)",
+   "short": "Arkansas",
+   "provinces": [
+    "AR"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ca-statewide",
+   "name": "California (statewide)",
+   "short": "California",
+   "provinces": [
+    "CA"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "co-statewide",
+   "name": "Colorado (statewide)",
+   "short": "Colorado",
+   "provinces": [
+    "CO"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ct-statewide",
+   "name": "Connecticut (statewide)",
+   "short": "Connecticut",
+   "provinces": [
+    "CT"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "de-statewide",
+   "name": "Delaware (statewide)",
+   "short": "Delaware",
+   "provinces": [
+    "DE"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "dc-statewide",
+   "name": "District of Columbia (statewide)",
+   "short": "District of Columbia",
+   "provinces": [
+    "DC"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "fl-statewide",
+   "name": "Florida (statewide)",
+   "short": "Florida",
+   "provinces": [
+    "FL"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ga-statewide",
+   "name": "Georgia (statewide)",
+   "short": "Georgia",
+   "provinces": [
+    "GA"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "hi-statewide",
+   "name": "Hawaii (statewide)",
+   "short": "Hawaii",
+   "provinces": [
+    "HI"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "id-statewide",
+   "name": "Idaho (statewide)",
+   "short": "Idaho",
+   "provinces": [
+    "ID"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "il-statewide",
+   "name": "Illinois (statewide)",
+   "short": "Illinois",
+   "provinces": [
+    "IL"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "in-statewide",
+   "name": "Indiana (statewide)",
+   "short": "Indiana",
+   "provinces": [
+    "IN"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ia-statewide",
+   "name": "Iowa (statewide)",
+   "short": "Iowa",
+   "provinces": [
+    "IA"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ks-statewide",
+   "name": "Kansas (statewide)",
+   "short": "Kansas",
+   "provinces": [
+    "KS"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ky-statewide",
+   "name": "Kentucky (statewide)",
+   "short": "Kentucky",
+   "provinces": [
+    "KY"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "la-statewide",
+   "name": "Louisiana (statewide)",
+   "short": "Louisiana",
+   "provinces": [
+    "LA"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "me-statewide",
+   "name": "Maine (statewide)",
+   "short": "Maine",
+   "provinces": [
+    "ME"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "md-statewide",
+   "name": "Maryland (statewide)",
+   "short": "Maryland",
+   "provinces": [
+    "MD"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ma-statewide",
+   "name": "Massachusetts (statewide)",
+   "short": "Massachusetts",
+   "provinces": [
+    "MA"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "mi-statewide",
+   "name": "Michigan (statewide)",
+   "short": "Michigan",
+   "provinces": [
+    "MI"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "mn-statewide",
+   "name": "Minnesota (statewide)",
+   "short": "Minnesota",
+   "provinces": [
+    "MN"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ms-statewide",
+   "name": "Mississippi (statewide)",
+   "short": "Mississippi",
+   "provinces": [
+    "MS"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "mo-statewide",
+   "name": "Missouri (statewide)",
+   "short": "Missouri",
+   "provinces": [
+    "MO"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "mt-statewide",
+   "name": "Montana (statewide)",
+   "short": "Montana",
+   "provinces": [
+    "MT"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ne-statewide",
+   "name": "Nebraska (statewide)",
+   "short": "Nebraska",
+   "provinces": [
+    "NE"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "nv-statewide",
+   "name": "Nevada (statewide)",
+   "short": "Nevada",
+   "provinces": [
+    "NV"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "nh-statewide",
+   "name": "New Hampshire (statewide)",
+   "short": "New Hampshire",
+   "provinces": [
+    "NH"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "nj-statewide",
+   "name": "New Jersey (statewide)",
+   "short": "New Jersey",
+   "provinces": [
+    "NJ"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "nm-statewide",
+   "name": "New Mexico (statewide)",
+   "short": "New Mexico",
+   "provinces": [
+    "NM"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ny-statewide",
+   "name": "New York (statewide)",
+   "short": "New York",
+   "provinces": [
+    "NY"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "nc-statewide",
+   "name": "North Carolina (statewide)",
+   "short": "North Carolina",
+   "provinces": [
+    "NC"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "nd-statewide",
+   "name": "North Dakota (statewide)",
+   "short": "North Dakota",
+   "provinces": [
+    "ND"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "oh-statewide",
+   "name": "Ohio (statewide)",
+   "short": "Ohio",
+   "provinces": [
+    "OH"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ok-statewide",
+   "name": "Oklahoma (statewide)",
+   "short": "Oklahoma",
+   "provinces": [
+    "OK"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "or-statewide",
+   "name": "Oregon (statewide)",
+   "short": "Oregon",
+   "provinces": [
+    "OR"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "pa-statewide",
+   "name": "Pennsylvania (statewide)",
+   "short": "Pennsylvania",
+   "provinces": [
+    "PA"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ri-statewide",
+   "name": "Rhode Island (statewide)",
+   "short": "Rhode Island",
+   "provinces": [
+    "RI"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "sc-statewide",
+   "name": "South Carolina (statewide)",
+   "short": "South Carolina",
+   "provinces": [
+    "SC"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "sd-statewide",
+   "name": "South Dakota (statewide)",
+   "short": "South Dakota",
+   "provinces": [
+    "SD"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "tn-statewide",
+   "name": "Tennessee (statewide)",
+   "short": "Tennessee",
+   "provinces": [
+    "TN"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "tx-statewide",
+   "name": "Texas (statewide)",
+   "short": "Texas",
+   "provinces": [
+    "TX"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "ut-statewide",
+   "name": "Utah (statewide)",
+   "short": "Utah",
+   "provinces": [
+    "UT"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "vt-statewide",
+   "name": "Vermont (statewide)",
+   "short": "Vermont",
+   "provinces": [
+    "VT"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "va-statewide",
+   "name": "Virginia (statewide)",
+   "short": "Virginia",
+   "provinces": [
+    "VA"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "wa-statewide",
+   "name": "Washington (statewide)",
+   "short": "Washington",
+   "provinces": [
+    "WA"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "wv-statewide",
+   "name": "West Virginia (statewide)",
+   "short": "West Virginia",
+   "provinces": [
+    "WV"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "wi-statewide",
+   "name": "Wisconsin (statewide)",
+   "short": "Wisconsin",
+   "provinces": [
+    "WI"
+   ],
+   "whole_province": true
+  },
+  {
+   "id": "wy-statewide",
+   "name": "Wyoming (statewide)",
+   "short": "Wyoming",
+   "provinces": [
+    "WY"
+   ],
+   "whole_province": true
+  }
+ ]
+}

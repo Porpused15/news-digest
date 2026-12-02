@@ -7,14 +7,18 @@ import androidx.core.content.edit
 class Prefs(context: Context) {
     private val p = context.applicationContext.getSharedPreferences("editions", Context.MODE_PRIVATE)
 
-    /** null until the reader has picked a province and region. */
+    /** null until the reader has picked a province and region. (Before countries, Canada.) */
     var choice: Choice?
         get() {
             val prov = p.getString("province", "")!!
             val region = p.getString("region", "")!!
-            return if (prov.isEmpty() || region.isEmpty()) null else Choice(prov, region)
+            val country = Country.of(p.getString("country", "ca")) ?: Country.CA
+            return if (prov.isEmpty() || region.isEmpty()) null else Choice(prov, region, country)
         }
-        set(v) = p.edit { putString("province", v?.province.orEmpty()); putString("region", v?.region.orEmpty()) }
+        set(v) = p.edit {
+            putString("province", v?.province.orEmpty()); putString("region", v?.region.orEmpty())
+            putString("country", v?.country?.code ?: "ca")
+        }
 
     /** Summary language: "en" or "fr". Until chosen, the phone's language if it's French. */
     var language: String

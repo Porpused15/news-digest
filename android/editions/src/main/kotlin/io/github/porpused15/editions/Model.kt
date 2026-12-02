@@ -7,13 +7,40 @@ import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
-// Edition files (compare/make_edition.py now, the nightly pipeline later):
-//   editions/index.json          dates, newest first
-//   editions/regions.json        provinces and regions to choose from
-//   editions/<date>/<id>.json    one level's stories; id = international | canada |
-//                                province code in lower case | region id
+// Edition files (editions_run.py), one folder per country (docs/editions.md):
+//   <folder>index.json                 dates, newest first
+//   <folder>regions.json               provinces/states and regions to choose from
+//   <folder><date>/<lang>/<id>.json    one level's stories; id = international | canada or us |
+//                                      province/state code in lower case | region id
 // A reader's edition is four of those files (three where the region is the whole province).
-// A file that isn't there means nothing at that level that day.
+// A file that isn't there means that level wasn't published that day.
+
+/** A country's editions: where its files are and what its levels are called. */
+enum class Country(
+    val code: String,
+    val title: String,
+    /** The national tab. */
+    val tab: String,
+    /** The national level's file id. */
+    val nationalId: String,
+    val folder: String,
+    val languages: List<Pair<String, String>>,
+    val stateWord: String,
+    val regionWord: String,
+    val blurb: String,
+) {
+    CA("ca", "Canada", "Canada", "canada", "editions/", listOf("en" to "English", "fr" to "Français"),
+        "Province or territory", "Region", "International and Canada news, plus your province and your region."),
+    US("us", "United States", "U.S.", "us", "editions-us/", listOf("en" to "English"),
+        "State", "Metro area", "International and U.S. news, plus your state and your metro area.");
+
+    companion object {
+        fun of(code: String?): Country? = entries.firstOrNull { it.code == code }
+
+        /** Before the reader chooses: the phone's region. */
+        val default: Country get() = if (Locale.getDefault().country == "US") US else CA
+    }
+}
 
 @Serializable
 data class EditionIndex(val dates: List<String> = emptyList())
@@ -88,11 +115,11 @@ data class RegionList(val provinces: List<Province> = emptyList(), val regions: 
     fun regionsIn(code: String): List<Region> = regions.filter { code in it.provinces }
 }
 
-/** Summary languages a reader can choose (the edition is written in each). */
+/** Every summary language (a country offers some of them: Country.languages). */
 val LANGUAGES = listOf("en" to "English", "fr" to "Français")
 
 /** What the reader picked. */
-data class Choice(val province: String, val region: String)
+data class Choice(val province: String, val region: String, val country: Country = Country.CA)
 
 /** The choice no longer matches the published list (a region renamed, split or removed):
  *  the reader has to pick again rather than silently lose the region tab. */
@@ -114,7 +141,7 @@ fun levelsFor(choice: Choice, regions: RegionList): List<Level> {
     val region = regions.region(choice.region)
     return buildList {
         add(Level("international", "International"))
-        add(Level("canada", "Canada"))
+        add(Level(choice.country.nationalId, choice.country.tab))
         add(Level(choice.province.lowercase(), province?.name ?: choice.province))
         if (region != null && !region.wholeProvince) add(Level(region.id, region.short))
     }

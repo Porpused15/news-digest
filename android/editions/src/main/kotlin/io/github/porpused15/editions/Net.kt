@@ -14,7 +14,7 @@ import java.net.URL
 // Read-only: the app only downloads published edition files. No accounts, no tokens.
 // TEST HOSTING: the repo's raw files, while editions are test runs. The production host
 // replaces BASE before release (GitHub's terms don't cover serving a product).
-private const val BASE = "https://raw.githubusercontent.com/Porpused15/news-digest/main/editions/"
+private const val BASE = "https://raw.githubusercontent.com/Porpused15/news-digest/main/"
 private const val KEEP_DAYS = 7
 
 class HttpError(val code: Int) : IOException("HTTP $code")
@@ -27,7 +27,7 @@ object Net {
     private var store: File? = null
 
     fun init(context: Context) {
-        if (store == null) store = File(context.applicationContext.filesDir, "editions").apply { mkdirs() }
+        if (store == null) store = File(context.applicationContext.filesDir, "saved").apply { mkdirs() }
     }
 
     /**
@@ -64,18 +64,19 @@ object Net {
         return b
     }
 
-    /** Dates, newest first, and whether this is the saved list (offline). */
-    suspend fun index(): Pair<EditionIndex, Boolean> {
-        val b = required("index.json")
-        prune()
+    /** A country's dates, newest first, and whether this is the saved list (offline). */
+    suspend fun index(country: Country): Pair<EditionIndex, Boolean> {
+        val b = required("${country.folder}index.json")
+        prune(country)
         return json.decodeFromString<EditionIndex>(b.text) to b.saved
     }
 
-    suspend fun regions(): RegionList = json.decodeFromString(required("regions.json").text)
+    suspend fun regions(country: Country): RegionList =
+        json.decodeFromString(required("${country.folder}regions.json").text)
 
     /** null when that level has no file for the day (not published). */
-    private suspend fun level(date: String, lang: String, id: String): Pair<LevelFile?, Boolean> {
-        val b = get("$date/$lang/$id.json")
+    private suspend fun level(country: Country, date: String, lang: String, id: String): Pair<LevelFile?, Boolean> {
+        val b = get("${country.folder}$date/$lang/$id.json")
         return when (b.code) {
             200 -> json.decodeFromString<LevelFile>(b.text) to b.saved
             404 -> null to false
@@ -87,7 +88,9 @@ object Net {
      *  shows as a failed tab; only if every level fails does the whole edition fail. */
     suspend fun edition(date: String, choice: Choice, lang: String, regions: RegionList): Edition = coroutineScope {
         val levels = levelsFor(choice, regions)
-        val results = levels.map { l -> async { l.id to runCatching { level(date, lang, l.id) } } }.awaitAll()
+        val results = levels.map { l ->
+            async { l.id to runCatching { level(choice.country, date, lang, l.id) } }
+        }.awaitAll()
         results.firstOrNull()?.second?.exceptionOrNull()
             ?.takeIf { results.all { it.second.isFailure } }?.let { throw it }
         val ok = results.filter { it.second.isSuccess }.map { it.first to it.second.getOrThrow() }
@@ -95,9 +98,9 @@ object Net {
             .copy(saved = ok.any { it.second.second })
     }
 
-    /** Saved days older than the newest KEEP_DAYS go. */
-    private fun prune() {
-        val dir = store ?: return
+    /** A country's saved days older than its newest KEEP_DAYS go. */
+    private fun prune(country: Country) {
+        val dir = store?.let { File(it, country.folder) } ?: return
         val days = dir.listFiles { f -> f.isDirectory && f.name.matches(Regex("\\d{4}-\\d{2}-\\d{2}")) }
             ?.sortedByDescending { it.name }.orEmpty()
         days.drop(KEEP_DAYS).forEach { it.deleteRecursively() }

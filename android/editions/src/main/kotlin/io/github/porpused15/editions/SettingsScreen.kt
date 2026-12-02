@@ -30,6 +30,9 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalContext
+import androidx.core.content.pm.PackageInfoCompat
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
@@ -68,11 +71,14 @@ fun SettingsScreen(
             item {
                 Section("Edition") {
                     val c = ui.choice
-                    val r = ui.regions
+                    val r = ui.chosenRegions
                     val province = c?.let { r?.province(it.province)?.name ?: it.province } ?: "Not chosen"
-                    val region = c?.let { ch -> r?.region(ch.region)?.let { if (it.wholeProvince) null else it.name } }
-                    val lang = LANGUAGES.firstOrNull { it.first == ui.language }?.second
-                    val detail = listOfNotNull(region, lang?.let { "Summaries in $it" }).joinToString(" · ")
+                    val region = c?.let { ch -> r?.region(ch.region)?.let { if (it.wholeProvince) null else it.short } }
+                    // the language only where the country publishes in more than one
+                    val lang = c?.country?.languages?.takeIf { it.size > 1 }
+                        ?.firstOrNull { it.first == ui.language }?.second
+                    val detail = listOfNotNull(c?.country?.title, region, lang?.let { "Summaries in $it" })
+                        .joinToString(" · ")
                     Row(
                         Modifier.fillMaxWidth().clickable(onClick = onEdition).padding(vertical = 8.dp),
                         verticalAlignment = Alignment.CenterVertically,
@@ -124,10 +130,19 @@ fun SettingsScreen(
                 Section("About") {
                     Text(
                         "Each morning's edition is selected, grouped and summarized by an AI model from " +
-                            "Canadian and international news feeds. Summaries can contain mistakes; every " +
+                            "national, local and international news feeds. Summaries can contain mistakes; every " +
                             "story links the original articles on the outlets' sites.",
                         style = MaterialTheme.typography.bodyMedium,
                     )
+                    val ctx = LocalContext.current
+                    val version = remember {
+                        runCatching { ctx.packageManager.getPackageInfo(ctx.packageName, 0) }.getOrNull()
+                            ?.let { "Version ${it.versionName} (${PackageInfoCompat.getLongVersionCode(it)})" }
+                    }
+                    if (version != null) {
+                        Spacer(Modifier.height(12.dp))
+                        Text(version, style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
                 }
             }
         }
