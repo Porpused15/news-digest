@@ -28,6 +28,9 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.pager.HorizontalPager
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.animation.core.animate
+import androidx.compose.foundation.pager.PagerState
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowDropDown
@@ -92,25 +95,37 @@ fun EditionScreen(
 ) {
     var showInfo by rememberSaveable { mutableStateOf(false) }
 
-    // The masthead slides away while reading down and comes back on any scroll up (Material's
-    // enter-always behaviour); the section tabs below it stay put.
+    // The whole header (masthead, banners, section tabs) slides away while reading down and comes
+    // back on any scroll up (Material's enter-always behaviour). Sections change by swiping too,
+    // and a swipe brings the header back so the new section's tab is on screen.
     val collapse = TopAppBarDefaults.enterAlwaysScrollBehavior()
+    val e = ui.edition
+    val keys = e?.sections?.map { it.key }.orEmpty()
+    // A different edition can have a different number of tabs: fresh pager state.
+    val pager = key(keys) { rememberPagerState { keys.size } }
+    LaunchedEffect(pager, pager.currentPage) {
+        val from = collapse.state.heightOffset
+        if (from < 0f) animate(from, 0f) { v, _ -> collapse.state.heightOffset = v }
+    }
     Scaffold(
         modifier = Modifier.nestedScroll(collapse.nestedScrollConnection),
         topBar = {
-            Box(Modifier.statusBarsPadding()) { Collapsing(collapse.state) { Masthead(ui, onSelectDate, onSettings) } }
+            Box(Modifier.statusBarsPadding()) {
+                Collapsing(collapse.state) {
+                    Column {
+                        Masthead(ui, onSelectDate, onSettings)
+                        if (e != null) SectionHeader(e, pager)
+                    }
+                }
+            }
         },
         snackbarHost = { SnackbarHost(snackbar) },
         containerColor = MaterialTheme.colorScheme.background,
     ) { pad ->
-        val e = ui.edition
         Box(Modifier.padding(pad).fillMaxSize()) {
             when {
                 e != null -> PullToRefreshBox(isRefreshing = ui.loading, onRefresh = onRefresh) {
-                    // A different edition can have a different number of tabs: fresh pager state.
-                    key(e.sections.map { it.key }) {
-                        Sections(e, ui.filters, onFilter, onOpen, onInfo = { showInfo = true })
-                    }
+                    Pages(e, pager, ui.filters, onFilter, onOpen, onInfo = { showInfo = true })
                 }
                 ui.loading -> CircularProgressIndicator(Modifier.align(Alignment.Center))
                 ui.error != null -> Message("Couldn't load the edition (${ui.error}).", "Try again", onRefresh)
@@ -177,23 +192,15 @@ private fun Masthead(ui: EditionUi, onSelectDate: (String) -> Unit, onSettings: 
     }
 }
 
+/** Banners and the section tabs: part of the header, so they slide away with the masthead. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun Sections(
-    d: Edition,
-    filters: Map<String, StoryFilter>,
-    onFilter: (String, StoryFilter) -> Unit,
-    onOpen: (String) -> Unit,
-    onInfo: () -> Unit,
-) {
+private fun SectionHeader(d: Edition, pager: PagerState) {
     val sections = d.sections
-    val pager = rememberPagerState { sections.size }
     val scope = rememberCoroutineScope()
     val page = pager.currentPage.coerceAtMost(sections.lastIndex)
-
-    Column(Modifier.fillMaxSize()) {
+    Column(Modifier.fillMaxWidth()) {
         if (d.saved) Banner("Offline · showing the saved copy")
-        if (d.test != null) Banner("TEST DATA · ${d.test}")
         if (sections.size > 1) {
             PrimaryScrollableTabRow(
                 selectedTabIndex = page,
@@ -218,10 +225,23 @@ private fun Sections(
                 }
             }
         }
-        HorizontalPager(pager, Modifier.fillMaxSize(), key = { sections[it].key }) { i ->
-            val s = sections[i]
-            SectionPage(d, s, filters[s.key] ?: StoryFilter.All, { onFilter(s.key, it) }, onOpen, onInfo)
-        }
+    }
+}
+
+/** One page per section, swiped left and right. */
+@Composable
+private fun Pages(
+    d: Edition,
+    pager: PagerState,
+    filters: Map<String, StoryFilter>,
+    onFilter: (String, StoryFilter) -> Unit,
+    onOpen: (String) -> Unit,
+    onInfo: () -> Unit,
+) {
+    val sections = d.sections
+    HorizontalPager(pager, Modifier.fillMaxSize(), key = { sections[it].key }) { i ->
+        val s = sections[i]
+        SectionPage(d, s, filters[s.key] ?: StoryFilter.All, { onFilter(s.key, it) }, onOpen, onInfo)
     }
 }
 
@@ -387,7 +407,7 @@ private fun ArticleLink(a: Article, onOpen: (String) -> Unit) {
     }
 }
 
-/** A note above the tabs: offline copy, or test data (which must never pass for a real edition). */
+/** A note above the tabs: the edition shown is the phone's saved copy (no connection). */
 @Composable
 private fun Banner(text: String) {
     Text(
