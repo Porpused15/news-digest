@@ -1,0 +1,81 @@
+{
+ "format": 4,
+ "date": "2026-12-01",
+ "edition": "nj",
+ "name": "New Jersey",
+ "scanned": 688,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "NJ governor urges Supreme Court to uphold assault weapons ban",
+   "summary": "New Jersey Governor Mikie Sherrill and gun safety groups are calling on the U.S. Supreme Court to uphold the state's ban on assault weapons. Gun rights groups argue the ban on semi-automatic rifles violates Second Amendment rights and should be tossed out. The Supreme Court is scheduled to hear arguments in the case.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Michael Sol Warren",
+     "title": "NJ Gov. Sherrill: We must protect NJ from assault weapons if Supreme Court strikes bans",
+     "link": "https://gothamist.com/news/nj-gov-sherrill-we-must-protect-nj-from-assault-weapons-if-supreme-court-strikes-bans",
+     "angle": "Features a quote from Governor Sherrill about protecting NJ if bans are struck down",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/YEL07472.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "WHYY",
+     "author": "David Matthau",
+     "title": "New Jersey Gov. Sherrill, gun safety groups call on the U.S. Supreme Court to uphold the state’s assault weapons ban",
+     "link": "https://whyy.org/articles/new-jersey-gun-control-assault-weapons/",
+     "angle": "Details the arguments made by gun rights groups regarding the Second Amendment",
+     "also_in": [],
+     "image": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2022/05/AR15-guns-AP-052622.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "New Jersey Monitor",
+     "author": "Dana DiFilippo",
+     "title": "NJ governor defends ban on ‘assault weapons’ as US Supreme Court eyes repeal",
+     "link": "https://newjerseymonitor.com/2026/12/01/nj-assault-weapon-ban-supreme-court/",
+     "angle": "Notes the timing of the Supreme Court arguments and the threat to state bans",
+     "also_in": [],
+     "image": "https://newjerseymonitor.com/wp-content/uploads/2026/04/032526_MikieSherrill_Bill_048-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "NJ veterans ask legislators to increase property tax deduction",
+   "summary": "New Jersey veterans have asked legislators to increase their property tax deduction from $250 to $2,500. The deduction has not risen since 2003.",
+   "articles": [
+    {
+     "outlet": "New Jersey Monitor",
+     "author": "Dana DiFilippo",
+     "title": "New Jersey veterans push for lower property taxes",
+     "link": "https://newjerseymonitor.com/2026/12/01/nj-veterans-property-taxes/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://newjerseymonitor.com/wp-content/uploads/2024/12/0JS18722_1-1024x698.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

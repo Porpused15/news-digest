@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-01",
+ "edition": "wy",
+ "name": "Wyoming",
+ "scanned": 688,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "Negotiations begin after $6 million verdict in Wyoming Boys’ School abuse lawsuits",
+   "summary": "Scheduled negotiations between former residents and the state are underway following a jury verdict against school staff. The jury found that staff violated a plaintiff’s constitutional rights by subjecting him to punitive isolation.",
+   "articles": [
+    {
+     "outlet": "WyoFile",
+     "author": "Maya Shimizu Harris",
+     "title": "After $6 million verdict, prospects grow for settlement in Wyoming Boys’ School abuse lawsuits",
+     "link": "https://wyofile.com/after-6-million-verdict-prospects-grow-for-settlement-in-wyoming-boys-school-abuse-lawsuits/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://wyofile.com/wp-content/uploads/2022/11/111322-nws-boysschool-024-scaled-e1668729858576-300x200.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Wyoming Freedom Caucus lawmakers support new property tax overhaul proposal",
+   "summary": "Following the November rejection of a ballot measure, lawmakers are pursuing an alternative to overhaul how homes are taxed. Wyoming Freedom Caucus lawmakers have backed this new attempt to revamp the property tax system.",
+   "articles": [
+    {
+     "outlet": "WyoFile",
+     "author": "Maggie Mullen",
+     "title": "Wyoming Freedom Caucus lawmakers back new attempt to revamp property tax system after Prop. 1’s failure",
+     "link": "https://wyofile.com/wyoming-freedom-caucus-lawmakers-back-new-attempt-to-revamp-property-tax-system-after-prop-1s-failure/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://wyofile.com/wp-content/uploads/VoteNoProp1-300x225.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Wyoming ranchers challenge property condemnation for Alkali Dam project",
+   "summary": "Wyoming ranchers are fighting private property condemnation for the Alkali Dam and reservoir. Landowners state that the Nowood Watershed Improvement District did not follow state law before suing for easements to enable the troubled water project.",
+   "articles": [
+    {
+     "outlet": "WyoFile",
+     "author": "Angus M. Thuermer Jr.",
+     "title": "Wyoming ranchers fight private property condemnation for Alkali Dam and reservoir",
+     "link": "https://wyofile.com/wyoming-ranchers-fight-private-property-condemnation-for-alkali-dam-and-reservoir/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://wyofile.com/wp-content/uploads/Hamilton-Ranch-300x200.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

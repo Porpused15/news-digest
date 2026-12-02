@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-01",
+ "edition": "de",
+ "name": "Delaware",
+ "scanned": 688,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "Study finds Delaware health insurance directories contain errors delaying mental health care",
+   "summary": "New research revealed that Delaware health insurance in-network provider directories contain errors and inaccurate information regarding mental health providers. These inaccuracies are identified as a factor delaying access to mental health care.",
+   "articles": [
+    {
+     "outlet": "WHYY",
+     "author": "Nicole Leonard",
+     "title": "Delaware health insurance ‘ghost networks’ delay mental health care access, new study shows",
+     "link": "https://whyy.org/articles/delaware-health-insurance-mental-health-care-ghost-networks/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/therapy-istock-2026-11-30.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Delaware power outages persisted into Monday following Thanksgiving storm",
+   "summary": "Approximately 23,000 Delmarva Power households lost electricity on Thanksgiving Day due to a storm. Scattered outages continued throughout the weekend and into Monday.",
+   "articles": [
+    {
+     "outlet": "Spotlight Delaware",
+     "author": "Olivia Marble",
+     "title": "Delaware power outages stretched into Monday after Thanksgiving storm",
+     "link": "https://spotlightdelaware.org/2026/12/01/delaware-power-outages-stretched-into-monday-after-thanksgiving-storm/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/spotlightdelaware.org/wp-content/uploads/2026/11/PXL_20261130_174525562-1-scaled.jpg?fit=1024%2C771&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Delaware homeless shelter receives $5.3 million grant to expand permanent housing",
+   "summary": "The Hope Center, Delaware’s largest homeless shelter, received a $5.3 million grant to expand its permanent housing units. The funding will be used to renovate the center’s fifth floor and create more than 40 efficiency apartments.",
+   "articles": [
+    {
+     "outlet": "WHYY",
+     "author": "Sarah Mueller",
+     "title": "‘Restoring dignity’: Delaware’s largest homeless shelter gets $5.3 million grant to expand permanent housing units",
+     "link": "https://whyy.org/articles/delaware-hope-center-homeless-shelter-housing-expansion/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/11/new-castle-county-hope-center-file.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

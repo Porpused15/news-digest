@@ -1,0 +1,117 @@
+{
+ "format": 4,
+ "date": "2026-12-01",
+ "edition": "minneapolis",
+ "name": "Minneapolis-St. Paul-Bloomington, MN-WI",
+ "scanned": 688,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
+ "stories": [
+  {
+   "topic": "Immigration",
+   "headline": "Minnesota Truth Council releases final report on Operation Metro Surge",
+   "summary": "The Minnesota Truth Council released a 332-page final report detailing the harms of federal immigration enforcement in Minnesota last winter. The document describes how agents undermined the rule of law and violated civil rights, while also noting widespread resistance among Minnesotans. The council, organized by The Advocates for Human Rights, based its format on previous truth councils administered after human rights abuses.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "Estelle Timar-Wilcox",
+     "title": "Truth council report reviews Operation Metro Surge",
+     "link": "https://www.mprnews.org/story/2026/12/01/truth-council-report-reviews-incalculable-harm-of-operation-metro-surge",
+     "angle": "Mentions the report reviewing Operation Metro Surge",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/bb6f20fad5d0940897c3894fb188c4f634d6cade/uncropped/495897-20260215-mirac-rally-12-600.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Sahan Journal",
+     "author": "Estelle Timar-Wilcox",
+     "title": "Truth council report reviews ‘incalculable’ harm of Operation Metro Surge",
+     "link": "https://sahanjournal.com/news-partners/truth-council-metro-surge/",
+     "angle": "Notes the report describes 'incalculable' harm and identifies The Advocates for Human Rights as organizers",
+     "also_in": [],
+     "image": "https://i0.wp.com/sahanjournal.com/wp-content/uploads/2026/12/1.png?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Minnesota Reformer",
+     "author": "Madison McVan",
+     "title": "Minnesota Truth Council releases final report on Operation Metro Surge",
+     "link": "https://minnesotareformer.com/2026/12/01/minnesota-truth-council-releases-final-report-on-operation-metro-surge/",
+     "angle": "Provides the page count and specific claims about undermining rule of law and civil rights violations",
+     "also_in": [],
+     "image": "https://minnesotareformer.com/wp-content/uploads/2026/01/NN260107_637-1024x683.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "minneapolis"
+   ]
+  },
+  {
+   "topic": "Immigration",
+   "headline": "Thousands seized by ICE in Minnesota vanished from U.S. records",
+   "summary": "Federal agents arrested roughly 3,700 people during Operation Metro Surge, after which many disappeared from U.S. records. Available records show where many of these individuals were sent following their seizures.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "",
+     "title": "Thousands seized by ICE in Minnesota vanished from U.S.",
+     "link": "https://www.mprnews.org/story/2026/12/01/minnesota-ice-metro-surge-disappeared",
+     "angle": "States that thousands seized by ICE vanished from U.S. records",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/02dd1b672e780ea8ca1bdb293a07813da1be0a2a/uncropped/10ad54-20261130-a-family-hugs-600.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Sahan Journal",
+     "author": "Cary Aspinwall | The Marshall Project",
+     "title": "How ICE seized thousands of people in Minnesota, then many vanished from the U.S.",
+     "link": "https://sahanjournal.com/immigration/mn-ice-metro-surge-disappeared/",
+     "angle": "Specifies the number of arrests at roughly 3,700 and notes records show where they were sent",
+     "also_in": [],
+     "image": "https://i0.wp.com/sahanjournal.com/wp-content/uploads/2026/11/3-5.png?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "minneapolis"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Power outage affects early operations at MSP airport",
+   "summary": "A power outage affected early operations at MSP airport, resulting in airplanes being grounded.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "MPR News Staff",
+     "title": "Power outage affects early operations at MSP airport",
+     "link": "https://www.mprnews.org/story/2026/12/01/power-outage-affects-early-morning-operations-twin-cities-airport-msp",
+     "angle": "",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/f749eda43593349c1b3f63a128a19ed4c9f13471/uncropped/d08b9a-20261113-airplanes-grounded-at-msp-600.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "minneapolis"
+   ]
+  }
+ ]
+}

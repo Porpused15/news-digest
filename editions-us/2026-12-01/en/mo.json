@@ -1,0 +1,107 @@
+{
+ "format": 4,
+ "date": "2026-12-01",
+ "edition": "mo",
+ "name": "Missouri",
+ "scanned": 688,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Live test run (sorted by DeepSeek, written by qwen), not reviewed",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Missouri governor proposes tax cuts amid deepening budget shortfall",
+   "summary": "Gov. Mike Kehoe announced that Missouri expects to collect $275 million less in tax revenue than previously projected for the current fiscal year. In response, he called for cuts to income and earmarked sales taxes as part of a 2027 legislative agenda that also includes regulating data centers, a property tax cap, and making restrictions on transgender youth permanent. Kehoe and legislative budget leaders agreed on a consensus revenue estimate for the current and upcoming fiscal years.",
+   "articles": [
+    {
+     "outlet": "St. Louis Public Radio",
+     "author": "Jason Hancock",
+     "title": "Missouri governor seeks grocery, income tax cuts amid nearly $3 billion budget crunch",
+     "link": "https://www.stlpr.org/government-politics-issues/2026-12-01/missouri-governor-grocery-income-tax-cuts",
+     "angle": "Details the specific 2027 legislative agenda items, including data center regulation and transgender youth restrictions.",
+     "also_in": [
+      "Missouri Independent"
+     ],
+     "image": "https://npr.brightspotcdn.com/dims4/default/ff5066f/2147483647/strip/false/crop/1536x922+0+0/resize/792x475!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb5%2F4e%2F9e097ccb4bbfb2bc7ebc86a79a9c%2F052725-kehoe2-1536x922.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Missouri Independent",
+     "author": "Rudi Keller",
+     "title": "Missouri’s budget shortfall deepens as revenue projections fall",
+     "link": "https://missouriindependent.com/2026/12/01/missouris-budget-shortfall-deepens-as-revenue-projections-fall/",
+     "angle": "Focuses on the $275 million revenue projection drop and the agreement on consensus estimates with legislative leaders.",
+     "also_in": [],
+     "image": "https://missouriindependent.com/wp-content/uploads/2026/12/Kehoe-food-bank-II-20261201-1024x683.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Missouri proceeds with A-F school grades despite educator pushback",
+   "summary": "Public school report cards featuring A-F grades are scheduled for release by the end of the year following adjustments to the scoring system by the Missouri Department of Elementary and Secondary Education. While the new system accounts for student growth, the changes have not satisfied school districts, with some educators expressing continued opposition.",
+   "articles": [
+    {
+     "outlet": "Missouri Independent",
+     "author": "Annelise Hanshaw",
+     "title": "Missouri moves ahead with A-F school grades despite pushback from educators",
+     "link": "https://missouriindependent.com/2026/12/01/missouri-education-department-prepares-to-release-a-f-grade-cards-despite-concerns/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://missouriindependent.com/wp-content/uploads/2026/10/IMG_4952-1024x614.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Missouri to end state funding for Dolly Parton's Imagination Library",
+   "summary": "Missouri’s education department announced that state-funded books from Dolly Parton's Imagination Library will be the last provided by the state. The Dollywood Foundation is currently working to establish new local program partners to allow Missouri families to continue participating in the program.",
+   "articles": [
+    {
+     "outlet": "St. Louis Public Radio",
+     "author": "Jodi Fortino",
+     "title": "Missouri kids will receive last state-funded books from Dolly Parton's Imagination Library",
+     "link": "https://www.stlpr.org/education/2026-12-01/missouri-dolly-parton-imagination-library-budget-cuts",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/e700fe0/2147483647/strip/false/crop/5184x3456+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F96%2Fbd%2F819869e6443a8791f22adbc761da%2F082724-dolly-1.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Court rules Missouri veterinary board need not explain complaint dismissals",
+   "summary": "The Western District Court of Appeals ruled that the Missouri Veterinary Medical Board is not required to explain why it dismisses complaints against veterinarians. This decision follows a 2024 complaint by Kerri VanMeveren of Cass County, who alleged that her horse was abandoned by his veterinarian mid-treatment, prompting the board to dismiss the case without detailed explanation.",
+   "articles": [
+    {
+     "outlet": "Missouri Independent",
+     "author": "Rudi Keller",
+     "title": "Missouri veterinary board doesn’t have to explain dismissal of complaints, court rules",
+     "link": "https://missouriindependent.com/2026/12/01/missouri-veterinary-board-doesnt-have-to-explain-dismissal-of-complaints-court-rules/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://missouriindependent.com/wp-content/uploads/2025/07/5351193011672587590-copy-e1796090538135-1024x615.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
