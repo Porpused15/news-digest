@@ -199,12 +199,13 @@ WRITE_SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "i
     "required": ["story", "headline", "summary", "notes"]}}}, "required": ["stories"]}
 
 
-def qwen(url: str, prompt: str) -> list:
-    """Writing on the local llama-server (thinking off, JSON schema enforced). Retries once."""
+def qwen(url: str, prompt: str, schema: dict = WRITE_SCHEMA, temperature: float = 0.7) -> list:
+    """One call to the local llama-server (thinking off, JSON schema enforced); returns the list
+    inside the answer's object. Retries once."""
     body = {"messages": [{"role": "user", "content": prompt}], "max_tokens": 24000,
-            "temperature": 0.7, "top_p": 0.8, "top_k": 20,
-            "response_format": {"type": "json_schema", "json_schema": {"name": "written", "strict": True,
-                                                                       "schema": WRITE_SCHEMA}},
+            "temperature": temperature, "top_p": 0.8, "top_k": 20,
+            "response_format": {"type": "json_schema", "json_schema": {"name": "answer", "strict": True,
+                                                                       "schema": schema}},
             "chat_template_kwargs": {"enable_thinking": False}}
     for attempt in range(2):
         try:
@@ -213,10 +214,42 @@ def qwen(url: str, prompt: str) -> list:
             with urllib.request.urlopen(req, timeout=4 * 3600) as r:
                 resp = json.loads(r.read())
             USAGE["local_out"] += (resp.get("timings") or {}).get("predicted_n") or 0
-            return json.loads(resp["choices"][0]["message"].get("content") or "{}").get("stories", [])
+            data = json.loads(resp["choices"][0]["message"].get("content") or "{}")
+            return next((v for v in data.values() if isinstance(v, list)), [])
         except (OSError, http.client.HTTPException, json.JSONDecodeError, KeyError, AttributeError) as e:
             print(f"  Qwen call failed ({e}); {'retrying' if not attempt else 'giving up'}", file=sys.stderr)
     return []
+
+
+SORTER = {"name": "deepseek", "url": None}  # set by --sorter: who sorts and groups
+
+
+def sort_schema():
+    return {"type": "object", "properties": {"articles": {"type": "array", "items": {
+        "type": "object", "properties": {
+            "id": {"type": "integer"}, "in": {"type": "boolean"},
+            "level": {"type": "string", "enum": ["international", NATIONAL_ID, "province", "region", ""]},
+            "province": {"type": "string"}, "regions": {"type": "array", "items": {"type": "string"}}},
+        "required": ["id", "in", "level", "province", "regions"]}}}, "required": ["articles"]}
+
+
+def group_schema():
+    return {"type": "object", "properties": {"stories": {"type": "array", "items": {
+        "type": "object", "properties": {
+            "event": {"type": "string"}, "article_ids": {"type": "array", "items": {"type": "integer"}},
+            "topic": {"type": "string", "enum": TOPICS}},
+        "required": ["event", "article_ids", "topic"]}}}, "required": ["stories"]}
+
+
+def ask(prompt: str, step: str, schema: dict) -> list:
+    """A sorting or grouping call: DeepSeek (low reasoning) or the local Qwen (schema, low temperature)."""
+    if SORTER["name"] == "qwen":
+        return qwen(SORTER["url"], prompt, schema, temperature=0.2)
+    return deepseek(prompt, "low", step)
+
+
+def workers():
+    return QWEN_PARALLEL if SORTER["name"] == "qwen" else 6
 
 
 def cost_estimate() -> str:
@@ -265,13 +298,14 @@ def classify(items, regions, batch):
     def run(chunk_ids):
         arts = [{"id": i, "outlet": items[i]["outlet"], "feed_regions": items[i]["feed_regions"],
                  "title": items[i]["title"], "description": items[i]["description"]} for i in chunk_ids]
-        out = deepseek(template.format(articles=json.dumps(arts, ensure_ascii=False), regions=region_lines), "low", "sort")
+        out = ask(template.format(articles=json.dumps(arts, ensure_ascii=False), regions=region_lines), "sort",
+                  sort_schema())
         return {d.get("id"): d for d in out if isinstance(d, dict)}
 
     chunks = [list(range(len(items)))[b:b + batch] for b in range(0, len(items), batch)]
     print(f"Sorting {len(items)} articles in {len(chunks)} batches ...", flush=True)
     answers = {}
-    with ThreadPoolExecutor(6) as pool:
+    with ThreadPoolExecutor(workers()) as pool:
         for a in pool.map(run, chunks):
             answers.update(a)
     return answers
@@ -312,8 +346,8 @@ def group(items, placed, regions_by_id):
         arts = [{"id": i, "outlet": items[i]["outlet"], "level": placed[i][0], "regions": placed[i][2],
                  "title": items[i]["title"], "description": items[i]["description"]} for i in ids]
         name = SCOPE_NAMES.get(scope) or f"{PROVINCES[scope]} ({STATE_WORD} and its regions)"
-        out = deepseek(template.format(articles=json.dumps(arts, ensure_ascii=False), scope=name,
-                                       topics=", ".join(TOPICS)), "low", "group")
+        out = ask(template.format(articles=json.dumps(arts, ensure_ascii=False), scope=name,
+                                  topics=", ".join(TOPICS)), "group", group_schema())
         stories, used = [], set()
         for g in out:
             sids = [i for i in dict.fromkeys(g.get("article_ids") or []) if i in ids and i not in used]
@@ -328,7 +362,7 @@ def group(items, placed, regions_by_id):
         return stories
 
     print(f"Grouping {len(placed)} kept articles in {len(scopes)} scopes ...", flush=True)
-    with ThreadPoolExecutor(6) as pool:
+    with ThreadPoolExecutor(workers()) as pool:
         return [st for res in pool.map(run, list(scopes)) for st in res]
 
 
@@ -486,7 +520,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--country", choices=["ca", "us"], default="ca")
     ap.add_argument("--languages", default=None, help="default: en,fr for Canada, en for the US")
-    ap.add_argument("--batch", type=int, default=250)
+    ap.add_argument("--batch", type=int, default=None, help="articles per sorting call (DeepSeek 250, Qwen 40)")
+    ap.add_argument("--sorter", choices=["deepseek", "qwen"], default="deepseek",
+                    help="who sorts and groups (qwen: the server given by --qwen)")
+    ap.add_argument("--sort-only", action="store_true",
+                    help="stop after grouping and save sort-<sorter>.json (nothing published); for comparing sorters")
     ap.add_argument("--articles", help="reuse a run's runs/<date>/articles.json instead of fetching")
     ap.add_argument("--groups", help="reuse the sort and groups of a run's runs/<date>/stories*.json "
                     "(no DeepSeek calls before writing)")
@@ -499,7 +537,13 @@ def main():
     if a.country == "us":
         use_us()
     langs = [x.strip() for x in (a.languages or ",".join(LANGUAGE_NAMES)).split(",") if x.strip() in LANGUAGE_NAMES]
-    if not api_key() and not (a.groups and a.qwen):
+    if a.sorter == "qwen":
+        if not a.qwen:
+            sys.exit("--sorter qwen needs --qwen URL")
+        SORTER.update(name="qwen", url=a.qwen)
+    batch = a.batch or (40 if a.sorter == "qwen" else 250)
+    deepseek_needed = (not a.groups and a.sorter == "deepseek") or (not a.sort_only and not a.qwen)
+    if deepseek_needed and not api_key():
         sys.exit(NO_KEY)
 
     regions = json.loads(REGIONS_FILE.read_text(encoding="utf-8"))["regions"]
@@ -510,6 +554,8 @@ def main():
     regions_by_id = {r["id"]: r for r in regions}
     date = datetime.now(TZ).strftime("%Y-%m-%d")
     run_dir = ROOT / "runs" / (date if NATIONAL_ID == "canada" else f"{NATIONAL_ID}-{date}")
+    if a.sort_only:  # a comparison keeps its own folder, next to the articles both sorters get
+        run_dir = Path(a.articles).parent if a.articles else ROOT / "runs" / f"sorttest-{NATIONAL_ID}-{date}"
     run_dir.mkdir(parents=True, exist_ok=True)
     t0 = time.monotonic()
 
@@ -544,7 +590,7 @@ def main():
         stories = [{k: v for k, v in st.items() if k != "text"} for st in prev["stories"]]
         print(f"  reusing {len(stories)} stories from {a.groups}", flush=True)
     else:
-        answers = classify(items, regions, a.batch)
+        answers = classify(items, regions, batch)
         placed = {i: p for i in range(len(items)) if (p := place(answers, items, i, regions_by_id))}
         unanswered = sum(1 for i in range(len(items)) if i not in answers)
         print(f"  kept {len(placed)} ({dict(Counter(p[0] for p in placed.values()))}), {unanswered} unanswered "
@@ -552,12 +598,23 @@ def main():
         # A failed step must not publish: empty files would replace a good edition.
         if unanswered > len(items) * 0.2:
             sys.exit(f"{unanswered} of {len(items)} articles unanswered by the sort: not published.")
+        t_sort = time.monotonic() - t0
         stories = group(items, placed, regions_by_id)
         print(f"  {len(stories)} stories ({round(time.monotonic() - t0)} s)", flush=True)
+        if a.sort_only:
+            out = run_dir / f"sort-{a.sorter}.json"
+            out.write_text(json.dumps(
+                {"sorter": a.sorter, "sort_seconds": round(t_sort), "total_seconds": round(time.monotonic() - t0),
+                 "answers": {str(k): v for k, v in answers.items()}, "placed": {str(k): v for k, v in placed.items()},
+                 "stories": stories, "items": [{"outlet": it["outlet"], "title": it["title"]} for it in items]},
+                ensure_ascii=False, indent=1, default=list), encoding="utf-8")
+            print(f"Saved {out}")
+            print("DeepSeek:", cost_estimate())
+            return
     stories = fix_slug_titles(items, stories)
     for st in stories:  # (which files a story goes to was settled on all its articles)
         st["ids"] = pick_articles(items, st["ids"])
-    note = a.note if a.note is not None else f"Live test run (sorted by DeepSeek, written by {writer}), not reviewed"
+    note = a.note if a.note is not None else f"Live test run (sorted by {a.sorter}, written by {writer}), not reviewed"
     day = OUT / date
     if day.is_dir():  # keep what this run replaces, for comparison
         dest = run_dir / f"replaced-{datetime.now(TZ).strftime('%H%M%S')}"
