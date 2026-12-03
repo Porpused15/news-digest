@@ -525,6 +525,8 @@ def main():
                     help="who sorts and groups (qwen: the server given by --qwen)")
     ap.add_argument("--sort-only", action="store_true",
                     help="stop after grouping and save sort-<sorter>.json (nothing published); for comparing sorters")
+    ap.add_argument("--sample", type=int, help="sort only this many of the articles (the same ones every time "
+                    "for the same articles.json); for comparing sorters")
     ap.add_argument("--articles", help="reuse a run's runs/<date>/articles.json instead of fetching")
     ap.add_argument("--groups", help="reuse the sort and groups of a run's runs/<date>/stories*.json "
                     "(no DeepSeek calls before writing)")
@@ -580,7 +582,12 @@ def main():
         (run_dir / "prefiltered.json").write_text(json.dumps(
             [it for it in items if "dropped" in it], ensure_ascii=False, indent=1), encoding="utf-8")
         items = kept_items
-    if len(items) < 200:
+        if a.sample and a.sample < len(items):
+            import random
+            keep = set(random.Random(1).sample(range(len(items)), a.sample))
+            items = [it for n, it in enumerate(items) if n in keep]
+            print(f"  sample of {len(items)}", flush=True)
+    if len(items) < 200 and not a.sample:
         sys.exit("Too few articles: not published.")
 
     writer = "qwen" if a.qwen else "deepseek"
