@@ -289,9 +289,19 @@ def fetch(regions):
     return items, errors
 
 
+def area(r) -> str:
+    """What a region covers, from the Census lists in regions.json: a metro's counties (with the
+    state when it spans several), a Canadian region's census divisions (the unnamed "Division No."
+    ones are left out). The sort looks these up rather than recalling metro boundaries."""
+    if r.get("counties"):
+        multi = len(r["provinces"]) > 1
+        return ", ".join(c["name"] + (f" {c['state']}" if multi else "") for c in r["counties"])
+    return ", ".join(d["name"] for d in r.get("census_divisions", []) if not d["name"].startswith("Division No."))
+
+
 def classify(items, regions, batch):
     # (the US "statewide" choices aren't places to sort into: state-level is the province level)
-    region_lines = "\n".join(f"{r['id']}: {r['name']}, {'/'.join(r['provinces'])}" for r in regions
+    region_lines = "\n".join(f"{r['id']}: {r['name']}, {'/'.join(r['provinces'])}" + (f"; {area(r)}" if area(r) else "") for r in regions
                              if not r["id"].endswith("-statewide"))
     template = (PROMPTS / "classify.txt").read_text(encoding="utf-8")
 
