@@ -165,10 +165,9 @@ def deepseek(prompt: str, effort: str, step: str, max_tokens: int = 32000) -> li
     else:
         body["thinking"] = {"type": "enabled"}
         body["reasoning_effort"] = effort
-    req_body = json.dumps(body).encode()
     for attempt in range(3):
         try:
-            req = urllib.request.Request(API, req_body, {"Content-Type": "application/json",
+            req = urllib.request.Request(API, json.dumps(body).encode(), {"Content-Type": "application/json",
                                                          "Authorization": f"Bearer {key}"})
             with urllib.request.urlopen(req, timeout=900) as r:
                 resp = json.loads(r.read())
@@ -179,11 +178,18 @@ def deepseek(prompt: str, effort: str, step: str, max_tokens: int = 32000) -> li
                 c["out"] += u.get("completion_tokens", 0)
                 c["reasoning"] += (u.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0
                 c["calls"] += 1
-            data = json.loads(resp["choices"][0]["message"].get("content") or "{}")
+            choice = resp["choices"][0]
+            content = choice["message"].get("content")
+            if choice.get("finish_reason") == "length":
+                body["max_tokens"] *= 2  # the reasoning ran out of room: the next try gets twice as much
+            if not content or choice.get("finish_reason") == "length":  # cut off, or no answer at all
+                raise ValueError(f"no complete answer (finish_reason {choice.get('finish_reason')}, "
+                                 f"{u.get('completion_tokens', 0):,} tokens)")
+            data = json.loads(content)
             if isinstance(data, dict):
                 data = next((v for v in data.values() if isinstance(v, list)), [])
             return data
-        except (OSError, http.client.HTTPException, json.JSONDecodeError, KeyError) as e:  # URLError is an OSError
+        except (OSError, http.client.HTTPException, ValueError, KeyError) as e:  # URLError: OSError; JSON: ValueError
             if isinstance(e, urllib.error.HTTPError) and e.code in (400, 401, 402):
                 raise SystemExit(f"DeepSeek refused the request: HTTP {e.code} {e.read()[:300]!r}")
             print(f"  DeepSeek call failed ({e}); {'retrying' if attempt < 2 else 'giving up'}", file=sys.stderr)
@@ -221,7 +227,8 @@ def qwen(url: str, prompt: str, schema: dict = WRITE_SCHEMA, temperature: float 
     return []
 
 
-SORTER = {"name": "deepseek", "url": None}  # set by --sorter: who sorts and groups
+SORTER = {"name": "deepseek", "url": None, "fallback": None}  # set in main: who sorts and groups
+GROUP_FAILURES = []  # scopes left ungrouped (one story per article) after every attempt
 
 
 def sort_schema():
@@ -356,8 +363,16 @@ def group(items, placed, regions_by_id):
         arts = [{"id": i, "outlet": items[i]["outlet"], "level": placed[i][0], "regions": placed[i][2],
                  "title": items[i]["title"], "description": items[i]["description"]} for i in ids]
         name = SCOPE_NAMES.get(scope) or f"{PROVINCES[scope]} ({STATE_WORD} and its regions)"
-        out = ask(template.format(articles=json.dumps(arts, ensure_ascii=False), scope=name,
-                                  topics=", ".join(TOPICS)), "group", group_schema())
+        prompt = template.format(articles=json.dumps(arts, ensure_ascii=False), scope=name, topics=", ".join(TOPICS))
+        out = ask(prompt, "group", group_schema())
+        if not out and len(ids) > 1 and SORTER["fallback"]:
+            # DeepSeek gave no usable answer even after retrying: the local Qwen groups this scope
+            # (it matched DeepSeek's grouping on 98-99% of pairs in the comparison runs)
+            print(f"  {scope}: no grouping from DeepSeek; grouping with Qwen", flush=True)
+            out = qwen(SORTER["fallback"], prompt, group_schema(), temperature=0.2)
+        if not out and len(ids) > 1:
+            GROUP_FAILURES.append(scope)
+            print(f"  WARNING {scope}: not grouped, {len(ids)} articles become single stories", flush=True)
         stories, used = [], set()
         for g in out:
             sids = [i for i in dict.fromkeys(g.get("article_ids") or []) if i in ids and i not in used]
@@ -553,6 +568,8 @@ def main():
         if not a.qwen:
             sys.exit("--sorter qwen needs --qwen URL")
         SORTER.update(name="qwen", url=a.qwen)
+    elif a.qwen:
+        SORTER["fallback"] = a.qwen
     batch = a.batch or (40 if a.sorter == "qwen" else 250)
     deepseek_needed = (not a.groups and a.sorter == "deepseek") or (not a.sort_only and not a.qwen)
     if deepseek_needed and not api_key():

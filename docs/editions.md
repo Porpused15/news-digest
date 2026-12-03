@@ -94,6 +94,16 @@ informative first (an outlet's own reporting before another outlet's copy); the 
 outlet in that order, then a second from an outlet only if there are fewer than 6 outlets. Which
 files a story goes to is settled on all its articles, before the pick.
 
+## When DeepSeek's answer is cut off
+
+DeepSeek's reasoning counts against `max_tokens`. When it uses it all up (finish_reason
+"length"), the answer is empty; that counts as a failed call, and the retry gets twice the room
+(32k, 64k, 128k). If a scope still has no grouping after three tries, the local Qwen groups it
+(it matched DeepSeek on 98-99% of grouped pairs in the comparison runs). Only if that fails too
+does the scope become one story per article, with a WARNING line in the log. (Before this,
+an empty answer silently became one story per article: on Dec 3 the Canada tab had 87 single
+stories, the Own the Podium news eight times.)
+
 ## Daily run (server)
 
 `systemd/news-editions.timer` starts `news-editions.service` at 10:05 UTC (DeepSeek's off-peak
