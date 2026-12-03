@@ -123,6 +123,7 @@ def use_us():
     NATIONAL_ID, COUNTRY, REGIONS_FILE, STATE_WORD = "us", "United States", us / "regions.json", "state"
 
 USAGE = Counter()
+STEP_USAGE: dict[str, Counter] = {}  # per step, filled by deepseek()
 
 
 def brand(label: str) -> str:
@@ -151,8 +152,9 @@ def api_key() -> str | None:
     return None
 
 
-def deepseek(prompt: str, effort: str, max_tokens: int = 32000) -> list:
-    """One JSON-mode call; returns the list inside the answer's object. Retries twice."""
+def deepseek(prompt: str, effort: str, step: str, max_tokens: int = 32000) -> list:
+    """One JSON-mode call; returns the list inside the answer's object. Retries twice. Usage is
+    counted per step (sort, group, write) for the cost lines at the end of the run."""
     key = api_key()
     if not key:
         sys.exit(NO_KEY)
@@ -171,10 +173,12 @@ def deepseek(prompt: str, effort: str, max_tokens: int = 32000) -> list:
             with urllib.request.urlopen(req, timeout=900) as r:
                 resp = json.loads(r.read())
             u = resp.get("usage") or {}
-            USAGE["in_miss"] += u.get("prompt_cache_miss_tokens", u.get("prompt_tokens", 0))
-            USAGE["in_hit"] += u.get("prompt_cache_hit_tokens", 0)
-            USAGE["out"] += u.get("completion_tokens", 0)
-            USAGE["calls"] += 1
+            for c in (USAGE, STEP_USAGE.setdefault(step, Counter())):
+                c["in_miss"] += u.get("prompt_cache_miss_tokens", u.get("prompt_tokens", 0))
+                c["in_hit"] += u.get("prompt_cache_hit_tokens", 0)
+                c["out"] += u.get("completion_tokens", 0)
+                c["reasoning"] += (u.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0
+                c["calls"] += 1
             data = json.loads(resp["choices"][0]["message"].get("content") or "{}")
             if isinstance(data, dict):
                 data = next((v for v in data.values() if isinstance(v, list)), [])
@@ -220,9 +224,15 @@ def cost_estimate() -> str:
     double at peak (weekdays 01-04 and 06-10 UTC). An estimate: check the platform's billing."""
     now = datetime.now(timezone.utc)
     peak = now.weekday() < 5 and (1 <= now.hour < 4 or 6 <= now.hour < 10)
-    usd = (USAGE["in_miss"] * 0.15 + USAGE["in_hit"] * 0.003 + USAGE["out"] * 0.60) / 1e6 * (2 if peak else 1)
-    return (f"{USAGE['calls']} calls, {USAGE['in_miss'] + USAGE['in_hit']:,} tokens in "
-            f"({USAGE['in_hit']:,} cached), {USAGE['out']:,} out: about ${usd:.2f}{' (peak price)' if peak else ''}")
+
+    def line(u):
+        usd = (u["in_miss"] * 0.15 + u["in_hit"] * 0.003 + u["out"] * 0.60) / 1e6 * (2 if peak else 1)
+        reasoning = f" ({u['reasoning']:,} reasoning)" if u["reasoning"] else ""
+        return (f"{u['calls']} calls, {u['in_miss'] + u['in_hit']:,} tokens in ({u['in_hit']:,} cached), "
+                f"{u['out']:,} out{reasoning}: about ${usd:.3f}")
+
+    steps = "".join(f"\n  {step}: {line(u)}" for step, u in STEP_USAGE.items())
+    return line(USAGE) + (" (peak price)" if peak else "") + steps
 
 
 # ------------------------------------------------------------------------------ Steps
@@ -255,7 +265,7 @@ def classify(items, regions, batch):
     def run(chunk_ids):
         arts = [{"id": i, "outlet": items[i]["outlet"], "feed_regions": items[i]["feed_regions"],
                  "title": items[i]["title"], "description": items[i]["description"]} for i in chunk_ids]
-        out = deepseek(template.format(articles=json.dumps(arts, ensure_ascii=False), regions=region_lines), "low")
+        out = deepseek(template.format(articles=json.dumps(arts, ensure_ascii=False), regions=region_lines), "low", "sort")
         return {d.get("id"): d for d in out if isinstance(d, dict)}
 
     chunks = [list(range(len(items)))[b:b + batch] for b in range(0, len(items), batch)]
@@ -303,7 +313,7 @@ def group(items, placed, regions_by_id):
                  "title": items[i]["title"], "description": items[i]["description"]} for i in ids]
         name = SCOPE_NAMES.get(scope) or f"{PROVINCES[scope]} ({STATE_WORD} and its regions)"
         out = deepseek(template.format(articles=json.dumps(arts, ensure_ascii=False), scope=name,
-                                       topics=", ".join(TOPICS)), "low")
+                                       topics=", ".join(TOPICS)), "low", "group")
         stories, used = [], set()
         for g in out:
             sids = [i for i in dict.fromkeys(g.get("article_ids") or []) if i in ids and i not in used]
@@ -393,7 +403,7 @@ def write(items, stories, lang, qwen_url=None):
              "description": items[i]["description"]} for i in st["ids"]]} for n, st in enumerate(sts)]
         prompt = template.format(stories=json.dumps(payload, ensure_ascii=False), language=LANGUAGE_NAMES[lang])
         t = time.monotonic()
-        out = qwen(qwen_url, prompt) if qwen_url else deepseek(prompt, "none")
+        out = qwen(qwen_url, prompt) if qwen_url else deepseek(prompt, "none", "write")
         if qwen_url:
             print(f"  {lang} {scope}: {len(sts)} stories, {round(time.monotonic() - t)} s", flush=True)
         got = {w.get("story"): w for w in out if isinstance(w, dict)}
