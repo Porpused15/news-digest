@@ -374,6 +374,7 @@ def fix_slug_titles(items, stories):
     return [st for st in stories if st["ids"]]
 
 
+QWEN_PARALLEL = 4  # writing calls at once on the local server (llama-qwen runs with -np 4 -kvu)
 WRITE_CHUNK = 25  # stories per writing call: a long answer drifts (Qwen's 82-story French call slid into English)
 ENGLISH = re.compile(r"\b(the|and|with|which|said|would|were|has|have)\b", re.I)
 
@@ -385,7 +386,7 @@ def wrong_language(lang, headline, summary):
 
 def write(items, stories, lang, qwen_url=None):
     """Fills st["text"][lang] = (headline, summary, {id: note}). Calls of at most WRITE_CHUNK
-    stories from one scope: DeepSeek several at once, the local Qwen one at a time. Stories that
+    stories from one scope, several at once (the local Qwen: QWEN_PARALLEL). Stories that
     come back missing or in the wrong language get one more try, in their own smaller calls."""
     template = (PROMPTS / "write.txt").read_text(encoding="utf-8")
 
@@ -419,7 +420,7 @@ def write(items, stories, lang, qwen_url=None):
             break
         if attempt:
             print(f"  {lang}: retrying {len(todo)} missing or wrong-language stories", flush=True)
-        with ThreadPoolExecutor(1 if qwen_url else 6) as pool:
+        with ThreadPoolExecutor(QWEN_PARALLEL if qwen_url else 6) as pool:
             list(pool.map(run, chunks(todo)))
 
 
