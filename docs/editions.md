@@ -108,7 +108,8 @@ stories, the Own the Podium news eight times.)
 
 `systemd/news-editions.timer` starts `news-editions.service` at 10:05 UTC (DeepSeek's off-peak
 price starts at 10:00). The service switches the server to CODE mode, runs
-`scripts/daily_editions.sh` as jralf (Canada in English and French, then the US in English; each
+`scripts/daily_editions.sh` as jralf (DeepSeek sorts, the local Qwen groups and writes; Canada in
+English and French, then the US in English; each
 language is pushed to GitHub as soon as it's written, index last), and switches back to voice
 mode afterwards, also after a failure. Logs: `~/editions-logs/<date>-ca.log` and `-us.log`, and
 `journalctl -u news-editions`. The server pushes with a deploy key, so edition files are only

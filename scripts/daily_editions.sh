@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Daily editions run, started by news-editions.service (which switches the server to CODE mode
 # before and back to voice after). Canada (English and French), then the US (English): DeepSeek
-# sorts and groups, the local Qwen writes, and each language is pushed as soon as it's written.
+# sorts, the local Qwen groups and writes, and each language is pushed as soon as it's written.
 # The DeepSeek key comes from ~/.config/news-digest/deepseek.key (see editions_run.py).
 # Logs: ~/editions-logs/<date>-<country>.log
 set -uo pipefail
@@ -28,8 +28,8 @@ if ! curl -sf "$qwen/health" >/dev/null; then
 fi
 
 status=0
-python3 editions_run.py --qwen "$qwen" --push --note "" >>"$logs/$day-ca.log" 2>&1 || status=1
-python3 editions_run.py --country us --qwen "$qwen" --push --note "" >>"$logs/$day-us.log" 2>&1 || status=1
+python3 editions_run.py --qwen "$qwen" --grouper qwen --push --note "" >>"$logs/$day-ca.log" 2>&1 || status=1
+python3 editions_run.py --country us --qwen "$qwen" --grouper qwen --push --note "" >>"$logs/$day-us.log" 2>&1 || status=1
 tail -3 "$logs/$day-ca.log" "$logs/$day-us.log"
 find "$logs" -name '*.log' -mtime +30 -delete
 exit $status

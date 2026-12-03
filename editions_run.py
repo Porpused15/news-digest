@@ -227,7 +227,8 @@ def qwen(url: str, prompt: str, schema: dict = WRITE_SCHEMA, temperature: float 
     return []
 
 
-SORTER = {"name": "deepseek", "url": None, "fallback": None}  # set in main: who sorts and groups
+MODELS = {"sort": "deepseek", "group": "deepseek"}  # set in main (--sorter, --grouper)
+QWEN_URL = {"url": None}  # the local server (--qwen): writing, and sorting/grouping when chosen
 GROUP_FAILURES = []  # scopes left ungrouped (one story per article) after every attempt
 
 
@@ -248,15 +249,15 @@ def group_schema():
         "required": ["event", "article_ids", "topic"]}}}, "required": ["stories"]}
 
 
-def ask(prompt: str, step: str, schema: dict) -> list:
+def ask(prompt: str, step: str, schema: dict, model: str = None) -> list:
     """A sorting or grouping call: DeepSeek (low reasoning) or the local Qwen (schema, low temperature)."""
-    if SORTER["name"] == "qwen":
-        return qwen(SORTER["url"], prompt, schema, temperature=0.2)
+    if (model or MODELS[step]) == "qwen":
+        return qwen(QWEN_URL["url"], prompt, schema, temperature=0.2)
     return deepseek(prompt, "low", step)
 
 
-def workers():
-    return QWEN_PARALLEL if SORTER["name"] == "qwen" else 6
+def workers(step):
+    return QWEN_PARALLEL if MODELS[step] == "qwen" else 6
 
 
 def cost_estimate() -> str:
@@ -322,7 +323,7 @@ def classify(items, regions, batch):
     chunks = [list(range(len(items)))[b:b + batch] for b in range(0, len(items), batch)]
     print(f"Sorting {len(items)} articles in {len(chunks)} batches ...", flush=True)
     answers = {}
-    with ThreadPoolExecutor(workers()) as pool:
+    with ThreadPoolExecutor(workers("sort")) as pool:
         for a in pool.map(run, chunks):
             answers.update(a)
     return answers
@@ -365,11 +366,12 @@ def group(items, placed, regions_by_id):
         name = SCOPE_NAMES.get(scope) or f"{PROVINCES[scope]} ({STATE_WORD} and its regions)"
         prompt = template.format(articles=json.dumps(arts, ensure_ascii=False), scope=name, topics=", ".join(TOPICS))
         out = ask(prompt, "group", group_schema())
-        if not out and len(ids) > 1 and SORTER["fallback"]:
-            # DeepSeek gave no usable answer even after retrying: the local Qwen groups this scope
-            # (it matched DeepSeek's grouping on 98-99% of pairs in the comparison runs)
-            print(f"  {scope}: no grouping from DeepSeek; grouping with Qwen", flush=True)
-            out = qwen(SORTER["fallback"], prompt, group_schema(), temperature=0.2)
+        other = "deepseek" if MODELS["group"] == "qwen" else "qwen"
+        if not out and len(ids) > 1 and (QWEN_URL["url"] if other == "qwen" else api_key()):
+            # no usable answer even after retrying: the other model groups this scope (the two
+            # matched on 98-99% of grouped pairs in the comparison runs)
+            print(f"  {scope}: no grouping from {MODELS['group']}; grouping with {other}", flush=True)
+            out = ask(prompt, "group", group_schema(), model=other)
         if not out and len(ids) > 1:
             GROUP_FAILURES.append(scope)
             print(f"  WARNING {scope}: not grouped, {len(ids)} articles become single stories", flush=True)
@@ -387,7 +389,7 @@ def group(items, placed, regions_by_id):
         return stories
 
     print(f"Grouping {len(placed)} kept articles in {len(scopes)} scopes ...", flush=True)
-    with ThreadPoolExecutor(workers()) as pool:
+    with ThreadPoolExecutor(workers("group")) as pool:
         return [st for res in pool.map(run, list(scopes)) for st in res]
 
 
@@ -547,7 +549,9 @@ def main():
     ap.add_argument("--languages", default=None, help="default: en,fr for Canada, en for the US")
     ap.add_argument("--batch", type=int, default=None, help="articles per sorting call (DeepSeek 250, Qwen 40)")
     ap.add_argument("--sorter", choices=["deepseek", "qwen"], default="deepseek",
-                    help="who sorts and groups (qwen: the server given by --qwen)")
+                    help="who sorts (qwen: the server given by --qwen)")
+    ap.add_argument("--grouper", choices=["deepseek", "qwen"], default=None,
+                    help="who groups (default: the sorter)")
     ap.add_argument("--sort-only", action="store_true",
                     help="stop after grouping and save sort-<sorter>.json (nothing published); for comparing sorters")
     ap.add_argument("--sample", type=int, help="sort only this many of the articles (the same ones every time "
@@ -564,14 +568,13 @@ def main():
     if a.country == "us":
         use_us()
     langs = [x.strip() for x in (a.languages or ",".join(LANGUAGE_NAMES)).split(",") if x.strip() in LANGUAGE_NAMES]
-    if a.sorter == "qwen":
-        if not a.qwen:
-            sys.exit("--sorter qwen needs --qwen URL")
-        SORTER.update(name="qwen", url=a.qwen)
-    elif a.qwen:
-        SORTER["fallback"] = a.qwen
+    if "qwen" in (a.sorter, a.grouper) and not a.qwen:
+        sys.exit("--sorter/--grouper qwen needs --qwen URL")
+    a.grouper = a.grouper or a.sorter
+    MODELS.update(sort=a.sorter, group=a.grouper)
+    QWEN_URL["url"] = a.qwen
     batch = a.batch or (40 if a.sorter == "qwen" else 250)
-    deepseek_needed = (not a.groups and a.sorter == "deepseek") or (not a.sort_only and not a.qwen)
+    deepseek_needed = (not a.groups and "deepseek" in (a.sorter, a.grouper)) or (not a.sort_only and not a.qwen)
     if deepseek_needed and not api_key():
         sys.exit(NO_KEY)
 
@@ -648,7 +651,7 @@ def main():
     stories = fix_slug_titles(items, stories)
     for st in stories:  # (which files a story goes to was settled on all its articles)
         st["ids"] = pick_articles(items, st["ids"])
-    note = a.note if a.note is not None else f"Live test run (sorted by {a.sorter}, written by {writer}), not reviewed"
+    note = a.note if a.note is not None else f"Live test run (sorted by {a.sorter}, grouped by {a.grouper}, written by {writer}), not reviewed"
     day = OUT / date
     if day.is_dir():  # keep what this run replaces, for comparison
         dest = run_dir / f"replaced-{datetime.now(TZ).strftime('%H%M%S')}"
