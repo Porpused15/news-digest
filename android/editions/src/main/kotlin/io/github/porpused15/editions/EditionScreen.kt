@@ -642,9 +642,9 @@ private fun EditionInfo(e: Edition) {
             )
             Spacer(Modifier.height(12.dp))
             Text(
-                "Stories are selected, grouped and summarized by an AI model from the outlets' own " +
-                    "headlines and descriptions, and can contain mistakes. Each story links the original " +
-                    "articles: tap one to read it on the outlet's site.",
+                "Summaries are written by a local LLM from the outlets' own headlines and descriptions, " +
+                    "and can contain mistakes. Each story links the original articles: tap one to read it " +
+                    "on the outlet's site.",
                 style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
             Spacer(Modifier.height(16.dp))

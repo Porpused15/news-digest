@@ -318,10 +318,10 @@ fun groupByTopic(shown: List<Shown>, topicOrder: List<String>): List<Pair<String
     return topics.map { it to by.getValue(it) }
 }
 
-/** What Share sends: the headline, the summary (marked as AI-written) and every article's link. */
+/** What Share sends: the headline, the summary (noted as LLM-written) and every article's link. */
 fun Story.shareText(): String = buildString {
     append(headline).append("\n\n").append(summary)
-    append("\n\n(Summary written by AI in Digest Editions; it can contain mistakes.)")
+    append("\n\n(Summary written by a local LLM in Digest Editions; it can contain mistakes.)")
     if (articles.isNotEmpty()) {
         append("\n")
         articles.forEach { append("\n").append(it.outlet).append(": ").append(it.link) }

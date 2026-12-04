@@ -130,9 +130,9 @@ fun SettingsScreen(
             item {
                 Section("About") {
                     Text(
-                        "Each morning's edition is selected, grouped and summarized by an AI model from " +
-                            "national, local and international news feeds. Summaries can contain mistakes; every " +
-                            "story links the original articles on the outlets' sites.",
+                        "Each morning's edition is drawn from national, local and international news feeds. " +
+                            "Summaries are written by a local LLM and can contain mistakes; every story links " +
+                            "the original articles on the outlets' sites.",
                         style = MaterialTheme.typography.bodyMedium,
                     )
                     val ctx = LocalContext.current

@@ -77,7 +77,7 @@ class TriageTest {
         val text = st.shareText()
         assertTrue(text.startsWith(st.headline))
         assertTrue(text.contains(st.summary))
-        assertTrue(text.contains("written by AI"))
+        assertTrue(text.contains("written by a local LLM"))
         st.articles.forEach { assertTrue(text.contains(it.link)) }
     }
 }
