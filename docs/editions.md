@@ -104,6 +104,12 @@ does the scope become one story per article, with a WARNING line in the log. (Be
 an empty answer silently became one story per article: on Dec 3 the Canada tab had 87 single
 stories, the Own the Podium news eight times.)
 
+## Outlets that ask to be left out
+
+`blocked_domains.txt`: one domain per line (with a note of who asked and when). The next run
+doesn't fetch their feeds and drops their articles wherever else they turn up (subdomains
+included).
+
 ## Daily run (server)
 
 `systemd/news-editions.timer` starts `news-editions.service` at 10:05 UTC (DeepSeek's off-peak

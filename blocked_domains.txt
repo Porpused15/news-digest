@@ -1,0 +1,5 @@
+# Outlets that asked not to be included. One domain per line (e.g. example.com); it also covers
+# its subdomains (www.example.com, news.example.com). Takes effect at the next morning's run:
+# their feeds aren't fetched, and their articles are dropped wherever else they turn up.
+# Keep a note of who asked and when, after the domain:
+#   example.com   # asked 2027-01-15, email from their legal department

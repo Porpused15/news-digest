@@ -278,7 +278,25 @@ def cost_estimate() -> str:
 
 # ------------------------------------------------------------------------------ Steps
 
+BLOCKED_FILE = ROOT / "blocked_domains.txt"
+
+
+def blocked_domains() -> set:
+    """Outlets that asked to be left out (blocked_domains.txt): one domain per line, # comments."""
+    if not BLOCKED_FILE.exists():
+        return set()
+    lines = (l.split("#", 1)[0].strip().lower() for l in BLOCKED_FILE.read_text(encoding="utf-8").splitlines())
+    return {l for l in lines if l}
+
+
+def is_blocked(url: str, domains: set) -> bool:
+    from urllib.parse import urlsplit
+    host = (urlsplit(url).hostname or "").lower()
+    return any(host == d or host.endswith("." + d) for d in domains)
+
+
 def fetch(regions):
+    blocked = blocked_domains()
     feeds, hint = {}, {}
     for r in regions:  # regional feeds first: an article both carry keeps its region hint
         for f in r["feeds"]:
@@ -288,8 +306,16 @@ def fetch(regions):
             hint.setdefault(f["outlet"], set()).add(r["id"])
     for o, urls in NATIONAL.items():
         feeds.setdefault(o, []).extend(u for u in urls if u not in feeds.get(o, []))
+    if blocked:
+        feeds = {o: [u for u in urls if not is_blocked(u, blocked)] for o, urls in feeds.items()}
+        feeds = {o: urls for o, urls in feeds.items() if urls}
     print(f"Fetching {sum(map(len, feeds.values()))} feeds from {len(feeds)} sources ...", flush=True)
     items, errors, _ = fetching.fetch_items(feeds, 24)
+    if blocked:  # their articles carried by another outlet's feed
+        before = len(items)
+        items = [it for it in items if not is_blocked(it["link"], blocked)]
+        if before > len(items):
+            print(f"  {before - len(items)} articles from blocked outlets dropped", flush=True)
     for it in items:
         it["feed_regions"] = sorted(hint.get(it["outlet"], ()))
         it["outlet"] = brand(it["outlet"])
