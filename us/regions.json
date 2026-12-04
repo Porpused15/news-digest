@@ -639,6 +639,14 @@
     {
      "outlet": "WLRN (politics)",
      "url": "https://www.wlrn.org/government-politics.rss"
+    },
+    {
+     "outlet": "CBS Miami",
+     "url": "https://www.cbsnews.com/miami/latest/rss/main"
+    },
+    {
+     "outlet": "WPLG Local 10",
+     "url": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml"
     }
    ]
   },
@@ -1132,6 +1140,14 @@
     {
      "outlet": "KVCR",
      "url": "https://www.kvcrnews.org/local-news.rss"
+    },
+    {
+     "outlet": "KESQ",
+     "url": "https://kesq.com/feed/"
+    },
+    {
+     "outlet": "IECN",
+     "url": "https://www.iecn.com/feed/"
     }
    ]
   },
@@ -1243,6 +1259,14 @@
     {
      "outlet": "WDET",
      "url": "https://wdet.org/feed/"
+    },
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml"
+    },
+    {
+     "outlet": "WXYZ",
+     "url": "https://www.wxyz.com/news/local-news.rss"
     }
    ]
   },
@@ -1280,6 +1304,14 @@
     {
      "outlet": "PubliCola",
      "url": "https://publicola.com/feed/"
+    },
+    {
+     "outlet": "KOMO",
+     "url": "https://komonews.com/news/local.rss"
+    },
+    {
+     "outlet": "KIRO 7",
+     "url": "https://www.kiro7.com/arc/outboundfeeds/rss/?outputType=xml"
     }
    ]
   },
@@ -1561,6 +1593,10 @@
     {
      "outlet": "Central Florida Public Media",
      "url": "https://www.cfpublic.org/politics.rss"
+    },
+    {
+     "outlet": "WKMG News 6",
+     "url": "https://www.clickorlando.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml"
     }
    ]
   },
@@ -1688,6 +1724,14 @@
     {
      "outlet": "WYPR",
      "url": "https://www.wypr.org/news.rss"
+    },
+    {
+     "outlet": "CBS Baltimore",
+     "url": "https://www.cbsnews.com/baltimore/latest/rss/main"
+    },
+    {
+     "outlet": "Baltimore Banner",
+     "url": "https://www.thebaltimorebanner.com/arc/outboundfeeds/rss/"
     }
    ]
   },
@@ -1983,7 +2027,16 @@
      "fips": "06113"
     }
    ],
-   "feeds": []
+   "feeds": [
+    {
+     "outlet": "CBS Sacramento",
+     "url": "https://www.cbsnews.com/sacramento/latest/rss/main"
+    },
+    {
+     "outlet": "FOX40",
+     "url": "https://fox40.com/news/local-news/feed/"
+    }
+   ]
   },
   {
    "id": "pittsburgh",
@@ -2044,6 +2097,14 @@
     {
      "outlet": "PublicSource",
      "url": "https://www.publicsource.org/feed/"
+    },
+    {
+     "outlet": "CBS Pittsburgh",
+     "url": "https://www.cbsnews.com/pittsburgh/latest/rss/main"
+    },
+    {
+     "outlet": "TribLive",
+     "url": "https://triblive.com/feed/"
     }
    ]
   },
@@ -2174,6 +2235,14 @@
     {
      "outlet": "Signal Ohio",
      "url": "https://signalohio.org/feed/"
+    },
+    {
+     "outlet": "WCPO",
+     "url": "https://www.wcpo.com/news/local-news.rss"
+    },
+    {
+     "outlet": "Local 12",
+     "url": "https://local12.com/news/local.rss"
     }
    ]
   },
