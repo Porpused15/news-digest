@@ -1,0 +1,363 @@
+{
+ "format": 4,
+ "date": "2026-12-04",
+ "edition": "ab",
+ "name": "Alberta",
+ "scanned": 1279,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": null,
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Nouvelle carte électorale adoptée, le NPD annonce un recours",
+   "summary": "La législature albertaine a conclu sa session d'automne en adoptant 13 nouvelles lois, incluant une carte électorale controversée qui est désormais en vigueur. Le parti oppositionnel NPD prévoit déposer un recours en cour contre cette législation. La session a également été marquée par la démission de deux députés du Parti conservateur uni (PCU).",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Michelle Bellefontaine",
+     "title": "Alberta NDP set to file court challenge as UCP's electoral boundaries bill receives royal assent",
+     "link": "https://www.cbc.ca/news/canada/edmonton/alberta-legislature-fall-sitting-ends-9.7447106?cmp=rss",
+     "angle": "Se concentre sur l'assentiment royal et l'annonce du recours du NPD.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/b01fa966-7e80-4fab-9c56-748ac6870029,1796336626854/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C54%2C2048%2C1152%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Alberta legislature wraps as boundary maps now law, NDP poised for legal challenge",
+     "link": "https://calgary.citynews.ca/2026/12/03/alberta-legislature-wraps-2026/",
+     "angle": "Détaille le contexte de la session, incluant le référendum et les démissions.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Brittany Ekelund",
+     "title": "Accusations, insults continue to fly across the aisle as Alberta legislature adjourns",
+     "link": "https://www.ctvnews.ca/edmonton/article/thats-a-wrap-fall-legislature-sitting-ends-with-new-maps-ongoing-accusations-entering-election-year/",
+     "angle": "Mise sur la polémique et les insultes échangées entre les partis.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DH2P4WGTBNA75HLPUPQRZ7T3SM.png?auth=897fdd2b7116a3ac4314ce4334cce55ef6971bf5501677c14634d9de223685f2&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Two UCP MLAs resign, 13 bills passed: Alberta wraps fall sitting",
+     "link": "https://edmontonjournal.com/news/alberta-politics/alberta-ucp-ndp-fall-sitting-wraps/",
+     "angle": "Résume les faits clés : 13 lois passées et deux démissions.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2025/01/legislature.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Fin des travaux d’automne à l’Assemblée législative",
+     "link": "https://ici.radio-canada.ca/article/info/2304902/bilan-session-automne-alberta",
+     "angle": "Rapporte la fin des travaux et l'adoption de la carte électorale.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/assemblee-legislative-alberta-edmonton-8882.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Alberta s'oppose à la fusion entre Quebecor et Telus",
+   "summary": "Le gouvernement albertain a écrit au fédéral pour s'opposer au projet de rachat de Telus par Quebecor. La province craint que cette fusion n'ait des effets négatifs sur l'économie albertaine, les emplois locaux et la concurrence dans le secteur des télécommunications. L'Alberta questionne la décision d'Ottawa de laisser disparaître un quatrième opérateur national sans fil.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sammy Hudes",
+     "title": "Alberta government issues letter opposing Quebecor's potential takeover of Telus",
+     "link": "https://www.cbc.ca/news/canada/edmonton/quebecor-telus-merger-alberta-govnernment-9.7446655?cmp=rss",
+     "angle": "Détaillé les arguments économiques et de concurrence soulevés par la province.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/55dc9c98-569d-4678-af1e-76e8e36ce2f2,1796318687789/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C246%2C3872%2C2178%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Steven Chase",
+     "title": "Alberta questions why Ottawa would let fourth wireless carrier disappear",
+     "link": "https://www.theglobeandmail.com/politics/article-alberta-questions-why-ottawa-would-let-fourth-wireless-carrier/",
+     "angle": "Se focalise sur la réduction du nombre d'opérateurs nationaux à trois.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/MDIMSGD3XNHFRICF4ZO44DUIVI.jpg?auth=e51c4f29ffc68fa85c64d617c44d4b3b9155771583aa6dd26018968f5f34aec4&smart=true&width=3872&height=2581",
+     "image_credit": "Christopher Katsarov"
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le député Matt Jones démissionne de l'Assemblée législative",
+   "summary": "Matt Jones, député du Parti conservateur uni (PCU) pour Calgary-Sud-Est, a formellement démissionné de son siège à l'Assemblée législative de l'Alberta. Il avait quitté le cabinet en mai après avoir décidé de ne pas se représenter à l'élection provinciale de 2027. Sa démission intervient à la fin de la session législative d'automne.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Calgary MLA Matt Jones resigns from Alberta Legislature",
+     "link": "https://www.cbc.ca/news/canada/calgary/calgary-mla-matt-jones-resigns-from-alberta-legislature-9.7446180?cmp=rss",
+     "angle": "Annonce la démission du siège.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6677879,1773361932162/full/max/0/default.jpg?im=Crop%2Crect%3D%28135%2C40%2C1684%2C947%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Hannah Lepine",
+     "title": "Calgary MLA Matt Jones formally resigns seat as fall legislative sitting wraps up",
+     "link": "https://www.ctvnews.ca/calgary/article/calgary-mla-matt-jones-formally-resigns-seat-as-fall-legislative-sitting-wraps-up/",
+     "angle": "Précise que la démission est formelle et coïncide avec la fin de la session.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/RO7ABC5LFRAFHAB4WNCGTG5SZI.jpg?auth=f6c21d382fb7a2f676d1662a76a1311cd7aaafad59adcdc71cf844676afa3f4f&smart=true&width=1865&height=1049",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Former cabinet minister Matt Jones resigns seat in Alberta legislature",
+     "link": "https://globalnews.ca/news/12177576/matt-jones-alberta-legislature-resignation/",
+     "angle": "Ajoute le contexte de son départ du cabinet et sa décision de ne pas se représenter.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/27bc0c42265ea622ae827b9bb831dc099aa9dd95f7933efd3ee8745e2dd65e87.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Matt Jones n’est plus député à l’Assemblée législative de l’Alberta",
+     "link": "https://ici.radio-canada.ca/article/info/2304714/demission-assemblee-legislative-pcu-circonscription-calgary-sud-est",
+     "angle": "Confirme la fin de sa représentation pour la circonscription de Calgary-Sud-Est.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/expansion-hopital-calgary-crise-personnel-soins-urgence-alberta-1747.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Calgary UCP MLA steps down days after AGM",
+     "link": "https://calgaryherald.com/news/calgary-ucp-mla-steps-down-days-after-agm/",
+     "angle": "Situe la démission quelques jours après une assemblée générale des membres.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/matt-jones.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "1 700 hospitalisations et 77 décès liés à la grippe en Alberta",
+   "summary": "Les derniers chiffres provinciaux indiquent que 1 700 personnes ont été hospitalisées et 77 Albertains sont décédés de l'influenza depuis le début de la saison grippale. Le bilan a augmenté de 19 décès supplémentaires selon les données les plus récentes.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Stephen Hunt",
+     "title": "1,700 people have been hospitalized across Alberta so far this flu season, with 77 deaths",
+     "link": "https://www.ctvnews.ca/calgary/article/1700-people-have-been-hospitalized-across-alberta-so-far-this-flu-season-with-77-deaths/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/7V4PHLG4JLO5HD6ZLEWTESMY7Y.jpg?auth=5b405c0b11bf2470f5fe7d93a643a1a2e3fe45c2fc38329686bcb4b173c0f9c4&smart=true&width=1020&height=574",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Lobbying accru autour des nouvelles règles minières pour le charbon",
+   "summary": "Alors que l'Alberta prépare le dévoilement d'un nouveau cadre pour l'exploitation minière du charbon, les groupes de partisans et d'opposants intensifient leurs efforts de lobbying. Ils cherchent à influencer les décisions futures concernant le développement dans les montagnes Rocheuses.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Mark Villani",
+     "title": "Coal lobbying heats up on both sides of Alberta debate as province prepares new mining rules",
+     "link": "https://www.ctvnews.ca/calgary/article/coal-lobbying-heats-up-on-both-sides-of-alberta-debate-as-province-prepares-new-mining-rules/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/MC47X4U5CRGOVP7QEEFK4SFZDQ.JPG?auth=ba6107d7f08c50871a2f37d6547bb3e1d30f4aa8f609847807c4f2cbcd811d5e&smart=true&width=4000&height=2297",
+     "image_credit": "Jeff McIntosh"
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Bibliothèque de Calgary centralise les livres restreints par le projet de loi 28",
+   "summary": "La bibliothèque publique de Calgary met en œuvre les restrictions imposées par le gouvernement albertain via le projet de loi 28. À partir du 1er janvier, certains livres et matériaux ne seront plus disponibles à la consultation libre sur les étagères. Ces éléments seront regroupés dans un seul emplacement et soumis à un système de réservation.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Kevin Green",
+     "title": "Calgary library to move restricted books to one location under Bill 28",
+     "link": "https://www.ctvnews.ca/calgary/article/calgary-library-to-move-restricted-books-to-one-location-under-bill-28/",
+     "angle": "Explique la fin de la consultation libre et le regroupement des matériaux.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LH5FDCFA6FBDZM3XIZDFO3Q6GM.jpeg?auth=e7c197ce2bf28e664947b06b12b0507361393b5c315b57808e80de7063ac7bfc&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Calgary Public Library introduces holds-only access for provincially restricted materials in 2027",
+     "link": "https://calgaryherald.com/news/alberta-politics/calgary-public-library-access-provincially-restricted-materials/",
+     "angle": "Précise l'introduction d'un accès sur réservation pour les matériaux restreints en 2027.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/Central_Library008.Ca-copy.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Loi sur les pipelines gaziers adoptée avec le soutien de TC Énergie",
+   "summary": "La législature albertaine a adopté une loi qui accorde à la province plus de pouvoir sur la planification et la construction de pipelines de gaz naturel. Cette adoption a permis d'éviter un conflit avec TC Énergie, qui a apporté son soutien au projet de loi. La demande en gaz augmente avec le boom des sables bitumineux et des centres de données.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lauren Krugel",
+     "title": "Alberta pipeline bill passes in legislature, gets support from TC, Canadian Utilities",
+     "link": "https://www.cbc.ca/news/canada/calgary/alberta-pipeline-bill-passes-in-legislature-gets-support-from-tc-canadian-utilities-9.7446352?cmp=rss",
+     "angle": "Mentionne le soutien de TC et de Canadian Utilities et la fin du différend.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8afee797-7274-4a73-9d44-69e9a17f7276,1796313996856/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C338%2C6500%2C3656%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La tension retombe entre le gouvernement albertain et TC Énergie",
+     "link": "https://ici.radio-canada.ca/article/info/2304897/gazoduc-pipeline-energie",
+     "angle": "Confirme la détente des tensions entre le gouvernement et TC Énergie.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/videojournal/16x9/vjcb-gnl-gaz-naturel-liquefie-19526.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Début lent du programme d'examens médicaux sans ordonnance",
+   "summary": "Le nouveau programme albertain permettant aux patients de payer des examens médicaux sans ordonnance médicale a connu un démarrage difficile. Aucune des quelque 20 cliniques interrogées par La Presse canadienne n'offre encore ce service.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Dayne Patterson",
+     "title": "Alberta's fast-track self-referral medical test pay plan off to sluggish start",
+     "link": "https://www.cbc.ca/news/canada/calgary/pay-for-medical-tests-slow-start-9.7446441?cmp=rss",
+     "angle": "Signale le démarrage laborieux du programme dans les cliniques.",
+     "also_in": [
+      "CTV News"
+     ],
+     "image": "https://i.cbc.ca/ais/1.3066549,1713288511000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C620%2C348%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Examens médicaux sans ordonnance : un lent départ en Alberta",
+     "link": "https://ici.radio-canada.ca/article/info/2304875/alberta-imagerie-medicale-prive-attente",
+     "angle": "Fournit le chiffre spécifique des cliniques sondées qui ne proposent pas le service.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ahs-pancarte-calgary-health-sante.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Projet Quest de Shell lié à des séismes en Alberta",
+   "summary": "Une étude associe le projet de captage de carbone Quest de Shell à des séismes records dans le centre de l'Alberta.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Captage de carbone : le projet Quest de Shell à l’origine de séismes en Alberta",
+     "link": "https://ici.radio-canada.ca/article/info/2304504/projet-quest-shell-carbone-seismes",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/shell-scotford.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Alberta demande à Ottawa de réguler le tourisme à Banff et Jasper",
+   "summary": "L'Alberta demande au gouvernement fédéral d'intervenir sur la concentration du marché touristique à Banff et Jasper. La province s'inquiète de la « americanisation » des parcs nationaux et vise le monopole d'une entreprise américaine sur les attractions touristiques.",
+   "articles": [
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Province takes aim at American company’s monopoly on Banff-Jasper sightseeing attractions",
+     "link": "https://calgaryherald.com/news/alberta-politics/province-american-company-monopoly-banff-jasper-sightseeing-attractions/",
+     "angle": "Se concentre sur la prise de visée du monopole d'une entreprise américaine.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/gondola-goldola-copy.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Hub",
+     "author": "Falice Chin",
+     "title": "Alberta asks Ottawa to tackle tourism market concentration in Banff and Jasper amid concerns over the ‘Americanization’ of national parks",
+     "link": "https://thehub.ca/2026/12/03/alberta-asks-ottawa-to-tackle-tourism-market-concentration-in-banff-and-jasper-amid-concerns-over-the-americanization-of-national-parks/",
+     "angle": "Mentionne la demande à Ottawa et les craintes liées à l'americanisation.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Première Nation poursuit son combat contre la loi sur la souveraineté",
+   "summary": "La Première Nation Onion Lake Cree affirme qu'elle n'a pas terminé de contester la loi sur la souveraineté de l'Alberta. Cette décision survient malgré un récent jugement d'un juge qui a donné raison au gouvernement provincial dans une demande d'injonction.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Alex Antoneshyn",
+     "title": "Injunction defeat doesn’t mean end of First Nation’s fight against Alberta’s sovereignty act",
+     "link": "https://www.ctvnews.ca/edmonton/article/injunction-defeat-doesnt-mean-end-of-first-nations-fight-against-albertas-sovereignty-act/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QDFPH6A2FFH2TIBTZJVTVJM6K4.jpg?auth=a66e567d7eb9c572367f88bdbb60798b951192f0d6aca094dcc97b2826d24209&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Danielle Smith discute du train à grande vitesse",
+   "summary": "Danielle Smith a discuté du projet de train à grande vitesse reliant Calgary et Edmonton.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Danielle Smith et le train à grande vitesse",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10826349/danielle-smith-et-train-a-grande-vitesse",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/danielle-smith-et-le-train-a-grande-vitesse-precede-lors-de-son-entrevue-de-fin-dannee.png",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
