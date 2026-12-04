@@ -12,10 +12,15 @@ day=$(date +%F)
 qwen=http://127.0.0.1:8090
 
 # Start from the published state. A failed pull (local changes) stops here rather than
-# publishing on top of something unexpected.
-if ! git pull -q --rebase; then
-    echo "git pull failed; local changes:"; git status --short | head -20
-    exit 1
+# publishing on top of something unexpected. Then start again from the pulled copy of this
+# script: bash reads a script as it runs, so without the restart a change to this file would
+# only take effect the day after it was pulled.
+if [ "${1:-}" != "--pulled" ]; then
+    if ! git pull -q --rebase; then
+        echo "git pull failed; local changes:"; git status --short | head -20
+        exit 1
+    fi
+    exec "$0" --pulled
 fi
 
 # mode-code has just started the model; wait for it (up to 15 minutes).
