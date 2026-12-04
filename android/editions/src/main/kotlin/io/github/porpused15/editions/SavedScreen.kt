@@ -33,6 +33,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
 
@@ -44,6 +45,7 @@ private val GUTTER = 20.dp
 fun SavedScreen(reading: Reading, onOpen: (String) -> Unit, onBack: () -> Unit) {
     val snackbar = remember { SnackbarHostState() }
     val scope = rememberCoroutineScope()
+    val context = LocalContext.current
     fun remove(item: SavedItem) {
         val before = reading.change { it.unsave(item.key) }
         scope.launch {
@@ -87,7 +89,10 @@ fun SavedScreen(reading: Reading, onOpen: (String) -> Unit, onBack: () -> Unit) 
                             style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant,
                             modifier = Modifier.padding(top = 14.dp),
                         )
-                        StoryHeadline(item.story, open) { open = !open }
+                        StoryHeadline(
+                            item.story, open, { open = !open },
+                            menu = listOf("Share" to { shareStory(context, item.story) }, "Remove" to { remove(item) }),
+                        )
                         AnimatedVisibility(open) {
                             StoryDetail(item.story, onOpen) { a -> ArticleLink(a, onOpen) }
                         }

@@ -9,6 +9,7 @@ import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeUp
 import androidx.compose.ui.test.swipeLeft
+import androidx.compose.ui.test.longClick
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onAllNodesWithText
@@ -110,6 +111,20 @@ class ScreenshotTest {
         assertEquals(listOf(first.key), t.saved.map { it.key })
         compose.onAllNodesWithText(first.story.headline).assertCountEquals(0)
         compose.onRoot().captureRoboImage("build/outputs/roborazzi/edition_after_swipe.png")
+    }
+
+    /** Long press on a headline: Read later, Share, Not interested. */
+    @Test fun storyMenu() {
+        compose.setContent {
+            CompositionLocalProvider(LocalInspectionMode provides true, LocalAsyncImagePreviewHandler provides fakeImages) {
+                EditionsTheme(false) { edition(ui) }
+            }
+        }
+        val first = Triage().shown(e.date, e.sections[0], StoryFilter.All)[0]
+        compose.onNodeWithText(first.story.headline).performTouchInput { longClick() }
+        compose.waitForIdle()
+        compose.onNodeWithText("Share").assertExists()
+        compose.onRoot().captureRoboImage("build/outputs/roborazzi/edition_story_menu.png")
     }
 
     @Test fun readLaterScreen() = shot("read_later", true) {

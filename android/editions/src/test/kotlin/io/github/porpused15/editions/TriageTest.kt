@@ -71,4 +71,13 @@ class TriageTest {
         val t = Triage().readLater(first.key, date, "Ontario", first.story).hideArticle("k")
         assertEquals(t, json.decodeFromString<Triage>(json.encodeToString(Triage.serializer(), t)))
     }
+
+    @Test fun shareTextHasSummaryAiNoteAndEveryLink() {
+        val st = Triage().shown(date, on, StoryFilter.All).first { it.story.articles.size > 1 }.story
+        val text = st.shareText()
+        assertTrue(text.startsWith(st.headline))
+        assertTrue(text.contains(st.summary))
+        assertTrue(text.contains("written by AI"))
+        st.articles.forEach { assertTrue(text.contains(it.link)) }
+    }
 }

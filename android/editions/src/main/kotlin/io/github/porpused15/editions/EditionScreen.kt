@@ -1,6 +1,9 @@
 package io.github.porpused15.editions
 
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.material.icons.filled.MoreVert
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -358,12 +361,16 @@ private fun TopicHeading(topic: String) {
 @Composable
 private fun StoryRow(sh: Shown, date: String, s: Section, onOpen: (String) -> Unit, r: Reading, undo: Undoable) {
     var open by rememberSaveable(sh.key) { mutableStateOf(false) }
-    Swipeable(
-        onLeft = { undo("Saved to Read later", r.change { it.readLater(sh.key, date, s.label, sh.story) }) },
-        onRight = { undo("Removed: not interested", r.change { it.notInterested(sh.key) }) },
-    ) {
+    val context = LocalContext.current
+    val later = { undo("Saved to Read later", r.change { it.readLater(sh.key, date, s.label, sh.story) }) }
+    val notInterested = { undo("Removed: not interested", r.change { it.notInterested(sh.key) }) }
+    Swipeable(onLeft = later, onRight = notInterested) {
         Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background)) {
-            StoryHeadline(sh.story, open) { open = !open }
+            StoryHeadline(
+                sh.story, open, { open = !open },
+                menu = listOf("Read later" to later, "Share" to { shareStory(context, sh.story) },
+                    "Not interested" to notInterested),
+            )
             AnimatedVisibility(open) {
                 StoryDetail(sh.story, onOpen) { a ->
                     val k = articleKey(sh.key, a)
@@ -378,20 +385,53 @@ private fun StoryRow(sh: Shown, date: String, s: Section, onOpen: (String) -> Un
     }
 }
 
+/** A headline row: tap opens or closes the story; long press (or ⋮ once open) shows [menu]. */
 @Composable
-internal fun StoryHeadline(story: Story, open: Boolean, onToggle: () -> Unit) {
-    Row(
-        Modifier.fillMaxWidth().clickable(onClick = onToggle).padding(vertical = 12.dp),
-        verticalAlignment = Alignment.Top,
-    ) {
-        Text(story.headline, style = Type.rowHeadline, modifier = Modifier.weight(1f))
-        Icon(
-            if (open) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown,
-            contentDescription = if (open) "Close" else "Open",
-            tint = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(start = 8.dp, top = 2.dp),
-        )
+internal fun StoryHeadline(
+    story: Story,
+    open: Boolean,
+    onToggle: () -> Unit,
+    menu: List<Pair<String, () -> Unit>> = emptyList(),
+) {
+    var showMenu by remember { mutableStateOf(false) }
+    Box {
+        Row(
+            Modifier.fillMaxWidth()
+                .combinedClickable(
+                    onClick = onToggle,
+                    onLongClick = if (menu.isEmpty()) null else ({ showMenu = true }),
+                    onLongClickLabel = "Story options",
+                )
+                .padding(vertical = 12.dp),
+            verticalAlignment = Alignment.Top,
+        ) {
+            Text(story.headline, style = Type.rowHeadline, modifier = Modifier.weight(1f))
+            if (open && menu.isNotEmpty()) {
+                Icon(
+                    Icons.Filled.MoreVert, contentDescription = "Story options",
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(start = 8.dp, top = 2.dp).clickable { showMenu = true },
+                )
+            }
+            Icon(
+                if (open) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown,
+                contentDescription = if (open) "Close" else "Open",
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(start = 8.dp, top = 2.dp),
+            )
+        }
+        DropdownMenu(showMenu, { showMenu = false }, Modifier.align(Alignment.TopEnd)) {
+            menu.forEach { (label, action) -> DropdownMenuItem({ Text(label) }, { showMenu = false; action() }) }
+        }
     }
+}
+
+/** The phone's share sheet with the story as text (shareText). */
+internal fun shareStory(context: android.content.Context, story: Story) {
+    val send = android.content.Intent(android.content.Intent.ACTION_SEND).setType("text/plain")
+        .putExtra(android.content.Intent.EXTRA_SUBJECT, story.headline)
+        .putExtra(android.content.Intent.EXTRA_TEXT, story.shareText())
+    context.startActivity(android.content.Intent.createChooser(send, null))
 }
 
 /** An opened story: picture with its credit, summary, then each outlet's article. */
