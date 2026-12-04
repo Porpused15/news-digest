@@ -517,8 +517,8 @@ internal fun Modifier.scrollIndicator(state: LazyListState): Modifier {
         if (alpha == 0f || visible.isEmpty() || visible.size >= total) return@drawWithContent
         val first = state.firstVisibleItemIndex + state.firstVisibleItemScrollOffset / visible.first().size.coerceAtLeast(1).toFloat()
         val fraction = (first / (total - visible.size).coerceAtLeast(1)).coerceIn(0f, 1f)
-        val thumb = 24.dp.toPx()  // one size throughout: only its position moves
-        val w = 2.dp.toPx()
+        val thumb = 32.dp.toPx()  // a small pill, one size throughout: only its position moves
+        val w = 4.dp.toPx()
         drawRoundRect(
             color.copy(alpha = 0.6f * alpha),
             topLeft = Offset(size.width - w - 3.dp.toPx(), (size.height - thumb) * fraction),
