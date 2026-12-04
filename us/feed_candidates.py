@@ -84,7 +84,7 @@ METROS = {
     "baltimore": {"WYPR": "https://www.wypr.org/news.rss"},
     "st-louis": {"St. Louis Public Radio": "https://www.stlpr.org/news.rss"},
     "san-antonio": {"San Antonio Report": "https://sanantonioreport.org/feed/", "Texas Public Radio": "https://www.tpr.org/government-politics.rss"},
-    "austin": {"KUT": "https://www.kut.org/news.rss", "KUT (politics)": "https://www.kut.org/politics.rss", "Austin Monitor": "https://austinmonitor.com/feed/"},
+    "austin": {"KUT": "https://www.kut.org/austin.rss", "KUT (politics)": "https://www.kut.org/politics.rss", "KXAN": "https://www.kxan.com/news/local/austin/feed/"},
     "portland": {"OPB": "https://www.opb.org/arc/outboundfeeds/rss/?outputType=xml",
                  "Willamette Week": "https://www.wweek.com/feed/"},
     "sacramento": {"CapRadio": "https://www.capradio.org/rss/"},
