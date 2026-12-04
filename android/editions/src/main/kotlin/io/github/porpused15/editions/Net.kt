@@ -22,6 +22,10 @@ class HttpError(val code: Int) : IOException("HTTP $code")
 /** A file's text, and whether it came from the phone's saved copy (no connection). */
 private data class Body(val code: Int, val text: String, val saved: Boolean)
 
+/** Folders and file names of the published editions: letters, digits, dot, dash, underscore. */
+fun safePath(path: String): Boolean =
+    path.split('/').all { it.isNotEmpty() && it != "." && it != ".." && it.all { c -> c.isLetterOrDigit() || c in "._-" } }
+
 object Net {
     /** Saved copies of everything downloaded, for reading offline. Set by [init]. */
     private var store: File? = null
@@ -35,6 +39,9 @@ object Net {
      * one. raw.githubusercontent.com caches for minutes; the query string skips that.
      */
     private suspend fun get(path: String): Body = withContext(Dispatchers.IO) {
+        // Parts of the path (dates, region ids) come from downloaded lists: only plain names,
+        // so a bad list can't make the saved copy land outside the store.
+        if (!safePath(path)) throw IOException("unexpected path $path")
         val saved = store?.let { File(it, path) }
         try {
             val c = URL("$BASE$path?t=${System.currentTimeMillis()}").openConnection() as HttpURLConnection

@@ -81,3 +81,17 @@ class TriageTest {
         st.articles.forEach { assertTrue(text.contains(it.link)) }
     }
 }
+
+class SafePathTest {
+    @Test fun editionPathsAreSafe() {
+        assertTrue(safePath("editions/2026-12-04/en/ottawa-gatineau.json"))
+        assertTrue(safePath("editions-us/index.json"))
+    }
+
+    @Test fun traversalAndOddNamesAreNot() {
+        assertFalse(safePath("editions/../shared_prefs/editions.xml"))
+        assertFalse(safePath("editions//x.json"))
+        assertFalse(safePath("/etc/passwd"))
+        assertFalse(safePath("editions/2026-12-04/en/a b.json"))
+    }
+}

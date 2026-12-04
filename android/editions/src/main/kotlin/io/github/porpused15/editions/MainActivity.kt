@@ -26,6 +26,9 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 
+/** The privacy policy (docs/privacy.md), as GitHub shows it. */
+const val PRIVACY_URL = "https://github.com/Porpused15/news-digest/blob/main/docs/privacy.md"
+
 class MainActivity : ComponentActivity() {
     private val vm: AppViewModel by viewModels()
 
@@ -99,6 +102,7 @@ class MainActivity : ComponentActivity() {
                             onEdition = { nav.navigate("picker") { launchSingleTop = true } },
                             onTheme = vm::setTheme,
                             onNotify = { on -> vm.setNotify(on); if (on) requestNotifyPermission() },
+                            onPrivacy = { openLink(PRIVACY_URL, dark) },
                         )
                     }
                     composable("picker") {

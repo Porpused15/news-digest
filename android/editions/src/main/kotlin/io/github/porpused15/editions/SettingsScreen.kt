@@ -48,6 +48,7 @@ fun SettingsScreen(
     onEdition: () -> Unit,
     onTheme: (String) -> Unit,
     onNotify: (Boolean) -> Unit,
+    onPrivacy: () -> Unit = {},
 ) {
     Scaffold(
         topBar = {
@@ -139,6 +140,12 @@ fun SettingsScreen(
                         runCatching { ctx.packageManager.getPackageInfo(ctx.packageName, 0) }.getOrNull()
                             ?.let { "Version ${it.versionName} (${PackageInfoCompat.getLongVersionCode(it)})" }
                     }
+                    Spacer(Modifier.height(12.dp))
+                    Text(
+                        "Privacy policy", style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.clickable(onClick = onPrivacy).padding(vertical = 4.dp),
+                    )
                     if (version != null) {
                         Spacer(Modifier.height(12.dp))
                         Text(version, style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant)
