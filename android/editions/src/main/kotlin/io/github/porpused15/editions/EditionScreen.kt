@@ -2,7 +2,6 @@ package io.github.porpused15.editions
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
-import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
@@ -10,8 +9,6 @@ import androidx.compose.animation.core.tween
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.material.icons.filled.KeyboardArrowDown
-import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.SwipeToDismissBox
@@ -329,9 +326,10 @@ private fun SectionPage(
                 modifier = Modifier.padding(vertical = 32.dp),
             )
         }
+        val leadKey = shown.firstOrNull()?.key.takeIf { filter == StoryFilter.All }
         groups.forEach { (topic, stories) ->
             if (topic.isNotBlank()) item(key = "topic:$topic") { TopicHeading(topic) }
-            items(stories, key = { it.key }) { sh -> StoryRow(sh, d.date, s, onOpen, reading, undo) }
+            items(stories, key = { it.key }) { sh -> StoryRow(sh, sh.key == leadKey, d.date, s, onOpen, reading, undo) }
         }
         item(key = "footer") {
             Text(
@@ -355,24 +353,25 @@ private fun TopicHeading(topic: String) {
 }
 
 /**
- * A story as one headline. Tap: the summary, picture and articles open under it. Swipe left:
- * read later; swipe right: not interested. Both take it off today's list, with Undo.
+ * A story: headline, picture and summary. Tap it and its articles drop down under it (tap again
+ * to fold them). Swipe left: read later; swipe right: not interested; both with Undo.
+ * Long press for the same plus Share.
  */
 @Composable
-private fun StoryRow(sh: Shown, date: String, s: Section, onOpen: (String) -> Unit, r: Reading, undo: Undoable) {
+private fun StoryRow(sh: Shown, lead: Boolean, date: String, s: Section, onOpen: (String) -> Unit, r: Reading, undo: Undoable) {
     var open by rememberSaveable(sh.key) { mutableStateOf(false) }
     val context = LocalContext.current
     val later = { undo("Saved to Read later", r.change { it.readLater(sh.key, date, s.label, sh.story) }) }
     val notInterested = { undo("Removed: not interested", r.change { it.notInterested(sh.key) }) }
     Swipeable(onLeft = later, onRight = notInterested) {
         Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background)) {
-            StoryHeadline(
-                sh.story, open, { open = !open },
+            StoryCard(
+                sh.story, lead, { open = !open },
                 menu = listOf("Read later" to later, "Share" to { shareStory(context, sh.story) },
                     "Not interested" to notInterested),
             )
             AnimatedVisibility(open) {
-                StoryDetail(sh.story, onOpen) { a ->
+                StoryArticles(sh.story) { a ->
                     val k = articleKey(sh.key, a)
                     ArticleSwipes(
                         onLeft = { undo("Article saved to Read later", r.change { it.readArticleLater(k, date, s.label, sh.story, a) }) },
@@ -385,44 +384,58 @@ private fun StoryRow(sh: Shown, date: String, s: Section, onOpen: (String) -> Un
     }
 }
 
-/** A headline row: tap opens or closes the story; long press (or ⋮ once open) shows [menu]. */
+/**
+ * Headline, picture and summary. The tab's lead story gets a large headline and a full-width
+ * picture with its credit; the others a thumbnail beside the headline. Tap: [onToggle];
+ * long press: [menu].
+ */
 @Composable
-internal fun StoryHeadline(
+internal fun StoryCard(
     story: Story,
-    open: Boolean,
+    lead: Boolean,
     onToggle: () -> Unit,
     menu: List<Pair<String, () -> Unit>> = emptyList(),
 ) {
     var showMenu by remember { mutableStateOf(false) }
+    val pic = story.picture
     Box {
-        Row(
+        Column(
             Modifier.fillMaxWidth()
                 .combinedClickable(
                     onClick = onToggle,
+                    onClickLabel = "Show or hide the articles",
                     onLongClick = if (menu.isEmpty()) null else ({ showMenu = true }),
                     onLongClickLabel = "Story options",
                 )
-                .padding(vertical = 12.dp),
-            verticalAlignment = Alignment.Top,
+                .padding(vertical = 20.dp),
         ) {
-            Text(story.headline, style = Type.rowHeadline, modifier = Modifier.weight(1f))
-            if (open && menu.isNotEmpty()) {
-                Icon(
-                    Icons.Filled.MoreVert, contentDescription = "Story options",
-                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier.padding(start = 8.dp, top = 2.dp).clickable { showMenu = true },
-                )
+            if (lead || pic == null) {
+                Text(story.headline, style = if (lead) Type.leadHeadline else Type.headline)
+            } else {
+                // a thumbnail beside the headline keeps a long list compact
+                Row(verticalAlignment = Alignment.Top) {
+                    Text(story.headline, style = Type.headline, modifier = Modifier.weight(1f))
+                    StoryPicture(pic, Modifier.padding(start = 14.dp, top = 4.dp).size(88.dp))
+                }
             }
-            Icon(
-                if (open) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown,
-                contentDescription = if (open) "Close" else "Open",
-                tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(start = 8.dp, top = 2.dp),
-            )
+            Spacer(Modifier.height(8.dp))
+            Text(story.summary, style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (lead && pic != null) {
+                Spacer(Modifier.height(16.dp))
+                StoryPicture(pic, Modifier.fillMaxWidth().aspectRatio(16f / 9f), credit = true)
+            }
         }
         DropdownMenu(showMenu, { showMenu = false }, Modifier.align(Alignment.TopEnd)) {
             menu.forEach { (label, action) -> DropdownMenuItem({ Text(label) }, { showMenu = false; action() }) }
         }
+    }
+}
+
+/** What drops down when a story is tapped: each outlet's article. */
+@Composable
+internal fun StoryArticles(story: Story, article: @Composable (Article) -> Unit) {
+    Column(Modifier.fillMaxWidth().padding(bottom = 16.dp)) {
+        story.articles.forEach { a -> key(a.link) { article(a) } }
     }
 }
 
@@ -432,20 +445,6 @@ internal fun shareStory(context: android.content.Context, story: Story) {
         .putExtra(android.content.Intent.EXTRA_SUBJECT, story.headline)
         .putExtra(android.content.Intent.EXTRA_TEXT, story.shareText())
     context.startActivity(android.content.Intent.createChooser(send, null))
-}
-
-/** An opened story: picture with its credit, summary, then each outlet's article. */
-@Composable
-internal fun StoryDetail(story: Story, onOpen: (String) -> Unit, article: @Composable (Article) -> Unit) {
-    Column(Modifier.fillMaxWidth().padding(bottom = 16.dp)) {
-        story.picture?.let { pic ->
-            StoryPicture(pic, Modifier.fillMaxWidth().aspectRatio(16f / 9f), credit = true)
-            Spacer(Modifier.height(12.dp))
-        }
-        Text(story.summary, style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Spacer(Modifier.height(10.dp))
-        story.articles.forEach { a -> key(a.link) { article(a) } }
-    }
 }
 
 /** Sideways swipes on a story: left [onLeft] (read later), right [onRight] (not interested). */

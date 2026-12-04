@@ -49,8 +49,6 @@ object Type {
     val pageTitle = TextStyle(fontFamily = Serif, fontSize = 34.sp, lineHeight = 40.sp)
     val leadHeadline = TextStyle(fontFamily = Serif, fontWeight = FontWeight.Bold, fontSize = 30.sp, lineHeight = 35.sp)
     val headline = TextStyle(fontFamily = Serif, fontWeight = FontWeight.Bold, fontSize = 22.sp, lineHeight = 27.sp)
-    /** A headline in the list: smaller, so a screen holds enough of them to scan. */
-    val rowHeadline = TextStyle(fontFamily = Serif, fontWeight = FontWeight.Bold, fontSize = 19.sp, lineHeight = 24.sp)
     val summary = TextStyle(fontFamily = Serif, fontSize = 17.sp, lineHeight = 25.sp)
     val sectionHeading = TextStyle(fontWeight = FontWeight.Bold, fontSize = 20.sp, lineHeight = 26.sp)
     val kicker = TextStyle(fontWeight = FontWeight.Medium, fontSize = 12.sp, lineHeight = 16.sp, letterSpacing = 0.8.sp)

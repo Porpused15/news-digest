@@ -10,6 +10,9 @@ import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeUp
 import androidx.compose.ui.test.swipeLeft
 import androidx.compose.ui.test.longClick
+import androidx.compose.ui.test.hasScrollToIndexAction
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onAllNodesWithText
@@ -82,14 +85,16 @@ class ScreenshotTest {
         compose.onRoot().captureRoboImage("build/outputs/roborazzi/edition_scrolled.png")
     }
 
-    /** A story opened: summary, picture and its articles under the headline. */
+    /** A story tapped: its articles drop down under the summary. */
     @Test fun editionStoryOpen() {
         compose.setContent {
             CompositionLocalProvider(LocalInspectionMode provides true, LocalAsyncImagePreviewHandler provides fakeImages) {
                 EditionsTheme(false) { edition(ui) }
             }
         }
-        compose.onAllNodesWithContentDescription("Open")[0].performClick()
+        val first = Triage().shown(e.date, e.sections[0], StoryFilter.All)[1]
+        compose.onNode(hasScrollToIndexAction()).performScrollToNode(hasText(first.story.headline))
+        compose.onNodeWithText(first.story.headline).performClick()
         compose.waitForIdle()
         compose.onRoot().captureRoboImage("build/outputs/roborazzi/edition_story_open.png")
     }

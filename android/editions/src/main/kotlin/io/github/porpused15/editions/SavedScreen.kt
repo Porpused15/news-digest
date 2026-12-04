@@ -87,15 +87,13 @@ fun SavedScreen(reading: Reading, onOpen: (String) -> Unit, onBack: () -> Unit) 
                         Text(
                             "${item.section} · ${shortDate(item.date)}" + if (item.oneArticle) " · one article" else "",
                             style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.padding(top = 14.dp),
+                            modifier = Modifier.padding(top = 16.dp),
                         )
-                        StoryHeadline(
-                            item.story, open, { open = !open },
+                        StoryCard(
+                            item.story, lead = false, { open = !open },
                             menu = listOf("Share" to { shareStory(context, item.story) }, "Remove" to { remove(item) }),
                         )
-                        AnimatedVisibility(open) {
-                            StoryDetail(item.story, onOpen) { a -> ArticleLink(a, onOpen) }
-                        }
+                        AnimatedVisibility(open) { StoryArticles(item.story) { a -> ArticleLink(a, onOpen) } }
                         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     }
                 }
