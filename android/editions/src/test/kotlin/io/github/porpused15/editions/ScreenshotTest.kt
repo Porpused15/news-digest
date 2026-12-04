@@ -8,6 +8,16 @@ import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeUp
+import androidx.compose.ui.test.swipeLeft
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onAllNodesWithContentDescription
+import androidx.compose.ui.test.assertCountEquals
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import org.junit.Assert.assertEquals
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import coil3.ColorImage
 import coil3.annotation.ExperimentalCoilApi
@@ -69,6 +79,44 @@ class ScreenshotTest {
         compose.onRoot().performTouchInput { swipeUp(startY = bottom * 0.8f, endY = bottom * 0.3f) }
         compose.waitForIdle()
         compose.onRoot().captureRoboImage("build/outputs/roborazzi/edition_scrolled.png")
+    }
+
+    /** A story opened: summary, picture and its articles under the headline. */
+    @Test fun editionStoryOpen() {
+        compose.setContent {
+            CompositionLocalProvider(LocalInspectionMode provides true, LocalAsyncImagePreviewHandler provides fakeImages) {
+                EditionsTheme(false) { edition(ui) }
+            }
+        }
+        compose.onAllNodesWithContentDescription("Open")[0].performClick()
+        compose.waitForIdle()
+        compose.onRoot().captureRoboImage("build/outputs/roborazzi/edition_story_open.png")
+    }
+
+    /** Swipe left: the story goes to Read later and off the list; Undo is offered. */
+    @Test fun swipeLeftSavesForLater() {
+        var t by mutableStateOf(Triage())
+        compose.setContent {
+            CompositionLocalProvider(LocalInspectionMode provides true, LocalAsyncImagePreviewHandler provides fakeImages) {
+                EditionsTheme(false) {
+                    EditionScreen(ui, SnackbarHostState(), {}, {}, { _, _ -> }, {}, {},
+                        reading = Reading(t, { change -> val before = t; t = change(t); before }, { t = it }))
+                }
+            }
+        }
+        val first = Triage().shown(e.date, e.sections[0], StoryFilter.All)[0]
+        compose.onNodeWithText(first.story.headline).performTouchInput { swipeLeft() }
+        compose.waitForIdle()
+        assertEquals(listOf(first.key), t.saved.map { it.key })
+        compose.onAllNodesWithText(first.story.headline).assertCountEquals(0)
+        compose.onRoot().captureRoboImage("build/outputs/roborazzi/edition_after_swipe.png")
+    }
+
+    @Test fun readLaterScreen() = shot("read_later", true) {
+        val s = e.sections[2]
+        val stories = Triage().shown(e.date, s, StoryFilter.All)
+        val t = stories.take(3).fold(Triage()) { acc, sh -> acc.readLater(sh.key, e.date, s.label, sh.story) }
+        SavedScreen(Reading(t, { Triage() }, {}), {}, {})
     }
 
     @Test fun editionOffline() = shot("edition_offline", false) { edition(ui.copy(edition = e.copy(saved = true))) }

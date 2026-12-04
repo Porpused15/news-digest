@@ -1,6 +1,24 @@
 package io.github.porpused15.editions
 
 import androidx.compose.foundation.clickable
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.lazy.LazyListState
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.material.icons.filled.KeyboardArrowDown
+import androidx.compose.material.icons.filled.KeyboardArrowUp
+import androidx.compose.material3.SnackbarDuration
+import androidx.compose.material3.SnackbarResult
+import androidx.compose.material3.SwipeToDismissBox
+import androidx.compose.material3.SwipeToDismissBoxValue
+import androidx.compose.material3.rememberSwipeToDismissBoxState
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.res.painterResource
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.size
@@ -81,6 +99,16 @@ import kotlinx.coroutines.launch
 
 private val GUTTER = 20.dp
 
+/** The swipes on stories and articles, and Undo. change applies an edit and returns the state before it. */
+class Reading(
+    val triage: Triage,
+    val change: ((Triage) -> Triage) -> Triage,
+    val restore: (Triage) -> Unit,
+)
+
+/** Shows a message with Undo; Undo puts back the state from before the swipe. */
+typealias Undoable = (message: String, before: Triage) -> Unit
+
 /** The reading screen: masthead with date picker, one tab per level of the reader's edition. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -92,12 +120,23 @@ fun EditionScreen(
     onFilter: (String, StoryFilter) -> Unit,
     onOpen: (String) -> Unit,
     onSettings: () -> Unit,
+    onSaved: () -> Unit = {},
+    reading: Reading = Reading(Triage(), { Triage() }, {}),
 ) {
     var showInfo by rememberSaveable { mutableStateOf(false) }
+    val scope = rememberCoroutineScope()
+    val undo: Undoable = { message, before ->
+        scope.launch {
+            snackbar.currentSnackbarData?.dismiss()
+            if (snackbar.showSnackbar(message, "Undo", duration = SnackbarDuration.Short) == SnackbarResult.ActionPerformed)
+                reading.restore(before)
+        }
+    }
 
     // The whole header (masthead, banners, section tabs) slides away while reading down and comes
-    // back on any scroll up (Material's enter-always behaviour). Sections change by swiping too,
-    // and a swipe brings the header back so the new section's tab is on screen.
+    // back on any scroll up (Material's enter-always behaviour). Sideways swipes belong to the
+    // stories (read later, not interested), so sections change by tapping their tab; changing
+    // section brings the header back.
     val collapse = TopAppBarDefaults.enterAlwaysScrollBehavior()
     val e = ui.edition
     val keys = e?.sections?.map { it.key }.orEmpty()
@@ -113,7 +152,7 @@ fun EditionScreen(
             Box(Modifier.statusBarsPadding()) {
                 Collapsing(collapse.state) {
                     Column {
-                        Masthead(ui, onSelectDate, onSettings)
+                        Masthead(ui, onSelectDate, onSettings, onSaved, reading.triage.saved.size)
                         if (e != null) SectionHeader(e, pager)
                     }
                 }
@@ -125,7 +164,7 @@ fun EditionScreen(
         Box(Modifier.padding(pad).fillMaxSize()) {
             when {
                 e != null -> PullToRefreshBox(isRefreshing = ui.loading, onRefresh = onRefresh) {
-                    Pages(e, pager, ui.filters, onFilter, onOpen, onInfo = { showInfo = true })
+                    Pages(e, pager, ui.filters, onFilter, onOpen, onInfo = { showInfo = true }, reading, undo)
                 }
                 ui.loading -> CircularProgressIndicator(Modifier.align(Alignment.Center))
                 ui.error != null -> Message("Couldn't load the edition (${ui.error}).", "Try again", onRefresh)
@@ -152,7 +191,7 @@ private fun Collapsing(state: TopAppBarState, content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun Masthead(ui: EditionUi, onSelectDate: (String) -> Unit, onSettings: () -> Unit) {
+private fun Masthead(ui: EditionUi, onSelectDate: (String) -> Unit, onSettings: () -> Unit, onSaved: () -> Unit, saved: Int) {
     var open by remember { mutableStateOf(false) }
     Box(
         Modifier.fillMaxWidth().padding(top = 10.dp, bottom = 4.dp),
@@ -185,6 +224,10 @@ private fun Masthead(ui: EditionUi, onSelectDate: (String) -> Unit, onSettings: 
                     }
                 }
             }
+        }
+        IconButton(onSaved, Modifier.align(Alignment.CenterStart).padding(start = 8.dp)) {
+            Icon(painterResource(R.drawable.ic_bookmark),
+                contentDescription = if (saved == 0) "Read later" else "Read later, $saved saved")
         }
         IconButton(onSettings, Modifier.align(Alignment.CenterEnd).padding(end = 8.dp)) {
             Icon(Icons.Outlined.Settings, contentDescription = "Settings")
@@ -228,7 +271,7 @@ private fun SectionHeader(d: Edition, pager: PagerState) {
     }
 }
 
-/** One page per section, swiped left and right. */
+/** One page per section, changed with the tabs (sideways swipes are for the stories). */
 @Composable
 private fun Pages(
     d: Edition,
@@ -237,14 +280,17 @@ private fun Pages(
     onFilter: (String, StoryFilter) -> Unit,
     onOpen: (String) -> Unit,
     onInfo: () -> Unit,
+    reading: Reading,
+    undo: Undoable,
 ) {
     val sections = d.sections
-    HorizontalPager(pager, Modifier.fillMaxSize(), key = { sections[it].key }) { i ->
+    HorizontalPager(pager, Modifier.fillMaxSize(), userScrollEnabled = false, key = { sections[it].key }) { i ->
         val s = sections[i]
-        SectionPage(d, s, filters[s.key] ?: StoryFilter.All, { onFilter(s.key, it) }, onOpen, onInfo)
+        SectionPage(d, s, filters[s.key] ?: StoryFilter.All, { onFilter(s.key, it) }, onOpen, onInfo, reading, undo)
     }
 }
 
+/** A tab: its stories as headlines under their topics; tap one to open it, swipe to put it aside. */
 @Composable
 private fun SectionPage(
     d: Edition,
@@ -253,31 +299,38 @@ private fun SectionPage(
     onFilter: (StoryFilter) -> Unit,
     onOpen: (String) -> Unit,
     onInfo: () -> Unit,
+    reading: Reading,
+    undo: Undoable,
 ) {
-    val stories = remember(s, filter) { applyFilter(s.stories, filter) }
+    val shown = remember(s, filter, reading.triage) { reading.triage.shown(d.date, s, filter) }
+    val groups = remember(shown, filter) {
+        if (filter is StoryFilter.Topic) listOf("" to shown) else groupByTopic(shown, s.topicOrder)
+    }
+    val list = rememberLazyListState()
     LazyColumn(
-        Modifier.fillMaxSize(),
+        Modifier.fillMaxSize().scrollIndicator(list),
+        state = list,
         contentPadding = PaddingValues(start = GUTTER, end = GUTTER, bottom = 24.dp),
     ) {
-        item(key = "filter") { FilterBar(s, filter, stories.size, onFilter) }
-        if (stories.isEmpty()) item(key = "empty") {
+        item(key = "filter") { FilterBar(s, filter, shown.size, onFilter) }
+        if (shown.isEmpty()) item(key = "empty") {
             Text(
                 when {
                     s.status == SectionStatus.Failed -> "Couldn't load this section. Pull down to try again."
                     s.status == SectionStatus.Missing -> "Not published for this day."
                     s.stories.isEmpty() -> "Nothing at this level today."
+                    filter == StoryFilter.All -> "You've gone through everything here."
                     else -> "Nothing for this filter."
                 },
                 style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(vertical = 32.dp),
             )
         }
-        itemsIndexed(stories, key = { i, st -> "$i:${st.headline}" }) { i, st ->
-            if (i > 0) HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-            StoryItem(st, lead = i == 0 && filter == StoryFilter.All, showTopic = filter !is StoryFilter.Topic, onOpen)
+        groups.forEach { (topic, stories) ->
+            if (topic.isNotBlank()) item(key = "topic:$topic") { TopicHeading(topic) }
+            items(stories, key = { it.key }) { sh -> StoryRow(sh, d.date, s, onOpen, reading, undo) }
         }
         item(key = "footer") {
-            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
             Text(
                 "About this edition",
                 style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -286,6 +339,153 @@ private fun SectionPage(
                 textAlign = TextAlign.Center,
             )
         }
+    }
+}
+
+@Composable
+private fun TopicHeading(topic: String) {
+    Column(Modifier.fillMaxWidth().padding(top = 20.dp)) {
+        Text(topic.uppercase(), style = Type.kicker, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Spacer(Modifier.height(6.dp))
+        HorizontalDivider(color = MaterialTheme.colorScheme.outline)
+    }
+}
+
+/**
+ * A story as one headline. Tap: the summary, picture and articles open under it. Swipe left:
+ * read later; swipe right: not interested. Both take it off today's list, with Undo.
+ */
+@Composable
+private fun StoryRow(sh: Shown, date: String, s: Section, onOpen: (String) -> Unit, r: Reading, undo: Undoable) {
+    var open by rememberSaveable(sh.key) { mutableStateOf(false) }
+    Swipeable(
+        onLeft = { undo("Saved to Read later", r.change { it.readLater(sh.key, date, s.label, sh.story) }) },
+        onRight = { undo("Removed: not interested", r.change { it.notInterested(sh.key) }) },
+    ) {
+        Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background)) {
+            StoryHeadline(sh.story, open) { open = !open }
+            AnimatedVisibility(open) {
+                StoryDetail(sh.story, onOpen) { a ->
+                    val k = articleKey(sh.key, a)
+                    ArticleSwipes(
+                        onLeft = { undo("Article saved to Read later", r.change { it.readArticleLater(k, date, s.label, sh.story, a) }) },
+                        onRight = { undo("Article removed", r.change { it.hideArticle(k) }) },
+                    ) { ArticleLink(a, onOpen) }
+                }
+            }
+            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+        }
+    }
+}
+
+@Composable
+internal fun StoryHeadline(story: Story, open: Boolean, onToggle: () -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().clickable(onClick = onToggle).padding(vertical = 12.dp),
+        verticalAlignment = Alignment.Top,
+    ) {
+        Text(story.headline, style = Type.rowHeadline, modifier = Modifier.weight(1f))
+        Icon(
+            if (open) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown,
+            contentDescription = if (open) "Close" else "Open",
+            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(start = 8.dp, top = 2.dp),
+        )
+    }
+}
+
+/** An opened story: picture with its credit, summary, then each outlet's article. */
+@Composable
+internal fun StoryDetail(story: Story, onOpen: (String) -> Unit, article: @Composable (Article) -> Unit) {
+    Column(Modifier.fillMaxWidth().padding(bottom = 16.dp)) {
+        story.picture?.let { pic ->
+            StoryPicture(pic, Modifier.fillMaxWidth().aspectRatio(16f / 9f), credit = true)
+            Spacer(Modifier.height(12.dp))
+        }
+        Text(story.summary, style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Spacer(Modifier.height(10.dp))
+        story.articles.forEach { a -> key(a.link) { article(a) } }
+    }
+}
+
+/** Sideways swipes on a story: left [onLeft] (read later), right [onRight] (not interested). */
+@Composable
+internal fun Swipeable(onLeft: () -> Unit, onRight: () -> Unit, content: @Composable () -> Unit) {
+    val state = rememberSwipeToDismissBoxState()
+    SwipeToDismissBox(
+        state,
+        backgroundContent = { SwipeHint(state.dismissDirection, "Read later", "Not interested") },
+        onDismiss = { v ->
+            when (v) {
+                SwipeToDismissBoxValue.EndToStart -> onLeft()
+                SwipeToDismissBoxValue.StartToEnd -> onRight()
+                SwipeToDismissBoxValue.Settled -> {}
+            }
+        },
+    ) { content() }
+}
+
+/** The same for one article inside an opened story: left read later, right remove it. */
+@Composable
+private fun ArticleSwipes(onLeft: () -> Unit, onRight: () -> Unit, content: @Composable () -> Unit) {
+    val state = rememberSwipeToDismissBoxState()
+    SwipeToDismissBox(
+        state,
+        backgroundContent = { SwipeHint(state.dismissDirection, "Read later", "Remove") },
+        onDismiss = { v ->
+            when (v) {
+                SwipeToDismissBoxValue.EndToStart -> onLeft()
+                SwipeToDismissBoxValue.StartToEnd -> onRight()
+                SwipeToDismissBoxValue.Settled -> {}
+            }
+        },
+    ) { Box(Modifier.background(MaterialTheme.colorScheme.background)) { content() } }
+}
+
+/** What's under a row while it's being swiped: which way does what. */
+@Composable
+private fun SwipeHint(direction: SwipeToDismissBoxValue, left: String, right: String) {
+    if (direction == SwipeToDismissBoxValue.Settled) return
+    val toLeft = direction == SwipeToDismissBoxValue.EndToStart
+    Box(
+        Modifier.fillMaxSize().background(
+            if (toLeft) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surfaceVariant
+        ).padding(horizontal = 16.dp),
+        contentAlignment = if (toLeft) Alignment.CenterEnd else Alignment.CenterStart,
+    ) {
+        Text(
+            if (toLeft) left else right, style = MaterialTheme.typography.labelLarge,
+            color = if (toLeft) MaterialTheme.colorScheme.onSecondaryContainer else MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+}
+
+/** A thin bar on the right edge while scrolling: how far down the list you are. Fades out after. */
+@Composable
+internal fun Modifier.scrollIndicator(state: LazyListState): Modifier {
+    val scrolling = state.isScrollInProgress
+    val alpha by animateFloatAsState(
+        if (scrolling) 1f else 0f,
+        tween(durationMillis = if (scrolling) 150 else 500, delayMillis = if (scrolling) 0 else 800),
+        label = "scrollbar",
+    )
+    val color = MaterialTheme.colorScheme.onSurfaceVariant
+    return drawWithContent {
+        drawContent()
+        val info = state.layoutInfo
+        val visible = info.visibleItemsInfo
+        val total = info.totalItemsCount
+        if (alpha == 0f || visible.isEmpty() || visible.size >= total) return@drawWithContent
+        val first = state.firstVisibleItemIndex + state.firstVisibleItemScrollOffset / visible.first().size.coerceAtLeast(1).toFloat()
+        val fraction = (first / (total - visible.size).coerceAtLeast(1)).coerceIn(0f, 1f)
+        val thumb = (size.height * visible.size / total).coerceAtLeast(32.dp.toPx())
+        val w = 3.dp.toPx()
+        drawRoundRect(
+            color.copy(alpha = 0.6f * alpha),
+            topLeft = Offset(size.width - w - 3.dp.toPx(), (size.height - thumb) * fraction),
+            size = Size(w, thumb),
+            cornerRadius = CornerRadius(w / 2),
+        )
     }
 }
 
@@ -336,38 +536,9 @@ private fun MenuHeading(text: String) {
     )
 }
 
-@Composable
-private fun StoryItem(s: Story, lead: Boolean, showTopic: Boolean, onOpen: (String) -> Unit) {
-    val pic = s.picture
-    Column(Modifier.fillMaxWidth().padding(vertical = 20.dp)) {
-        if (showTopic && s.topic.isNotBlank()) {
-            Text(s.topic.uppercase(), style = Type.kicker, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Spacer(Modifier.height(6.dp))
-        }
-        if (lead || pic == null) {
-            Text(s.headline, style = if (lead) Type.leadHeadline else Type.headline)
-        } else {
-            // Other stories: thumbnail beside the headline keeps a long list compact.
-            Row(verticalAlignment = Alignment.Top) {
-                Text(s.headline, style = Type.headline, modifier = Modifier.weight(1f))
-                StoryPicture(pic, Modifier.padding(start = 14.dp, top = 4.dp).size(88.dp))
-            }
-        }
-        Spacer(Modifier.height(8.dp))
-        Text(s.summary, style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        if (lead && pic != null) {
-            // Lead story of the tab: full-width picture with its credit, as in a newspaper.
-            Spacer(Modifier.height(16.dp))
-            StoryPicture(pic, Modifier.fillMaxWidth().aspectRatio(16f / 9f), credit = true)
-        }
-        Spacer(Modifier.height(10.dp))
-        s.articles.forEach { a -> ArticleLink(a, onOpen) }
-    }
-}
-
 /** The outlet's own picture, loaded from its server. Hidden if it fails to load. */
 @Composable
-private fun StoryPicture(a: Article, modifier: Modifier, credit: Boolean = false) {
+internal fun StoryPicture(a: Article, modifier: Modifier, credit: Boolean = false) {
     var failed by remember(a.image) { mutableStateOf(false) }
     if (failed) return
     Column {
@@ -390,7 +561,7 @@ private fun StoryPicture(a: Article, modifier: Modifier, credit: Boolean = false
 
 /** One outlet's article: byline, title, and (when there are several) how it differs. */
 @Composable
-private fun ArticleLink(a: Article, onOpen: (String) -> Unit) {
+internal fun ArticleLink(a: Article, onOpen: (String) -> Unit) {
     Row(
         Modifier.fillMaxWidth().height(IntrinsicSize.Min).clickable { onOpen(a.link) }.padding(vertical = 8.dp),
     ) {

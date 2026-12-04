@@ -37,6 +37,8 @@ class MainActivity : ComponentActivity() {
         setContent {
             val app by vm.app.collectAsStateWithLifecycle()
             val edition by vm.edition.collectAsStateWithLifecycle()
+            val triage by vm.triage.collectAsStateWithLifecycle()
+            val reading = Reading(triage, vm::triage, vm::restore)
             val dark = isDark(app.theme)
             val snackbar = remember { SnackbarHostState() }
             val nav = rememberNavController()
@@ -83,7 +85,12 @@ class MainActivity : ComponentActivity() {
                             onFilter = vm::setFilter,
                             onOpen = { openLink(it, dark) },
                             onSettings = { nav.navigate("settings") { launchSingleTop = true } },
+                            onSaved = { nav.navigate("saved") { launchSingleTop = true } },
+                            reading = reading,
                         )
+                    }
+                    composable("saved") {
+                        SavedScreen(reading, onOpen = { openLink(it, dark) }, onBack = { nav.popBackStack() })
                     }
                     composable("settings") {
                         SettingsScreen(

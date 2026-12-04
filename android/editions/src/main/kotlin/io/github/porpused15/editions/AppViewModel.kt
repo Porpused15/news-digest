@@ -48,6 +48,12 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val _edition = MutableStateFlow(EditionUi())
     val edition: StateFlow<EditionUi> = _edition
 
+    private val triageStore = TriageStore(app)
+    private val _triage = MutableStateFlow(triageStore.load().pruned(LocalDate.now()))
+    private val writer = kotlinx.coroutines.Dispatchers.IO.limitedParallelism(1)
+    /** Read later and not interested (swipes), kept on the phone. */
+    val triage: StateFlow<Triage> = _triage
+
     private var lastRefresh = 0L
     /** The edition load in flight; a newer one (other date or edition) cancels it. */
     private var loadJob: Job? = null
@@ -141,6 +147,22 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     fun setFilter(section: String, f: StoryFilter) =
         _edition.update { it.copy(filters = it.filters + (section to f)) }
+
+    // ---------------------------------------------------------------- Swipes
+
+    /** Applies [change] and returns the state before it, for Undo. */
+    fun triage(change: (Triage) -> Triage): Triage {
+        val before = _triage.value
+        setTriage(change(before))
+        return before
+    }
+
+    fun restore(t: Triage) = setTriage(t)
+
+    private fun setTriage(t: Triage) {
+        _triage.value = t
+        viewModelScope.launch(writer) { triageStore.save(t) }  // one at a time, in order
+    }
 
     // ---------------------------------------------------------------- This phone
 

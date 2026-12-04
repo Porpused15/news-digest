@@ -238,3 +238,82 @@ private val LONG_DATE = DateTimeFormatter.ofPattern("EEEE, MMMM d", Locale.CANAD
 
 fun shortDate(iso: String): String = runCatching { LocalDate.parse(iso).format(SHORT_DATE) }.getOrDefault(iso)
 fun longDate(iso: String): String = runCatching { LocalDate.parse(iso).format(LONG_DATE) }.getOrDefault(iso)
+
+// ------------------------------------------------------------------ Reading: read later, not interested
+
+/** A story in one day's tab. The first link tells apart stories that share a headline. */
+fun storyKey(date: String, section: String, s: Story): String =
+    "$date|$section|${s.articles.firstOrNull()?.link ?: s.headline}"
+
+/** One article under a story (keyed by the story's key, so hiding articles doesn't change it). */
+fun articleKey(storyKey: String, a: Article): String = "$storyKey|${a.link}"
+
+/** Something put aside to read later: a whole story, or one article with its story's headline. */
+@Serializable
+data class SavedItem(
+    val key: String,
+    val date: String,
+    /** The tab it came from, as labelled then ("Ontario"). */
+    val section: String,
+    val story: Story,
+    @SerialName("one_article") val oneArticle: Boolean = false,
+)
+
+/**
+ * What the reader has done with the stories, kept on the phone. dismissed: stories swiped away
+ * (not interested, or moved to read later); hidden: articles swiped off their story; saved:
+ * read later, newest first. Dismissals are per day's story, so they're dropped after KEEP_DAYS.
+ */
+@Serializable
+data class Triage(
+    val dismissed: Set<String> = emptySet(),
+    val hidden: Set<String> = emptySet(),
+    val saved: List<SavedItem> = emptyList(),
+) {
+    fun notInterested(key: String) = copy(dismissed = dismissed + key)
+
+    fun readLater(key: String, date: String, section: String, story: Story) = copy(
+        dismissed = dismissed + key,
+        saved = listOf(SavedItem(key, date, section, story)) + saved.filter { it.key != key },
+    )
+
+    fun hideArticle(key: String) = copy(hidden = hidden + key)
+
+    fun readArticleLater(key: String, date: String, section: String, story: Story, a: Article) = copy(
+        hidden = hidden + key,
+        saved = listOf(SavedItem(key, date, section, story.copy(articles = listOf(a)), oneArticle = true)) +
+            saved.filter { it.key != key },
+    )
+
+    fun unsave(key: String) = copy(saved = saved.filter { it.key != key })
+
+    /** Dismissals for days more than [days] before [today] go (saved items stay until removed). */
+    fun pruned(today: java.time.LocalDate, days: Long = KEEP_DAYS): Triage {
+        val oldest = today.minusDays(days).toString()
+        fun recent(k: String) = k.substringBefore('|') >= oldest
+        return copy(dismissed = dismissed.filter(::recent).toSet(), hidden = hidden.filter(::recent).toSet())
+    }
+
+    companion object {
+        const val KEEP_DAYS = 14L
+    }
+}
+
+/** A story as the list shows it, with the key its swipes are recorded under. */
+data class Shown(val key: String, val story: Story)
+
+/** A tab's stories the reader hasn't swiped away, without hidden articles, narrowed by [f]. */
+fun Triage.shown(date: String, s: Section, f: StoryFilter): List<Shown> = s.stories.mapNotNull { st ->
+    val k = storyKey(date, s.key, st)
+    if (k in dismissed) return@mapNotNull null
+    val left = st.copy(articles = st.articles.filter { articleKey(k, it) !in hidden })
+    applyFilter(listOf(left), f).firstOrNull()?.let { Shown(k, it) }
+}
+
+/** Stories under their topic, topics in the file's order (others after, then stories without one). */
+fun groupByTopic(shown: List<Shown>, topicOrder: List<String>): List<Pair<String, List<Shown>>> {
+    val by = shown.groupBy { it.story.topic }
+    val topics = topicOrder.filter { it in by } + (by.keys - topicOrder.toSet() - "").sorted() +
+        listOfNotNull("".takeIf { it in by })
+    return topics.map { it to by.getValue(it) }
+}
