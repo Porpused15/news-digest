@@ -61,7 +61,7 @@ C = {
     "peterborough": {"Global Peterborough": GLOBAL.format("peterborough"),
                      "kawarthaNOW": "https://www.kawarthanow.com/feed/",
                      "Peterborough Examiner": "https://www.thepeterboroughexaminer.com/tncms/sitemap/editorial.xml#path=/news/,-/news/canada/,-/news/world/"},
-    "toronto": {"CBC Toronto": CBC.format("toronto"), "Radio-Canada Toronto": RC.format("toronto"),
+    "toronto": {"Toronto Star": "https://www.thestar.com/tncms/sitemap/editorial.xml#path=/news/gta/", "Toronto Sun": "https://torontosun.com/category/news/local-news/feed", "The Local": "https://thelocal.to/rss/", "CBC Toronto": CBC.format("toronto"), "Radio-Canada Toronto": RC.format("toronto"),
                 "CTV Toronto": CTV.format("toronto"), "Global Toronto": GLOBAL.format("toronto"),
                 "CityNews Toronto": CITY.format("toronto"), "The Local": "https://thelocal.to/feed/"},
     "hamilton-niagara": {"CBC Hamilton": CBC.format("hamiltonnews"), "Global Hamilton": GLOBAL.format("hamilton"),
