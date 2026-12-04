@@ -53,12 +53,6 @@ off in the app's Settings or in Android's notification settings.
 When you use Share on a story, the app hands its headline, summary and links to the app you pick
 in Android's share sheet. Nothing is shared unless you choose to share it.
 
-## How the summaries are made
-
-Stories are selected, grouped and summarized by AI models from the headlines and descriptions that
-news outlets publish in their public feeds. This uses no information about readers. Summaries can
-contain mistakes; every story links the original articles.
-
 ## Children
 
 The app is a general news app. It is not directed at children and collects no information from
