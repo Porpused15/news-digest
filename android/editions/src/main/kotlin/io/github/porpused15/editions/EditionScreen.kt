@@ -61,6 +61,8 @@ import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
@@ -198,11 +200,23 @@ private fun Masthead(
     onSearch: () -> Unit, saved: Int,
 ) {
     var open by remember { mutableStateOf(false) }
-    Box(
-        Modifier.fillMaxWidth().padding(top = 10.dp, bottom = 4.dp),
+    // Search on the left, Read later and Settings on the right; both sides reserve the same width so
+    // the title stays centred, and the title shrinks (one line) rather than run under the icons.
+    val side = 96.dp
+    Row(
+        Modifier.fillMaxWidth().padding(start = 4.dp, end = 4.dp, top = 10.dp, bottom = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
-        Column(Modifier.align(Alignment.Center), horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(stringResource(R.string.app_name), style = Type.masthead)
+        Box(Modifier.width(side)) {
+            IconButton(onSearch) { Icon(Icons.Outlined.Search, contentDescription = "Search") }
+        }
+        Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
+            BasicText(
+                stringResource(R.string.app_name),
+                style = Type.masthead.copy(color = MaterialTheme.colorScheme.onSurface),
+                maxLines = 1,
+                autoSize = TextAutoSize.StepBased(minFontSize = 16.sp, maxFontSize = Type.masthead.fontSize),
+            )
             Box {
                 Row(
                     Modifier
@@ -213,6 +227,7 @@ private fun Masthead(
                     Text(
                         ui.date?.let { longDate(it) } ?: " ",
                         style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1,
                     )
                     Icon(Icons.Filled.ArrowDropDown, contentDescription = "Choose date",
                         tint = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -230,12 +245,11 @@ private fun Masthead(
                 }
             }
         }
-        IconButton(onSaved, Modifier.align(Alignment.CenterStart).padding(start = 8.dp)) {
-            Icon(painterResource(R.drawable.ic_bookmark),
-                contentDescription = if (saved == 0) "Read later" else "Read later, $saved saved")
-        }
-        Row(Modifier.align(Alignment.CenterEnd).padding(end = 8.dp)) {
-            IconButton(onSearch) { Icon(Icons.Outlined.Search, contentDescription = "Search") }
+        Row(Modifier.width(side), horizontalArrangement = Arrangement.End) {
+            IconButton(onSaved) {
+                Icon(painterResource(R.drawable.ic_bookmark),
+                    contentDescription = if (saved == 0) "Read later" else "Read later, $saved saved")
+            }
             IconButton(onSettings) { Icon(Icons.Outlined.Settings, contentDescription = "Settings") }
         }
     }
