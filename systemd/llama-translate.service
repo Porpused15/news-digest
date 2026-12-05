@@ -1,0 +1,19 @@
+# TranslateGemma 12B for the French editions (English summaries translated to Canadian French).
+# Port 8091. It doesn't fit beside Qwen in the cards' memory, so it runs while llama-qwen is stopped.
+#   sudo cp systemd/llama-translate.service /etc/systemd/system/ && sudo systemctl daemon-reload
+# TranslateGemma's input limit is 2K tokens; each call is one headline, summary or note, so
+# 4 slots of 2K (-c 8192 -np 4) are plenty.
+[Unit]
+Description=llama-server TranslateGemma 12B (Vulkan)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=jralf
+Group=jralf
+SupplementaryGroups=render video
+WorkingDirectory=/home/jralf/Bonsai-demo/bin/vulkan
+ExecStart=/home/jralf/Bonsai-demo/bin/vulkan/llama-server -m /home/jralf/models/translategemma-12b-it-Q4_K_M.gguf -ngl 99 --split-mode layer --host 127.0.0.1 --port 8091 -c 8192 -np 4 -kvu
+Restart=on-failure
+RestartSec=5
