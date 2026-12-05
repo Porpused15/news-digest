@@ -28,7 +28,14 @@ NATIONAL = {
     "The Globe and Mail": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/",
     "The Globe and Mail (politics)": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/",
     "The Globe and Mail (world)": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/",
-    "The Globe and Mail (economy)": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/economy/",
+    "The Globe and Mail (business)": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/",  # its economy section is a subset
+    # the Canada feed carries only a few of each city/province desk's stories
+    "The Globe and Mail (Toronto)": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/toronto/",
+    "The Globe and Mail (Alberta)": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/alberta/",
+    "The Globe and Mail (B.C.)": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/british-columbia/",
+    # national sections of the Star's sitemap (its Toronto and Ontario ones are under "toronto")
+    "Toronto Star (national)": {"url": "https://www.thestar.com/tncms/sitemap/editorial.xml", "paths": ["/news/canada/", "/politics/", "/business/"],
+                                "skip": ["/politics/political-opinion/", "/business/opinion/"]},
     "Global News": "https://globalnews.ca/canada/feed/",
     "Global News (politics)": "https://globalnews.ca/politics/feed/",
     "Global News (world)": "https://globalnews.ca/world/feed/",
@@ -90,7 +97,7 @@ C = {
     "peterborough": {"Global Peterborough": GLOBAL.format("peterborough"),
                      "kawarthaNOW": "https://www.kawarthanow.com/feed/",
                      "Peterborough Examiner": {"url": "https://www.thepeterboroughexaminer.com/tncms/sitemap/editorial.xml", "paths": ["/news/"], "skip": ["/news/canada/", "/news/world/"]}},
-    "toronto": {"Toronto Star": {"url": "https://www.thestar.com/tncms/sitemap/editorial.xml", "paths": ["/news/gta/", "/news/investigations/"], "skip": []}, "Toronto Sun": "https://torontosun.com/category/news/local-news/feed", "The Local": "https://thelocal.to/rss/", "CBC Toronto": CBC.format("toronto"), "Radio-Canada Toronto": RC.format("toronto"),
+    "toronto": {"Toronto Star": {"url": "https://www.thestar.com/tncms/sitemap/editorial.xml", "paths": ["/news/gta/", "/news/ontario/", "/news/investigations/", "/real-estate/"], "skip": []}, "Toronto Sun": "https://torontosun.com/category/news/local-news/feed", "The Local": "https://thelocal.to/rss/", "CBC Toronto": CBC.format("toronto"), "Radio-Canada Toronto": RC.format("toronto"),
                 "CTV Toronto": CTV.format("toronto"), "Global Toronto": GLOBAL.format("toronto"),
                 "CityNews Toronto": CITY.format("toronto")},
     "hamilton-niagara": {"CBC Hamilton": CBC.format("hamiltonnews"), "Global Hamilton": GLOBAL.format("hamilton"),

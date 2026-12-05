@@ -51,8 +51,37 @@
  },
  {
   "outlet": "The Globe and Mail",
-  "feed": "The Globe and Mail (economy)",
-  "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/economy/"
+  "feed": "The Globe and Mail (business)",
+  "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/"
+ },
+ {
+  "outlet": "The Globe and Mail",
+  "feed": "The Globe and Mail (Toronto)",
+  "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/toronto/"
+ },
+ {
+  "outlet": "The Globe and Mail",
+  "feed": "The Globe and Mail (Alberta)",
+  "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/alberta/"
+ },
+ {
+  "outlet": "The Globe and Mail",
+  "feed": "The Globe and Mail (B.C.)",
+  "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/british-columbia/"
+ },
+ {
+  "outlet": "Toronto Star",
+  "feed": "Toronto Star (national)",
+  "url": "https://www.thestar.com/tncms/sitemap/editorial.xml",
+  "paths": [
+   "/news/canada/",
+   "/politics/",
+   "/business/"
+  ],
+  "skip": [
+   "/politics/political-opinion/",
+   "/business/opinion/"
+  ]
  },
  {
   "outlet": "Global News",
