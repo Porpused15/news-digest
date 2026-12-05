@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """French by a general local model (e.g. Gemma 4 12B): each English story, with its articles as
-context, written in Canadian French (prompts/editions/translate.txt). Writes it beside Qwen's own
+context, written in Canadian French (prompts/editions/translate-fr.txt). Writes it beside Qwen's own
 French edition for the same day.
 
     python3 compare/french_test.py editions/2026-12-04 --files on canada --url http://127.0.0.1:8092
@@ -77,7 +77,7 @@ def main():
                 stories.append((n, s, fr_by.get(k)))
 
     stories = stories[:a.limit] if a.limit else stories
-    template = (ROOT / "prompts" / "editions" / "translate.txt").read_text(encoding="utf-8")
+    template = (ROOT / "prompts" / "editions" / "translate-fr.txt").read_text(encoding="utf-8")
     chunks = [stories[i:i + a.chunk] for i in range(0, len(stories), a.chunk)]
 
     def run_chunk(job):
@@ -87,7 +87,7 @@ def main():
                     "articles": [{"id": k, "outlet": art["outlet"], "title": art["title"],
                                   "description": desc.get(art["link"], "")} for k, art in enumerate(s["articles"])]}
                    for j, (_, s, _) in enumerate(chunk)]
-        prompt = template.format(language="Canadian French", stories=json.dumps(payload, ensure_ascii=False))
+        prompt = template.format(language="Canadian French", source_language="English", stories=json.dumps(payload, ensure_ascii=False))
         return call(a.url, prompt, n)
 
     t0 = time.monotonic()

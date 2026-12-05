@@ -442,11 +442,31 @@ def wrong_language(lang, headline, summary):
     return lang == "fr" and len(ENGLISH.findall(headline + " " + summary)) >= 3
 
 
-def write(items, stories, lang, qwen_url=None):
+FRENCH = re.compile(r"\b(le|la|les|des|du|une|et|est|pour|dans|qui|aux|sur|pas|avec)\b", re.I)
+
+
+def article_lang(it) -> str:
+    """"fr" or "en", by common function words in the title and description."""
+    text = f"{it['title']} {it.get('description') or ''}"
+    return "fr" if len(FRENCH.findall(text)) > len(ENGLISH.findall(text)) else "en"
+
+
+def source_lang(items, st, langs) -> str:
+    """The language most of a story's articles are in (a tie goes to its first, most informative
+    article's), when the editions are written in it; otherwise the first edition language."""
+    ls = [article_lang(items[i]) for i in st["ids"]]
+    count = Counter(ls)
+    best = max(count, key=lambda x: (count[x], x == ls[0]))
+    return best if best in langs else langs[0]
+
+
+def write(items, stories, lang, qwen_url=None, source=None):
     """Fills st["text"][lang] = (headline, summary, {id: note}). Calls of at most WRITE_CHUNK
     stories from one scope, several at once (the local Qwen: QWEN_PARALLEL). Stories that
-    come back missing, unsummarized (with descriptions to go on) or in the wrong language get one more try, in their own smaller calls."""
-    template = (CFG.prompts / "write.txt").read_text(encoding="utf-8")
+    come back missing, unsummarized (with descriptions to go on) or in the wrong language get one more try, in their own smaller calls.
+    With source: translate each story's st["text"][source] into lang (translate-<lang>.txt), the
+    articles only as a reference for names and terms."""
+    template = (CFG.prompts / (f"translate-{lang}.txt" if source else "write.txt")).read_text(encoding="utf-8")
 
     def chunks(sts):
         by_scope = {}
@@ -460,16 +480,24 @@ def write(items, stories, lang, qwen_url=None):
         payload = [{"story": n, "articles": [
             {"id": i, "outlet": items[i]["outlet"], "author": items[i]["author"], "title": items[i]["title"],
              "description": items[i]["description"]} for i in st["ids"]]} for n, st in enumerate(sts)]
-        prompt = template.format(stories=json.dumps(payload, ensure_ascii=False), language=CFG.languages[lang])
+        if source:
+            for p, st in zip(payload, sts):
+                headline, summary, notes = st["text"][source]
+                p.update(headline=headline, summary=summary,
+                         notes=[{"id": int(k), "angle": v} for k, v in notes.items() if v])
+        prompt = template.format(stories=json.dumps(payload, ensure_ascii=False), language=CFG.languages[lang],
+                                 source_language=CFG.languages.get(source, ""))
         t = time.monotonic()
         out = qwen(qwen_url, prompt) if qwen_url else deepseek(prompt, "none", "write")
         if qwen_url:
-            print(f"  {lang} {scope}: {len(sts)} stories, {round(time.monotonic() - t)} s", flush=True)
+            print(f"  {lang}{' from ' + source if source else ''} {scope}: {len(sts)} stories, "
+                  f"{round(time.monotonic() - t)} s", flush=True)
         got = {w.get("story"): w for w in out if isinstance(w, dict)}
         for n, st in enumerate(sts):
             w = got.get(n)
             # an empty summary is fine only when none of the articles has a description (or on the last try)
-            bare = last_try or not any((items[i]["description"] or "").strip() for i in st["ids"])
+            bare = last_try or (not st["text"][source][1].strip() if source else
+                                not any((items[i]["description"] or "").strip() for i in st["ids"]))
             if w and w.get("headline") and (w.get("summary", "").strip() or bare) \
                     and not wrong_language(lang, w["headline"], w.get("summary", "")):
                 notes = {x.get("id"): x.get("angle", "") for x in w.get("notes") or []
@@ -562,6 +590,8 @@ def main():
                     "(no DeepSeek calls before writing)")
     ap.add_argument("--qwen", metavar="URL", help="write with the local Qwen at URL (e.g. http://127.0.0.1:8090) "
                     "instead of DeepSeek")
+    ap.add_argument("--source-first", action="store_true",
+                    help="write each story in its articles' language, then translate it into the other")
     ap.add_argument("--push", action="store_true", help="commit and push editions/ after each language")
     ap.add_argument("--note", default=None,
                     help='shown in the app\'s banner; "" for none')
@@ -660,9 +690,24 @@ def main():
 
     # One language at a time: each is published (and pushed, with --push) as soon as it's written,
     # so the first language is readable while the next is still being written.
+    # --source-first: each story is first written in the language of its articles, then translated
+    # into the other (so nothing is summarized in one language and translated back into its own).
+    two = a.source_first and len(langs) > 1
+    if two:
+        src = [source_lang(items, st, langs) for st in stories]
+        for lang in langs:
+            print(f"Writing {sum(x == lang for x in src)} {lang}-source stories in {lang} with {writer} ...", flush=True)
+            write(items, [st for st, x in zip(stories, src) if x == lang], lang, a.qwen)
     for lang in langs:
-        print(f"Writing {lang} with {writer} ...", flush=True)
-        write(items, stories, lang, a.qwen)
+        if two:
+            for other in langs:
+                todo = [st for st, x in zip(stories, src) if x == other != lang and other in st.get("text", {})]
+                if todo:
+                    print(f"Translating {len(todo)} stories {other} -> {lang} with {writer} ...", flush=True)
+                    write(items, todo, lang, a.qwen, source=other)
+        else:
+            print(f"Writing {lang} with {writer} ...", flush=True)
+            write(items, stories, lang, a.qwen)
         (run_dir / f"stories-{writer}.json").write_text(json.dumps(
             {"answers": {str(k): v for k, v in answers.items()}, "placed": {str(k): v for k, v in placed.items()},
              "stories": stories}, ensure_ascii=False, indent=1, default=list), encoding="utf-8")
