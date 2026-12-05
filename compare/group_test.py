@@ -38,6 +38,7 @@ def main():
     e.configure(a.country)
     e.MODELS["group"] = "qwen"
     e.QWEN_URL["url"] = a.url
+    e.api_key = lambda: None  # no DeepSeek fallback: a scope the model fails stays ungrouped and is reported
     items = [it for it in json.loads((a.run / "articles.json").read_text(encoding="utf-8"))["items"]
              if not prefilter.drop_reason(it, country=e.CFG.id)]
     saved = json.loads(sorted(a.run.glob("stories-*.json"))[-1].read_text(encoding="utf-8"))
