@@ -52,6 +52,7 @@ import androidx.compose.foundation.pager.PagerState
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowDropDown
+import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
@@ -121,6 +122,7 @@ fun EditionScreen(
     onOpen: (String) -> Unit,
     onSettings: () -> Unit,
     onSaved: () -> Unit = {},
+    onSearch: () -> Unit = {},
     reading: Reading = Reading(Triage(), { Triage() }, {}),
 ) {
     var showInfo by rememberSaveable { mutableStateOf(false) }
@@ -152,7 +154,7 @@ fun EditionScreen(
             Box(Modifier.statusBarsPadding()) {
                 Collapsing(collapse.state) {
                     Column {
-                        Masthead(ui, onSelectDate, onSettings, onSaved, reading.triage.saved.size)
+                        Masthead(ui, onSelectDate, onSettings, onSaved, onSearch, reading.triage.saved.size)
                         if (e != null) SectionHeader(e, pager)
                     }
                 }
@@ -191,7 +193,10 @@ private fun Collapsing(state: TopAppBarState, content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun Masthead(ui: EditionUi, onSelectDate: (String) -> Unit, onSettings: () -> Unit, onSaved: () -> Unit, saved: Int) {
+private fun Masthead(
+    ui: EditionUi, onSelectDate: (String) -> Unit, onSettings: () -> Unit, onSaved: () -> Unit,
+    onSearch: () -> Unit, saved: Int,
+) {
     var open by remember { mutableStateOf(false) }
     Box(
         Modifier.fillMaxWidth().padding(top = 10.dp, bottom = 4.dp),
@@ -229,8 +234,9 @@ private fun Masthead(ui: EditionUi, onSelectDate: (String) -> Unit, onSettings: 
             Icon(painterResource(R.drawable.ic_bookmark),
                 contentDescription = if (saved == 0) "Read later" else "Read later, $saved saved")
         }
-        IconButton(onSettings, Modifier.align(Alignment.CenterEnd).padding(end = 8.dp)) {
-            Icon(Icons.Outlined.Settings, contentDescription = "Settings")
+        Row(Modifier.align(Alignment.CenterEnd).padding(end = 8.dp)) {
+            IconButton(onSearch) { Icon(Icons.Outlined.Search, contentDescription = "Search") }
+            IconButton(onSettings) { Icon(Icons.Outlined.Settings, contentDescription = "Settings") }
         }
     }
 }

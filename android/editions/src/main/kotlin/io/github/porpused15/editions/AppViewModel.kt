@@ -148,6 +148,20 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun setFilter(section: String, f: StoryFilter) =
         _edition.update { it.copy(filters = it.filters + (section to f)) }
 
+    // ---------------------------------------------------------------- Search
+
+    private val _searchDays = MutableStateFlow<List<Edition>?>(null)
+    /** The reader's editions saved on the phone (null while they load). */
+    val searchDays: StateFlow<List<Edition>?> = _searchDays
+
+    /** When search opens: read the saved days again (today's may have arrived since). */
+    fun loadSearch() {
+        val c = _app.value.choice ?: return
+        val r = _app.value.regions[c.country] ?: return
+        val lang = _app.value.language
+        viewModelScope.launch { _searchDays.value = runCatching { Net.savedEditions(c, lang, r) }.getOrDefault(emptyList()) }
+    }
+
     // ---------------------------------------------------------------- Swipes
 
     /** Applies [change] and returns the state before it, for Undo. */

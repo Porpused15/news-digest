@@ -327,3 +327,34 @@ fun Story.shareText(): String = buildString {
         articles.forEach { append("\n").append(it.outlet).append(": ").append(it.link) }
     }
 }
+
+// ------------------------------------------------------------------ Search
+
+/** A story found by search: the day and tab it's in (or Read later). */
+data class Hit(val date: String, val sectionKey: String, val section: String, val story: Story, val saved: Boolean = false)
+
+/** Lower case, accents off: "Québec" and "quebec" match. */
+fun searchable(s: String): String =
+    java.text.Normalizer.normalize(s.lowercase(), java.text.Normalizer.Form.NFD).replace(Regex("\\p{M}+"), "")
+
+private fun Story.searchText(): String =
+    searchable(listOf(headline, summary).plus(articles.flatMap { listOf(it.outlet, it.title) }).joinToString(" "))
+
+/**
+ * Stories containing every word of [query] in their headline, summary, outlets or article titles:
+ * the editions newest day first (each story once), then Read later.
+ */
+fun search(query: String, editions: List<Edition>, saved: List<SavedItem>): List<Hit> {
+    val words = searchable(query).split(Regex("\\s+")).filter { it.isNotEmpty() }
+    if (words.isEmpty()) return emptyList()
+    fun matches(s: Story) = s.searchText().let { t -> words.all { it in t } }
+    val seen = mutableSetOf<String>()
+    val inEditions = editions.sortedByDescending { it.date }.flatMap { e ->
+        e.sections.flatMap { sec ->
+            sec.stories.filter(::matches).filter { seen.add(storyKey(e.date, sec.key, it)) }
+                .map { Hit(e.date, sec.key, sec.label, it) }
+        }
+    }
+    val inSaved = saved.filter { matches(it.story) }.map { Hit(it.date, "", it.section, it.story, saved = true) }
+    return inEditions + inSaved
+}

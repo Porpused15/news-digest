@@ -10,6 +10,8 @@ import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeUp
 import androidx.compose.ui.test.swipeLeft
 import androidx.compose.ui.test.longClick
+import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.hasScrollToIndexAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.performScrollToNode
@@ -138,6 +140,19 @@ class ScreenshotTest {
         compose.waitForIdle()
         compose.onNodeWithText("Share").assertExists()
         compose.onRoot().captureRoboImage("build/outputs/roborazzi/edition_story_menu.png")
+    }
+
+    @Test fun searchScreen() {
+        compose.setContent {
+            CompositionLocalProvider(LocalInspectionMode provides true, LocalAsyncImagePreviewHandler provides fakeImages) {
+                EditionsTheme(false) { SearchScreen(listOf(e), Reading(Triage(), { Triage() }, {}), {}, {}) }
+            }
+        }
+        val words = e.sections[2].stories[0].headline.split(" ").take(5).joinToString(" ")
+        compose.onNode(hasSetTextAction()).performTextInput(words)
+        compose.waitForIdle()
+        compose.onNodeWithText(e.sections[2].stories[0].headline).assertExists()
+        compose.onRoot().captureRoboImage("build/outputs/roborazzi/search.png")
     }
 
     @Test fun readLaterScreen() = shot("read_later", true) {

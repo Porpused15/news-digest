@@ -105,6 +105,25 @@ object Net {
             .copy(saved = ok.any { it.second.second })
     }
 
+    /**
+     * The reader's edition for every day saved on the phone (for search): only what's there, no
+     * downloads. A day without any of the reader's files is left out.
+     */
+    suspend fun savedEditions(choice: Choice, lang: String, regions: RegionList): List<Edition> =
+        withContext(Dispatchers.IO) {
+            val dir = store?.let { File(it, choice.country.folder) } ?: return@withContext emptyList()
+            val levels = levelsFor(choice, regions)
+            dir.listFiles { f -> f.isDirectory && f.name.matches(Regex("\\d{4}-\\d{2}-\\d{2}")) }.orEmpty()
+                .mapNotNull { day ->
+                    val files = levels.mapNotNull { l ->
+                        val f = File(day, "$lang/${l.id}.json")
+                        if (!f.isFile) null
+                        else runCatching { l.id to json.decodeFromString<LevelFile>(f.readText()) }.getOrNull()
+                    }.toMap()
+                    if (files.isEmpty()) null else editionOf(day.name, levels.filter { it.id in files }, files)
+                }
+        }
+
     /** A country's saved days older than its newest KEEP_DAYS go. */
     private fun prune(country: Country) {
         val dir = store?.let { File(it, country.folder) } ?: return

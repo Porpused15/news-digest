@@ -89,8 +89,13 @@ class MainActivity : ComponentActivity() {
                             onOpen = { openLink(it, dark) },
                             onSettings = { nav.navigate("settings") { launchSingleTop = true } },
                             onSaved = { nav.navigate("saved") { launchSingleTop = true } },
+                            onSearch = { vm.loadSearch(); nav.navigate("search") { launchSingleTop = true } },
                             reading = reading,
                         )
+                    }
+                    composable("search") {
+                        val days by vm.searchDays.collectAsStateWithLifecycle()
+                        SearchScreen(days, reading, onOpen = { openLink(it, dark) }, onBack = { nav.popBackStack() })
                     }
                     composable("saved") {
                         SavedScreen(reading, onOpen = { openLink(it, dark) }, onBack = { nav.popBackStack() })
