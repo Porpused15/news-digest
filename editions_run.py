@@ -594,24 +594,24 @@ def main():
         (run_dir / "articles.json").write_text(json.dumps({"items": items, "errors": errors}, ensure_ascii=False,
                                                           indent=1), encoding="utf-8")
     print(f"  {len(items)} articles, {len(errors)} feed errors ({round(time.monotonic() - t0)} s)", flush=True)
-    if not a.groups:  # a reused run's ids refer to its full article list: leave it as it was
-        reasons = Counter()
-        for it in items:
-            r = prefilter.drop_reason(it, country=CFG.id)
-            if r:
-                reasons[r] += 1
-                it["dropped"] = r
-        kept_items = [it for it in items if "dropped" not in it]
-        print(f"  pre-filter dropped {len(items) - len(kept_items)}: "
-              f"{', '.join(f'{k} {n}' for k, n in reasons.most_common(8))}", flush=True)
-        (run_dir / "prefiltered.json").write_text(json.dumps(
-            [it for it in items if "dropped" in it], ensure_ascii=False, indent=1), encoding="utf-8")
-        items = kept_items
-        if a.sample and a.sample < len(items):
-            import random
-            keep = set(random.Random(1).sample(range(len(items)), a.sample))
-            items = [it for n, it in enumerate(items) if n in keep]
-            print(f"  sample of {len(items)}", flush=True)
+    # the pre-filter is deterministic, so a reused run (--groups) gets the same article list its ids refer to
+    reasons = Counter()
+    for it in items:
+        r = prefilter.drop_reason(it, country=CFG.id)
+        if r:
+            reasons[r] += 1
+            it["dropped"] = r
+    kept_items = [it for it in items if "dropped" not in it]
+    print(f"  pre-filter dropped {len(items) - len(kept_items)}: "
+          f"{', '.join(f'{k} {n}' for k, n in reasons.most_common(8))}", flush=True)
+    (run_dir / "prefiltered.json").write_text(json.dumps(
+        [it for it in items if "dropped" in it], ensure_ascii=False, indent=1), encoding="utf-8")
+    items = kept_items
+    if a.sample and a.sample < len(items):
+        import random
+        keep = set(random.Random(1).sample(range(len(items)), a.sample))
+        items = [it for n, it in enumerate(items) if n in keep]
+        print(f"  sample of {len(items)}", flush=True)
     if len(items) < 200 and not a.sample:
         sys.exit("Too few articles: not published.")
 
