@@ -445,7 +445,7 @@ def wrong_language(lang, headline, summary):
 def write(items, stories, lang, qwen_url=None):
     """Fills st["text"][lang] = (headline, summary, {id: note}). Calls of at most WRITE_CHUNK
     stories from one scope, several at once (the local Qwen: QWEN_PARALLEL). Stories that
-    come back missing or in the wrong language get one more try, in their own smaller calls."""
+    come back missing, unsummarized (with descriptions to go on) or in the wrong language get one more try, in their own smaller calls."""
     template = (CFG.prompts / "write.txt").read_text(encoding="utf-8")
 
     def chunks(sts):
@@ -455,7 +455,7 @@ def write(items, stories, lang, qwen_url=None):
         return [(scope, ss[k:k + WRITE_CHUNK]) for scope, ss in by_scope.items()
                 for k in range(0, len(ss), WRITE_CHUNK)]
 
-    def run(job):
+    def run(job, last_try=False):
         scope, sts = job
         payload = [{"story": n, "articles": [
             {"id": i, "outlet": items[i]["outlet"], "author": items[i]["author"], "title": items[i]["title"],
@@ -468,7 +468,10 @@ def write(items, stories, lang, qwen_url=None):
         got = {w.get("story"): w for w in out if isinstance(w, dict)}
         for n, st in enumerate(sts):
             w = got.get(n)
-            if w and w.get("headline") and not wrong_language(lang, w["headline"], w.get("summary", "")):
+            # an empty summary is fine only when none of the articles has a description (or on the last try)
+            bare = last_try or not any((items[i]["description"] or "").strip() for i in st["ids"])
+            if w and w.get("headline") and (w.get("summary", "").strip() or bare) \
+                    and not wrong_language(lang, w["headline"], w.get("summary", "")):
                 notes = {x.get("id"): x.get("angle", "") for x in w.get("notes") or []
                          if isinstance(x, dict) and not ID_MENTION.search(x.get("angle", ""))}
                 st.setdefault("text", {})[lang] = (w["headline"], w.get("summary", ""), notes)
@@ -478,9 +481,9 @@ def write(items, stories, lang, qwen_url=None):
         if not todo:
             break
         if attempt:
-            print(f"  {lang}: retrying {len(todo)} missing or wrong-language stories", flush=True)
+            print(f"  {lang}: retrying {len(todo)} missing, unsummarized or wrong-language stories", flush=True)
         with ThreadPoolExecutor(QWEN_PARALLEL if qwen_url else 6) as pool:
-            list(pool.map(run, chunks(todo)))
+            list(pool.map(lambda job: run(job, last_try=attempt == 1), chunks(todo)))
 
 
 def publish(date, items, stories, regions, langs, scanned, note):
