@@ -13,7 +13,7 @@ import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.SwipeToDismissBox
 import androidx.compose.material3.SwipeToDismissBoxValue
-import androidx.compose.material3.rememberSwipeToDismissBoxState
+import androidx.compose.material3.SwipeToDismissBoxState
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
@@ -447,10 +447,20 @@ internal fun shareStory(context: android.content.Context, story: Story) {
     context.startActivity(android.content.Intent.createChooser(send, null))
 }
 
+/**
+ * Swipe state that isn't saved. Material's rememberSwipeToDismissBoxState is saveable, and the
+ * list keeps saved state by key: a story brought back by Undo came back still swiped away, and
+ * was dismissed again at once.
+ */
+@Composable
+private fun rememberSwipeState() = remember {
+    SwipeToDismissBoxState(SwipeToDismissBoxValue.Settled, positionalThreshold = { it * 0.4f })
+}
+
 /** Sideways swipes on a story: left [onLeft] (read later), right [onRight] (not interested). */
 @Composable
 internal fun Swipeable(onLeft: () -> Unit, onRight: () -> Unit, content: @Composable () -> Unit) {
-    val state = rememberSwipeToDismissBoxState()
+    val state = rememberSwipeState()
     SwipeToDismissBox(
         state,
         backgroundContent = { SwipeHint(state.dismissDirection, "Read later", "Not interested") },
@@ -467,7 +477,7 @@ internal fun Swipeable(onLeft: () -> Unit, onRight: () -> Unit, content: @Compos
 /** The same for one article inside an opened story: left read later, right remove it. */
 @Composable
 private fun ArticleSwipes(onLeft: () -> Unit, onRight: () -> Unit, content: @Composable () -> Unit) {
-    val state = rememberSwipeToDismissBoxState()
+    val state = rememberSwipeState()
     SwipeToDismissBox(
         state,
         backgroundContent = { SwipeHint(state.dismissDirection, "Read later", "Remove") },

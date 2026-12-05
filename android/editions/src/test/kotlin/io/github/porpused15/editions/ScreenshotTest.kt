@@ -18,6 +18,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.assertCountEquals
+import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -116,6 +117,13 @@ class ScreenshotTest {
         assertEquals(listOf(first.key), t.saved.map { it.key })
         compose.onAllNodesWithText(first.story.headline).assertCountEquals(0)
         compose.onRoot().captureRoboImage("build/outputs/roborazzi/edition_after_swipe.png")
+        // Undo: the story comes back and stays (it used to come back still swiped, and go again)
+        t = Triage()
+        compose.waitForIdle()
+        compose.mainClock.advanceTimeBy(2_000)
+        compose.waitForIdle()
+        compose.onNodeWithText(first.story.headline).assertIsDisplayed()
+        assertEquals(emptyList<String>(), t.saved.map { it.key })
     }
 
     /** Long press on a headline: Read later, Share, Not interested. */
