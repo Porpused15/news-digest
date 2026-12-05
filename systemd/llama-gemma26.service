@@ -1,0 +1,18 @@
+# Gemma 4 26B A4B (MoE, about 4B active per token; QAT, unsloth UD-Q4_K_XL) for testing against the
+# 12B and Qwen. Port 8093. Too big for one card, so it spans both (Vulkan0 = RX 9060 XT,
+# Vulkan1 = RTX 3060): run it only while llama-qwen is stopped (mode-code, then stop llama-qwen).
+#   sudo cp systemd/llama-gemma26.service /etc/systemd/system/ && sudo systemctl daemon-reload
+[Unit]
+Description=llama-server Gemma 4 26B A4B (Vulkan, both cards)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=jralf
+Group=jralf
+SupplementaryGroups=render video
+WorkingDirectory=/home/jralf/Bonsai-demo/bin/vulkan
+ExecStart=/home/jralf/Bonsai-demo/bin/vulkan/llama-server -m /home/jralf/models/gemma-4-26B-A4B-it-qat-UD-Q4_K_XL.gguf -ngl 99 --device Vulkan0,Vulkan1 --host 127.0.0.1 --port 8093 -c 32768 -np 4 -kvu --jinja
+Restart=on-failure
+RestartSec=5

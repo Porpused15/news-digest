@@ -25,6 +25,7 @@ def main():
     ap.add_argument("--scopes", nargs="*", help="which scopes (canada, international, ON, ...); default all")
     ap.add_argument("--url", default="http://127.0.0.1:8092")
     ap.add_argument("--country", default="ca")
+    ap.add_argument("--tag", default="", help="added to the output name, e.g. 26b")
     a = ap.parse_args()
     e.configure(a.country)
     run = a.run
@@ -42,7 +43,8 @@ def main():
 
     md = [f"# Local model vs Qwen, English: {run.name}\n",
           f"{len(stories)} stories, {tokens:,} tokens in {seconds:.0f} s ({tokens / max(seconds, 1):.1f} tokens/s), "
-          f"{sum('en' not in st.get('text', {}) for st in stories)} unwritten\n"]
+          f"{sum('en' not in st.get('text', {}) for st in stories)} unwritten, "
+          f"{sum(not st.get('text', {}).get('en', ('', 'x'))[1] for st in stories)} with no summary\n"]
     for st, q in zip(stories, chosen):
         new = st.get("text", {}).get("en")
         old = q.get("text", {}).get("en")
@@ -56,7 +58,7 @@ def main():
         for i in st["ids"]:
             md.append(f"- {items[i]['outlet']}: {notes_new.get(i) or notes_new.get(str(i), '')} "
                       f"| Qwen: {notes_old.get(i) or notes_old.get(str(i), '')}")
-    path = ROOT / "compare" / "out" / f"english-{run.name}.md"
+    path = ROOT / "compare" / "out" / f"english-{run.name}{'-' + a.tag if a.tag else ''}.md"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(md) + "\n", encoding="utf-8")
     print(md[1].strip())

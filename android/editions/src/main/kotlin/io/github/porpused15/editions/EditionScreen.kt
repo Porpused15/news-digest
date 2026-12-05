@@ -424,8 +424,10 @@ internal fun StoryCard(
                     StoryPicture(pic, Modifier.padding(start = 14.dp, top = 4.dp).size(88.dp))
                 }
             }
-            Spacer(Modifier.height(8.dp))
-            Text(story.summary, style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (story.summary.isNotBlank()) {  // empty when the articles say nothing beyond the headline
+                Spacer(Modifier.height(8.dp))
+                Text(story.summary, style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
             if (lead && pic != null) {
                 Spacer(Modifier.height(16.dp))
                 StoryPicture(pic, Modifier.fillMaxWidth().aspectRatio(16f / 9f), credit = true)

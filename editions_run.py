@@ -89,6 +89,7 @@ def configure(code: str) -> Country:
 
 
 USAGE = Counter()
+ID_MENTION = re.compile(r"\bids?\s*#?\d", re.I)  # a note pointing at another article by its internal id
 STEP_USAGE: dict[str, Counter] = {}  # per step, filled by deepseek()
 
 
@@ -468,7 +469,8 @@ def write(items, stories, lang, qwen_url=None):
         for n, st in enumerate(sts):
             w = got.get(n)
             if w and w.get("headline") and not wrong_language(lang, w["headline"], w.get("summary", "")):
-                notes = {x.get("id"): x.get("angle", "") for x in w.get("notes") or [] if isinstance(x, dict)}
+                notes = {x.get("id"): x.get("angle", "") for x in w.get("notes") or []
+                         if isinstance(x, dict) and not ID_MENTION.search(x.get("angle", ""))}
                 st.setdefault("text", {})[lang] = (w["headline"], w.get("summary", ""), notes)
 
     for attempt in range(2):
