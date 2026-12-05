@@ -15,9 +15,11 @@ PROMPT = ("Write a 250-word news summary of a city council approving a new trans
           "the cost, the timeline and what critics said. Plain prose, no headings.")
 
 
-def one(url, tokens):
+def one(url, tokens, no_spec=False):
     body = {"messages": [{"role": "user", "content": PROMPT}], "max_tokens": tokens, "temperature": 0.7,
             "chat_template_kwargs": {"enable_thinking": False}}
+    if no_spec:  # turn the server's speculative decoding (MTP) off for this request
+        body["speculative.n_max"] = 0
     req = urllib.request.Request(url.rstrip("/") + "/v1/chat/completions", json.dumps(body).encode(),
                                  {"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=1800) as r:
@@ -25,10 +27,10 @@ def one(url, tokens):
     return (resp.get("timings") or {}).get("predicted_n") or resp["usage"]["completion_tokens"]
 
 
-def run(url, n, tokens):
+def run(url, n, tokens, no_spec=False):
     t = time.monotonic()
     with ThreadPoolExecutor(n) as pool:
-        made = sum(pool.map(lambda _: one(url, tokens), range(n)))
+        made = sum(pool.map(lambda _: one(url, tokens, no_spec), range(n)))
     s = time.monotonic() - t
     print(f"{n} at once: {made} tokens in {s:.0f} s = {made / s:.1f} tokens/s", flush=True)
     return made / s
@@ -39,9 +41,10 @@ def main():
     ap.add_argument("--url", default="http://127.0.0.1:8090")
     ap.add_argument("--n", type=int, default=4)
     ap.add_argument("--tokens", type=int, default=400)
+    ap.add_argument("--no-spec", action="store_true", help="ask the server not to draft (MTP) for these requests")
     a = ap.parse_args()
-    base = run(a.url, 1, a.tokens)
-    par = run(a.url, a.n, a.tokens)
+    base = run(a.url, 1, a.tokens, a.no_spec)
+    par = run(a.url, a.n, a.tokens, a.no_spec)
     print(f"{a.n} at once is {par / base:.1f}x the total speed of 1")
 
 
