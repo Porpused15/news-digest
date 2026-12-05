@@ -24,16 +24,29 @@ SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "items":
     "required": ["story", "headline", "summary", "notes"]}}}, "required": ["stories"]}
 
 
-def call(url, prompt):
-    body = {"messages": [{"role": "user", "content": prompt}], "max_tokens": 8000, "temperature": 0.3,
-            "top_p": 0.95, "top_k": 64,
+RAW = ROOT / "compare" / "out" / "french-raw"
+
+
+def call(url, prompt, n):
+    body = {"messages": [{"role": "user", "content": prompt}], "max_tokens": 12000, "temperature": 0.3,
+            "top_p": 0.95, "top_k": 64, "chat_template_kwargs": {"enable_thinking": False},
             "response_format": {"type": "json_schema", "json_schema": {"name": "fr", "strict": True, "schema": SCHEMA}}}
     req = urllib.request.Request(url.rstrip("/") + "/v1/chat/completions", json.dumps(body).encode(),
                                  {"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=1800) as r:
         resp = json.loads(r.read())
-    out = json.loads(resp["choices"][0]["message"]["content"] or "{}").get("stories", [])
-    return out, resp.get("usage", {}).get("completion_tokens", 0)
+    RAW.mkdir(parents=True, exist_ok=True)
+    (RAW / f"call-{n}.json").write_text(json.dumps(resp, ensure_ascii=False, indent=1), encoding="utf-8")
+    msg, choice = resp["choices"][0]["message"], resp["choices"][0]
+    tokens = resp.get("usage", {}).get("completion_tokens", 0)
+    print(f"  call {n}: {tokens} tokens, finish {choice.get('finish_reason')}, "
+          f"answer {len(msg.get('content') or '')} chars, reasoning {len(msg.get('reasoning_content') or '')} chars",
+          flush=True)
+    try:
+        out = json.loads(msg.get("content") or "{}").get("stories", [])
+    except ValueError:
+        out = []
+    return out, tokens
 
 
 def main():
@@ -43,6 +56,7 @@ def main():
     ap.add_argument("--url", default="http://127.0.0.1:8092")
     ap.add_argument("--chunk", type=int, default=8)
     ap.add_argument("--parallel", type=int, default=4)
+    ap.add_argument("--limit", type=int, help="only the first N stories")
     a = ap.parse_args()
     day = ROOT / a.day
     names = a.files or sorted(p.stem for p in (day / "en").glob("*.json"))
@@ -62,21 +76,23 @@ def main():
                 seen.add(k)
                 stories.append((n, s, fr_by.get(k)))
 
+    stories = stories[:a.limit] if a.limit else stories
     template = (ROOT / "prompts" / "editions" / "translate.txt").read_text(encoding="utf-8")
     chunks = [stories[i:i + a.chunk] for i in range(0, len(stories), a.chunk)]
 
-    def run_chunk(chunk):
+    def run_chunk(job):
+        n, chunk = job
         payload = [{"story": j, "headline": s["headline"], "summary": s["summary"],
                     "notes": [{"id": k, "angle": art.get("angle", "")} for k, art in enumerate(s["articles"])],
                     "articles": [{"id": k, "outlet": art["outlet"], "title": art["title"],
                                   "description": desc.get(art["link"], "")} for k, art in enumerate(s["articles"])]}
                    for j, (_, s, _) in enumerate(chunk)]
         prompt = template.format(language="Canadian French", stories=json.dumps(payload, ensure_ascii=False))
-        return call(a.url, prompt)
+        return call(a.url, prompt, n)
 
     t0 = time.monotonic()
     with ThreadPoolExecutor(a.parallel) as pool:
-        results = list(pool.map(run_chunk, chunks))
+        results = list(pool.map(run_chunk, enumerate(chunks)))
     seconds = time.monotonic() - t0
     tokens = sum(t for _, t in results)
 
