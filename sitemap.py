@@ -5,9 +5,13 @@ image) and Torstar (dated sitemaps with URL and date only: the headline comes fr
 Returns a feedparser-like object so the fetch loop doesn't care which kind of feed it got.
 A sitemap index is followed to the child sitemaps modified since the cutoff.
 
-URL fragment "#path=/news/,-/news/world/" keeps only articles whose path starts with one of the
-plain prefixes and none of the "-" ones (fragments are never sent to the server; Torstar's
-sitemaps carry every section, sports and the shared wire included).
+A feed entry's "paths" keeps only articles whose path starts with one of them, and "skip" drops
+those starting with any of its own (Torstar's sitemaps carry every section, sports and the shared
+wire included).
+
+Checked Dec 2026: ultimate-sitemap-parser fetches a whole index tree (Torstar's has a child per
+day, years back), and its parse-from-text leaves an index's children without their dates, so the
+walk limited to recent children stays here.
 """
 import html
 import re
@@ -52,12 +56,9 @@ def slug_title(link: str) -> str:
     return words[:1].upper() + words[1:]
 
 
-def parse(url: str, get, cutoff: datetime) -> Feed:
+def parse(url: str, get, cutoff: datetime, paths=(), skip=()) -> Feed:
     """get(url) -> (status, bytes), with the caller's politeness rules; cutoff is UTC."""
-    base, _, frag = url.partition("#")
-    rules = [p for p in frag[len("path="):].split(",") if p] if frag.startswith("path=") else []
-    paths = [p for p in rules if not p.startswith("-")]
-    skip = [p[1:] for p in rules if p.startswith("-")]
+    base = url
     status, body = get(base)
     out = Feed(status=status, href=base, entries=[], bozo=0)
     if status >= 400:
@@ -76,7 +77,7 @@ def parse(url: str, get, cutoff: datetime) -> Feed:
         recent = [u for u, t in children if t and t >= cutoff - timedelta(days=1)]
         recent = sorted(recent, key=lambda u: dict(children)[u], reverse=True)[:MAX_CHILDREN]
         for child in recent:
-            sub = parse(child + ("#" + frag if frag else ""), get, cutoff)
+            sub = parse(child, get, cutoff, paths, skip)
             out.entries += sub.entries
         return out
 

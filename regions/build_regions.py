@@ -86,6 +86,10 @@ REGIONS = {
 NOT_A_PLACE = re.compile(r"Subd\.|Unorganized|^Division No\.|^Region \d|^Unnamed|^Improvement District", re.I)
 
 
+# east to west, then the territories: the order the app lists them in
+PROVINCES = {'NL': 'Newfoundland and Labrador', 'PE': 'Prince Edward Island', 'NS': 'Nova Scotia', 'NB': 'New Brunswick', 'QC': 'Quebec', 'ON': 'Ontario', 'MB': 'Manitoba', 'SK': 'Saskatchewan', 'AB': 'Alberta', 'BC': 'British Columbia', 'YT': 'Yukon', 'NT': 'Northwest Territories', 'NU': 'Nunavut'}
+
+
 def main():
     rows = list(csv.DictReader(open(HERE / "sgc-2021-structure.csv", encoding="latin-1")))
     cds = {int(r["Code"]): r["Class title"] for r in rows if r["Hierarchical structure"] == "Census division"}
@@ -121,6 +125,7 @@ def main():
                     "census_divisions": [{"code": cd, "name": cds[cd]} for cd in sorted(divs)],
                     "places": places, "feeds": old_feeds.get(rid, [])})
     (HERE / "regions.json").write_text(json.dumps({"source": "Statistics Canada SGC 2021; CRTC local broadcast markets",
+                                                  "provinces": [{"code": c, "name": n} for c, n in PROVINCES.items()],
                                                   "regions": out}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(out)} regions cover all {len(cds)} census divisions; "
           f"{sum(len(r['places']) for r in out)} place names")

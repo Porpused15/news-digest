@@ -1,3 +1,2 @@
 feedparser>=6.0
-google-genai>=2.31,<3  # enterprise flag; 3.0 untested
-pydantic>=2.0
+protego>=0.3  # regions/check_feeds.py only (run by hand, not on the server)

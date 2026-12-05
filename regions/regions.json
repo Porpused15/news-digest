@@ -1,5 +1,59 @@
 {
  "source": "Statistics Canada SGC 2021; CRTC local broadcast markets",
+ "provinces": [
+  {
+   "code": "NL",
+   "name": "Newfoundland and Labrador"
+  },
+  {
+   "code": "PE",
+   "name": "Prince Edward Island"
+  },
+  {
+   "code": "NS",
+   "name": "Nova Scotia"
+  },
+  {
+   "code": "NB",
+   "name": "New Brunswick"
+  },
+  {
+   "code": "QC",
+   "name": "Quebec"
+  },
+  {
+   "code": "ON",
+   "name": "Ontario"
+  },
+  {
+   "code": "MB",
+   "name": "Manitoba"
+  },
+  {
+   "code": "SK",
+   "name": "Saskatchewan"
+  },
+  {
+   "code": "AB",
+   "name": "Alberta"
+  },
+  {
+   "code": "BC",
+   "name": "British Columbia"
+  },
+  {
+   "code": "YT",
+   "name": "Yukon"
+  },
+  {
+   "code": "NT",
+   "name": "Northwest Territories"
+  },
+  {
+   "code": "NU",
+   "name": "Nunavut"
+  }
+ ],
  "regions": [
   {
    "id": "st-johns",
@@ -218,19 +272,23 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC NL",
+     "outlet": "CBC News",
+     "feed": "CBC NL",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-newfoundland"
     },
     {
-     "outlet": "Radio-Canada T.-N.-L.",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada T.-N.-L.",
      "url": "https://ici.radio-canada.ca/info/rss/regions/terre-neuve-labrador/en-continu"
     },
     {
      "outlet": "The Telegram",
+     "feed": "The Telegram",
      "url": "https://thetelegram.com/news-sitemap.xml"
     },
     {
      "outlet": "VOCM",
+     "feed": "VOCM",
      "url": "https://vocm.com/feed/"
     }
    ]
@@ -368,15 +426,18 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC NL",
+     "outlet": "CBC News",
+     "feed": "CBC NL",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-newfoundland"
     },
     {
-     "outlet": "Radio-Canada T.-N.-L.",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada T.-N.-L.",
      "url": "https://ici.radio-canada.ca/info/rss/regions/terre-neuve-labrador/en-continu"
     },
     {
      "outlet": "VOCM",
+     "feed": "VOCM",
      "url": "https://vocm.com/feed/"
     }
    ]
@@ -489,15 +550,18 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC PEI",
+     "outlet": "CBC News",
+     "feed": "CBC PEI",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-pei"
     },
     {
-     "outlet": "Radio-Canada Î.-P.-É.",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Î.-P.-É.",
      "url": "https://ici.radio-canada.ca/info/rss/regions/ile-du-prince-edouard/en-continu"
     },
     {
-     "outlet": "The Guardian (PEI)",
+     "outlet": "The Guardian",
+     "feed": "The Guardian (PEI)",
      "url": "https://theguardian.ca/news-sitemap.xml"
     }
    ]
@@ -625,27 +689,33 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC NS",
+     "outlet": "CBC News",
+     "feed": "CBC NS",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-novascotia"
     },
     {
-     "outlet": "Radio-Canada N.-É.",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada N.-É.",
      "url": "https://ici.radio-canada.ca/info/rss/regions/nouvelle-ecosse/en-continu"
     },
     {
-     "outlet": "CTV Atlantic",
+     "outlet": "CTV News",
+     "feed": "CTV Atlantic",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/atlantic/"
     },
     {
-     "outlet": "Global Halifax",
+     "outlet": "Global News",
+     "feed": "Global Halifax",
      "url": "https://globalnews.ca/halifax/feed/"
     },
     {
      "outlet": "Chronicle Herald",
+     "feed": "Chronicle Herald",
      "url": "https://halifaxherald.com/news-sitemap.xml"
     },
     {
      "outlet": "Halifax Examiner",
+     "feed": "Halifax Examiner",
      "url": "https://www.halifaxexaminer.ca/feed/"
     }
    ]
@@ -687,15 +757,18 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC NS",
+     "outlet": "CBC News",
+     "feed": "CBC NS",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-novascotia"
     },
     {
      "outlet": "Cape Breton Post",
+     "feed": "Cape Breton Post",
      "url": "https://capebretonpost.com/news-sitemap.xml"
     },
     {
-     "outlet": "CTV Atlantic",
+     "outlet": "CTV News",
+     "feed": "CTV Atlantic",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/atlantic/"
     }
    ]
@@ -823,19 +896,23 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC NB",
+     "outlet": "CBC News",
+     "feed": "CBC NB",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-newbrunswick"
     },
     {
-     "outlet": "Radio-Canada N.-B.",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada N.-B.",
      "url": "https://ici.radio-canada.ca/info/rss/regions/nouveau-brunswick/en-continu"
     },
     {
-     "outlet": "Global New Brunswick",
+     "outlet": "Global News",
+     "feed": "Global New Brunswick",
      "url": "https://globalnews.ca/new-brunswick/feed/"
     },
     {
-     "outlet": "CTV Atlantic",
+     "outlet": "CTV News",
+     "feed": "CTV Atlantic",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/atlantic/"
     }
    ]
@@ -906,15 +983,18 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC NB",
+     "outlet": "CBC News",
+     "feed": "CBC NB",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-newbrunswick"
     },
     {
-     "outlet": "Global New Brunswick",
+     "outlet": "Global News",
+     "feed": "Global New Brunswick",
      "url": "https://globalnews.ca/new-brunswick/feed/"
     },
     {
-     "outlet": "CTV Atlantic",
+     "outlet": "CTV News",
+     "feed": "CTV Atlantic",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/atlantic/"
     }
    ]
@@ -1059,15 +1139,18 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC NB",
+     "outlet": "CBC News",
+     "feed": "CBC NB",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-newbrunswick"
     },
     {
-     "outlet": "Radio-Canada N.-B.",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada N.-B.",
      "url": "https://ici.radio-canada.ca/info/rss/regions/nouveau-brunswick/en-continu"
     },
     {
-     "outlet": "Global New Brunswick",
+     "outlet": "Global News",
+     "feed": "Global New Brunswick",
      "url": "https://globalnews.ca/new-brunswick/feed/"
     }
    ]
@@ -1323,11 +1406,13 @@
    ],
    "feeds": [
     {
-     "outlet": "Radio-Canada Bas-Saint-Laurent",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Bas-Saint-Laurent",
      "url": "https://ici.radio-canada.ca/info/rss/regions/bas-saint-laurent/en-continu"
     },
     {
-     "outlet": "Radio-Canada Gaspésie",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Gaspésie",
      "url": "https://ici.radio-canada.ca/info/rss/regions/gaspesie/en-continu"
     }
    ]
@@ -1617,15 +1702,18 @@
    ],
    "feeds": [
     {
-     "outlet": "Radio-Canada Québec",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Québec",
      "url": "https://ici.radio-canada.ca/info/rss/regions/quebec/en-continu"
     },
     {
      "outlet": "Journal de Québec",
+     "feed": "Journal de Québec",
      "url": "https://www.journaldequebec.com/rss.xml"
     },
     {
-     "outlet": "CBC Quebec",
+     "outlet": "CBC News",
+     "feed": "CBC Quebec",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-montreal"
     }
    ]
@@ -1805,11 +1893,13 @@
    ],
    "feeds": [
     {
-     "outlet": "Radio-Canada Estrie",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Estrie",
      "url": "https://ici.radio-canada.ca/info/rss/regions/estrie/en-continu"
     },
     {
      "outlet": "Sherbrooke Record",
+     "feed": "Sherbrooke Record",
      "url": "https://www.sherbrookerecord.com/feed/"
     }
    ]
@@ -1993,7 +2083,8 @@
    ],
    "feeds": [
     {
-     "outlet": "Radio-Canada Mauricie",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Mauricie",
      "url": "https://ici.radio-canada.ca/info/rss/regions/mauricie-centre-du-quebec/en-continu"
     }
    ]
@@ -2440,27 +2531,33 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Montreal",
+     "outlet": "CBC News",
+     "feed": "CBC Montreal",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-montreal"
     },
     {
-     "outlet": "Radio-Canada Montréal",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Montréal",
      "url": "https://ici.radio-canada.ca/info/rss/regions/montreal-environs/en-continu"
     },
     {
-     "outlet": "CTV Montreal",
+     "outlet": "CTV News",
+     "feed": "CTV Montreal",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/montreal/"
     },
     {
-     "outlet": "Global Montreal",
+     "outlet": "Global News",
+     "feed": "Global Montreal",
      "url": "https://globalnews.ca/montreal/feed/"
     },
     {
-     "outlet": "CityNews Montreal",
+     "outlet": "CityNews",
+     "feed": "CityNews Montreal",
      "url": "https://montreal.citynews.ca/feed/"
     },
     {
      "outlet": "Montreal Gazette",
+     "feed": "Montreal Gazette",
      "url": "https://montrealgazette.com/news-sitemap.xml"
     }
    ]
@@ -2613,7 +2710,8 @@
    ],
    "feeds": [
     {
-     "outlet": "Radio-Canada Abitibi",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Abitibi",
      "url": "https://ici.radio-canada.ca/info/rss/regions/abitibi-temiscamingue/en-continu"
     }
    ]
@@ -2707,7 +2805,8 @@
    ],
    "feeds": [
     {
-     "outlet": "Radio-Canada Saguenay",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Saguenay",
      "url": "https://ici.radio-canada.ca/info/rss/regions/saguenay-lac-saint-jean/en-continu"
     }
    ]
@@ -2795,7 +2894,8 @@
    ],
    "feeds": [
     {
-     "outlet": "Radio-Canada Côte-Nord",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Côte-Nord",
      "url": "https://ici.radio-canada.ca/info/rss/regions/cote-nord/en-continu"
     }
    ]
@@ -2991,23 +3091,28 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Ottawa",
+     "outlet": "CBC News",
+     "feed": "CBC Ottawa",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-ottawa"
     },
     {
-     "outlet": "Radio-Canada Ottawa-Gatineau",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Ottawa-Gatineau",
      "url": "https://ici.radio-canada.ca/info/rss/regions/ottawa-gatineau/en-continu"
     },
     {
-     "outlet": "CTV Ottawa",
+     "outlet": "CTV News",
+     "feed": "CTV Ottawa",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/ottawa/"
     },
     {
-     "outlet": "CityNews Ottawa",
+     "outlet": "CityNews",
+     "feed": "CityNews Ottawa",
      "url": "https://ottawa.citynews.ca/feed/"
     },
     {
      "outlet": "Ottawa Citizen",
+     "feed": "Ottawa Citizen",
      "url": "https://ottawacitizen.com/feed"
     }
    ]
@@ -3068,19 +3173,23 @@
    ],
    "feeds": [
     {
-     "outlet": "Global Kingston",
+     "outlet": "Global News",
+     "feed": "Global Kingston",
      "url": "https://globalnews.ca/kingston/feed/"
     },
     {
      "outlet": "Kingston Whig-Standard",
+     "feed": "Kingston Whig-Standard",
      "url": "https://www.thewhig.com/news-sitemap.xml"
     },
     {
      "outlet": "Belleville Intelligencer",
+     "feed": "Belleville Intelligencer",
      "url": "https://www.intelligencer.ca/news-sitemap.xml"
     },
     {
-     "outlet": "CBC Ottawa",
+     "outlet": "CBC News",
+     "feed": "CBC Ottawa",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-ottawa"
     }
    ]
@@ -3138,12 +3247,26 @@
    ],
    "feeds": [
     {
-     "outlet": "Global Peterborough",
+     "outlet": "Global News",
+     "feed": "Global Peterborough",
      "url": "https://globalnews.ca/peterborough/feed/"
     },
     {
+     "outlet": "kawarthaNOW",
+     "feed": "kawarthaNOW",
+     "url": "https://www.kawarthanow.com/feed/"
+    },
+    {
      "outlet": "Peterborough Examiner",
-     "url": "https://www.thepeterboroughexaminer.com/tncms/sitemap/editorial.xml#path=/news/,-/news/canada/,-/news/world/"
+     "feed": "Peterborough Examiner",
+     "url": "https://www.thepeterboroughexaminer.com/tncms/sitemap/editorial.xml",
+     "paths": [
+      "/news/"
+     ],
+     "skip": [
+      "/news/canada/",
+      "/news/world/"
+     ]
     }
    ]
   },
@@ -3207,36 +3330,42 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Toronto",
-     "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto"
-    },
-    {
-     "outlet": "Radio-Canada Toronto",
-     "url": "https://ici.radio-canada.ca/info/rss/regions/toronto/en-continu"
-    },
-    {
-     "outlet": "CTV Toronto",
-     "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/toronto/"
-    },
-    {
-     "outlet": "Global Toronto",
-     "url": "https://globalnews.ca/toronto/feed/"
-    },
-    {
-     "outlet": "CityNews Toronto",
-     "url": "https://toronto.citynews.ca/feed/"
-    },
-    {
      "outlet": "Toronto Star",
-     "url": "https://www.thestar.com/tncms/sitemap/editorial.xml#path=/news/gta/"
+     "feed": "Toronto Star",
+     "url": "https://www.thestar.com/tncms/sitemap/editorial.xml",
+     "paths": [
+      "/news/gta/"
+     ]
     },
     {
      "outlet": "Toronto Sun",
+     "feed": "Toronto Sun",
      "url": "https://torontosun.com/category/news/local-news/feed"
     },
     {
-     "outlet": "The Local",
-     "url": "https://thelocal.to/rss/"
+     "outlet": "CBC News",
+     "feed": "CBC Toronto",
+     "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Toronto",
+     "url": "https://ici.radio-canada.ca/info/rss/regions/toronto/en-continu"
+    },
+    {
+     "outlet": "CTV News",
+     "feed": "CTV Toronto",
+     "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/toronto/"
+    },
+    {
+     "outlet": "Global News",
+     "feed": "Global Toronto",
+     "url": "https://globalnews.ca/toronto/feed/"
+    },
+    {
+     "outlet": "CityNews",
+     "feed": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/feed/"
     }
    ]
   },
@@ -3288,24 +3417,43 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Hamilton",
+     "outlet": "CBC News",
+     "feed": "CBC Hamilton",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-hamiltonnews"
     },
     {
-     "outlet": "Global Hamilton",
+     "outlet": "Global News",
+     "feed": "Global Hamilton",
      "url": "https://globalnews.ca/hamilton/feed/"
     },
     {
      "outlet": "Hamilton Spectator",
-     "url": "https://www.thespec.com/tncms/sitemap/editorial.xml#path=/news/,-/news/canada/,-/news/world/"
+     "feed": "Hamilton Spectator",
+     "url": "https://www.thespec.com/tncms/sitemap/editorial.xml",
+     "paths": [
+      "/news/"
+     ],
+     "skip": [
+      "/news/canada/",
+      "/news/world/"
+     ]
     },
     {
      "outlet": "Brantford Expositor",
+     "feed": "Brantford Expositor",
      "url": "https://www.brantfordexpositor.ca/news-sitemap.xml"
     },
     {
      "outlet": "St. Catharines Standard",
-     "url": "https://www.stcatharinesstandard.ca/tncms/sitemap/editorial.xml#path=/news/,-/news/canada/,-/news/world/"
+     "feed": "St. Catharines Standard",
+     "url": "https://www.stcatharinesstandard.ca/tncms/sitemap/editorial.xml",
+     "paths": [
+      "/news/"
+     ],
+     "skip": [
+      "/news/canada/",
+      "/news/world/"
+     ]
     }
    ]
   },
@@ -3370,31 +3518,45 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC KW",
+     "outlet": "CBC News",
+     "feed": "CBC KW",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-kitchenerwaterloo"
     },
     {
-     "outlet": "CTV Kitchener",
+     "outlet": "CTV News",
+     "feed": "CTV Kitchener",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/kitchener/"
     },
     {
-     "outlet": "CityNews Kitchener",
+     "outlet": "CityNews",
+     "feed": "CityNews Kitchener",
      "url": "https://kitchener.citynews.ca/feed/"
     },
     {
-     "outlet": "Global Guelph",
+     "outlet": "Global News",
+     "feed": "Global Guelph",
      "url": "https://globalnews.ca/guelph/feed/"
     },
     {
      "outlet": "Waterloo Region Record",
-     "url": "https://www.therecord.com/tncms/sitemap/editorial.xml#path=/news/,-/news/canada/,-/news/world/"
+     "feed": "Waterloo Region Record",
+     "url": "https://www.therecord.com/tncms/sitemap/editorial.xml",
+     "paths": [
+      "/news/"
+     ],
+     "skip": [
+      "/news/canada/",
+      "/news/world/"
+     ]
     },
     {
      "outlet": "GuelphToday",
+     "feed": "GuelphToday",
      "url": "https://www.guelphtoday.com/rss"
     },
     {
      "outlet": "CambridgeToday",
+     "feed": "CambridgeToday",
      "url": "https://www.cambridgetoday.ca/rss"
     }
    ]
@@ -3483,27 +3645,33 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC London",
+     "outlet": "CBC News",
+     "feed": "CBC London",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-london"
     },
     {
-     "outlet": "CTV London",
+     "outlet": "CTV News",
+     "feed": "CTV London",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/london/"
     },
     {
-     "outlet": "Global London",
+     "outlet": "Global News",
+     "feed": "Global London",
      "url": "https://globalnews.ca/london/feed/"
     },
     {
      "outlet": "London Free Press",
+     "feed": "London Free Press",
      "url": "https://lfpress.com/news-sitemap.xml"
     },
     {
      "outlet": "Sarnia Observer",
+     "feed": "Sarnia Observer",
      "url": "https://www.theobserver.ca/news-sitemap.xml"
     },
     {
      "outlet": "Stratford Beacon Herald",
+     "feed": "Stratford Beacon Herald",
      "url": "https://www.stratfordbeaconherald.com/news-sitemap.xml"
     }
    ]
@@ -3540,23 +3708,28 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Windsor",
+     "outlet": "CBC News",
+     "feed": "CBC Windsor",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-windsor"
     },
     {
-     "outlet": "Radio-Canada Windsor",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Windsor",
      "url": "https://ici.radio-canada.ca/info/rss/regions/windsor/en-continu"
     },
     {
-     "outlet": "CTV Windsor",
+     "outlet": "CTV News",
+     "feed": "CTV Windsor",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/windsor/"
     },
     {
      "outlet": "Windsor Star",
+     "feed": "Windsor Star",
      "url": "https://windsorstar.com/news-sitemap.xml"
     },
     {
      "outlet": "Chatham Daily News",
+     "feed": "Chatham Daily News",
      "url": "https://www.chathamdailynews.ca/news-sitemap.xml"
     }
    ]
@@ -3669,19 +3842,23 @@
    ],
    "feeds": [
     {
-     "outlet": "CTV Barrie",
+     "outlet": "CTV News",
+     "feed": "CTV Barrie",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/barrie/"
     },
     {
      "outlet": "BarrieToday",
+     "feed": "BarrieToday",
      "url": "https://www.barrietoday.com/rss"
     },
     {
      "outlet": "OrilliaMatters",
+     "feed": "OrilliaMatters",
      "url": "https://www.orilliamatters.com/rss"
     },
     {
      "outlet": "Collingwood Today",
+     "feed": "Collingwood Today",
      "url": "https://www.collingwoodtoday.ca/rss"
     }
    ]
@@ -3849,35 +4026,43 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Sudbury",
+     "outlet": "CBC News",
+     "feed": "CBC Sudbury",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-sudbury"
     },
     {
-     "outlet": "Radio-Canada Nord de l'Ontario",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Nord de l'Ontario",
      "url": "https://ici.radio-canada.ca/info/rss/regions/nord-de-ontario/en-continu"
     },
     {
-     "outlet": "CTV Northern Ontario",
+     "outlet": "CTV News",
+     "feed": "CTV Northern Ontario",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/northern-ontario/"
     },
     {
      "outlet": "Sudbury.com",
+     "feed": "Sudbury.com",
      "url": "https://www.sudbury.com/rss"
     },
     {
      "outlet": "BayToday",
+     "feed": "BayToday",
      "url": "https://www.baytoday.ca/rss"
     },
     {
      "outlet": "SooToday",
+     "feed": "SooToday",
      "url": "https://www.sootoday.com/rss"
     },
     {
      "outlet": "TimminsToday",
+     "feed": "TimminsToday",
      "url": "https://www.timminstoday.com/rss"
     },
     {
      "outlet": "Sudbury Star",
+     "feed": "Sudbury Star",
      "url": "https://www.thesudburystar.com/news-sitemap.xml"
     }
    ]
@@ -4020,11 +4205,13 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Thunder Bay",
+     "outlet": "CBC News",
+     "feed": "CBC Thunder Bay",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-thunderbay"
     },
     {
      "outlet": "TBNewsWatch",
+     "feed": "TBNewsWatch",
      "url": "https://www.tbnewswatch.com/rss"
     }
    ]
@@ -4244,27 +4431,33 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Manitoba",
+     "outlet": "CBC News",
+     "feed": "CBC Manitoba",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-manitoba"
     },
     {
-     "outlet": "Radio-Canada Manitoba",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Manitoba",
      "url": "https://ici.radio-canada.ca/info/rss/regions/manitoba/en-continu"
     },
     {
-     "outlet": "CTV Winnipeg",
+     "outlet": "CTV News",
+     "feed": "CTV Winnipeg",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/winnipeg/"
     },
     {
-     "outlet": "Global Winnipeg",
+     "outlet": "Global News",
+     "feed": "Global Winnipeg",
      "url": "https://globalnews.ca/winnipeg/feed/"
     },
     {
-     "outlet": "CityNews Winnipeg",
+     "outlet": "CityNews",
+     "feed": "CityNews Winnipeg",
      "url": "https://winnipeg.citynews.ca/feed/"
     },
     {
      "outlet": "Winnipeg Free Press",
+     "feed": "Winnipeg Free Press",
      "url": "https://www.winnipegfreepress.com/rss/"
     }
    ]
@@ -4394,11 +4587,13 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Manitoba",
+     "outlet": "CBC News",
+     "feed": "CBC Manitoba",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-manitoba"
     },
     {
      "outlet": "Brandon Sun",
+     "feed": "Brandon Sun",
      "url": "https://www.brandonsun.com/rss/"
     }
    ]
@@ -5028,23 +5223,28 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Saskatchewan",
+     "outlet": "CBC News",
+     "feed": "CBC Saskatchewan",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-saskatchewan"
     },
     {
-     "outlet": "Radio-Canada Saskatchewan",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Saskatchewan",
      "url": "https://ici.radio-canada.ca/info/rss/regions/saskatchewan/en-continu"
     },
     {
-     "outlet": "CTV Regina",
+     "outlet": "CTV News",
+     "feed": "CTV Regina",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/regina/"
     },
     {
-     "outlet": "Global Regina",
+     "outlet": "Global News",
+     "feed": "Global Regina",
      "url": "https://globalnews.ca/regina/feed/"
     },
     {
      "outlet": "Regina Leader-Post",
+     "feed": "Regina Leader-Post",
      "url": "https://leaderpost.com/news-sitemap.xml"
     }
    ]
@@ -5471,23 +5671,28 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Saskatoon",
+     "outlet": "CBC News",
+     "feed": "CBC Saskatoon",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-saskatoon"
     },
     {
-     "outlet": "CTV Saskatoon",
+     "outlet": "CTV News",
+     "feed": "CTV Saskatoon",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/saskatoon/"
     },
     {
-     "outlet": "Global Saskatoon",
+     "outlet": "Global News",
+     "feed": "Global Saskatoon",
      "url": "https://globalnews.ca/saskatoon/feed/"
     },
     {
      "outlet": "StarPhoenix",
+     "feed": "StarPhoenix",
      "url": "https://thestarphoenix.com/news-sitemap.xml"
     },
     {
      "outlet": "SaskToday",
+     "feed": "SaskToday",
      "url": "https://www.sasktoday.ca/rss"
     }
    ]
@@ -5644,31 +5849,38 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Calgary",
+     "outlet": "CBC News",
+     "feed": "CBC Calgary",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-calgary"
     },
     {
-     "outlet": "Radio-Canada Alberta",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Alberta",
      "url": "https://ici.radio-canada.ca/info/rss/regions/alberta/en-continu"
     },
     {
-     "outlet": "CTV Calgary",
+     "outlet": "CTV News",
+     "feed": "CTV Calgary",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/calgary/"
     },
     {
-     "outlet": "Global Calgary",
+     "outlet": "Global News",
+     "feed": "Global Calgary",
      "url": "https://globalnews.ca/calgary/feed/"
     },
     {
-     "outlet": "CityNews Calgary",
+     "outlet": "CityNews",
+     "feed": "CityNews Calgary",
      "url": "https://calgary.citynews.ca/feed/"
     },
     {
      "outlet": "Calgary Herald",
+     "feed": "Calgary Herald",
      "url": "https://calgaryherald.com/news-sitemap.xml"
     },
     {
-     "outlet": "Global Lethbridge",
+     "outlet": "Global News",
+     "feed": "Global Lethbridge",
      "url": "https://globalnews.ca/lethbridge/feed/"
     }
    ]
@@ -5762,19 +5974,23 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Calgary",
+     "outlet": "CBC News",
+     "feed": "CBC Calgary",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-calgary"
     },
     {
-     "outlet": "CBC Edmonton",
+     "outlet": "CBC News",
+     "feed": "CBC Edmonton",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-edmonton"
     },
     {
      "outlet": "Red Deer Advocate",
+     "feed": "Red Deer Advocate",
      "url": "https://www.reddeeradvocate.com/feed/"
     },
     {
      "outlet": "rdnewsNOW",
+     "feed": "rdnewsNOW",
      "url": "https://rdnewsnow.com/feed/"
     }
    ]
@@ -6068,27 +6284,33 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Edmonton",
+     "outlet": "CBC News",
+     "feed": "CBC Edmonton",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-edmonton"
     },
     {
-     "outlet": "Radio-Canada Alberta",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada Alberta",
      "url": "https://ici.radio-canada.ca/info/rss/regions/alberta/en-continu"
     },
     {
-     "outlet": "CTV Edmonton",
+     "outlet": "CTV News",
+     "feed": "CTV Edmonton",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/edmonton/"
     },
     {
-     "outlet": "Global Edmonton",
+     "outlet": "Global News",
+     "feed": "Global Edmonton",
      "url": "https://globalnews.ca/edmonton/feed/"
     },
     {
-     "outlet": "CityNews Edmonton",
+     "outlet": "CityNews",
+     "feed": "CityNews Edmonton",
      "url": "https://edmonton.citynews.ca/feed/"
     },
     {
      "outlet": "Edmonton Journal",
+     "feed": "Edmonton Journal",
      "url": "https://edmontonjournal.com/news-sitemap.xml"
     }
    ]
@@ -6282,31 +6504,38 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC BC",
+     "outlet": "CBC News",
+     "feed": "CBC BC",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-britishcolumbia"
     },
     {
-     "outlet": "Radio-Canada C.-B.",
+     "outlet": "Radio-Canada",
+     "feed": "Radio-Canada C.-B.",
      "url": "https://ici.radio-canada.ca/info/rss/regions/colombie-britannique/en-continu"
     },
     {
-     "outlet": "CTV Vancouver",
+     "outlet": "CTV News",
+     "feed": "CTV Vancouver",
      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/vancouver/"
     },
     {
-     "outlet": "Global BC",
+     "outlet": "Global News",
+     "feed": "Global BC",
      "url": "https://globalnews.ca/bc/feed/"
     },
     {
-     "outlet": "CityNews Vancouver",
+     "outlet": "CityNews",
+     "feed": "CityNews Vancouver",
      "url": "https://vancouver.citynews.ca/feed/"
     },
     {
      "outlet": "Vancouver Sun",
+     "feed": "Vancouver Sun",
      "url": "https://vancouversun.com/feed"
     },
     {
      "outlet": "The Tyee",
+     "feed": "The Tyee",
      "url": "https://thetyee.ca/rss2.xml"
     }
    ]
@@ -6501,19 +6730,23 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC BC",
+     "outlet": "CBC News",
+     "feed": "CBC BC",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-britishcolumbia"
     },
     {
      "outlet": "Times Colonist",
+     "feed": "Times Colonist",
      "url": "https://www.timescolonist.com/rss"
     },
     {
      "outlet": "Victoria News",
+     "feed": "Victoria News",
      "url": "https://www.vicnews.com/feed/"
     },
     {
      "outlet": "Nanaimo News Bulletin",
+     "feed": "Nanaimo News Bulletin",
      "url": "https://www.nanaimobulletin.com/feed/"
     }
    ]
@@ -6778,15 +7011,18 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC Kamloops",
+     "outlet": "CBC News",
+     "feed": "CBC Kamloops",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-kamloops"
     },
     {
-     "outlet": "Global Okanagan",
+     "outlet": "Global News",
+     "feed": "Global Okanagan",
      "url": "https://globalnews.ca/okanagan/feed/"
     },
     {
      "outlet": "Castanet",
+     "feed": "Castanet",
      "url": "https://www.castanet.net/rss/topheadlines.xml"
     }
    ]
@@ -7064,11 +7300,13 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC BC",
+     "outlet": "CBC News",
+     "feed": "CBC BC",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-britishcolumbia"
     },
     {
      "outlet": "Prince George Citizen",
+     "feed": "Prince George Citizen",
      "url": "https://www.princegeorgecitizen.com/rss"
     }
    ]
@@ -7122,11 +7360,13 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC North",
+     "outlet": "CBC News",
+     "feed": "CBC North",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-north"
     },
     {
      "outlet": "Yukon News",
+     "feed": "Yukon News",
      "url": "https://www.yukon-news.com/feed/"
     }
    ]
@@ -7203,15 +7443,18 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC North",
+     "outlet": "CBC News",
+     "feed": "CBC North",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-north"
     },
     {
      "outlet": "Cabin Radio",
+     "feed": "Cabin Radio",
      "url": "https://cabinradio.ca/feed/"
     },
     {
      "outlet": "NNSL",
+     "feed": "NNSL",
      "url": "https://www.nnsl.com/feed/"
     }
    ]
@@ -7269,11 +7512,13 @@
    ],
    "feeds": [
     {
-     "outlet": "CBC North",
+     "outlet": "CBC News",
+     "feed": "CBC North",
      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-north"
     },
     {
      "outlet": "Nunatsiaq News",
+     "feed": "Nunatsiaq News",
      "url": "https://nunatsiaq.com/feed/"
     }
    ]

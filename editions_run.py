@@ -46,89 +46,50 @@ import prefilter
 import sitemap
 
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / "editions"
-PROMPTS = ROOT / "prompts" / "editions"
-TZ = ZoneInfo("America/Toronto")
 API = os.environ.get("DEEPSEEK_API_URL", "https://api.deepseek.com/chat/completions")  # override: tests
 MODEL = "deepseek-flash"
 
-# National and international sources (each checked against robots.txt, Dec 1 2026).
-NATIONAL = {
-    "CBC News": ["https://www.cbc.ca/webfeed/rss/rss-canada", "https://www.cbc.ca/webfeed/rss/rss-politics",
-                 "https://www.cbc.ca/webfeed/rss/rss-world", "https://www.cbc.ca/webfeed/rss/rss-business"],
-    "CTV News": ["https://www.ctvnews.ca/arc/outboundfeeds/rss/category/canada/",
-                 "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/politics/",
-                 "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/world/"],
-    "The Globe and Mail": ["https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/",
-                           "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/",
-                           "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/",
-                           "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/economy/"],
-    "Global News": ["https://globalnews.ca/canada/feed/", "https://globalnews.ca/politics/feed/",
-                    "https://globalnews.ca/world/feed/"],
-    "National Post": ["https://nationalpost.com/news-sitemap.xml"],
-    "The Hub": ["https://thehub.ca/feed/"],
-    "iPolitics": ["https://ipolitics.ca/feed/"],
-    "Radio-Canada": ["https://ici.radio-canada.ca/info/rss/politique/en-continu",
-                     "https://ici.radio-canada.ca/info/rss/info/a-la-une",
-                     "https://ici.radio-canada.ca/info/rss/international/en-continu"],
-    "The Trillium": ["https://www.thetrillium.ca/rss"],
-    "TVO": ["https://feed.tvo.org/politics"],
-    "BBC": ["https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"],
-    "NBC News": ["https://feeds.nbcnews.com/nbcnews/public/world"],
-}
-# Regional feeds are labelled by edition ("CBC NS"); readers see the outlet.
-BRANDS = {"CBC": "CBC News", "CTV": "CTV News", "Global": "Global News", "CityNews": "CityNews",
-          "Radio-Canada": "Radio-Canada"}
-
-PROVINCES = {"NL": "Newfoundland and Labrador", "PE": "Prince Edward Island", "NS": "Nova Scotia",
-             "NB": "New Brunswick", "QC": "Quebec", "ON": "Ontario", "MB": "Manitoba", "SK": "Saskatchewan",
-             "AB": "Alberta", "BC": "British Columbia", "YT": "Yukon", "NT": "Northwest Territories",
-             "NU": "Nunavut"}
-TOPICS = ["Federal politics", "Provincial politics", "Municipal politics", "Foreign affairs & defence",
-          "Economy & trade", "Housing", "Transit & transportation", "Health", "Education", "Justice & policing",
-          "Environment & energy", "Labour", "Indigenous affairs", "Public safety", "Other public interest"]
-TOPICS_FR = dict(zip(TOPICS, [
-    "Politique fédérale", "Politique provinciale", "Politique municipale", "Affaires étrangères et défense",
-    "Économie et commerce", "Logement", "Transports", "Santé", "Éducation", "Justice et police",
-    "Environnement et énergie", "Travail", "Affaires autochtones", "Sécurité publique", "Autres sujets"]))
-LANGUAGE_NAMES = {"en": "English", "fr": "Canadian French"}
-SCOPE_NAMES = {"international": "International (Canada and the world)", "canada": "Canada (federal and national)"}
-NATIONAL_ID = "canada"       # the national level's file and the sort's level name
-COUNTRY = "Canada"
-REGIONS_FILE = ROOT / "regions" / "regions.json"
-STATE_WORD = "province"
+COUNTRIES = {"ca": ROOT / "regions", "us": ROOT / "us"}
 
 
-def use_us():
-    """Switch every country setting to the United States (us/: geography, feeds, prompts).
-    English only; editions go to editions-us/ (the app reads Canada's editions/ only, for now)."""
-    global OUT, PROMPTS, TZ, NATIONAL, BRANDS, PROVINCES, TOPICS, LANGUAGE_NAMES, SCOPE_NAMES
-    global NATIONAL_ID, COUNTRY, REGIONS_FILE, STATE_WORD
-    us = ROOT / "us"
-    OUT = ROOT / "editions-us"
-    PROMPTS = ROOT / "prompts" / "editions" / "us"
-    TZ = ZoneInfo("America/New_York")
-    national = {}
-    for f in json.loads((us / "national.json").read_text(encoding="utf-8")):
-        national.setdefault(f["outlet"].split(" (")[0], []).append(f["url"])  # "NBC News (world)" -> NBC News
-    NATIONAL = national
-    BRANDS = {}
-    PROVINCES = {p["code"]: p["name"] for p in json.loads((us / "regions.json").read_text(encoding="utf-8"))["provinces"]}
-    TOPICS = ["Federal politics", "State politics", "Local politics", "Foreign affairs & defense", "Economy & trade",
-              "Housing", "Transit & transportation", "Health", "Education", "Justice & policing",
-              "Environment & energy", "Labor", "Immigration", "Public safety", "Other public interest"]
-    LANGUAGE_NAMES = {"en": "American English"}
-    SCOPE_NAMES = {"international": "International (the United States and the world)",
-                   "us": "United States (federal and national)"}
-    NATIONAL_ID, COUNTRY, REGIONS_FILE, STATE_WORD = "us", "United States", us / "regions.json", "state"
+class Country:
+    """One country's settings, from its folder: country.json (editorial settings), regions.json
+    (provinces or states, and regions with their feeds) and national.json (national and
+    international feeds). Set once by configure() at the start of a run."""
+
+    def __init__(self, folder: Path):
+        c = json.loads((folder / "country.json").read_text(encoding="utf-8"))
+        geo = json.loads((folder / "regions.json").read_text(encoding="utf-8"))
+        self.id = c["id"]                      # the national level's file and the sort's level name
+        self.name = c["name"]
+        self.out = ROOT / c["out"]
+        self.prompts = ROOT / c["prompts"]
+        self.tz = ZoneInfo(c["timezone"])
+        self.state_word = c["state_word"]      # "province" / "state"
+        self.languages = c["languages"]        # code -> the name the writing prompt gets
+        self.topics = c["topics"]
+        self.topic_names = {lang: dict(zip(self.topics, names)) for lang, names in c["topic_names"].items()}
+        self.scope_names = c["scope_names"]
+        self.provinces = {p["code"]: p["name"] for p in geo["provinces"]}
+        self.regions_file = folder / "regions.json"
+        self.national = json.loads((folder / "national.json").read_text(encoding="utf-8"))
+
+    def topic(self, name: str, lang: str) -> str:
+        """A topic's name in the edition's language (the sort works with the English names)."""
+        return self.topic_names.get(lang, {}).get(name, name)
+
+
+CFG: Country = None  # set by configure()
+
+
+def configure(code: str) -> Country:
+    global CFG
+    CFG = Country(COUNTRIES[code])
+    return CFG
+
 
 USAGE = Counter()
 STEP_USAGE: dict[str, Counter] = {}  # per step, filled by deepseek()
-
-
-def brand(label: str) -> str:
-    first = label.split(" ", 1)[0]
-    return BRANDS.get(first, label) if " " in label else label
 
 
 # ------------------------------------------------------------------------------ DeepSeek
@@ -236,7 +197,7 @@ def sort_schema():
     return {"type": "object", "properties": {"articles": {"type": "array", "items": {
         "type": "object", "properties": {
             "id": {"type": "integer"}, "in": {"type": "boolean"},
-            "level": {"type": "string", "enum": ["international", NATIONAL_ID, "province", "region", ""]},
+            "level": {"type": "string", "enum": ["international", CFG.id, "province", "region", ""]},
             "province": {"type": "string"}, "regions": {"type": "array", "items": {"type": "string"}}},
         "required": ["id", "in", "level", "province", "regions"]}}}, "required": ["articles"]}
 
@@ -245,7 +206,7 @@ def group_schema():
     return {"type": "object", "properties": {"stories": {"type": "array", "items": {
         "type": "object", "properties": {
             "event": {"type": "string"}, "article_ids": {"type": "array", "items": {"type": "integer"}},
-            "topic": {"type": "string", "enum": TOPICS}},
+            "topic": {"type": "string", "enum": CFG.topics}},
         "required": ["event", "article_ids", "topic"]}}}, "required": ["stories"]}
 
 
@@ -296,19 +257,28 @@ def is_blocked(url: str, domains: set) -> bool:
 
 
 def fetch(regions):
+    """Every feed of the regions and the national list, fetched once each. Articles are keyed by
+    the feed they came from (its label, e.g. "CBC Toronto"), which gives their region hint; readers
+    see the feed's outlet ("CBC News")."""
     blocked = blocked_domains()
-    feeds, hint = {}, {}
+    feeds, hint, outlet_of = {}, {}, {}
+
+    def add(f, region=None):
+        if blocked and is_blocked(f["url"], blocked):
+            return
+        label = f.get("feed", f["outlet"])
+        specs = feeds.setdefault(label, [])
+        if all(fetching.feed_url(x) != f["url"] for x in specs):
+            specs.append({k: f[k] for k in ("url", "paths", "skip") if k in f})
+        outlet_of[label] = f["outlet"]
+        if region:
+            hint.setdefault(label, set()).add(region)
+
     for r in regions:  # regional feeds first: an article both carry keeps its region hint
         for f in r["feeds"]:
-            feeds.setdefault(f["outlet"], [])
-            if f["url"] not in feeds[f["outlet"]]:
-                feeds[f["outlet"]].append(f["url"])
-            hint.setdefault(f["outlet"], set()).add(r["id"])
-    for o, urls in NATIONAL.items():
-        feeds.setdefault(o, []).extend(u for u in urls if u not in feeds.get(o, []))
-    if blocked:
-        feeds = {o: [u for u in urls if not is_blocked(u, blocked)] for o, urls in feeds.items()}
-        feeds = {o: urls for o, urls in feeds.items() if urls}
+            add(f, r["id"])
+    for f in CFG.national:
+        add(f)
     print(f"Fetching {sum(map(len, feeds.values()))} feeds from {len(feeds)} sources ...", flush=True)
     items, errors, _ = fetching.fetch_items(feeds, 24)
     if blocked:  # their articles carried by another outlet's feed
@@ -318,8 +288,8 @@ def fetch(regions):
             print(f"  {before - len(items)} articles from blocked outlets dropped", flush=True)
     for it in items:
         it["feed_regions"] = sorted(hint.get(it["outlet"], ()))
-        it["outlet"] = brand(it["outlet"])
-        it["also_in"] = sorted({brand(o) for o in it["also_in"]} - {it["outlet"]})
+        it["outlet"] = outlet_of.get(it["outlet"], it["outlet"])
+        it["also_in"] = sorted({outlet_of.get(o, o) for o in it["also_in"]} - {it["outlet"]})
     return items, errors
 
 
@@ -337,7 +307,7 @@ def classify(items, regions, batch):
     # (the US "statewide" choices aren't places to sort into: state-level is the province level)
     region_lines = "\n".join(f"{r['id']}: {r['name']}, {'/'.join(r['provinces'])}" + (f"; {area(r)}" if area(r) else "") for r in regions
                              if not r["id"].endswith("-statewide"))
-    template = (PROMPTS / "classify.txt").read_text(encoding="utf-8")
+    template = (CFG.prompts / "classify.txt").read_text(encoding="utf-8")
 
     def run(chunk_ids):
         arts = [{"id": i, "outlet": items[i]["outlet"], "feed_regions": items[i]["feed_regions"],
@@ -366,15 +336,15 @@ def place(ans, items, i, regions_by_id):
     if level == "region":
         if not regs:  # fall back on the feeds that carried it, within the province
             regs = [r for r in items[i]["feed_regions"] if prov in regions_by_id[r]["provinces"]]
-        if prov not in PROVINCES and regs:
+        if prov not in CFG.provinces and regs:
             prov = regions_by_id[regs[0]]["provinces"][0]
         regs = [r for r in regs if prov in regions_by_id[r]["provinces"]]
         if not regs:
             level = "province"
-    if level in ("province", "region") and prov not in PROVINCES:
-        level = NATIONAL_ID
-    if level not in ("international", NATIONAL_ID, "province", "region"):
-        level = NATIONAL_ID
+    if level in ("province", "region") and prov not in CFG.provinces:
+        level = CFG.id
+    if level not in ("international", CFG.id, "province", "region"):
+        level = CFG.id
     return level, (prov if level in ("province", "region") else ""), (regs if level == "region" else [])
 
 
@@ -382,15 +352,15 @@ def group(items, placed, regions_by_id):
     """Stories per scope, in significance order: {scope, files, topic, event, ids}."""
     scopes = {}
     for i, (level, prov, _) in placed.items():
-        scopes.setdefault(level if level in ("international", NATIONAL_ID) else prov, []).append(i)
-    template = (PROMPTS / "group.txt").read_text(encoding="utf-8")
+        scopes.setdefault(level if level in ("international", CFG.id) else prov, []).append(i)
+    template = (CFG.prompts / "group.txt").read_text(encoding="utf-8")
 
     def run(scope):
         ids = scopes[scope]
         arts = [{"id": i, "outlet": items[i]["outlet"], "level": placed[i][0], "regions": placed[i][2],
                  "title": items[i]["title"], "description": items[i]["description"]} for i in ids]
-        name = SCOPE_NAMES.get(scope) or f"{PROVINCES[scope]} ({STATE_WORD} and its regions)"
-        prompt = template.format(articles=json.dumps(arts, ensure_ascii=False), scope=name, topics=", ".join(TOPICS))
+        name = CFG.scope_names.get(scope) or f"{CFG.provinces[scope]} ({CFG.state_word} and its regions)"
+        prompt = template.format(articles=json.dumps(arts, ensure_ascii=False), scope=name, topics=", ".join(CFG.topics))
         out = ask(prompt, "group", group_schema())
         other = "deepseek" if MODELS["group"] == "qwen" else "qwen"
         if not out and len(ids) > 1 and (QWEN_URL["url"] if other == "qwen" else api_key()):
@@ -407,7 +377,7 @@ def group(items, placed, regions_by_id):
             if sids:
                 used.update(sids)
                 stories.append({"event": g.get("event", ""), "ids": sids,
-                                "topic": g.get("topic") if g.get("topic") in TOPICS else "Other public interest"})
+                                "topic": g.get("topic") if g.get("topic") in CFG.topics else "Other public interest"})
         stories += [{"event": "", "ids": [i], "topic": "Other public interest"} for i in ids if i not in used]
         for st in stories:
             st["scope"] = scope
@@ -423,7 +393,7 @@ def files_for(scope, ids, placed, regions_by_id):
     """Which level files a story goes into. In a province: a region story (most of its articles
     regional) goes into every region they name; a region that is the whole province (PEI, the
     territories) has no file of its own, so its stories go to the province's."""
-    if scope in ("international", NATIONAL_ID):
+    if scope in ("international", CFG.id):
         return [scope]
     regional = [i for i in ids if placed[i][0] == "region"]
     if len(regional) * 2 <= len(ids):
@@ -475,7 +445,7 @@ def write(items, stories, lang, qwen_url=None):
     """Fills st["text"][lang] = (headline, summary, {id: note}). Calls of at most WRITE_CHUNK
     stories from one scope, several at once (the local Qwen: QWEN_PARALLEL). Stories that
     come back missing or in the wrong language get one more try, in their own smaller calls."""
-    template = (PROMPTS / "write.txt").read_text(encoding="utf-8")
+    template = (CFG.prompts / "write.txt").read_text(encoding="utf-8")
 
     def chunks(sts):
         by_scope = {}
@@ -489,7 +459,7 @@ def write(items, stories, lang, qwen_url=None):
         payload = [{"story": n, "articles": [
             {"id": i, "outlet": items[i]["outlet"], "author": items[i]["author"], "title": items[i]["title"],
              "description": items[i]["description"]} for i in st["ids"]]} for n, st in enumerate(sts)]
-        prompt = template.format(stories=json.dumps(payload, ensure_ascii=False), language=LANGUAGE_NAMES[lang])
+        prompt = template.format(stories=json.dumps(payload, ensure_ascii=False), language=CFG.languages[lang])
         t = time.monotonic()
         out = qwen(qwen_url, prompt) if qwen_url else deepseek(prompt, "none", "write")
         if qwen_url:
@@ -513,20 +483,20 @@ def write(items, stories, lang, qwen_url=None):
 
 def publish(date, items, stories, regions, langs, scanned, note):
     """Every level's file for the day (empty when nothing), regions.json, then index.json."""
-    ids = ["international", NATIONAL_ID] + [p.lower() for p in PROVINCES] + \
+    ids = ["international", CFG.id] + [p.lower() for p in CFG.provinces] + \
           [r["id"] for r in regions if not r["whole_province"]]
-    names = {"international": "International", NATIONAL_ID: COUNTRY, **{p.lower(): n for p, n in PROVINCES.items()},
+    names = {"international": "International", CFG.id: CFG.name, **{p.lower(): n for p, n in CFG.provinces.items()},
              **{r["id"]: r["name"] for r in regions}}
     for lang in langs:
-        day = OUT / date / lang
+        day = CFG.out / date / lang
         day.mkdir(parents=True, exist_ok=True)
         per_file = {fid: [] for fid in ids}
         for st in stories:
             if lang not in st.get("text", {}):
                 continue  # not written: left out rather than shown without a headline
             headline, summary, notes = st["text"][lang]
-            regs = [f for f in st["files"] if f not in ("international", NATIONAL_ID) and f.upper() not in PROVINCES]
-            doc = {"topic": TOPICS_FR.get(st["topic"], st["topic"]) if lang == "fr" else st["topic"],
+            regs = [f for f in st["files"] if f not in ("international", CFG.id) and f.upper() not in CFG.provinces]
+            doc = {"topic": CFG.topic(st["topic"], lang),
                    "headline": headline, "summary": summary,
                    "articles": [{"outlet": items[i]["outlet"], "author": items[i]["author"],
                                  "title": items[i]["title"], "link": items[i]["link"],
@@ -537,26 +507,26 @@ def publish(date, items, stories, regions, langs, scanned, note):
                 doc["regions"] = regs
             for f in st["files"]:
                 per_file[f].append(doc)
-        topic_order = [TOPICS_FR[t] for t in TOPICS] if lang == "fr" else TOPICS
+        topic_order = [CFG.topic(t, lang) for t in CFG.topics]
         for fid, sts in per_file.items():
             (day / f"{fid}.json").write_text(json.dumps(
                 {"format": 4, "date": date, "edition": fid, "name": names[fid], "scanned": scanned,
                  "topic_order": topic_order, "test": note, "stories": sts}, ensure_ascii=False, indent=1),
                 encoding="utf-8")
-    (OUT / "regions.json").write_text(json.dumps({
-        "provinces": [{"code": c, "name": n} for c, n in PROVINCES.items()],
+    (CFG.out / "regions.json").write_text(json.dumps({
+        "provinces": [{"code": c, "name": n} for c, n in CFG.provinces.items()],
         "regions": [{"id": r["id"], "name": r["name"], "short": r["short"], "provinces": r["provinces"],
                      "whole_province": r["whole_province"]} for r in regions]},
         ensure_ascii=False, indent=1), encoding="utf-8")
-    dates = sorted((p.name for p in OUT.iterdir() if p.is_dir()), reverse=True)
-    (OUT / "index.json").write_text(json.dumps({"dates": dates}, indent=1), encoding="utf-8")  # last
+    dates = sorted((p.name for p in CFG.out.iterdir() if p.is_dir()), reverse=True)
+    (CFG.out / "index.json").write_text(json.dumps({"dates": dates}, indent=1), encoding="utf-8")  # last
 
 
 def git_push(date, lang, writer):
     """Commit and push this country's editions (editions/ or editions-us/), so the app has them
     without waiting for anyone. Only the day's files and the lists are added."""
     import subprocess
-    folder = OUT.name
+    folder = CFG.out.name
     cmds = [["git", "add", folder],
             ["git", "commit", "-q", "-m", f"Editions {date} {folder} ({lang}, written by {writer})"],
             ["git", "pull", "-q", "--rebase"], ["git", "push", "-q"]]
@@ -591,9 +561,8 @@ def main():
     ap.add_argument("--note", default=None,
                     help='shown in the app\'s banner; "" for none')
     a = ap.parse_args()
-    if a.country == "us":
-        use_us()
-    langs = [x.strip() for x in (a.languages or ",".join(LANGUAGE_NAMES)).split(",") if x.strip() in LANGUAGE_NAMES]
+    configure(a.country)
+    langs = [x.strip() for x in (a.languages or ",".join(CFG.languages)).split(",") if x.strip() in CFG.languages]
     if "qwen" in (a.sorter, a.grouper) and not a.qwen:
         sys.exit("--sorter/--grouper qwen needs --qwen URL")
     a.grouper = a.grouper or a.sorter
@@ -604,16 +573,16 @@ def main():
     if deepseek_needed and not api_key():
         sys.exit(NO_KEY)
 
-    regions = json.loads(REGIONS_FILE.read_text(encoding="utf-8"))["regions"]
+    regions = json.loads(CFG.regions_file.read_text(encoding="utf-8"))["regions"]
     count = Counter(p for r in regions for p in r["provinces"])
     for r in regions:
         # the province's only region, or marked as the state edition itself (US "statewide")
         r["whole_province"] = r.get("whole_province") or (len(r["provinces"]) == 1 and count[r["provinces"][0]] == 1)
     regions_by_id = {r["id"]: r for r in regions}
-    date = datetime.now(TZ).strftime("%Y-%m-%d")
-    run_dir = ROOT / "runs" / (date if NATIONAL_ID == "canada" else f"{NATIONAL_ID}-{date}")
+    date = datetime.now(CFG.tz).strftime("%Y-%m-%d")
+    run_dir = ROOT / "runs" / (date if CFG.id == "canada" else f"{CFG.id}-{date}")
     if a.sort_only:  # a comparison keeps its own folder, next to the articles both sorters get
-        run_dir = Path(a.articles).parent if a.articles else ROOT / "runs" / f"sorttest-{NATIONAL_ID}-{date}"
+        run_dir = Path(a.articles).parent if a.articles else ROOT / "runs" / f"sorttest-{CFG.id}-{date}"
     run_dir.mkdir(parents=True, exist_ok=True)
     t0 = time.monotonic()
 
@@ -628,7 +597,7 @@ def main():
     if not a.groups:  # a reused run's ids refer to its full article list: leave it as it was
         reasons = Counter()
         for it in items:
-            r = prefilter.drop_reason(it, country=NATIONAL_ID)
+            r = prefilter.drop_reason(it, country=CFG.id)
             if r:
                 reasons[r] += 1
                 it["dropped"] = r
@@ -678,9 +647,9 @@ def main():
     for st in stories:  # (which files a story goes to was settled on all its articles)
         st["ids"] = pick_articles(items, st["ids"])
     note = a.note if a.note is not None else f"Live test run (sorted by {a.sorter}, grouped by {a.grouper}, written by {writer}), not reviewed"
-    day = OUT / date
+    day = CFG.out / date
     if day.is_dir():  # keep what this run replaces, for comparison
-        dest = run_dir / f"replaced-{datetime.now(TZ).strftime('%H%M%S')}"
+        dest = run_dir / f"replaced-{datetime.now(CFG.tz).strftime('%H%M%S')}"
         shutil.copytree(day, dest)
         print(f"  previous editions/{date} kept in {dest}", flush=True)
 
@@ -697,7 +666,7 @@ def main():
             sys.exit(f"{unwritten} of {len(stories)} stories unwritten in {lang}: not published. Rerun with "
                      f"--articles {run_dir / 'articles.json'} --groups {run_dir / f'stories-{writer}.json'}")
         publish(date, items, stories, regions, [lang], len(items), note or None)
-        print(f"Published {OUT.name}/{date}/{lang} in {round(time.monotonic() - t0)} s ({unwritten} stories unwritten)",
+        print(f"Published {CFG.out.name}/{date}/{lang} in {round(time.monotonic() - t0)} s ({unwritten} stories unwritten)",
               flush=True)
         if a.push:
             git_push(date, lang, writer)

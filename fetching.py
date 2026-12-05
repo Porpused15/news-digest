@@ -97,11 +97,18 @@ def polite_get(url: str) -> tuple[int, bytes]:
         _last_hit[host] = time.monotonic()
 
 
-def get_feed(url: str, cutoff: datetime):
+def feed_url(feed) -> str:
+    """A feed is its URL, or a dict with "url" (and a sitemap's "paths"/"skip" filters)."""
+    return feed if isinstance(feed, str) else feed["url"]
+
+
+def get_feed(feed, cutoff: datetime):
     """feedparser.parse with per-host spacing and one retry on HTTP 429; sitemap URLs go to
     sitemap.parse (outlets whose robots.txt blocks their RSS but allows their sitemaps)."""
+    url = feed_url(feed)
     if sitemap.is_sitemap(url):
-        return sitemap.parse(url, polite_get, cutoff)
+        opts = {} if isinstance(feed, str) else feed
+        return sitemap.parse(url, polite_get, cutoff, opts.get("paths", ()), opts.get("skip", ()))
     from urllib.parse import urlsplit
     host = urlsplit(url).netloc
     for attempt in range(2):
@@ -120,10 +127,11 @@ def fetch_items(feeds: dict, lookback_hours: int):
     items, errors, seen_links, seen_titles = [], [], set(), {}
     counts = {o: 0 for o in feeds}  # articles each outlet's feeds delivered in the window
 
-    for outlet, urls in feeds.items():
-        for url in urls:
+    for outlet, specs in feeds.items():
+        for spec in specs:
+            url = feed_url(spec)
             try:
-                feed = get_feed(url, cutoff)
+                feed = get_feed(spec, cutoff)
             except Exception as exc:  # network-level failure
                 errors.append(f"{outlet}: {url} ({exc})")
                 continue

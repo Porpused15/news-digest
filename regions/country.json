@@ -1,0 +1,59 @@
+{
+ "id": "canada",
+ "name": "Canada",
+ "out": "editions",
+ "prompts": "prompts/editions",
+ "timezone": "America/Toronto",
+ "state_word": "province",
+ "languages": {
+  "en": "English",
+  "fr": "Canadian French"
+ },
+ "topics": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "topic_names": {
+  "fr": [
+   "Politique fédérale",
+   "Politique provinciale",
+   "Politique municipale",
+   "Affaires étrangères et défense",
+   "Économie et commerce",
+   "Logement",
+   "Transports",
+   "Santé",
+   "Éducation",
+   "Justice et police",
+   "Environnement et énergie",
+   "Travail",
+   "Affaires autochtones",
+   "Sécurité publique",
+   "Autres sujets"
+  ]
+ },
+ "scope_names": {
+  "international": "International (Canada and the world)",
+  "canada": "Canada (federal and national)"
+ },
+ "brands": {
+  "CBC": "CBC News",
+  "CTV": "CTV News",
+  "Global": "Global News",
+  "CityNews": "CityNews",
+  "Radio-Canada": "Radio-Canada"
+ }
+}

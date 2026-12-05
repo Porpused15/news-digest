@@ -8,6 +8,8 @@ Writes regions/feed_report.md (every candidate and why it passed or failed).
     python3 regions/check_feeds.py              # Canada: regions/
     python3 regions/check_feeds.py --dir us     # another country's folder (same files)
 A "_national" key in the candidates is checked too and written to <dir>/national.json.
+Feeds are written with their outlet (from country.json's brands table), their own label and any
+sitemap filters (see docs/editions.md, "Countries and feeds"). robots.txt: Protego.
 """
 import calendar
 import json
@@ -22,9 +24,11 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 import feedparser
+from protego import Protego
 
 HERE = Path(__file__).resolve().parent
-C = {}  # region id -> {outlet: url}; loaded from <dir>/feed_candidates.py in main()
+C = {}  # region id -> {label: url or {"url", "paths", "skip"}}; from <dir>/feed_candidates.py
+THIN = 5  # a region whose feeds together had fewer articles than this in the last 24 h is "thin"
 CAP = 15  # most articles a feed contributes per day in the editions run (volume estimate)
 
 sys.path.insert(0, str(HERE.parent))
@@ -51,51 +55,9 @@ AI_BOTS = ["GPTBot", "ChatGPT-User", "ClaudeBot", "Claude-Web", "anthropic-ai", 
            "CCBot", "PerplexityBot", "Applebot-Extended"]
 
 
-def robots_rules(text, agent):
-    """The Allow/Disallow rules that apply to `agent` (RFC 9309: the group naming the agent,
-    else the "*" group; consecutive User-agent lines share one group)."""
-    groups, cur, in_agents = [], None, False
-    for line in text.splitlines():
-        line = line.split("#", 1)[0].strip()
-        if ":" not in line:
-            continue
-        key, val = (x.strip() for x in line.split(":", 1))
-        key = key.lower()
-        if key == "user-agent":
-            if not in_agents:
-                cur = {"agents": [], "rules": []}
-                groups.append(cur)
-            cur["agents"].append(val.lower())
-            in_agents = True
-        elif key in ("allow", "disallow") and cur is not None:
-            in_agents = False
-            if val:
-                cur["rules"].append((key == "allow", val))
-        else:
-            in_agents = False
-    token = agent.lower()
-    named = [g for g in groups if any(a != "*" and a in token for a in g["agents"])]
-    chosen = named or [g for g in groups if "*" in g["agents"]]
-    return [r for g in chosen for r in g["rules"]]
-
-
-def rule_matches(pattern, path):
-    rx = "".join(".*" if c == "*" else ("$" if c == "$" and i == len(pattern) - 1 else re.escape(c))
-                 for i, c in enumerate(pattern))
-    return re.match(rx, path) is not None
-
-
 def robots_allow(text, agent, url):
-    """Longest matching rule wins; Allow wins a tie (RFC 9309, with * and $ wildcards)."""
-    parts = urlsplit(url)
-    path = (parts.path or "/") + ("?" + parts.query if parts.query else "")
-    best = None
-    for allow, pattern in robots_rules(text, agent):
-        if rule_matches(pattern, path):
-            key = (len(pattern), allow)
-            if best is None or key > best:
-                best = key
-    return best is None or best[1]
+    """robots.txt rules (RFC 9309, with * and $) as Protego, Scrapy's parser, reads them."""
+    return Protego.parse(text).can_fetch(url, agent)
 
 
 def allowed(url):
@@ -125,7 +87,8 @@ def ai_stance(url):
     return forbids, blocked
 
 
-def check(url):
+def check(spec):
+    url = spec if isinstance(spec, str) else spec["url"]
     if not allowed(url):
         return {"ok": False, "why": "robots.txt disallows"}
     forbids, blocked = ai_stance(url)
@@ -133,7 +96,9 @@ def check(url):
         return {"ok": False, "why": "robots.txt forbids AI use of the content"}
     if sitemap.is_sitemap(url):
         from datetime import datetime, timedelta, timezone
-        f = sitemap.parse(url, plain_get, datetime.now(timezone.utc) - timedelta(days=FRESH_DAYS))
+        opts = {} if isinstance(spec, str) else spec
+        f = sitemap.parse(url, plain_get, datetime.now(timezone.utc) - timedelta(days=FRESH_DAYS),
+                          opts.get("paths", ()), opts.get("skip", ()))
     else:
         f = feedparser.parse(url, agent=AGENT)
     status = getattr(f, "status", None)
@@ -154,6 +119,29 @@ def check(url):
             "final_url": f.get("href", url), "blocks_ai_bots": blocked}
 
 
+def key(v) -> str:
+    """One string per feed: its URL, with any sitemap filters (the same URL can be filtered two ways)."""
+    if isinstance(v, str):
+        return v
+    extra = ",".join(v.get("paths", [])) + (" -" + ",-".join(v["skip"]) if v.get("skip") else "")
+    return v["url"] + (f" [{extra}]" if extra else "")
+
+
+def entry(label: str, v, brands: dict) -> dict:
+    """A working feed as regions.json lists it: the outlet readers see ("CBC News"), the feed's own
+    label ("CBC Toronto"), the URL and any sitemap filters. The outlet comes from the country's
+    brands table (by the label's first word: "CBC Toronto" -> "CBC News"), or else the label
+    without a section in brackets ("NBC News (world)" -> "NBC News")."""
+    first = label.split(" ", 1)[0]
+    outlet = brands[first] if " " in label and first in brands else label.split(" (")[0]
+    e = {"outlet": outlet, "feed": label}
+    if isinstance(v, str):
+        e["url"] = v
+    else:
+        e.update({k: v[k] for k in ("url", "paths", "skip") if v.get(k)})
+    return e
+
+
 def main():
     global C
     import argparse
@@ -165,10 +153,12 @@ def main():
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     C = mod.C
-    urls = sorted({u for feeds in C.values() for u in feeds.values()})
+    country = json.loads((d / "country.json").read_text(encoding="utf-8"))
+    specs = {key(v): v for feeds in C.values() for v in feeds.values()}
+    urls = sorted(specs)
     by_host = defaultdict(list)
     for u in urls:
-        by_host[urlsplit(u).netloc].append(u)
+        by_host[urlsplit(specs[u] if isinstance(specs[u], str) else specs[u]["url"]).netloc].append(u)
 
     results = {}
 
@@ -177,7 +167,7 @@ def main():
             if n:
                 time.sleep(3)
             try:
-                results[u] = check(u)
+                results[u] = check(specs[u])
             except Exception as e:
                 results[u] = {"ok": False, "why": f"{type(e).__name__}: {e}"[:120]}
 
@@ -193,21 +183,24 @@ def main():
         region_list = [{"id": "_national", "name": "National and international"}] + region_list
     for reg in region_list:
         cands = C.get(reg["id"], {})
-        reg["feeds"] = [{"outlet": name, "url": u} for name, u in cands.items() if results[u]["ok"]]
-        lines += [f"## {reg['name']} ({reg['id']}): {len(reg['feeds'])} of {len(cands)} work", ""]
-        for name, u in cands.items():
-            r = results[u]
+        reg["feeds"] = [entry(name, v, country["brands"]) for name, v in cands.items() if results[key(v)]["ok"]]
+        volume = sum(min(results[key(v)].get("last_24h", 0), CAP) for v in cands.values() if results[key(v)]["ok"])
+        lines += [f"## {reg['name']} ({reg['id']}): {len(reg['feeds'])} of {len(cands)} work, "
+                  f"{volume} articles in the last 24 h", ""]
+        for name, v in cands.items():
+            u, r = key(v), results[key(v)]
             lines.append(f"- {'✓' if r['ok'] else '✗'} {name}: "
                          + (f"{r['items']} items, {r['last_24h']} in last 24 h, newest {r['newest_hours']} h old, "
                             f"{r['with_images']} with images"
                             + (f"; blocks AI crawlers ({len(r['blocks_ai_bots'])})" if r.get("blocks_ai_bots") else "")
                             if r["ok"] else r["why"]) + f" — {u}")
         lines.append("")
-        if len(reg["feeds"]) < 2:
-            thin.append(reg["id"])
+        if reg["id"] != "_national" and volume < THIN:
+            thin.append(f"{reg['id']} ({volume})")
     good = [u for u in urls if results[u]["ok"]]
     per_day = sum(min(results[u]["last_24h"], CAP) for u in good)
-    lines += ["## Thin regions (fewer than 2 working feeds)", "", ", ".join(thin) or "none", "",
+    lines += [f"## Thin regions (fewer than {THIN} articles in the last 24 h from all their feeds)", "",
+              ", ".join(thin) or "none", "",
               f"Daily volume: about {per_day} articles from the {len(good)} working feeds "
               f"(last 24 h, at most {CAP} per feed; before removing copies of the same article).", ""]
     if "_national" in C:

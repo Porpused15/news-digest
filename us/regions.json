@@ -332,10 +332,12 @@
    "feeds": [
     {
      "outlet": "Gothamist",
+     "feed": "Gothamist",
      "url": "https://gothamist.com/feed"
     },
     {
      "outlet": "THE CITY",
+     "feed": "THE CITY",
      "url": "https://www.thecity.nyc/feed/"
     }
    ]
@@ -364,10 +366,12 @@
    "feeds": [
     {
      "outlet": "LAist",
+     "feed": "LAist",
      "url": "https://laist.com/index.atom"
     },
     {
      "outlet": "Los Angeles Times",
+     "feed": "Los Angeles Times",
      "url": "https://www.latimes.com/california/rss2.0.xml"
     }
    ]
@@ -452,14 +456,17 @@
    "feeds": [
     {
      "outlet": "Block Club Chicago",
+     "feed": "Block Club Chicago",
      "url": "https://blockclubchicago.org/feed/"
     },
     {
      "outlet": "Chicago Sun-Times",
+     "feed": "Chicago Sun-Times",
      "url": "https://chicago.suntimes.com/rss/index.xml"
     },
     {
      "outlet": "WBEZ",
+     "feed": "WBEZ",
      "url": "https://www.wbez.org/rss/index.xml"
     }
    ]
@@ -533,10 +540,12 @@
    "feeds": [
     {
      "outlet": "Fort Worth Report",
+     "feed": "Fort Worth Report",
      "url": "https://fortworthreport.org/feed/"
     },
     {
      "outlet": "Dallas Observer",
+     "feed": "Dallas Observer",
      "url": "https://www.dallasobserver.com/dallas/Rss.xml"
     }
    ]
@@ -605,6 +614,7 @@
    "feeds": [
     {
      "outlet": "Houston Public Media",
+     "feed": "Houston Public Media",
      "url": "https://www.houstonpublicmedia.org/rsslatest.xml"
     }
    ]
@@ -637,16 +647,19 @@
    ],
    "feeds": [
     {
-     "outlet": "WLRN (politics)",
-     "url": "https://www.wlrn.org/government-politics.rss"
-    },
-    {
      "outlet": "CBS Miami",
+     "feed": "CBS Miami",
      "url": "https://www.cbsnews.com/miami/latest/rss/main"
     },
     {
      "outlet": "WPLG Local 10",
+     "feed": "WPLG Local 10",
      "url": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml"
+    },
+    {
+     "outlet": "WLRN",
+     "feed": "WLRN (politics)",
+     "url": "https://www.wlrn.org/government-politics.rss"
     }
    ]
   },
@@ -782,10 +795,12 @@
    "feeds": [
     {
      "outlet": "Washington City Paper",
+     "feed": "Washington City Paper",
      "url": "https://washingtoncitypaper.com/feed/"
     },
     {
      "outlet": "The 51st",
+     "feed": "The 51st",
      "url": "https://51st.news/rss/"
     }
    ]
@@ -949,6 +964,7 @@
    "feeds": [
     {
      "outlet": "Rough Draft Atlanta",
+     "feed": "Rough Draft Atlanta",
      "url": "https://roughdraftatlanta.com/feed/"
     }
    ]
@@ -1025,10 +1041,12 @@
    "feeds": [
     {
      "outlet": "WHYY",
+     "feed": "WHYY",
      "url": "https://whyy.org/feed/"
     },
     {
      "outlet": "Billy Penn",
+     "feed": "Billy Penn",
      "url": "https://billypenn.com/feed/"
     }
    ]
@@ -1057,6 +1075,7 @@
    "feeds": [
     {
      "outlet": "KJZZ",
+     "feed": "KJZZ",
      "url": "https://www.kjzz.org/news.rss"
     }
    ]
@@ -1111,6 +1130,7 @@
    "feeds": [
     {
      "outlet": "WBUR",
+     "feed": "WBUR",
      "url": "https://rss.wbur.org/wbur/rss"
     }
    ]
@@ -1138,16 +1158,19 @@
    ],
    "feeds": [
     {
-     "outlet": "KVCR",
-     "url": "https://www.kvcrnews.org/local-news.rss"
-    },
-    {
      "outlet": "KESQ",
+     "feed": "KESQ",
      "url": "https://kesq.com/feed/"
     },
     {
      "outlet": "IECN",
+     "feed": "IECN",
      "url": "https://www.iecn.com/feed/"
+    },
+    {
+     "outlet": "KVCR",
+     "feed": "KVCR",
+     "url": "https://www.kvcrnews.org/local-news.rss"
     }
    ]
   },
@@ -1190,18 +1213,22 @@
    "feeds": [
     {
      "outlet": "KQED",
+     "feed": "KQED",
      "url": "https://ww2.kqed.org/news/feed/"
     },
     {
      "outlet": "San Francisco Standard",
+     "feed": "San Francisco Standard",
      "url": "https://sfstandard.com/feed/"
     },
     {
      "outlet": "Mission Local",
+     "feed": "Mission Local",
      "url": "https://missionlocal.org/feed/"
     },
     {
      "outlet": "The Oaklandside",
+     "feed": "The Oaklandside",
      "url": "https://oaklandside.org/feed/"
     }
    ]
@@ -1249,24 +1276,29 @@
    ],
    "feeds": [
     {
-     "outlet": "BridgeDetroit",
-     "url": "https://www.bridgedetroit.com/feed/"
-    },
-    {
-     "outlet": "Outlier Media",
-     "url": "https://outliermedia.org/feed/"
-    },
-    {
-     "outlet": "WDET",
-     "url": "https://wdet.org/feed/"
-    },
-    {
      "outlet": "WDIV ClickOnDetroit",
+     "feed": "WDIV ClickOnDetroit",
      "url": "https://www.clickondetroit.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml"
     },
     {
      "outlet": "WXYZ",
+     "feed": "WXYZ",
      "url": "https://www.wxyz.com/news/local-news.rss"
+    },
+    {
+     "outlet": "BridgeDetroit",
+     "feed": "BridgeDetroit",
+     "url": "https://www.bridgedetroit.com/feed/"
+    },
+    {
+     "outlet": "Outlier Media",
+     "feed": "Outlier Media",
+     "url": "https://outliermedia.org/feed/"
+    },
+    {
+     "outlet": "WDET",
+     "feed": "WDET",
+     "url": "https://wdet.org/feed/"
     }
    ]
   },
@@ -1298,20 +1330,24 @@
    ],
    "feeds": [
     {
-     "outlet": "KUOW",
-     "url": "https://www.kuow.org/local.rss"
-    },
-    {
-     "outlet": "PubliCola",
-     "url": "https://publicola.com/feed/"
-    },
-    {
      "outlet": "KOMO",
+     "feed": "KOMO",
      "url": "https://komonews.com/news/local.rss"
     },
     {
      "outlet": "KIRO 7",
+     "feed": "KIRO 7",
      "url": "https://www.kiro7.com/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+     "outlet": "KUOW",
+     "feed": "KUOW",
+     "url": "https://www.kuow.org/local.rss"
+    },
+    {
+     "outlet": "PubliCola",
+     "feed": "PubliCola",
+     "url": "https://publicola.com/feed/"
     }
    ]
   },
@@ -1405,14 +1441,17 @@
    "feeds": [
     {
      "outlet": "MPR News",
+     "feed": "MPR News",
      "url": "https://www.mprnews.org/feed/homepage"
     },
     {
      "outlet": "MinnPost",
+     "feed": "MinnPost",
      "url": "https://www.minnpost.com/feed/"
     },
     {
      "outlet": "Sahan Journal",
+     "feed": "Sahan Journal",
      "url": "https://sahanjournal.com/feed/"
     }
    ]
@@ -1451,14 +1490,17 @@
    "feeds": [
     {
      "outlet": "WUSF",
+     "feed": "WUSF",
      "url": "https://www.wusf.org/news.rss"
     },
     {
-     "outlet": "WUSF (politics)",
+     "outlet": "WUSF",
+     "feed": "WUSF (politics)",
      "url": "https://www.wusf.org/politics.rss"
     },
     {
      "outlet": "Tampa Bay Times",
+     "feed": "Tampa Bay Times",
      "url": "https://www.tampabay.com/arc/outboundfeeds/rss/category/news/?outputType=xml"
     }
    ]
@@ -1482,10 +1524,12 @@
    "feeds": [
     {
      "outlet": "KPBS",
+     "feed": "KPBS",
      "url": "https://www.kpbs.org/index.rss"
     },
     {
      "outlet": "Voice of San Diego",
+     "feed": "Voice of San Diego",
      "url": "https://voiceofsandiego.org/feed/"
     }
    ]
@@ -1554,6 +1598,7 @@
    "feeds": [
     {
      "outlet": "Colorado Sun",
+     "feed": "Colorado Sun",
      "url": "https://coloradosun.com/feed/"
     }
    ]
@@ -1591,12 +1636,14 @@
    ],
    "feeds": [
     {
-     "outlet": "Central Florida Public Media",
-     "url": "https://www.cfpublic.org/politics.rss"
+     "outlet": "WKMG News 6",
+     "feed": "WKMG News 6",
+     "url": "https://www.clickorlando.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml"
     },
     {
-     "outlet": "WKMG News 6",
-     "url": "https://www.clickorlando.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml"
+     "outlet": "Central Florida Public Media",
+     "feed": "Central Florida Public Media",
+     "url": "https://www.cfpublic.org/politics.rss"
     }
    ]
   },
@@ -1670,6 +1717,7 @@
    "feeds": [
     {
      "outlet": "WFAE",
+     "feed": "WFAE",
      "url": "https://www.wfae.org/news.rss"
     }
    ]
@@ -1722,16 +1770,19 @@
    ],
    "feeds": [
     {
-     "outlet": "WYPR",
-     "url": "https://www.wypr.org/news.rss"
-    },
-    {
      "outlet": "CBS Baltimore",
+     "feed": "CBS Baltimore",
      "url": "https://www.cbsnews.com/baltimore/latest/rss/main"
     },
     {
      "outlet": "Baltimore Banner",
+     "feed": "Baltimore Banner",
      "url": "https://www.thebaltimorebanner.com/arc/outboundfeeds/rss/"
+    },
+    {
+     "outlet": "WYPR",
+     "feed": "WYPR",
+     "url": "https://www.wypr.org/news.rss"
     }
    ]
   },
@@ -1825,6 +1876,7 @@
    "feeds": [
     {
      "outlet": "St. Louis Public Radio",
+     "feed": "St. Louis Public Radio",
      "url": "https://www.stlpr.org/news.rss"
     }
    ]
@@ -1883,10 +1935,12 @@
    "feeds": [
     {
      "outlet": "San Antonio Report",
+     "feed": "San Antonio Report",
      "url": "https://sanantonioreport.org/feed/"
     },
     {
      "outlet": "Texas Public Radio",
+     "feed": "Texas Public Radio",
      "url": "https://www.tpr.org/government-politics.rss"
     }
    ]
@@ -1930,14 +1984,17 @@
    "feeds": [
     {
      "outlet": "KUT",
+     "feed": "KUT",
      "url": "https://www.kut.org/austin.rss"
     },
     {
-     "outlet": "KUT (politics)",
+     "outlet": "KUT",
+     "feed": "KUT (politics)",
      "url": "https://www.kut.org/politics.rss"
     },
     {
      "outlet": "KXAN",
+     "feed": "KXAN",
      "url": "https://www.kxan.com/news/local/austin/feed/"
     }
    ]
@@ -1992,6 +2049,7 @@
    "feeds": [
     {
      "outlet": "OPB",
+     "feed": "OPB",
      "url": "https://www.opb.org/arc/outboundfeeds/rss/?outputType=xml"
     }
    ]
@@ -2030,10 +2088,12 @@
    "feeds": [
     {
      "outlet": "CBS Sacramento",
+     "feed": "CBS Sacramento",
      "url": "https://www.cbsnews.com/sacramento/latest/rss/main"
     },
     {
      "outlet": "FOX40",
+     "feed": "FOX40",
      "url": "https://fox40.com/news/local-news/feed/"
     }
    ]
@@ -2091,20 +2151,24 @@
    ],
    "feeds": [
     {
-     "outlet": "WESA",
-     "url": "https://www.wesanews.org/politics-government.rss"
-    },
-    {
-     "outlet": "PublicSource",
-     "url": "https://www.publicsource.org/feed/"
-    },
-    {
      "outlet": "CBS Pittsburgh",
+     "feed": "CBS Pittsburgh",
      "url": "https://www.cbsnews.com/pittsburgh/latest/rss/main"
     },
     {
      "outlet": "TribLive",
+     "feed": "TribLive",
      "url": "https://triblive.com/feed/"
+    },
+    {
+     "outlet": "WESA",
+     "feed": "WESA",
+     "url": "https://www.wesanews.org/politics-government.rss"
+    },
+    {
+     "outlet": "PublicSource",
+     "feed": "PublicSource",
+     "url": "https://www.publicsource.org/feed/"
     }
    ]
   },
@@ -2127,14 +2191,17 @@
    "feeds": [
     {
      "outlet": "KNPR",
+     "feed": "KNPR",
      "url": "https://knpr.org/local.rss"
     },
     {
      "outlet": "Nevada Independent",
+     "feed": "Nevada Independent",
      "url": "https://thenevadaindependent.com/feed"
     },
     {
      "outlet": "Las Vegas Review-Journal",
+     "feed": "Las Vegas Review-Journal",
      "url": "https://www.reviewjournal.com/news/politics-and-government/feed/"
     }
    ]
@@ -2229,20 +2296,24 @@
    ],
    "feeds": [
     {
-     "outlet": "WVXU",
-     "url": "https://www.wvxu.org/local-news.rss"
-    },
-    {
-     "outlet": "Signal Ohio",
-     "url": "https://signalohio.org/feed/"
-    },
-    {
      "outlet": "WCPO",
+     "feed": "WCPO",
      "url": "https://www.wcpo.com/news/local-news.rss"
     },
     {
      "outlet": "Local 12",
+     "feed": "Local 12",
      "url": "https://local12.com/news/local.rss"
+    },
+    {
+     "outlet": "WVXU",
+     "feed": "WVXU",
+     "url": "https://www.wvxu.org/local-news.rss"
+    },
+    {
+     "outlet": "Signal Ohio",
+     "feed": "Signal Ohio",
+     "url": "https://signalohio.org/feed/"
     }
    ]
   },
@@ -2257,6 +2328,7 @@
    "feeds": [
     {
      "outlet": "Alabama Reflector",
+     "feed": "Alabama Reflector",
      "url": "https://alabamareflector.com/feed/"
     }
    ]
@@ -2272,6 +2344,7 @@
    "feeds": [
     {
      "outlet": "Alaska Beacon",
+     "feed": "Alaska Beacon",
      "url": "https://alaskabeacon.com/feed/"
     }
    ]
@@ -2287,6 +2360,7 @@
    "feeds": [
     {
      "outlet": "Arizona Mirror",
+     "feed": "Arizona Mirror",
      "url": "https://azmirror.com/feed/"
     }
    ]
@@ -2302,6 +2376,7 @@
    "feeds": [
     {
      "outlet": "Arkansas Advocate",
+     "feed": "Arkansas Advocate",
      "url": "https://arkansasadvocate.com/feed/"
     }
    ]
@@ -2317,6 +2392,7 @@
    "feeds": [
     {
      "outlet": "CalMatters",
+     "feed": "CalMatters",
      "url": "https://calmatters.org/feed/"
     }
    ]
@@ -2332,6 +2408,7 @@
    "feeds": [
     {
      "outlet": "Colorado Newsline",
+     "feed": "Colorado Newsline",
      "url": "https://coloradonewsline.com/feed/"
     }
    ]
@@ -2347,6 +2424,7 @@
    "feeds": [
     {
      "outlet": "CT Mirror",
+     "feed": "CT Mirror",
      "url": "https://ctmirror.org/feed/"
     }
    ]
@@ -2362,6 +2440,7 @@
    "feeds": [
     {
      "outlet": "Spotlight Delaware",
+     "feed": "Spotlight Delaware",
      "url": "https://spotlightdelaware.org/feed/"
     }
    ]
@@ -2377,6 +2456,7 @@
    "feeds": [
     {
      "outlet": "The 51st",
+     "feed": "The 51st",
      "url": "https://51st.news/rss/"
     }
    ]
@@ -2392,6 +2472,7 @@
    "feeds": [
     {
      "outlet": "Florida Phoenix",
+     "feed": "Florida Phoenix",
      "url": "https://floridaphoenix.com/feed/"
     }
    ]
@@ -2407,6 +2488,7 @@
    "feeds": [
     {
      "outlet": "Georgia Recorder",
+     "feed": "Georgia Recorder",
      "url": "https://georgiarecorder.com/feed/"
     }
    ]
@@ -2422,6 +2504,7 @@
    "feeds": [
     {
      "outlet": "Honolulu Civil Beat",
+     "feed": "Honolulu Civil Beat",
      "url": "https://www.civilbeat.org/feed/"
     }
    ]
@@ -2437,6 +2520,7 @@
    "feeds": [
     {
      "outlet": "Idaho Capital Sun",
+     "feed": "Idaho Capital Sun",
      "url": "https://idahocapitalsun.com/feed/"
     }
    ]
@@ -2452,6 +2536,7 @@
    "feeds": [
     {
      "outlet": "Capitol News Illinois",
+     "feed": "Capitol News Illinois",
      "url": "https://capitolnewsillinois.com/feed/"
     }
    ]
@@ -2467,6 +2552,7 @@
    "feeds": [
     {
      "outlet": "Indiana Capital Chronicle",
+     "feed": "Indiana Capital Chronicle",
      "url": "https://indianacapitalchronicle.com/feed/"
     }
    ]
@@ -2482,6 +2568,7 @@
    "feeds": [
     {
      "outlet": "Iowa Capital Dispatch",
+     "feed": "Iowa Capital Dispatch",
      "url": "https://iowacapitaldispatch.com/feed/"
     }
    ]
@@ -2497,6 +2584,7 @@
    "feeds": [
     {
      "outlet": "Kansas Reflector",
+     "feed": "Kansas Reflector",
      "url": "https://kansasreflector.com/feed/"
     }
    ]
@@ -2512,6 +2600,7 @@
    "feeds": [
     {
      "outlet": "Kentucky Lantern",
+     "feed": "Kentucky Lantern",
      "url": "https://kentuckylantern.com/feed/"
     }
    ]
@@ -2527,6 +2616,7 @@
    "feeds": [
     {
      "outlet": "Louisiana Illuminator",
+     "feed": "Louisiana Illuminator",
      "url": "https://lailluminator.com/feed/"
     }
    ]
@@ -2542,6 +2632,7 @@
    "feeds": [
     {
      "outlet": "Maine Morning Star",
+     "feed": "Maine Morning Star",
      "url": "https://mainemorningstar.com/feed/"
     }
    ]
@@ -2557,6 +2648,7 @@
    "feeds": [
     {
      "outlet": "Maryland Matters",
+     "feed": "Maryland Matters",
      "url": "https://marylandmatters.org/feed/"
     }
    ]
@@ -2572,6 +2664,7 @@
    "feeds": [
     {
      "outlet": "CommonWealth Beacon",
+     "feed": "CommonWealth Beacon",
      "url": "https://commonwealthbeacon.org/feed/"
     }
    ]
@@ -2587,6 +2680,7 @@
    "feeds": [
     {
      "outlet": "Michigan Advance",
+     "feed": "Michigan Advance",
      "url": "https://michiganadvance.com/feed/"
     }
    ]
@@ -2602,6 +2696,7 @@
    "feeds": [
     {
      "outlet": "Minnesota Reformer",
+     "feed": "Minnesota Reformer",
      "url": "https://minnesotareformer.com/feed/"
     }
    ]
@@ -2617,6 +2712,7 @@
    "feeds": [
     {
      "outlet": "Mississippi Today",
+     "feed": "Mississippi Today",
      "url": "https://mississippitoday.org/feed/"
     }
    ]
@@ -2632,6 +2728,7 @@
    "feeds": [
     {
      "outlet": "Missouri Independent",
+     "feed": "Missouri Independent",
      "url": "https://missouriindependent.com/feed/"
     }
    ]
@@ -2647,6 +2744,7 @@
    "feeds": [
     {
      "outlet": "Daily Montanan",
+     "feed": "Daily Montanan",
      "url": "https://dailymontanan.com/feed/"
     }
    ]
@@ -2662,6 +2760,7 @@
    "feeds": [
     {
      "outlet": "Nebraska Examiner",
+     "feed": "Nebraska Examiner",
      "url": "https://nebraskaexaminer.com/feed/"
     }
    ]
@@ -2677,6 +2776,7 @@
    "feeds": [
     {
      "outlet": "Nevada Current",
+     "feed": "Nevada Current",
      "url": "https://nevadacurrent.com/feed/"
     }
    ]
@@ -2692,6 +2792,7 @@
    "feeds": [
     {
      "outlet": "New Hampshire Bulletin",
+     "feed": "New Hampshire Bulletin",
      "url": "https://newhampshirebulletin.com/feed/"
     }
    ]
@@ -2707,6 +2808,7 @@
    "feeds": [
     {
      "outlet": "New Jersey Monitor",
+     "feed": "New Jersey Monitor",
      "url": "https://newjerseymonitor.com/feed/"
     }
    ]
@@ -2722,6 +2824,7 @@
    "feeds": [
     {
      "outlet": "Source New Mexico",
+     "feed": "Source New Mexico",
      "url": "https://sourcenm.com/feed/"
     }
    ]
@@ -2747,6 +2850,7 @@
    "feeds": [
     {
      "outlet": "NC Newsline",
+     "feed": "NC Newsline",
      "url": "https://ncnewsline.com/feed/"
     }
    ]
@@ -2762,6 +2866,7 @@
    "feeds": [
     {
      "outlet": "North Dakota Monitor",
+     "feed": "North Dakota Monitor",
      "url": "https://northdakotamonitor.com/feed/"
     }
    ]
@@ -2777,6 +2882,7 @@
    "feeds": [
     {
      "outlet": "Ohio Capital Journal",
+     "feed": "Ohio Capital Journal",
      "url": "https://ohiocapitaljournal.com/feed/"
     }
    ]
@@ -2792,6 +2898,7 @@
    "feeds": [
     {
      "outlet": "Oklahoma Voice",
+     "feed": "Oklahoma Voice",
      "url": "https://oklahomavoice.com/feed/"
     }
    ]
@@ -2807,6 +2914,7 @@
    "feeds": [
     {
      "outlet": "Oregon Capital Chronicle",
+     "feed": "Oregon Capital Chronicle",
      "url": "https://oregoncapitalchronicle.com/feed/"
     }
    ]
@@ -2822,6 +2930,7 @@
    "feeds": [
     {
      "outlet": "Pennsylvania Capital-Star",
+     "feed": "Pennsylvania Capital-Star",
      "url": "https://penncapital-star.com/feed/"
     }
    ]
@@ -2837,6 +2946,7 @@
    "feeds": [
     {
      "outlet": "Rhode Island Current",
+     "feed": "Rhode Island Current",
      "url": "https://rhodeislandcurrent.com/feed/"
     }
    ]
@@ -2852,6 +2962,7 @@
    "feeds": [
     {
      "outlet": "SC Daily Gazette",
+     "feed": "SC Daily Gazette",
      "url": "https://scdailygazette.com/feed/"
     }
    ]
@@ -2867,6 +2978,7 @@
    "feeds": [
     {
      "outlet": "South Dakota Searchlight",
+     "feed": "South Dakota Searchlight",
      "url": "https://southdakotasearchlight.com/feed/"
     }
    ]
@@ -2882,6 +2994,7 @@
    "feeds": [
     {
      "outlet": "Tennessee Lookout",
+     "feed": "Tennessee Lookout",
      "url": "https://tennesseelookout.com/feed/"
     }
    ]
@@ -2897,6 +3010,7 @@
    "feeds": [
     {
      "outlet": "Texas Tribune",
+     "feed": "Texas Tribune",
      "url": "https://www.texastribune.org/feed/"
     }
    ]
@@ -2912,6 +3026,7 @@
    "feeds": [
     {
      "outlet": "Utah News Dispatch",
+     "feed": "Utah News Dispatch",
      "url": "https://utahnewsdispatch.com/feed/"
     }
    ]
@@ -2927,6 +3042,7 @@
    "feeds": [
     {
      "outlet": "VTDigger",
+     "feed": "VTDigger",
      "url": "https://vtdigger.org/feed/"
     }
    ]
@@ -2942,6 +3058,7 @@
    "feeds": [
     {
      "outlet": "Virginia Mercury",
+     "feed": "Virginia Mercury",
      "url": "https://virginiamercury.com/feed/"
     }
    ]
@@ -2957,6 +3074,7 @@
    "feeds": [
     {
      "outlet": "Washington State Standard",
+     "feed": "Washington State Standard",
      "url": "https://washingtonstatestandard.com/feed/"
     }
    ]
@@ -2972,6 +3090,7 @@
    "feeds": [
     {
      "outlet": "West Virginia Watch",
+     "feed": "West Virginia Watch",
      "url": "https://westvirginiawatch.com/feed/"
     }
    ]
@@ -2987,6 +3106,7 @@
    "feeds": [
     {
      "outlet": "Wisconsin Examiner",
+     "feed": "Wisconsin Examiner",
      "url": "https://wisconsinexaminer.com/feed/"
     }
    ]
@@ -3002,6 +3122,7 @@
    "feeds": [
     {
      "outlet": "WyoFile",
+     "feed": "WyoFile",
      "url": "https://wyofile.com/feed/"
     }
    ]

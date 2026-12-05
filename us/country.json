@@ -1,0 +1,34 @@
+{
+ "id": "us",
+ "name": "United States",
+ "out": "editions-us",
+ "prompts": "prompts/editions/us",
+ "timezone": "America/New_York",
+ "state_word": "state",
+ "languages": {
+  "en": "American English"
+ },
+ "topics": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "topic_names": {},
+ "scope_names": {
+  "international": "International (the United States and the world)",
+  "us": "United States (federal and national)"
+ },
+ "brands": {}
+}
