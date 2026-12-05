@@ -1,0 +1,18 @@
+# Gemma 4 12B (QAT, unsloth UD-Q4_K_XL) for the French editions: each English story, with its
+# articles as context, written in Canadian French (prompts/editions/translate.txt). Port 8092, on
+# the RX 9060 XT alone (Vulkan0). It doesn't fit beside Qwen, so it runs while llama-qwen is stopped.
+#   sudo cp systemd/llama-french.service /etc/systemd/system/ && sudo systemctl daemon-reload
+[Unit]
+Description=llama-server Gemma 4 12B for French (Vulkan)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=jralf
+Group=jralf
+SupplementaryGroups=render video
+WorkingDirectory=/home/jralf/Bonsai-demo/bin/vulkan
+ExecStart=/home/jralf/Bonsai-demo/bin/vulkan/llama-server -m /home/jralf/models/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf -ngl 99 --device Vulkan0 --host 127.0.0.1 --port 8092 -c 32768 -np 4 -kvu --jinja
+Restart=on-failure
+RestartSec=5
