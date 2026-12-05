@@ -23,6 +23,7 @@ def main():
     pats = [p.lower() for p in a.patterns]
     for run in a.runs:
         if not (run / "articles.json").exists():
+            print(f"\n{run}: no run there (yet)")
             continue
         items = json.loads((run / "articles.json").read_text(encoding="utf-8"))["items"]
         kept = [it for it in items if not prefilter.drop_reason(it, country=a.country)]
