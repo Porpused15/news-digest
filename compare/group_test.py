@@ -58,7 +58,10 @@ def main():
     new = e.group(items, placed, regions_by_id)
     seconds = time.monotonic() - t0
 
-    pr, pn = pairs(ref), pairs(new)
+    # the run saved its stories after trimming each to MAX_ARTICLES links, so compare only articles it kept
+    kept = {i for st in ref for i in st["ids"]}
+    pr = pairs(ref)
+    pn = {p for p in pairs(new) if p[0] in kept and p[1] in kept}
     both = pr & pn
     recall = len(both) / max(len(pr), 1)
     precision = len(both) / max(len(pn), 1)
@@ -75,9 +78,9 @@ def main():
     md = [f"# Grouping: model vs the run, {a.run.name}\n", summary + "\n",
           "\n## Merged by the model, separate in the run\n"]
     for s in new:
-        if len({in_ref.get(i) for i in s["ids"]}) > 1:
+        if len({in_ref[i] for i in s["ids"] if i in in_ref}) > 1:
             md.append(f"- [{s['scope']}] {s['event']}")
-            md += [f"    - ({in_ref.get(i)}) {title(i)}" for i in s["ids"]]
+            md += [f"    - ({in_ref.get(i, 'trimmed')}) {title(i)}" for i in s["ids"]]
     md.append("\n## Merged in the run, split by the model\n")
     for n, s in enumerate(ref):
         if len({in_new.get(i) for i in s["ids"]}) > 1:
