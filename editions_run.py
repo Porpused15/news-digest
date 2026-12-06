@@ -162,7 +162,9 @@ WRITE_SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "i
     "type": "object", "properties": {
         "story": {"type": "integer"}, "headline": {"type": "string"}, "summary": {"type": "string"},
         "notes": {"type": "array", "items": {"type": "object", "properties": {
-            "id": {"type": "integer"}, "angle": {"type": "string"}}, "required": ["id", "angle"]}}},
+            "id": {"type": "integer"}, "angle": {"type": "string"}}, "required": ["id", "angle"]}},
+        # optional: the proper names in the text, as written (a prompt that asks for them gets them)
+        "names": {"type": "array", "items": {"type": "string"}}},
     "required": ["story", "headline", "summary", "notes"]}}}, "required": ["stories"]}
 
 
@@ -515,6 +517,8 @@ def write(items, stories, lang, qwen_url=None, source=None):
                 headline, summary, notes = st["text"][source]
                 p.update(headline=headline, summary=summary,
                          notes=[{"id": int(k), "angle": v} for k, v in notes.items() if v])
+                if st.get("names", {}).get(source):
+                    p["names"] = st["names"][source]
         prompt = template.format(stories=json.dumps(payload, ensure_ascii=False), language=CFG.languages[lang],
                                  source_language=CFG.languages.get(source, ""))
         t = time.monotonic()
@@ -532,6 +536,8 @@ def write(items, stories, lang, qwen_url=None, source=None):
                     and not wrong_language(lang, w["headline"], w.get("summary", "")):
                 notes = {x.get("id"): x.get("angle", "") for x in w.get("notes") or [] if isinstance(x, dict)}
                 st.setdefault("text", {})[lang] = (w["headline"], w.get("summary", ""), notes)
+                if w.get("names"):  # for translating it: names stay as written unless an article gives them
+                    st.setdefault("names", {})[lang] = [n for n in w["names"] if isinstance(n, str)][:40]
 
     for attempt in range(2):
         todo = [st for st in stories if lang not in st.get("text", {})]
