@@ -1,7 +1,7 @@
-# Qwen4 35B A3B (MoE, about 3B active per token; unsloth UD-IQ4_XS) for testing against Qwen3.8 27B and
-# Gemma 4 12B. Port 8094. Needs mainline llama.cpp (~/llama.cpp-main): the Bonsai-demo build predates Qwen4.
+# Qwen4 35B A3B (MoE, about 3B active per token; unsloth UD-IQ4_XS): groups and writes the morning
+# editions (news mode, scripts/modes/mode). Port 8094. Needs mainline llama.cpp (~/llama.cpp-main): the Bonsai-demo build predates Qwen4.
 # The engram table (per_layer_token_embd) stays in system RAM / on the SSD; the rest spans both cards,
-# so run it only while llama-qwen is stopped. The model is split in two parts: -m takes the first.
+# so it runs alone (mode-news stops the other model services). The model is split in two parts: -m takes the first.
 #   sudo cp systemd/llama-qwen4.service /etc/systemd/system/ && sudo systemctl daemon-reload
 [Unit]
 Description=llama-server Qwen4 35B A3B (mainline llama.cpp, Vulkan, both cards)
