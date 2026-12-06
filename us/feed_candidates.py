@@ -34,7 +34,10 @@ STATES_NEWSROOM = {
 STATE_NONPROFITS = {
     "CA": {"CalMatters": "https://calmatters.org/feed/"},
     "CT": {"CT Mirror": "https://ctmirror.org/feed/"},
-    "HI": {"Honolulu Civil Beat": "https://www.civilbeat.org/feed/"},
+    "HI": {"Honolulu Civil Beat": "https://www.civilbeat.org/feed/",
+           "Hawaii Public Radio": "https://www.hawaiipublicradio.org/local-news.rss",
+           "Hawaii News Now": "https://www.hawaiinewsnow.com/arc/outboundfeeds/rss/?outputType=xml",
+           "Honolulu Star-Advertiser": "https://www.staradvertiser.com/feed/"},
     "MS": {"Mississippi Today": "https://mississippitoday.org/feed/"},
     "TX": {"Texas Tribune": "https://www.texastribune.org/feed/"},
     "DE": {"Spotlight Delaware": "https://spotlightdelaware.org/feed/"},
@@ -77,7 +80,10 @@ METROS = {
               "Tampa Bay Times": "https://www.tampabay.com/arc/outboundfeeds/rss/category/news/?outputType=xml"},
     "san-diego": {"KPBS": "https://www.kpbs.org/index.rss", "Voice of San Diego": "https://voiceofsandiego.org/feed/",
                   "San Diego Union-Tribune": "https://www.sandiegouniontribune.com/news/politics/feed/"},
-    "denver": {"Colorado Sun": "https://coloradosun.com/feed/"},
+    # Colorado Sun is statewide (its stories go to CO); Denver's own desks:
+    "denver": {"Colorado Sun": "https://coloradosun.com/feed/", "Denverite": "https://denverite.com/feed/",
+               "CPR News": "https://www.cpr.org/feed/", "Denver Post": "https://www.denverpost.com/news/politics/feed/",
+               "Denver Post (local)": "https://www.denverpost.com/news/local-news/feed/"},
     "orlando": {"WKMG News 6": "https://www.clickorlando.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml", "Central Florida Public Media": "https://www.cfpublic.org/politics.rss",
                 "Orlando Sentinel": "https://www.orlandosentinel.com/news/politics/feed/"},
     "charlotte": {"WFAE": "https://www.wfae.org/news.rss"},
