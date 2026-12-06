@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import java.io.IOException
@@ -52,9 +53,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val _edition = MutableStateFlow(EditionUi())
     val edition: StateFlow<EditionUi> = _edition
 
-    private val triageStore = TriageStore(app)
-    private val _triage = MutableStateFlow(triageStore.load().pruned(LocalDate.now()))
-    private val writer = kotlinx.coroutines.Dispatchers.IO.limitedParallelism(1)
+    private val store = app.triageStore
+    private val _triage = MutableStateFlow(Triage())
     /** Read later and not interested (swipes), kept on the phone. */
     val triage: StateFlow<Triage> = _triage
 
@@ -64,6 +64,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     init {
         Net.init(app)
+        viewModelScope.launch {
+            val saved = store.data.first().pruned(LocalDate.now())
+            _triage.update { now -> if (now == Triage()) saved else now }  // a swipe in the first moment wins
+        }
         val countries = _app.value.countries.ifEmpty { listOf(Country.default) }
         countries.forEach(::loadRegions)
     }
@@ -212,7 +216,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     private fun setTriage(t: Triage) {
         _triage.value = t
-        viewModelScope.launch(writer) { triageStore.save(t) }  // one at a time, in order
+        viewModelScope.launch { store.updateData { t } }  // DataStore applies writes in order
     }
 
     // ---------------------------------------------------------------- This phone

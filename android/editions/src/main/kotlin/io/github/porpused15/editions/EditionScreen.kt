@@ -67,6 +67,12 @@ import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material3.nonInteractiveScrollbar
 import androidx.compose.foundation.gestures.Orientation
+import androidx.compose.material3.CenterAlignedTopAppBar
+import androidx.compose.material3.TopAppBarScrollBehavior
+import androidx.compose.material3.NonInteractiveScrollbarDefaults
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
@@ -143,10 +149,10 @@ fun EditionScreen(
         }
     }
 
-    // The whole header (masthead, banners, section tabs) slides away while reading down and comes
-    // back on any scroll up (Material's enter-always behaviour). Sideways swipes belong to the
-    // stories (read later, not interested), so sections change by tapping their tab; changing
-    // section brings the header back.
+    // Material's top app bar with its enter-always behaviour: the masthead slides away while
+    // reading down and comes back on any scroll up; the tabs below it stay. Sideways swipes belong
+    // to the stories (read later, not interested), so sections change by tapping their tab;
+    // changing section brings the masthead back.
     val collapse = TopAppBarDefaults.enterAlwaysScrollBehavior()
     val e = ui.edition
     val keys = e?.sections?.map { it.key }.orEmpty()
@@ -162,13 +168,9 @@ fun EditionScreen(
     Scaffold(
         modifier = Modifier.nestedScroll(collapse.nestedScrollConnection),
         topBar = {
-            Box(Modifier.statusBarsPadding()) {
-                Collapsing(collapse.state) {
-                    Column {
-                        Masthead(ui, onSelectDate, onSettings, onSaved, onSearch, reading.triage.saved.size)
-                        if (e != null) SectionHeader(e, pager, onEditions, onMove, onUnfollow)
-                    }
-                }
+            Column {
+                Masthead(ui, onSelectDate, onSettings, onSaved, onSearch, reading.triage.saved.size, collapse)
+                if (e != null) SectionHeader(e, pager, onEditions, onMove, onUnfollow)
             }
         },
         snackbarHost = { SnackbarHost(snackbar) },
@@ -191,77 +193,68 @@ fun EditionScreen(
     }
 }
 
-/** Shows [content] at full height minus how far [state] says it has scrolled away (clipped). */
+/** Material's centre-aligned top app bar: search left, Read later and Settings right, the title
+ *  (shrinking to fit, one line) and the date menu centred between them. */
 @OptIn(ExperimentalMaterial3Api::class)
-@Composable
-private fun Collapsing(state: TopAppBarState, content: @Composable () -> Unit) {
-    Layout(content, Modifier.clipToBounds()) { measurables, constraints ->
-        val p = measurables.first().measure(constraints.copy(minHeight = 0, maxHeight = Constraints.Infinity))
-        state.heightOffsetLimit = -p.height.toFloat()
-        val h = (p.height + state.heightOffset).roundToInt().coerceIn(0, p.height)
-        layout(p.width, h) { p.place(0, h - p.height) }
-    }
-}
-
 @Composable
 private fun Masthead(
     ui: EditionUi, onSelectDate: (String) -> Unit, onSettings: () -> Unit, onSaved: () -> Unit,
-    onSearch: () -> Unit, saved: Int,
+    onSearch: () -> Unit, saved: Int, scroll: TopAppBarScrollBehavior,
 ) {
     var open by remember { mutableStateOf(false) }
-    // Search on the left, Read later and Settings on the right; both sides reserve the same width so
-    // the title stays centred, and the title shrinks (one line) rather than run under the icons.
-    val side = 96.dp
-    Row(
-        Modifier.fillMaxWidth().padding(start = 4.dp, end = 4.dp, top = 10.dp, bottom = 4.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Box(Modifier.width(side)) {
-            IconButton(onSearch) { Icon(Icons.Outlined.Search, contentDescription = "Search") }
-        }
-        Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
-            BasicText(
-                stringResource(R.string.app_name),
-                style = Type.masthead.copy(color = MaterialTheme.colorScheme.onSurface),
-                maxLines = 1,
-                autoSize = TextAutoSize.StepBased(minFontSize = 16.sp, maxFontSize = Type.masthead.fontSize),
-            )
-            Box {
-                Row(
-                    Modifier
-                        .clickable(enabled = ui.dates.isNotEmpty()) { open = true }
-                        .padding(start = 8.dp, top = 2.dp, bottom = 2.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Text(
-                        ui.date?.let { longDate(it) } ?: " ",
-                        style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        maxLines = 1,
-                    )
-                    Icon(Icons.Filled.ArrowDropDown, contentDescription = "Choose date",
-                        tint = MaterialTheme.colorScheme.onSurfaceVariant)
-                }
-                DropdownMenu(open, { open = false }, Modifier.heightIn(max = 420.dp)) {
-                    ui.dates.forEach { date ->
-                        DropdownMenuItem(
-                            text = {
-                                Text(shortDate(date),
-                                    fontWeight = if (date == ui.date) FontWeight.Bold else FontWeight.Normal)
-                            },
-                            onClick = { open = false; onSelectDate(date) },
+    CenterAlignedTopAppBar(
+        title = {
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                BasicText(
+                    stringResource(R.string.app_name),
+                    style = Type.masthead.copy(color = MaterialTheme.colorScheme.onSurface),
+                    maxLines = 1,
+                    autoSize = TextAutoSize.StepBased(minFontSize = 16.sp, maxFontSize = Type.masthead.fontSize),
+                )
+                Box {
+                    Row(
+                        Modifier
+                            .clickable(enabled = ui.dates.isNotEmpty()) { open = true }
+                            .padding(start = 8.dp, top = 2.dp, bottom = 2.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            ui.date?.let { longDate(it) } ?: " ",
+                            style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1,
                         )
+                        Icon(Icons.Filled.ArrowDropDown, contentDescription = "Choose date",
+                            tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    DropdownMenu(open, { open = false }, Modifier.heightIn(max = 420.dp)) {
+                        ui.dates.forEach { date ->
+                            DropdownMenuItem(
+                                text = {
+                                    Text(shortDate(date),
+                                        fontWeight = if (date == ui.date) FontWeight.Bold else FontWeight.Normal)
+                                },
+                                onClick = { open = false; onSelectDate(date) },
+                            )
+                        }
                     }
                 }
             }
-        }
-        Row(Modifier.width(side), horizontalArrangement = Arrangement.End) {
+        },
+        navigationIcon = { IconButton(onSearch) { Icon(Icons.Outlined.Search, contentDescription = "Search") } },
+        actions = {
             IconButton(onSaved) {
                 Icon(painterResource(R.drawable.ic_bookmark),
                     contentDescription = if (saved == 0) "Read later" else "Read later, $saved saved")
             }
             IconButton(onSettings) { Icon(Icons.Outlined.Settings, contentDescription = "Settings") }
-        }
-    }
+        },
+        expandedHeight = 80.dp,
+        colors = TopAppBarDefaults.topAppBarColors(
+            containerColor = MaterialTheme.colorScheme.background,
+            scrolledContainerColor = MaterialTheme.colorScheme.background,
+        ),
+        scrollBehavior = scroll,
+    )
 }
 
 /** Banners and the section tabs: part of the header, so they slide away with the masthead.
@@ -575,13 +568,21 @@ private fun SwipeHint(direction: SwipeToDismissBoxValue, left: String, right: St
 }
 
 /** Material's scrollbar: a small pill on the right edge while scrolling, fading out after.
- *  One size throughout (thumbMaxLengthFraction 0 leaves only thumbMinLength): only its position moves. */
+ *  One size throughout: the longest thumb allowed (a fraction of the track) is set to the pill's
+ *  length, so only its position moves. */
 @Composable
 internal fun Modifier.scrollIndicator(state: LazyListState): Modifier {
     val indicator = state.scrollIndicatorState ?: return this
-    return nonInteractiveScrollbar(
+    var height by remember { mutableIntStateOf(0) }
+    val density = LocalDensity.current
+    val pill = 32.dp
+    val track = height - 2 * with(density) { NonInteractiveScrollbarDefaults.MainAxisTrackInset.toPx() }
+    val sized = onSizeChanged { height = it.height }
+    if (track <= with(density) { pill.toPx() }) return sized
+    return sized.nonInteractiveScrollbar(
         indicator, Orientation.Vertical,
-        thumbMinLength = 32.dp, thumbMaxLengthFraction = 0f,
+        thumbMinLength = pill,
+        thumbMaxLengthFraction = (with(density) { pill.toPx() } / track * 1.001f).coerceAtMost(1f),
     )
 }
 

@@ -16,7 +16,6 @@ import androidx.compose.foundation.selection.toggleable
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material3.Checkbox
-import androidx.compose.material3.CheckboxDefaults
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -26,6 +25,8 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.ListItem
+import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SegmentedButton
@@ -233,29 +234,27 @@ private fun Heading(text: String) {
     HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
 }
 
-/** A followable edition: tap to follow or unfollow; [expand] (when not null) shows its regions. */
+/** A followable edition (Material list item with a checkbox): tap to follow or unfollow;
+ *  [expand] (when not null) shows its regions. */
 @Composable
 private fun Check(
     label: String, detail: String?, checked: Boolean, indent: Boolean = false,
     expand: Boolean? = null, onExpand: () -> Unit = {}, onClick: () -> Unit,
 ) {
-    Row(
-        Modifier.fillMaxWidth().toggleable(checked, role = Role.Checkbox, onValueChange = { onClick() })
-            .padding(start = if (indent) 28.dp else 0.dp, top = 4.dp, bottom = 4.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Checkbox(checked, onCheckedChange = null,
-            colors = CheckboxDefaults.colors(checkedColor = MaterialTheme.colorScheme.onBackground,
-                checkmarkColor = MaterialTheme.colorScheme.background))
-        Spacer(Modifier.width(12.dp))
-        Column(Modifier.weight(1f).padding(vertical = 6.dp)) {
-            Text(label, style = MaterialTheme.typography.bodyLarge)
-            if (detail != null) Text(detail, style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
-        if (expand != null) IconButton(onExpand) {
-            Icon(if (expand) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown,
-                contentDescription = if (expand) "Hide regions of $label" else "Show regions of $label",
-                tint = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
-    }
+    ListItem(
+        headlineContent = { Text(label) },
+        supportingContent = detail?.let { { Text(it) } },
+        leadingContent = { Checkbox(checked, onCheckedChange = null) },
+        trailingContent = expand?.let { e ->
+            {
+                IconButton(onExpand) {
+                    Icon(if (e) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown,
+                        contentDescription = if (e) "Hide regions of $label" else "Show regions of $label")
+                }
+            }
+        },
+        colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.background),
+        modifier = Modifier.toggleable(checked, role = Role.Checkbox, onValueChange = { onClick() })
+            .padding(start = if (indent) 28.dp else 0.dp),
+    )
 }

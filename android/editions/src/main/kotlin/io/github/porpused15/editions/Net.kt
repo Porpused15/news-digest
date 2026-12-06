@@ -8,8 +8,9 @@ import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.IOException
-import java.net.HttpURLConnection
-import java.net.URL
+import java.util.concurrent.TimeUnit
+import okhttp3.OkHttpClient
+import okhttp3.Request
 
 // Read-only: the app only downloads published edition files. No accounts, no tokens.
 // TEST HOSTING: the repo's raw files, while editions are test runs. The production host
@@ -34,9 +35,15 @@ object Net {
         if (store == null) store = File(context.applicationContext.filesDir, "saved").apply { mkdirs() }
     }
 
+    /** One OkHttp client for the app (connection reuse, HTTP/2: a day's files load together). */
+    private val http = OkHttpClient.Builder()
+        .connectTimeout(15, TimeUnit.SECONDS)
+        .readTimeout(30, TimeUnit.SECONDS)
+        .build()
+
     /**
      * Download, saving each file as it arrives; with no connection, the saved copy if there is
-     * one. raw.githubusercontent.com caches for minutes; the query string skips that.
+     * one. raw.githubusercontent.com's CDN caches for minutes; the query string skips that.
      */
     private suspend fun get(path: String): Body = withContext(Dispatchers.IO) {
         // Parts of the path (dates, region ids) come from downloaded lists: only plain names,
@@ -44,21 +51,14 @@ object Net {
         if (!safePath(path)) throw IOException("unexpected path $path")
         val saved = store?.let { File(it, path) }
         try {
-            val c = URL("$BASE$path?t=${System.currentTimeMillis()}").openConnection() as HttpURLConnection
-            try {
-                c.connectTimeout = 15_000
-                c.readTimeout = 30_000
-                c.useCaches = false
-                val code = c.responseCode
-                val stream = if (code in 200..299) c.inputStream else c.errorStream
-                val text = stream?.bufferedReader()?.use { it.readText() } ?: ""
-                if (code == 200 && saved != null) {
+            val req = Request.Builder().url("$BASE$path?t=${System.currentTimeMillis()}").build()
+            http.newCall(req).execute().use { r ->
+                val text = r.body?.string().orEmpty()
+                if (r.code == 200 && saved != null) {
                     saved.parentFile?.mkdirs()
                     saved.writeText(text)
                 }
-                Body(code, text, saved = false)
-            } finally {
-                c.disconnect()
+                Body(r.code, text, saved = false)
             }
         } catch (e: IOException) {
             if (saved != null && saved.isFile) Body(200, saved.readText(), saved = true) else throw e
