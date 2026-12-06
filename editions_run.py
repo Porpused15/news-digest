@@ -434,35 +434,52 @@ def fix_slug_titles(items, stories):
 
 QWEN_PARALLEL = 4  # writing calls at once on the local server (llama-qwen runs with -np 4 -kvu)
 WRITE_CHUNK = 25  # stories per writing call: a long answer drifts (Qwen's 82-story French call slid into English)
-ENGLISH = re.compile(r"\b(the|and|with|which|said|would|were|has|have)\b", re.I)
-
-
-def wrong_language(lang, headline, summary):
-    """A French story that came back in English (several common English words)."""
-    return lang == "fr" and len(ENGLISH.findall(headline + " " + summary)) >= 3
-
-
+# Closed-class words (articles, conjunctions, prepositions, auxiliaries) say which language prose is
+# written in; names don't. Lingua's detector weighs names heavily (an English sentence about the
+# Coalition Avenir Québec reads 92% French to it), so it only decides text with neither kind.
+FUNCTION_WORDS = {
+    "en": re.compile(r"\b(the|and|of|to|in|is|was|for|with|that|which|said|would|were|has|have|from|by)\b", re.I),
+    "fr": re.compile(r"\b(le|la|les|des|du|une|et|est|pour|dans|qui|aux|au|sur|pas|avec|ont|sont|cette)\b", re.I),
+}
 _detector = None
 
 
-def article_lang(it) -> str:
-    """"fr" or "en": the language the article's feed declares (RSS <language>, news:language);
-    for a feed that declares none, lingua's detector on the title and description."""
-    if it.get("lang") in ("en", "fr"):
-        return it["lang"]
+def prose_lang(text: str, detector: bool = True) -> str | None:
+    """"en" or "fr", or None when the text gives no clear answer (or, without [detector], has no
+    function words to go by)."""
+    counts = {lang: len(words.findall(text)) for lang, words in FUNCTION_WORDS.items()}
+    top, second = sorted(counts.values(), reverse=True)
+    if top >= 2 and top >= 2 * second:
+        return max(counts, key=counts.get)
+    if top or not detector:  # mixed function words, or none and no detector wanted: no clear answer
+        return None
     global _detector
     if _detector is None:
         try:
             from lingua import Language, LanguageDetectorBuilder
-            _detector = LanguageDetectorBuilder.from_languages(Language.ENGLISH, Language.FRENCH).build()
-        except ImportError:  # requirements.txt not installed: say so, and treat as English
-            print("WARNING: lingua-language-detector isn't installed (pip install -r requirements.txt); "
-                  "articles whose feed declares no language count as English", flush=True)
+            _detector = (LanguageDetectorBuilder.from_languages(Language.ENGLISH, Language.FRENCH)
+                         .with_minimum_relative_distance(0.25).build())  # unsure: no answer
+        except ImportError:  # requirements.txt not installed: say so once
+            print("WARNING: lingua-language-detector isn't installed (pip install -r requirements.txt)", flush=True)
             _detector = False
-    if not _detector:
-        return "en"
-    found = _detector.detect_language_of(f"{it['title']} {it.get('description') or ''}")
-    return found.iso_code_639_1.name.lower() if found else "en"
+    found = _detector.detect_language_of(text) if _detector and text.strip() else None
+    return found.iso_code_639_1.name.lower() if found else None
+
+
+def wrong_language(lang, headline, summary):
+    """A story that came back in the other language (either way). Only on the evidence of function
+    words: a headline of names alone ("Plateau-Mont-Royal bans cars on rue Saint-Denis") is no reason
+    to throw a story away."""
+    found = prose_lang(f"{headline} {summary}", detector=False)
+    return found is not None and found != lang
+
+
+def article_lang(it) -> str:
+    """"fr" or "en": the language the article's feed declares (RSS <language>, news:language);
+    for a feed that declares none, the language of its title and description (English if unclear)."""
+    if it.get("lang") in ("en", "fr"):
+        return it["lang"]
+    return prose_lang(f"{it['title']} {it.get('description') or ''}") or "en"
 
 
 def source_lang(items, st, langs) -> str:
