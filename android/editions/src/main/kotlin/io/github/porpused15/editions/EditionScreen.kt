@@ -65,6 +65,8 @@ import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material3.nonInteractiveScrollbar
+import androidx.compose.foundation.gestures.Orientation
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
@@ -572,33 +574,15 @@ private fun SwipeHint(direction: SwipeToDismissBoxValue, left: String, right: St
     }
 }
 
-/** A thin bar on the right edge while scrolling: how far down the list you are. Fades out after. */
+/** Material's scrollbar: a small pill on the right edge while scrolling, fading out after.
+ *  One size throughout (thumbMaxLengthFraction 0 leaves only thumbMinLength): only its position moves. */
 @Composable
 internal fun Modifier.scrollIndicator(state: LazyListState): Modifier {
-    val scrolling = state.isScrollInProgress
-    val alpha by animateFloatAsState(
-        if (scrolling) 1f else 0f,
-        tween(durationMillis = if (scrolling) 150 else 500, delayMillis = if (scrolling) 0 else 800),
-        label = "scrollbar",
+    val indicator = state.scrollIndicatorState ?: return this
+    return nonInteractiveScrollbar(
+        indicator, Orientation.Vertical,
+        thumbMinLength = 32.dp, thumbMaxLengthFraction = 0f,
     )
-    val color = MaterialTheme.colorScheme.onSurfaceVariant
-    return drawWithContent {
-        drawContent()
-        val info = state.layoutInfo
-        val visible = info.visibleItemsInfo
-        val total = info.totalItemsCount
-        if (alpha == 0f || visible.isEmpty() || visible.size >= total) return@drawWithContent
-        val first = state.firstVisibleItemIndex + state.firstVisibleItemScrollOffset / visible.first().size.coerceAtLeast(1).toFloat()
-        val fraction = (first / (total - visible.size).coerceAtLeast(1)).coerceIn(0f, 1f)
-        val thumb = 32.dp.toPx()  // a small pill, one size throughout: only its position moves
-        val w = 4.dp.toPx()
-        drawRoundRect(
-            color.copy(alpha = 0.6f * alpha),
-            topLeft = Offset(size.width - w - 3.dp.toPx(), (size.height - thumb) * fraction),
-            size = Size(w, thumb),
-            cornerRadius = CornerRadius(w / 2),
-        )
-    }
 }
 
 /** "All stories ▾" — narrows the tab to one topic or one outlet. */
