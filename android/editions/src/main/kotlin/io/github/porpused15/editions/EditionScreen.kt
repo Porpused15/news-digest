@@ -63,6 +63,8 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.text.TextAutoSize
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.material.icons.filled.Add
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
@@ -77,7 +79,6 @@ import androidx.compose.ui.unit.Constraints
 import kotlin.math.roundToInt
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
-import androidx.compose.material3.Tab
 import androidx.compose.material3.TabRowDefaults
 import androidx.compose.material3.TabRowDefaults.tabIndicatorOffset
 import androidx.compose.material3.Text
@@ -125,6 +126,9 @@ fun EditionScreen(
     onSettings: () -> Unit,
     onSaved: () -> Unit = {},
     onSearch: () -> Unit = {},
+    onEditions: () -> Unit = {},
+    onMove: (key: String, by: Int) -> Unit = { _, _ -> },
+    onUnfollow: (key: String) -> Unit = {},
     reading: Reading = Reading(Triage(), { Triage() }, {}),
 ) {
     var showInfo by rememberSaveable { mutableStateOf(false) }
@@ -144,8 +148,11 @@ fun EditionScreen(
     val collapse = TopAppBarDefaults.enterAlwaysScrollBehavior()
     val e = ui.edition
     val keys = e?.sections?.map { it.key }.orEmpty()
-    // A different edition can have a different number of tabs: fresh pager state.
-    val pager = key(keys) { rememberPagerState { keys.size } }
+    // The tab being read, by key: it stays selected when tabs are moved, added or removed.
+    var readingKey by rememberSaveable { mutableStateOf<String?>(null) }
+    // A different set or order of tabs: fresh pager state, on the same tab where it still exists.
+    val pager = key(keys) { rememberPagerState(keys.indexOf(readingKey).coerceAtLeast(0)) { keys.size } }
+    LaunchedEffect(pager, pager.currentPage) { keys.getOrNull(pager.currentPage)?.let { readingKey = it } }
     LaunchedEffect(pager, pager.currentPage) {
         val from = collapse.state.heightOffset
         if (from < 0f) animate(from, 0f) { v, _ -> collapse.state.heightOffset = v }
@@ -157,7 +164,7 @@ fun EditionScreen(
                 Collapsing(collapse.state) {
                     Column {
                         Masthead(ui, onSelectDate, onSettings, onSaved, onSearch, reading.triage.saved.size)
-                        if (e != null) SectionHeader(e, pager)
+                        if (e != null) SectionHeader(e, pager, onEditions, onMove, onUnfollow)
                     }
                 }
             }
@@ -255,38 +262,72 @@ private fun Masthead(
     }
 }
 
-/** Banners and the section tabs: part of the header, so they slide away with the masthead. */
+/** Banners and the section tabs: part of the header, so they slide away with the masthead.
+ *  One tab per followed edition; long-press one to move or unfollow it; + adds editions. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun SectionHeader(d: Edition, pager: PagerState) {
+private fun SectionHeader(
+    d: Edition, pager: PagerState, onEditions: () -> Unit,
+    onMove: (String, Int) -> Unit, onUnfollow: (String) -> Unit,
+) {
     val sections = d.sections
     val scope = rememberCoroutineScope()
     val page = pager.currentPage.coerceAtMost(sections.lastIndex)
     Column(Modifier.fillMaxWidth()) {
         if (d.saved) Banner("Offline · showing the saved copy")
-        if (sections.size > 1) {
-            PrimaryScrollableTabRow(
-                selectedTabIndex = page,
-                edgePadding = GUTTER - 16.dp,
-                containerColor = MaterialTheme.colorScheme.background,
-                indicator = {
-                    TabRowDefaults.PrimaryIndicator(
-                        Modifier.tabIndicatorOffset(page, matchContentSize = true),
-                        width = androidx.compose.ui.unit.Dp.Unspecified,
-                        color = MaterialTheme.colorScheme.onBackground,
-                    )
-                },
-            ) {
-                sections.forEachIndexed { i, s ->
-                    Tab(
-                        selected = i == page,
-                        onClick = { scope.launch { pager.animateScrollToPage(i) } },
-                        selectedContentColor = MaterialTheme.colorScheme.onBackground,
-                        unselectedContentColor = MaterialTheme.colorScheme.onSurfaceVariant,
-                        text = { Text(s.label, style = MaterialTheme.typography.titleMedium) },
-                    )
+        PrimaryScrollableTabRow(
+            selectedTabIndex = page,
+            edgePadding = GUTTER - 16.dp,
+            containerColor = MaterialTheme.colorScheme.background,
+            indicator = {
+                TabRowDefaults.PrimaryIndicator(
+                    Modifier.tabIndicatorOffset(page, matchContentSize = true),
+                    width = androidx.compose.ui.unit.Dp.Unspecified,
+                    color = MaterialTheme.colorScheme.onBackground,
+                )
+            },
+        ) {
+            sections.forEachIndexed { i, s ->
+                SectionTab(
+                    s.label, selected = i == page,
+                    canLeft = i > 0, canRight = i < sections.lastIndex, canUnfollow = sections.size > 1,
+                    onClick = { scope.launch { pager.animateScrollToPage(i) } },
+                    onMove = { by -> onMove(s.key, by) },
+                    onUnfollow = { onUnfollow(s.key) },
+                )
+            }
+            Box(Modifier.heightIn(min = 48.dp), contentAlignment = Alignment.Center) {
+                IconButton(onEditions) {
+                    Icon(Icons.Filled.Add, contentDescription = "Add editions",
+                        tint = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
+        }
+    }
+}
+
+/** A tab: tap to read it, long-press for Move left, Move right and Unfollow. */
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+private fun SectionTab(
+    label: String, selected: Boolean, canLeft: Boolean, canRight: Boolean, canUnfollow: Boolean,
+    onClick: () -> Unit, onMove: (Int) -> Unit, onUnfollow: () -> Unit,
+) {
+    var menu by remember { mutableStateOf(false) }
+    Box(
+        Modifier.heightIn(min = 48.dp)
+            .combinedClickable(onLongClickLabel = "Move or unfollow", onLongClick = { menu = true }, onClick = onClick)
+            .padding(horizontal = 16.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(
+            label, style = MaterialTheme.typography.titleMedium, maxLines = 1,
+            color = if (selected) MaterialTheme.colorScheme.onBackground else MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        DropdownMenu(menu, { menu = false }) {
+            if (canLeft) DropdownMenuItem({ Text("Move left") }, { menu = false; onMove(-1) })
+            if (canRight) DropdownMenuItem({ Text("Move right") }, { menu = false; onMove(1) })
+            if (canUnfollow) DropdownMenuItem({ Text("Unfollow") }, { menu = false; onUnfollow() })
         }
     }
 }

@@ -3,22 +3,23 @@ package io.github.porpused15.editions
 import android.content.Context
 import androidx.core.content.edit
 
-/** Per-phone settings: the chosen edition and display preferences. Nothing secret. */
+/** Per-phone settings: the followed editions and display preferences. Nothing secret. */
 class Prefs(context: Context) {
     private val p = context.applicationContext.getSharedPreferences("editions", Context.MODE_PRIVATE)
 
-    /** null until the reader has picked a province and region. (Before countries, Canada.) */
-    var choice: Choice?
+    /** The followed editions in tab order; null until the reader has picked (first launch).
+     *  An older app's single choice (province, region, country) reads as its four editions. */
+    var followed: List<Followed>?
         get() {
+            p.getString("followed", null)?.let { keys ->
+                return keys.split(',').mapNotNull { Followed.parse(it) }.takeIf { it.isNotEmpty() }
+            }
             val prov = p.getString("province", "")!!
             val region = p.getString("region", "")!!
             val country = Country.of(p.getString("country", "ca")) ?: Country.CA
-            return if (prov.isEmpty() || region.isEmpty()) null else Choice(prov, region, country)
+            return if (prov.isEmpty() || region.isEmpty()) null else Choice(prov, region, country).toFollowed()
         }
-        set(v) = p.edit {
-            putString("province", v?.province.orEmpty()); putString("region", v?.region.orEmpty())
-            putString("country", v?.country?.code ?: "ca")
-        }
+        set(v) = p.edit { putString("followed", v?.joinToString(",") { it.key }) }
 
     /** Summary language: "en" or "fr". Until chosen, the phone's language if it's French. */
     var language: String

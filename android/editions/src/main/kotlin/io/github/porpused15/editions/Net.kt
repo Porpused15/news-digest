@@ -91,12 +91,12 @@ object Net {
         }
     }
 
-    /** The reader's edition for a day: its level files fetched together. A level that fails
-     *  shows as a failed tab; only if every level fails does the whole edition fail. */
-    suspend fun edition(date: String, choice: Choice, lang: String, regions: RegionList): Edition = coroutineScope {
-        val levels = levelsFor(choice, regions)
+    /** The reader's edition for a day: its level files fetched together, each from its country's
+     *  folder. A level that fails shows as a failed tab; only if every level fails does the
+     *  whole edition fail. */
+    suspend fun edition(date: String, levels: List<Level>, lang: String): Edition = coroutineScope {
         val results = levels.map { l ->
-            async { l.id to runCatching { level(choice.country, date, lang, l.id) } }
+            async { l.key to runCatching { level(l.country, date, l.country.lang(lang), l.id) } }
         }.awaitAll()
         results.firstOrNull()?.second?.exceptionOrNull()
             ?.takeIf { results.all { it.second.isFailure } }?.let { throw it }
@@ -109,19 +109,21 @@ object Net {
      * The reader's edition for every day saved on the phone (for search): only what's there, no
      * downloads. A day without any of the reader's files is left out.
      */
-    suspend fun savedEditions(choice: Choice, lang: String, regions: RegionList): List<Edition> =
+    suspend fun savedEditions(levels: List<Level>, lang: String): List<Edition> =
         withContext(Dispatchers.IO) {
-            val dir = store?.let { File(it, choice.country.folder) } ?: return@withContext emptyList()
-            val levels = levelsFor(choice, regions)
-            dir.listFiles { f -> f.isDirectory && f.name.matches(Regex("\\d{4}-\\d{2}-\\d{2}")) }.orEmpty()
-                .mapNotNull { day ->
-                    val files = levels.mapNotNull { l ->
-                        val f = File(day, "$lang/${l.id}.json")
-                        if (!f.isFile) null
-                        else runCatching { l.id to json.decodeFromString<LevelFile>(f.readText()) }.getOrNull()
-                    }.toMap()
-                    if (files.isEmpty()) null else editionOf(day.name, levels.filter { it.id in files }, files)
-                }
+            val root = store ?: return@withContext emptyList()
+            val day = Regex("\\d{4}-\\d{2}-\\d{2}")
+            val dates = levels.map { it.country }.distinct().flatMap { c ->
+                File(root, c.folder).listFiles { f -> f.isDirectory && f.name.matches(day) }.orEmpty().map { it.name }
+            }.distinct()
+            dates.mapNotNull { date ->
+                val files = levels.mapNotNull { l ->
+                    val f = File(root, "${l.country.folder}$date/${l.country.lang(lang)}/${l.id}.json")
+                    if (!f.isFile) null
+                    else runCatching { l.key to json.decodeFromString<LevelFile>(f.readText()) }.getOrNull()
+                }.toMap()
+                if (files.isEmpty()) null else editionOf(date, levels.filter { it.key in files }, files)
+            }
         }
 
     /** A country's saved days older than its newest KEEP_DAYS go. */

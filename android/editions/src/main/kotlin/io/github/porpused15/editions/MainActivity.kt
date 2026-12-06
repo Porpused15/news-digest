@@ -46,7 +46,7 @@ class MainActivity : ComponentActivity() {
             val snackbar = remember { SnackbarHostState() }
             val nav = rememberNavController()
             // Fixed when the screen is created: a start destination must not change afterwards.
-            val start = remember { if (vm.app.value.choice == null) "welcome" else "edition" }
+            val start = remember { if (vm.app.value.followed == null) "welcome" else "edition" }
 
             LaunchedEffect(dark) {
                 val bars = if (dark) SystemBarStyle.dark(Color.TRANSPARENT)
@@ -63,19 +63,19 @@ class MainActivity : ComponentActivity() {
                         this, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED)
                     askNotify.launch(Manifest.permission.POST_NOTIFICATIONS)
             }
-            // The saved region was renamed or removed from the list: choose again.
+            // A followed edition was renamed or removed from the list: choose again.
             LaunchedEffect(app.mustRepick) {
                 if (app.mustRepick) nav.navigate("picker") { launchSingleTop = true }
             }
-            LaunchedEffect(app.choice != null) { if (app.choice != null && app.notifyOn) requestNotifyPermission() }
+            LaunchedEffect(app.followed != null) { if (app.followed != null && app.notifyOn) requestNotifyPermission() }
 
             EditionsTheme(dark) {
                 // First launch: the edition picker is the start screen.
                 NavHost(nav, startDestination = start) {
                     composable("welcome") {
                         PickerScreen(app.regions, app.regionsError, null, app.language, vm::loadRegions,
-                            onBack = null) { c, lang ->
-                            vm.setChoice(c, lang)
+                            onBack = null) { f, lang ->
+                            vm.setFollowed(f, lang)
                             nav.navigate("edition") { popUpTo("welcome") { inclusive = true } }
                         }
                     }
@@ -90,6 +90,9 @@ class MainActivity : ComponentActivity() {
                             onSettings = { nav.navigate("settings") { launchSingleTop = true } },
                             onSaved = { nav.navigate("saved") { launchSingleTop = true } },
                             onSearch = { vm.loadSearch(); nav.navigate("search") { launchSingleTop = true } },
+                            onEditions = { nav.navigate("picker") { launchSingleTop = true } },
+                            onMove = vm::move,
+                            onUnfollow = vm::unfollow,
                             reading = reading,
                         )
                     }
@@ -111,9 +114,9 @@ class MainActivity : ComponentActivity() {
                         )
                     }
                     composable("picker") {
-                        PickerScreen(app.regions, app.regionsError, app.choice, app.language, vm::loadRegions,
-                            onBack = { nav.popBackStack() }) { c, lang ->
-                            vm.setChoice(c, lang)
+                        PickerScreen(app.regions, app.regionsError, app.followed, app.language, vm::loadRegions,
+                            onBack = { nav.popBackStack() }) { f, lang ->
+                            vm.setFollowed(f, lang)
                             nav.popBackStack("edition", inclusive = false)
                         }
                     }

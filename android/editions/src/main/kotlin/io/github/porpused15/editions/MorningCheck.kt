@@ -24,7 +24,7 @@ import java.time.LocalDateTime
 import java.time.LocalTime
 
 // Morning notification. Once a day at CHECK_TIME the worker looks for today's date in
-// editions/index.json. If it's there, it posts one notification with the reader's own
+// each followed country's index.json. Once it's in all of them, it posts one notification with the reader's own
 // edition (local headlines first). If not, it checks again every RETRY_MIN minutes until
 // LAST_HOUR, then waits for tomorrow. Nothing is posted if the app already showed today's
 // edition, no edition is chosen, or the switch in Settings is off.
@@ -83,20 +83,27 @@ class CheckWorker(context: Context, params: WorkerParameters) : CoroutineWorker(
         val prefs = Prefs(ctx)
         val now = LocalDateTime.now()
         val today = now.toLocalDate().toString()
-        val choice = prefs.choice
-        if (!prefs.notifyOn || choice == null) return Result.success()
+        val followed = prefs.followed
+        if (!prefs.notifyOn || followed == null) return Result.success()
         if (prefs.notified == today) {
             MorningCheck.next(ctx, MorningCheck.nextMorning(now))
             return Result.success()
         }
-        // a saved list means no connection: same as not out yet
-        val dates = runCatching { Net.index(choice.country) }.getOrNull()?.takeIf { !it.second }?.first?.dates
-        if (dates == null || today !in dates) {
+        // Wait until every followed country has published today (they publish one after the
+        // other); on the morning's last try, notify about whichever has.
+        // A saved list means no connection: same as not out yet.
+        val countries = followed.map { it.country }.distinct()
+        val out = countries.filter { c ->
+            runCatching { Net.index(c) }.getOrNull()?.takeIf { !it.second }?.first?.dates?.contains(today) == true
+        }
+        val lastTry = MorningCheck.afterMiss(now) == MorningCheck.nextMorning(now)
+        if (out.isEmpty() || (out.size < countries.size && !lastTry)) {
             MorningCheck.next(ctx, MorningCheck.afterMiss(now))  // not out yet, or offline
             return Result.success()
         }
         val edition = runCatching {
-            Net.edition(today, choice, prefs.language, Net.regions(choice.country))
+            val regions = countries.mapNotNull { c -> runCatching { c to Net.regions(c) }.getOrNull() }.toMap()
+            Net.edition(today, levelsFor(followed, regions), prefs.language)
         }.getOrNull()
         notify(ctx, edition)
         prefs.notified = today

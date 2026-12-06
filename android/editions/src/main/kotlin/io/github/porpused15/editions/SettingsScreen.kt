@@ -39,7 +39,7 @@ import androidx.compose.ui.unit.dp
 
 private val GUTTER = 20.dp
 
-/** Settings: its own screen (back arrow). Only what's on this phone: edition and display. */
+/** Settings: its own screen (back arrow). Only what's on this phone: editions and display. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SettingsScreen(
@@ -70,25 +70,22 @@ fun SettingsScreen(
             item { Text("Settings", style = Type.pageTitle, modifier = Modifier.padding(bottom = 8.dp)) }
 
             item {
-                Section("Edition") {
-                    val c = ui.choice
-                    val r = ui.chosenRegions
-                    val province = c?.let { r?.province(it.province)?.name ?: it.province } ?: "Not chosen"
-                    val region = c?.let { ch -> r?.region(ch.region)?.let { if (it.wholeProvince) null else it.short } }
-                    // the language only where the country publishes in more than one
-                    val lang = c?.country?.languages?.takeIf { it.size > 1 }
-                        ?.firstOrNull { it.first == ui.language }?.second
-                    val detail = listOfNotNull(c?.country?.title, region, lang?.let { "Summaries in $it" })
-                        .joinToString(" · ")
+                Section("Your editions") {
+                    val tabs = ui.levels?.joinToString(", ") { it.label }
+                        ?: if (ui.followed == null) "Not chosen" else "…"
+                    // the language only where a followed country publishes in more than one
+                    val lang = ui.countries.firstOrNull { it.languages.size > 1 }
+                        ?.languages?.firstOrNull { it.first == ui.language }?.second
                     Row(
                         Modifier.fillMaxWidth().clickable(onClick = onEdition).padding(vertical = 8.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Column(Modifier.weight(1f)) {
-                            Text(province, style = MaterialTheme.typography.bodyLarge)
-                            Text(detail, style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Text(tabs, style = MaterialTheme.typography.bodyLarge)
+                            if (lang != null) Text("Summaries in $lang", style = Type.meta,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
-                        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = "Change edition",
+                        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = "Change editions",
                             tint = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }

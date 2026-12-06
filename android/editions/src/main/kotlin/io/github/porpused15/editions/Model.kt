@@ -21,6 +21,8 @@ enum class Country(
     val title: String,
     /** The national tab. */
     val tab: String,
+    /** Added to a tab's name when another tab has the same name ("International · CA"). */
+    val short: String,
     /** The national level's file id. */
     val nationalId: String,
     val folder: String,
@@ -29,10 +31,13 @@ enum class Country(
     val regionWord: String,
     val blurb: String,
 ) {
-    CA("ca", "Canada", "Canada", "canada", "editions/", listOf("en" to "English", "fr" to "Français"),
+    CA("ca", "Canada", "Canada", "CA", "canada", "editions/", listOf("en" to "English", "fr" to "Français"),
         "Province or territory", "Region", "International and Canada news, plus your province and your region."),
-    US("us", "United States", "U.S.", "us", "editions-us/", listOf("en" to "English"),
+    US("us", "United States", "U.S.", "U.S.", "us", "editions-us/", listOf("en" to "English"),
         "State", "Metro area", "International and U.S. news, plus your state and your metro area.");
+
+    /** The summary language for this country's files: [l] if it publishes in it, else English. */
+    fun lang(l: String): String = if (languages.any { it.first == l }) l else "en"
 
     companion object {
         fun of(code: String?): Country? = entries.firstOrNull { it.code == code }
@@ -118,34 +123,74 @@ data class RegionList(val provinces: List<Province> = emptyList(), val regions: 
 /** Every summary language (a country offers some of them: Country.languages). */
 val LANGUAGES = listOf("en" to "English", "fr" to "Français")
 
-/** What the reader picked. */
+/** Before followed editions (app 0.15 and older): one province and one region in one country. */
 data class Choice(val province: String, val region: String, val country: Country = Country.CA)
 
-/** The choice no longer matches the published list (a region renamed, split or removed):
- *  the reader has to pick again rather than silently lose the region tab. */
+/** The choice no longer matches the published list (a region renamed, split or removed). */
 fun RegionList.isStale(c: Choice): Boolean {
     val r = region(c.region) ?: return true
     return province(c.province) == null || c.province !in r.provinces
 }
 
+/** One edition the reader follows: one of a country's level files ("ca/on"). Each is a tab. */
+data class Followed(val country: Country, val id: String) {
+    val key: String get() = "${country.code}/$id"
+
+    companion object {
+        fun parse(key: String): Followed? {
+            val parts = key.split('/', limit = 2)
+            if (parts.size != 2 || parts[1].isEmpty()) return null
+            return Country.of(parts[0])?.let { Followed(it, parts[1]) }
+        }
+    }
+}
+
+/** What an old single choice meant: International, national, province, region. */
+fun Choice.toFollowed(): List<Followed> = listOf(
+    Followed(country, "international"), Followed(country, country.nationalId),
+    Followed(country, province.lowercase()), Followed(country, region),
+)
+
+/** Whether the published list still has this edition (International and national always do). */
+fun RegionList.has(f: Followed): Boolean =
+    f.id == "international" || f.id == f.country.nationalId ||
+        provinces.any { it.code.lowercase() == f.id } || regions.any { it.id == f.id }
+
+/** A region that is its whole province (PEI, "elsewhere in Texas") has no file of its own. */
+fun RegionList.noFile(f: Followed): Boolean = region(f.id)?.wholeProvince == true
+
 val json = Json { ignoreUnknownKeys = true; coerceInputValues = true; explicitNulls = false }
 
 // ------------------------------------------------------------------ Sections
 
-/** One tab of the edition: a level file's id and the label shown on the tab. */
-data class Level(val id: String, val label: String)
-
-/** The tabs for a reader's choice, broadest first. Unknown codes still get a tab. */
-fun levelsFor(choice: Choice, regions: RegionList): List<Level> {
-    val province = regions.province(choice.province)
-    val region = regions.region(choice.region)
-    return buildList {
-        add(Level("international", "International"))
-        add(Level(choice.country.nationalId, choice.country.tab))
-        add(Level(choice.province.lowercase(), province?.name ?: choice.province))
-        if (region != null && !region.wholeProvince) add(Level(region.id, region.short))
-    }
+/** One tab: a country's level file and the label shown on the tab. */
+data class Level(val country: Country, val id: String, val label: String) {
+    val key: String get() = "${country.code}/$id"
 }
+
+/**
+ * The tabs for the followed editions, in the reader's order. Unknown ids still get a tab; a
+ * name that appears twice (both countries' International, an Ottawa in each) gets its country.
+ */
+fun levelsFor(followed: List<Followed>, regions: Map<Country, RegionList>): List<Level> {
+    val raw = followed.mapNotNull { f ->
+        val r = regions[f.country]
+        if (r?.noFile(f) == true) return@mapNotNull null
+        val name = when (f.id) {
+            "international" -> "International"
+            f.country.nationalId -> f.country.tab
+            else -> r?.provinces?.firstOrNull { it.code.lowercase() == f.id }?.name
+                ?: r?.region(f.id)?.short ?: f.id.uppercase()
+        }
+        Level(f.country, f.id, name)
+    }
+    val count = raw.groupingBy { it.label }.eachCount()
+    return raw.map { if (count.getValue(it.label) > 1) it.copy(label = "${it.label} · ${it.country.short}") else it }
+}
+
+/** An old single choice's tabs. */
+fun levelsFor(choice: Choice, regions: RegionList): List<Level> =
+    levelsFor(choice.toFollowed(), mapOf(choice.country to regions))
 
 /** Loaded: the file is there (stories may be empty: nothing at that level that day).
  *  Missing: no file for the day (not published). Failed: couldn't be downloaded. */
@@ -170,20 +215,26 @@ data class Edition(
 ) {
     val storyCount: Int get() = sections.sumOf { it.stories.size }
 
+    /** The same day's sections in a new order or with new labels (tabs moved or unfollowed). */
+    fun reshaped(levels: List<Level>): Edition {
+        val by = sections.associateBy { it.key }
+        return copy(sections = levels.mapNotNull { l -> by[l.key]?.copy(label = l.label) })
+    }
+
     /** Local first: what a notification should lead with. */
     val headlinesLocalFirst: List<String> get() = sections.reversed().flatMap { s -> s.stories.map { it.headline } }
 }
 
-/** files: level id -> its file (null = no file that day); a level absent from files failed to load. */
+/** files: level key -> its file (null = no file that day); a level absent from files failed to load. */
 fun editionOf(date: String, levels: List<Level>, files: Map<String, LevelFile?>): Edition {
     val sections = levels.map { l ->
-        val f = files[l.id]
+        val f = files[l.key]
         val status = when {
-            l.id !in files -> SectionStatus.Failed
+            l.key !in files -> SectionStatus.Failed
             f == null -> SectionStatus.Missing
             else -> SectionStatus.Loaded
         }
-        Section(l.id, l.label, f?.stories.orEmpty(), f?.topicOrder.orEmpty(), status)
+        Section(l.key, l.label, f?.stories.orEmpty(), f?.topicOrder.orEmpty(), status)
     }
     val present = files.values.filterNotNull()
     return Edition(date, sections, present.maxOfOrNull { it.scanned } ?: 0, present.firstNotNullOfOrNull { it.test })

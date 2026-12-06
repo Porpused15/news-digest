@@ -162,6 +162,11 @@ class ScreenshotTest {
         SavedScreen(Reading(t, { Triage() }, {}), {}, {})
     }
 
+    @Test fun editionTwoTabs() = shot("edition_two_tabs", false) {
+        edition(ui.copy(edition = e.reshaped(levelsFor(listOf(Followed(Country.CA, "canada"), Followed(Country.CA, "toronto")),
+            mapOf(Country.CA to regionsFixture)))))
+    }
+
     @Test fun editionOffline() = shot("edition_offline", false) { edition(ui.copy(edition = e.copy(saved = true))) }
 
     @Test fun firstLaunchPicker() = shot("picker_first", false) {
@@ -169,19 +174,25 @@ class ScreenshotTest {
     }
 
     @Test fun pickerOntario() = shot("picker_ontario", true) {
-        PickerScreen(mapOf(Country.CA to regionsFixture), null, Choice("ON", "toronto"), "fr", {}, {}) { _, _ -> }
+        PickerScreen(mapOf(Country.CA to regionsFixture), null, Choice("ON", "toronto").toFollowed(), "fr", {}, {}) { _, _ -> }
+    }
+
+    @Test fun pickerBothCountries() = shot("picker_both", false) {
+        PickerScreen(mapOf(Country.CA to regionsFixture, Country.US to usRegionsFixture), null,
+            Choice("ON", "ottawa-gatineau").toFollowed() + listOf(Followed(Country.US, "us"), Followed(Country.US, "co")),
+            "en", {}, {}) { _, _ -> }
     }
 
     @Test fun pickerTexas() = shot("picker_us_texas", false) {
-        PickerScreen(mapOf(Country.US to usRegionsFixture), null, Choice("TX", "houston", Country.US), "en", {}, {}) { _, _ -> }
+        PickerScreen(mapOf(Country.US to usRegionsFixture), null, Choice("TX", "houston", Country.US).toFollowed(), "en", {}, {}) { _, _ -> }
     }
 
     @Test fun settingsUs() = shot("settings_us", false) {
-        SettingsScreen(AppUi(regions = mapOf(Country.US to usRegionsFixture), choice = Choice("TX", "houston", Country.US)),
+        SettingsScreen(AppUi(regions = mapOf(Country.US to usRegionsFixture), followed = Choice("TX", "houston", Country.US).toFollowed()),
             {}, {}, {}, {})
     }
 
     @Test fun settings() = shot("settings_dark", true) {
-        SettingsScreen(AppUi(regions = mapOf(Country.CA to regionsFixture), choice = Choice("ON", "toronto")), {}, {}, {}, {})
+        SettingsScreen(AppUi(regions = mapOf(Country.CA to regionsFixture), followed = Choice("ON", "toronto").toFollowed()), {}, {}, {}, {})
     }
 }

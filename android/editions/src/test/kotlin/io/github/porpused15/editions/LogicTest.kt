@@ -17,7 +17,7 @@ fun levelFixture(date: String, id: String): LevelFile? =
 
 fun editionFixture(date: String, choice: Choice): Edition {
     val levels = levelsFor(choice, regionsFixture)
-    return editionOf(date, levels, levels.associate { it.id to levelFixture(date, it.id) })
+    return editionOf(date, levels, levels.associate { it.key to levelFixture(date, it.id) })
 }
 
 class LogicTest {
@@ -68,10 +68,11 @@ class LogicTest {
         assertTrue(f.isNotEmpty() && f.all { st -> st.articles.all { o in it.outlets } })
     }
 
-    @Test fun unknownRegionStillGivesBroadTabs() {
+    @Test fun unknownEditionStillGetsATabButMustBePickedAgain() {
         val l = levelsFor(Choice("ON", "nowhere"), regionsFixture)
-        assertEquals(listOf("international", "canada", "on"), l.map { it.id })
+        assertEquals(listOf("international", "canada", "on", "nowhere"), l.map { it.id })
         assertNull(regionsFixture.region("nowhere"))
+        assertTrue(AppUi(regions = mapOf(Country.CA to regionsFixture), followed = Choice("ON", "nowhere").toFollowed()).mustRepick)
     }
 }
 
@@ -81,12 +82,13 @@ class EdgeCaseTest {
         assertTrue(regionsFixture.isStale(Choice("ON", "nowhere")))
         assertTrue(regionsFixture.isStale(Choice("QC", "toronto")))     // region not in that province
         assertTrue(!regionsFixture.isStale(Choice("QC", "ottawa-gatineau")))
-        assertTrue(AppUi(regions = mapOf(Country.CA to regionsFixture), choice = Choice("XX", "toronto")).mustRepick)
+        assertTrue(AppUi(regions = mapOf(Country.CA to regionsFixture), followed = Choice("XX", "toronto").toFollowed()).mustRepick)
+        assertTrue(!AppUi(regions = mapOf(Country.CA to regionsFixture), followed = Choice("QC", "ottawa-gatineau").toFollowed()).mustRepick)
     }
 
     @Test fun missingAndFailedLevelsAreTold() {
         val levels = levelsFor(Choice("ON", "toronto"), regionsFixture)
-        val files = mapOf("international" to levelFixture("2026-11-30", "international"), "canada" to null)
+        val files = mapOf("ca/international" to levelFixture("2026-11-30", "international"), "ca/canada" to null)
         val e = editionOf("2026-11-30", levels, files)  // on, toronto absent = failed
         assertEquals(
             listOf(SectionStatus.Loaded, SectionStatus.Missing, SectionStatus.Failed, SectionStatus.Failed),
@@ -120,5 +122,49 @@ class CountryTest {
     @Test fun canadaStaysTheDefaultForOldSaves() {
         assertEquals(Country.CA, Choice("ON", "toronto").country)
         assertEquals("canada", levelsFor(Choice("ON", "toronto"), regionsFixture)[1].id)
+    }
+}
+
+class FollowedTest {
+    private val both = mapOf(Country.CA to regionsFixture, Country.US to usRegionsFixture)
+
+    @Test fun keysRoundTrip() {
+        val f = Followed(Country.US, "houston")
+        assertEquals("us/houston", f.key)
+        assertEquals(f, Followed.parse(f.key))
+        assertNull(Followed.parse("xx/on"))
+        assertNull(Followed.parse("ca"))
+    }
+
+    @Test fun anOldChoiceBecomesItsFourEditions() {
+        assertEquals(listOf("ca/international", "ca/canada", "ca/on", "ca/toronto"),
+            Choice("ON", "toronto").toFollowed().map { it.key })
+    }
+
+    @Test fun twoCountriesInternationalTabsAreTold() {
+        val f = Choice("ON", "ottawa-gatineau").toFollowed() + Choice("TX", "houston", Country.US).toFollowed()
+        assertEquals(
+            listOf("International · CA", "Canada", "Ontario", "Ottawa–Gatineau", "International · U.S.", "U.S.", "Texas", "Houston"),
+            levelsFor(f, both).map { it.label })
+    }
+
+    @Test fun oneCountryInternationalIsPlain() {
+        val f = listOf(Followed(Country.CA, "international"), Followed(Country.US, "us"), Followed(Country.US, "tx"))
+        assertEquals(listOf("International", "U.S.", "Texas"), levelsFor(f, both).map { it.label })
+    }
+
+    @Test fun pickerKeepsTheOrderAndAddsNewOnesBroadestFirst() {
+        val current = listOf(Followed(Country.CA, "on"), Followed(Country.CA, "canada"))
+        val picked = listOf("ca/canada", "us/tx", "ca/on", "us/houston", "us/international")
+        assertEquals(listOf("ca/on", "ca/canada", "us/international", "us/tx", "us/houston"),
+            ordered(current, picked, both).map { it.key })
+    }
+
+    @Test fun movingTabsKeepsTheLoadedDay() {
+        val e = editionFixture("2026-11-30", Choice("ON", "toronto"))
+        val moved = levelsFor(listOf(Followed(Country.CA, "toronto"), Followed(Country.CA, "canada")), both)
+        val r = e.reshaped(moved)
+        assertEquals(listOf("ca/toronto", "ca/canada"), r.sections.map { it.key })
+        assertEquals(e.sections.first { it.key == "ca/toronto" }.stories, r.sections[0].stories)
     }
 }

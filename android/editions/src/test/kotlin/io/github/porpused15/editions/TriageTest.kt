@@ -8,7 +8,7 @@ import java.time.LocalDate
 
 class TriageTest {
     private val e = editionFixture("2026-11-30", Choice("ON", "toronto"))
-    private val on = e.sections.first { it.key == "on" }
+    private val on = e.sections.first { it.key == "ca/on" }
     private val date = e.date
 
     @Test fun notInterestedTakesTheStoryOffTheList() {
