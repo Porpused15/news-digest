@@ -89,7 +89,6 @@ def configure(code: str) -> Country:
 
 
 USAGE = Counter()
-ID_MENTION = re.compile(r"\bids?\s*#?\d", re.I)  # a note pointing at another article by its internal id
 STEP_USAGE: dict[str, Counter] = {}  # per step, filled by deepseek()
 
 
@@ -531,13 +530,7 @@ def write(items, stories, lang, qwen_url=None, source=None):
                                 not any((items[i]["description"] or "").strip() for i in st["ids"]))
             if w and w.get("headline") and (w.get("summary", "").strip() or bare) \
                     and not wrong_language(lang, w["headline"], w.get("summary", "")):
-                given = [x for x in w.get("notes") or [] if isinstance(x, dict)]
-                # The prompt forbids citing internal ids; a note that still does is dropped and
-                # reported, so the log shows whether the prompt rule holds.
-                leaked = [x for x in given if ID_MENTION.search(x.get("angle", ""))]
-                for x in leaked:
-                    print(f"  note dropped (cites an id): {x.get('angle', '')[:100]}", flush=True)
-                notes = {x.get("id"): x.get("angle", "") for x in given if x not in leaked}
+                notes = {x.get("id"): x.get("angle", "") for x in w.get("notes") or [] if isinstance(x, dict)}
                 st.setdefault("text", {})[lang] = (w["headline"], w.get("summary", ""), notes)
 
     for attempt in range(2):

@@ -1,14 +1,24 @@
-Stories (JSON): each story has a number and the articles that cover it (id, outlet, author, title, description). The articles in a story are already grouped and selected; do not move, drop or add articles.
+You write the entries of a morning news digest app, in {language}.
+
+For each story the reader sees a headline, a summary under it, and, when they open the story, the
+outlets that covered it, each link with a short note. The reader sees only those words: never the
+material below (story numbers, article ids, the articles' titles or descriptions). So everything
+you write is about the news, never about this material.
+
+Your only source is the articles below. Everything you write is something they report, attributed
+as they attribute it. Where they give specifics (people's names and titles, figures, places,
+dates), the reader gets those specifics.
+
+For each story, in the order given:
+- headline: what happened, in at most 12 words of your own, in sentence case.
+- summary: what a reader needs to know without opening any article: 2-3 sentences on what happened
+  and, where the articles say so, what comes next. When the articles have no descriptions, only
+  titles: one sentence, or "" if it could only repeat the headline.
+- notes: for a story with several articles, a phrase for each article (by id) telling the reader
+  why to open that one: what it adds that the others don't. A story with one article has none.
+
+Stories (JSON):
 {stories}
 
-The articles above are the only source of information. Do not add facts, context or interpretation from anywhere else. Some articles have only a title and no description: use nothing beyond what the title states.
-
-For each story, in the order given, write:
-   - story: its number
-   - headline: a neutral headline in {language}, at most 12 words, in sentence case (capitalize only the first word and proper nouns), stating only what the articles report. Write your own headline rather than copying an article's title, and do not end it with "according to" or a source.
-   - summary: 2-3 sentences in {language} on what happened and, where the articles say so, what comes next, combining the details from all of the story's articles. Keep the specifics the articles give: people's names and titles, figures, places and dates. Attribute claims, criticism and predictions to the people who made them. When at least one of the story's articles has a description, always write the summary. Only when none of them has a description, write one sentence from the titles, or leave the summary empty ("") if that sentence would just repeat the headline.
-   - notes: when the story has more than one article, one short phrase in {language} for every article (by id), never empty, saying what that article adds or how it differs from the others (its angle, focus or new detail); an empty list when the story has one article. A note describes its own article only: never mention ids or compare it to another article by number.
-
-Do not add commentary of your own to headlines, summaries or notes: no judgements about significance, motives or consequences that the articles do not state (for example "this highlights", "underscores", "signals", "marks a", "amid mounting"). Write about the news, not about the articles: do not mention titles or descriptions, say what an article does or does not contain, begin a summary or note with "This article", or name the outlet in it.
-
-Answer in JSON: {{"stories": [{{"story": <number>, "headline": "...", "summary": "...", "notes": [{{"id": <id>, "angle": "..."}}]}}]}}
+Answer in JSON: {{"stories": [{{"story": <number>, "headline": "...", "summary": "...",
+"notes": [{{"id": <id>, "angle": "..."}}]}}]}}
