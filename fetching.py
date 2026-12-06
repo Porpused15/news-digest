@@ -143,6 +143,8 @@ def fetch_items(feeds: dict, lookback_hours: int):
                 errors.append(f"{outlet}: {url} (no entries)")
                 continue
 
+            # the language the feed declares (RSS <language>, a news sitemap's news:language)
+            feed_lang = (feed.get("feed") or {}).get("language", "")
             for e in feed.entries:
                 published = entry_time(e)
                 if published and published < cutoff:
@@ -179,6 +181,7 @@ def fetch_items(feeds: dict, lookback_hours: int):
                     "image": image,
                     "image_credit": credit,
                     "title_from_slug": bool(e.get("title_from_slug")),
+                    "lang": (e.get("language") or feed_lang or "").split("-")[0].lower()[:2],
                     # the feed's own categories (Global News tags items; most feeds don't)
                     "tags": [clean(t.get("term", "")) for t in e.get("tags", []) if t.get("term")][:12],
                 })

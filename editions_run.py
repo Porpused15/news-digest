@@ -442,15 +442,27 @@ def wrong_language(lang, headline, summary):
     return lang == "fr" and len(ENGLISH.findall(headline + " " + summary)) >= 3
 
 
-FRENCH = re.compile(r"\b(le|la|les|des|du|une|et|est|pour|dans|qui|aux|sur|pas|avec)\b", re.I)
+_detector = None
 
 
 def article_lang(it) -> str:
-    """"fr" or "en", by common function words in the title and description (then accents)."""
-    text = f"{it['title']} {it.get('description') or ''}"
-    fr, en = len(FRENCH.findall(text)), len(ENGLISH.findall(text))
-    # a short French title may have none of the listed words; accented letters settle a tie
-    return "fr" if fr > en or (fr == en and re.search(r"[éèêàâçùûîô]", text)) else "en"
+    """"fr" or "en": the language the article's feed declares (RSS <language>, news:language);
+    for a feed that declares none, lingua's detector on the title and description."""
+    if it.get("lang") in ("en", "fr"):
+        return it["lang"]
+    global _detector
+    if _detector is None:
+        try:
+            from lingua import Language, LanguageDetectorBuilder
+            _detector = LanguageDetectorBuilder.from_languages(Language.ENGLISH, Language.FRENCH).build()
+        except ImportError:  # requirements.txt not installed: say so, and treat as English
+            print("WARNING: lingua-language-detector isn't installed (pip install -r requirements.txt); "
+                  "articles whose feed declares no language count as English", flush=True)
+            _detector = False
+    if not _detector:
+        return "en"
+    found = _detector.detect_language_of(f"{it['title']} {it.get('description') or ''}")
+    return found.iso_code_639_1.name.lower() if found else "en"
 
 
 def source_lang(items, st, langs) -> str:
@@ -502,8 +514,13 @@ def write(items, stories, lang, qwen_url=None, source=None):
                                 not any((items[i]["description"] or "").strip() for i in st["ids"]))
             if w and w.get("headline") and (w.get("summary", "").strip() or bare) \
                     and not wrong_language(lang, w["headline"], w.get("summary", "")):
-                notes = {x.get("id"): x.get("angle", "") for x in w.get("notes") or []
-                         if isinstance(x, dict) and not ID_MENTION.search(x.get("angle", ""))}
+                given = [x for x in w.get("notes") or [] if isinstance(x, dict)]
+                # The prompt forbids citing internal ids; a note that still does is dropped and
+                # reported, so the log shows whether the prompt rule holds.
+                leaked = [x for x in given if ID_MENTION.search(x.get("angle", ""))]
+                for x in leaked:
+                    print(f"  note dropped (cites an id): {x.get('angle', '')[:100]}", flush=True)
+                notes = {x.get("id"): x.get("angle", "") for x in given if x not in leaked}
                 st.setdefault("text", {})[lang] = (w["headline"], w.get("summary", ""), notes)
 
     for attempt in range(2):

@@ -89,11 +89,13 @@ def parse(url: str, get, cutoff: datetime, paths=(), skip=()) -> Feed:
         news_title = u.findtext("news:news/news:title", "", NS).strip()
         when = _when(u.findtext("news:news/news:publication_date", "", NS)) or _when(u.findtext("sm:lastmod", "", NS))
         img = u.findtext("image:image/image:loc", "", NS).strip()
+        lang = u.findtext("news:news/news:publication/news:language", "", NS).strip()
         out.entries.append({
             "link": link,
             "title": news_title or slug_title(link),
             "title_from_slug": not news_title,
             "summary": "",
+            "language": lang,  # the sitemap's own declaration (Google News sitemaps)
             "published_parsed": when.timetuple() if when else None,
             "media_content": [{"url": img}] if img.startswith("https://") else [],
         })
