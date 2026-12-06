@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Daily editions run, started by news-editions.service (which switches the server to CODE mode
-# before and back to voice after, and running Qwen4 35B A3B in place of Qwen3.8). Canada (English and
+# Daily editions run, started by news-editions.service (which switches the server to news mode,
+# Qwen4 35B A3B, before and back to voice after). Canada (English and
 # French, each story written in its sources' language and then translated), then the US (English):
 # DeepSeek sorts, the local model groups and writes, and each language is pushed as soon as it's written.
 # The DeepSeek key comes from ~/.config/news-digest/deepseek.key (see editions_run.py).

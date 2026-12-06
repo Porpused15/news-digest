@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Server modes: one model setup at a time on the two cards (Vulkan0 = RX 9060 XT 16 GB,
+# Vulkan1 = RTX 3060 12 GB). Installed as /usr/local/bin/mode-voice, mode-code and mode-news
+# (symlinks to this file; the name picks the mode). Each mode stops every other model service first.
+#   sudo install -m 755 scripts/modes/mode /usr/local/bin/mode
+#   for m in voice code news; do sudo ln -sf /usr/local/bin/mode /usr/local/bin/mode-$m; done
+#
+#   voice  qwen-voice on the 9060 (:8081) + Chatterbox TTS; 3060 free
+#   code   Qwen3.8 27B across both cards (:8090), for coding
+#   news   Qwen4 35B A3B across both cards (:8094), for the morning editions run
+mode=${1:-$(basename "$0")}
+mode=${mode#mode-}
+ALL="llama-voice llama-qwen llama-qwen4 llama-french llama-translate llama-gemma26"
+
+case $mode in
+  voice) service=llama-voice; port=8081; label="VOICE: qwen-voice on the 9060 (:8081), 3060 free"; tries=30 ;;
+  code)  service=llama-qwen;  port=8090; label="CODE: Qwen3.8-27B across both cards (:8090), voice off"; tries=45 ;;
+  news)  service=llama-qwen4; port=8094; label="NEWS: Qwen4-35B-A3B across both cards (:8094), voice off"; tries=60 ;;
+  *) echo "usage: mode-voice | mode-code | mode-news" >&2; exit 2 ;;
+esac
+
+for s in $ALL; do
+  [ "$s" = "$service" ] || sudo systemctl stop "$s" 2>/dev/null
+done
+if [ "$mode" = voice ]; then
+  sudo systemctl start llama-voice
+  docker start chatterbox-tts >/dev/null 2>&1
+else
+  docker stop chatterbox-tts >/dev/null 2>&1
+  sudo systemctl start "$service"
+fi
+
+echo -n "$label"
+for _ in $(seq 1 "$tries"); do
+  curl -sf "localhost:$port/v1/models" >/dev/null 2>&1 && { echo " — ready"; exit 0; }
+  echo -n .; sleep 2
+done
+echo " — slow to load; check: journalctl -u $service -e"
