@@ -29,13 +29,18 @@ for _ in $(seq 90); do
     curl -sf "$qwen/health" >/dev/null && break
     sleep 10
 done
-if ! curl -sf "$qwen/health" >/dev/null; then
-    echo "Qwen on $qwen didn't come up"; exit 1
+# If the local model never comes up, DeepSeek groups and writes too (a few dimes) rather than
+# leaving yesterday's editions up.
+if curl -sf "$qwen/health" >/dev/null; then
+    local_model=(--qwen "$qwen" --grouper qwen)
+else
+    echo "Qwen on $qwen didn't come up: DeepSeek groups and writes today" | tee -a "$logs/$day-ca.log"
+    local_model=()
 fi
 
 status=0
-python3 editions_run.py --qwen "$qwen" --grouper qwen --source-first --push --note "" >>"$logs/$day-ca.log" 2>&1 || status=1
-python3 editions_run.py --country us --qwen "$qwen" --grouper qwen --push --note "" >>"$logs/$day-us.log" 2>&1 || status=1
+python3 editions_run.py "${local_model[@]}" --source-first --push --note "" >>"$logs/$day-ca.log" 2>&1 || status=1
+python3 editions_run.py --country us "${local_model[@]}" --push --note "" >>"$logs/$day-us.log" 2>&1 || status=1
 tail -3 "$logs/$day-ca.log" "$logs/$day-us.log"
 find "$logs" -name '*.log' -mtime +30 -delete
 exit $status

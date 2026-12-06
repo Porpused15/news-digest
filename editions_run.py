@@ -446,9 +446,11 @@ FRENCH = re.compile(r"\b(le|la|les|des|du|une|et|est|pour|dans|qui|aux|sur|pas|a
 
 
 def article_lang(it) -> str:
-    """"fr" or "en", by common function words in the title and description."""
+    """"fr" or "en", by common function words in the title and description (then accents)."""
     text = f"{it['title']} {it.get('description') or ''}"
-    return "fr" if len(FRENCH.findall(text)) > len(ENGLISH.findall(text)) else "en"
+    fr, en = len(FRENCH.findall(text)), len(ENGLISH.findall(text))
+    # a short French title may have none of the listed words; accented letters settle a tie
+    return "fr" if fr > en or (fr == en and re.search(r"[éèêàâçùûîô]", text)) else "en"
 
 
 def source_lang(items, st, langs) -> str:
