@@ -140,9 +140,11 @@ included).
 ## Daily run (server)
 
 `systemd/news-editions.timer` starts `news-editions.service` at 10:05 UTC (DeepSeek's off-peak
-price starts at 10:00). The service switches the server to CODE mode, runs
-`scripts/daily_editions.sh` as jralf (DeepSeek sorts, the local Qwen groups and writes; Canada in
-English and French, then the US in English; each
+price starts at 10:00). The service switches the server to CODE mode, swaps mode-code's Qwen3.8
+(`llama-qwen`, :8090) for Qwen4 35B A3B (`llama-qwen4`, :8094, mainline llama.cpp in
+~/llama.cpp-main), runs `scripts/daily_editions.sh` as jralf (DeepSeek sorts, Qwen4 groups and writes;
+Canada in English and French with `--source-first`: each story is written in the language of its
+articles, then translated into the other; then the US in English; each
 language is pushed to GitHub as soon as it's written, index last), and switches back to voice
 mode afterwards, also after a failure. Logs: `~/editions-logs/<date>-ca.log` and `-us.log`, and
 `journalctl -u news-editions`. The server pushes with a deploy key, so edition files are only

@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Daily editions run, started by news-editions.service (which switches the server to CODE mode
-# before and back to voice after). Canada (English and French), then the US (English): DeepSeek
-# sorts, the local Qwen groups and writes, and each language is pushed as soon as it's written.
+# before and back to voice after, and running Qwen4 35B A3B in place of Qwen3.8). Canada (English and
+# French, each story written in its sources' language and then translated), then the US (English):
+# DeepSeek sorts, the local model groups and writes, and each language is pushed as soon as it's written.
 # The DeepSeek key comes from ~/.config/news-digest/deepseek.key (see editions_run.py).
 # Logs: ~/editions-logs/<date>-<country>.log
 set -uo pipefail
@@ -9,7 +10,7 @@ cd "$(dirname "$0")/.."
 logs="$HOME/editions-logs"
 mkdir -p "$logs"
 day=$(date +%F)
-qwen=http://127.0.0.1:8090
+qwen=http://127.0.0.1:8094  # llama-qwen4 (llama-qwen, Qwen3.8, is :8090)
 
 # Start from the published state. A failed pull (local changes) stops here rather than
 # publishing on top of something unexpected. Then start again from the pulled copy of this
@@ -23,7 +24,7 @@ if [ "${1:-}" != "--pulled" ]; then
     exec "$0" --pulled
 fi
 
-# mode-code has just started the model; wait for it (up to 15 minutes).
+# the service has just started the model; wait for it (up to 15 minutes).
 for _ in $(seq 90); do
     curl -sf "$qwen/health" >/dev/null && break
     sleep 10
@@ -33,7 +34,7 @@ if ! curl -sf "$qwen/health" >/dev/null; then
 fi
 
 status=0
-python3 editions_run.py --qwen "$qwen" --grouper qwen --push --note "" >>"$logs/$day-ca.log" 2>&1 || status=1
+python3 editions_run.py --qwen "$qwen" --grouper qwen --source-first --push --note "" >>"$logs/$day-ca.log" 2>&1 || status=1
 python3 editions_run.py --country us --qwen "$qwen" --grouper qwen --push --note "" >>"$logs/$day-us.log" 2>&1 || status=1
 tail -3 "$logs/$day-ca.log" "$logs/$day-us.log"
 find "$logs" -name '*.log' -mtime +30 -delete
