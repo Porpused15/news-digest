@@ -69,9 +69,7 @@ import androidx.compose.material3.nonInteractiveScrollbar
 import androidx.compose.foundation.gestures.Orientation
 import androidx.compose.material3.CenterAlignedTopAppBar
 import androidx.compose.material3.TopAppBarScrollBehavior
-import androidx.compose.material3.NonInteractiveScrollbarDefaults
 import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -567,23 +565,13 @@ private fun SwipeHint(direction: SwipeToDismissBoxValue, left: String, right: St
     }
 }
 
-/** Material's scrollbar: a small pill on the right edge while scrolling, fading out after.
- *  One size throughout: the longest thumb allowed (a fraction of the track) is set to the pill's
- *  length, so only its position moves. */
+/** Material's scrollbar with its default sizing: shown while scrolling, fading out after.
+ *  (Forcing a fixed-size thumb through thumbMaxLengthFraction crashed on phones: the library
+ *  requires the longest thumb to be at least the shortest, measured on its own track.) */
 @Composable
 internal fun Modifier.scrollIndicator(state: LazyListState): Modifier {
     val indicator = state.scrollIndicatorState ?: return this
-    var height by remember { mutableIntStateOf(0) }
-    val density = LocalDensity.current
-    val pill = 32.dp
-    val track = height - 2 * with(density) { NonInteractiveScrollbarDefaults.MainAxisTrackInset.toPx() }
-    val sized = onSizeChanged { height = it.height }
-    if (track <= with(density) { pill.toPx() }) return sized
-    return sized.nonInteractiveScrollbar(
-        indicator, Orientation.Vertical,
-        thumbMinLength = pill,
-        thumbMaxLengthFraction = (with(density) { pill.toPx() } / track * 1.001f).coerceAtMost(1f),
-    )
+    return nonInteractiveScrollbar(indicator, Orientation.Vertical)
 }
 
 /** "All stories ▾" — narrows the tab to one topic or one outlet. */
