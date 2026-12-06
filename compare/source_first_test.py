@@ -26,8 +26,11 @@ def main():
     ap.add_argument("--scopes", nargs="*")
     ap.add_argument("--url", default="http://127.0.0.1:8094")
     ap.add_argument("--tag", default="")
+    ap.add_argument("--prompts", type=Path, help="another prompt folder (write.txt, translate-<lang>.txt)")
     a = ap.parse_args()
     e.configure("ca")
+    if a.prompts:
+        e.CFG.prompts = a.prompts.resolve()
     langs = list(e.CFG.languages)
     items = [it for it in json.loads((a.run / "articles.json").read_text(encoding="utf-8"))["items"]
              if not prefilter.drop_reason(it, country=e.CFG.id)]
@@ -51,7 +54,7 @@ def main():
         times[f"translate to {lang}"] = time.monotonic() - t
     total = time.monotonic() - t0
     unwritten = {lang: sum(lang not in st.get("text", {}) for st in stories) for lang in langs}
-    summary = (f"{len(stories)} stories (source {dict(Counter(src))}): {total:.0f} s "
+    summary = (f"prompts {e.CFG.prompts.relative_to(ROOT)}; {len(stories)} stories (source {dict(Counter(src))}): {total:.0f} s "
                f"({', '.join(f'{k} {v:.0f} s' for k, v in times.items())}), "
                f"{e.USAGE['local_out']:,} tokens; unwritten {unwritten}")
     print(summary)
