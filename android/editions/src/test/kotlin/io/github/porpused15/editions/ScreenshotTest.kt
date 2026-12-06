@@ -8,6 +8,7 @@ import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeUp
+import androidx.compose.ui.test.swipeDown
 import androidx.compose.ui.test.swipeLeft
 import androidx.compose.ui.test.longClick
 import androidx.compose.ui.test.hasSetTextAction
@@ -103,6 +104,18 @@ class ScreenshotTest {
     }
 
     /** Swipe left: the story goes to Read later and off the list; Undo is offered. */
+    /** A quick flick up then down in the middle of the list must not crash (it closed 0.17-0.18). */
+    @Test fun quickUpThenDownDoesNotCrash() {
+        compose.setContent { EditionsTheme(false) { edition(ui) } }
+        val bottom = compose.onRoot().fetchSemanticsNode().size.height.toFloat()
+        repeat(3) {
+            compose.onRoot().performTouchInput { swipeUp(startY = bottom * 0.6f, endY = bottom * 0.4f, durationMillis = 60) }
+            compose.onRoot().performTouchInput { swipeDown(startY = bottom * 0.4f, endY = bottom * 0.6f, durationMillis = 60) }
+        }
+        compose.mainClock.advanceTimeBy(2_000)
+        compose.waitForIdle()
+    }
+
     @Test fun swipeLeftSavesForLater() {
         var t by mutableStateOf(Triage())
         compose.setContent {
