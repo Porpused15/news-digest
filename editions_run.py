@@ -32,6 +32,7 @@ import os
 import re
 import shutil
 import sys
+import threading
 import time
 import unicodedata
 import urllib.error
@@ -498,6 +499,7 @@ def plain(text: str) -> str:
     return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
 
 
+TEXT_LOCK = threading.Lock()  # languages are written side by side into the same stories
 MARKER = re.compile(r"⟦(\d+)⟧")
 
 
@@ -576,9 +578,10 @@ def write(items, stories, lang, qwen_url=None, source=None):
             if w and w.get("headline") and (w.get("summary", "").strip() or bare) \
                     and not wrong_language(lang, w["headline"], w.get("summary", "")):
                 notes = {x.get("id"): x.get("angle", "") for x in w.get("notes") or [] if isinstance(x, dict)}
-                st.setdefault("text", {})[lang] = (w["headline"], w.get("summary", ""), notes)
-                if w.get("names"):  # for translating it: names stay as written unless an article gives them
-                    st.setdefault("names", {})[lang] = [n for n in w["names"] if isinstance(n, str)][:40]
+                with TEXT_LOCK:
+                    st.setdefault("text", {})[lang] = (w["headline"], w.get("summary", ""), notes)
+                    if w.get("names"):  # for translating it: names stay as written unless an article gives them
+                        st.setdefault("names", {})[lang] = [n for n in w["names"] if isinstance(n, str)][:40]
 
     for attempt in range(2):
         todo = [st for st in stories if lang not in st.get("text", {})]
@@ -764,29 +767,13 @@ def main():
         shutil.copytree(day, dest)
         print(f"  previous editions/{date} kept in {dest}", flush=True)
 
-    # One language at a time: each is published (and pushed, with --push) as soon as it's written,
-    # so the first language is readable while the next is still being written.
-    # --source-first: each story is first written in the language of its articles, then translated
-    # into the other (so nothing is summarized in one language and translated back into its own).
-    two = a.source_first and len(langs) > 1
-    if two:
-        src = [source_lang(items, st, langs) for st in stories]
-        for lang in langs:
-            print(f"Writing {sum(x == lang for x in src)} {lang}-source stories in {lang} with {writer} ...", flush=True)
-            write(items, [st for st, x in zip(stories, src) if x == lang], lang, a.qwen)
-    for lang in langs:
-        if two:
-            for other in langs:
-                todo = [st for st, x in zip(stories, src) if x == other != lang and other in st.get("text", {})]
-                if todo:
-                    print(f"Translating {len(todo)} stories {other} -> {lang} with {writer} ...", flush=True)
-                    write(items, todo, lang, a.qwen, source=other)
-        else:
-            print(f"Writing {lang} with {writer} ...", flush=True)
-            write(items, stories, lang, a.qwen)
-        (run_dir / f"stories-{writer}.json").write_text(json.dumps(
-            {"answers": {str(k): v for k, v in answers.items()}, "placed": {str(k): v for k, v in placed.items()},
-             "stories": stories}, ensure_ascii=False, indent=1, default=list), encoding="utf-8")
+    def finish(lang):
+        """Save the stories (for a rerun), check, publish and push one language."""
+        with TEXT_LOCK:  # another language may still be being written into the same stories
+            saved = json.dumps({"answers": {str(k): v for k, v in answers.items()},
+                                "placed": {str(k): v for k, v in placed.items()}, "stories": stories},
+                               ensure_ascii=False, indent=1, default=list)
+        (run_dir / f"stories-{writer}.json").write_text(saved, encoding="utf-8")
         unwritten = sum(1 for st in stories if lang not in st.get("text", {}))
         if unwritten > len(stories) * 0.2:
             sys.exit(f"{unwritten} of {len(stories)} stories unwritten in {lang}: not published. Rerun with "
@@ -796,6 +783,38 @@ def main():
               flush=True)
         if a.push:
             git_push(date, lang, writer)
+
+    if a.source_first and len(langs) > 1:
+        # Each story is written first in the language of its articles, then translated into the
+        # other (nothing is summarized in one language and translated back into its own). The
+        # languages run side by side, so the model's slots stay busy (llama-server queues the rest);
+        # the first language is published as soon as its translations are in.
+        src = [source_lang(items, st, langs) for st in stories]
+        own = {lang: [st for st, x in zip(stories, src) if x == lang] for lang in langs}
+        print("Writing " + ", ".join(f"{len(own[lang])} {lang}-source stories in {lang}" for lang in langs) +
+              f" with {writer} ...", flush=True)
+        with ThreadPoolExecutor(len(langs)) as pool:
+            list(pool.map(lambda lang: write(items, own[lang], lang, a.qwen), langs))
+
+        def translate_into(lang):
+            for other in langs:
+                todo = [st for st in own[other] if other != lang and other in st.get("text", {})]
+                if todo:
+                    print(f"Translating {len(todo)} stories {other} -> {lang} with {writer} ...", flush=True)
+                    write(items, todo, lang, a.qwen, source=other)
+
+        with ThreadPoolExecutor(len(langs)) as pool:
+            done = {lang: pool.submit(translate_into, lang) for lang in langs}
+            for lang in langs:
+                done[lang].result()
+                finish(lang)
+    else:
+        # One language at a time: each is published (and pushed, with --push) as soon as it's
+        # written, so the first language is readable while the next is still being written.
+        for lang in langs:
+            print(f"Writing {lang} with {writer} ...", flush=True)
+            write(items, stories, lang, a.qwen)
+            finish(lang)
     print("DeepSeek:", cost_estimate())
     if a.qwen:
         print(f"Qwen: {USAGE['local_out']:,} tokens written")
