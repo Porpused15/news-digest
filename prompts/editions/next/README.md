@@ -1,3 +1,3 @@
-Candidate prompts, written from what the reader sees rather than from a list of observed failures.
-Tested with `compare/source_first_test.py --prompts prompts/editions/next`; production keeps
-prompts/editions/ until they're adopted (then these replace those and this folder goes).
+Candidate prompts, tested before they replace the ones in prompts/editions/ (then they move there).
+Now: classify.txt (the world's major news in International; investigations), tested with
+`compare/sort_test.py runs/<day> --prompts prompts/editions/next`.
