@@ -2862,7 +2862,18 @@
     "NY"
    ],
    "whole_province": true,
-   "feeds": []
+   "feeds": [
+    {
+     "outlet": "New York Focus",
+     "feed": "New York Focus",
+     "url": "https://nysfocus.com/feed/"
+    },
+    {
+     "outlet": "City & State",
+     "feed": "City & State",
+     "url": "https://www.cityandstateny.com/rss/all/"
+    }
+   ]
   },
   {
    "id": "nc-statewide",
