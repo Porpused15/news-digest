@@ -28,7 +28,8 @@ from protego import Protego
 
 HERE = Path(__file__).resolve().parent
 C = {}  # region id -> {label: url or {"url", "paths", "skip"}}; from <dir>/feed_candidates.py
-THIN = 5  # a region whose feeds together had fewer articles than this in the last 24 h is "thin"
+THIN = 5  # a region whose feeds together average fewer articles a day than this is "thin"
+RATE_DAYS = 7  # the average is over up to a week of items, so a weekend check isn't misleading
 CAP = 15  # most articles a feed contributes per day in the editions run (volume estimate)
 
 sys.path.insert(0, str(HERE.parent))
@@ -110,11 +111,15 @@ def check(spec):
               for t in [e.get("published_parsed") or e.get("updated_parsed")] if t]
     age = (time.time() - max(stamps)) / 86400 if stamps else None
     recent = sum(1 for s in stamps if time.time() - s < 86400)
+    # articles a day: the items of the last week over the days they span (a feed showing only its
+    # latest 10 items spans less than a week; it counts over the days it does show)
+    span = min(RATE_DAYS, max(1.0, (time.time() - min(stamps)) / 86400)) if stamps else 1.0
+    per_day = round(sum(1 for s in stamps if time.time() - s < span * 86400) / span, 1)
     if age is not None and age > FRESH_DAYS:
         return {"ok": False, "why": f"stale: newest item {age:.0f} days old", "items": len(f.entries)}
     imgs = sum(1 for e in f.entries if e.get("media_content") or e.get("media_thumbnail")
                or any(l.get("type", "").startswith("image") for l in e.get("links", [])))
-    return {"ok": True, "items": len(f.entries), "last_24h": recent,
+    return {"ok": True, "items": len(f.entries), "last_24h": recent, "per_day": per_day,
             "newest_hours": None if age is None else round(age * 24, 1), "with_images": imgs,
             "final_url": f.get("href", url), "blocks_ai_bots": blocked}
 
@@ -184,13 +189,15 @@ def main():
     for reg in region_list:
         cands = C.get(reg["id"], {})
         reg["feeds"] = [entry(name, v, country["brands"]) for name, v in cands.items() if results[key(v)]["ok"]]
-        volume = sum(min(results[key(v)].get("last_24h", 0), CAP) for v in cands.values() if results[key(v)]["ok"])
+        volume = round(sum(min(results[key(v)].get("per_day", 0), CAP) for v in cands.values()
+                           if results[key(v)]["ok"]), 1)
         lines += [f"## {reg['name']} ({reg['id']}): {len(reg['feeds'])} of {len(cands)} work, "
-                  f"{volume} articles in the last 24 h", ""]
+                  f"about {volume} articles a day", ""]
         for name, v in cands.items():
             u, r = key(v), results[key(v)]
             lines.append(f"- {'✓' if r['ok'] else '✗'} {name}: "
-                         + (f"{r['items']} items, {r['last_24h']} in last 24 h, newest {r['newest_hours']} h old, "
+                         + (f"{r['items']} items, about {r['per_day']} a day, {r['last_24h']} in last 24 h, "
+                            f"newest {r['newest_hours']} h old, "
                             f"{r['with_images']} with images"
                             + (f"; blocks AI crawlers ({len(r['blocks_ai_bots'])})" if r.get("blocks_ai_bots") else "")
                             if r["ok"] else r["why"]) + f" — {u}")
@@ -198,11 +205,11 @@ def main():
         if reg["id"] != "_national" and volume < THIN:
             thin.append(f"{reg['id']} ({volume})")
     good = [u for u in urls if results[u]["ok"]]
-    per_day = sum(min(results[u]["last_24h"], CAP) for u in good)
-    lines += [f"## Thin regions (fewer than {THIN} articles in the last 24 h from all their feeds)", "",
-              ", ".join(thin) or "none", "",
+    per_day = round(sum(min(results[u]["per_day"], CAP) for u in good))
+    lines += [f"## Thin regions (fewer than {THIN} articles a day from all their feeds, averaged over up to "
+              f"{RATE_DAYS} days)", "", ", ".join(thin) or "none", "",
               f"Daily volume: about {per_day} articles from the {len(good)} working feeds "
-              f"(last 24 h, at most {CAP} per feed; before removing copies of the same article).", ""]
+              f"(average per day, at most {CAP} per feed; before removing copies of the same article).", ""]
     if "_national" in C:
         national = region_list.pop(0)
         (d / "national.json").write_text(json.dumps(national["feeds"], ensure_ascii=False, indent=1),

@@ -124,7 +124,7 @@ def get_feed(feed, cutoff: datetime):
 
 def fetch_items(feeds: dict, lookback_hours: int):
     cutoff = datetime.now(timezone.utc) - timedelta(hours=lookback_hours)
-    items, errors, seen_links, seen_titles = [], [], set(), {}
+    items, errors, seen_links, seen_titles = [], [], {}, {}
     counts = {o: 0 for o in feeds}  # articles each outlet's feeds delivered in the window
 
     for outlet, specs in feeds.items():
@@ -154,9 +154,21 @@ def fetch_items(feeds: dict, lookback_hours: int):
                 if "news.google.com" in url and " - " in title:
                     # Google News appends " - Publisher"; the name may contain hyphens
                     title = title.rsplit(" - ", 1)[0]
-                if not link or link in seen_links:
+                if not link:
                     continue
-                seen_links.add(link)
+                if link in seen_links:
+                    # the same article from another of the outlet's feeds (a sitemap and an RSS
+                    # feed): keep what the richer copy adds (a sitemap has no description)
+                    first = items[seen_links[link]] if seen_links[link] is not None else None
+                    desc = "" if "news.google.com" in url else clean(e.get("summary", ""))
+                    if first is not None and not first["description"] and desc:
+                        first["description"] = desc[:MAX_DESC_CHARS]
+                        if first["title_from_slug"] and not e.get("title_from_slug"):
+                            first["title"], first["title_from_slug"] = title, False
+                        if not first["image"]:
+                            first["image"], first["image_credit"] = entry_image(e)
+                    continue
+                seen_links[link] = None  # (set to its index once it's kept)
                 counts[outlet] += 1
                 # Same headline already seen = same report (often one wire story run by
                 # several outlets): keep the first copy and note where else it ran.
@@ -165,12 +177,15 @@ def fetch_items(feeds: dict, lookback_hours: int):
                     first = items[seen_titles[key]]
                     if outlet != first["outlet"] and outlet not in first["also_in"]:
                         first["also_in"].append(outlet)
+                    elif outlet == first["outlet"] and not first["description"] and "news.google.com" not in url:
+                        # the outlet's own other feed, its link spelled differently: keep its description
+                        first["description"] = clean(e.get("summary", ""))[:MAX_DESC_CHARS]
                     continue
                 # Google News "descriptions" are only the headline again (sometimes with
                 # punctuation differences), never a teaser: treat its items as title-only.
                 desc = "" if "news.google.com" in url else clean(e.get("summary", ""))
                 image, credit = entry_image(e)
-                seen_titles[key] = len(items)
+                seen_titles[key] = seen_links[link] = len(items)
                 items.append({
                     "outlet": outlet,
                     "author": clean_author(e.get("author", "")),
