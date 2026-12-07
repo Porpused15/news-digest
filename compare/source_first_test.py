@@ -69,6 +69,9 @@ def main():
             new, old = st.get("text", {}).get(lang), run.get("text", {}).get(lang)
             how = "written" if lang == s else "translated"
             md.append(f"**{lang}, model ({how}):** {new[0] + ' | ' + new[1] if new else '(unwritten)'}\n")
+            if new and len(st["ids"]) > 1:  # the notes: what each outlet's article adds
+                md += [f"    - {items[i]['outlet']}: {new[2].get(i) or new[2].get(str(i), '')}" for i in st["ids"]]
+                md.append("")
             md.append(f"**{lang}, run:** {old[0] + ' | ' + old[1] if old else ''}\n")
     out = ROOT / "compare" / "out" / f"source-first-{a.run.name}{'-' + a.tag if a.tag else ''}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
