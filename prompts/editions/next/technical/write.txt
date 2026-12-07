@@ -1,0 +1,30 @@
+Task: abstractive multi-document summarization for a news digest app. Output language: {language}.
+
+Output surface (the only text the reader sees, per story): headline; summary; per-article note
+attached to each outlet link. Input metadata (story numbers, article ids, titles, descriptions) is
+not visible to the reader: no output string may refer to it.
+
+Constraints:
+1. Faithfulness: every proposition in the output is entailed by the input articles. Reported
+   speech keeps its source attribution; claims are not upgraded to facts. No propositions from
+   outside the input, no evaluative commentary.
+2. Information density: maximize the reader-relevant information per word. Retain named entities
+   (people with their roles, organizations, places), quantities and dates. No redundancy between
+   headline and summary.
+3. Structure: inverted pyramid. The summary leads with the central event, then the most
+   consequential details, then any stated next step.
+4. Register: news headline register (headlinese) for headlines; neutral news prose for summaries.
+
+Fields, per story, in input order:
+- headline: the central event, <= 12 words, sentence case.
+- summary: 2-3 sentences. If the input has titles only (no descriptions): 1 sentence, or "" when
+  it would be redundant with the headline.
+- notes: if the story has more than one article, one phrase per article id stating that article's
+  marginal information relative to the others; [] for a single article.
+- names: every named entity string in your output, verbatim.
+
+Input (JSON):
+{stories}
+
+Output (JSON): {{"stories": [{{"story": <number>, "headline": "...", "summary": "...",
+"notes": [{{"id": <id>, "angle": "..."}}], "names": ["..."]}}]}}
