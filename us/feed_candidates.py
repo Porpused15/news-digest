@@ -39,6 +39,8 @@ STATE_NONPROFITS = {
            "Hawaii News Now": "https://www.hawaiinewsnow.com/arc/outboundfeeds/rss/?outputType=xml",
            "Honolulu Star-Advertiser": "https://www.staradvertiser.com/feed/"},
     "MS": {"Mississippi Today": "https://mississippitoday.org/feed/"},
+    # New York has no States Newsroom outlet: its statehouse nonprofits and trade press
+    "NY": {"New York Focus": "https://nysfocus.com/feed/", "City & State": "https://www.cityandstateny.com/rss/all/"},
     "TX": {"Texas Tribune": "https://www.texastribune.org/feed/"},
     "DE": {"Spotlight Delaware": "https://spotlightdelaware.org/feed/"},
     "IL": {"Capitol News Illinois": "https://capitolnewsillinois.com/feed/"},
