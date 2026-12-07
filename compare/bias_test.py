@@ -29,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 import editions_run as e  # noqa: E402
+import prefilter  # noqa: E402
 
 PROMPT = Path(__file__).parent / "prompts" / "bias.txt"
 CHUNK = 4  # stories per call
@@ -140,7 +141,8 @@ def encoders(arts):
 
 
 def coverage(run, url, scopes, limit, lang):
-    items = json.loads((run / "articles.json").read_text(encoding="utf-8"))["items"]
+    items = [it for it in json.loads((run / "articles.json").read_text(encoding="utf-8"))["items"]
+             if not prefilter.drop_reason(it, country=e.CFG.id)]  # what the run's ids refer to
     saved = json.loads(sorted(run.glob("stories-*.json"))[-1].read_text(encoding="utf-8"))["stories"]
     chosen = [st for st in saved if (not scopes or st["scope"] in scopes)
               and len({items[i]["outlet"] for i in st["ids"]}) >= 2 and lang in st.get("text", {})][:limit]

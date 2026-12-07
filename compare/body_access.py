@@ -27,6 +27,7 @@ import trafilatura  # noqa: E402
 
 import check_feeds  # noqa: E402
 import fetching  # noqa: E402
+import prefilter  # noqa: E402
 from bias_test import encoders  # noqa: E402
 
 FULL = 1500  # characters of extracted body that count as the article, not a teaser or paywall
@@ -46,8 +47,10 @@ def main():
     ap.add_argument("run", type=Path)
     ap.add_argument("--limit", type=int, default=30)
     ap.add_argument("--scopes", nargs="*")
+    ap.add_argument("--country", default="ca")
     a = ap.parse_args()
-    items = json.loads((a.run / "articles.json").read_text(encoding="utf-8"))["items"]
+    items = [it for it in json.loads((a.run / "articles.json").read_text(encoding="utf-8"))["items"]
+             if not prefilter.drop_reason(it, country=a.country)]  # what the run's ids refer to
     saved = json.loads(sorted(a.run.glob("stories-*.json"))[-1].read_text(encoding="utf-8"))["stories"]
     chosen = [st for st in saved if (not a.scopes or st["scope"] in a.scopes)
               and len({items[i]["outlet"] for i in st["ids"]}) >= 2][:a.limit]
