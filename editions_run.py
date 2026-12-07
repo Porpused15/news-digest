@@ -33,6 +33,7 @@ import re
 import shutil
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 from collections import Counter
@@ -492,13 +493,43 @@ def source_lang(items, st, langs) -> str:
     return best if best in langs else langs[0]
 
 
+def plain(text: str) -> str:
+    """Lowercase without accents: "Québec" and "Quebec" are the same name for attestation."""
+    return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+
+
+MARKER = re.compile(r"⟦(\d+)⟧")
+
+
+def masked(names, corpus):
+    """The names a translation must carry across unchanged (conservation): those with no attested
+    form in the target language, i.e. not found (accents aside) in that language's articles today.
+    Longest first, so a name inside a longer one doesn't break it."""
+    return sorted((n for n in names if n and plain(n) not in corpus), key=len, reverse=True)
+
+
+def mask(text, names):
+    for k, n in enumerate(names, 1):
+        text = text.replace(n, f"⟦{k}⟧")
+    return text
+
+
+def unmask(text, names):
+    return MARKER.sub(lambda m: names[int(m.group(1)) - 1] if 0 < int(m.group(1)) <= len(names) else m.group(0), text)
+
+
 def write(items, stories, lang, qwen_url=None, source=None):
     """Fills st["text"][lang] = (headline, summary, {id: note}). Calls of at most WRITE_CHUNK
     stories from one scope, several at once (the local Qwen: QWEN_PARALLEL). Stories that
     come back missing, unsummarized (with descriptions to go on) or in the wrong language get one more try, in their own smaller calls.
     With source: translate each story's st["text"][source] into lang (translate-<lang>.txt), the
-    articles only as a reference for names and terms."""
+    articles only as a reference for names and terms. Names the writer listed that have no attested
+    form in lang are replaced by markers (⟦1⟧...) for the translation and put back after it, the
+    "do not translate" mechanism of machine translation: a name the model never sees as text can't
+    be swapped for one it thinks it knows."""
     template = (CFG.prompts / (f"translate-{lang}.txt" if source else "write.txt")).read_text(encoding="utf-8")
+    corpus = "\n".join(plain(f"{it['title']} {it.get('description') or ''}")
+                       for it in items if article_lang(it) == lang) if source else ""
 
     def chunks(sts):
         by_scope = {}
@@ -512,13 +543,12 @@ def write(items, stories, lang, qwen_url=None, source=None):
         payload = [{"story": n, "articles": [
             {"id": i, "outlet": items[i]["outlet"], "author": items[i]["author"], "title": items[i]["title"],
              "description": items[i]["description"]} for i in st["ids"]]} for n, st in enumerate(sts)]
+        keep = [masked(st.get("names", {}).get(source, []), corpus) if source else [] for st in sts]
         if source:
-            for p, st in zip(payload, sts):
+            for p, st, names in zip(payload, sts, keep):
                 headline, summary, notes = st["text"][source]
-                p.update(headline=headline, summary=summary,
-                         notes=[{"id": int(k), "angle": v} for k, v in notes.items() if v])
-                if st.get("names", {}).get(source):
-                    p["names"] = st["names"][source]
+                p.update(headline=mask(headline, names), summary=mask(summary, names),
+                         notes=[{"id": int(k), "angle": mask(v, names)} for k, v in notes.items() if v])
         prompt = template.format(stories=json.dumps(payload, ensure_ascii=False), language=CFG.languages[lang],
                                  source_language=CFG.languages.get(source, ""))
         t = time.monotonic()
@@ -529,6 +559,17 @@ def write(items, stories, lang, qwen_url=None, source=None):
         got = {w.get("story"): w for w in out if isinstance(w, dict)}
         for n, st in enumerate(sts):
             w = got.get(n)
+            if w and source:
+                # every name masked in the source must come back, and nothing else that looks like a marker
+                sent = set(MARKER.findall(" ".join(str(v) for v in payload[n].values() if isinstance(v, str)) + " " +
+                                          " ".join(x["angle"] for x in payload[n]["notes"])))
+                back = " ".join([w.get("headline", ""), w.get("summary", "")] +
+                                [x.get("angle", "") for x in w.get("notes") or [] if isinstance(x, dict)])
+                if not last_try and (not sent <= set(MARKER.findall(back)) or set(MARKER.findall(back)) - sent):
+                    continue
+                w = {**w, "headline": unmask(w.get("headline", ""), keep[n]), "summary": unmask(w.get("summary", ""), keep[n]),
+                     "notes": [{**x, "angle": unmask(x.get("angle", ""), keep[n])} for x in w.get("notes") or []
+                               if isinstance(x, dict)]}
             # an empty summary is fine only when none of the articles has a description (or on the last try)
             bare = last_try or (not st["text"][source][1].strip() if source else
                                 not any((items[i]["description"] or "").strip() for i in st["ids"]))
@@ -544,7 +585,7 @@ def write(items, stories, lang, qwen_url=None, source=None):
         if not todo:
             break
         if attempt:
-            print(f"  {lang}: retrying {len(todo)} missing, unsummarized or wrong-language stories", flush=True)
+            print(f"  {lang}: retrying {len(todo)} stories (missing, unsummarized, wrong language or a name not carried across)", flush=True)
         with ThreadPoolExecutor(QWEN_PARALLEL if qwen_url else 6) as pool:
             list(pool.map(lambda job: run(job, last_try=attempt == 1), chunks(todo)))
 

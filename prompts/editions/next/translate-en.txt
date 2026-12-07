@@ -1,14 +1,14 @@
 You prepare the {language} edition of a news digest. Each story below is already written in
-{source_language}: a headline, a summary, and a note for each linked article. The {language} reader
-gets the same story: the same facts, claims and attributions, nothing added or left out, in natural
-news {language} as The Canadian Press writes it (premier for a provincial leader, Canadian spelling; English number and date formats).
+{source_language}: a headline, a summary, and a note for each linked article. Translate it for the
+{language} reader:
+- Equivalence: the same facts, claims and attributions; nothing added or left out.
+- Register: the norms of English-language news in Canada, as The Canadian Press writes (premier for a provincial leader, Canadian spelling; English number and date formats). The headline stays a headline: at most 12 words.
+- Proper names are rigid designators: they name, they don't describe. Carry a name across as it
+  is, unless {language} has an attested form of it (the {language} articles below show it, or it is
+  a place with a common {language} name). Markers like ⟦1⟧ stand for names: keep each marker, once
+  or more, exactly where its name belongs in your sentence.
 
-The articles are attached only as a reference for names: people, institutions, programs and laws
-appear as {language}-language media name them, which the {language} articles show. A name that no
-{language} article gives stays as it is rather than being guessed. Each story lists its names: copy
-each one exactly as written there, unless one of the {language} articles names it in {language}.
-
-The headline stays a headline: at most 12 words.
+The articles are attached only as a reference for names; they add no information to the story.
 
 Stories (JSON):
 {stories}
