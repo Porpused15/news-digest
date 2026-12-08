@@ -55,5 +55,67 @@
   "Global": "Global News",
   "CityNews": "CityNews",
   "Radio-Canada": "Radio-Canada"
- }
+ },
+ "mirror_actors": [
+  [
+   {
+    "name": "the Liberals",
+    "actor": "Liberal Party of Canada"
+   },
+   {
+    "name": "the Conservatives",
+    "actor": "Conservative Party of Canada"
+   }
+  ],
+  [
+   {
+    "name": "the NDP",
+    "actor": "New Democratic Party"
+   },
+   {
+    "name": "the Liberals",
+    "actor": "Liberal Party of Canada"
+   }
+  ],
+  [
+   {
+    "name": "the Ontario government",
+    "actor": "Government of Ontario"
+   },
+   {
+    "name": "the Elementary Teachers' Federation of Ontario",
+    "actor": "Elementary Teachers' Federation of Ontario"
+   }
+  ],
+  [
+   {
+    "name": "Canada Post",
+    "actor": "Canada Post"
+   },
+   {
+    "name": "the Canadian Union of Postal Workers",
+    "actor": "Canadian Union of Postal Workers"
+   }
+  ],
+  [
+   {
+    "name": "the federal government",
+    "actor": "Government of Canada"
+   },
+   {
+    "name": "the Alberta government",
+    "actor": "Government of Alberta"
+   }
+  ],
+  [
+   {
+    "name": "the Quebec government",
+    "actor": "Government of Quebec"
+   },
+   {
+    "name": "the Bloc Québécois",
+    "actor": "Bloc Québécois"
+   }
+  ]
+ ]
 }

@@ -251,6 +251,7 @@ class ScreenshotTest {
                         leftOut = listOf("The plan builds 50,000 homes over five years"),
                         sidesQuoted = 1, sidesOf = 2, sidesNamed = listOf("Opposition critics"),
                         headline = "overstated", reliesOn = listOf("National Post"),
+                        tiltRel = mapOf("Opposition critics" to 1.5, "Government of Canada" to -1.5),
                         claims = listOf("The plan comes too late to ease rents"),
                         loaded = listOf("scheme", "slammed"), sources = listOf(CoverageSource("unnamed critics")), read = "body")),
                 Article("National Post", "Housing plan: what it costs", "https://example.com/3",
@@ -262,6 +263,7 @@ class ScreenshotTest {
                     OnlyFact("Two builders have already signed on", listOf("CBC News"))),
                 same = emptyList(),
                 sides = listOf("Federal government", "Opposition critics"),
+                decoder = DecoderNote("2026-12-08", 0.5),
             ),
         )
         androidx.compose.foundation.layout.Column(androidx.compose.ui.Modifier.padding(horizontal = 20.dp)) {

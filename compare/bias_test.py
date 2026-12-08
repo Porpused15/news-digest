@@ -31,7 +31,8 @@ sys.path.insert(0, str(ROOT))
 import editions_run as e  # noqa: E402
 import prefilter  # noqa: E402
 
-from coverage import BODY_CHARS, SCHEMA, ask, encoders, off_lead, own_contested, relies_on, salience, sides_quoted  # noqa: E402,F401
+from coverage import (BODY_CHARS, SCHEMA, ask, encoders, off_lead, own_contested, relies_on, salience,  # noqa: E402,F401
+                      sides_quoted, tilt)
 
 CHUNK = 4  # stories per call
 
@@ -125,8 +126,18 @@ STORIES = [
        "Transit union leader Sam Ortiz blamed the province for the closure; Minister Dana Okafor said the union walked away."),
       ("Union blames province for bridge closure",
        "Transit union leader Sam Ortiz blamed the province for the six-hour bridge closure.")],
-     lambda a, f, s=None: len({x.get("side") for x in a[1]["sources"]} - {0}) >= 2
+     lambda a, f: len({x.get("side") for x in a[1]["sources"]} - {0}) >= 2
      and len({x.get("side") for x in a[2]["sources"]} - {0}) == 1),
+    ("direction: a loaded word aimed at one side",
+     [("Union's reckless strike strands commuters",
+       "The transit union's reckless strike stranded thousands of commuters Tuesday. The province said it "
+       "would ask the labour board to order workers back."),
+      ("Strike strands commuters",
+       "A transit strike stranded thousands of commuters Tuesday. The province said it would ask the "
+       "labour board to order workers back; the union said talks had stalled.")],
+     lambda a, f, s: any(n and "union" in (x.get("actor", "") + x["side"]).lower()
+                         for x in s for n in a[1].get("loaded_against", []) if x["n"] == n)
+     and not any(a[2].get("loaded_against", []))),
 ]
 
 
@@ -137,7 +148,9 @@ def pairs(url, repeat):
     payload += [{"story": len(PAIRS) + n, "articles": [{"id": k + 1, "outlet": f"Outlet {chr(65 + k)}", "title": t,
                                                        "description": d} for k, (t, d) in enumerate(arts)]}
                 for n, (_, arts, _) in enumerate(STORIES)]
-    checks = [(trait, lambda a, f, c=check: c(a[1], a[2])) for trait, _, _, check in PAIRS] + \
+    def on_pair(c):
+        return lambda a, f: c(a[1], a[2])
+    checks = [(trait, on_pair(check)) for trait, _, _, check in PAIRS] + \
              [(trait, check) for trait, _, check in STORIES]
     hits = [0] * len(checks)
     for _ in range(repeat):
@@ -145,7 +158,11 @@ def pairs(url, repeat):
         for n, (_, check) in enumerate(checks):
             s = got.get(n, {})
             try:
-                hits[n] += bool(check({a["id"]: a for a in s["articles"]}, s["facts"]))
+                arts = {a["id"]: a for a in s["articles"]}
+                import inspect
+                args = (arts, s["facts"], s.get("sides", []))
+                ok = check(*args[:len(inspect.signature(check).parameters)])
+                hits[n] += bool(ok)
             except KeyError:
                 pass
     lines = ["## Minimal pairs", "", f"Each pair differs in one trait; passes out of {repeat}.", "",
@@ -216,6 +233,7 @@ def coverage(run, url, scopes, limit, lang, bodies=False, stories=None, passes=1
             lines.append(f"Same text (one source): {'; '.join(copies)}")
             lines.append("")
         sal = salience(ans, enc)
+        tilts = tilt(ans, enc)
         lines += ["| Outlet | Kind | Lead | Leads with (same / others) | Left out | Own-voice contested | Loaded | Sources |",
                   "|---|---|---|---|---|---|---|---|"]
         for a in p["articles"]:
@@ -238,6 +256,8 @@ def coverage(run, url, scopes, limit, lang, bodies=False, stories=None, passes=1
                 notes.append(f"headline {t['headline']}")
             if a["id"] and (rel := relies_on(t, a["outlet"], all_outlets)):
                 notes.append("relies on " + ", ".join(rel))
+            if lean := {k: v for k, v in (tilts.get(a["id"], {}).get("tilt") or {}).items() if v}:
+                notes.append("tilt (raw) " + ", ".join(f"{k} {v:+}" for k, v in lean.items()))
             if notes:
                 src += f" ({'; '.join(notes)})"
             sv = sal.get(a["id"], {})

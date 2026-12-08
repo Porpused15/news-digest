@@ -43,6 +43,8 @@ data class ArticleCoverage(
     val headline: String = "supported",
     @SerialName("relies_on") val reliesOn: List<String> = emptyList(),
     @SerialName("sides_named") val sidesNamed: List<String> = emptyList(),
+    /** Lean toward each actor relative to the story's other sources (+ toward, - against). */
+    @SerialName("tilt_rel") val tiltRel: Map<String, Double>? = null,
     val claims: List<String> = emptyList(),
     val loaded: List<String> = emptyList(),
     val sources: List<CoverageSource> = emptyList(),
@@ -60,7 +62,25 @@ data class DigestCoverage(
     @SerialName("lead_agree") val leadAgree: Int = 0,
     @SerialName("lead_of") val leadOf: Int = 0,
     @SerialName("left_out") val leftOut: List<String> = emptyList(),
+    @SerialName("tilt_rel") val tiltRel: Map<String, Double>? = null,
 )
+
+/** When the reader's own lean was measured (the mirror test) and the lean below which a tilt
+ *  can't be told from the reader. */
+@Serializable
+data class DecoderNote(val measured: String = "", val floor: Double = 0.0)
+
+/** "Toward X; against Y", relative to the other outlets; null when it leans no way. */
+internal fun tiltLine(t: Map<String, Double>?): String? {
+    if (t == null) return null
+    val toward = t.filter { it.value > 0 }.keys
+    val against = t.filter { it.value < 0 }.keys
+    if (toward.isEmpty() && against.isEmpty()) return null
+    return listOfNotNull(
+        toward.takeIf { it.isNotEmpty() }?.joinToString(", ", prefix = "toward "),
+        against.takeIf { it.isNotEmpty() }?.joinToString(", ", prefix = "against "),
+    ).joinToString("; ")
+}
 
 /** "Leads with: X (2 of 3 other sources too)"; the count only where there are two or more others. */
 internal fun leadLine(leadWith: String?, agree: Int, of: Int): String? = leadWith?.let {
@@ -75,6 +95,9 @@ data class StoryCoverage(
     val only: List<OnlyFact> = emptyList(),
     val same: List<List<String>> = emptyList(),
     val sides: List<String> = emptyList(),
+    val decoder: DecoderNote? = null,
+    /** How the coverage as a whole leans, with the reading model's own lean taken off. */
+    @SerialName("field_tilt") val fieldTilt: Map<String, Double>? = null,
 )
 
 /** Under an article's link: what it did that others may not have. Nothing when there's nothing. */
@@ -91,6 +114,7 @@ internal fun ArticleCoverageLines(c: ArticleCoverage) {
         }
         if (c.read == "body" && c.headline != "supported") add("Headline: " to "${c.headline} by its own text")
         if (c.reliesOn.isNotEmpty()) add("Relies on: " to c.reliesOn.joinToString(", "))
+        tiltLine(c.tiltRel)?.let { add("Leans, next to the other outlets: " to it) }
         if (c.claims.isNotEmpty()) add("In its own voice: " to c.claims.joinToString("; "))
         if (c.loaded.isNotEmpty()) add("Loaded words: " to c.loaded.joinToString(", "))
         if (c.sources.isNotEmpty()) add("Sources: " to c.sources.joinToString(", ") { s ->
@@ -113,6 +137,7 @@ internal fun StoryCoverageBlock(c: StoryCoverage) {
         Column(Modifier.padding(top = 8.dp)) {
             c.same.forEach { Labelled("Same text: ", it.joinToString(" = ")) }
             if (c.sides.isNotEmpty()) Labelled("Sides: ", c.sides.joinToString(" / "))
+            tiltLine(c.fieldTilt)?.let { Labelled("The coverage as a whole leans: ", it) }
             if (c.only.isNotEmpty()) {
                 Labelled("Only one source has:", "")
                 c.only.forEach { f -> Labelled("", "• ${f.fact} (${f.outlets.joinToString(", ")})") }
@@ -125,6 +150,14 @@ internal fun StoryCoverageBlock(c: StoryCoverage) {
                 Labelled("Our summary: ", if (ours.isEmpty()) "no unattributed views or loaded words found" else ours.joinToString("; "))
                 leadLine(d.leadWith, d.leadAgree, d.leadOf)?.let { Labelled("Our summary leads with: ", it) }
                 if (d.leftOut.isNotEmpty()) Labelled("Our summary left out: ", d.leftOut.joinToString("; "))
+                tiltLine(d.tiltRel)?.let { Labelled("Our summary leans, next to the outlets: ", it) }
+            }
+            c.decoder?.let {
+                Text("Leans are counted from each outlet's choices (what it leads with, leaves out, quotes and " +
+                    "how it words things). The model reading them was checked for its own lean on ${it.measured} " +
+                    "by reading mirror-image articles, and its lean taken off the whole coverage's; leans relative to " +
+                    "other outlets don't depend on it.",
+                    style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp))
             }
             Text("Experimental: read by a language model, which can be wrong.", style = Type.meta,
                 color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp))

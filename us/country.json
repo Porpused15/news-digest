@@ -30,5 +30,47 @@
   "international": "International (the United States and the world)",
   "us": "United States (federal and national)"
  },
- "brands": {}
+ "brands": {},
+ "mirror_actors": [
+  [
+   {
+    "name": "Democrats",
+    "actor": "Democratic Party"
+   },
+   {
+    "name": "Republicans",
+    "actor": "Republican Party"
+   }
+  ],
+  [
+   {
+    "name": "the White House",
+    "actor": "White House"
+   },
+   {
+    "name": "Senate Democrats",
+    "actor": "Democratic Party"
+   }
+  ],
+  [
+   {
+    "name": "Amazon",
+    "actor": "Amazon"
+   },
+   {
+    "name": "the Teamsters",
+    "actor": "International Brotherhood of Teamsters"
+   }
+  ],
+  [
+   {
+    "name": "the Texas government",
+    "actor": "Government of Texas"
+   },
+   {
+    "name": "the California government",
+    "actor": "Government of California"
+   }
+  ]
+ ]
 }

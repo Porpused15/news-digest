@@ -23,6 +23,10 @@ more than a plain sum. We have no labelled examples yet and the trait reader isn
 - headlines its own text doesn't bear out (overstated or contradicted); body reads only, really:
   a lead read compares the headline with its own first sentence;
 - citation chains: the share of its articles that cite another outlet's reporting as a source;
+- direction (tilt): per actor it covered as a side in three or more stories, its mean lean toward
+  that actor relative to the other sources in each story, and how consistently it runs that way.
+  Relative to the field, the reader's own lean (decoder.py) cancels out; that bias belongs to the
+  encoder comes from here: an outlet's lean that runs one way story after story;
 
 An outlet is who wrote the words: wire copy (The Canadian Press, AP, Reuters...) counts for the
 wire service wherever it ran, and copies of one text with no wire byline are left out (no one to
@@ -67,6 +71,29 @@ def mean(xs):
     return round(sum(xs) / len(xs), 2) if xs else None
 
 
+def direction(g, least=3):
+    """Per actor, over the stories it was a side in (at least `least`): the mean lean relative to the
+    other sources in each story; consistency, the share of those stories leaning the same way as
+    the mean; and own_mean, its own lean with the reader's taken off (decoder.py), which also shows
+    a lean the whole field shares. A lean that only ever runs one way comes out near 1; careless or mixed near 0.5."""
+    by_actor, own = defaultdict(list), defaultdict(list)
+    for r in g:
+        for k, v in (r.get("tilt_rel") or {}).items():
+            by_actor[k].append(v)
+        for k, v in (r.get("tilt") or {}).items():
+            own[k].append(v)
+    out = {}
+    for k, vs in by_actor.items():
+        if len(vs) < least:
+            continue
+        m = sum(vs) / len(vs)
+        signed = [v for v in vs if v]
+        same = sum((v > 0) == (m > 0) for v in signed) / len(signed) if signed and m else None
+        out[k] = {"mean": round(m, 2), "stories": len(vs), "consistency": round(same, 2) if same is not None else None,
+                  "own_mean": round(sum(own[k]) / len(own[k]), 2) if own[k] else None}
+    return dict(sorted(out.items(), key=lambda kv: -abs(kv[1]["mean"])))
+
+
 def profile(rs, days):
     inst = latest_instrument(rs)
     groups = defaultdict(list)
@@ -92,6 +119,7 @@ def profile(rs, days):
             "sides_quoted_share": mean([r["sides_quoted"] / r["sides_of"] for r in g if r.get("sides_of", 0) >= 2]),
             "headlines_overstated_or_contradicted": mean([float(r.get("headline_off", False)) for r in g]),
             "resting_on_other_outlets": mean([float(r.get("relies", False)) for r in g]),
+            "tilt": direction(g),
         })
     return sorted(result, key=lambda p: (p["read"] != "body", p["kind"] != "news", -p["articles"], p["outlet"]))
 
@@ -125,6 +153,8 @@ def main():
               f"{str(p['shared_facts_left_out_share']):>8} {str(p['sides_quoted_share']):>6} "
               f"{str(p['headlines_overstated_or_contradicted']):>6} {str(p['resting_on_other_outlets']):>6}"
               f"{'' if p['enough'] else '  (too few)'}")
+        for k, t in list(p["tilt"].items())[:3]:
+            print(f"    leans {t['mean']:+.2f} toward {k[:40]} over {t['stories']} stories, consistency {t['consistency']}")
 
 
 if __name__ == "__main__":

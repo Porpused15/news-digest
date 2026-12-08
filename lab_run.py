@@ -7,7 +7,8 @@ runs/us-<date>/, written by editions_run.py) and
    US) has a write.txt; otherwise keeps the run's own text;
 2. fetches the bodies of the articles in stories with two or more outlets, where the outlets allow it
    (bodies.py; kept in the run folder, never published);
-3. reads how each of those stories was covered (coverage.py): per article its lead, the contested
+3. measures the reader's own lean once per instrument (decoder.py, the mirror test), then reads how
+   each of those stories was covered (coverage.py): per article its lead, the contested
    claims it makes in its own voice, loaded words and sources; per story the facts only one source
    has, the outlets that ran the same text, and the same reading of our own summary;
 4. publishes it all to editions-lab/ (editions-lab-us/), in the main editions' format plus "coverage".
@@ -55,7 +56,7 @@ def rewrite(items, stories, langs, url, source_first):
             e.write(items, stories, lang, url)
 
 
-def read_coverage(items, stories, url, bodies, workers):
+def read_coverage(items, stories, url, bodies, workers, decoder=None):
     """st["coverage"] for each story with two or more outlets, one story per call, calls side by side."""
     import coverage
     multi = [st for st in stories if len({items[i]["outlet"] for i in st["ids"]}) >= 2 and st.get("text")]
@@ -67,7 +68,7 @@ def read_coverage(items, stories, url, bodies, workers):
         p = coverage.payload_for(0, items, st, headline, summary, bodies)
         ans = next(iter(coverage.ask(url, [p])), None)
         if ans:
-            st["coverage"] = coverage.story_coverage(items, st, p, ans, bodies)
+            st["coverage"] = coverage.story_coverage(items, st, p, ans, bodies, decoder)
         return bool(ans)
     t = time.monotonic()
     with ThreadPoolExecutor(workers) as pool:
@@ -107,6 +108,8 @@ def traits_rows(items, stories, bodies, date, instrument):
                         "sides_quoted": t.get("sides_quoted", 0), "sides_of": t.get("sides_of", 0),
                         "headline_off": t.get("headline", "supported") != "supported",
                         "relies": bool(t.get("relies_on")),
+                        "tilt": {coverage.actor_key(k): v for k, v in (t.get("tilt") or {}).items()} or None,
+                        "tilt_rel": {coverage.actor_key(k): v for k, v in (t.get("tilt_rel") or {}).items()} or None,
                         "instrument": instrument})
     return out
 
@@ -185,9 +188,12 @@ def main():
         print(f"  {sum(v == 'full' for v in result.values())} of {len(result)} full texts "
               f"({round(time.monotonic() - t0)} s)", flush=True)
 
-    read_coverage(items, stories, a.qwen, bodies, a.workers)
+    import decoder
+    inst = instrument(a.qwen)
+    dec = decoder.load(a.country, inst) or decoder.run(a.country, a.qwen, inst)  # the reader's own lean, once per instrument
+    read_coverage(items, stories, a.qwen, bodies, a.workers, dec)
     (run_dir / "lab-traits.json").write_text(json.dumps(
-        {"articles": traits_rows(items, stories, bodies, date, instrument(a.qwen))}, ensure_ascii=False), encoding="utf-8")
+        {"articles": traits_rows(items, stories, bodies, date, inst)}, ensure_ascii=False), encoding="utf-8")
     (run_dir / "lab-stories.json").write_text(json.dumps({"stories": stories}, ensure_ascii=False, indent=1,
                                                          default=list), encoding="utf-8")
     e.CFG.out = ROOT / OUT[a.country]

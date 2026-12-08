@@ -18,27 +18,30 @@ SAME_TEXT = 0.85  # text similarity above which two articles are one source (a w
 
 CLAIM = {"type": "object", "properties": {
     "text": {"type": "string"}, "voice": {"type": "string", "enum": ["attributed", "own"]},
-    "contested": {"type": "boolean"}}, "required": ["text", "voice", "contested"]}
+    "contested": {"type": "boolean"}, "favours": {"type": "integer"}},
+    "required": ["text", "voice", "contested", "favours"]}
 ARTICLE = {"type": "object", "properties": {
     "id": {"type": "integer"}, "kind": {"type": "string", "enum": ["news", "opinion", "analysis"]},
     "lead": {"type": "string"}, "lead_fact": {"type": "integer"}, "claims": {"type": "array", "items": CLAIM},
-    "loaded": {"type": "array", "items": {"type": "string"}},
+    "loaded": {"type": "array", "items": {"type": "object", "properties": {
+        "text": {"type": "string"}, "against": {"type": "integer"}}, "required": ["text", "against"]}},
     "sources": {"type": "array", "items": {"type": "object", "properties": {
         "name": {"type": "string"}, "primary": {"type": "boolean"}, "side": {"type": "integer"}},
         "required": ["name", "primary", "side"]}},
     "headline": {"type": "string", "enum": ["supported", "overstated", "contradicted"]}},
     "required": ["id", "kind", "lead", "lead_fact", "claims", "loaded", "sources", "headline"]}
-# Facts and sides come before articles (the grammar follows property order), so each article's
-# lead_fact and each source's side can name one already listed.
+# Sides, then facts, then articles (the grammar follows property order), so a fact's favours, an
+# article's lead_fact and a source's side can name one already listed.
 SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "items": {"type": "object", "properties": {
     "story": {"type": "integer"},
-    "facts": {"type": "array", "items": {"type": "object", "properties": {
-        "n": {"type": "integer"}, "fact": {"type": "string"}, "ids": {"type": "array", "items": {"type": "integer"}}},
-        "required": ["n", "fact", "ids"]}},
     "sides": {"type": "array", "items": {"type": "object", "properties": {
-        "n": {"type": "integer"}, "side": {"type": "string"}}, "required": ["n", "side"]}},
+        "n": {"type": "integer"}, "side": {"type": "string"}, "actor": {"type": "string"}},
+        "required": ["n", "side", "actor"]}},
+    "facts": {"type": "array", "items": {"type": "object", "properties": {
+        "n": {"type": "integer"}, "fact": {"type": "string"}, "ids": {"type": "array", "items": {"type": "integer"}},
+        "favours": {"type": "integer"}}, "required": ["n", "fact", "ids", "favours"]}},
     "articles": {"type": "array", "items": ARTICLE}},
-    "required": ["story", "facts", "sides", "articles"]}}}, "required": ["stories"]}
+    "required": ["story", "sides", "facts", "articles"]}}}, "required": ["stories"]}
 
 
 # The URL settles what the model may misread: a column under /opinion/ is opinion however it reads.
@@ -105,7 +108,13 @@ def ask(url, payload):
     """One call: payload is a list of {"story": n, "articles": [{"id", "outlet", "title", "description"}]},
     our own summary as id 0 (outlet "Digest")."""
     prompt = PROMPT.read_text(encoding="utf-8").format(stories=json.dumps(payload, ensure_ascii=False))
-    return e.qwen(url, prompt, SCHEMA, temperature=0.2)
+    answer = e.qwen(url, prompt, SCHEMA, temperature=0.2)
+    for st in answer:  # loaded words stay a list of words; whom each is against goes alongside
+        for a in st.get("articles", []):
+            words = a.get("loaded", [])
+            a["loaded"] = [w["text"] if isinstance(w, dict) else w for w in words]
+            a["loaded_against"] = [w.get("against", 0) if isinstance(w, dict) else 0 for w in words]
+    return answer
 
 
 def encoders(arts):
@@ -174,7 +183,90 @@ def off_lead(s):
     return round(1 - s["lead_agree"] / s["lead_of"], 2) if s["lead_with"] and s["lead_of"] >= 2 else None
 
 
-def story_coverage(items, st, payload, answer, bodies):
+def actor_key(name):
+    """One actor however it's written: lower case, no leading "the", punctuation as spaces."""
+    return _norm(name)
+
+
+def tilt(answer, groups):
+    """Direction: per payload id (0 = our Digest), how its choices lean toward each actor in a story
+    with two or more sides. Each side starts at 0; the fact it leads with counts +1 for the side
+    that fact helps; each shared fact it leaves out (carried by two or more other sources), -1 for
+    the side it helps; each side it quotes, +1; each contested claim in its own voice, +1 for the
+    side it helps; each loaded word, -1 for the side it's against. Centred on the sides' mean, so
+    only the lean between them counts, and keyed by actor (sides of one actor add up).
+    "tilt": that lean; "tilt_rel": minus the mean lean of the story's other independent sources
+    (None with none). Raw readings: decoder.py measures how much of a lean is the reader's own."""
+    sides = {x["n"]: actor_key(x.get("actor") or x["side"]) for x in answer.get("sides", [])}
+    if len(sides) < 2:
+        return {}
+    facts = {f["n"]: f for f in answer["facts"]}
+    group_of = {aid: n for n, g in enumerate(groups) for aid in g}
+    carried = {n: {group_of[x] for x in f["ids"] if x in group_of} for n, f in facts.items()}
+    lean = {}
+    for a in answer["articles"]:
+        aid, score = a["id"], {n: 0 for n in sides}
+        mine = group_of.get(aid)
+
+        def add(n, v):
+            if n in score:
+                score[n] += v
+        lf = facts.get(a.get("lead_fact"))
+        if lf:
+            add(lf.get("favours", 0), 1)
+        for n, c in carried.items():
+            has = aid in facts[n]["ids"] if mine is None else mine in c
+            if len(c - {mine}) >= 2 and not has:
+                add(facts[n].get("favours", 0), -1)
+        for n in {src.get("side", 0) for src in a["sources"]}:
+            add(n, 1)
+        for c in own_contested(a):
+            add(c.get("favours", 0), 1)
+        for n in a.get("loaded_against", []):
+            add(n, -1)
+        mean = sum(score.values()) / len(score)
+        by_actor = {}
+        for n, v in score.items():
+            by_actor[sides[n]] = round(by_actor.get(sides[n], 0) + v - mean, 2)
+        lean[aid] = by_actor
+    reps = [next((x for x in g if x in lean), None) for g in groups]
+    out = {}
+    for aid, mine_lean in lean.items():
+        others = [lean[r] for n, r in enumerate(reps) if r is not None and n != group_of.get(aid)]
+        rel = {k: round(v - sum(o.get(k, 0) for o in others) / len(others), 2) for k, v in mine_lean.items()} if others else None
+        out[aid] = {"tilt": mine_lean, "tilt_rel": rel}
+    return out
+
+
+def corrected(t, decoder):
+    """A tilt with the reader's own measured lean taken off (decoder.py): actors the mirror test
+    measured get their offset subtracted; a lean within the reader's floor (its largest measured
+    offset) is indistinguishable from the reader and shown as 0."""
+    if not t:
+        return t
+    import decoder as d
+    floor = decoder["floor"]
+    out = {}
+    for k, v in t.items():
+        v = v - d.offset_for(k, decoder)
+        out[k] = round(v, 2) if abs(v) > floor else 0
+    return out
+
+
+def field_tilt(lean, groups):
+    """How the story's coverage as a whole leans: the mean of the independent sources' own leans,
+    with the reader's taken off. What a lean relative to the field can't show: a field that all
+    leans one way. None when there's no direction."""
+    reps = [next((x for x in g if x in lean), None) for g in groups]
+    tilts = [lean[r]["tilt"] for r in reps if r is not None and lean[r].get("tilt")]
+    if not tilts:
+        return None
+    keys = {k for t in tilts for k in t}
+    out = {k: round(sum(t.get(k, 0) for t in tilts) / len(tilts), 2) for k in keys}
+    return {k: v for k, v in out.items() if v} or None
+
+
+def story_coverage(items, st, payload, answer, bodies, decoder=None):
     """The published form: per article (by item id) its traits, with what it led with and the shared
     facts it left out (salience); per story our own summary's traits, read the same way, the facts
     only one source has (by outlet name), the outlets that ran the same text, and the story's sides
@@ -196,10 +288,18 @@ def story_coverage(items, st, payload, answer, bodies):
                 "sides_named": [x["side"] for x in sorted(sides, key=lambda x: x["n"])
                                 if of and x["n"] in {src.get("side") for src in t["sources"]}]}
     sal = salience(answer, groups)
+    lean = {}
+    if decoder:  # direction only once the reader's own lean has been measured for this instrument
+        for aid, t in tilt(answer, groups).items():
+            # The reader's lean is the same for every article, so it cancels in the lean relative
+            # to the field; only the article's own lean needs it taken off.
+            named = {actor_key(x.get("actor") or x["side"]): x.get("actor") or x["side"] for x in sides}
+            lean[aid] = {k: {named.get(a, a): v for a, v in vals.items()} if vals else vals
+                         for k, vals in (("tilt", corrected(t["tilt"], decoder)), ("tilt_rel", t["tilt_rel"]))}
     articles = {}
     for aid, i in item_of.items():
         if aid in by_id:
-            articles[i] = traits(by_id[aid], items[i].get("link"), wire_of(items[i]) or items[i]["outlet"]) | sal.get(aid, {}) | {
+            articles[i] = traits(by_id[aid], items[i].get("link"), wire_of(items[i]) or items[i]["outlet"]) | sal.get(aid, {}) | lean.get(aid, {}) | {
                 "read": "body" if items[i].get("link") in bodies else "lead"}
     only = []
     for f in answer["facts"]:
@@ -208,8 +308,10 @@ def story_coverage(items, st, payload, answer, bodies):
             only.append({"fact": f["fact"], "outlets": list(dict.fromkeys(items[item_of[x]]["outlet"] for x in ids))})
     ours = by_id.get(0)
     return {"articles": articles,
-            "digest": {"claims": [c["text"] for c in own_contested(ours)], "loaded": ours["loaded"]} | sal.get(0, {})
+            "digest": {"claims": [c["text"] for c in own_contested(ours)], "loaded": ours["loaded"]} | sal.get(0, {}) | lean.get(0, {})
             if ours else None,
             "only": only,
             "same": [[items[item_of[x]]["outlet"] for x in g] for g in groups if len(g) > 1],
-            "sides": [x["side"] for x in sorted(sides, key=lambda x: x["n"])] if len(sides) >= 2 else []}
+            "sides": [x["side"] for x in sorted(sides, key=lambda x: x["n"])] if len(sides) >= 2 else [],
+            "field_tilt": field_tilt(lean, groups),
+            "decoder": {"measured": decoder["measured"], "floor": decoder["floor"]} if decoder and lean else None}
