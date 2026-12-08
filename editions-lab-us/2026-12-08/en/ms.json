@@ -1,0 +1,353 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "ms",
+ "name": "Mississippi",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Reeves calls Mississippi special session to redraw legislative maps",
+   "summary": "Mississippi Gov. Tate Reeves has called lawmakers into a special session this week to redraw the state's legislative maps ahead of the 2027 elections, when every seat in the state House and Senate will be on the ballot.",
+   "articles": [
+    {
+     "outlet": "Mississippi Today",
+     "author": "Taylor Vance",
+     "title": "Gov. Reeves calls special session for legislative redistricting",
+     "link": "https://mississippitoday.org/2026/12/07/gov-reeves-calls-special-session-for-legislative-redistricting/?utm_medium=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cdn.mississippitoday.org/uploads/2026/12/02120626/3X0A1995-scaled.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Reeves calls special session for redistricting",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Gov. Tate Reeves called a special session to redraw legislative maps.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Republican Party of Mississippi": 0.54,
+       "Democratic Party of Mississippi": -0.5
+      },
+      "tilt_rel": {
+       "Republican Party of Mississippi": 0.0,
+       "Democratic Party of Mississippi": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "NBC News",
+     "author": "Jane C. Timm",
+     "title": "Mississippi governor asks lawmakers to draw new legislative maps ahead of 2027 elections",
+     "link": "https://www.nbcnews.com/politics/elections/mississippi-governor-new-state-legislative-maps-2027-election-rcna613392",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-Tate-Reeves-vsb-1621-2f5852.jpg",
+     "image_credit": "Brandon Bell",
+     "coverage": {
+      "kind": "news",
+      "lead": "Reeves asks for new maps ahead of 2027 elections",
+      "claims": [
+       "The new Supreme Court lines could give the GOP a boost.",
+       "The Louisiana v. Callais ruling limited how race is used in redistricting.",
+       "The ruling and Trump's push led several Republican states to implement new maps."
+      ],
+      "loaded": [
+       "aggressive push"
+      ],
+      "sources": [
+       {
+        "name": "Tate Reeves",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "U.S. Supreme Court",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Scott Colom",
+        "primary": false,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Mississippi Republicans controlling the state government",
+       "Mississippi Democrats"
+      ],
+      "lead_with": "Gov. Tate Reeves called a special session to redraw legislative maps.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Republican Party of Mississippi": 0.54,
+       "Democratic Party of Mississippi": -0.5
+      },
+      "tilt_rel": {
+       "Republican Party of Mississippi": 0.0,
+       "Democratic Party of Mississippi": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Gov. Tate Reeves called a special session to redraw legislative maps.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": [],
+     "tilt": {
+      "Republican Party of Mississippi": 0.54,
+      "Democratic Party of Mississippi": -0.5
+     },
+     "tilt_rel": {
+      "Republican Party of Mississippi": 0.0,
+      "Democratic Party of Mississippi": 0.0
+     }
+    },
+    "only": [
+     {
+      "fact": "The session is scheduled for this week, beginning Wednesday afternoon.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "All state House and Senate seats are on the ballot in 2027.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "This is the second redistricting session Reeves has called in two weeks.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "The Legislature last week passed new state Supreme Court district lines.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "The new Supreme Court lines could give the GOP a boost.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Reeves left open the possibility of redrawing congressional boundaries.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Reeves said the call is limited to legislative redistricting, not congressional.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "The Supreme Court's Louisiana v. Callais ruling limited how race is used in redistricting.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Mississippi has one Black-majority, Democratic-held district represented by Rep. Bennie Thompson.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Several Republican-controlled states implemented new maps ahead of midterms.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Democrats in several states are considering redistricting responses before 2028.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Maryland voters approved a redistricting measure in November.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "New York lawmakers began a constitutional amendment process for new maps.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Wisconsin Democrats are eyeing a potential congressional map redraw.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Virginia lawmakers are weighing another redistricting push after a failed effort.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Mississippi's statewide elections are in November 2027.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Republicans hold sizable majorities in both legislative chambers.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Reeves cannot run again due to term limits.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Scott Colom became the first Democrat to win a Mississippi Senate seat in over four decades.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Protesters gathered outside the Capitol during a prior redistricting session.",
+      "outlets": [
+       "Mississippi Today"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Mississippi Republicans controlling the state government",
+     "Mississippi Democrats"
+    ],
+    "field_tilt": {
+     "Republican Party of Mississippi": 0.54,
+     "Democratic Party of Mississippi": -0.5
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Foster youth dispute Mississippi's claim that child welfare system is safe",
+   "summary": "Mississippi's foster care system has been under federal oversight linked to a class action lawsuit for nearly two decades after children who lived in the system said it endangered their lives. In May, state government leaders said it was time for that oversight to end, but foster children who have lived in the system say it remains unsafe.",
+   "articles": [
+    {
+     "outlet": "Mississippi Today",
+     "author": "Allen Siegler",
+     "title": "Mississippi’s child protection department says it’s safe for children. Foster children who’ve lived in it disagree.",
+     "link": "https://mississippitoday.org/2026/12/07/mississippis-child-protection-department-says-its-safe-for-children-foster-children-whove-lived-in-it-disagree/?utm_medium=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cdn.mississippitoday.org/uploads/2026/12/04180430/MT-FosterCare-Oversights-FeatImage-Story1-v6.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Over 80% of Mississippi third graders pass state reading assessment",
+   "summary": "More than 80% of Mississippi third graders passed the state reading assessment, with no progression or regression from prior results.",
+   "articles": [
+    {
+     "outlet": "Mississippi Today",
+     "author": "Devna Bose",
+     "title": "No progression, no regression: More than 80% of third graders pass state reading assessment",
+     "link": "https://mississippitoday.org/2026/12/07/third-grade-reading-gate-scores/?utm_medium=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cdn.mississippitoday.org/uploads/2026/06/21222014/Summer-Reading3.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Labor",
+   "headline": "Teachers say rising costs swallow up Mississippi's $2,000 raise",
+   "summary": "Mississippi teachers say rising costs and higher insurance premiums are eating up the $2,000 raise they received.",
+   "articles": [
+    {
+     "outlet": "Mississippi Today",
+     "author": "Devna Bose",
+     "title": "Mississippi teachers say rising costs and higher insurance premiums are eating up their $2k raise",
+     "link": "https://mississippitoday.org/2026/12/07/mississippi-teachers-health-premiums/?utm_medium=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cdn.mississippitoday.org/uploads/2025/11/21225222/3X0A2521.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Canton charter school thrown back into limbo by appeal",
+   "summary": "A charter school in Canton is back in limbo because of an appeal.",
+   "articles": [
+    {
+     "outlet": "Mississippi Today",
+     "author": "Leonardo Bevilacqua",
+     "title": "Canton charter school back in limbo because of appeal",
+     "link": "https://mississippitoday.org/2026/12/07/canton-charter-school-back-in-limbo-because-of-appeal/?utm_medium=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cdn.mississippitoday.org/uploads/2026/05/21223146/3X0A9718.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

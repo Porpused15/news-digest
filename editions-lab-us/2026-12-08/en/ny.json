@@ -1,0 +1,851 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "ny",
+ "name": "New York",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Hochul proposes tax hikes on businesses and the wealthy to fund free childcare",
+   "summary": "Gov. Kathy Hochul says she will raise taxes on large companies and wealthy residents to pay for an expansive free child care program across the state, a move that embraces a push from Mayor Zohran Mamdani. Mamdani is maintaining his own call for tax hikes beyond Hochul's proposal, saying the money would go toward fast and free buses, childcare and more.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Walter Wuthmann, Jon Campbell",
+     "title": "Hochul says she’ll raise taxes on New York businesses and the wealthy to fund free childcare",
+     "link": "https://gothamist.com/news/hochul-says-shell-raise-taxes-on-new-york-businesses-and-the-wealthy-to-fund-free-child-care",
+     "angle": "Details the proposal: increasing corporate taxes and reducing the amount high earners can write off.",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/51438358015_a64f70551d_k.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Hochul pitches tax plan for $3B childcare fund",
+      "claims": [
+       "Hochul has long resisted calls from her party's left to raise taxes",
+       "Hochul signed onto pied-à-terre tax to close city budget gap"
+      ],
+      "loaded": [
+       "something of a reversal"
+      ],
+      "sources": [
+       {
+        "name": "Gov. Kathy Hochul",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "New York Post op-ed by Hochul",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Mayor Zohran Mamdani",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Council Speaker Julie Menin",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "State Sen. Shelley Mayer",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Rebecca Bailin, New Yorkers United for Child Care",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Emily Eisner, Fiscal Policy Institute",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Andrew Rein, Citizens Budget Commission",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Gov. Hochul and her childcare tax plan",
+       "Mayor Mamdani and progressives wanting more taxes",
+       "Fiscally conservative critics of tax increases"
+      ],
+      "lead_with": "Hochul proposes raising taxes on large companies and wealthy residents",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 14,
+      "left_out": [
+       "Mamdani will rally Tuesday at Kings Theatre for more tax hikes",
+       "Mamdani proposes 2-point income tax hike on earners $1M-$2.5M",
+       "Mamdani proposes 3-point income tax hike on earners over $2.5M",
+       "Mamdani also proposes hikes to city corporate and business taxes",
+       "Mamdani thanked Hochul as a 'steadfast partner'"
+      ],
+      "tilt": {
+       "Government of New York State": -0.67,
+       "New York City Mayor Zohran Mamdani": -0.67,
+       "Citizens Budget Commission": 1.29
+      },
+      "tilt_rel": {
+       "Government of New York State": 3.75,
+       "New York City Mayor Zohran Mamdani": -4.0,
+       "Citizens Budget Commission": 0.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "City & State",
+     "author": "Annie McDonough",
+     "title": "Mamdani will call for tax hikes beyond Hochul’s",
+     "link": "https://www.cityandstateny.com/policy/2026/12/mamdani-will-call-tax-hikes-beyond-hochuls/417622/",
+     "angle": "Focuses on Mamdani's plan to go further than Hochul and where the two disagree.",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/07/55443106085_092fc716ff_3k/large.jpg",
+     "image_credit": "Ed Reed/Mayoral Photography Office",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mamdani to call for tax hikes beyond Hochul's",
+      "claims": [
+       "Mamdani calls for state to increase taxes on NYC residents earning over $1M",
+       "Mamdani also calls for hike on most profitable corporations",
+       "Mamdani's counter-proposal calls for 2-point hike on $1M-$2.5M earners",
+       "Mamdani's counter-proposal calls for 3-point hike on earners over $2.5M",
+       "Mamdani also calls for hikes to city Business Corporation Tax and UBT",
+       "Mamdani claimed victory on pied-à-terre tax"
+      ],
+      "loaded": [
+       "That's good, but not enough",
+       "stuffed with tea leaves"
+      ],
+      "sources": [
+       {
+        "name": "Gov. Kathy Hochul",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Mayor Zohran Mamdani",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "New York City Hall",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [
+       "THE CITY"
+      ],
+      "sides_named": [
+       "Gov. Hochul and her childcare tax plan",
+       "Mayor Mamdani and progressives wanting more taxes"
+      ],
+      "lead_with": "Mamdani will rally Tuesday at Kings Theatre for more tax hikes",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 15,
+      "left_out": [
+       "Hochul announced the plan in a New York Post op-ed",
+       "Hochul had long resisted calls from her party's left to raise taxes",
+       "Hochul cited federal tax cuts under Trump as justification",
+       "Mamdani said plan brings them closer to free childcare",
+       "Rebecca Bailin of New Yorkers United for Child Care called it a watershed moment",
+       "Fiscal Policy Institute supported the proposal",
+       "Citizens Budget Commission called the tax increases 'disappointing'",
+       "CBC's Rein said the hikes pose less risk than other proposals",
+       "Hochul and Mamdani launched a free childcare program in January",
+       "Hochul imposed a pied-à-terre tax on luxury second homes"
+      ],
+      "tilt": {
+       "Government of New York State": -5.67,
+       "New York City Mayor Zohran Mamdani": 5.33,
+       "Citizens Budget Commission": 0
+      },
+      "tilt_rel": {
+       "Government of New York State": -2.5,
+       "New York City Mayor Zohran Mamdani": 3.5,
+       "Citizens Budget Commission": -1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Gothamist",
+     "author": "Brigid Bergin",
+     "title": "Mayor Mamdani wants more taxes on the rich, even after Gov. Hochul’s pledge",
+     "link": "https://gothamist.com/news/mayor-mamdani-wants-more-taxes-on-the-rich-even-after-gov-hochuls-pledge",
+     "angle": "Mamdani's own plans for the revenue, including fast and free buses.",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/55600254964_504ce053a9_o.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mamdani demands more taxes on the rich after Hochul",
+      "claims": [
+       "Mamdani proposes new tax increases on wealthiest businesses and individuals",
+       "Mamdani's call puts him on a collision course with Hochul administration",
+       "Mamdani seeks 2-point income tax hike on earners over $1M",
+       "Mamdani seeks 3-point income tax hike on earners over $2.5M",
+       "Mamdani proposes 2-point increase in city top business corporate tax",
+       "Proposal adds 1 point to unincorporated businesses over $1M income"
+      ],
+      "loaded": [
+       "reeling from the killing",
+       "vocal base of supporters"
+      ],
+      "sources": [
+       {
+        "name": "Mayor Zohran Mamdani",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Mamdani administration",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "State Sen. Kristen Gonzalez",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Aaron Eisenberg, UAW political director",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Fiscal Policy Institute",
+        "primary": false,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Mayor Mamdani and progressives wanting more taxes"
+      ],
+      "lead_with": "Mamdani will rally Tuesday at Kings Theatre for more tax hikes",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 15,
+      "left_out": [
+       "Hochul announced the plan in a New York Post op-ed",
+       "Corporate tax rate would rise 1 point for businesses over $10M income",
+       "Would reduce pass-through entity tax credit for earners over $2M",
+       "Hochul had long resisted calls from her party's left to raise taxes",
+       "Hochul cited federal tax cuts under Trump as justification",
+       "Mamdani thanked Hochul as a 'steadfast partner'",
+       "Mamdani said plan brings them closer to free childcare",
+       "Rebecca Bailin of New Yorkers United for Child Care called it a watershed moment",
+       "Citizens Budget Commission called the tax increases 'disappointing'",
+       "CBC's Rein said the hikes pose less risk than other proposals",
+       "Hochul and Mamdani launched a free childcare program in January",
+       "Hochul imposed a pied-à-terre tax on luxury second homes"
+      ],
+      "tilt": {
+       "Government of New York State": -6.0,
+       "New York City Mayor Zohran Mamdani": 5.0,
+       "Citizens Budget Commission": 0.96
+      },
+      "tilt_rel": {
+       "Government of New York State": -2.92,
+       "New York City Mayor Zohran Mamdani": 3.08,
+       "Citizens Budget Commission": -0.17
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "ABC News",
+     "author": "",
+     "title": "New York governor wants to raise taxes on big businesses and the wealthy to pay for free child care",
+     "link": "https://abcnews.com/Politics/wireStory/new-york-governor-raise-taxes-big-businesses-wealthy-138733472",
+     "angle": "ABC News' account of Hochul's proposal and its connection to Mamdani's push.",
+     "also_in": [],
+     "image": "https://s.abcnews.com/images/US/wirestory_f02eddb22d1b83266b367c2e84db4801_4x3_384.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Hochul wants tax hikes to fund free childcare",
+      "claims": [
+       "Plan embraces a push from Mamdani and his liberal allies",
+       "Hochul has been wary of supporting a blanket income tax hike",
+       "Hochul tries to appease liberals and moderates concerned about high taxes",
+       "Many Republicans have begun embracing childcare investments",
+       "Trump said country couldn't afford childcare when fighting wars",
+       "Hochul under heavy pressure from Mamdani and progressives"
+      ],
+      "loaded": [
+       "notoriously high taxes",
+       "ascendant progressive"
+      ],
+      "sources": [
+       {
+        "name": "Gov. Kathy Hochul",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "New York Post op-ed by Hochul",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Mayor Zohran Mamdani",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "AP-NORC poll",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Child Care Aware of America",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Andrew Rein, Citizens Budget Commission",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "Associated Press"
+      ],
+      "sides_named": [
+       "Gov. Hochul and her childcare tax plan",
+       "Mayor Mamdani and progressives wanting more taxes",
+       "Fiscally conservative critics of tax increases"
+      ],
+      "lead_with": "Hochul proposes raising taxes on large companies and wealthy residents",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 16,
+      "left_out": [
+       "Mamdani will rally Tuesday at Kings Theatre for more tax hikes",
+       "Mamdani proposes 2-point income tax hike on earners $1M-$2.5M",
+       "Mamdani proposes 3-point income tax hike on earners over $2.5M",
+       "Mamdani also proposes hikes to city corporate and business taxes",
+       "Rebecca Bailin of New Yorkers United for Child Care called it a watershed moment",
+       "Fiscal Policy Institute supported the proposal",
+       "Hochul imposed a pied-à-terre tax on luxury second homes"
+      ],
+      "tilt": {
+       "Government of New York State": -0.67,
+       "New York City Mayor Zohran Mamdani": -0.67,
+       "Citizens Budget Commission": 1.29
+      },
+      "tilt_rel": {
+       "Government of New York State": 3.75,
+       "New York City Mayor Zohran Mamdani": -4.0,
+       "Citizens Budget Commission": 0.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "City & State",
+     "author": "Kate Lisa",
+     "title": "Not for the first time, Hochul proposes targeted tax increases",
+     "link": "https://www.cityandstateny.com/policy/2026/12/not-first-time-hochul-proposes-targeted-tax-increases/417601/",
+     "angle": "Context on Hochul's history of proposing targeted tax increases after saying she wouldn't.",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/07/55694357530_51ecbe36af_k/large.jpg",
+     "image_credit": "Mike Groll/Office of Governor Kathy Hochul",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "Hochul's tax pledge proved pliable, again",
+      "claims": [
+       "Hochul has resisted broad income, capital gains, or wealth taxes",
+       "Hochul has a pattern of raising taxes indirectly",
+       "Hochul teamed with Mamdani on pied-à-terre tax",
+       "Hochul signed off on increasing MTA payroll tax on large employers",
+       "Hochul extended pandemic-era tax increases on wealthy and corporations",
+       "Hochul argues federal tax breaks justify her proposal",
+       "Democratic socialists see the plan as a victory but insufficient",
+       "Business leaders expected to criticize the plan",
+       "CBC opposes Hochul's proposed tax increases"
+      ],
+      "loaded": [
+       "a little more pliable than her rhetoric suggested",
+       "raised eyebrows",
+       "steep criticism"
+      ],
+      "sources": [
+       {
+        "name": "Gov. Kathy Hochul",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "NBC4 interview with Hochul",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Bruce Blakeman",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "New York Post op-ed by Hochul",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Rebecca Bailin, New Yorkers United for Childcare",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "5BORO Institute study",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Trip Yang, Democratic strategist",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Gustavo Gordillo, NYC DSA",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Citizens Budget Commission",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Gov. Hochul and her childcare tax plan",
+       "Mayor Mamdani and progressives wanting more taxes",
+       "Fiscally conservative critics of tax increases"
+      ],
+      "lead_with": "Hochul promised no tax increases a week before the election",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 18,
+      "left_out": [
+       "Mamdani will rally Tuesday at Kings Theatre for more tax hikes",
+       "Mamdani proposes 2-point income tax hike on earners $1M-$2.5M",
+       "Mamdani proposes 3-point income tax hike on earners over $2.5M",
+       "Mamdani also proposes hikes to city corporate and business taxes",
+       "Mamdani thanked Hochul as a 'steadfast partner'",
+       "Mamdani said plan brings them closer to free childcare",
+       "Fiscal Policy Institute supported the proposal",
+       "CBC's Rein said the hikes pose less risk than other proposals",
+       "Hochul and Mamdani launched a free childcare program in January"
+      ],
+      "tilt": {
+       "Government of New York State": -5.33,
+       "New York City Mayor Zohran Mamdani": 3.67,
+       "Citizens Budget Commission": 1.63
+      },
+      "tilt_rel": {
+       "Government of New York State": -2.08,
+       "New York City Mayor Zohran Mamdani": 1.42,
+       "Citizens Budget Commission": 0.67
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "The move embraces a push from Mayor Mamdani"
+     ],
+     "loaded": [],
+     "lead_with": "Hochul proposes raising taxes on large companies and wealthy residents",
+     "lead_agree": 2,
+     "lead_of": 5,
+     "shared": 20,
+     "left_out": [
+      "Hochul announced the plan in a New York Post op-ed",
+      "Plan would raise over $3 billion annually for childcare",
+      "Corporate tax rate would rise 1 point for businesses over $10M income",
+      "Would reduce pass-through entity tax credit for earners over $2M",
+      "Hochul had long resisted calls from her party's left to raise taxes",
+      "Hochul cited federal tax cuts under Trump as justification",
+      "Mamdani will rally Tuesday at Kings Theatre for more tax hikes",
+      "Mamdani proposes 2-point income tax hike on earners $1M-$2.5M",
+      "Mamdani proposes 3-point income tax hike on earners over $2.5M",
+      "Mamdani also proposes hikes to city corporate and business taxes",
+      "Mamdani thanked Hochul as a 'steadfast partner'",
+      "Mamdani said plan brings them closer to free childcare",
+      "Rebecca Bailin of New Yorkers United for Child Care called it a watershed moment",
+      "Fiscal Policy Institute supported the proposal",
+      "Citizens Budget Commission called the tax increases 'disappointing'",
+      "CBC's Rein said the hikes pose less risk than other proposals",
+      "Hochul and Mamdani launched a free childcare program in January",
+      "Hochul imposed a pied-à-terre tax on luxury second homes"
+     ],
+     "tilt": {
+      "Government of New York State": -4.33,
+      "New York City Mayor Zohran Mamdani": 0,
+      "Citizens Budget Commission": 4.63
+     },
+     "tilt_rel": {
+      "Government of New York State": -0.66,
+      "New York City Mayor Zohran Mamdani": -2.86,
+      "Citizens Budget Commission": 3.54
+     }
+    },
+    "only": [
+     {
+      "fact": "Hochul had previously rejected a similar pass-through entity tax proposal",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani proposed a similar pass-through entity tax change in April",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani's proposals estimated to generate over $8 billion annually",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Sen. Shelley Mayer said Democrats support the tax proposal",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul promised no tax increases a week before the election",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Hochul's opponent Blakeman warned she would raise taxes if reelected",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Hochul has a pattern of raising taxes indirectly",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Hochul extended pandemic-era tax increases on wealthy and corporations",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Hochul told reporters Oct. 19 she would do whatever it takes for childcare",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "5BORO Institute study found universal childcare could generate $6.5B/year",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Democratic strategist Trip Yang called Hochul politically astute",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Democratic socialists see the plan as a victory but insufficient",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Gustavo Gordillo of NYC DSA said Hochul learned from the election",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Business leaders expected to criticize the plan",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Plan needs approval from state lawmakers",
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "fact": "Corporate tax increase would hit about 1,400 businesses, less than 1% of filers",
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "fact": "Polling shows majority of Americans support government help with childcare",
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "fact": "New York has some of the most expensive childcare in the nation",
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "fact": "Average childcare cost nearly $15,000/year for a 4-year-old",
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "fact": "Infant childcare averaged over $20,000/year",
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "fact": "New Mexico began expanding childcare subsidy in 2020",
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "fact": "Trump said the country couldn't afford childcare when fighting wars",
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "fact": "Tax the Rich campaign led by NYC DSA chapter and UAW",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani's proposals require approval in Albany",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "99% of city residents would not see tax increases under Mamdani plan",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul is a centrist Democrat",
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "fact": "Hochul signed onto pied-à-terre tax to close city budget gap",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani's plan also includes free buses and higher wages for city workers",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul's plan combines $3B new revenue with $1B Wall Street revenues and $4.5B existing spending",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Money would be available starting in 2028",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul lost to Blakeman? No—Blakeman lost to Hochul by 20 points",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Hochul said she'd be open to targeted tax increases for childcare in recent days",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani claimed victory on pied-à-terre tax during 2026 session",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Nearly 40% of income goes to top 1% in NYC; 2 million live below poverty",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Hochul committed to funding city childcare for two years using existing revenues",
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "fact": "Hochul under heavy pressure from Mamdani and progressives",
+      "outlets": [
+       "ABC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Gov. Hochul and her childcare tax plan",
+     "Mayor Mamdani and progressives wanting more taxes",
+     "Fiscally conservative critics of tax increases"
+    ],
+    "field_tilt": {
+     "Citizens Budget Commission": 1.03,
+     "Government of New York State": -3.67,
+     "New York City Mayor Zohran Mamdani": 2.53
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Who might run against Schumer if Ocasio-Cortez doesn't?",
+   "summary": "If Rep. Alexandria Ocasio-Cortez does not enter the race for Sen. Charles Schumer's seat, the Democratic field may be crowded, The New York Times reports.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Tim Balk",
+     "title": "Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.",
+     "link": "https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html",
+     "angle": "",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07pol-schumer-seat-bckw/07pol-schumer-seat-bckw-mediumSquareAt3X.jpg",
+     "image_credit": "Kenny Holston/The New York Times"
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Albany exit interviews reflect on departing lawmakers' records",
+   "summary": "Five outgoing New York state lawmakers reflected on their time in office in exit interviews with City & State, including Deborah Glick, Crystal Peoples-Stokes, William Barclay, William Magnarelli and Steven Raga.",
+   "articles": [
+    {
+     "outlet": "City & State",
+     "author": "Rebecca C. Lewis",
+     "title": "Exit Interview: Deborah Glick broke new ground for LGBTQ+ lawmakers",
+     "link": "https://www.cityandstateny.com/personality/2026/12/exit-interview-deborah-glick-broke-new-ground-lgbtq-lawmakers/417623/",
+     "angle": "Glick on breaking ground for LGBTQ+ lawmakers and her environmental record.",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/07/GettyImages_2275873659/large.jpg",
+     "image_credit": "Will Waldron/Albany Times Union via Getty Images"
+    },
+    {
+     "outlet": "City & State",
+     "author": "Kate Lisa",
+     "title": "Exit interview: Crystal Peoples-Stokes made her mark on Albany",
+     "link": "https://www.cityandstateny.com/personality/2026/12/exit-interview-crystal-peoples-stokes-made-her-mark-albany/417613/",
+     "angle": "Peoples-Stokes on her last legislative session as Assembly majority leader.",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/07/55164244188_5fa750e5f3_b_headline/large.jpg",
+     "image_credit": "NYS Assembly"
+    },
+    {
+     "outlet": "City & State",
+     "author": "Kate Lisa",
+     "title": "Exit interview: William Barclay on passing the baton",
+     "link": "https://www.cityandstateny.com/personality/2026/12/exit-interview-william-barclay-passing-baton/417615/",
+     "angle": "Barclay on his departure as former Assembly minority leader and the end of an era for the GOP in Albany.",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/07/GettyImages_2259049982_headline/large.jpg",
+     "image_credit": "Will Waldron/Albany Times Union via Getty Images"
+    },
+    {
+     "outlet": "City & State",
+     "author": "Emily Wilson",
+     "title": "Exit Interview: William Magnarelli gives voters a civics lesson",
+     "link": "https://www.cityandstateny.com/personality/2026/12/exit-interview-william-magnarelli-gives-voters-civics-lesson/417624/",
+     "angle": "Magnarelli on 28 years in office and losing by 107 votes to a democratic socialist challenger.",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/07/William_Magnarelli_Laura_Pinckney/large.jpg",
+     "image_credit": "Laura Pinckney"
+    },
+    {
+     "outlet": "City & State",
+     "author": "Nila Roper",
+     "title": "Exit Interview: Steven Raga is at peace with leaving elected office",
+     "link": "https://www.cityandstateny.com/personality/2026/12/exit-interview-steven-raga-peace-leaving-elected-office/417625/",
+     "angle": "Raga on making history as the first Filipino American state lawmaker in New York.",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/07/GettyImages_2287939565/large.jpg",
+     "image_credit": "Angelina Katsanis/AFP via Getty Images"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "va",
+ "name": "Virginia",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Spanberger orders Virginia to drop $20 business portal fee, review licensing costs",
+   "summary": "Virginia Gov. Abigail Spanberger signed an executive order Friday directing the state to eliminate the $20 fee for its online business portal and restore tighter eligibility rules for microbusinesses seeking state contracts, reversing a policy change made by her predecessor, Glenn Youngkin. The order directs the Department of Small Business and Supplier Diversity to redesign its Business One portal.",
+   "articles": [
+    {
+     "outlet": "Virginia Mercury",
+     "author": "Markus Schmidt",
+     "title": "Spanberger orders Virginia to drop $20 business portal fee, review licensing costs",
+     "link": "https://virginiamercury.com/2026/12/07/spanberger-orders-virginia-to-drop-20-business-portal-fee-review-licensing-costs/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://virginiamercury.com/wp-content/uploads/2026/04/Spanberger-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Virginia bill would create fungi task force and hire a state mycologist",
+   "summary": "A bill proposed for the 2027 Virginia General Assembly session would create the Virginia Fungi Task Force and hire a state mycologist. The legislation would bring researchers together to track where fungi are found as the climate changes and assess what those shifts could mean for forests and crops.",
+   "articles": [
+    {
+     "outlet": "Virginia Mercury",
+     "author": "Shannon Heckt",
+     "title": "Virginia bill would create fungi task force and hire a state mycologist",
+     "link": "https://virginiamercury.com/2026/12/08/virginia-bill-would-create-fungi-task-force-and-hire-a-state-mycologist/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_0602-1024x753.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "san-antonio",
+ "name": "San Antonio-New Braunfels, TX",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Immigration",
+   "headline": "Man shot by ICE officer in San Antonio now in fair condition",
+   "summary": "An ICE officer shot José Marcos Izaguirre Cardoza, 48, of Honduras, at a San Antonio shopping center on Friday. He is now in fair condition, though LULAC says federal authorities are preventing his family and attorney from visiting him at the hospital. Bexar County District Attorney Joe Gonzales said his office will investigate whether the shooting was justified, and Congressman Joaquin Castro is demanding body camera footage and an independent investigation.",
+   "articles": [
+    {
+     "outlet": "San Antonio Report",
+     "author": "Diego Medel, TPR",
+     "title": "Man shot by ICE officer in San Antonio is now in fair condition. LULAC says family denied access.",
+     "link": "https://sanantonioreport.org/man-shot-by-ice-san-antonio-now-fair-condition-family-visit-prevented/",
+     "angle": "Reports the man's condition has improved to fair and details LULAC's claim that his family and attorney have been denied hospital access.",
+     "also_in": [],
+     "image": "https://i0.wp.com/sanantonioreport.org/wp-content/uploads/2026/12/image-68.png?fit=1024%2C576&ssl=1",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Shooting victim in fair condition; family denied hospital access",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "University Health spokesperson",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "David Cruz, LULAC national communications director",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "ICE Acting Director David Venturella",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Christina McHatton, business owner",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Raed Gonzalez, attorney",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "San Antonio Police Chief Jesse Salame",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Rep. Joaquin Castro",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Mayor Gina Ortiz Jones",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Bexar County DA Joe Gonzales",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "ICE / DHS",
+       "Izaguirre, family, LULAC, Castro"
+      ],
+      "lead_with": "Izaguirre is now in fair condition",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 8,
+      "left_out": [
+       "Izaguirre underwent two surgeries",
+       "Izaguirre and relatives were at shopping center for a painting job"
+      ],
+      "tilt": {
+       "U.S. Immigration and Customs Enforcement": 0.5,
+       "League of United Latin American Citizens": -0.5
+      },
+      "tilt_rel": {
+       "U.S. Immigration and Customs Enforcement": 0.33,
+       "League of United Latin American Citizens": -0.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Man remains in critical condition after ICE officer shoots him at San Antonio shopping center",
+     "link": "https://kesq.com/news/national-world/cnn-national/2026/12/07/ice-officer-shoots-person-at-san-antonio-shopping-center-police-say/",
+     "angle": "CNN's account of the initial shooting and witness questions about what happened at the shopping center.",
+     "also_in": [],
+     "image": "https://kesq.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXg5amF3Y3QwMDA1M2I2dGExN3BrMXJ6-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDlpNnpmMDAwMXgyOHA2OXZscTd6c2o-scaled.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Man in critical condition after ICE shooting at shopping center",
+      "claims": [
+       "Shooting is latest in string of shootings by federal immigration agents"
+      ],
+      "loaded": [
+       "pressing federal authorities for answers",
+       "witness accounts raise questions about what happened"
+      ],
+      "sources": [
+       {
+        "name": "Raed Gonzalez, attorney",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "ICE statement",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "CNN graphic video",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "San Antonio Police Chief Jesse Salame",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Chris McHatton, business owner",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "San Antonio Police Department Facebook post",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "DHS statement on Garces Perez shooting",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "ICE / DHS",
+       "Izaguirre, family, LULAC, Castro"
+      ],
+      "lead_with": "Izaguirre underwent two surgeries",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 15,
+      "left_out": [
+       "Izaguirre is now in fair condition",
+       "Bexar County DA Joe Gonzales will investigate whether shooting was justified",
+       "Homeland Security Investigations leading federal investigation",
+       "Castro called shooting unjustified and demanded possible prosecution of officer",
+       "Mayor Jones said deporting witnesses may hamper investigations",
+       "Gonzales assigned several veteran investigators to work with SAPD",
+       "Izaguirre and relatives were at shopping center for a painting job",
+       "Federal officials did not respond to questions about body cameras or shooting details",
+       "Gonzales's term ends this month"
+      ],
+      "tilt": {
+       "U.S. Immigration and Customs Enforcement": 0.5,
+       "League of United Latin American Citizens": -0.5
+      },
+      "tilt_rel": {
+       "U.S. Immigration and Customs Enforcement": 0.33,
+       "League of United Latin American Citizens": -0.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Texas Tribune",
+     "author": "Uriel J. García",
+     "title": "Bexar County district attorney investigating ICE shooting of Honduran immigrant in San Antonio",
+     "link": "https://feeds.texastribune.org/link/16799/17560185/ice-shooting-san-antonio-investigation-texas-bexar",
+     "angle": "Focuses on Bexar County DA Joe Gonzales's decision to investigate whether the shooting was justified.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20230215-SA-DA-Joe-Gonzales-REUTERS.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "Kin Man Hui/San Antonio Express-News via ZUMA Press Wire via REUTERS",
+     "coverage": {
+      "kind": "news",
+      "lead": "DA investigating ICE shooting of Honduran immigrant",
+      "claims": [
+       "Izaguirre was shot from behind by immigration agent",
+       "At least 31 people shot or killed by ICE/BP since Jan 2025"
+      ],
+      "loaded": [
+       "shot from behind"
+      ],
+      "sources": [
+       {
+        "name": "Bexar County DA Joe Gonzales",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "DHS statement",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Rep. Joaquin Castro",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Raed Gonzalez, attorney",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Mayor Gina Ortiz Jones",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Chris McHatton, business owner",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Texas Tribune analysis",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "ICE / DHS",
+       "Izaguirre, family, LULAC, Castro"
+      ],
+      "lead_with": "Bexar County DA Joe Gonzales will investigate whether shooting was justified",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 12,
+      "left_out": [
+       "Izaguirre is now in fair condition",
+       "ICE says Izaguirre had been previously deported and illegally reentered",
+       "McHatton says officers did not identify themselves or issue verbal commands",
+       "Homeland Security Investigations leading federal investigation",
+       "Castro called shooting unjustified and demanded possible prosecution of officer",
+       "SAPD working to facilitate U visa applications for detained relatives"
+      ],
+      "tilt": {
+       "U.S. Immigration and Customs Enforcement": -0.5,
+       "League of United Latin American Citizens": 0.5
+      },
+      "tilt_rel": {
+       "U.S. Immigration and Customs Enforcement": -1.0,
+       "League of United Latin American Citizens": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Texas Public Radio",
+     "author": "David Martin Davies",
+     "title": "Castro demands DHS answers on ICE shooting",
+     "link": "https://www.tpr.org/border-immigration/2026-12-07/castro-demands-dhs-answers-on-ice-shooting",
+     "angle": "Details Rep. Joaquin Castro's demands for body camera footage, evidence preservation, and an independent investigation.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/a16bddd/2147483647/strip/false/crop/2048x1326+0+0/resize/792x513!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F49%2F8e%2F750c6c804217ad158782a8b85224%2Fjoaquin-castro-2.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Castro demands DHS answers on ICE shooting",
+      "claims": [
+       "Castro demanding protections against deportation for brother and cousin"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Rep. Joaquin Castro",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Homeland Security Investigations",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "San Antonio Police Department",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Bexar County District Attorney's Office",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "ICE / DHS",
+       "Izaguirre, family, LULAC, Castro"
+      ],
+      "lead_with": "Congressman Joaquin Castro demanding body camera footage and independent investigation",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 15,
+      "left_out": [
+       "Bexar County DA Joe Gonzales will investigate whether shooting was justified",
+       "ICE says Izaguirre had been previously deported and illegally reentered",
+       "ICE says Izaguirre was shot during physical altercation after fleeing traffic stop",
+       "Witness Christina McHatton disputes ICE account of the shooting",
+       "McHatton says officers did not identify themselves or issue verbal commands",
+       "Mayor Jones said deporting witnesses may hamper investigations",
+       "SAPD working to facilitate U visa applications for detained relatives",
+       "Gonzales assigned several veteran investigators to work with SAPD",
+       "Izaguirre underwent two surgeries",
+       "Federal officials did not respond to questions about body cameras or shooting details",
+       "Gonzales's term ends this month"
+      ],
+      "tilt": {
+       "U.S. Immigration and Customs Enforcement": 0.5,
+       "League of United Latin American Citizens": -0.5
+      },
+      "tilt_rel": {
+       "U.S. Immigration and Customs Enforcement": 0.33,
+       "League of United Latin American Citizens": -0.33
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Izaguirre is now in fair condition",
+     "lead_agree": 1,
+     "lead_of": 4,
+     "shared": 19,
+     "left_out": [
+      "ICE says Izaguirre had been previously deported and illegally reentered",
+      "ICE says Izaguirre was shot during physical altercation after fleeing traffic stop",
+      "Witness Christina McHatton disputes ICE account of the shooting",
+      "McHatton says officers did not identify themselves or issue verbal commands",
+      "Homeland Security Investigations leading federal investigation",
+      "San Antonio Police Department conducting separate state-level investigation",
+      "Izaguirre's brother and cousin detained in federal immigration custody",
+      "Castro called shooting unjustified and demanded possible prosecution of officer",
+      "Mayor Jones said deporting witnesses may hamper investigations",
+      "SAPD working to facilitate U visa applications for detained relatives",
+      "Gonzales assigned several veteran investigators to work with SAPD",
+      "Izaguirre underwent two surgeries",
+      "Izaguirre and relatives were at shopping center for a painting job",
+      "Federal officials did not respond to questions about body cameras or shooting details",
+      "Gonzales's term ends this month"
+     ],
+     "tilt": {
+      "U.S. Immigration and Customs Enforcement": 2.5,
+      "League of United Latin American Citizens": -2.5
+     },
+     "tilt_rel": {
+      "U.S. Immigration and Customs Enforcement": 2.25,
+      "League of United Latin American Citizens": -2.25
+     }
+    },
+    "only": [
+     {
+      "fact": "LULAC says federal authorities preventing family and attorney from visiting",
+      "outlets": [
+       "San Antonio Report"
+      ]
+     },
+     {
+      "fact": "Congressman Joaquin Castro demanding body camera footage and independent investigation",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Izaguirre's attorney says he had 2008 encounter but was returned to Mexico, not deported",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "CNN obtained graphic video showing Izaguirre face down in pool of blood",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "Brother's immigration case dismissed in 2023; never deported",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "Cousin has deportation order her lawyers plan to appeal",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "At least 31 people shot or killed by ICE/BP since Jan 2025 across 12 states",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Castro sent three-page letter to DHS Secretary Mullin and ICE Director Venturella",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Castro demanded evidence preservation within 48 hours",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Castro set Dec. 15 deadline for answers on legal justification and officer history",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Shooting happened around 1:10 p.m. on San Antonio's north side",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "Prior ICE shootings: Lorenzo Salgado Araujo killed in Houston July; Wilber Garces Perez shot in Austin September",
+      "outlets": [
+       "KESQ"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "ICE / DHS",
+     "Izaguirre, family, LULAC, Castro"
+    ],
+    "field_tilt": {
+     "League of United Latin American Citizens": -0.25,
+     "U.S. Immigration and Customs Enforcement": 0.25
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   },
+   "regions": [
+    "san-antonio"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "New Bexar County emissions testing raises concerns about costly repairs",
+   "summary": "Bexar County drivers are now required to have their vehicles tested for air pollution before renewing annual registration, as required by the federal Clean Air Act for areas with unhealthy ozone levels. However, many vehicles may not pass without expensive engine repairs.",
+   "articles": [
+    {
+     "outlet": "Texas Public Radio",
+     "author": "David Martin Davies",
+     "title": "New Bexar County emissions testing raises concerns about costly vehicle repairs",
+     "link": "https://www.tpr.org/podcast/the-source/2026-12-07/new-bexar-county-emissions-testing-raises-concerns-about-costly-vehicle-repairs",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/b8617f3/2147483647/strip/false/crop/6024x4024+0+0/resize/790x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc9%2F54%2F33463aa4455cb4867fe22b93a0cd%2Fauto-emissions.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "san-antonio"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "All-boys San Antonio school outperforms district and state on SAT scores",
+   "summary": "Young Men's Leadership Academy, an all-boys public school on San Antonio's East Side, outscored both SAISD and the state of Texas on average on the SAT.",
+   "articles": [
+    {
+     "outlet": "San Antonio Report",
+     "author": "Xochilt Garcia",
+     "title": "How an all-boys public school on San Antonio’s East Side became a top-scoring group on the SAT",
+     "link": "https://sanantonioreport.org/all-boys-public-school-san-antonio-eastside-sat-scores/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/sanantonioreport.org/wp-content/uploads/2026/12/SAISD_SanAntonioISD_YoungMensLeadershipAcademy_SeniorsStudents_SATStudying_CollegePrepReadiness_BoysSchool04_12.03.2026_AmberEsparza-scaled.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "san-antonio"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "San Antonio Ethics Review Board to reconsider ruling against McKee-Rodriguez",
+   "summary": "San Antonio's Ethics Review Board will reconsider its ruling against Councilman Jalen McKee-Rodriguez after he raised concerns about a board member's impartiality, citing years of interactions that included requests for personal assistance.",
+   "articles": [
+    {
+     "outlet": "Texas Public Radio",
+     "author": "Diego Medel",
+     "title": "San Antonio Ethics Review Board to reconsider ruling against McKee-Rodriguez amid impartiality concerns",
+     "link": "https://www.tpr.org/government-politics/2026-12-07/san-antonio-ethics-review-board-to-reconsider-ruling-against-mckee-rodriguez-amid-impartiality-concerns",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/8fcfef7/2147483647/strip/false/crop/5472x3648+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F50%2F27861ddc49b88bb9974ef53c3730%2Fjalen-mckee-rodriguez-d2-city-attorney-ice-suit-cosa-10-13-2026-diego-medel-297.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "san-antonio"
+   ]
+  }
+ ]
+}

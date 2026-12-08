@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "ut",
+ "name": "Utah",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Federal judge denies Trump administration request to block Utah's Kalshi ban",
+   "summary": "A federal judge denied a Trump administration request on Friday to stop Utah from enforcing its ban on Kalshi operations within the state. Utah argues that proposition bets should be considered gambling, which the state constitution prohibits. The Commodity and Futures Trading Commission had brought the request.",
+   "articles": [
+    {
+     "outlet": "Utah News Dispatch",
+     "author": "Alixel Cabrera",
+     "title": "Judge denies a Trump administration request to temporarily block Utah’s ban on Kalshi",
+     "link": "https://utahnewsdispatch.com/2026/12/07/judge-denies-request-to-block-utah-kalshi-ban/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://utahnewsdispatch.com/wp-content/uploads/2026/08/040726_Kalshi_004-700x467-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Carbon County commission approves 3-GW natural gas power proposal",
+   "summary": "The Carbon County Planning Commission gave preliminary approval to the High Desert Tech Park, a proposal for an approximately 1,239-acre site near Wellington. Duct Tape LLC, the project developers, envision a natural gas plant that could generate up to 3 gigawatts of power. The decision drew opposition from residents who had signed and held up signs pleading to table it.",
+   "articles": [
+    {
+     "outlet": "Utah News Dispatch",
+     "author": "Alixel Cabrera",
+     "title": "Carbon County residents grapple with another 3-GW natural gas power proposal",
+     "link": "https://utahnewsdispatch.com/2026/12/07/carbon-county-another-3-gw-natural-gas-data-center-proposal/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://utahnewsdispatch.com/wp-content/uploads/2026/11/20261120_005233_538440-1024x768.jpeg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

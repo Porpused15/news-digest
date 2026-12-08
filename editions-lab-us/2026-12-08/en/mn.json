@@ -1,0 +1,842 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "mn",
+ "name": "Minnesota",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Gov.-elect Klobuchar names commissioners for human services, public safety, health",
+   "summary": "Gov.-elect Amy Klobuchar announced key cabinet members Monday, including Paul Rodríguez as human services commissioner — a position tasked with addressing fraud in Minnesota's social safety net programs — along with picks for public safety and health.",
+   "articles": [
+    {
+     "outlet": "Minnesota Reformer",
+     "author": "Michelle Griffith",
+     "title": "Gov.-elect Klobuchar names DHS, Public Safety, Health commissioners",
+     "link": "https://minnesotareformer.com/2026/12/07/gov-elect-klobuchar-names-dhs-health-public-safety-commissioners/",
+     "angle": "Names the commissioners and details the human services role addressing safety-net fraud.",
+     "also_in": [],
+     "image": "https://minnesotareformer.com/wp-content/uploads/2026/12/Appointments-1024x683.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Klobuchar names DHS, Public Safety, Health commissioners.",
+      "claims": [
+       "Human services commissioner will address fraud in social safety net programs."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Klobuchar transition team press release",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Amy Klobuchar",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Gov.-elect Amy Klobuchar announced key cabinet members Monday.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "MPR News",
+     "author": "Dana Ferguson and Ellie Roth",
+     "title": "Klobuchar makes first picks for Minn. governor team",
+     "link": "https://www.mprnews.org/story/2026/12/07/klobuchars-first-picks-for-governor-team-include-heads-of-health-public-safety-human-services",
+     "angle": "Covers the broader set of early cabinet selections.",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/f555fb1df238b11ff8567c4ccd678bfb067c3e4b/uncropped/bfffb5-20260610-minnesota-state-capitol-in-the-summer-600.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Klobuchar makes first picks for governor team.",
+      "claims": [
+       "Klobuchar has deep connections locally and nationally.",
+       "DHS has been grappling with fraud, federal funding freezes, other problems.",
+       "Klobuchar expected to fill about two dozen Cabinet positions.",
+       "Senate Republicans urged Democratic leaders to take up confirmations quickly."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jordan Rasmusson",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Gov.-elect Amy Klobuchar announced key cabinet members Monday.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Human services position tasked with addressing fraud in social safety net programs."
+     ],
+     "loaded": [],
+     "lead_with": "Gov.-elect Amy Klobuchar announced key cabinet members Monday.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 21,
+     "left_out": [
+      "Rodríguez served as deputy general counsel at U.S. Treasury and HHS.",
+      "Anders Folk named public safety commissioner.",
+      "Folk lost his bid for Hennepin County attorney to Cedrick Frazier.",
+      "Folk was a federal prosecutor and acting U.S. attorney for District of Minnesota.",
+      "Kaying Hang named health commissioner.",
+      "Hang is senior vice president at Sierra Health Foundation.",
+      "Drew Evans will remain BCA superintendent.",
+      "Paul Marquart will remain revenue commissioner.",
+      "Safia Khan named chief of staff.",
+      "Khan is deputy commissioner at Department of Corrections.",
+      "Khan previously held roles at Violence Free Minnesota.",
+      "Rep. Kelly Moller named deputy chief of staff for legislative affairs.",
+      "Moller did not seek reelection.",
+      "Moller co-chaired House Public Safety and Ethics Committees.",
+      "Sam Clark named governor's office general counsel.",
+      "Clark is a longtime Klobuchar aide.",
+      "Clark is deputy county attorney with Ramsey County."
+     ]
+    },
+    "only": [
+     {
+      "fact": "Rodríguez helped strengthen program integrity in Medicare and Medicaid at HHS.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Rodríguez served as acting counsel to former NYC Mayor de Blasio.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Klobuchar said she is building an administration of experienced leaders.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Klobuchar was in D.C. Monday.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Folk is a partner at law firm Jones Day.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Folk is a former U.S. Marine.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Hang joined Sierra Health Foundation in 2013.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Hang directed programs in Minnesota and Massachusetts health departments.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Marquart was first appointed by Gov. Walz in 2022.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Marquart previously served in the Minnesota House.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Khan serves as liaison to governor's office and Legislature.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Violence Free Minnesota is a coalition of anti-domestic violence programs.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Moller served eight years in the Minnesota House.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Clark served as St. Paul city attorney.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "State transitions from Walz to Klobuchar on Jan. 4.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Both Walz and Klobuchar are Democrats.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Klobuchar is currently a U.S. senator.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Human services is the state's biggest agency.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "DHS has been grappling with fraud, federal funding freezes, other problems.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Rodríguez directed New Jersey's Division of Consumer Affairs.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Rodríguez oversaw thousands of attorneys in federal role.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Khan leads Department of Corrections' crisis communications strategy.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Klobuchar expected to fill about two dozen Cabinet positions.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Commissioners subject to Senate confirmation but can serve while pending.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Senate Republicans urged Democratic leaders to take up confirmations quickly.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "New law in 2027 allows deemed confirmation after 60 legislative days.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Senate Minority Leader Rasmusson said Republicans are ready to vet nominees.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Rasmusson said confirmation oversight is critical.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Correction: earlier version inaccurately described Folk's work experience.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Labor",
+   "headline": "Minnesota rideshare drivers push to allow Uber, Lyft drivers to unionize",
+   "summary": "Uber and Lyft drivers returned to the Minnesota Capitol Monday with Democratic and union allies to renew their push to change state law to allow them to unionize. If successful, Minnesota would be the fourth state to enable ride-hail drivers to unionize.",
+   "articles": [
+    {
+     "outlet": "Minnesota Reformer",
+     "author": "Max Nesterak",
+     "title": "Minnesota could be 4th state to allow Uber and Lyft drivers to unionize",
+     "link": "https://minnesotareformer.com/2026/12/07/minnesota-could-be-4th-state-to-allow-uber-and-lyft-drivers-to-unionize/",
+     "angle": "Provides context on drivers' pay rates and the legislative push.",
+     "also_in": [],
+     "image": "https://minnesotareformer.com/wp-content/uploads/2024/05/P1196027-1024x683.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Minnesota could be 4th state to allow driver unionization.",
+      "claims": [
+       "Drivers fear robotaxi companies could eliminate thousands of jobs.",
+       "Drivers complain of low wages and powerlessness against tech giants."
+      ],
+      "loaded": [
+       "potent political force",
+       "tech giants",
+       "tangled fight",
+       "reeling",
+       "blasted"
+      ],
+      "sources": [
+       {
+        "name": "Said Mohamed",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Ben Hill",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Greg Nammacher",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Rep. Jon Koznick",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Josh Gold",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Rep. Samakab Hussein",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Sen. Omar Fateh",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "The Hill"
+      ],
+      "sides_named": [
+       "Rideshare drivers and union allies",
+       "Republican opponents of the bill",
+       "Rideshare company"
+      ],
+      "lead_with": "Minnesota would be the fourth state to enable ride-hail driver unionization.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Service Employees International Union Local 26": 2.63,
+       "Minnesota Republican Party": -1.29,
+       "Uber Technologies, Inc.": -1.33
+      },
+      "tilt_rel": {
+       "Service Employees International Union Local 26": 2.0,
+       "Minnesota Republican Party": -1.0,
+       "Uber Technologies, Inc.": -1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "MPR News",
+     "author": "Ahmed Hassan",
+     "title": "Rideshare drivers want law changed to form union",
+     "link": "https://www.mprnews.org/story/2026/12/07/mn-rideshare-drivers-advocate-for-law-change-to-form-union",
+     "angle": "Covers the drivers' call for a law change from the press conference.",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/6818e77b66e7bdfc884a6eb0f2a7427eaaf43e91/uncropped/941cdd-20261207-rideshare-drivers-call-for-union-06-600.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Rideshare drivers want law changed to form union.",
+      "claims": [],
+      "loaded": [
+       "brutal attack"
+      ],
+      "sources": [
+       {
+        "name": "Rep. Samakab Hussein",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Rep. Jon Koznick",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Uber",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Said Mohamed",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Juan Morales",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Greg Nammacher",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Torey Van Oot",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Axios Twin Cities",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Rep. Jamie Long",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Rideshare drivers and union allies",
+       "Republican opponents of the bill",
+       "Rideshare company"
+      ],
+      "lead_with": "Drivers and allies are pushing to change state law to allow unionization.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Service Employees International Union Local 26": 0.63,
+       "Minnesota Republican Party": 0,
+       "Uber Technologies, Inc.": 0
+      },
+      "tilt_rel": {
+       "Service Employees International Union Local 26": -2.0,
+       "Minnesota Republican Party": 1.0,
+       "Uber Technologies, Inc.": 1.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Drivers and allies are pushing to change state law to allow unionization.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 16,
+     "left_out": [
+      "Minnesota enacted some of the highest minimum pay rates for drivers in 2024.",
+      "Drivers fear robotaxi companies like Waymo could eliminate thousands of jobs.",
+      "Waymo is already testing autonomous vehicle technology in the Twin Cities.",
+      "Uber driver Mohamed Yusuf was killed by a passenger last month.",
+      "Drivers are reeling from the fatal attack, heightening safety concerns.",
+      "Said Mohamed is a driver and SEIU Local 26 organizer.",
+      "Rep. Jon Koznick blasted the proposal, saying it will reduce access and raise costs.",
+      "Uber spokesman said Minnesota already has high pay standards and driver protections.",
+      "Sen. Omar Fateh will lead the unionization effort in the Senate.",
+      "Rep. Samakab Hussein said he gets daily calls from drivers with complaints.",
+      "Massachusetts was the first state to enact a driver unionization workaround in 2024.",
+      "California and Illinois enacted similar driver unionization laws."
+     ],
+     "tilt": {
+      "Service Employees International Union Local 26": -4.37,
+      "Minnesota Republican Party": 2.71,
+      "Uber Technologies, Inc.": 1.67
+     },
+     "tilt_rel": {
+      "Service Employees International Union Local 26": -6.0,
+      "Minnesota Republican Party": 3.5,
+      "Uber Technologies, Inc.": 2.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Minnesota would extend collective bargaining to roughly 10,000 workers.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Uber and Lyft classify drivers as independent contractors.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Yusuf's passenger allegedly strangled him and used his vehicle to run him over.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Democrats will take back control of the Legislature next year with sizable majorities.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Gov.-elect Klobuchar's spokesperson said she will review the proposal.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Klobuchar has long supported workers' right to unionize and bargain collectively.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Klobuchar did not respond to campaign requests for comment on the union proposal.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Klobuchar met with drivers during the campaign, per SEIU Local 26.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Uber and Lyft drivers are most of whom are immigrants.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Drivers have become a potent political force, turning out in the hundreds.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Drivers complain of low wages and powerlessness against tech companies.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "2024 law set minimum pay rates equating to an estimated $34.58 per hour.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "2024 law set minimum insurance, deactivation appeal rights, and funded a driver center.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Uber threatened to shutter service in the state during the 2023 fight.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Gov. Walz vetoed the bill before signing an altered version the following year.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Independent contractor status excludes drivers from the National Labor Relations Act.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Massachusetts certified a union of some 70,000 drivers earlier this year.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Organizers would still need to prove significant driver support through cards or an election.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Drivers are likely to unionize with SEIU, which has invested significant resources.",
+      "outlets": [
+       "Minnesota Reformer"
+      ]
+     },
+     {
+      "fact": "Uber plans to lobby against the proposed bill.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "SEIU Local 26 met with Gov.-elect Klobuchar over the summer about driver situations.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Waymo has hired lobbyists to explore changing state laws for autonomous vehicles.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Current statute requires at least one person on board autonomous vehicles.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "House Majority Leader Jamie Long believes there should be regulation around Waymo.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "The 2024 law set minimum wage of $1.28 per mile and $0.31 per minute.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Uber and Lyft had threatened to leave the state if higher wages were mandated.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Hussein said he is very optimistic the bill will pass.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Driver Juan Morales said the job has only gotten harder since he started.",
+      "outlets": [
+       "MPR News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Rideshare drivers and union allies",
+     "Republican opponents of the bill",
+     "Rideshare company"
+    ],
+    "field_tilt": {
+     "Service Employees International Union Local 26": 1.63,
+     "Uber Technologies, Inc.": -0.67,
+     "Minnesota Republican Party": -0.65
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Funeral details released for slain Elko New Market police chief",
+   "summary": "Funeral arrangements have been announced for Elko New Market police Chief Craig Bell, who was killed in the line of duty. Elko New Market's mayor-elect paid tribute at the memorial.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "MPR News Staff",
+     "title": "Funeral details released for slain police chief",
+     "link": "https://www.mprnews.org/story/2026/12/06/elko-new-market-police-chief-craig-bell-funeral-visitation-details",
+     "angle": "Provides the funeral details and arrangements.",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/156416a5c80bff5ab5169594c22cbc8dd9b4a3f0/uncropped/82313f-20261205-elko-new-market-police-chief-craig-bell-memorial5-600.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "MPR News",
+     "author": "Kryssy Pease and Clay Masters",
+     "title": "Elko New Market Mayor-elect remembers police chief",
+     "link": "https://www.mprnews.org/story/2026/12/07/elko-new-market-mayor-elect-josh-berg-remembers-slain-chief-craig-bell",
+     "angle": "Focuses on the mayor-elect's remembrance of Chief Bell.",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/23f985dc9f7e4364b1996def4ae7a58243b4b903/uncropped/a4054e-20261205-elko-new-market-police-chief-craig-bell-memorial10-600.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Region reacts to new federal permitting overhaul",
+   "summary": "The region is responding to a new federal permitting overhaul, with implications for projects including the HVDC Modernization Project.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "",
+     "title": "Region reacts to new federal permitting overhaul",
+     "link": "https://www.mprnews.org/story/2026/12/07/new-federal-law-overhauls-project-permitting-what-does-it-mean-for-the-region-and-minnesota",
+     "angle": "",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/d8adef2212d4692da74b55dfb6217fe64002fd1c/uncropped/6e91af-20260623-hermantown-data-center-01-600.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Minnesota utility regulators eye energy affordability ahead of new session",
+   "summary": "After a midterm election season dominated by cost-of-living concerns, Minnesota utility regulators are preparing an energy-affordability to-do list for state legislators and Gov.-elect Amy Klobuchar early next year. Whether the recommendations lead to real relief for residential ratepayers remains to be seen.",
+   "articles": [
+    {
+     "outlet": "Minnesota Reformer",
+     "author": "Brian Martucci",
+     "title": "Utility regulators are looking at energy affordability — and everyone has ideas",
+     "link": "https://minnesotareformer.com/2026/12/07/utility-regulators-are-looking-at-energy-affordability-and-everyone-has-ideas/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://minnesotareformer.com/wp-content/uploads/2026/12/cottagegrove_002-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Undercover agent faked grief to infiltrate protesters",
+   "summary": "An undercover agent pretended to grieve in order to infiltrate protesters, according to the report.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "Matt Sepic",
+     "title": "Undercover agent faked grief to infiltrate protesters",
+     "link": "https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group",
+     "angle": "",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/2a5dd45831e7fdb11a2000968345794d8a0a314f/uncropped/9c724f-20261207-i-voted-stickers-cover-poster-of-alex-pretti-600.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Lanesboro mayor arrested in alleged domestic assault",
+   "summary": "The mayor of Lanesboro was arrested on allegations of domestic assault.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "MPR News Staff",
+     "title": "Lanesboro mayor arrested in alleged domestic assault",
+     "link": "https://www.mprnews.org/story/2026/12/07/lanesboro-mayor-alicia-pearson-arrested-charged-alleged-domestic-assault",
+     "angle": "",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/3826b1a88ecbcaa93e9619857497ab4886885647/normal/b0fbad-20111222-lanesborosalestax3.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Rep.-elect Amáda Márquez Simula brings mayoral experience to state House",
+   "summary": "Columbia Heights mayor Amáda Márquez Simula, who led the suburb through Operation Metro Surge, will represent District 39B in the state House, taking the seat left by retiring DFL Rep. Sandra Feist, an immigration attorney.",
+   "articles": [
+    {
+     "outlet": "Minnesota Reformer",
+     "author": "Madison McVan",
+     "title": "DFL Rep.-elect Amáda Márquez Simula brings mayoral experience to state House",
+     "link": "https://minnesotareformer.com/2026/12/07/dfl-rep-elect-amada-marquez-simula-bringing-mayoral-experience-to-state-house/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://minnesotareformer.com/wp-content/uploads/2026/12/mayor_amada_marquez_simula_2024-scaled-1-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "mi",
+ "name": "Michigan",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Federal politics",
+   "headline": "Haley Stevens plans to meet with Trump at the White House",
+   "summary": "Rep. Haley Stevens (D-Birmingham), who angered fellow Democrats by endorsing Republican Mike Rogers over U.S. Sen.-elect Abdul El-Sayed in Michigan's Senate race, said she expects to visit President Trump at the White House this week. Stevens is set to leave Congress within the next few weeks.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Reid J. Epstein",
+     "title": "Haley Stevens, Democratic Outcast, Plans to Meet With Trump",
+     "link": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
+     "angle": "Reports Stevens's own statement that she expects to visit the president this week.",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/07/us/07pol-stevens-trump/07pol-stevens-trump-mediumSquareAt3X.jpg",
+     "image_credit": "Haiyun Jiang/The New York Times, Nic Antaya for The New York Times",
+     "coverage": {
+      "kind": "news",
+      "lead": "Stevens, labeled Democratic outcast, plans Trump meeting",
+      "claims": [
+       "Stevens angered her party with a late endorsement of the Republican."
+      ],
+      "loaded": [
+       "Democratic Outcast",
+       "angered"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Stevens said she expects to visit Trump at the White House this week.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Haley Stevens": 1.0,
+       "Democratic Party": -1.04
+      },
+      "tilt_rel": {
+       "Haley Stevens": 1.5,
+       "Democratic Party": -1.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Michigan Advance",
+     "author": "Ben Solis",
+     "title": "Report: Haley Stevens to meet with Trump during upcoming White House visit",
+     "link": "https://michiganadvance.com/2026/12/07/report-haley-stevens-to-meet-with-trump-during-upcoming-white-house-visit/",
+     "angle": "Details her strained standing with Democrats and her upcoming departure from Congress.",
+     "also_in": [],
+     "image": "https://michiganadvance.com/wp-content/uploads/2026/04/DSC_0342-2-1024x683.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Stevens to meet Trump during upcoming White House visit",
+      "claims": [
+       "Stevens ends her career on strained terms with fellow Democrats.",
+       "Stevens might have one last chance to further estrange herself from her party."
+      ],
+      "loaded": [
+       "further estrange herself",
+       "ruminate",
+       "threw jabs",
+       "pick a fight"
+      ],
+      "sources": [
+       {
+        "name": "CNN",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Haley Stevens",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "TMZ",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Fox 2 Detroit WJBK-TV",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Elissa Slotkin",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Talking Points Memo",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Neera Tanden",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Haley Stevens",
+       "Michigan Democrats who supported El-Sayed"
+      ],
+      "lead_with": "Stevens said she expects to visit Trump at the White House this week.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Haley Stevens": -0.5,
+       "Democratic Party": 0.46
+      },
+      "tilt_rel": {
+       "Haley Stevens": -1.5,
+       "Democratic Party": 1.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Stevens angered fellow Democrats by endorsing Rogers over El-Sayed."
+     ],
+     "loaded": [
+      "angered"
+     ],
+     "lead_with": "Stevens said she expects to visit Trump at the White House this week.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 4,
+     "left_out": [],
+     "tilt": {
+      "Haley Stevens": 1.5,
+      "Democratic Party": -1.54
+     },
+     "tilt_rel": {
+      "Haley Stevens": 1.25,
+      "Democratic Party": -1.25
+     }
+    },
+    "only": [
+     {
+      "fact": "Stevens is set to leave Congress within the next few weeks.",
+      "outlets": [
+       "Michigan Advance"
+      ]
+     },
+     {
+      "fact": "CNN reported the White House meeting and Stevens confirmed it to CNN.",
+      "outlets": [
+       "Michigan Advance"
+      ]
+     },
+     {
+      "fact": "Stevens' communications team shrank after many staff resigned over the endorsement.",
+      "outlets": [
+       "Michigan Advance"
+      ]
+     },
+     {
+      "fact": "Stevens gave interviews to TMZ and Fox 2 Detroit defending her endorsement.",
+      "outlets": [
+       "Michigan Advance"
+      ]
+     },
+     {
+      "fact": "Stevens criticized Sen. Elissa Slotkin in interviews and on X.",
+      "outlets": [
+       "Michigan Advance"
+      ]
+     },
+     {
+      "fact": "Slotkin said she was worried about Stevens and that 'losing was hard.'",
+      "outlets": [
+       "Michigan Advance"
+      ]
+     },
+     {
+      "fact": "Stevens teased starting a podcast with Rep. Lauren Boebert.",
+      "outlets": [
+       "Michigan Advance"
+      ]
+     },
+     {
+      "fact": "Neera Tanden supported Stevens during the primary fight with El-Sayed.",
+      "outlets": [
+       "Michigan Advance"
+      ]
+     },
+     {
+      "fact": "Tanden called the Trump meeting 'an outrageous betrayal of her former principles.'",
+      "outlets": [
+       "Michigan Advance"
+      ]
+     },
+     {
+      "fact": "El-Sayed is the Democratic U.S. Senate elect from Michigan.",
+      "outlets": [
+       "Michigan Advance"
+      ]
+     },
+     {
+      "fact": "CNN said it was not clear what Stevens and Trump would discuss.",
+      "outlets": [
+       "Michigan Advance"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Haley Stevens",
+     "Michigan Democrats who supported El-Sayed"
+    ],
+    "field_tilt": {
+     "Haley Stevens": 0.25,
+     "Democratic Party": -0.29
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Michigan to launch 71 new EV charging sites under federal program",
+   "summary": "More than 70 electric vehicle charging stations will be installed throughout Michigan over the next two years as part of a federal program supporting the build-out of EV infrastructure.",
+   "articles": [
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Jenny Sherman",
+     "title": "Michigan to launch 71 new EV charging sites as part of federal infrastructure program",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/08/michigan-to-launch-71-new-ev-charging-sites-as-part-of-federal-infrastructure-program/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/YZKGPFRL5FATBNQBK2XQBC67RI.png?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Michigan flu activity jumps from low to high in 14 days",
+   "summary": "Michigan's flu activity has jumped from low to high on the CDC dashboard in just 14 days, as cases and hospital visits continue to rise across the state.",
+   "articles": [
+    {
+     "outlet": "WXYZ",
+     "author": "Brett Kast",
+     "title": "Michigan flu activity jumps from low to high in just 14 days on CDC dashboard",
+     "link": "https://www.wxyz.com/news/michigan-flu-activity-jumps-from-low-to-high-in-just-14-days-on-cdc-dashboard",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Nurses warn UM Health-Sparrow urgent care closures could worsen ER crowding",
+   "summary": "University of Michigan Health-Sparrow is set to close two of its five urgent care facilities in East Lansing and Mason at the end of January. The nurses' union warns the closures could worsen overcrowding at the three remaining facilities, describing the potential for a \"dangerous bottleneck across the Greater Lansing health system\" during peak periods.",
+   "articles": [
+    {
+     "outlet": "Michigan Advance",
+     "author": "Katherine Dailey",
+     "title": "Nurses warn UM Health-Sparrow urgent care closures could worsen ER overcrowding",
+     "link": "https://michiganadvance.com/2026/12/08/nurses-warn-um-health-sparrow-urgent-care-closures-could-worsen-er-overcrowding/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://michiganadvance.com/wp-content/uploads/2025/01/UMSparrowDronePic6-1024x548.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Eastbound I-94 in Jackson County to remain closed after semi hits overpass",
+   "summary": "A portion of eastbound Interstate 94 in Jackson County will be closed to all traffic for several days after a semitruck hit an overpass late Sunday afternoon, according to an MDOT spokesperson.",
+   "articles": [
+    {
+     "outlet": "WXYZ",
+     "author": "Óscar Contreras",
+     "title": "Eastbound I-94 in Jackson County will remain closed for several days after semi hits overpass",
+     "link": "https://www.wxyz.com/news/eastbound-i-94-in-jackson-county-will-remain-closed-for-several-days-after-semi-hits-overpass",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ewscripps.brightspotcdn.com/05/19/025afad64fe1ab37d62e36c129ee/47717809-i-94-michigan-ave-overpass-damage.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "EPA takes lead on Gelman plume cleanup near Ann Arbor",
+   "summary": "After decades of groundwater contamination near Ann Arbor, the EPA is taking the lead on the Gelman plume cleanup, giving residents renewed hope for remediation.",
+   "articles": [
+    {
+     "outlet": "WXYZ",
+     "author": "Megan Lee",
+     "title": "After decades of contamination, Ann Arbor residents see new hope for Gelman plume cleanup",
+     "link": "https://www.wxyz.com/news/after-decades-of-contamination-ann-arbor-residents-see-new-hope-for-gelman-plume-cleanup",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ewscripps.brightspotcdn.com/d5/a1/f6905270436fbcb0a346a53500a9/img-1369.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Appeals court rejects DOE request to rehear Campbell plant decision",
+   "summary": "The U.S. Court of Appeals for the District of Columbia Circuit rejected the Department of Energy's request for a rehearing, standing by its decision to vacate an order extending operations at a West Michigan coal plant. The court issued its denial in a Friday order.",
+   "articles": [
+    {
+     "outlet": "Michigan Advance",
+     "author": "Kyle Davidson",
+     "title": "U.S. appeals court rejects Department of Energy request to rehear Campbell plant decision",
+     "link": "https://michiganadvance.com/2026/12/07/u-s-appeals-court-rejects-department-of-energy-request-to-rehear-campbell-plant-decision/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://michiganadvance.com/wp-content/uploads/2025/08/unnamed-1-1024x600.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

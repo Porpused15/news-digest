@@ -1,0 +1,499 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "il",
+ "name": "Illinois",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Supreme Court declines to take up Madigan's appeal",
+   "summary": "The U.S. Supreme Court on Monday declined to take up former Illinois House Speaker Michael J. Madigan's appeal, appearing to bring an end to the longest-running chapter of his corruption saga. Madigan, the longest-serving state House leader in U.S. history, is serving a prison sentence in West Virginia. The Illinois House is now seeking a new leader.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Jon Seidel",
+     "title": "Supreme Court declines to take up Madigan’s appeal",
+     "link": "https://chicago.suntimes.com/chicago-corruption-trials/2026/12/07/madigan-supreme-court-illinois-corruption",
+     "angle": "Details the 12-year arc from the FBI investigation through the corruption trials to the Supreme Court's one-line order.",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/1aed91c/2147483647/strip/true/crop/6743x4498+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2F65%2F048cca094aa4afac865f3e8cb5b7%2Fmadigansentencing-061425-19.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Supreme Court declines to take up Madigan's appeal",
+      "claims": [
+       "The Supreme Court appears to have largely brought the saga to an end.",
+       "Madigan is left with few legal options beyond clemency or compassionate release.",
+       "There's no guarantee Madigan will spend the next five years in prison.",
+       "Madigan's prospects would have improved considerably if the court had taken up his appeal.",
+       "They appear to have gotten the benefit of good timing.",
+       "McClain is set to plead guilty Dec. 15 under a deal that might spare him further prison time.",
+       "Pramaggiore is negotiating a similar resolution.",
+       "Madigan struggled to explain continued dealings with Solis after a 'quid pro quo' comment."
+      ],
+      "loaded": [
+       "once-powerful",
+       "saga",
+       "sprang him from prison",
+       "felled",
+       "blockbuster",
+       "rocked the city",
+       "secret government mole",
+       "did not sit well"
+      ],
+      "sources": [
+       {
+        "name": "U.S. Attorney Andrew Boutros",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Madigan's lawyers",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "jury foreman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "U.S. District Judge John Blakey",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Michael Madigan and his legal team",
+       "Federal prosecutors in Chicago"
+      ],
+      "lead_with": "The U.S. Supreme Court declined to take up Madigan's appeal on Monday.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Michael J. Madigan": -1.5,
+       "United States Attorney for the Northern District of Illinois": 1.5
+      },
+      "tilt_rel": {
+       "Michael J. Madigan": 2.5,
+       "United States Attorney for the Northern District of Illinois": -2.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Capitol News Illinois",
+     "author": "Capitol News Illinois",
+     "title": "U.S. Supreme Court denies Madigan’s appeal as Illinois House seeks a new leader",
+     "link": "https://capitolnewsillinois.com/news/u-s-supreme-court-denies-madigans-appeal-as-illinois-house-seeks-a-new-leader/",
+     "angle": "Brief summary noting the Supreme Court's denial and the Illinois House's search for a new leader.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Supreme Court denies Madigan's appeal as House seeks new leader",
+      "claims": [
+       "The appeal was a likely last-ditch plea at clearing his name.",
+       "The appeal was widely viewed as a longshot.",
+       "Prosecutors are close to a deal with McClain and Pramaggiore.",
+       "Welch's grasp on the caucus started to loosen over harassment handling."
+      ],
+      "loaded": [
+       "once-impenetrable armor",
+       "chinks in the once-impenetrable armor",
+       "auditioning",
+       "feds circled"
+      ],
+      "sources": [
+       {
+        "name": "Judge Michael Scudder",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "U.S. District Judge John Blakey",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "legislative inspector general report",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "WTTW",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "federal prosecutors",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Federal prosecutors in Chicago"
+      ],
+      "lead_with": "The U.S. Supreme Court declined to take up Madigan's appeal on Monday.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Michael J. Madigan": -4.0,
+       "United States Attorney for the Northern District of Illinois": 4.0
+      },
+      "tilt_rel": {
+       "Michael J. Madigan": -2.5,
+       "United States Attorney for the Northern District of Illinois": 2.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "The denial appears to bring an end to the longest-running chapter of his corruption saga."
+     ],
+     "loaded": [
+      "corruption saga"
+     ],
+     "lead_with": "The U.S. Supreme Court declined to take up Madigan's appeal on Monday.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 14,
+     "left_out": [
+      "Madigan is 84 years old.",
+      "Madigan is serving a 7 ½-year sentence for bribery conspiracy, wire fraud and other crimes.",
+      "Madigan is not due out until September 2031.",
+      "The Supreme Court rejected the petition without explanation.",
+      "Michael McClain and Anne Pramaggiore were freed by an appeals court this year.",
+      "McClain is set to plead guilty Dec. 15 under a deal.",
+      "Pramaggiore is negotiating a similar resolution.",
+      "The 7th Circuit gave the feds a chance to retry McClain and Pramaggiore.",
+      "The 2024 Snider v. United States ruling limited the feds' bribery law use.",
+      "Judge Blakey told Madigan at sentencing: 'you lied, sir. You lied.'",
+      "Madigan was convicted in February 2025 of 10 federal corruption charges."
+     ],
+     "tilt": {
+      "Michael J. Madigan": 0.5,
+      "United States Attorney for the Northern District of Illinois": -0.5
+     },
+     "tilt_rel": {
+      "Michael J. Madigan": 3.25,
+      "United States Attorney for the Northern District of Illinois": -3.25
+     }
+    },
+    "only": [
+     {
+      "fact": "The Illinois House is seeking a new leader.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "The FBI opened the investigation about a dozen years ago.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "The Supreme Court rejected multiple appeals from former Gov. Rod Blagojevich.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Trump released Blagojevich from prison four years early in 2020.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Former Ald. Edward Burke served nine months of a two-year sentence before community confinement.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "U.S. Attorney Andrew Boutros said his office was 'pleased' by the denial.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Boutros said the decision 'brings finality to this matter.'",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Madigan's lawyers raised legal questions about 'corruptly' and 'official act.'",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Madigan's lawyers said the government's bribery theories threaten to chill lawful interactions.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "The court listed Madigan's case among more than 200 denials.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "ComEd paid five Madigan allies $1.3 million over eight years.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "The money was funneled through third-party firms; recipients did hardly any work.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "ComEd also paid $1.8 million to the Reyes Kurson law firm.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "A deal involved installing Solis on a state board for help landing business for Madigan's firm.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Solis was working undercover for the FBI at the time.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Federal prosecutors dismissed charges against Solis in April 2025.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Madigan took the stand and insisted he never traded office for private gain.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Madigan told jurors he never demanded or accepted something of value for an official act.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Madigan struggled to explain continued dealings with Solis after a 'quid pro quo' comment.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "The jury foreman called Solis 'a dirty operator.'",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Judge Michael Scudder wrote that a jury saw the evidence differently.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "Judge Blakey sentenced Madigan to 7 ½ years in June 2025.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "Madigan surrendered into custody on Oct. 13, 2025.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "The 7th Circuit upheld the 10 guilty verdicts in April 2026.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "Madigan hired a high-profile legal team for his appeal.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "A federal judge threw out most bribery convictions for the 'ComEd Four.'",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "McClain and Pramaggiore were first charged in 2019.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "Lobbyists John Hooker and consultant Jay Doherty declined to appeal and were released.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "Emanuel 'Chris' Welch will have held the gavel for six years.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "Welch won't seek another term as speaker.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "A sexual harassment scandal in 2018 created problems for Madigan.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "19 House Democrats announced they would no longer support Madigan.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "A legislative inspector general report revealed Welch's office knew of a harassment allegation.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "Welch had to answer questions about past treatment of women.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "Madigan was named 'Public Official A' in ComEd charging documents.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "Madigan's attorneys did not immediately respond to requests for comment.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "The appeal was widely viewed as a longshot.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "Federal prosecutors accused Madigan of trading legislative action for jobs and contracts.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "Prosecutors accused Madigan of steering business to his law firm.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     },
+     {
+      "fact": "The Supreme Court's denial leaves Madigan with few options beyond clemency or compassionate release.",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "WTTW reported McClain is set to plead guilty.",
+      "outlets": [
+       "Capitol News Illinois"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Michael Madigan and his legal team",
+     "Federal prosecutors in Chicago"
+    ],
+    "field_tilt": {
+     "Michael J. Madigan": -2.75,
+     "United States Attorney for the Northern District of Illinois": 2.75
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Health",
+   "headline": "Southern Illinois men facing drug charges find recovery instead",
+   "summary": "Several southern Illinois men who have long struggled with drug addiction found hope and recovery rather than prison time after facing drug charges.",
+   "articles": [
+    {
+     "outlet": "Capitol News Illinois",
+     "author": "The Daily Egyptian",
+     "title": "Facing drug charges and prison time, these southern Illinois men found hope and recovery instead",
+     "link": "https://capitolnewsillinois.com/news/facing-drug-charges-and-prison-time-these-southern-illinois-men-found-hope-and-recovery-instead/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

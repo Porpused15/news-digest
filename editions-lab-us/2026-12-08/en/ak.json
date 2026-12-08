@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "ak",
+ "name": "Alaska",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Democrat Jonathan Kreiss-Tomkins sworn in as Alaska's 15th governor",
+   "summary": "Democrat Jonathan Kreiss-Tomkins was sworn in Monday as Alaska's 15th governor, taking the oath of office in his hometown of Sitka. In his inaugural address, he pledged to govern across partisan divides, saying his administration was \"thoroughly, resolutely, unapologetically Alaskan.\"",
+   "articles": [
+    {
+     "outlet": "Alaska Beacon",
+     "author": "Corinne Smith",
+     "title": "Democrat Jonathan Kreiss-Tomkins sworn in as Alaska governor",
+     "link": "https://alaskabeacon.com/2026/12/07/democrat-jonathan-kreiss-tomkins-sworn-in-as-alaska-governor/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://alaskabeacon.com/wp-content/uploads/2026/12/DSCF5904-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Alaska elections officials rejected 1,167 absentee ballots in November",
+   "summary": "Officials at the Alaska Division of Elections rejected 1,167 of the 56,269 absentee ballots cast in November's general election, a rejection rate of 2.07% that was slightly higher than the 1.65% rejected during the 2024 general election, according to a report provided in response to a public records request.",
+   "articles": [
+    {
+     "outlet": "Alaska Beacon",
+     "author": "James Brooks",
+     "title": "Alaska elections officials rejected 1,167 absentee ballots in November, up slightly from 2024",
+     "link": "https://alaskabeacon.com/2026/12/07/alaska-elections-officials-rejected-1167-absentee-ballots-in-november-up-slightly-from-2024/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://alaskabeacon.com/wp-content/uploads/2026/12/261201-Hand-recount-1024x768.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Feds release plan to remove invasive rats from four Aleutian islands",
+   "summary": "Federal authorities released a plan to rid four islands in Alaska's Aleutian chain of invasive rats that have thrived for generations after arriving with World War II military forces, preying on seabirds on the remote, treeless islands.",
+   "articles": [
+    {
+     "outlet": "Washington State Standard",
+     "author": "Yereth Rosen",
+     "title": "Feds release plan to rid four islands in Alaska’s Aleutian chain of invasive rats",
+     "link": "https://washingtonstatestandard.com/2026/12/07/repub/feds-release-plan-to-rid-four-islands-in-alaskas-aleutian-chain-of-invasive-rats/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://washingtonstatestandard.com/wp-content/uploads/2026/12/usfws-dead-auklets-were-cached-rat-den-kiska-island-1024x709-1.png",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1826 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "international",
+ "name": "International",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Economy & trade",
+   "headline": "Vietnam unveils plans for $919 million Trump Tower in Hanoi",
+   "summary": "Vietnam has announced plans for an 86-story, $919 million Trump Tower in Hanoi that would be the tallest building in the country's capital. The project is on land linked to the developer of a Trump golf course and enriches the Trump family, coming as the U.S. and Vietnam negotiate a trade deal and the White House has threatened Vietnam with higher tariffs.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Damien Cave and Tung Ngo",
+     "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+     "link": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+     "angle": "Focuses on the Trump family's financial benefit from the project and the land's ties to a Trump golf course developer.",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-vietnam-trump-01-kbtq/07int-vietnam-trump-01-kbtq-mediumSquareAt3X.jpg",
+     "image_credit": "Athit Perawongmetha/Reuters",
+     "coverage": {
+      "kind": "news",
+      "lead": "Vietnam's trade-deal motivation behind the Trump Tower plan.",
+      "claims": [
+       "Vietnam is favoring a project in Hanoi that enriches the Trump family."
+      ],
+      "loaded": [
+       "enriches the Trump family",
+       "favoring"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The U.S. and Vietnam are negotiating a trade deal.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 20,
+      "left_out": [
+       "The tower would be the tallest building in Hanoi.",
+       "The announcement came weeks after tariff threats and days before a G20 meeting.",
+       "The tower will be west of Hanoi's West Lake near multinational complexes.",
+       "Construction is scheduled to begin in Q3 2027; completion expected 2033.",
+       "Trump Organization is owned by Trump but run by sons Donald Jr. and Eric.",
+       "The complex will include 30 low-rise villas over 15,000 sq meters.",
+       "Vietnam is a developing nation dependent on exports for growth.",
+       "White House floated up to 35% tariffs, reducible to 20% with a deal.",
+       "Vietnamese leader To Lam expected to meet Trump at G20 in Miami.",
+       "Lam also expected to meet Eric Trump per Reuters and a Vietnamese document.",
+       "Hanoi tower is one of three Trump-branded developments planned in Vietnam.",
+       "Australia's first Trump Tower was scrapped after three months.",
+       "Australian developer said the Trump brand became 'toxic.'",
+       "Australian project sparked backlash; petition got over 140,000 signatures.",
+       "A Trump Tower in Manila was completed in 2017, about 250 meters tall.",
+       "Vietnam is described as a communist-run country."
+      ],
+      "tilt": {
+       "Government of the United States": 1.33,
+       "Government of Vietnam": 0,
+       "Trump Organization": -1.67
+      },
+      "tilt_rel": {
+       "Government of the United States": 1.11,
+       "Government of Vietnam": 0.44,
+       "Trump Organization": -1.56
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Washington Post",
+     "author": "Sammy Westfall",
+     "title": "Vietnam announces new 86-story Trump Tower in Hanoi",
+     "link": "https://www.washingtonpost.com/world/2026/12/07/vietnam-announces-new-86-story-trump-tower-hanoi/",
+     "angle": "Brief overview of the 86-story project and its timing amid U.S.-Vietnam trade talks.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Vietnam announces new Trump Tower in Hanoi.",
+      "claims": [],
+      "loaded": [
+       "mammoth"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Vietnam announced plans for an 86-story Trump Tower in Hanoi.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 20,
+      "left_out": [
+       "The tower would cost approximately $919 million.",
+       "The tower would be the tallest building in Hanoi.",
+       "The White House threatened Vietnam with higher tariffs.",
+       "The announcement came weeks after tariff threats and days before a G20 meeting.",
+       "The tower will be west of Hanoi's West Lake near multinational complexes.",
+       "Construction is scheduled to begin in Q3 2027; completion expected 2033.",
+       "Trump Organization is owned by Trump but run by sons Donald Jr. and Eric.",
+       "The complex will include 30 low-rise villas over 15,000 sq meters.",
+       "Vietnam is a developing nation dependent on exports for growth.",
+       "White House floated up to 35% tariffs, reducible to 20% with a deal.",
+       "Vietnamese leader To Lam expected to meet Trump at G20 in Miami.",
+       "Lam also expected to meet Eric Trump per Reuters and a Vietnamese document.",
+       "Hanoi tower is one of three Trump-branded developments planned in Vietnam.",
+       "Australia's first Trump Tower was scrapped after three months.",
+       "Australian developer said the Trump brand became 'toxic.'",
+       "Australian project sparked backlash; petition got over 140,000 signatures.",
+       "A Trump Tower in Manila was completed in 2017, about 250 meters tall.",
+       "Vietnam is described as a communist-run country."
+      ],
+      "tilt": {
+       "Government of the United States": 0.67,
+       "Government of Vietnam": 1.67,
+       "Trump Organization": -2.33
+      },
+      "tilt_rel": {
+       "Government of the United States": 0.23,
+       "Government of Vietnam": 2.23,
+       "Trump Organization": -2.44
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
+     "link": "https://kesq.com/news/national-world/cnn-world/2026/12/07/vietnam-unveils-plans-for-trump-tower-amid-high-stakes-trade-negotiations-with-us/",
+     "angle": "Details the White House tariff threat and notes Vietnam's leader To Lam is expected to meet with U.S. officials.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Trump Tower plans amid high-stakes U.S.-Vietnam trade negotiations.",
+      "claims": [],
+      "loaded": [
+       "high-stakes",
+       "communist-run",
+       "sparked backlash"
+      ],
+      "sources": [
+       {
+        "name": "Vietnamese state media",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Reuters",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Vietnamese government document",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Trump Organization",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "White House",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "Reuters"
+      ],
+      "sides_named": [
+       "United States government",
+       "Vietnamese government",
+       "Trump family / Trump Organization"
+      ],
+      "lead_with": "Vietnam announced plans for an 86-story Trump Tower in Hanoi.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 4,
+      "left_out": [],
+      "tilt": {
+       "Government of the United States": 0,
+       "Government of Vietnam": -1.0,
+       "Trump Organization": 1.0
+      },
+      "tilt_rel": {
+       "Government of the United States": -0.67,
+       "Government of Vietnam": -1.33,
+       "Trump Organization": 2.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Vietnam presenta planes para una Torre Trump mientras negocia un acuerdo comercial crucial con EE.UU.",
+     "link": "https://kesq.com/kunamundo/noticias-cnn/cnn-spanish/2026/12/08/vietnam-presenta-planes-para-una-torre-trump-mientras-negocia-un-acuerdo-comercial-crucial-con-ee-uu/",
+     "angle": "Spanish-language version of the CNN report.",
+     "also_in": [],
+     "image": "https://kesq.b-cdn.net/2025/04/Telemundo-15_Palm-Springs_.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Trump Tower plans amid crucial U.S.-Vietnam trade negotiations (Spanish).",
+      "claims": [],
+      "loaded": [
+       "crucial",
+       "país comunista",
+       "fuerte reacción en contra"
+      ],
+      "sources": [
+       {
+        "name": "Vietnamese state media",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Reuters",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Vietnamese government document",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Trump Organization",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "White House",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "Reuters"
+      ],
+      "sides_named": [
+       "United States government",
+       "Vietnamese government",
+       "Trump family / Trump Organization"
+      ],
+      "lead_with": "Vietnam announced plans for an 86-story Trump Tower in Hanoi.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 4,
+      "left_out": [],
+      "tilt": {
+       "Government of the United States": 0,
+       "Government of Vietnam": -1.0,
+       "Trump Organization": 1.0
+      },
+      "tilt_rel": {
+       "Government of the United States": -0.67,
+       "Government of Vietnam": -1.33,
+       "Trump Organization": 2.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "The project enriches the Trump family."
+     ],
+     "loaded": [
+      "enriches the Trump family"
+     ],
+     "lead_with": "Vietnam announced plans for an 86-story Trump Tower in Hanoi.",
+     "lead_agree": 3,
+     "lead_of": 4,
+     "shared": 20,
+     "left_out": [
+      "The announcement came weeks after tariff threats and days before a G20 meeting.",
+      "The tower will be west of Hanoi's West Lake near multinational complexes.",
+      "Construction is scheduled to begin in Q3 2027; completion expected 2033.",
+      "Trump Organization is owned by Trump but run by sons Donald Jr. and Eric.",
+      "The complex will include 30 low-rise villas over 15,000 sq meters.",
+      "Vietnam is a developing nation dependent on exports for growth.",
+      "White House floated up to 35% tariffs, reducible to 20% with a deal.",
+      "Vietnamese leader To Lam expected to meet Trump at G20 in Miami.",
+      "Lam also expected to meet Eric Trump per Reuters and a Vietnamese document.",
+      "Hanoi tower is one of three Trump-branded developments planned in Vietnam.",
+      "Australia's first Trump Tower was scrapped after three months.",
+      "Australian developer said the Trump brand became 'toxic.'",
+      "Australian project sparked backlash; petition got over 140,000 signatures.",
+      "A Trump Tower in Manila was completed in 2017, about 250 meters tall.",
+      "Vietnam is described as a communist-run country."
+     ],
+     "tilt": {
+      "Government of the United States": 0,
+      "Government of Vietnam": 0,
+      "Trump Organization": -0.67
+     },
+     "tilt_rel": {
+      "Government of the United States": -0.17,
+      "Government of Vietnam": 0.33,
+      "Trump Organization": -0.17
+     }
+    },
+    "only": [
+     {
+      "fact": "The project is on land linked to the developer of a Trump golf course.",
+      "outlets": [
+       "The New York Times"
+      ]
+     },
+     {
+      "fact": "The project enriches the Trump family.",
+      "outlets": [
+       "The New York Times"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "United States government",
+     "Vietnamese government",
+     "Trump family / Trump Organization"
+    ],
+    "field_tilt": {
+     "Government of the United States": 0.5,
+     "Government of Vietnam": -0.08,
+     "Trump Organization": -0.5
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Nearly 4,000 missing in Nepal floods declared dead, including about 70 Americans",
+   "summary": "Authorities have declared nearly 4,000 people missing in Nepal floods dead, among them approximately 70 Americans. Many of the missing Americans had traveled to Nepal to make a spiritual pilgrimage to Mount Kailash in Chinese-occupied Tibet.",
+   "articles": [
+    {
+     "outlet": "The Washington Post",
+     "author": "Amy B Wang",
+     "title": "Nearly 4,000 missing in Nepal floods declared dead, including about 70 Americans",
+     "link": "https://www.washingtonpost.com/world/2026/12/07/nearly-4000-missing-nepal-floods-declared-dead-including-about-70-americans/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "Draft Pentagon order would cut off Ukraine and pull troops from Europe if government shuts down",
+   "summary": "The Pentagon has drafted a memorandum that would suspend all support to Ukraine and withdraw troops from Europe if the government shuts down later this week. CNN reports the move is intended to signal publicly that the Pentagon is prepared to follow through on Trump's directives.",
+   "articles": [
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down",
+     "link": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/07/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/",
+     "angle": "English-language report on the draft Pentagon memorandum and its implications for Ukraine and European troop presence.",
+     "also_in": [],
+     "image": "https://kesq.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhkbjV6MXIwMDAxM2I2dHBxZjE0Z2tp-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGRtZWYzaDAwMHkyOHFtNjFsd2VxY3E.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Un borrador de orden del Pentágono amenaza con aislar a Ucrania y retirar tropas de Europa si ocurre un cierre del Gobierno",
+     "link": "https://kesq.com/kunamundo/noticias-cnn/cnn-spanish/2026/12/07/trump-amenaza-con-cortar-la-ayuda-a-ucrania-y-retirar-soldados-de-todo-el-mundo-si-se-produce-un-cierre-del-gobierno/",
+     "angle": "Spanish-language version of the CNN report.",
+     "also_in": [],
+     "image": "https://kesq.b-cdn.net/2025/04/Telemundo-15_Palm-Springs_.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "Iran says 3 oil tankers struck mines in the Strait of Hormuz",
+   "summary": "Iran's Revolutionary Guard says three oil tankers caught fire and are adrift after striking mines in the Strait of Hormuz. The Guard stated the tankers were attempting to use what it called an unauthorized route in the strait.",
+   "articles": [
+    {
+     "outlet": "OPB",
+     "author": "SALLY ABOU ALJOUD and HEBA FAROUK MAHFOUZ",
+     "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+     "link": "https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/",
+     "angle": "Includes broader Middle East news roundup alongside the tanker story.",
+     "also_in": [],
+     "image": "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/XRNPAAEIIRHWDF34NGDDSZNGK4.jpg?auth=7d685d7fcf7eb2151ecd94ba20fc2037c17384a991fabbc8235f0e1deebce66f&smart=true&width=5147&height=3431",
+     "image_credit": "Osamah Abdulrahman",
+     "coverage": {
+      "kind": "news",
+      "lead": "Iran says tankers struck mines; also Israel and Yemen news.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Iranian state television",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "IRGC navy",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "UK Maritime Trade Operations",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Associated Press",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Matan Kahana",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Zakaria al-Masri",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Ayman al-Akhras",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Anwar al-Masri",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Anees al-Asbahi",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Al-Masirah",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Shifa Hospital",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [
+       "Associated Press"
+      ],
+      "sides_named": [
+       "Iran's Revolutionary Guard"
+      ],
+      "lead_with": "Three oil tankers caught fire after striking mines in the Strait of Hormuz.",
+      "lead_agree": 0,
+      "lead_of": 0,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Islamic Revolutionary Guard Corps": 0.5,
+       "Tanker operators using the Strait of Hormuz": -0.5
+      },
+      "tilt_rel": null,
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Las Vegas Review-Journal",
+     "author": "Sally Abou Aljoud and Heba Farouk Mahfouz | The Associated Press",
+     "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz",
+     "link": "https://www.reviewjournal.com/news/politics-and-government/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-3923897/",
+     "angle": "Brief AP wire report focused on the tanker incident and the Revolutionary Guard's accusation.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Iran says tankers struck mines; also Israel and Yemen news.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Iranian state television",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "IRGC navy",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "UK Maritime Trade Operations",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Associated Press",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Matan Kahana",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Zakaria al-Masri",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Ayman al-Akhras",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Anwar al-Masri",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Anees al-Asbahi",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Al-Masirah",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Shifa Hospital",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Iran's Revolutionary Guard"
+      ],
+      "lead_with": "Three oil tankers caught fire after striking mines in the Strait of Hormuz.",
+      "lead_agree": 0,
+      "lead_of": 0,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Islamic Revolutionary Guard Corps": 0.5,
+       "Tanker operators using the Strait of Hormuz": -0.5
+      },
+      "tilt_rel": null,
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Three oil tankers caught fire after striking mines in the Strait of Hormuz.",
+     "lead_agree": 1,
+     "lead_of": 1,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Islamic Revolutionary Guard Corps": 0.5,
+      "Tanker operators using the Strait of Hormuz": -0.5
+     },
+     "tilt_rel": {
+      "Islamic Revolutionary Guard Corps": 0.0,
+      "Tanker operators using the Strait of Hormuz": 0.0
+     }
+    },
+    "only": [],
+    "same": [
+     [
+      "OPB",
+      "Las Vegas Review-Journal"
+     ]
+    ],
+    "sides": [
+     "Iran's Revolutionary Guard",
+     "Tanker operators using the Strait of Hormuz"
+    ],
+    "field_tilt": {
+     "Tanker operators using the Strait of Hormuz": -0.5,
+     "Islamic Revolutionary Guard Corps": 0.5
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "U.S. military kills 2 in strike on alleged drug boat",
+   "summary": "The U.S. military killed at least 2 people in a strike on an alleged drug boat. At least 248 people have been killed since the Trump administration began targeting those it calls \"narcoterrorists\" in September 2025.",
+   "articles": [
+    {
+     "outlet": "CBS News",
+     "author": "",
+     "title": "U.S. military kills 2 people in strike on alleged drug boat",
+     "link": "https://www.cbsnews.com/news/u-s-military-strike-alleged-drug-boat-caribbean-killing-2-people/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "Gadi Eisenkot set to become Israel's next prime minister",
+   "summary": "Israeli opposition leader Gadi Eisenkot says he has secured enough support to form a coalition government, paving the way for a Knesset vote that would make him Israel's 15th prime minister and oust Benjamin Netanyahu. NPR also reports that Sen. Chuck Schumer, after securing the Senate Majority Leader position, says he will retire in 2028.",
+   "articles": [
+    {
+     "outlet": "OPB",
+     "author": "Itay Stern",
+     "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
+     "link": "https://www.opb.org/article/2026/12/07/who-is-gadi-eisenkot-israel-s-likely-next-prime-minister/",
+     "angle": "Background profile on Eisenkot and details on the path to the Knesset vote.",
+     "also_in": [],
+     "image": "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/GCBHSQ3B2NIGLNIGZC3NWC3Y3U.png?auth=f2ddb98ec3c2fbee0755f8e7da6de67bb62544f39c375598b7e7a35b0a9fe43c&smart=true&width=8640&height=5760",
+     "image_credit": "Ohad Zwigenberg",
+     "coverage": {
+      "kind": "news",
+      "lead": "Israel set for change of leadership after opposition coalition",
+      "claims": [
+       "Opposition parties joined forces to replace Netanyahu and his hard-right government.",
+       "Israel faced increasing diplomatic isolation under Netanyahu.",
+       "The October election was one of the most important votes in Israel's history."
+      ],
+      "loaded": [
+       "hard-right",
+       "pivotal moment",
+       "longtime Prime Minister"
+      ],
+      "sources": [
+       {
+        "name": "Gadi Eisenkot",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Eisenkot's post on X",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Eisenkot's video statement",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Donald Trump",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Eisenkot's party statement",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Avigdor Lieberman",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Eisenkot coalition parties"
+      ],
+      "lead_with": "Opposition parties joined forces to replace Netanyahu and his government.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Yashar party": 2.5,
+       "Likud party": -2.5
+      },
+      "tilt_rel": {
+       "Yashar party": 1.5,
+       "Likud party": -1.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "NPR",
+     "author": "Brittney Melton",
+     "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+     "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+     "angle": "Adds news that Chuck Schumer will not seek reelection and will retire in 2028.",
+     "also_in": [],
+     "image": "https://feeds.npr.org/1014/undefined",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Eisenkot set to become Israel's new PM; Schumer retiring",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Gadi Eisenkot",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Chuck Schumer",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Eisenkot coalition parties"
+      ],
+      "lead_with": "Eisenkot says he secured enough support to form a coalition government.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Yashar party": 1.0,
+       "Likud party": -1.0
+      },
+      "tilt_rel": {
+       "Yashar party": -1.5,
+       "Likud party": 1.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Eisenkot says he secured enough support to form a coalition government.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Yashar party": 1.0,
+      "Likud party": -1.0
+     },
+     "tilt_rel": {
+      "Yashar party": -0.75,
+      "Likud party": 0.75
+     }
+    },
+    "only": [
+     {
+      "fact": "A Knesset vote would make Eisenkot Israel's 15th prime minister.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Schumer secured Senate Majority Leader position.",
+      "outlets": [
+       "NPR"
+      ]
+     },
+     {
+      "fact": "Schumer says he will retire in 2028.",
+      "outlets": [
+       "NPR"
+      ]
+     },
+     {
+      "fact": "Opposition parties joined forces to replace Netanyahu and his government.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot called Herzog with hours remaining before a midnight deadline.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot posted \"I did it\" on X.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot suggested Netanyahu pushed for military action against Iran to stay in power.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot's Yashar party won 21 of 120 Knesset seats in October election.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot assembled a bloc from three other parties: two center-right, one left.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Arab parties won an unprecedented 19 seats in the election.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Arab parties will support the administration by preventing no-confidence votes.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot was first elected to Knesset in 2022.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot joined war cabinet after Oct. 7, 2023 Hamas attack.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot resigned from war cabinet in June 2024.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot accused Netanyahu of prolonging Gaza war for political survival.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot lost his son Gal and two nephews fighting in Gaza.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot condemned settler arson attacks, calling them \"Jewish terrorism.\"",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot opposed a two-state solution during his election campaign.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot backed Trump's 20-point plan for rebuilding Gaza.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot and Trump spoke by phone on Monday.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Avigdor Lieberman will become defense minister.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Yair Lapid will become foreign minister.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot is a former Israeli military chief, age 66.",
+      "outlets": [
+       "OPB"
+      ]
+     },
+     {
+      "fact": "Eisenkot is negotiating with an ultra-Orthodox party to join coalition.",
+      "outlets": [
+       "OPB"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Eisenkot coalition parties",
+     "Netanyahu government camp"
+    ],
+    "field_tilt": {
+     "Yashar party": 1.75,
+     "Likud party": -1.75
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "NASA releases first images from Roman Space Telescope",
+   "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope, revealing panoramic views of the universe including nearby and distant galaxies and observations from our celestial neighborhood. The telescope, which launched in August, is operating ahead of schedule according to NASA officials.",
+   "articles": [
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "NASA releases Roman telescope’s first images of the ‘invisible universe’",
+     "link": "https://kesq.com/cnn-other/2026/12/07/nasa-releases-roman-telescopes-first-images-of-the-invisible-universe/",
+     "angle": "Highlights the scale of the images and the new software developed to process them.",
+     "also_in": [],
+     "image": "https://kesq.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhkcWpkbTYwMDd5M2I2N2Vnd3Bucmpl-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDk0bmN4ejAwMnkyZXA3ZjJ5emRkdTk-scaled.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "First Roman telescope images of the 'invisible universe'",
+      "claims": [
+       "Roman could identify up to 100,000 new exoplanets",
+       "Roman will help find Earth-like worlds",
+       "Initial images reveal traces of dark energy and dark matter",
+       "Roman will cover 50 times more sky than Hubble in 5 years vs 30"
+      ],
+      "loaded": [
+       "powerful",
+       "stunning",
+       "spectacular",
+       "unprecedented"
+      ],
+      "sources": [
+       {
+        "name": "Dominic Benford",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Julie McEnery",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jared Isaacman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "NASA officials",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "CNN",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "NASA released first images from the Nancy Grace Roman Space Telescope",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 25,
+      "left_out": [
+       "Roman has a coronagraph to block starlight for exoplanet imaging",
+       "Carina Nebula image has 1.3 billion pixels and 2.5 million stars",
+       "Images were shared at the American Geophysical Union conference",
+       "Nicky Fox said observations took 24 hours vs years previously",
+       "Shawn Domagal-Goldman described coronagraph capabilities for exoplanets",
+       "Large Magellanic Cloud is about 163,000 light-years away",
+       "Isaacman said Roman has seen more of the universe than anything in space"
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "WUSF",
+     "author": "Brendan Byrne",
+     "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+     "link": "https://www.wusf.org/science-space/2026-12-07/first-images-from-nasas-roman-space-telescope-capture-the-universe-like-never-before",
+     "angle": "Notes the images were released during the American Geophysical Union annual meeting.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/7004e69/2147483647/strip/false/crop/1920x1080+0+0/resize/792x446!/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F1920x1080%200%200%2Fresize%2F1920x1080%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttps%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F41%2Ff6%2F234d1b2943d2bf37bf35f7295d8d%2Fcarina-nebula.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "First Roman images capture universe in eye-popping detail",
+      "claims": [
+       "Roman expected to find close to 100,000 exoplanets",
+       "Roman's engineering will inform Habitable Worlds Observatory",
+       "Roman has fuel for at least 22 years of operation"
+      ],
+      "loaded": [
+       "eye-popping",
+       "spectacular",
+       "amazing",
+       "unprecedented"
+      ],
+      "sources": [
+       {
+        "name": "Jared Isaacman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Nicky Fox",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dominic Benford",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Julie McEnery",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Shawn Domagal-Goldman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Tom Barclay",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "NPR",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "overstated",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [
+       "NPR"
+      ],
+      "sides_named": [],
+      "lead_with": "NASA released first images from the Nancy Grace Roman Space Telescope",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 30,
+      "left_out": [
+       "Dark matter and dark energy make up about 95% of the universe",
+       "Roman cost about $4.3 billion to build and launch",
+       "Named after Nancy Grace Roman, NASA's first chief astronomer",
+       "Primary mirror is 2.4 meters, same size as Hubble's",
+       "Main instrument is a 300-megapixel camera",
+       "New software had to be developed to edit the images",
+       "Each image took up to 24 hours to capture",
+       "Roman will cover 50 times more sky than Hubble in first 5 years vs 30",
+       "Roman's location is same as James Webb Space Telescope's",
+       "Roman's primary mirror weighs less than one-fourth of Hubble's",
+       "Fornax A and NGC 1317 image contains 604 million pixels",
+       "Abell 3128 galaxy cluster photographed as deep field precursor",
+       "Roman telescope is bus-sized",
+       "Development of Roman took over a decade",
+       "Dominic Benford said images were emotionally overwhelming",
+       "Julie McEnery said Roman will find the weird, rare, and unusual",
+       "NASA described Abell 3128 view as a cosmic sea of galaxies",
+       "Isaacman said Roman has seen more of the universe than anything in space"
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Houston Public Media",
+     "author": "",
+     "title": "See the first photos from NASA’s Roman Telescope, hundreds of thousands of miles away from Earth",
+     "link": "https://www.houstonpublicmedia.org/articles/news/nasa/2026/12/07/568593/see-the-first-photos-from-nasas-roman-telescope-hundreds-of-thousands-of-miles-away-from-earth/",
+     "angle": "Emphasizes the telescope's August launch and ahead-of-schedule operations.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "First photos from NASA's Roman Telescope",
+      "claims": [
+       "Roman offers new insight into dark matter, dark energy, exoplanets"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jared Isaacman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Nicky Fox",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Shawn Domagal-Goldman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dominic Benford",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Josh Schlieder",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "NASA released first images from the Nancy Grace Roman Space Telescope",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 30,
+      "left_out": [
+       "Roman is expected to discover up to 100,000 exoplanets",
+       "Dark matter and dark energy make up about 95% of the universe",
+       "Roman cost about $4.3 billion to build and launch",
+       "Named after Nancy Grace Roman, NASA's first chief astronomer",
+       "Primary mirror is 2.4 meters, same size as Hubble's",
+       "New software had to be developed to edit the images",
+       "Roman will cover 50 times more sky than Hubble in first 5 years vs 30",
+       "Roman's location is same as James Webb Space Telescope's",
+       "Roman's primary mirror weighs less than one-fourth of Hubble's",
+       "Fornax A and NGC 1317 image contains 604 million pixels",
+       "Roman telescope is bus-sized",
+       "Development of Roman took over a decade",
+       "Dominic Benford said images were emotionally overwhelming",
+       "Julie McEnery said Roman will find the weird, rare, and unusual",
+       "Large Magellanic Cloud is about 163,000 light-years away",
+       "NASA described Abell 3128 view as a cosmic sea of galaxies"
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Nasa publishes first images of the Universe from new space telescope",
+     "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+     "angle": "BBC's visual gallery of the first images.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/36bcc1b0-f2d2-11f1-a094-5fdc692f3e33.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "NASA publishes first images from new space telescope",
+      "claims": [
+       "Roman will identify new exoplanets that may hold life",
+       "Roman can potentially measure light from a billion galaxies",
+       "Roman expected to discover more than 100,000 exoplanets",
+       "Roman will study millions of galaxies to map dark matter",
+       "Roman's lifespan can be extended another five years"
+      ],
+      "loaded": [
+       "powerful",
+       "out of this world",
+       "extraordinarily beautiful"
+      ],
+      "sources": [
+       {
+        "name": "Jared Isaacman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Nicky Fox",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Julie McEnery",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Ben Dryer",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Robert Hurt",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Catherine Heymans",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "NASA",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "NASA released first images from the Nancy Grace Roman Space Telescope",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 33,
+      "left_out": [
+       "Roman cost about $4.3 billion to build and launch",
+       "Main instrument is a 300-megapixel camera",
+       "Roman has a coronagraph to block starlight for exoplanet imaging",
+       "Milky Way center image contains 300 million stars",
+       "Carina Nebula image has 1.3 billion pixels and 2.5 million stars",
+       "Images were shared at the American Geophysical Union conference",
+       "New software had to be developed to edit the images",
+       "Roman will cover 50 times more sky than Hubble in first 5 years vs 30",
+       "Roman's location is same as James Webb Space Telescope's",
+       "Roman's primary mirror weighs less than one-fourth of Hubble's",
+       "Fornax A and NGC 1317 image contains 604 million pixels",
+       "Abell 3128 galaxy cluster photographed as deep field precursor",
+       "Roman telescope is bus-sized",
+       "Development of Roman took over a decade",
+       "Dominic Benford said images were emotionally overwhelming",
+       "Shawn Domagal-Goldman described coronagraph capabilities for exoplanets",
+       "NASA described Abell 3128 view as a cosmic sea of galaxies"
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "La NASA publica las primeras imágenes del telescopio Roman del “universo invisible”",
+     "link": "https://kesq.com/kunamundo/noticias-cnn/cnn-spanish/2026/12/07/la-nasa-publica-las-primeras-imagenes-del-telescopio-roman-del-universo-invisible/",
+     "angle": "Spanish-language version of the CNN report.",
+     "also_in": [],
+     "image": "https://kesq.b-cdn.net/2025/04/Telemundo-15_Palm-Springs_.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "NASA publishes first images of 'invisible universe' telescope",
+      "claims": [
+       "Roman could identify up to 100,000 new exoplanets",
+       "Initial images reveal traces of dark energy and dark matter",
+       "Roman will cover 50 times more sky than Hubble in 5 years vs 30"
+      ],
+      "loaded": [
+       "potente",
+       "impresionantes",
+       "espectacular",
+       "sin precedentes"
+      ],
+      "sources": [
+       {
+        "name": "Dominic Benford",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Julie McEnery",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jared Isaacman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "NASA officials",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "CNN",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "NASA released first images from the Nancy Grace Roman Space Telescope",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 25,
+      "left_out": [
+       "Images include observations of the Milky Way's central region",
+       "Roman operates from about 1 million miles from Earth",
+       "Roman has a coronagraph to block starlight for exoplanet imaging",
+       "Milky Way center image contains 300 million stars",
+       "Carina Nebula image has 1.3 billion pixels and 2.5 million stars",
+       "Images are so large no Earth screen can display them at full resolution",
+       "Images were shared at the American Geophysical Union conference",
+       "Nicky Fox said observations took 24 hours vs years previously",
+       "Shawn Domagal-Goldman described coronagraph capabilities for exoplanets",
+       "Large Magellanic Cloud is about 163,000 light-years away",
+       "Isaacman said Roman has seen more of the universe than anything in space"
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "NASA released first images from the Nancy Grace Roman Space Telescope",
+     "lead_agree": 5,
+     "lead_of": 5,
+     "shared": 35,
+     "left_out": [
+      "Roman operates from about 1 million miles from Earth",
+      "Roman's field of view is at least 100 times larger than Hubble's",
+      "Roman is expected to discover up to 100,000 exoplanets",
+      "Roman will study dark matter and dark energy",
+      "Dark matter and dark energy make up about 95% of the universe",
+      "Roman cost about $4.3 billion to build and launch",
+      "Named after Nancy Grace Roman, NASA's first chief astronomer",
+      "Primary mirror is 2.4 meters, same size as Hubble's",
+      "Main instrument is a 300-megapixel camera",
+      "Roman has a coronagraph to block starlight for exoplanet imaging",
+      "Large Magellanic Cloud image spans 4,600 light-years, 2.5 TB of data",
+      "Milky Way center image contains 300 million stars",
+      "Carina Nebula image has 1.3 billion pixels and 2.5 million stars",
+      "Images are so large no Earth screen can display them at full resolution",
+      "Images were shared at the American Geophysical Union conference",
+      "New software had to be developed to edit the images",
+      "Each image took up to 24 hours to capture",
+      "Roman will cover 50 times more sky than Hubble in first 5 years vs 30",
+      "Roman's location is same as James Webb Space Telescope's",
+      "Roman's primary mirror weighs less than one-fourth of Hubble's",
+      "Fornax A and NGC 1317 image contains 604 million pixels",
+      "Abell 3128 galaxy cluster photographed as deep field precursor",
+      "Roman telescope is bus-sized",
+      "Development of Roman took over a decade",
+      "Dominic Benford said images were emotionally overwhelming",
+      "Julie McEnery said Roman will find the weird, rare, and unusual",
+      "Nicky Fox said observations took 24 hours vs years previously",
+      "Shawn Domagal-Goldman described coronagraph capabilities for exoplanets",
+      "Large Magellanic Cloud is about 163,000 light-years away",
+      "NASA described Abell 3128 view as a cosmic sea of galaxies",
+      "Isaacman said Roman has seen more of the universe than anything in space"
+     ]
+    },
+    "only": [
+     {
+      "fact": "Roman has fuel for at least 22 years of operation",
+      "outlets": [
+       "WUSF"
+      ]
+     },
+     {
+      "fact": "Roman's data collection already exceeds all Hubble data collected",
+      "outlets": [
+       "WUSF"
+      ]
+     },
+     {
+      "fact": "Roman's telescope reached its vantage point 100 days into mission",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Roman's telescope lifespan can be extended another five years",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Roman uses gravitational microlensing to detect exoplanets",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Roman's deployment from Falcon Heavy was very precise",
+      "outlets": [
+       "WUSF"
+      ]
+     },
+     {
+      "fact": "Roman collects about 1.5 terabytes of data per day",
+      "outlets": [
+       "WUSF"
+      ]
+     },
+     {
+      "fact": "Roman's five-year mission will study cosmic expansion and exoplanets",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Roman's engineering will inform Habitable Worlds Observatory design",
+      "outlets": [
+       "WUSF"
+      ]
+     },
+     {
+      "fact": "Over 6,000 exoplanets confirmed so far",
+      "outlets": [
+       "WUSF"
+      ]
+     },
+     {
+      "fact": "NASA shared six photographs and one video-like series",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Roman was more than 750,000 miles from Earth as of Monday",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Orion Nebula used to calibrate the Roman telescope",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Roman can potentially measure light from a billion galaxies",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Roman observes infrared light to see through space dust",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Nancy Grace Roman was instrumental in getting Hubble approved",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Jared Isaacman said great nations do great things",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "Roman telescope is a new flagship telescope for NASA",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Robert Hurt described Roman revealing star formation in Orion Nebula",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Catherine Heymans contrasted Roman's wide survey with Hubble's focus",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Ben Dryer said Roman can survey in years what Hubble hasn't in 30",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Dryer said we might detect life on another world in our lifetimes",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Josh Schlieder described Fornax A image as a city map for galaxies",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Tom Barclay said Roman exceeds all Hubble data in first few months",
+      "outlets": [
+       "WUSF"
+      ]
+     },
+     {
+      "fact": "Carina Nebula is about 8,500 light-years away",
+      "outlets": [
+       "WUSF"
+      ]
+     },
+     {
+      "fact": "Fornax A and NGC 1317 are as far as 60 million light-years away",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Galaxies in Abell 3128 photo are more than 800 million light-years away",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Nicky Fox said Roman represents a quantum leap for astronomy",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Seven images shared at AGU conference",
+      "outlets": [
+       "WUSF"
+      ]
+     },
+     {
+      "fact": "Roman launched from Kennedy Space Center in Florida",
+      "outlets": [
+       "WUSF"
+      ]
+     },
+     {
+      "fact": "Nancy Grace Roman was NASA's first female executive",
+      "outlets": [
+       "BBC"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "Trump administration bars South Africa from G20 summit in Florida",
+   "summary": "The Trump administration has barred South African officials from attending next week's G20 summit in Florida. The decision stems from a diplomatic falling-out between the two countries since President Donald Trump returned to office.",
+   "articles": [
+    {
+     "outlet": "WLRN",
+     "author": "Gerald Imray | Associated Press",
+     "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
+     "link": "https://www.wlrn.org/government-politics/2026-12-07/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/8df9e59/2147483647/strip/false/crop/5857x3905+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F03%2F96%2F9450c6224c818aca45bbd56b582a%2Fap26340348665287.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "Search resumes for Malaysia Airlines Flight MH370, missing 12 years",
+   "summary": "The search has resumed for the wreckage of Malaysia Airlines Flight MH370, which vanished 12 years ago with 239 people on board. The Boeing 777 disappeared while en route from Kuala Lumpur to Beijing.",
+   "articles": [
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Flight MH370 vanished 12 years ago. The search has just resumed",
+     "link": "https://kesq.com/news/national-world/cnn-world/2026/12/07/flight-mh370-vanished-12-years-ago-the-search-has-just-resumed/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://kesq.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhkMDBybWIwMDB3M2I2dHZlcmE2NzZ3-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGN4OGFqbzAwN3IyN254ZXdzNTJsdnM.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "China on track for record trade surplus for second straight year",
+   "summary": "China is approaching another record trade surplus in 2026, exporting $1.16 trillion more than it imported in the first 11 months, despite efforts by Washington and Brussels to curb Beijing's growing trade dominance.",
+   "articles": [
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "China set to notch record trade surplus for second year in a row – and further exacerbate tensions with trade partners",
+     "link": "https://kesq.com/money/cnn-business-consumer/2026/12/07/china-set-to-notch-record-trade-surplus-for-second-year-in-a-row-and-further-exacerbate-tensions-with-trade-partners/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Global cyberattacks disrupt companies from factories to IPOs",
+   "summary": "Cyberattacks disrupted businesses worldwide, forcing a South Korean battery maker to halt production, a Japanese software firm to scrap its listing plans, and a South African logistics operator to suspend port operations.",
+   "articles": [
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "Reuters",
+     "title": "Cyberattacks hit global companies from factory floors to IPO",
+     "link": "https://www.staradvertiser.com/2026/12/07/breaking-news/cyberattacks-hit-global-companies-from-factory-floors-to-ipo/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_2026-12-07T040024Z_367102559_RC2L8OA0S8TT_RTRMADP_3_CYBERATTACK-COMPANIES.JPG",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "U.S. plans to oust Canadian military from key American-led exercises",
+   "summary": "Internal communications reviewed by The New York Times reveal the U.S. plans to remove the Canadian military from key American-led exercises, exposing a deepening rift between the two militaries that have worked together for decades.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Matina Stevis-Gridneff and Jane Bradley",
+     "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+     "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+     "angle": "",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-canada-us-military-jqzc/07int-canada-us-military-jqzc-mediumSquareAt3X.jpg",
+     "image_credit": "Eric Lee for The New York Times"
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "Venezuela's interim president Delcy Rodríguez aims to avoid confrontation with U.S.",
+   "summary": "Venezuela's interim president Delcy Rodríguez said in an interview with The New York Times that the capture of President Nicolás Maduro was important in her country's history and that she aims to avoid confrontation with the U.S.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Anatoly Kurmanaev and Tyler Pager",
+     "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
+     "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+     "angle": "",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
+     "image_credit": "Adriana Loureiro Fernandez for The New York Times"
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "UK and Canada push back on US Arctic defence criticism",
+   "summary": "A draft U.S. Arctic strategy calls for a more adversarial approach to pressure allies to increase security spending in the region. The UK and Canada say their funding is already flowing.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "'Already stepping up': UK and Canada push back on US Arctic defence criticism",
+     "link": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c929/live/0248a1e0-f261-11f1-96a0-edd3735fea89.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "US avocado inspections in Mexico resume after temporary halt",
+   "summary": "The United States briefly suspended avocado inspections in Mexico's prime avocado-growing region due to security concerns before resuming them Monday evening.",
+   "articles": [
+    {
+     "outlet": "OPB",
+     "author": "MEGAN JANETSKY",
+     "title": "US avocado inspections in Mexico operating normally after temporarily halted by protests",
+     "link": "https://www.opb.org/article/2026/12/07/us-avocado-inspections-in-mexico-operating-normally-after-temporarily-halted-by-protests/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/Q6RLXMNJRBHUXMYMQ45GHGUNYQ.jpg?auth=4fb36982699d0f147c7d23be40c47047f59c76dd36fc0a9d2931edb70608e1a5&smart=true&width=6720&height=4480",
+     "image_credit": "Armando Solis"
+    }
+   ]
+  },
+  {
+   "topic": "Immigration",
+   "headline": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+   "summary": "Malaysia's home ministry said the deportation of 1,450 Myanmar nationals aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+   "articles": [
+    {
+     "outlet": "OPB",
+     "author": "The Associated Press",
+     "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+     "link": "https://www.opb.org/article/2026/12/07/000001a2-50c3-de59-a7fa-7bcff5350000/",
+     "angle": "",
+     "also_in": [
+      "NPR"
+     ],
+     "image": "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/KYBCIR4KUFLUDFD65QKJ5C6OQM.png?auth=d545dba08d5a68f3b046d7fe53976eb66f3587b476bcbcadc72e25c51539efd0&smart=true&width=5000&height=3333",
+     "image_credit": "Vincent Thian"
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "UAE trained Colombian mercenaries to fight with Sudan's RSF, report finds",
+   "summary": "A new report finds the United Arab Emirates armed and trained Colombian mercenaries to fight alongside Sudan's RSF militia. The finding puts the UAE's bid for the UN's top job back under scrutiny.",
+   "articles": [
+    {
+     "outlet": "NPR",
+     "author": "Imogen Foulkes",
+     "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
+     "link": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068163",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "Germany's far-right AfD prepares to govern first state amid growing resistance",
+   "summary": "Ulrich Siegmund of the far-right Alternative for Germany is poised to become the first AfD state leader this week. Immigrants, churches, and others are mobilizing in opposition.",
+   "articles": [
+    {
+     "outlet": "NPR",
+     "author": "Esme Nicholson",
+     "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+     "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5970x3980+0+0/resize/5970x3980!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4f%2F80%2F63e8a293488693c46bb06f0f2fee%2Fgettyimages-2303174284.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "US military leadership unclear on what 'victory' in Iran would mean",
+   "summary": "After more than nine months of war with Iran, the top U.S. military commander in the Middle East, Adm. Brad Cooper, asked his team last week to develop various hypotheses about what the White House might consider a \"victory\" and what that would entail, CNN reports.",
+   "articles": [
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Alto mando militar no tiene claro qué sería una “victoria” en Irán y muestra la confusión respecto a la estrategia de Trump",
+     "link": "https://kesq.com/kunamundo/noticias-cnn/cnn-spanish/2026/12/07/alto-mando-militar-no-tiene-claro-que-seria-una-victoria-en-iran-y-muestra-la-confusion-respecto-a-la-estrategia-de-trump/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://kesq.b-cdn.net/2025/04/Telemundo-15_Palm-Springs_.png",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

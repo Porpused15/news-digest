@@ -1,0 +1,95 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "mt",
+ "name": "Montana",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Economy & trade",
+   "headline": "Food banks see rising demand amid food costs and SNAP cuts",
+   "summary": "Millions of Americans have lost their federal food benefits while food costs keep climbing, driving up demand at food banks nationwide during the winter holiday season. In Montana, the demand is even greater.",
+   "articles": [
+    {
+     "outlet": "NPR",
+     "author": "Aaron Bolton",
+     "title": "With increased food costs and SNAP cuts, food banks see rise in demand",
+     "link": "https://www.npr.org/2026/12/08/nx-s1-6051373/with-increased-food-costs-and-snap-cuts-food-banks-see-rise-in-demand",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6051373",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Conservation groups sue to block two large-scale logging projects in Montana",
+   "summary": "A coalition of conservation groups filed two lawsuits challenging the U.S. Forest Service's approval of commercial logging projects in western Montana. The organizations say the approvals ignore endangered species habitat, including for grizzly bears, and would harm endangered whitebark pine trees and old-growth forest.",
+   "articles": [
+    {
+     "outlet": "Idaho Capital Sun",
+     "author": "Micah Drew",
+     "title": "Conservation groups sue to stop two large-scale logging projects in Montana",
+     "link": "https://idahocapitalsun.com/2026/12/07/repub/conservation-groups-sue-to-stop-two-large-scale-logging-projects-in-montana/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://idahocapitalsun.com/wp-content/uploads/2026/12/Whitebark-pine-cones_Credit-Richard-Sniezko-USFS-768x1024-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "New aquatic invasive species detected in Whitefish Lake",
+   "summary": "Montana Fish, Wildlife and Parks staff identified a dead rusty crayfish near Whitefish Lake State Park in late October, the first known detection of the species in Whitefish Lake and the upper Whitefish River. The discovery was made during snorkel surveys looking for invasive mussel species.",
+   "articles": [
+    {
+     "outlet": "Daily Montanan",
+     "author": "Micah Drew",
+     "title": "New aquatic invasive species detected in Whitefish Lake",
+     "link": "https://dailymontanan.com/2026/12/07/new-aquatic-invasive-species-detected-in-whitefish-lake/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://dailymontanan.com/wp-content/uploads/2026/12/Rusty-Crayfish-1-MDC-1024x667.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Katie Zolnikov elected as next Montana House speaker",
+   "summary": "Speaker-elect Katie Zolnikov, a four-term Billings representative, won a close Republican vote for the Montana House leadership position. She will lead the chamber as its first female speaker and is still young enough to qualify for a 30-under-30 list.",
+   "articles": [
+    {
+     "outlet": "Daily Montanan",
+     "author": "Jordan Hansen",
+     "title": "The future of Montana is her and here: Katie Zolnikov’s rise to leadership in the Treasure State",
+     "link": "https://dailymontanan.com/2026/12/07/the-future-of-montana-is-her-and-here-katie-zolnikovs-rise-to-leadership-in-the-treasure-state/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://dailymontanan.com/wp-content/uploads/2026/11/Leadership9-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

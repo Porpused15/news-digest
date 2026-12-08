@@ -1,0 +1,585 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "pa",
+ "name": "Pennsylvania",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Progressives prepare to challenge Fetterman for Pennsylvania Senate seat",
+   "summary": "Ahmed Moor, a Palestinian-American writer and first-time candidate from Philadelphia, has announced a progressive primary challenge against Sen. John Fetterman in 2028. Downingtown Mayor Erica Deuso, Pennsylvania's first openly transgender mayor, is also exploring a bid but has not yet decided whether to enter the race.",
+   "articles": [
+    {
+     "outlet": "WESA",
+     "author": "Chris Potter",
+     "title": "Philadelphia progressive ready to challenge for Pa. Senate seat, with or without Fetterman",
+     "link": "https://www.wesanews.org/politics-government/2026-12-08/philadelphia-progressive-ready-to-challenge-for-pa-senate-seat-with-or-without-fetterman",
+     "angle": "Moor's profile as a candidate, including his view that Fetterman has betrayed his own supporters.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/f23d447/2147483647/strip/false/crop/5422x3615+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F23%2F21%2F9291f0bf48d9bc5c9e28c4f1f5d2%2Fahmed-moor-for-senate-02.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Moor's early campaign entrance and anti-Fetterman positioning",
+      "claims": [
+       "Moor provides an especially strong contrast to Fetterman.",
+       "Fetterman has often been a caustic critic of Palestinian cause supporters.",
+       "Polls suggest Fetterman is widely despised within Democratic ranks.",
+       "Moor would seem to face an uphill climb.",
+       "Moor's early entrance has arguably boosted his profile.",
+       "Voters appear desperate for change, toppling incumbents."
+      ],
+      "loaded": [
+       "caustic critic",
+       "coasting to reelection",
+       "uphill climb"
+      ],
+      "sources": [
+       {
+        "name": "Ahmed Moor",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "The Nation",
+        "primary": false,
+        "side": 1
+       },
+       {
+        "name": "The Guardian",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Fox News",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Democratic Socialists of America",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Polls (unnamed)",
+        "primary": false,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Progressive primary challengers"
+      ],
+      "lead_with": "Moor said he does not believe in wasting time and entered early.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [
+       "Rep. Madeleine Dean is considering a primary challenge against Fetterman."
+      ],
+      "tilt": {
+       "Democratic Socialists of America": 3.0,
+       "John Fetterman": -3.0
+      },
+      "tilt_rel": {
+       "Democratic Socialists of America": 2.0,
+       "John Fetterman": -2.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "NBC News",
+     "author": "",
+     "title": "Democratic socialist announces bid to unseat Sen. John Fetterman",
+     "link": "https://www.nbcnews.com/meet-the-press/video/democratic-socialist-announces-bid-to-unseat-sen-john-fetterman-274803781865",
+     "angle": "NBC News coverage of Moor's announcement, including his appearance on Meet the Press NOW.",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796680841902_now_mtp_full_moor_261207_S3_1920x1080-ahxsby.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Democratic socialist announces bid against Fetterman",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "NBC News described Moor as a democratic socialist announcing a bid to unseat Fetterman.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [
+       "Ahmed Moor announced a progressive primary challenge against Fetterman in 2028.",
+       "Congressman Deluzio and possibly Rep. Dean may also challenge Fetterman."
+      ],
+      "tilt": {
+       "Democratic Socialists of America": -0.5,
+       "John Fetterman": 0.5
+      },
+      "tilt_rel": {
+       "Democratic Socialists of America": -3.25,
+       "John Fetterman": 3.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "WHYY",
+     "author": "Kenny Cooper",
+     "title": "Downingtown Mayor Erica Deuso explores bid to challenge U.S. Sen. John Fetterman",
+     "link": "https://whyy.org/articles/downingtown-transgender-mayor-2028-senate-race/",
+     "angle": "Focuses on Erica Deuso's potential entry into the 2028 Senate race.",
+     "also_in": [],
+     "image": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2025/05/erica-deuso-051825.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Deuso exploring Senate bid against Fetterman",
+      "claims": [
+       "Deuso would join a large pool of Democratic candidates ousting Fetterman.",
+       "Fetterman's job performance has drawn ire from Democratic voters and officials."
+      ],
+      "loaded": [
+       "hardline support of Israel",
+       "alleged poor work habits"
+      ],
+      "sources": [
+       {
+        "name": "Erica Deuso",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Wall Street Journal",
+        "primary": false,
+        "side": 1
+       },
+       {
+        "name": "John Fetterman",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Deuso's campaign website",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Progressive primary challengers",
+       "Sen. John Fetterman"
+      ],
+      "lead_with": "Erica Deuso, Downingtown Mayor, is exploring a bid against Fetterman.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Democratic Socialists of America": 2.5,
+       "John Fetterman": -2.5
+      },
+      "tilt_rel": {
+       "Democratic Socialists of America": 1.25,
+       "John Fetterman": -1.25
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Ahmed Moor announced a progressive primary challenge against Fetterman in 2028.",
+     "lead_agree": 0,
+     "lead_of": 3,
+     "shared": 3,
+     "left_out": [
+      "Congressman Deluzio and possibly Rep. Dean may also challenge Fetterman.",
+      "Rep. Madeleine Dean is considering a primary challenge against Fetterman."
+     ],
+     "tilt": {
+      "Democratic Socialists of America": -0.5,
+      "John Fetterman": 0.5
+     },
+     "tilt_rel": {
+      "Democratic Socialists of America": -2.17,
+      "John Fetterman": 2.17
+     }
+    },
+    "only": [
+     {
+      "fact": "Moor is a Palestinian-American writer and first-time candidate from Philadelphia.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Erica Deuso, Downingtown Mayor, is exploring a bid against Fetterman.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Deuso is Pennsylvania's first openly transgender mayor.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Deuso has not yet decided whether to enter the race.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Moor is a member of the Democratic Socialists of America.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor characterizes Israel's treatment of Palestinians as genocidal.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Fetterman has been a vocal supporter of Israel and critic of Palestinian advocates.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor was born in Gaza; his father was a child in a Gaza camp.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Fetterman has not confirmed he plans to run for reelection in 2028.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Polls suggest Fetterman is widely disliked within Democratic ranks.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Fetterman supported Trump on numerous key votes and criticized Democrats on Fox.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor's campaign received small-dollar donations from over 12,000 people.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Deluzio had $1.2 million on hand; Fetterman had $2.25 million in September.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor called the Democratic Party leadership 'sclerotic.'",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor said he does not believe in wasting time and entered early.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor said the country faces a national emergency and assault on civil liberties.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor advocates universal healthcare, universal childcare, and affordable housing.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor expressed concern about federal debt passing $40 trillion.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor said ending the war should be a top Democratic priority.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Fetterman has supported continuing the war.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor is a contributor to The Nation and The Guardian.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor acknowledged antisemitism in America is real and must be confronted.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor said Fetterman has betrayed his own supporters.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor's criticisms of Fetterman received notice from media including Fox News.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Deuso registered a U.S. Senate exploratory committee with the IRS.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Deuso said government has lost sight of who it is supposed to serve.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Deuso won her mayoral race in 2025, defeating Republican Richard Bryant.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Deuso supports Medicare for All, affordable housing, fair wages, workers' rights.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Deuso said Fetterman is not listening to constituents.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Fetterman's job performance has drawn ire from Democratic voters and officials.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Wall Street Journal reported Fetterman routinely skipped meetings with constituents.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Fetterman denied the allegations about skipping constituent meetings.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "State Rep. Malcolm Kenyatta is also weighing options against Fetterman.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Moor said the DSA is the moral nerve center of the Democratic Party.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor joked he didn't want to hurt Fetterman's feelings.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Voters toppled incumbents including Sen. Collins and backed progressives.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "NBC News described Moor as a democratic socialist announcing a bid to unseat Fetterman.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Deuso works in the pharmaceutical industry at Johnson & Johnson.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Deuso is originally from South Burlington, Vermont.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Deuso decentered her gender identity from her mayoral campaign.",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Moor said Palestinians suffered long before Hamas took root.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Israel's military campaign in Gaza has killed an estimated 70,000 or more.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Hamas killed some 1,200 people and took 250 hostage in October 2023 attacks.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor said he doesn't want to talk too much about Fetterman.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor has limited name recognition as a first-time candidate.",
+      "outlets": [
+       "WESA"
+      ]
+     },
+     {
+      "fact": "Moor's early entrance has arguably boosted his profile.",
+      "outlets": [
+       "WESA"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Progressive primary challengers",
+     "Sen. John Fetterman"
+    ],
+    "field_tilt": {
+     "Democratic Socialists of America": 1.67,
+     "John Fetterman": -1.67
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "New Pennsylvania legislation would criminalize adult grooming of children",
+   "summary": "A new proposal in Pennsylvania would make it a misdemeanor for adults in positions of authority to coerce a child into a secretive, intimate relationship prior to abuse.",
+   "articles": [
+    {
+     "outlet": "WESA",
+     "author": "Whitney Downard | Pennsylvania Capital-Star",
+     "title": "New Pa. legislation would criminalize adults ‘grooming’ children prior to abuse",
+     "link": "https://www.wesanews.org/politics-government/2026-12-07/pennsylvania-grooming-law-child-abuse-protections",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/5fa13d8/2147483647/strip/false/crop/1536x1024+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F3e%2Fc6%2F2bbf36cc4f2cbe9f256afcdd3c42%2Fpennsylvania-capitol-rotunda-1536x1024.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Rural Pennsylvanians face longer ambulance rides as healthcare access shrinks",
+   "summary": "People in rural Pennsylvania face lengthy ambulance trips as rural healthcare facilities close, merge or scale back services.",
+   "articles": [
+    {
+     "outlet": "Pennsylvania Capital-Star",
+     "author": "Katie Knol, WITF",
+     "title": "Rural Pennsylvanians face lengthy ambulance rides as access to healthcare shrinks",
+     "link": "https://penncapital-star.com/health-care/rural-pennsylvanians-face-lengthy-ambulance-rides-as-access-to-healthcare-shrinks/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://penncapital-star.com/wp-content/uploads/2026/12/DSC_0259-1620x1080-1-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "New Pennsylvania amusement tax proposal targets social media companies",
+   "summary": "A new proposal from state House Democrats would levy taxes on large social media companies, as the caucus seeks new revenue to shrink the state's deficit and fund legislative priorities.",
+   "articles": [
+    {
+     "outlet": "Pennsylvania Capital-Star",
+     "author": "Ian Karbal",
+     "title": "New amusement tax proposal in Pa. targets social media companies",
+     "link": "https://penncapital-star.com/tech/state-lawmaker-revives-push-to-tax-social-media-companies-with-new-amusement-tax-proposal/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://penncapital-star.com/wp-content/uploads/2026/06/social-media1777653353.jpeg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

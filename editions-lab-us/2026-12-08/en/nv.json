@@ -1,0 +1,97 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "nv",
+ "name": "Nevada",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Economy & trade",
+   "headline": "Data centers, other projects land $141M in Nevada tax breaks",
+   "summary": "The Governor's Office of Economic Development approved $141 million in tax incentives for eight companies, saying they plan to invest $2.4 billion and generate $522 million in tax revenue.",
+   "articles": [
+    {
+     "outlet": "Las Vegas Review-Journal",
+     "author": "Emerson Drewes",
+     "title": "Data centers, other projects land $141M in tax breaks from Nevada",
+     "link": "https://www.reviewjournal.com/business/data-centers-other-projects-land-141m-in-tax-breaks-from-nevada-3923969/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Native American groups 'betrayed' over permitting bill passage",
+   "summary": "After organizing a protest in Reno and traveling to Washington, D.C., Native American community organizer Beverly Harry told lawmakers that a vote for the Trump-backed permitting reform bill would severely undermine tribal sovereignty and weaken protections for sacred cultural sites in Nevada.",
+   "articles": [
+    {
+     "outlet": "Maine Morning Star",
+     "author": "Jeniffer Solis",
+     "title": "Native American groups ‘betrayed,’ ‘disappointed’ over permitting bill passage",
+     "link": "https://mainemorningstar.com/2026/12/07/repub/native-american-groups-betrayed-disappointed-over-permitting-bill-passage/",
+     "angle": "",
+     "also_in": [
+      "Nevada Current"
+     ],
+     "image": "https://mainemorningstar.com/wp-content/uploads/2026/12/IMG_7685-scaled-e1796591989459-1024x768-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Reno pro soccer project delayed to Jan. 6 after two postponements",
+   "summary": "The Reno council is set to take up the pro soccer project Jan. 6, seven weeks later than first planned, after two postponements.",
+   "articles": [
+    {
+     "outlet": "Nevada Independent",
+     "author": "Piper Heath",
+     "title": "Is pro soccer still coming to Reno? Here's what's behind project delays.",
+     "link": "https://thenevadaindependent.com/article/is-pro-soccer-still-coming-to-reno-heres-whats-behind-project-delays",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Lombardo defers District Court judge nomination to new governor",
+   "summary": "Gov. Joe Lombardo said he will not replace an outgoing District Court judge given Aaron Ford's upcoming inauguration.",
+   "articles": [
+    {
+     "outlet": "Las Vegas Review-Journal",
+     "author": "Ricardo Torres-Cortez",
+     "title": "Lombardo defers District Court judge nomination to new governor",
+     "link": "https://www.reviewjournal.com/news/politics-and-government/lombardo-defers-district-court-judge-nomination-to-new-governor-3923903/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

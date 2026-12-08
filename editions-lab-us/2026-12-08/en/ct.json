@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "ct",
+ "name": "Connecticut",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Poll shows voters across party lines focused on affordability",
+   "summary": "A new poll shows voters across party lines want the Connecticut government to address the costs of electricity, healthcare, housing, and property taxes. The results point to an agenda for Gov. Ned Lamont and the legislature on affordability.",
+   "articles": [
+    {
+     "outlet": "CT Mirror",
+     "author": "Mark Pazniokas",
+     "title": "Poll points Lamont, legislature to agenda on affordability",
+     "link": "https://ctmirror.org/2026/12/07/poll-points-lamont-legislature-to-agenda-on-affordability/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ctmirror.org/wp-content/uploads/2024/02/2024_0207_SR_GovAddress_163-1024x683.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "New report says Connecticut needs over 140,000 housing units",
+   "summary": "A new report says Connecticut needs more than 140,000 housing units over the next decade to meet the state's needs. The figure represents how many units municipalities should aim to build.",
+   "articles": [
+    {
+     "outlet": "CT Mirror",
+     "author": "Mark Pazniokas",
+     "title": "Why CT needs over 140K housing units, according to new report",
+     "link": "https://ctmirror.org/2026/12/07/ct-housing-report-hb-8002/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ctmirror.org/wp-content/uploads/2026/02/2026_0209_SR_HousingMeeting_024-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "New England states look to Nova Scotia as offshore wind stalls",
+   "summary": "New England was counting on offshore wind to clean up its power grid, but the sector has hit hard times in the United States. States are now looking to Nova Scotia as a potential partner.",
+   "articles": [
+    {
+     "outlet": "CT Mirror",
+     "author": "Sarah Shemkus | Canary Media",
+     "title": "New England’s offshore wind dreams stalled. Can Canada help?",
+     "link": "https://ctmirror.org/2026/12/07/new-englands-offshore-wind-dreams-stalled-can-canada-help/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ctmirror.org/wp-content/uploads/2026/12/AP110828034170.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

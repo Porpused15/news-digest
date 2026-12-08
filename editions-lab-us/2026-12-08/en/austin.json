@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "austin",
+ "name": "Austin-Round Rock-San Marcos, TX",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "Austin approves new regulations for large data centers",
+   "summary": "The Austin City Council approved new regulations for large-scale data centers on Thursday, establishing requirements for water conservation, noise levels, and heat reduction.",
+   "articles": [
+    {
+     "outlet": "KXAN",
+     "author": "Madison Myers",
+     "title": "Austin approves new regulations for large data centers",
+     "link": "https://www.kxan.com/news/local/austin/austin-approves-new-regulations-for-large-data-centers/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.kxan.com/wp-content/uploads/sites/40/2026/10/City-hall-right.jpeg?w=900",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "austin"
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Austin convention center won't open until 2028 but bookings extend to 2033",
+   "summary": "Austin's new convention center, still under construction, won't open until 2028, but dozens of groups have already booked events through 2033. Officials say the facility could bring more than $270 million in economic impact.",
+   "articles": [
+    {
+     "outlet": "KXAN",
+     "author": "Eric Henrikson",
+     "title": "Austin convention center won't open until 2028, but groups are already booking through 2033",
+     "link": "https://www.kxan.com/news/local/austin/austin-convention-center-wont-open-until-2028-but-groups-are-already-booking-through-2033/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/Screenshot-2026-12-07-120252.png?w=900",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "austin"
+   ]
+  }
+ ]
+}

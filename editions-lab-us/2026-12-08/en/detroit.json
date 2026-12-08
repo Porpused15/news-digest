@@ -1,0 +1,376 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "detroit",
+ "name": "Detroit-Warren-Dearborn, MI",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "Oakland County prosecutor announces first deep fake charge in county",
+   "summary": "Oakland County prosecutors charged 21-year-old Syed M. Hussain of Novi with one count of dissemination of an intimate deepfake with aggravating factors, after investigators say he posted an altered nude picture of a woman on multiple social media platforms. The prosecutor called it the first case of its kind in the county.",
+   "articles": [
+    {
+     "outlet": "WXYZ",
+     "author": "WXYZ Web Team",
+     "title": "Oakland County prosecutor announces first-of-its-kind deep fake charge",
+     "link": "https://www.wxyz.com/news/oakland-county-prosecutor-announces-first-of-its-kind-deep-fake-charge",
+     "angle": "Focuses on the prosecutor's announcement and her characterization of the case as a county first.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Prosecutor announces first-of-its-kind deep fake charge.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Prosecutor Karen McDonald",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Milford police",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Hussain's attorney",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Oakland County Prosecutor's Office",
+       "Syed M. Hussain"
+      ],
+      "lead_with": "Prosecutor called it the first case of its kind in Oakland County.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Oakland County Prosecutor": 0.5,
+       "Syed M. Hussain": -0.5
+      },
+      "tilt_rel": {
+       "Oakland County Prosecutor": -1.0,
+       "Syed M. Hussain": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Noelle Gray",
+     "title": "Novi man charged over intimate deep fake post",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/07/novi-man-charged-over-intimate-deep-fake-post/",
+     "angle": "Names the defendant and details the specific charge and the platforms involved.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/3C5I6BMNIBHUNJW4UWS6GQ4F4I.webp?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Novi man charged over intimate deep fake post.",
+      "claims": [
+       "A 20-year-old woman reported her picture was altered to appear nude."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Prosecutor McDonald",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Milford Police Department",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Oakland County Prosecutor's Office"
+      ],
+      "lead_with": "Hussain charged with one count of dissemination of an intimate deepfake with aggravating factors.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Oakland County Prosecutor": 1.5,
+       "Syed M. Hussain": -1.5
+      },
+      "tilt_rel": {
+       "Oakland County Prosecutor": 1.0,
+       "Syed M. Hussain": -1.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Prosecutor called it the first case of its kind in Oakland County.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 8,
+     "left_out": [
+      "The offense carries up to three years in prison and a $5,000 fine.",
+      "Milford police investigated the case.",
+      "The woman in the image was 20 years old.",
+      "Police obtained account records through search warrants linking Hussain to posts."
+     ],
+     "tilt": {
+      "Oakland County Prosecutor": 0,
+      "Syed M. Hussain": 0
+     },
+     "tilt_rel": {
+      "Oakland County Prosecutor": -1.0,
+      "Syed M. Hussain": 1.0
+     }
+    },
+    "only": [
+     {
+      "fact": "The woman told police friends saw the image on social media.",
+      "outlets": [
+       "WXYZ"
+      ]
+     },
+     {
+      "fact": "Hussain has no prior convictions and is free on bond.",
+      "outlets": [
+       "WXYZ"
+      ]
+     },
+     {
+      "fact": "Hussain's attorney would not comment after arraignment.",
+      "outlets": [
+       "WXYZ"
+      ]
+     },
+     {
+      "fact": "Prosecutor McDonald praised the alleged victim for coming forward.",
+      "outlets": [
+       "WXYZ"
+      ]
+     },
+     {
+      "fact": "McDonald said she believes it is the first felony charge in Michigan.",
+      "outlets": [
+       "WXYZ"
+      ]
+     },
+     {
+      "fact": "Hussain appeared before a district court judge on Friday.",
+      "outlets": [
+       "WXYZ"
+      ]
+     },
+     {
+      "fact": "Hussain is due back in court Dec. 16.",
+      "outlets": [
+       "WXYZ"
+      ]
+     },
+     {
+      "fact": "The woman was 18 when the original picture was taken.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     },
+     {
+      "fact": "Hussain posted the altered image on July 14, 2026.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     },
+     {
+      "fact": "Charges were announced on Dec. 7.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     },
+     {
+      "fact": "The case began in July.",
+      "outlets": [
+       "WXYZ"
+      ]
+     },
+     {
+      "fact": "McDonald stressed the seriousness of the crime and harm to victims.",
+      "outlets": [
+       "WXYZ"
+      ]
+     },
+     {
+      "fact": "McDonald said AI's rise makes awareness of this harassment more important.",
+      "outlets": [
+       "WXYZ"
+      ]
+     },
+     {
+      "fact": "The alleged victim chose not to speak about what happened.",
+      "outlets": [
+       "WXYZ"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Oakland County Prosecutor's Office",
+     "Syed M. Hussain"
+    ],
+    "field_tilt": {
+     "Syed M. Hussain": -1.0,
+     "Oakland County Prosecutor": 1.0
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   },
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Detroit man questions 911 response time after neighbor's collapse",
+   "summary": "A Detroit man called 911 when a neighbor collapsed, but the firefighter/paramedic crew that would have been dispatched was not where they had indicated they were, according to a statement from the Detroit Fire Department.",
+   "articles": [
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Karen Drew, Kayla Clarke",
+     "title": "Detroit man calls 911 when neighbor collapses: ‘They took entirely too long’",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/07/detroit-man-calls-911-when-neighbor-collapses-they-took-entirely-too-long/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wdiv/91c031f5-c914-4798-9fea-725588b8b592/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Troy safety upgrades may come to Hartshorn Avenue after years of complaints",
+   "summary": "Residents of Hartshorn Avenue in Troy are hoping the City Council approves new stop signs after years of speeding concerns and close calls. Safety upgrades could be coming to multiple intersections in the city.",
+   "articles": [
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Khalil Maycock, Joel Deaner",
+     "title": "Troy neighbors have warned about speeding on Hartshorn Ave. for years. A fix may finally be coming.",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/08/troy-neighbors-have-warned-about-speeding-on-hartshorn-ave-for-years-a-fix-may-finally-be-coming/",
+     "angle": "Broader look at safety upgrades planned for multiple Troy intersections.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wdiv/68232fb8-baea-4f5f-9c9b-7bc20fcda45b/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    },
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Khalil Maycock, Joel Deaner",
+     "title": "Troy residents push for stop signs to address speeding concerns",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/07/troy-residents-push-for-stop-signs-to-address-speeding-concerns/",
+     "angle": "Focuses on residents' push for stop signs and their wait for City Council approval.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wdiv/68232fb8-baea-4f5f-9c9b-7bc20fcda45b/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Rochester Hills approves e-bike restrictions with fines up to $500",
+   "summary": "Rochester Hills has approved new restrictions for electric bike riders, with violations carrying civil fines of up to $500.",
+   "articles": [
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Brandon Carr",
+     "title": "Rochester Hills approves new e-bike restrictions, fines of up to $500",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/08/rochester-hills-approves-new-e-bike-restrictions-fines-of-up-to-500/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wdiv/70ea78f4-0168-4d4d-aa96-b4c8cc2187bc/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Highland Park council pulls development vote for fire-damaged building",
+   "summary": "A fire-damaged apartment building on Woodward Avenue in Highland Park will sit vacant for the foreseeable future after the city council pulled a key development vote from its agenda Monday. The developer behind the proposal is now questioning whether to move forward at all.",
+   "articles": [
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Noelle Friel, Darrius Smith",
+     "title": "Fire-damaged Highland Park building’s future uncertain after city council pulls development vote",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/08/fire-damaged-highland-park-buildings-future-uncertain-after-city-council-pulls-development-vote/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wdiv/30edafb1-8d7d-4d98-8009-5b4c048c427c/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Developers await Michigan Strategic Fund decision on RenCen subsidies",
+   "summary": "Bedrock's CEO outlined what is next for the Renaissance Center and area developers, as they await a Michigan Strategic Fund meeting next week that will determine whether a portion of the public subsidies Detroit's City Council recently approved will receive state backing.",
+   "articles": [
+    {
+     "outlet": "BridgeDetroit",
+     "author": "Jasmine Snow",
+     "title": "Q&A: What Bedrock’s CEO says is next for RenCen and developers",
+     "link": "https://www.bridgedetroit.com/qa-bedrock-ceo-rencen/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.bridgedetroit.com/wp-content/uploads/2026/08/RenCen-and-East-Riverfront-Courtesy-of-Bedrock-3-scaled.jpg?fit=1024%2C569&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1275 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "fl",
+ "name": "Florida",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Florida AG floats state takeover of Miami airport over county management",
+   "summary": "Florida Attorney General James Uthmeier has raised the possibility of a state takeover of Miami International Airport, citing what he calls the county's poor management.",
+   "articles": [
+    {
+     "outlet": "WPLG Local 10",
+     "author": "Byron Tollefson",
+     "title": "Florida AG floats state takeover of Miami airport over ‘county’s poor management’",
+     "link": "https://www.local10.com/news/local/2026/12/07/florida-ag-floats-state-takeover-of-miami-airport-over-countys-poor-management/",
+     "angle": "WPLG Local 10 reports the AG's proposal and his criticism of the county's management.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "AG floats takeover over county's poor management",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "James Uthmeier",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Florida Attorney General"
+      ],
+      "lead_with": "Florida AG James Uthmeier raised possibility of state takeover of Miami International Airport.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Office of the Attorney General of Florida": 1.0,
+       "Miami-Dade County": -1.0
+      },
+      "tilt_rel": {
+       "Office of the Attorney General of Florida": 2.5,
+       "Miami-Dade County": -2.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Tampa Bay Times",
+     "author": "Douglas Hanks, Times/Herald Tallahassee Bureau",
+     "title": "Why did Florida attorney general just threaten a state takeover of Miami airport?",
+     "link": "https://www.tampabay.com/news/florida/2026/12/07/miami-airport-florida-state-takeover-uthmeier/",
+     "angle": "Tampa Bay Times examines the background and reasoning behind the AG's threat.",
+     "also_in": [],
+     "image": "https://www.tampabay.com/resizer/v2/NZ2XKDA6GZCXTMOU4DSIS4TKNI.jpg?auth=1c0a2b1ab6d6eeae95dcc25e87eb846efe3a63984a06b24a19162307ab181b89&height=675&width=1200&smart=true",
+     "image_credit": "Pedro Portal",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "Why AG threatened a state takeover",
+      "claims": [
+       "Uthmeier threatened a state takeover of Miami airport."
+      ],
+      "loaded": [
+       "threaten"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Tampa Bay Times characterizes Uthmeier's action as a threat.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Office of the Attorney General of Florida": -1.5,
+       "Miami-Dade County": 1.5
+      },
+      "tilt_rel": {
+       "Office of the Attorney General of Florida": -2.5,
+       "Miami-Dade County": 2.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Florida AG James Uthmeier raised possibility of state takeover of Miami International Airport.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Office of the Attorney General of Florida": 1.0,
+      "Miami-Dade County": -1.0
+     },
+     "tilt_rel": {
+      "Office of the Attorney General of Florida": 1.25,
+      "Miami-Dade County": -1.25
+     }
+    },
+    "only": [
+     {
+      "fact": "Florida AG James Uthmeier raised possibility of state takeover of Miami International Airport.",
+      "outlets": [
+       "WPLG Local 10"
+      ]
+     },
+     {
+      "fact": "Uthmeier cited the county's poor management as justification.",
+      "outlets": [
+       "WPLG Local 10"
+      ]
+     },
+     {
+      "fact": "Miami International Airport is South Florida's busiest airport.",
+      "outlets": [
+       "WPLG Local 10"
+      ]
+     },
+     {
+      "fact": "Tampa Bay Times characterizes Uthmeier's action as a threat.",
+      "outlets": [
+       "Tampa Bay Times"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Florida Attorney General",
+     "Miami-Dade County"
+    ],
+    "field_tilt": {
+     "Miami-Dade County": 0.25,
+     "Office of the Attorney General of Florida": -0.25
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "State politics",
+   "headline": "Proposed SNAP rule could push 428K more Florida residents off benefits",
+   "summary": "More than 428,000 people in Florida could lose food benefits under a proposed Trump administration rule that would eliminate broad-based categorical eligibility in the federal SNAP program. Separately, Florida's preliminary SNAP error rate has risen above 15%, up from 14.61% in November's Department of Children and Families report.",
+   "articles": [
+    {
+     "outlet": "Florida Phoenix",
+     "author": "Christine Sexton",
+     "title": "Proposed new SNAP rule could push another 428K Florida residents off the food benefit program",
+     "link": "https://floridaphoenix.com/2026/12/07/proposed-new-snap-rule-could-push-another-428k-florida-residents-off-the-food-benefit-program/",
+     "angle": "Details the proposed rule change and its estimated impact on Florida SNAP recipients.",
+     "also_in": [],
+     "image": "https://floridaphoenix.com/wp-content/uploads/2026/09/IMG_0918-1024x768.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Proposed rule could push 428K Floridians off SNAP.",
+      "claims": [
+       "OBBBA increased administrative burden for states; boosted Florida's costs by $50 million."
+      ],
+      "loaded": [
+       "signature tax legislation",
+       "on the hook",
+       "Trump's law"
+      ],
+      "sources": [
+       {
+        "name": "U.S. Food and Nutrition Administration, USDA",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Food Research and Action Center (FRAC)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Crystal FitzSimons, FRAC President",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Federal government (rule estimates)",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Trump administration / federal government",
+       "Advocacy groups and SNAP recipients"
+      ],
+      "lead_with": "Over 428,000 Florida residents could lose SNAP benefits under proposed rule.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Administration of Donald Trump": 0,
+       "Food Research and Action Center": 2.0,
+       "Government of Florida": -2.0
+      },
+      "tilt_rel": {
+       "Administration of Donald Trump": 0.67,
+       "Food Research and Action Center": 2.67,
+       "Government of Florida": -3.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "WLRN",
+     "author": "Christine Sexton | Florida Phoenix",
+     "title": "New report: Florida’s preliminary SNAP error rate now exceeds 15%",
+     "link": "https://www.wlrn.org/government-politics/2026-12-07/new-report-floridas-preliminary-snap-error-rate-now-exceeds-15",
+     "angle": "Reports on Florida's rising SNAP error rate, now above 15%.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/35faf4c/2147483647/strip/false/crop/2048x1536+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fca%2Fd8%2Fa5ac8c7949698f8dac2025032c1e%2Fimg-0918-2048x1536.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Florida's preliminary SNAP error rate now exceeds 15%.",
+      "claims": [
+       "Florida would have to pay nearly $1 billion to continue SNAP unless it makes changes.",
+       "Senate President Jim Boyd put part of blame on DCF.",
+       "Florida's high error rate could buy state a delay in contributing to SNAP costs."
+      ],
+      "loaded": [
+       "signature second term legislation",
+       "on the hook"
+      ],
+      "sources": [
+       {
+        "name": "Florida Department of Children and Families (DCF) reports",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "U.S. Department of Agriculture, Food and Nutrition Administration",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Senate President Jim Boyd",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Florida state government"
+      ],
+      "lead_with": "Florida's preliminary SNAP error rate rose above 15%.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Administration of Donald Trump": -0.67,
+       "Food Research and Action Center": -0.67,
+       "Government of Florida": 1.33
+      },
+      "tilt_rel": {
+       "Administration of Donald Trump": -0.67,
+       "Food Research and Action Center": -2.67,
+       "Government of Florida": 3.33
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Over 428,000 Florida residents could lose food benefits under proposed rule."
+     ],
+     "loaded": [],
+     "lead_with": "Over 428,000 Florida residents could lose SNAP benefits under proposed rule.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": [
+      "OBBBA trims an estimated $187 billion in federal SNAP spending over a decade.",
+      "OBBBA put states with high SNAP error rates on hook for portion of spending from Oct. 2027."
+     ],
+     "tilt": {
+      "Administration of Donald Trump": -0.67,
+      "Food Research and Action Center": 1.33,
+      "Government of Florida": -0.67
+     },
+     "tilt_rel": {
+      "Administration of Donald Trump": -0.34,
+      "Food Research and Action Center": 0.67,
+      "Government of Florida": -0.34
+     }
+    },
+    "only": [
+     {
+      "fact": "Over 428,000 Florida residents could lose SNAP benefits under proposed rule.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Proposed rule would eliminate broad-based categorical eligibility (BBCE) in SNAP.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Rule is from the Trump administration.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Florida's preliminary SNAP error rate rose above 15%.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Previous preliminary error rate was 14.61% in November DCF report.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "BBCE allows states to expand SNAP eligibility beyond 130% of poverty level.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Florida is one of 44 states/territories using BBCE.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Rule unveiled Nov. 10; comments due by Dec. 10.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "9,174 comments submitted as of Monday.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Proposed changes would have $44.6 billion impact on SNAP spending FY2027–FY2031.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Government estimates 3.2 million households (6.3 million individuals) would lose benefits by FY2029.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Rule would affect about 18.3% of SNAP households and 19.3% of participants in Florida.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "FRAC analysis shows about 428,000 Floridians could lose SNAP benefits.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Over 651,000 Floridians eliminated from SNAP between July 2025 and August 2026.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "That represents a 23% reduction in Florida SNAP participation.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "OBBBA increased administrative burden for states; boosted Florida's costs by $50 million.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Congressional leaders of both parties announced agreement to delay the cost-shifting requirement.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "OBBBA bars refugees and asylum seekers from SNAP eligibility.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "OBBBA expanded work mandates to ages 55–64, veterans, and parents of children 14–17.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Trump administration previously tried to eliminate BBCE in 2019; rule withdrawn in 2021 by Biden administration.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "FRAC President Crystal FitzSimons called the proposed rule 'unconscionable.'",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Over 5.5 million people have lost access to SNAP since OBBBA was enacted.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "National preliminary SNAP error rate through June was 9.36%.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "National error rate has declined each month DCF reported trend to Legislature.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "USDA says error rates are unintentional mistakes, not fraud.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "OBBBA calls for nearly $1 trillion in Medicaid reductions over next decade.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Florida's final error rate for 2025 was 12.97%, higher than national average of 10.62%.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Florida would have to pay nearly $1 billion to continue SNAP unless it makes changes.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Final SNAP error rate won't be announced until June.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Legislature mandated DCF submit monthly preliminary SNAP error reports.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Senate President Jim Boyd put part of blame on DCF, whose secretary answers to Gov. DeSantis.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "OBBBA allows states with final error rates above 13.3% to delay cost contribution by one year.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Front-line eligibility staff dipped from 1,792 in March to 1,774 in June.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Vacant front-line eligibility positions increased from 147 in March to 164 in June.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "DCF hired 424 front-line eligibility positions between March and June; 347 separated.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "DCF included $18.5 million in budget request to increase eligibility workforce salaries.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Northeast and Southern Florida lead the state in SNAP error rates.",
+      "outlets": [
+       "WLRN"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Trump administration / federal government",
+     "Advocacy groups and SNAP recipients",
+     "Florida state government"
+    ],
+    "field_tilt": {
+     "Administration of Donald Trump": -0.34,
+     "Food Research and Action Center": 0.67,
+     "Government of Florida": -0.33
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Health",
+   "headline": "Florida one hearing away from ending four school vaccine requirements",
+   "summary": "The Florida Department of Health is moving forward on removing school vaccine mandates for hepatitis B, varicella, Haemophilus influenzae type B and pneumococcal conjugate vaccines. Healthcare professionals worry that doctors trained since the mandates have been in place have not seen many of the infections those vaccines prevent.",
+   "articles": [
+    {
+     "outlet": "WLRN",
+     "author": "Roshan N. Bransden",
+     "title": "Despite warnings, Florida is one hearing away from ending these four school vaccine requirements",
+     "link": "https://www.wlrn.org/health/2026-12-07/florida-vaccine-mandate-schools-hepatitis-b-varicella-chickenpox",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/823fd0f/2147483647/strip/false/crop/768x512+0+0/resize/768x512!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2F96%2Fd1390ba1424e80b38ba4686300d4%2Fimg-3041-768x512.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Florida bill refiled to expand parental consent for medical treatments",
+   "summary": "A refiled Florida bill would expand parental consent requirements to cover treatment of sexually transmitted diseases, information on maternal health and contraception, and certain mental health mobile response services.",
+   "articles": [
+    {
+     "outlet": "WUSF",
+     "author": "Ana Goñi-Lessan - News Service of Florida",
+     "title": "Florida bill refiled to expand parental consent requirements for medical treatments",
+     "link": "https://www.wusf.org/health-news-florida/2026-12-08/florida-bill-refiled-expand-parental-consent-requirements-medical-treatments",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/2bb5e65/2147483647/strip/false/crop/1095x616+0+0/resize/792x446!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2F95%2Fe429fc91465aaea5f6d0e4e12e0a%2Fkim-kendall-2026.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Amendment 3 property tax break brings waiting period, uncertainty for local governments",
+   "summary": "Amendment 3 expands Florida's homestead exemption, but a waiting period and potential constitutional challenges raise questions about who qualifies and when. In Groveland, city leaders say no decisions have been made on cutting police, fire or city projects, though a review process is underway to address a projected $6 million revenue loss.",
+   "articles": [
+    {
+     "outlet": "WLRN",
+     "author": "Douglas Soule",
+     "title": "Florida’s new property tax break: Who qualifies and who has to wait?",
+     "link": "https://www.wlrn.org/government-politics/2026-12-08/amendent-3-florida-new-property-tax-break-who-qualifies-who-has-to-wait",
+     "angle": "WLRN explains who qualifies for the expanded homestead exemption and how the waiting period works.",
+     "also_in": [
+      "WUSF"
+     ],
+     "image": "https://npr.brightspotcdn.com/dims4/default/0bf71be/2147483647/strip/false/crop/2500x1667+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F45%2F23%2Fc3140eae455db4d26dc036b8b05f%2Ffor-sale3-daylina-070323.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Who qualifies for Amendment 3 and who must wait",
+      "claims": [
+       "DeSantis circulated a draft putting burden of proving residency on applicant."
+      ],
+      "loaded": [
+       "twist"
+      ],
+      "sources": [
+       {
+        "name": "Meghan Poskey, director of exemptions, Leon County Property Appraiser's Office",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Florida TaxWatch",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Florida's Revenue Estimating Conference",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Gov. Ron DeSantis",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Amendment 3 ballot summary",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "WUSF",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [
+       "WUSF"
+      ],
+      "sides_named": [],
+      "lead_with": "Amendment 3 expands Florida's homestead property tax exemption.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Florida voters who approved Amendment 3": 0,
+       "Florida local governments": 0
+      },
+      "tilt_rel": {
+       "Florida voters who approved Amendment 3": 1.0,
+       "Florida local governments": -1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "WKMG News 6",
+     "author": "Jarell Baker",
+     "title": "Groveland weighs cuts to police, fire and city projects amid projected $6M revenue loss",
+     "link": "https://www.clickorlando.com/news/local/2026/12/07/groveland-weighs-cuts-to-police-fire-and-city-projects-amid-projected-6m-revenue-loss/",
+     "angle": "Shows how Amendment 3's impact is playing out locally, with Groveland weighing cuts amid a $6M shortfall.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/c1ceefdf-db0e-43b7-bf64-e42581e28e58/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Groveland weighs cuts to police, fire, and projects",
+      "claims": [
+       "One proposal involves reducing police staff despite below-desired staffing levels."
+      ],
+      "loaded": [
+       "frustrated"
+      ],
+      "sources": [
+       {
+        "name": "Mayor Keith Keough, Groveland",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Tim Maselow, interim city manager, Groveland",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Police Chief Sammy Anderson, Groveland",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [
+       "THE CITY"
+      ],
+      "sides_named": [
+       "Florida local governments facing revenue loss"
+      ],
+      "lead_with": "Groveland leaders are considering budget cuts of up to 18%.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Florida voters who approved Amendment 3": -1.0,
+       "Florida local governments": 1.0
+      },
+      "tilt_rel": {
+       "Florida voters who approved Amendment 3": -1.0,
+       "Florida local governments": 1.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "A waiting period and potential constitutional challenges raise questions."
+     ],
+     "loaded": [],
+     "lead_with": "A waiting period applies to new Florida residents seeking the expanded exemption.",
+     "lead_agree": 0,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Florida voters who approved Amendment 3": -1.0,
+      "Florida local governments": 1.0
+     },
+     "tilt_rel": {
+      "Florida voters who approved Amendment 3": -0.5,
+      "Florida local governments": 0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Amendment 3 expands Florida's homestead property tax exemption.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "A waiting period applies to new Florida residents seeking the expanded exemption.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Potential constitutional challenges to Amendment 3 are anticipated.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Groveland city leaders say no decisions on cutting police, fire, or projects.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Groveland faces a projected $6 million revenue loss from Amendment 3.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "A review process is underway in Groveland to address the revenue loss.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Amendment 3 takes effect Jan. 1; tax savings come later in 2027.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Tax reduction affects non-school homestead exemptions on property taxes.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Eligible homeowners exempt from non-school taxes on first $150,000 of assessed value.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Current exemption is about $50,000; first $25,000 exempts all property taxes.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Exemption rises to $250,000 the following year, subject to inflation.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Eligible homeowners could save ~$1,035 in 2027 and ~$2,085 in 2028.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "New residents must wait five years of exemption for increased benefit.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "From 2030, local governments may reduce the five-year wait by two-thirds vote.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "DeSantis says each county should determine the waiting period.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Existing homestead exemption holders don't need to take action for the increase.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Dec. 31, 2026 is the key date for Florida residency under the amendment.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Roughly a third of Florida households rent their homes.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Lawmakers haven't passed legislation implementing the amendment.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "DeSantis circulated a draft proposal putting burden of proving residency on applicant.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Groveland leaders are considering budget cuts of up to 18%.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Possible reductions to police and fire services are under discussion in Groveland.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "No final cuts have been approved in Groveland.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Mayor Keough warned even 18% reduction may not be enough.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Groveland projected to see no impact this year, 10% loss in 2028, 18% in later years.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "One proposal involves reducing staff at Groveland Police Department.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Groveland police are below desired staffing level of 2.4 officers per 1,000 residents.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Groveland police chief predicted growth from 46 to over 100 certified officers in 8-10 years.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "City leaders considering delays to water facilities and infrastructure projects.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Series of water outages this year frustrated residents and brought scrutiny.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Department-by-department review planned for January in Groveland.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Shared service agreements with neighboring cities are being explored.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Recommendations could reach city leaders as early as April.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Florida Amendment 3 supporters (pro-tax-break voters)",
+     "Florida local governments facing revenue loss"
+    ],
+    "field_tilt": {
+     "Florida local governments": 0.5,
+     "Florida voters who approved Amendment 3": -0.5
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Seminole, Volusia flood victims can now apply for FEMA disaster aid",
+   "summary": "Residents of Seminole and Volusia counties can now apply for FEMA individual assistance following mid-November flooding, joining Brevard County residents who were already eligible. The DeSantis administration announced the approval Monday.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Ashley Garrett",
+     "title": "Seminole, Volusia flood victims can now apply for FEMA disaster aid",
+     "link": "https://www.clickorlando.com/news/local/2026/12/08/seminole-volusia-flood-victims-can-now-apply-for-fema-disaster-aid/",
+     "angle": "WKMG News 6 covers the announcement and notes Brevard County residents' existing eligibility.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/c31993ce-570d-4872-93e2-920e980b799e/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Flood victims can apply for FEMA disaster aid.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Residents of Seminole and Volusia counties can now apply for FEMA individual assistance.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Florida Phoenix",
+     "author": "Florida Phoenix staff",
+     "title": "Seminole, Volusia counties approved for individual FEMA assistance",
+     "link": "https://floridaphoenix.com/2026/12/07/seminole-volusia-counties-approved-for-individual-fema-assistance/",
+     "angle": "Florida Phoenix reports that homeowners and renters who sustained losses can apply, citing the DeSantis administration.",
+     "also_in": [],
+     "image": "https://floridaphoenix.com/wp-content/uploads/2026/11/IMG_3377-1024x768.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Seminole and Volusia counties approved for FEMA assistance.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "DeSantis administration",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Residents of Seminole and Volusia counties can now apply for FEMA individual assistance.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Residents of Seminole and Volusia counties can now apply for FEMA individual assistance.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "The flooding occurred in mid-November.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Brevard County residents were already eligible for FEMA assistance.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "The DeSantis administration announced the approval on Monday.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "Homeowners and renters who sustained losses from the flooding can apply.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     },
+     {
+      "fact": "The rains that caused the flooding began in October.",
+      "outlets": [
+       "Florida Phoenix"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Catalina Drive families return to mold, flooded houses after two weeks underwater",
+   "summary": "Families on Catalina Drive west of Cocoa are coming home after nearly two weeks of flooding, but many are finding mold, water damage and soaked belongings.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Gwyneth Falloon",
+     "title": "Two Weeks Underwater: Catalina Drive families come home to mold, flooded houses and soaked belongings",
+     "link": "https://www.clickorlando.com/news/local/2026/12/07/two-weeks-underwater-catalina-drive-families-come-home-to-mold-flooded-houses-and-soaked-belongings/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/63907a43-35bd-4f3f-b08e-a34a379f606a/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Florida lawmakers propose restricting semi-trucks from left lane",
+   "summary": "Florida lawmakers are preparing bills for the next Legislative session that could restrict semi-trucks from the left lane on highways.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Anthony Talcott",
+     "title": "NO MORE SEMI-TRUCKS? Here’s what to know about Florida’s new left-lane proposal",
+     "link": "https://www.clickorlando.com/news/politics/2026/12/08/no-more-semi-trucks-heres-what-to-know-about-floridas-new-left-lane-proposal/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/bfe52b3f-0931-4bb4-a232-d740ced050d0/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Florida Democrat files bill to require air conditioning in prisons",
+   "summary": "Broward County Sen. Rosalind Osgood has filed SB 56, which would require all housing units in Florida prisons to have air conditioning or an equivalent cooling system.",
+   "articles": [
+    {
+     "outlet": "Florida Phoenix",
+     "author": "Mitch Perry",
+     "title": "Democratic legislator files proposal to require air conditioning in Florida prisons",
+     "link": "https://floridaphoenix.com/2026/12/07/democratic-legislator-files-proposal-to-require-air-conditioning-in-florida-prisons/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://floridaphoenix.com/wp-content/uploads/2025/04/2b79c368f8fa-463.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Florida's third black bear hunt underway as protesters call for it to stop",
+   "summary": "The 2026 black bear hunt began Saturday across Florida, the third in this century and the first since the Florida Fish & Wildlife Conservation Commission authorized a hunt more than a decade ago. Around 60 animal rights advocates protested outside the agency's research office in St. Petersburg.",
+   "articles": [
+    {
+     "outlet": "Florida Phoenix",
+     "author": "Mitch Perry",
+     "title": "Florida’s third black bear hunt in this century is now underway — protesters want it stopped",
+     "link": "https://floridaphoenix.com/2026/12/07/floridas-third-black-bear-hunt-in-this-century-is-now-underway-protesters-want-it-stopped/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://floridaphoenix.com/wp-content/uploads/2026/12/0-2-1-1024x771.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Two Polk County data center projects advance as Lakeland weighs new rules",
+   "summary": "Proposed data center developments in Fort Meade and Auburndale promise economic benefits and raise environmental concerns as Lakeland considers safeguards of its own.",
+   "articles": [
+    {
+     "outlet": "WUSF",
+     "author": "Josh Shepherd, LkldNow",
+     "title": "Where two Polk County data center projects stand as Lakeland weighs new rules",
+     "link": "https://www.wusf.org/politics-issues/2026-12-07/where-two-polk-county-data-center-projects-stand-lakeland-weighs-new-rules",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/eecfba5/2147483647/strip/false/crop/1527x791+0+0/resize/792x410!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F32%2F99%2F511e055645e98fa5fdae11aa397e%2Fauburndale-data-center-lkldnow.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Federal report examines growth of Florida school voucher program",
+   "summary": "A federal report looks at the growth of Florida's school voucher program.",
+   "articles": [
+    {
+     "outlet": "Tampa Bay Times",
+     "author": "Austin Horn, Times/Herald",
+     "title": "Federal report looks at Florida school voucher growth",
+     "link": "https://www.tampabay.com/news/education/2026/12/07/gao-report-school-vouchers-growth/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.tampabay.com/resizer/v2/JLYXHUW24RAG3DCNEP5GMXDX64.jpg?auth=1c17fc978f2ecc8f15eebb21fdebdd50ad336146dae4f06b29116fda31a4d3ff&height=675&width=1200&smart=true",
+     "image_credit": "Willie J. Allen Jr."
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Donalds taps St. Petersburg's Power Design chairman for transition team",
+   "summary": "Donalds has named the chairman of St. Petersburg's Power Design to his transition team.",
+   "articles": [
+    {
+     "outlet": "Tampa Bay Times",
+     "author": "Churchill Ndonwie, Times/Herald",
+     "title": "Donalds taps chairman of St. Pete’s Power Design to his transition team",
+     "link": "https://www.tampabay.com/news/florida-politics/2026/12/07/byron-donalds-power-design-transition-team-mitch-permuy/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.tampabay.com/resizer/v2/4E74D65WXJGHPH6XZXDSVAMPIQ.JPG?auth=91839921a14a8e75f06dae1f3ce4fe790ad369f53b32531f047116cf332d955b&height=675&width=1200&smart=true",
+     "image_credit": "Douglas R. Clifford"
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Florida school leaders seek attention to issues that don't grab headlines",
+   "summary": "Florida school leaders are drawing attention to issues that don't typically make headlines.",
+   "articles": [
+    {
+     "outlet": "Tampa Bay Times",
+     "author": "Jeffrey S. Solochek, Times staff",
+     "title": "Florida school leaders seek attention to issues that don’t grab headlines",
+     "link": "https://www.tampabay.com/news/education/2026/12/07/florida-school-leaders-seek-attention-issues-that-dont-grab-headlines/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.tampabay.com/resizer/v2/CP53XSZUZZH6HPHZ2NPJ2SCZ6I.JPG?auth=ac99137f3048c12917ef87fd2712a3cbe4fa99675fc5abebb0e1ff80b3ec6fc4&height=675&width=1200&smart=true",
+     "image_credit": "Jeffrey S. Solochek"
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "New 'Golden Girls Act' could soon become law in Florida",
+   "summary": "Florida state lawmakers have introduced a bill dubbed the 'Golden Girls Act' for consideration during next year's Legislative session.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Anthony Talcott",
+     "title": "New ‘Golden Girls Act’ could soon become law in Florida",
+     "link": "https://www.clickorlando.com/news/politics/2026/12/06/new-golden-girls-act-could-soon-become-law-in-florida/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/4987ac98-7831-4a0d-bf09-b91c33669019/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Legal battle brewing over 'Project Butterfly' landfill in Flagler County",
+   "summary": "After residents opposed a controversial landfill project in Bunnell, the developers behind the 'Project Butterfly' proposal are now asking a special magistrate to weigh in, according to records obtained by News 6.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Anthony Talcott",
+     "title": "Legal battle brewing over ‘Project Butterfly’ in Flagler County",
+     "link": "https://www.clickorlando.com/news/local/2026/12/07/legal-battle-brewing-over-project-butterfly-in-flagler-county/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/66667ede-8abe-441d-95c4-d77d07f67061/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

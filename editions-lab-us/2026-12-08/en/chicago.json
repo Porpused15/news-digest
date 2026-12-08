@@ -1,0 +1,862 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "chicago",
+ "name": "Chicago-Naperville-Elgin, IL-IN",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Economy & trade",
+   "headline": "Fitch downgrades Chicago's bond rating to one notch above junk",
+   "summary": "Fitch cut Chicago's bond rating by two notches, from triple-B-plus to triple-B-minus, leaving it one step above junk status. It's the agency's second downgrade of Chicago this year and comes two weeks after Standard & Poor's warned of an impending drop. Fitch cited an \"expected reliance on non-recurring gap-closing measures in 2027\" amid an ongoing budget stalemate.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Fran Spielman",
+     "title": "Fitch drops Chicago's bond rating for second time this year, to one notch above junk",
+     "link": "https://chicago.suntimes.com/city-hall/2026/12/07/fitch-drops-chicagos-bond-rating-for-second-time-this-year-to-one-notch-above-junk",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/5a02418/2147483647/strip/true/crop/6446x4299+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2Fda%2F6d59c64f4a50a3866e2e9ba48b7c%2Fbudgetspeech-261022-12.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Tenants rights groups say real estate industry donates millions to stall renter protections",
+   "summary": "As Chicago alders negotiate how to combine Mayor Brandon Johnson's Protecting Renters Ordinance with the more landlord-friendly Fair and Accurate Illinois Rental Ordinance, tenants rights groups say the real estate lobby has donated millions of dollars to run out the clock on negotiations. Julie Dworkin of the Institute for Public Good said, \"The real estate industry does not want to see this negotiation succeed.\"",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Esther Yoon-Ji Kang",
+     "title": "Tenants rights groups say real estate industry donates millions in campaign cash to stall renter protections",
+     "link": "https://chicago.suntimes.com/real-estate/2026/12/07/chicago-renter-protection-ordinances-real-estate-industry-donations-city-council",
+     "angle": "Reports the alders' negotiation and includes Dworkin's remarks on the real estate lobby's role.",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/bfc605d/2147483647/strip/true/crop/8192x5464+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2F98%2Fcaeec6064443a99e0725f36d4cc1%2Fmayorrental-063026-04.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Tenants rights groups accuse real estate industry of stalling renter protections",
+      "claims": [
+       "FAIR is more landlord-friendly than PRO",
+       "Villegas denied the lobby's influence on his candidacy"
+      ],
+      "loaded": [
+       "more landlord-friendly",
+       "so-called"
+      ],
+      "sources": [
+       {
+        "name": "Julie Dworkin, Institute for Public Good",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Illinois Realtors spokesperson",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Ald. Gilbert Villegas",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "WBEZ",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Ald. Maria Hadden",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "WBEZ"
+      ],
+      "sides_named": [
+       "Tenants rights groups and Mayor Johnson's PRO ordinance",
+       "Real estate industry and Ald. Villegas's FAIR ordinance"
+      ],
+      "lead_with": "Tenants rights groups say real estate lobby donated millions to stall negotiations",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Institute for Public Good": -0.5,
+       "Illinois Realtors": 0.5
+      },
+      "tilt_rel": {
+       "Institute for Public Good": 0.0,
+       "Illinois Realtors": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "WBEZ",
+     "author": "Esther Yoon-Ji Kang",
+     "title": "Tenants rights groups accuse real estate industry of donating millions to stall renter protection ordinances",
+     "link": "https://www.wbez.org/housing/2026/12/07/chicago-renter-protection-ordinances-real-estate-industry-donations-city-council",
+     "angle": "Covers the same allegations with additional detail on the alders' efforts to merge the two ordinances.",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/bfc605d/2147483647/strip/true/crop/8192x5464+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2F98%2Fcaeec6064443a99e0725f36d4cc1%2Fmayorrental-063026-04.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Tenants rights groups accuse real estate industry of stalling renter protections",
+      "claims": [
+       "FAIR is more landlord-friendly than PRO",
+       "Villegas denied the lobby's influence on his candidacy"
+      ],
+      "loaded": [
+       "more landlord-friendly",
+       "so-called"
+      ],
+      "sources": [
+       {
+        "name": "Julie Dworkin, Institute for Public Good",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Illinois Realtors spokesperson",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Ald. Gilbert Villegas",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "WBEZ",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Ald. Maria Hadden",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Tenants rights groups and Mayor Johnson's PRO ordinance",
+       "Real estate industry and Ald. Villegas's FAIR ordinance"
+      ],
+      "lead_with": "Tenants rights groups say real estate lobby donated millions to stall negotiations",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Institute for Public Good": -0.5,
+       "Illinois Realtors": 0.5
+      },
+      "tilt_rel": {
+       "Institute for Public Good": 0.0,
+       "Illinois Realtors": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "FAIR is more landlord-friendly than PRO"
+     ],
+     "loaded": [
+      "more landlord-friendly"
+     ],
+     "lead_with": "Tenants rights groups say real estate lobby donated millions to stall negotiations",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 25,
+     "left_out": [
+      "Real estate industry donated over $4 million to alders opposed to PRO",
+      "That amount nearly 20 times donations to alders backing PRO",
+      "Since PRO introduced, over $180,000 given to opposing alders vs $9,300 to supporters",
+      "Illinois Realtors spokesperson declined to answer questions about donations",
+      "Illinois Realtors called PRO anti-housing, said it will increase housing instability",
+      "Johnson introduced PRO in early summer; FAIR introduced shortly after",
+      "Ald. Villegas leads FAIR, brought both measures to vote then pulled back",
+      "Villegas is one of top five alders receiving real estate industry funds",
+      "Villegas denied the lobby's influence on his candidacy",
+      "Negotiations ongoing, another meeting planned this week",
+      "Majority of council wants to update 40-year-old RLTO",
+      "Sticking points are rental registry and junk fees",
+      "PRO would collect $20-$60 per unit fee for Bureau of Rental Housing Services",
+      "PRO would prohibit hidden charges like application and processing fees",
+      "FAIR does not impose rental registry fee or regulate junk fees",
+      "Negotiations delayed by city budget talks",
+      "Ald. Hadden supports mayor's proposal, hopes to pass before Thanksgiving",
+      "Vote could be pushed to next year",
+      "Hadden stressed importance of not passing unfunded mandate"
+     ],
+     "tilt": {
+      "Institute for Public Good": -1.5,
+      "Illinois Realtors": 1.5
+     },
+     "tilt_rel": {
+      "Institute for Public Good": -1.0,
+      "Illinois Realtors": 1.0
+     }
+    },
+    "only": [
+     {
+      "fact": "PRO-supporting groups planning rally outside Chicago Association of Realtors office",
+      "outlets": [
+       "WBEZ"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Tenants rights groups and Mayor Johnson's PRO ordinance",
+     "Real estate industry and Ald. Villegas's FAIR ordinance"
+    ],
+    "field_tilt": {
+     "Illinois Realtors": 0.5,
+     "Institute for Public Good": -0.5
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   },
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "CPS lays off 105 teachers and 26 assistant principals after Illinois fails to fund schools",
+   "summary": "Chicago Public Schools notified 283 employees, including 105 teachers and 26 assistant principals, that they would be fired effective Jan. 4. The layoffs followed the state Legislature's failure to approve additional education funding during its brief fall session. School board members had approved a budget assuming $150 million from the state that was never allocated.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Emmanuel Camarillo",
+     "title": "CPS despide a 105 maestros y 26 subdirectores tras no aprobarse más fondos de Illinois para la educación",
+     "link": "https://chicago.suntimes.com/la-voz/2026/12/07/cps-despide-a-105-maestros-y-26-subdirectores-tras-no-aprobarse-mas-fondos-de-illinois-para-la-educacion",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/614d6c2/2147483647/strip/true/crop/5660x3773+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F08%2F4a%2F5d972b2740b6aa23533769fa97c5%2Fpilsenenrollment-261125-13.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Finance Committee backs borrowing to fund $20.7M in police misconduct settlements",
+   "summary": "A City Council committee on Monday backed Mayor Brandon Johnson's plan to use a decades-old line of credit to initiate $20.7 million in settlements tied to allegations of police wrongdoing. Acting Chief Financial Officer Michael Belsky called it the \"least bad option\" for a city that needs a debt plan, adding, \"If we were flush with cash, we could pay these on a one-time basis.\"",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Fran Spielman",
+     "title": "Finance Committee backs short-term borrowing to initiate $20.7M in police misconduct settlements",
+     "link": "https://chicago.suntimes.com/city-hall/2026/12/07/finance-committee-short-term-borrowing-police-misconduct-settlements-chicago-city-council-michael-belsky",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/e309623/2147483647/strip/true/crop/7317x4880+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2Ff2%2F13983b8a4612898e8dd0e66d6af0%2Fbudgetspeech-261022-24.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Mayoral candidate John Kelly's residency questioned at day-long elections hearing",
+   "summary": "Mayoral candidate and lobbyist John Kelly faced a day-long elections board hearing Monday over whether he lives in his Gold Coast condominium or his multi-million-dollar south suburban ranch home. His spouse Julie Kelly was subpoenaed and testified. Kelly's campaign called the objection to his candidacy \"baseless.\"",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Mariah Woelfel",
+     "title": "John Kelly’s mayoral ballot fate rests on whether he lives in a Chicago condo, or a huge suburban ranch home",
+     "link": "https://chicago.suntimes.com/elections/2026/12/07/john-kelly-mayoral-candidate-residency-nominating-petition-challenge-electoral-board-hearing",
+     "angle": "Details the hearing testimony, including Julie Kelly's subpoenaed appearance and the specific properties at issue.",
+     "also_in": [
+      "WBEZ"
+     ],
+     "image": "https://cst.brightspotcdn.com/dims4/default/a781d5b/2147483647/strip/true/crop/3000x2000+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2Ff1%2Fe3be6e51499ab5ba66e60de6c430%2Fkellychallenge-261208-7.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Kelly's ballot fate hinges on condo vs. ranch home",
+      "claims": [
+       "Kelly lives in Gold Coast condo or suburban ranch home",
+       "Kelly portrays Chicago as crime-ridden \"city in decline\"",
+       "Kelly's Chicago voter registration came as he ramped up mayoral run",
+       "Kelly insinuated Giannoulias is funding the objection"
+      ],
+      "loaded": [
+       "arduous",
+       "high powered",
+       "massive",
+       "zeroed in on",
+       "prized possessions"
+      ],
+      "sources": [
+       {
+        "name": "John Kelly",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Julie Kelly",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Burt Odelson",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Joseph Morris",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "contractor suing Kelly",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "former Chicago police officer turned private investigator",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Giannoulias campaign",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Illinois Supreme Court",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "John Kelly and his campaign",
+       "Objector challenging Kelly's candidacy"
+      ],
+      "lead_with": "Day-long elections board hearing held Monday over Kelly's residency",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "John Kelly": 0,
+       "Gary Hail": 0
+      },
+      "tilt_rel": {
+       "John Kelly": 0.5,
+       "Gary Hail": -0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Block Club Chicago",
+     "author": "Quinn Myers",
+     "title": "Investigators ‘Hid In Bushes’ To Prove Mayoral Candidate Doesn’t Live In Chicago, His Campaign Says",
+     "link": "https://blockclubchicago.org/2026/12/07/investigators-hid-in-bushes-to-prove-mayoral-candidate-doesnt-live-in-chicago-his-campaign-says/",
+     "angle": "Reports the campaign's response, including claims that investigators hid in bushes to gather evidence.",
+     "also_in": [],
+     "image": "https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/IMG_0067.jpg?fit=1024%2C768&ssl=1",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Investigators staked out Kelly's property to prove non-residency",
+      "claims": [
+       "Objection argues Kelly's primary residence is in Homer Glen",
+       "Kelly maintains Homer Glen property is a second home",
+       "It's not clear if Kelly's opponents are backing the objection"
+      ],
+      "loaded": [
+       "tony",
+       "lavish",
+       "blasted",
+       "dragged on"
+      ],
+      "sources": [
+       {
+        "name": "Burt Odelson",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "John Kelly",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "John Kelly's campaign",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Joseph Morris",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Chicago Board of Elections",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Julie Kelly",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Ross Secler",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Gary Hail",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Illinois Supreme Court",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dan Bongino",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "John Kelly and his campaign",
+       "Objector challenging Kelly's candidacy"
+      ],
+      "lead_with": "Private investigator staked out Homer Glen property on Thanksgiving",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "John Kelly": -0.5,
+       "Gary Hail": 0.5
+      },
+      "tilt_rel": {
+       "John Kelly": -0.5,
+       "Gary Hail": 0.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Day-long elections board hearing held Monday over Kelly's residency",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 26,
+     "left_out": [
+      "Mayoral candidates must live in Chicago for one year before election",
+      "Julie Kelly registered to vote in Homer Glen until September 2026",
+      "Julie Kelly said she spends majority of time at Chicago condo",
+      "Couple previously lived in Orland Park home for 15 years",
+      "Custom stone-shaped \"K\" at end of heated driveway",
+      "Julie Kelly is outspoken conservative and right-wing commentator",
+      "Julie Kelly described Homer Glen property as \"not really a home\"",
+      "Couple hosted Thanksgiving dinner at Homer Glen property",
+      "Private investigator staked out Homer Glen property on Thanksgiving",
+      "Investigator photographed house and saw numerous cars in driveway",
+      "Gary Hail, a Chicago resident, filed the objection",
+      "Burt Odelson is representing the objector",
+      "Odelson declined to reveal who is behind the objection",
+      "Rahm Emanuel faced residency challenge in 2011 mayoral race",
+      "Illinois Supreme Court ruled Emanuel never abandoned Chicago residency",
+      "Emanuel kept cherished belongings including wedding dress in Chicago",
+      "Joseph Morris is elections board hearing officer deciding the case",
+      "Julie Kelly acknowledged wedding dress stored in Homer Glen",
+      "Kelly's driver's license lists Gold Coast address",
+      "Homer Glen property has custom closets and cabinets"
+     ],
+     "tilt": {
+      "John Kelly": 2.5,
+      "Gary Hail": -2.5
+     },
+     "tilt_rel": {
+      "John Kelly": 2.75,
+      "Gary Hail": -2.75
+     }
+    },
+    "only": [
+     {
+      "fact": "Couple spent roughly $4 million on Homer Glen custom buildout",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Two of couple's six cars registered to Homer Glen address",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Kelly testified he has lived in Chicago condo since August 2024",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Homer Glen home overseen by LLC called \"Big Rock Lodge\"",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Homer Glen home completed December 2025",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "House has three bedrooms, six bathrooms, timber framing",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Contractor is suing Kelly over lack of payment",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Kelly describes himself as moderate Democrat",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Julie Kelly said property built for elderly German shepherds",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Dogs not allowed in Gold Coast condo",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Couple spends Christmas in Chicago",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Kelly's Chicago voter registration came as he ramped up mayoral run",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Kelly insinuated Alexi Giannoulias is funding the objection",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Kelly shouted \"Who's paying you, Burt?\" at Odelson during hearing",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Giannoulias campaign did not respond to the allegation",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Julie Kelly said storage space is very limited at Chicago condo",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Kelly portrayed Chicago as crime-ridden \"city in decline\"",
+      "outlets": [
+       "Chicago Sun-Times"
+      ]
+     },
+     {
+      "fact": "Julie Kelly said she moved to Gold Coast condo this year",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Kelly told reporters the challenge is \"just a sideshow\"",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Kelly campaign called investigators' behavior \"highly disruptive and intrusive\"",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Hearing dragged on for seven hours before Kelly testified",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Morris expects to make recommendation this week",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Board will certify Feb. 23 ballot by Dec. 17",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Julie Kelly's post drew positive comments from Trump allies",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Dan Bongino commented positively on Julie Kelly's campaign post",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Mayor Johnson facing challenge to petition signatures",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Critics have called Chicago ballot access process arcane and undemocratic",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Elections board sent employee to photograph Emanuel's stored items",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Emanuel was subsequently elected mayor in 2011 and 2015",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Kelly has worked with White Sox, Bally's and other major companies",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Hail was not present at Monday's hearing",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Ross Secler is attorney for the objector",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     },
+     {
+      "fact": "Julie Kelly admitted she has never lived full time in Homer Glen",
+      "outlets": [
+       "Block Club Chicago"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "John Kelly and his campaign",
+     "Objector challenging Kelly's candidacy"
+    ],
+    "field_tilt": {
+     "Gary Hail": 0.25,
+     "John Kelly": -0.25
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   },
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Judge tosses conviction in Dantrell Davis murder; man remains jailed",
+   "summary": "Cook County Circuit Judge Adrienne Davis threw out Anthony Garrett's conviction in the 1992 murder of 7-year-old Dantrell Davis, ruling his confession was likely tortured out of him. A judge on Monday said it wouldn't be safe to release Garrett, who remains held in jail. The case's lead detective was Naval reservist Richard Zuley, who is alleged to have orchestrated torture at Guantanamo Bay.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Chip Mitchell",
+     "title": "Man held in jail after judge tosses conviction in Dantrell Davis’ 1992 murder",
+     "link": "https://chicago.suntimes.com/crime/2026/12/07/dantrell-davis-zuley-garrett-murder-chicago",
+     "angle": "",
+     "also_in": [
+      "WBEZ"
+     ],
+     "image": "https://cst.brightspotcdn.com/dims4/default/64149d2/2147483647/strip/true/crop/4949x3301+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2F8e%2Fdfd99da34294af2ed5a857fc7d87%2Fgarrettreleasehearing-261208-11.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "CTA moves to reopen Racine Green Line station in Englewood after three decades",
+   "summary": "The Chicago Transit Authority has set plans in motion to reopen the long-closed Racine Green Line stop in Englewood, a project neighborhood advocates have championed for years. The CTA says planning is in early stages and the agency still needs $90 million for the renovation, which will include a new elevator.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "David Struett",
+     "title": "CTA moves to reopen Racine Green Line station in Englewood after 3 decades",
+     "link": "https://chicago.suntimes.com/transportation/2026/12/07/cta-englewood-racine-green-line-station-63rd",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/cc4aea7/2147483647/strip/true/crop/3000x2000+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F50%2F8443a72e4295af5e3e1fc37df65e%2Fracinestation-261208-9.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Alders want Border Patrol agent charged in Marimar Martinez shooting",
+   "summary": "Thirty-three alderpeople sent a letter to the Police Department calling the shooting of Marimar Martinez \"attempted murder\" after a CNN investigation found evidence contradicting Border Patrol's account of the incident.",
+   "articles": [
+    {
+     "outlet": "Block Club Chicago",
+     "author": "Francia Garcia Hernandez",
+     "title": "As New Evidence Shows Shooting Of Marimar Martinez, Alders Want Agent Charged",
+     "link": "https://blockclubchicago.org/2026/12/07/as-new-evidence-shows-border-patrol-shooting-of-marimar-martinez-alders-want-agent-charged/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/08/081026-Midway-Blitz-CPD-Presser-Colin-Boyle-0392.jpg?fit=1024%2C682&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Chicago's $33M firefighter training replica neighborhood barely used due to design flaw",
+   "summary": "A replica neighborhood at Chicago's nearly four-year-old, $170 million police and fire training academy in West Garfield Park has barely been used because water pipes are too narrow to handle the volume pumped by Chicago fire engines. The component was a key part of the pitch that sold the politically controversial project.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Fran Spielman",
+     "title": "Chicago's $33M replica neighborhood for firefighter training has barely been used",
+     "link": "https://chicago.suntimes.com/city-hall/2026/12/07/chicago-police-fire-training-academy-design-flaw-water-pipes-mock-neighborhood",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/36164e9/2147483647/strip/true/crop/6122x4083+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb3%2F6b%2F4487144b46119597554250cf3d4e%2Ftrainingcenter-012623-23.JPG",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "chicago"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "St. Ignatius campus redevelopment with Loyola dorm and social service center moves forward",
+   "summary": "The local alderwoman approved a proposal from Loyola University and the Ignatian Mission Center to convert the St. Ignatius church campus into student housing and a social services center.",
+   "articles": [
+    {
+     "outlet": "Block Club Chicago",
+     "author": "Madison Savedra",
+     "title": "St. Ignatius Campus Redevelopment With Loyola Dorm, Social Service Center Moving Forward",
+     "link": "https://blockclubchicago.org/2026/12/07/st-ignatius-campus-redevelopment-with-loyola-dorm-social-service-center-moving-forward/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/07/07202626-Loyola-Giacomo-Cain-8249.jpg?fit=1024%2C682&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "chicago"
+   ]
+  }
+ ]
+}

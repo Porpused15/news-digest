@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "me",
+ "name": "Maine",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "Maine regulators move to block Community Health Options from selling insurance",
+   "summary": "The Maine Bureau of Insurance announced Friday that Community Health Options, a Maine-based nonprofit health insurer, does not have enough money to cover claims in 2027 and no longer meets the legal requirements to sell plans in the state. The bureau filed a petition in Cumberland County Superior Court the same day seeking to block the provider from selling health insurance.",
+   "articles": [
+    {
+     "outlet": "Maine Morning Star",
+     "author": "Emily Bader, The Maine Monitor",
+     "title": "Maine Bureau of Insurance seeks to block Community Health Options from selling health insurance",
+     "link": "https://mainemorningstar.com/2026/12/07/maine-bureau-of-insurance-seeks-to-block-community-health-options-from-selling-health-insurance/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://mainemorningstar.com/wp-content/uploads/2024/03/Maineflag_JNeuger-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Maine Legislature weighs bill limits amid efficiency debate",
+   "summary": "The Maine Legislature has no caps on the number of bills lawmakers can introduce, making it one of the most open legislative systems in the country and producing an average of nearly 3,000 bill requests per two-year cycle over the past two decades. Not every request results in a printed bill.",
+   "articles": [
+    {
+     "outlet": "Maine Morning Star",
+     "author": "Emma Davis",
+     "title": "Maine Legislature considering bill limits amid broader, ongoing efficiency debate",
+     "link": "https://mainemorningstar.com/2026/12/08/maine-legislature-considering-bill-limits-amid-broader-ongoing-efficiency-debate/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://mainemorningstar.com/wp-content/uploads/2026/12/IMG_7982-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Gov.-elect Pingree directs inauguration donations to food, heating assistance",
+   "summary": "Gov.-elect Hannah Pingree is asking guests at her January inauguration to donate to local aid organizations instead of traditional gifts. \"I've always believed service is shown through action, not just words,\" Pingree said in a statement Monday, adding that she wants to help neighbors heat their homes.",
+   "articles": [
+    {
+     "outlet": "Maine Morning Star",
+     "author": "Kaitlyn Budion",
+     "title": "Gov.-elect Pingree steering donations to food, heating assistance as part of inauguration",
+     "link": "https://mainemorningstar.com/2026/12/07/gov-elect-pingree-steering-donations-to-food-heating-assistance-as-part-of-inauguration/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://mainemorningstar.com/wp-content/uploads/2026/11/Pingree2-1024x683.jpeg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

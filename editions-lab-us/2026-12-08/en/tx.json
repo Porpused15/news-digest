@@ -1,0 +1,923 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "tx",
+ "name": "Texas",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Texas Democrats take office with policy reversals and new appointments ahead",
+   "summary": "Gov.-elect Gina Hinojosa has promised to reverse several Greg Abbott-era policies, from private school vouchers to THC age restrictions, though her ability to act quickly depends on the office's limits. Death penalty opponents are pressing Hinojosa to curb executions. Lt. Gov.-elect Vikki Goodwin's powers will depend on the GOP-controlled Senate, and Attorney-designate Nathan Johnson named Amanda Crawford as his first assistant.",
+   "articles": [
+    {
+     "outlet": "Texas Public Radio",
+     "author": "Blaise Gainey | The Texas Newsroom",
+     "title": "How much of Greg Abbott's 12-year legacy can Gina Hinojosa undo as governor?",
+     "link": "https://www.tpr.org/government-politics/2026-12-07/how-much-of-greg-abbotts-12-year-legacy-can-gina-hinojosa-undo-as-governor",
+     "angle": "Examines which Abbott-era policies Hinojosa has pledged to reverse and what the governor's office can actually accomplish.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/2ea7ceb/2147483647/strip/false/crop/3000x2000+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2F64%2Fabd9511641fd90f00e789e6ccbd5%2F20261104-ginapresser-pl-6.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "How much of Abbott's legacy Hinojosa can undo",
+      "claims": [
+       "Undoing executive orders is complicated when agencies adopted new regulations."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Sherri Greenberg",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Randall Erben",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Gina Hinojosa",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "The Texas Tribune",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "The Texas Newsroom",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Texas Standard",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [
+       "Texas Tribune"
+      ],
+      "sides_named": [
+       "Governor-elect Gina Hinojosa and Texas Democrats"
+      ],
+      "lead_with": "Hinojosa has promised to reverse several Abbott-era policies.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Texas Democratic Party": 0.5,
+       "Republican Party of Texas": -0.5
+      },
+      "tilt_rel": {
+       "Texas Democratic Party": -0.67,
+       "Republican Party of Texas": 0.67
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Texas Tribune",
+     "author": "Ayden Runnels",
+     "title": "Death penalty opponents press Gov.-elect Gina Hinojosa to curb Texas executions",
+     "link": "https://feeds.texastribune.org/link/16799/17559656/texas-gina-hinojosa-capital-punishment-death-penalty",
+     "angle": "Covers death penalty opponents' pressure on Hinojosa and the limited direct authority Texas governors have over executions.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20261118-Hinojosa-Interview-JL-35.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "Jacob Lujan/The Texas Tribune",
+     "coverage": {
+      "kind": "news",
+      "lead": "Death penalty opponents press Hinojosa to curb executions",
+      "claims": [
+       "Hood proposed halting state's access to pentobarbital.",
+       "Dennes described severe pain and writhed during execution.",
+       "TDCJ denied accusations that Dennes execution was botched and inhumane.",
+       "Under recent Republican governors, commutation recommendations have been exceedingly rare.",
+       "Hood and Cuellar suggest Hinojosa appoint people with broader perspectives."
+      ],
+      "loaded": [
+       "bolder action",
+       "exceedingly rare"
+      ],
+      "sources": [
+       {
+        "name": "Rev. Jeff Hood",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kristin Houle Cuellar",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Texas Coalition to Abolish the Death Penalty",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "TDCJ",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Gina Hinojosa",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "CNN",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Governor-elect Gina Hinojosa and Texas Democrats",
+       "Governor Greg Abbott and Texas Republicans"
+      ],
+      "lead_with": "Death penalty opponents are pressing Hinojosa to curb executions.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Texas Democratic Party": 3.0,
+       "Republican Party of Texas": -3.0
+      },
+      "tilt_rel": {
+       "Texas Democratic Party": 2.67,
+       "Republican Party of Texas": -2.67
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Texas Tribune",
+     "author": "Laura Rivera-Ramos",
+     "title": "What powers will Texas’ new Democratic lieutenant governor have? That depends on the GOP-controlled Senate.",
+     "link": "https://feeds.texastribune.org/link/16799/17559657/texas-lieutenant-governor-powers-explained-vikki-goodwin-senate-rules",
+     "angle": "Details how the GOP-controlled Senate's rules could constrain Lt. Gov.-elect Vikki Goodwin's powers.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20261109-Captiol-Stock-JL-18.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "Jacob Lujan/The Texas Tribune",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "Goodwin's powers depend on GOP-controlled Senate",
+      "claims": [
+       "How much power Goodwin has depends on Senate Republicans.",
+       "Patrick built enormous power over 12 years under Senate rules.",
+       "Patrick used power to push Legislature rightward on abortion and transgender rights."
+      ],
+      "loaded": [
+       "enormous power",
+       "iron fist"
+      ],
+      "sources": [
+       {
+        "name": "Dan Patrick",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Randy Erben",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Drew Landry",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "The Mark Davis Show",
+        "primary": false,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Governor Greg Abbott and Texas Republicans"
+      ],
+      "lead_with": "Lt. Gov.-elect Vikki Goodwin's powers depend on the GOP-controlled Senate.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Texas Democratic Party": -1.0,
+       "Republican Party of Texas": 1.0
+      },
+      "tilt_rel": {
+       "Texas Democratic Party": -2.67,
+       "Republican Party of Texas": 2.67
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Texas Tribune",
+     "author": "Eleanor Klibanoff",
+     "title": "Nathan Johnson names first assistant, solicitor general as his attorney general’s office takes shape",
+     "link": "https://feeds.texastribune.org/link/16799/17560187/texas-attorney-general-nathan-johnson-leadership-team-first-assistant",
+     "angle": "Reports on Attorney General-designate Nathan Johnson's early staffing choices, including Amanda Crawford as top deputy.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20261201-Nathan-Johnson-Interview-JL-39.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "Jacob Lujan/The Texas Tribune",
+     "coverage": {
+      "kind": "news",
+      "lead": "Johnson names first assistant and solicitor general",
+      "claims": [
+       "Under Abbott and Paxton, state bombarded courts with agenda-setting cases."
+      ],
+      "loaded": [
+       "bombarded",
+       "agenda-setting cases",
+       "conservative legal firebrand"
+      ],
+      "sources": [
+       {
+        "name": "Nathan Johnson",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Ted Cruz",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "The Texas Tribune",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Governor-elect Gina Hinojosa and Texas Democrats",
+       "Governor Greg Abbott and Texas Republicans"
+      ],
+      "lead_with": "Attorney-designate Nathan Johnson named Amanda Crawford as first assistant.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Texas Democratic Party": 1.5,
+       "Republican Party of Texas": -1.5
+      },
+      "tilt_rel": {
+       "Texas Democratic Party": 0.67,
+       "Republican Party of Texas": -0.67
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Her ability to act quickly depends on the office's limits.",
+      "Goodwin's powers will depend on the GOP-controlled Senate."
+     ],
+     "loaded": [],
+     "lead_with": "Hinojosa has promised to reverse several Abbott-era policies.",
+     "lead_agree": 1,
+     "lead_of": 4,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Texas Democratic Party": 0.5,
+      "Republican Party of Texas": -0.5
+     },
+     "tilt_rel": {
+      "Texas Democratic Party": -0.5,
+      "Republican Party of Texas": 0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Hinojosa has promised to reverse several Abbott-era policies.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Policies to reverse include private school vouchers and THC age restrictions.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Hinojosa's ability to act quickly depends on the office's limits.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Death penalty opponents are pressing Hinojosa to curb executions.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Lt. Gov.-elect Vikki Goodwin's powers depend on the GOP-controlled Senate.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Attorney-designate Nathan Johnson named Amanda Crawford as first assistant.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Hinojosa promised to fire TEA Commissioner Mike Morath on her first day.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Morath's term expires Jan. 10, nine days before Hinojosa takes office.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Hinojosa has begun interviewing candidates to replace Morath.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Morath acknowledged attending his final meeting as commissioner.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Texas constitution creates a relatively weak governor state.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Abbott has appointed members of boards and commissions over 12 years.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Most state boards have six-year staggered terms.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Most appointments require Senate confirmation.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Abbott has issued more than 50 executive orders during his tenure.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Abbott issued a directive barring public universities from new H-1B visa petitions.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Hinojosa said she would rescind the H-1B directive.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Abbott issued Executive Order GA-56 directing new THC age restrictions.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "State agencies adopted new rules in response to GA-56.",
+      "outlets": [
+       "Texas Public Radio"
+      ]
+     },
+     {
+      "fact": "Hinojosa said she will review death sentences case-by-case.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Texas law limits governor's options on death penalty after inauguration.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Rev. Jeff Hood proposed halting state's access to pentobarbital.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Pentobarbital use has been scrutinized for years.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Reinaldo Dennes described severe pain during mid-November execution.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "TDCJ denied accusations that Dennes execution was botched.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Three executions are scheduled for 2027.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Governors can grant one-time 30-day reprieve for death row inmates.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Governor appoints all seven members of Board of Pardons and Paroles.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Abbott commuted only one death sentence in 12 years.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Goodwin is first Democratic lieutenant governor in 28 years.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Democrats swept every statewide office in the midterm elections.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Republicans will hold 19-12 majority in Texas Senate.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Most lieutenant governor power comes from Senate rules, not constitution.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Dan Patrick said he supports Republicans limiting Goodwin's powers.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Patrick had extensive powers under Senate rules over 12 years.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Patrick controlled floor recognition, committee assignments, and bill placement.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Crawford worked under three Republican attorneys general.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Crawford was appointed by Abbott to lead state insurance agency.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Two former U.S. Supreme Court clerks will run appellate arm.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Ávila clerked for Justice Sotomayor.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Qian clerked for Justices Jackson and Ginsburg.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Johnson's office has 4,000 employees and 750 lawyers.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Cornyn created the solicitor general's office in 1999.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Johnson will be first Democrat to fill solicitor general position.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Under Abbott and Paxton, state filed agenda-setting cases through solicitor general.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Ted Cruz was Abbott's first solicitor general.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Ávila worked for MALDEF legal team that sued the AG's office.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Governor-elect Gina Hinojosa and Texas Democrats",
+     "Governor Greg Abbott and Texas Republicans"
+    ],
+    "field_tilt": {
+     "Texas Democratic Party": 1.0,
+     "Republican Party of Texas": -1.0
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Nearly 750,000 fewer Texans receiving SNAP benefits after Trump cuts",
+   "summary": "Approximately 750,000 fewer Texans are receiving SNAP benefits following federal cuts under the Trump administration. Further restrictions have been announced that could cause more than 6 million Americans nationwide to lose access to the program.",
+   "articles": [
+    {
+     "outlet": "Dallas Observer",
+     "author": "Austin Wood",
+     "title": "Nearly 750,000 fewer Texans receiving SNAP benefits after Trump cuts",
+     "link": "https://www.dallasobserver.com/news/nearly-a-quarter-million-fewer-texans-receiving-snap-benefits-after-trump-cuts-40740120/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.dallasobserver.com/wp-content/uploads/sites/3/2025/10/snap-benefitsTada-Images-adobe-stock.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Rio Grande Valley Muslims find strength after mosque fires amid political targeting",
+   "summary": "After a series of mosque fires in the Rio Grande Valley, the FBI has yet to identify a motive, and a Muslim civil rights group is urging lawmakers to take stronger action to condemn hate crimes. Muslim and South Asian communities in Texas, who were targets of political attacks during the election season, hope to engage with newly elected leaders.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "Berenice Garcia",
+     "title": "After mosque fires, Rio Grande Valley Muslims find strength in community",
+     "link": "https://feeds.texastribune.org/link/16799/17560186/south-texas-mosque-fires-muslim-community",
+     "angle": "Focuses on the mosque fires, the FBI's lack of a identified motive, and civil rights group calls for action.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20261205-Muslim-Community-Edinburg-MG-10.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "Michael Gonzalez for The Texas Tribune",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mosque fires and community strength in Rio Grande Valley",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Ana Montes",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Khalid Aboujamous",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Walaa Shaath",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "U.S. Attorney Aaron Reitz",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Institute for Social Policy and Understanding",
+        "primary": false,
+        "side": 1
+       },
+       {
+        "name": "Council on American-Islamic Relations",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Board member of Al Khair Islamic Society (anonymous)",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Muslim and South Asian communities in Texas"
+      ],
+      "lead_with": "Mosques in Edinburg and Weslaco, Texas were set on fire.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Council on American-Islamic Relations": 1.0,
+       "Republican Party": -0.96
+      },
+      "tilt_rel": {
+       "Council on American-Islamic Relations": -1.0,
+       "Republican Party": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "NPR",
+     "author": "Caroline Love",
+     "title": "Muslims, South Asians in Texas hope their time as political targets is ending",
+     "link": "https://www.npr.org/2026/12/07/nx-s1-6061949/muslims-south-asians-in-texas-hope-their-time-as-political-targets-is-ending",
+     "angle": "Broader look at how Muslim and South Asian Texans were political targets during the election and their hopes for the new political climate.",
+     "also_in": [],
+     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6061949",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Muslims and South Asians hope political targeting is ending",
+      "claims": [
+       "Muslim and South Asian communities in Texas were targets of political attacks during the election season.",
+       "Communities hope to engage with newly elected leaders to end political attacks."
+      ],
+      "loaded": [
+       "political targets"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Muslim and South Asian communities were targets of political attacks during the election season.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Council on American-Islamic Relations": 2.0,
+       "Republican Party": -1.96
+      },
+      "tilt_rel": {
+       "Council on American-Islamic Relations": 1.0,
+       "Republican Party": -1.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "A Muslim civil rights group is urging lawmakers to take stronger action to condemn hate crimes.",
+      "Muslim and South Asian communities were targets of political attacks during the election season.",
+      "Communities hope to engage with newly elected leaders."
+     ],
+     "loaded": [
+      "political targeting"
+     ],
+     "lead_with": "Mosques in Edinburg and Weslaco, Texas were set on fire.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Council on American-Islamic Relations": 2.5,
+      "Republican Party": -2.46
+     },
+     "tilt_rel": {
+      "Council on American-Islamic Relations": 1.0,
+      "Republican Party": -1.0
+     }
+    },
+    "only": [
+     {
+      "fact": "Mosques in Edinburg and Weslaco, Texas were set on fire.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "The FBI has not identified a motive for the fires.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Muslim and South Asian communities were targets of political attacks during the election season.",
+      "outlets": [
+       "NPR"
+      ]
+     },
+     {
+      "fact": "Communities hope to engage with newly elected leaders.",
+      "outlets": [
+       "NPR"
+      ]
+     },
+     {
+      "fact": "The Edinburg mosque suffered catastrophic damage and may need demolition.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Surveillance video showed an individual trying to enter the Weslaco mosque before the fire.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "The FBI is leading the investigation and reviewing surveillance footage.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Anti-Muslim rhetoric in the U.S. rose between 2022 and 2025.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "CAIR reported 70 incidents targeting Islamic places of worship in 2026, a 112% increase.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "The community received outreach and support from officials and other faiths.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Online comments included hateful and Islamophobic responses to the fires.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "The Edinburg mosque was not insured.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "No one was harmed in the fires.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Muslim and South Asian communities in Texas",
+     "Political figures who targeted these communities"
+    ],
+    "field_tilt": {
+     "Council on American-Islamic Relations": 1.5,
+     "Republican Party": -1.46
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "Health",
+   "headline": "Fewer Texas teens seeking birth control through confidential channels",
+   "summary": "New research shows fewer teens are seeking birth control through confidential channels, linked to Texas's parental consent requirements for contraception.",
+   "articles": [
+    {
+     "outlet": "Dallas Observer",
+     "author": "Hannah Everett",
+     "title": "The cost of parental consent on Texas teens and contraception",
+     "link": "https://www.dallasobserver.com/news/the-cost-of-parental-consent-on-texas-teens-and-contraception-40741290/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.dallasobserver.com/wp-content/uploads/sites/3/2026/12/birth-control-contraception-AdobeStock-e1796654271161.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Could safety barriers prevent restaurant crashes in Texas?",
+   "summary": "KXAN Investigator Matt Grant examines hundreds of crashes involving vehicles striking restaurants across Texas and whether more safety barriers could protect customers.",
+   "articles": [
+    {
+     "outlet": "KXAN",
+     "author": "Josh Hinkle",
+     "title": "Q&A: Could safety barriers prevent restaurant crashes in Texas?",
+     "link": "https://www.kxan.com/inside-the-investigation/qa-could-safety-barriers-prevent-restaurant-crashes-in-texas/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.kxan.com/wp-content/uploads/sites/40/2026/12/ITI-Restaurant-Crashes.jpg?w=900",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

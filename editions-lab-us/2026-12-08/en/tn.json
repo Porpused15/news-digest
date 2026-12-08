@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "tn",
+ "name": "Tennessee",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Immigration",
+   "headline": "Nashville residents push back against ICE call center at town hall",
+   "summary": "At a town hall, Nashville residents and elected officials urged leaders to stop a planned Immigration and Customs Enforcement call center, four months after federal documents revealed a $63 million contract to establish the 24-7 national immigration enforcement support center. ICE has declined to confirm key details, including a timeline for the operation's start.",
+   "articles": [
+    {
+     "outlet": "Tennessee Lookout",
+     "author": "Anita Wadhwani",
+     "title": "At town hall, Nashville residents urge elected leaders to stop ICE call center",
+     "link": "https://tennesseelookout.com/2026/12/07/at-town-hall-nashville-residents-urge-elected-leaders-to-stop-ice-call-center/",
+     "angle": "Details the town hall and residents' objections, and notes ICE's refusal to confirm a timeline.",
+     "also_in": [],
+     "image": "https://tennesseelookout.com/wp-content/uploads/2026/12/TIRRC-Town-Halll006-1024x646.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Tennessee GOP lawmaker proposes replacing property taxes with higher sales tax",
+   "summary": "Republican state Rep. Chris Todd of Tennessee is pushing a cap on local property tax increases that would keep them at 8% plus inflation over four years, while also backing a measure to replace local property tax levies with a higher sales tax. Lawmakers are expected to consider the proposal in 2027.",
+   "articles": [
+    {
+     "outlet": "Tennessee Lookout",
+     "author": "Sam Stockard, Cassandra Stephenson",
+     "title": "Tennessee GOP lawmaker would replace property taxes with higher sales tax",
+     "link": "https://tennesseelookout.com/2026/12/07/tennessee-gop-lawmaker-would-replace-property-taxes-with-higher-sales-tax/",
+     "angle": "Covers Todd's specific cap proposal and the broader plan to shift to a sales tax.",
+     "also_in": [],
+     "image": "https://tennesseelookout.com/wp-content/uploads/2026/03/Chris-Todd-26-2-1024x709.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Second Tennessee voucher accountability report delayed amid data dispute",
+   "summary": "The Tennessee education department is refusing to provide additional data to a state oversight office required by law to study the state's school choice initiatives, delaying a second voucher accountability report. The dispute follows a critical analysis of the voucher program published months earlier by the oversight office.",
+   "articles": [
+    {
+     "outlet": "Tennessee Lookout",
+     "author": "Melissa Brown",
+     "title": "Second Tennessee voucher accountability report delayed as state offices disagree on law",
+     "link": "https://tennesseelookout.com/2026/12/07/second-tennessee-voucher-accountability-report-delayed-as-state-offices-disagree-on-law/",
+     "angle": "Explains the inter-agency disagreement over the law and its impact on the delayed report.",
+     "also_in": [],
+     "image": "https://tennesseelookout.com/wp-content/uploads/2025/08/MUSIC-CITY-LOOP001-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

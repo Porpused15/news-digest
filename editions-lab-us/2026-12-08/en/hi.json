@@ -1,0 +1,607 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "hi",
+ "name": "Hawaii",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "Water at HPD training academy deemed safe to drink",
+   "summary": "The Honolulu Board of Water Supply tested the water supply at the Honolulu Police Department's training academy in Waipahu for lead, diesel range organics, cadmium, oil, and grease, and results came back \"non-detect.\" The testing followed an environmental review prompted by three officers who reported illnesses, including cancer, and several police K-9s that got sick over the past 30 years.",
+   "articles": [
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "Peter Boylan",
+     "title": "BWS says water at HPD training academy is safe to drink",
+     "link": "https://www.staradvertiser.com/2026/12/08/hawaii-news/bws-says-water-at-hpd-training-academy-is-safe-to-drink/",
+     "angle": "Reports the full list of contaminants tested and the \"non-detect\" results.",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_web1_2016-BWS-truck-2.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "BWS says water at HPD academy is safe.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Honolulu Board of Water Supply",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Honolulu Police Department",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Honolulu Police Department and city officials"
+      ],
+      "lead_with": "BWS test results came back \"non-detect\" for the contaminants tested.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 15,
+      "left_out": [
+       "Three officers reported illnesses, including cancer, at the training academy.",
+       "Several police K-9s got sick over the past 30 years at the academy.",
+       "Testing followed an environmental review prompted by the reported illnesses.",
+       "An independent assessment by Muranaka Environmental found oil, grease, and diesel-like compounds near K-9 kennels.",
+       "No causal link between the water and any illness has been established.",
+       "Concerns were first raised in a September 2024 internal memo by a former HPD employee.",
+       "HPD did not hire a consultant to test until March 2026, nearly two years after the memo.",
+       "Chief Lazar instructed employees to stop using tap water and relocated officers and dogs from K-9 area.",
+       "HPD is offering blood tests to any current or former employee.",
+       "An initial BWS sample contained low levels of lead; after flushing, no lead was detected.",
+       "BWS is still awaiting results on possible presence of oil and grease.",
+       "HPD contracted Muranaka to test air, water, and soil at the entire academy in December.",
+       "Bottled water is being provided at the academy as a precaution."
+      ],
+      "tilt": {
+       "Honolulu Police Department": 0.5,
+       "Honolulu attorneys Tommy Otake and Keani Alapa": -0.5
+      },
+      "tilt_rel": {
+       "Honolulu Police Department": 1.0,
+       "Honolulu attorneys Tommy Otake and Keani Alapa": -1.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Honolulu Civil Beat",
+     "author": "Madeleine Valera",
+     "title": "Water Deemed Safe To Drink At HPD Facility, But Questions Remain",
+     "link": "https://www.civilbeat.org/2026/12/water-deemed-safe-to-drink-at-hpd-facility-but-questions-remain/",
+     "angle": "Notes that oil and grease results were still pending at the K-9 kennels when first reported.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.civilbeat.org/wp-content/uploads/2026/12/261207_KF_Waipahu_HPD_Training_Water_0202.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Water safe but questions remain about contamination.",
+      "claims": [
+       "It took nearly two years for HPD to hire a consultant to test.",
+       "HPD has not made the independent assessment public."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Ernie Lau",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Muranaka Environmental Consultants",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Mayor Rick Blangiardi",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "HPD Chief David Lazar",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Parker Bode",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Scott Goeas",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Jonathan Frye",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Honolulu Police Department and city officials",
+       "Officers reporting illnesses and their attorneys"
+      ],
+      "lead_with": "BWS test results came back \"non-detect\" for the contaminants tested.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 8,
+      "left_out": [
+       "Bottled water is being provided at the academy as a precaution."
+      ],
+      "tilt": {
+       "Honolulu Police Department": -1.0,
+       "Honolulu attorneys Tommy Otake and Keani Alapa": 1.0
+      },
+      "tilt_rel": {
+       "Honolulu Police Department": -1.0,
+       "Honolulu attorneys Tommy Otake and Keani Alapa": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Hawaii News Now",
+     "author": "HNN Staff",
+     "title": "Water concerns at HPD training academy prompt testing, investigation",
+     "link": "https://www.hawaiinewsnow.com/2026/12/08/water-concerns-hpd-training-academy-prompt-testing-investigation/",
+     "angle": "Details the cancer cases among former officers and K-9s that prompted the investigation.",
+     "also_in": [],
+     "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2//ELAFN4OD7BECJJAXNVDJYTIO2Y.jpg?auth=5870d3a0e2d871cd9349af26c82b296c187bfe12182e0e739db4d17494427475&smart=false",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Water concerns prompt testing and investigation at academy.",
+      "claims": [
+       "Concerns were first raised in 2024 but testing didn't take place until 2026."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "HPD Chief David Lazar",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Mayor Rick Blangiardi",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "SHOPO President Don Faumuina",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Ernie Lau",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Honolulu Police Department and city officials",
+       "Officers reporting illnesses and their attorneys"
+      ],
+      "lead_with": "Testing followed an environmental review prompted by the reported illnesses.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 11,
+      "left_out": [
+       "Three officers reported illnesses, including cancer, at the training academy.",
+       "Concerns were first raised in a September 2024 internal memo by a former HPD employee.",
+       "HPD did not hire a consultant to test until March 2026, nearly two years after the memo.",
+       "HPD contracted Muranaka to test air, water, and soil at the entire academy in December."
+      ],
+      "tilt": {
+       "Honolulu Police Department": 0.5,
+       "Honolulu attorneys Tommy Otake and Keani Alapa": -0.5
+      },
+      "tilt_rel": {
+       "Honolulu Police Department": 1.0,
+       "Honolulu attorneys Tommy Otake and Keani Alapa": -1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "Peter Boylan",
+     "title": "HPD: 3 officers, several K-9s reported illnesses over 30 years at academy",
+     "link": "https://www.staradvertiser.com/2026/12/07/breaking-news/hpd-3-officers-several-k-9s-reported-illnesses-over-30-years-at-academy/",
+     "angle": "Focuses on the 30-year history of illnesses among officers and canines at the academy.",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_IMG_8789-c.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Three officers and several K-9s reported illnesses over 30 years.",
+      "claims": [
+       "It is not clear if sickened K-9s and officers are result of contamination."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Honolulu Police Department",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Muranaka Environmental",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Honolulu Police Department and city officials"
+      ],
+      "lead_with": "Three officers reported illnesses, including cancer, at the training academy.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 10,
+      "left_out": [
+       "BWS tested water at HPD's Waipahu training academy for lead, diesel range organics, cadmium, oil, and grease.",
+       "BWS test results came back \"non-detect\" for the contaminants tested.",
+       "HPD is offering blood tests to any current or former employee.",
+       "An initial BWS sample contained low levels of lead; after flushing, no lead was detected.",
+       "BWS is still awaiting results on possible presence of oil and grease."
+      ],
+      "tilt": {
+       "Honolulu Police Department": -1.0,
+       "Honolulu attorneys Tommy Otake and Keani Alapa": 1.0
+      },
+      "tilt_rel": {
+       "Honolulu Police Department": -1.0,
+       "Honolulu attorneys Tommy Otake and Keani Alapa": 1.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "BWS test results came back \"non-detect\" for the contaminants tested.",
+     "lead_agree": 2,
+     "lead_of": 4,
+     "shared": 15,
+     "left_out": [
+      "An independent assessment by Muranaka Environmental found oil, grease, and diesel-like compounds near K-9 kennels.",
+      "No causal link between the water and any illness has been established.",
+      "Concerns were first raised in a September 2024 internal memo by a former HPD employee.",
+      "HPD did not hire a consultant to test until March 2026, nearly two years after the memo.",
+      "Chief Lazar instructed employees to stop using tap water and relocated officers and dogs from K-9 area.",
+      "HPD is offering blood tests to any current or former employee.",
+      "An initial BWS sample contained low levels of lead; after flushing, no lead was detected.",
+      "BWS is still awaiting results on possible presence of oil and grease.",
+      "HPD contracted Muranaka to test air, water, and soil at the entire academy in December.",
+      "Bottled water is being provided at the academy as a precaution."
+     ],
+     "tilt": {
+      "Honolulu Police Department": -1.0,
+      "Honolulu attorneys Tommy Otake and Keani Alapa": 1.0
+     },
+     "tilt_rel": {
+      "Honolulu Police Department": -0.75,
+      "Honolulu attorneys Tommy Otake and Keani Alapa": 0.75
+     }
+    },
+    "only": [
+     {
+      "fact": "HPD has not made the independent assessment report public.",
+      "outlets": [
+       "Honolulu Civil Beat"
+      ]
+     },
+     {
+      "fact": "Honolulu attorneys are representing officers who fell ill and exploring a potential lawsuit.",
+      "outlets": [
+       "Honolulu Civil Beat"
+      ]
+     },
+     {
+      "fact": "The initial environmental assessment cost $64,396, paid by HPD.",
+      "outlets": [
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "fact": "Lazar asked the Professional Standards Office to investigate the delay in commissioning the assessment.",
+      "outlets": [
+       "Honolulu Civil Beat"
+      ]
+     },
+     {
+      "fact": "The union does not track how many members have been diagnosed with cancer.",
+      "outlets": [
+       "Honolulu Civil Beat"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Honolulu Police Department and city officials",
+     "Officers reporting illnesses and their attorneys"
+    ],
+    "field_tilt": {
+     "Honolulu attorneys Tommy Otake and Keani Alapa": 0.25,
+     "Honolulu Police Department": -0.25
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "State politics",
+   "headline": "Gov. Green and Lt. Gov. Kawakami inaugurated in Hawaii",
+   "summary": "Gov. Josh Green and Lt. Gov. Derek Kawakami were inaugurated Monday in a ceremony in the Capitol rotunda, pledging to reduce costs of healthcare, housing, and energy while working to end homelessness and clear the Native Hawaiian backlog on the Department of Hawaiian Home Lands wait list.",
+   "articles": [
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "Dan Nakaso",
+     "title": "Gov. Josh Green, Kawakami pledge to reduce costs",
+     "link": "https://www.staradvertiser.com/2026/12/08/hawaii-news/gov-josh-green-kawakami-pledge-to-reduce-costs/",
+     "angle": "Covers the inauguration ceremony and the full list of pledges made.",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_CTY-green-kawakami-5.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Hawaii News Now",
+     "author": "Daryl Huff",
+     "title": "Green outlines housing, energy priorities alongside new lieutenant governor",
+     "link": "https://www.hawaiinewsnow.com/2026/12/08/green-outlines-housing-energy-priorities-alongside-new-lieutenant-governor/",
+     "angle": "Focuses on the housing and energy priorities outlined after the inaugural speeches.",
+     "also_in": [],
+     "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2//3CUQYURNRVCPNNJOHWMEKDYRVU.JPG?auth=c29e68c1c98a54130b6a39ee075ccc8b70cca6b007d547cdb3f6b62274179a6c&smart=false",
+     "image_credit": "Huff, Daryl"
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Sheen found in sinkhole near H-POWER fuel spill site",
+   "summary": "City and state officials collected water samples at a nearby plant sanctuary after the H-POWER fuel leak, and a visible sheen was found in a sinkhole near the spill site. Laboratory results are pending.",
+   "articles": [
+    {
+     "outlet": "Hawaii News Now",
+     "author": "HNN Staff",
+     "title": "Visible sheen found in sinkhole near H-POWER fuel spill as water testing continues",
+     "link": "https://www.hawaiinewsnow.com/2026/12/08/visible-sheen-found-sinkhole-near-h-power-fuel-spill-water-testing-continues/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2//UR5A5ZDC5JBVPNQUKMKJW5GRKU.png?auth=43ff62ce74c8969959809740c66185f8a981c95ef2a48bac0a2ed693cc013619&smart=false",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Hawaiian Electric warns of overnight outage affecting 3,000 customers",
+   "summary": "Hawaiian Electric says about 3,000 customers from Waimea to Kohala Ranch on Hawaii Island should prepare for an overnight power outage.",
+   "articles": [
+    {
+     "outlet": "Hawaii News Now",
+     "author": "HNN Staff",
+     "title": "Hawaiian Electric warns 3,000 customers of overnight outage on Hawaii Island",
+     "link": "https://www.hawaiinewsnow.com/2026/12/08/hawaiian-electric-warns-3000-customers-overnight-outage-hawaii-island/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2//XW5UMUNFOJE55AUWK6U5LBJBWA.jpg?auth=2abe827d582c61191d80e63ca9d3cc30d697f4485e3824c8c6a9e35f3c6091aa&smart=false",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Public calls for full environmental review of JERA's LNG project",
+   "summary": "Climate advocates and Hawaiʻi residents told federal regulators during an early public scoping process that they want more transparency and more investment in renewable alternatives for JERA's LNG project.",
+   "articles": [
+    {
+     "outlet": "Honolulu Civil Beat",
+     "author": "Twilight Greenaway",
+     "title": "Public Pushes For Full Environmental Review Of JERA’s LNG Project",
+     "link": "https://www.civilbeat.org/2026/12/public-pushes-for-full-environmental-review-of-jeras-lng-project/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.civilbeat.org/wp-content/uploads/2026/03/Screenshot-2026-03-23-at-10.48.47-AM.png?fit=1024%2C607&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Federal judge defers Kamehameha Schools' request to dismiss lawsuit",
+   "summary": "A federal judge deferred Kamehameha Schools' request to dismiss an admissions lawsuit brought by Students for Fair Admissions.",
+   "articles": [
+    {
+     "outlet": "Hawaii Public Radio",
+     "author": "Cassie Ordonio",
+     "title": "Federal judge defers Kamehameha Schools' request to dismiss admissions lawsuit",
+     "link": "https://www.hawaiipublicradio.org/local-news/2026-12-07/federal-judge-defers-kamehameha-schools-request-to-dismiss-admissions-lawsuit",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/e43c1c3/2147483647/strip/false/crop/3000x2000+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F02%2F7a%2Ff7ef660e40468bb2dba3ce284557%2Fap25294057517975.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "OHA chairmanship fight could decide next CEO",
+   "summary": "Whoever wins the chairmanship of the Office of Hawaiian Affairs could determine who gets the CEO position.",
+   "articles": [
+    {
+     "outlet": "Hawaii Public Radio",
+     "author": "Cassie Ordonio",
+     "title": "Possible OHA leadership shakeup could determine CEO pick",
+     "link": "https://www.hawaiipublicradio.org/local-news/2026-12-07/possible-oha-leadership-shakeup-could-determine-ceo-pick",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/6e4420a/2147483647/strip/false/crop/5389x3469+0+0/resize/792x510!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F85%2Fcf%2F72f2a91848a49c81f72fb42284ff%2Fohameeting-102226.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Hawaiian Home Lands acquires Hawaii Kai site for housing",
+   "summary": "The state Department of Hawaiian Home Lands is moving ahead with plans to develop multi-family housing for beneficiaries in Hawaii Kai on land currently zoned for preservation use.",
+   "articles": [
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "Andrew Gomes",
+     "title": "Hawaiian Home Lands acquires site in Hawaii Kai for housing",
+     "link": "https://www.staradvertiser.com/2026/12/08/hawaii-news/hawaiian-home-lands-acquires-site-in-hawaii-kai-for-housing/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_DJI_20261116112206_0178_D.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Hawaii PUC warns Punaluu water company to restore service",
+   "summary": "The Hawaii Public Utilities Commission has warned the water company serving about 100 homes near Punaluʻu Black Sand Beach in Kau to restore service. Residents have gone more than four months without running water and flushable toilets.",
+   "articles": [
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "None",
+     "title": "Hawaii PUC warns Punaluu water company to restore service",
+     "link": "https://www.staradvertiser.com/2026/12/08/hawaii-news/hawaii-puc-warns-punaluu-water-company-to-restore-service/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_kau-sewer01.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Elevated bacteria levels found at Sand Island wastewater plant",
+   "summary": "The city is investigating elevated levels of bacteria in treated wastewater at the Sand Island Wastewater Treatment Plant after testing found enterococcus concentrations exceeding the facility's daily discharge limit.",
+   "articles": [
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "Ian Bauer",
+     "title": "Elevated bacteria levels reported at wastewater plant",
+     "link": "https://www.staradvertiser.com/2026/12/08/hawaii-news/elevated-bacteria-levels-reported-at-wastewater-plant/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_20260416-oped-sand-island-wastewater.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Fourth invasive coconut rhinoceros beetle found on Molokaʻi",
+   "summary": "A fourth coconut rhinoceros beetle was found on Molokaʻi last week, putting invasive species crews and residents on high alert.",
+   "articles": [
+    {
+     "outlet": "Hawaii Public Radio",
+     "author": "Catherine Cluett Pactol",
+     "title": "Molokaʻi residents asked to stay vigilant after island's fourth invasive beetle detection",
+     "link": "https://www.hawaiipublicradio.org/local-news/2026-12-07/molokai-residents-asked-to-stay-vigilant-after-islands-fourth-invasive-beetle-detection",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/8b30a56/2147483647/strip/false/crop/464x381+0+0/resize/464x381!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa1%2Fc9%2F9730b47242d8b7ab641f9b291852%2Fwest-molokai-crb-pic-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Honolulu crosswalks reappearing after people were hit by cars",
+   "summary": "City officials had blacked out dangerous crosswalks to reduce legal liability, but people kept getting hit, and the crosswalks are now reappearing.",
+   "articles": [
+    {
+     "outlet": "Honolulu Civil Beat",
+     "author": "Ben Angarone",
+     "title": "Honolulu Crosswalks Are Reappearing After People Got Hit By Cars",
+     "link": "https://www.civilbeat.org/2026/12/honolulu-crosswalks-are-reappearing-after-people-got-hit-by-cars/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.civilbeat.org/wp-content/uploads/2026/11/261130_KF_Honolulu_Crosswalkless_Intersection_0160.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Council weighs pilot program for homeless storage",
+   "summary": "A proposed pilot program to provide free, secure storage for the personal belongings of people experiencing homelessness is drawing scrutiny from the Honolulu City Council.",
+   "articles": [
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "Ian Bauer",
+     "title": "Council weighs secure storage for homeless",
+     "link": "https://www.staradvertiser.com/2026/12/08/hawaii-news/council-weighs-secure-storage-for-homeless/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_20261208_A9_CTY-shopping-carts-6.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Maui hosts first community-based Crisis Intervention Team training",
+   "summary": "Maui is hosting its first-ever community-based Crisis Intervention Team training.",
+   "articles": [
+    {
+     "outlet": "Hawaii News Now",
+     "author": "Chelsea Davis",
+     "title": "Maui hosts first ever community-based Crisis Intervention Team training",
+     "link": "https://www.hawaiinewsnow.com/2026/12/08/maui-hosts-first-ever-community-based-crisis-intervention-team-training/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2//U6DRKGJNY5GEZJLZJDSWRWWOMQ.png?auth=e384ef16b5c761c02fe55dd92e7d751289fb4bcdc05ca3b0648605ca937cbb47&smart=false",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

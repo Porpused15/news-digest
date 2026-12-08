@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "al",
+ "name": "Alabama",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "Federal judge approves prison lawsuit settlement between Alabama, DOJ",
+   "summary": "U.S. District Judge Harold Mooty of the Northern District of Alabama approved a settlement between Alabama and the U.S. Department of Justice over allegations that the state's prison system violates the Eighth Amendment's protections against cruel and unusual punishment.",
+   "articles": [
+    {
+     "outlet": "Alabama Reflector",
+     "author": "Anna Barrett",
+     "title": "Federal judge approves prison lawsuit settlement between Alabama, DOJ",
+     "link": "https://alabamareflector.com/2026/12/07/federal-judge-approves-prison-lawsuit-settlement-between-alabama-doj/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://alabamareflector.com/wp-content/uploads/2023/02/Prison-Dorm-and-guard-tower-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Federal agency approves gas pipeline expansion after Sumter County explosion",
+   "summary": "The Federal Energy Regulatory Commission approved a request from Southern Natural Gas, a subsidiary of Southern Company, to begin construction on the South System Expansion 4 project on Nov. 24. Environmental groups had warned the project had major issues.",
+   "articles": [
+    {
+     "outlet": "Alabama Reflector",
+     "author": "Ralph Chapoco",
+     "title": "Federal agency approves gas pipeline expansion after Sumter County explosion",
+     "link": "https://alabamareflector.com/2026/12/07/federal-agency-approves-gas-pipeline-expansion-after-sumter-county-explosion/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://alabamareflector.com/wp-content/uploads/2026/12/Drilling-platform-Gulf-of-Mexico-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Alabama Democrats won't vote for gambling legislation if excluded from negotiations",
+   "summary": "Leaders of the Alabama Democratic Caucus in both legislative chambers say their support for gambling legislation, likely key to passage, will depend on their inclusion in negotiations. Lotteries and expanded gambling can only be authorized through a constitutional amendment.",
+   "articles": [
+    {
+     "outlet": "Alabama Reflector",
+     "author": "Anna Barrett",
+     "title": "Alabama Democrats won’t vote for gambling legislation if excluded from negotiations",
+     "link": "https://alabamareflector.com/2026/12/07/alabama-democrats-wont-vote-for-gambling-legislation-unless-included-in-negotiations/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://alabamareflector.com/wp-content/uploads/2025/05/Alabama-Senate-chamber-May-14-2025-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

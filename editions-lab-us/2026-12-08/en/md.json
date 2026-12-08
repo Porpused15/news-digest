@@ -1,0 +1,105 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "md",
+ "name": "Maryland",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "Glowing blue water spotted in 3 Maryland rivers",
+   "summary": "The Maryland Department of Natural Resources is investigating glowing blue-green water found in three rivers, which could be a potentially harmful algae bloom. Officials are asking the public to help identify affected areas in the Chesapeake Bay and its tributaries.",
+   "articles": [
+    {
+     "outlet": "CBS Baltimore",
+     "author": "Bryan Lynn",
+     "title": "Glowing blue water spotted in 3 Maryland rivers as officials investigate potentially harmful algae bloom",
+     "link": "https://www.cbsnews.com/baltimore/news/maryland-seeks-identify-chesapeake-bay-glowing-blue-green-algae-blooms/",
+     "angle": "Report on the discovery and DNR's public call for help identifying affected areas",
+     "also_in": [],
+     "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/07/7a482c8e-e88b-4af7-9490-2bb752bb2fba/thumbnail/1024x576/c77a8ad5472269d0520400fd8fb34eb8/wjz-thumbnail-38.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBS Baltimore",
+     "author": "CBS Baltimore",
+     "title": "What is causing the bioluminescence in Maryland rivers?",
+     "link": "https://www.cbsnews.com/baltimore/video/what-is-causing-the-bioluminescence-in-maryland-rivers/",
+     "angle": "Explainer on the cause of the bioluminescence",
+     "also_in": [],
+     "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/07/a899549f-678b-4382-9647-4812127872b7/thumbnail/1024x576/6d25dfad1a0ddd9c19b52fa358a5a58c/33fe348dbf80584516e515259d6db976.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Maryland hits 30% land conservation goal seven years early",
+   "summary": "Maryland reached its goal of conserving 30% of its land in late 2023, well ahead of the 2030 target. The state is now focused on its next goal for 2040, though Department of Natural Resources Secretary Josh Kurtz says future acquisitions depend on the real estate market.",
+   "articles": [
+    {
+     "outlet": "WYPR",
+     "author": "Sarah Petrowich",
+     "title": "Maryland conserved 30% of its land seven years ahead of schedule, its sights are set on 2040",
+     "link": "https://www.wypr.org/wypr-news/2026-12-07/maryland-conserved-30-of-its-land-seven-years-ahead-of-schedule-its-sights-are-set-on-2040",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/9f77315/2147483647/strip/false/crop/4032x3024+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fba%2F2d%2F91ea76654db2ab52cb66900edb6a%2Fhart-miller-island-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Deadline nears for Maryland decision on federal school vouchers",
+   "summary": "By Jan. 1, Gov. Wes Moore must determine whether Maryland will opt into a federal scholarship tax credit program that could direct hundreds of millions in education funding. The program has few guardrails on how the money is spent.",
+   "articles": [
+    {
+     "outlet": "Baltimore Banner",
+     "author": "Liz Bowie",
+     "title": "Will Moore sign Maryland up for federal school vouchers? Time is nearly up.",
+     "link": "https://www.thebanner.com/education/k-12-schools/federal-scholarship-tax-credit-maryland-KOG6EU6X6RATFOZHGQD36KTBLA/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://baltimorebanner-the-baltimore-banner-prod.web.arc-cdn.net/resizer/v2/LMO2DJ6QAFDXTFYD76BYQTQQYA.JPG?auth=2d134c9d9ea2b61636d8b60a4646864190c7ab836f03888cd257f8e937e8d06a&smart=true&width=4007&height=2671",
+     "image_credit": "Jessica Gallagher"
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Williams, Blegay to lead Maryland Department of Labor",
+   "summary": "Del. Nicole Williams and Prince George's County Councilmember Wala Blegay will become commissioners of the Maryland Department of Labor next month after losing their reelection bids in unsuccessful runs for Congress this summer.",
+   "articles": [
+    {
+     "outlet": "Maryland Matters",
+     "author": "William J. Ford",
+     "title": "Williams, Blegay join Maryland Department of Labor as commissioners",
+     "link": "https://marylandmatters.org/2026/12/07/williams-blegay-join-maryland-department-of-labor-as-commissioners/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://marylandmatters.org/wp-content/uploads/2026/07/Del.-Nicole-Williams-7-9-2026-1024x752.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

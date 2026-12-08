@@ -1,0 +1,80 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "ma",
+ "name": "Massachusetts",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Transit & transportation",
+   "headline": "T postpones commuter rail mega-contract decision until at least January",
+   "summary": "The MBTA has pushed its decision on the commuter rail mega-contract to at least January, shortening the window for the next operator to prepare before the deal's July 1, 2027, start date. The contract could be the biggest operating contract in state history.",
+   "articles": [
+    {
+     "outlet": "CommonWealth Beacon",
+     "author": "Chris Lisinski",
+     "title": "T postpones decision on commuter rail mega-contract until at least January",
+     "link": "https://commonwealthbeacon.org/transportation/mbta-postpones-decision-commuter-rail-mega-contract/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/commonwealthbeacon.org/wp-content/uploads/2016/05/Fitch-21.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Massachusetts 'starter home' ballot measure fails",
+   "summary": "Question 7, a Massachusetts ballot measure to make it easier to build single-family homes, failed at the polls. Backers attribute the narrow defeat to a lack of campaign resources and voter outreach, and to competition from other ballot questions during a busy election season, and say they will keep pushing.",
+   "articles": [
+    {
+     "outlet": "WBUR",
+     "author": "WBUR",
+     "title": "A Mass. 'starter home' bill failed at the ballot. Now what?",
+     "link": "https://www.wbur.org/news/2026/12/07/massachusetts-ballot-question-7-starter-homes-small-lots-future-progress",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media.wbur.org/wp/2026/10/1006_single-family-homes01.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Healey to serve as DGA chair-elect for 2028",
+   "summary": "At weekend meetings in Asheville, North Carolina, governors in the Democratic Governors Association voted to elect Arizona Gov. Katie Hobbs to serve as chair in 2027. Mass. Gov. Maura Healey was elected vice chair in 2027 and chair-elect for 2028.",
+   "articles": [
+    {
+     "outlet": "WBUR",
+     "author": "WBUR",
+     "title": "Healey set to lead DGA in presidential election year",
+     "link": "https://www.wbur.org/news/2026/12/07/healey-democratic-governors-association-2028-chair",
+     "angle": "",
+     "also_in": [
+      "CommonWealth Beacon"
+     ],
+     "image": "https://media.wbur.org/wp/2026/12/1103_healey-election-h8-scaled.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

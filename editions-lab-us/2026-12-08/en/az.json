@@ -1,0 +1,421 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "az",
+ "name": "Arizona",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Katie Hobbs elected to lead Democratic Governors Association",
+   "summary": "Arizona Gov. Katie Hobbs was chosen to chair the Democratic Governors Association in 2027 after winning support from fellow Democratic governors at a meeting in North Carolina this weekend. Massachusetts Gov. Maura Healey was picked as vice chair. Hobbs aims to build on the party's midterm success to gain gubernatorial offices in Republican strongholds like Kentucky, Louisiana, and Mississippi.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Associated Press, Jill Ryan",
+     "title": "Hobbs outlines plan to grow Democratic gains as new head of governors association",
+     "link": "https://www.kjzz.org/politics/2026-12-07/hobbs-outlines-plan-to-grow-democratic-gains-as-new-head-of-governors-association",
+     "angle": "Details Hobbs's plan to expand Democratic gains in Republican-led states.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/bf403e9/2147483647/strip/false/crop/1319x891+0+0/resize/782x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F53%2F1f%2F083863c3415d9ed5ac6ee7b51e68%2Fscreenshot-2026-11-10-170200.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Hobbs outlines plan to grow Democratic gains as DGA head.",
+      "claims": [
+       "Party looks to build on midterm success and pick up seats in Louisiana and Mississippi.",
+       "Democrats' long-term prospects depend on winning in the Sun Belt."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Katie Hobbs",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Anna Marian Block (RGA spokesperson)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Andy Beshear",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "The Associated Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Democratic governors",
+       "Republican governors"
+      ],
+      "lead_with": "Arizona Gov. Katie Hobbs elected to chair the DGA in 2027.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Democratic Governors Association": 1.5,
+       "Republican Governors Association": -1.46
+      },
+      "tilt_rel": {
+       "Democratic Governors Association": -1.5,
+       "Republican Governors Association": 1.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Arizona Mirror",
+     "author": "Jerod MacDonald-Evoy",
+     "title": "AZ Gov. Katie Hobbs chosen to lead Democratic Governors Association",
+     "link": "https://azmirror.com/2026/12/07/az-gov-katie-hobbs-chosen-to-lead-democratic-governors-association/",
+     "angle": "Reports the vote itself and Healey's selection as vice chair.",
+     "also_in": [],
+     "image": "https://azmirror.com/wp-content/uploads/2026/11/katie-hobbs-trifecta-1-1024x683.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Hobbs chosen to lead DGA, first time two women lead.",
+      "claims": [
+       "Hobbs has been seen as a stopgap on extreme legislation."
+      ],
+      "loaded": [
+       "far-right",
+       "conservative opponent",
+       "extreme legislation"
+      ],
+      "sources": [
+       {
+        "name": "Katie Hobbs (social media post)",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Democratic governors"
+      ],
+      "lead_with": "Arizona Gov. Katie Hobbs elected to chair the DGA in 2027.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Democratic Governors Association": 3.0,
+       "Republican Governors Association": -2.96
+      },
+      "tilt_rel": {
+       "Democratic Governors Association": 1.5,
+       "Republican Governors Association": -1.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Hobbs aims to build on midterm success to gain offices in GOP strongholds."
+     ],
+     "loaded": [],
+     "lead_with": "Arizona Gov. Katie Hobbs elected to chair the DGA in 2027.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 5,
+     "left_out": [
+      "Democrats won six governorships in midterms, now hold 30 of 50.",
+      "Hobbs handily won reelection in Arizona against Andy Biggs.",
+      "Hobbs defeated Kari Lake by less than 1 point in 2022."
+     ],
+     "tilt": {
+      "Democratic Governors Association": 0,
+      "Republican Governors Association": 0
+     },
+     "tilt_rel": {
+      "Democratic Governors Association": -2.25,
+      "Republican Governors Association": 2.25
+     }
+    },
+    "only": [
+     {
+      "fact": "Massachusetts Gov. Maura Healey picked as vice chair.",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "DGA aims to gain gubernatorial offices in Kentucky, Louisiana, Mississippi.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Andy Beshear is outgoing DGA chair and Kentucky's Democratic governor.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Democrats picked up 600+ legislative seats, gained 12 chambers.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "22 states will have Democratic trifectas, up from 16.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Democrats also gained largest House majority since 1990 and Senate control.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Hobbs elected by largest class of Democratic governors since 1992.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "2027 battleground states are in the South, all won by Trump by 20+ points.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Hobbs says Democrats can win by focusing on cost-of-living concerns.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "RGA spokesperson criticized Democrats' ideas from Washington.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "First time two women have led the DGA.",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Democrats will control Arizona House for first time in 60 years.",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Hobbs raised $15 million against Biggs' $5.8 million.",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Biggs previously led the House Freedom Caucus.",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Turning Point USA spent $18 million trying to secure the seat.",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Hobbs vetoed a record 541 pieces of legislation since 2023.",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Scott Colom, a Democrat, elected to U.S. Senate from Mississippi.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Brandon Presley lost Mississippi governor's race by 3 points in 2023.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Hobbs was widely seen as most vulnerable Democratic governor.",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Arizona saw major shift toward Democrats, securing state trifecta.",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Hobbs has been seen as a stopgap on extreme legislation.",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "DGA leads fundraising and messaging for Democratic governors' campaign arm.",
+      "outlets": [
+       "KJZZ"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Democratic governors",
+     "Republican governors"
+    ],
+    "field_tilt": {
+     "Republican Governors Association": -2.21,
+     "Democratic Governors Association": 2.25
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   }
+  },
+  {
+   "topic": "State politics",
+   "headline": "Arizona attorney general seeks delay on APS rate hike vote",
+   "summary": "The state Attorney General's Office is asking the Arizona Corporation Commission to delay a vote on the Arizona Public Service rate hike until the new year, when newly elected members would sit on the commission.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Greg Hahne",
+     "title": "Arizona attorney general asks for delay in final vote on APS rate hike",
+     "link": "https://www.kjzz.org/politics/2026-12-07/arizona-attorney-general-asks-for-delay-in-final-vote-on-aps-rate-hike",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/12ebe76/2147483647/strip/false/crop/5712x4284+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F11%2F1e%2Fe81b0fb148328509def56f75c8d2%2Fattorney-general-office-2026.JPG",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "SpaceX adds 600 acres to Cochise County data center proposal",
+   "summary": "SpaceX added 600 acres to its data center proposal in Cochise County three days after the public comment period closed. The new acreage could go toward storing construction equipment, parking, and utility substation facilities, but SpaceX says in its request that it reserves the right to pursue county approval for other structures on the additional land.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Taylor Griffith",
+     "title": "SpaceX adds 600 acres to Cochise County data center proposal, 3 days after public comment closed",
+     "link": "https://www.kjzz.org/business/2026-12-07/spacex-adds-600-acres-to-cochise-county-data-center-proposal-3-days-after-public-comment-closed",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/47c22c3/2147483647/strip/false/crop/1048x679+0+0/resize/792x513!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0a%2Fbc%2F88b40e1f4efa90c9de553fa9f04f%2Fspacex-updated-site-concept.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Immigration",
+   "headline": "Tohono O'odham urge court to block border wall work starting Monday",
+   "summary": "A warning by federal officials saying they intend to start border wall construction Monday has attorneys for the Tohono O'odham Nation rushing back to federal court to ask judges to immediately halt the work.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Howard Fischer/Capitol Media Services",
+     "title": "Tohono O’odham urge court to block border wall work starting Monday per CBP letter",
+     "link": "https://www.kjzz.org/politics/2026-12-07/tohono-oodham-urge-court-to-block-border-wall-work-starting-monday-per-cbp-letter",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/9aba6ea/2147483647/strip/false/crop/2048x1365+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F73%2F48%2Fe0436af34b5880f0cc884e33a0d7%2Fborder-wall-cpb-20260811.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Arizona Democrats in Congress concerned about tribal sovereignty in BAAJA bill",
+   "summary": "Arizona Democrats in Congress have expressed concerns about tribal sovereignty and environmental provisions in the Bipartisan American Affordability and Jobs Act, a bill on which Democrats, Republicans, and President Donald Trump reached agreement last week.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Lauren Gilger, Gabriel Pietrorazio",
+     "title": "Arizona Democrats in Congress concerned about tribal sovereignty, environment in BAAJA bill",
+     "link": "https://www.kjzz.org/the-show/2026-12-07/arizona-democrats-in-congress-concerned-about-tribal-sovereignty-environment-in-baaja-bill",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/cb41668/2147483647/strip/false/crop/2560x1707+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F31%2Fe8%2Fb105edf3436b82241bb0c5e78122%2Fadelita-grijalva-cronkite-reupload-20251015.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Army Corps moves forward on Rio de Flag Flood Control Project",
+   "summary": "After a visit to Washington, D.C., from local leaders, the U.S. Army Corps of Engineers will move forward advertising construction bids for the Rio de Flag Flood Control Project's next steps.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Trenton Ashdown",
+     "title": "U.S. Army Corps of Engineers moves forward on Rio de Flag Flood Control Project",
+     "link": "https://www.kjzz.org/fronteras-desk/2026-12-07/u-s-army-corps-of-engineers-moves-forward-on-rio-de-flag-flood-control-project",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/8864e3d/2147483647/strip/false/crop/1388x781+0+0/resize/792x446!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fs3fs-public%2Fflagstaff-downtown-20210223.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Arizona educators work to match STEM training to available jobs",
+   "summary": "Jeremy Babendure, executive director of the SciTech Institute and an associate professor in Arizona State University's School of Earth and Space Exploration, recently co-authored a paper in Science discussing the need to meet the moment in STEMM fields.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Mark Brodie",
+     "title": "Arizona educators are trying to better match STEM training programs to available jobs",
+     "link": "https://www.kjzz.org/the-show/2026-12-07/arizona-educators-are-trying-to-better-match-stem-training-programs-to-available-jobs",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/5ea2a1f/2147483647/strip/false/crop/1366x769+0+0/resize/792x446!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F25%2Fac%2F083ca01248dea225ff69c39dd160%2Fmedical-students-getty-20261207.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

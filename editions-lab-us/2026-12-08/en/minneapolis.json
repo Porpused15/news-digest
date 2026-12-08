@@ -1,0 +1,509 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "minneapolis",
+ "name": "Minneapolis-St. Paul-Bloomington, MN-WI",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Housing",
+   "headline": "St. Paul to close two homeless encampments, with larger sweep next week",
+   "summary": "St. Paul plans to clear two longtime homeless encampments, including the Shepard encampment, with a larger sweep expected next week. Mayor Kaohly Her is seeking $1.6 million for about 30 emergency beds, while shelters are near capacity. Advocates say it's unclear where residents will go after the closures.",
+   "articles": [
+    {
+     "outlet": "Sahan Journal",
+     "author": "Katrina Pross",
+     "title": "St. Paul to clear North End encampment, ahead of bigger sweep next week",
+     "link": "https://sahanjournal.com/news/st-paul-lorient-homeless-encampment-closure/",
+     "angle": "Focuses on the mayor's funding request and advocates' concerns about where displaced residents will go.",
+     "also_in": [],
+     "image": "https://i0.wp.com/sahanjournal.com/wp-content/uploads/2026/12/20261207CJ_LOrient-Encampment-6-scaled.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Residents packing up ahead of North End encampment clearing.",
+      "claims": [
+       "Advocates concerned about where residents will go.",
+       "It's unknown when beds would become available or who provides them.",
+       "City cited contaminated soil at Randolph as public health concern.",
+       "City allocated 49 emergency beds before Pig's Eye; few were used.",
+       "Many Pig's Eye residents moved to Randolph, which grew exponentially."
+      ],
+      "loaded": [
+       "swelled"
+      ],
+      "sources": [
+       {
+        "name": "Cha Vang",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Andrew Lira",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Nick Sterry",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Kat Hunter",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Kaohly Her",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Rebecca Noecker",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Casper Hill",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Ling Becker",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Hill"
+      ],
+      "sides_named": [
+       "City of St. Paul government",
+       "Encampment residents and housing advocates"
+      ],
+      "lead_with": "Residents began leaving camp ahead of closure.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "City of St. Paul": -0.5,
+       "Encampment residents and housing advocates": 0.5
+      },
+      "tilt_rel": {
+       "City of St. Paul": -1.0,
+       "Encampment residents and housing advocates": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "MPR News",
+     "author": "Cari Spencer",
+     "title": "St. Paul to close two longtime homeless encampments",
+     "link": "https://www.mprnews.org/story/2026/12/08/st-paul-to-close-two-longtime-homeless-encampments-over-the-next-week",
+     "angle": "Covers the plan to close the two specific encampments.",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/2f9de8c6790fd4295203ccb13f7e35ceebea96fd/uncropped/227d89-20261119-shepardcampnovember-600.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "St. Paul to close two longtime homeless encampments.",
+      "claims": [
+       "Mayor Her announced plans to shutter three encampments, citing health and safety.",
+       "Pig's Eye closure led influx of residents to relocate to wooded encampment."
+      ],
+      "loaded": [
+       "shutter"
+      ],
+      "sources": [
+       {
+        "name": "Kaohly Her",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "City of St. Paul spokesperson",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "St. Paul City Council",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "THE CITY"
+      ],
+      "sides_named": [
+       "City of St. Paul government",
+       "Encampment residents and housing advocates"
+      ],
+      "lead_with": "St. Paul plans to clear two longtime homeless encampments.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 5,
+      "left_out": [
+       "Many Pig's Eye residents moved to Randolph encampment, which grew.",
+       "City cited contaminated soil at Randolph as public health concern."
+      ],
+      "tilt": {
+       "City of St. Paul": 0.5,
+       "Encampment residents and housing advocates": -0.5
+      },
+      "tilt_rel": {
+       "City of St. Paul": 0.5,
+       "Encampment residents and housing advocates": -0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "MPR News",
+     "author": "Cari Spencer",
+     "title": "Workers rush to help residents before encampments close",
+     "link": "https://www.mprnews.org/story/2026/12/07/st-paul-homeless-encampment-closures-outreach-workers-rush-to-help-residents",
+     "angle": "Details outreach efforts by workers helping residents prepare for the closures.",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/6af6dfd3be491fab38d4abe6f79047f8b1ac3204/uncropped/96bb0e-20261207-shepard-encampment-outreach05-600.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Outreach workers rush to help residents before encampment closures.",
+      "claims": [
+       "Mayor Her authorized clearing Pig's Eye citing public health and safety.",
+       "Influx of residents relocated to Shepard after Pig's Eye closure.",
+       "Camp sprawled across contaminated soil.",
+       "Emergency responders regularly sent to resolve complaints and fires."
+      ],
+      "loaded": [
+       "scrambling",
+       "visible crisis"
+      ],
+      "sources": [
+       {
+        "name": "Halie Gudmonson",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Chengy Yang",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Kaohly Her",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Ramsey County officials",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "St. Paul Public Housing Agency",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "City of St. Paul government",
+       "Encampment residents and housing advocates"
+      ],
+      "lead_with": "Outreach workers warn many will lose housing opportunity due to closures.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 8,
+      "left_out": [
+       "A larger sweep is expected the following week.",
+       "Shelters are near capacity.",
+       "Mayor Her announced plans to close three encampments by end of year.",
+       "L'Orient clearing begins Tuesday, Dec. 8.",
+       "Residents began leaving camp ahead of closure."
+      ],
+      "tilt": {
+       "City of St. Paul": 0.5,
+       "Encampment residents and housing advocates": -0.5
+      },
+      "tilt_rel": {
+       "City of St. Paul": 0.5,
+       "Encampment residents and housing advocates": -0.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "St. Paul plans to clear two longtime homeless encampments.",
+     "lead_agree": 1,
+     "lead_of": 3,
+     "shared": 10,
+     "left_out": [
+      "City cleared Pig's Eye encampment in August.",
+      "L'Orient clearing begins Tuesday, Dec. 8.",
+      "Residents began leaving camp ahead of closure.",
+      "Many Pig's Eye residents moved to Randolph encampment, which grew.",
+      "City cited contaminated soil at Randolph as public health concern."
+     ],
+     "tilt": {
+      "City of St. Paul": -2.5,
+      "Encampment residents and housing advocates": 2.5
+     },
+     "tilt_rel": {
+      "City of St. Paul": -2.67,
+      "Encampment residents and housing advocates": 2.67
+     }
+    },
+    "only": [
+     {
+      "fact": "Mayor Kaohly Her is seeking $1.6 million for about 30 emergency beds.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "Advocates say it's unclear where residents will go after closures.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "Randolph Avenue camp has swelled to more than 350 residents.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "Randolph camp to be cleared Dec. 15.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "More than 1,500 single adults on Ramsey County housing priority list.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "Some residents don't speak English or understand next steps.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "About 50 people lived at L'Orient camp at its peak.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "City allocated 49 emergency beds before Pig's Eye closure; few used them.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "Mayor and Assistant Mayor declined interview requests.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "Ramsey County not granting interviews related to encampment response.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "Her said encampments are not safe and residents can't access resources.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "Council President Noecker said crisis results from lack of housing investment.",
+      "outlets": [
+       "Sahan Journal"
+      ]
+     },
+     {
+      "fact": "City Council unanimously advocated 60 days of navigation support before closure.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "City and county funded 89 additional emergency shelter beds.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Mayor's Office said closures mark stricter enforcement of anti-camping ordinance.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Shepard camp grew to well over 200 people after Pig's Eye closure.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "County tracked at least 384 individuals; over half approved for benefits.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Housing Agency partnered with county to offer state-funded housing vouchers.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Outreach workers warn many will lose housing opportunity due to closures.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Not enough outreach workers and case managers for the closures.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Majority of Minnesota's unsheltered population is long-term homeless.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Emergency responders regularly sent to resolve complaints and fires at camp.",
+      "outlets": [
+       "MPR News"
+      ]
+     },
+     {
+      "fact": "Ramsey County staff set up tables twice a week at camp.",
+      "outlets": [
+       "MPR News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "City of St. Paul government",
+     "Encampment residents and housing advocates"
+    ],
+    "field_tilt": {
+     "Encampment residents and housing advocates": -0.17,
+     "City of St. Paul": 0.17
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   },
+   "regions": [
+    "minneapolis"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Minneapolis speed cameras show reduced speeding but slow expansion",
+   "summary": "Speeding has decreased at five pilot locations with speed cameras in Minneapolis, but promised new cameras haven't been added and the city is struggling to collect fines. A clarification to state law could help the program advance.",
+   "articles": [
+    {
+     "outlet": "MinnPost",
+     "author": "Trevor Mitchell",
+     "title": "Speed cameras see slow rollout as Minneapolis struggles to collect fines",
+     "link": "https://www.minnpost.com/metro/2026/12/speed-cameras-see-slow-rollout-as-minneapolis-struggles-to-collect-fines/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.minnpost.com/wp-content/uploads/2026/12/IMG_6192-scaled.jpg?fit=1024%2C768&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "minneapolis"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Fridley residents call for change after murky water issue",
+   "summary": "Residents of Fridley are calling for change after experiencing cloudy, discolored water coming from their taps.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "Winter Keefer",
+     "title": "Fridley residents call for change from murky water",
+     "link": "https://www.mprnews.org/story/2026/12/07/fridley-terrace-murky-well-water-residents-call-for-municipal-services",
+     "angle": "",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/0ba8cb29debe70d1075bf3ad7fc749a00da00826/normal/c61795-20261206-fridley-terrace-water-600.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "minneapolis"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Metro Transit GM considered for top job in Denver",
+   "summary": "The general manager of Metro Transit is being considered for a top transportation position in Denver.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "Matt Mikus",
+     "title": "Metro Transit GM considered for top job in Denver",
+     "link": "https://www.mprnews.org/story/2026/12/07/metro-transit-leader-considered-for-top-spot-for-denver-transit-district",
+     "angle": "",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/6488a70656f492f24348bf5b3b0dc32bf0e20b91/uncropped/6fc4bd-20240312-angela-davis-metro-transit-03-600.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "minneapolis"
+   ]
+  }
+ ]
+}

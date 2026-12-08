@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "la",
+ "name": "Louisiana",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "Dow's Hahnville plant dumped over 40 tons of likely cancer-causing toxin into Mississippi River",
+   "summary": "A Floodlight investigation found that Dow Chemical's plant outside New Orleans unlawfully released over 40 tons of 1,4-dioxane, a toxic chemical likely to cause cancer, into the air and the Mississippi River in 2024.",
+   "articles": [
+    {
+     "outlet": "Louisiana Illuminator",
+     "author": "Garrett Hazelwood | Floodlight",
+     "title": "Dow’s Hahnville plant quietly dumped tons of likely cancer-causing toxin into Mississippi River",
+     "link": "https://lailluminator.com/2026/12/07/dow-river-dioxane/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://lailluminator.com/wp-content/uploads/2026/12/HT7A2851-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Women, Republicans lead turnout for Louisiana's early voting period",
+   "summary": "Nearly 180,000 people cast ballots during Louisiana's early voting period for Saturday's Dec. 12 election, which includes runoffs for the nation's final two congressional races. The early voting period ran from Nov. 28 through the Saturday before the election across 60 parishes with races and issues on the ballot.",
+   "articles": [
+    {
+     "outlet": "Louisiana Illuminator",
+     "author": "Greg LaRose",
+     "title": "Women, Republicans lead turnout for Louisiana’s early voting period",
+     "link": "https://lailluminator.com/2026/12/07/early-vote-dec-12/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://lailluminator.com/wp-content/uploads/2026/11/IMG_1128-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

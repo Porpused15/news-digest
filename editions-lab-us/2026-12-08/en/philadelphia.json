@@ -1,0 +1,311 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "philadelphia",
+ "name": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Local politics",
+   "headline": "Biden presidential center to be housed at Wilmington Public Library",
+   "summary": "The Biden Presidential Library will be built within the historic public library on Rodney Square in Wilmington, officials announced Monday. Wilmington Mayor Carney says plans for a multimillion-dollar renovation and potential expansion of the Rodney Square landmark are evolving.",
+   "articles": [
+    {
+     "outlet": "WHYY",
+     "author": "Cris Barrish",
+     "title": "‘A really big deal’: Biden’s presidential center to be housed at Wilmington Public Library",
+     "link": "https://whyy.org/articles/joe-biden-presidential-center-wilmington-public-library/",
+     "angle": "Focuses on the planned renovation and expansion of the Rodney Square library site.",
+     "also_in": [],
+     "image": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/joe-biden-2026-09-11.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Biden center at Wilmington library, calling it a big deal",
+      "claims": [],
+      "loaded": [
+       "Delaware's favorite son",
+       "iconic",
+       "tremendous opportunity",
+       "really big deal",
+       "once-in-a-lifetime opportunity"
+      ],
+      "sources": [
+       {
+        "name": "Wilmington Mayor John Carney",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Joe and Jill Biden Presidential Library Foundation",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Joe Biden",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jill Biden",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Delaware Business Times",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Biden Presidential Library to be built within Wilmington Public Library on Rodney Square",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Spotlight Delaware",
+     "author": "Jacob Owens",
+     "title": "Biden Presidential Library to be built within Rodney Square library in Wilmington",
+     "link": "https://spotlightdelaware.org/2026/12/07/biden-presidential-library-to-be-built-within-rodney-square-library-in-wilmington/",
+     "angle": "Covers the announcement from the city of Wilmington and the selection of the Rodney Square location.",
+     "also_in": [],
+     "image": "https://i0.wp.com/spotlightdelaware.org/wp-content/uploads/2026/12/Biden-Speech-Full-scaled.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Biden library to be built within Rodney Square library",
+      "claims": [
+       "Wilmington was always likely to be the home of Biden's legacy",
+       "Decision could limit library's appeal for researchers when records open in 2030",
+       "Repurposing building is a dramatic departure from recent new-build libraries"
+      ],
+      "loaded": [
+       "sought-after",
+       "dramatic departure",
+       "grandiose",
+       "inconspicuous"
+      ],
+      "sources": [
+       {
+        "name": "Delaware Business Times",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Wilmington Mayor John Carney",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Anthony Bernal and Annie Tomasini, Biden Foundation co-executive directors",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Spotlight Delaware obtained Wilmington's pitch",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jill Biden",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Biden Presidential Library to be built within Wilmington Public Library on Rodney Square",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Biden Presidential Library to be built within Wilmington Public Library on Rodney Square",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 6,
+     "left_out": [
+      "Library building is historic, over a century old",
+      "Foundation had considered other Wilmington sites and cities",
+      "Carney says library will be smaller than recent presidential libraries",
+      "Biden is 84 and being treated for prostate cancer",
+      "Biden grew up in Scranton, moved to Delaware as a child"
+     ]
+    },
+    "only": [
+     {
+      "fact": "Officials announced the decision on Monday",
+      "outlets": [
+       "Spotlight Delaware"
+      ]
+     },
+     {
+      "fact": "Plans involve multimillion-dollar renovation and potential expansion",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Mayor Carney says plans are evolving",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "City signed letter of intent with Biden foundation",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Biden's physical records will be held at University of Maryland, not Wilmington",
+      "outlets": [
+       "Spotlight Delaware"
+      ]
+     },
+     {
+      "fact": "Wilmington Public Library will continue to operate under preliminary plans",
+      "outlets": [
+       "Spotlight Delaware"
+      ]
+     },
+     {
+      "fact": "Building is on the National Historic Register, exterior cannot be altered",
+      "outlets": [
+       "Spotlight Delaware"
+      ]
+     },
+     {
+      "fact": "City exploring naming Rodney Square after Biden",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Foundation leaders confirmed news in meeting with Delaware State University",
+      "outlets": [
+       "Spotlight Delaware"
+      ]
+     },
+     {
+      "fact": "Delaware Business Times broke the story Friday",
+      "outlets": [
+       "Spotlight Delaware"
+      ]
+     },
+     {
+      "fact": "Biden served 36 years in Senate, 8 years as VP, 4 years as president",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Bidens issued statement thanking Carney and Delaware leaders",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Carney described the library as a tremendous opportunity for Wilmington",
+      "outlets": [
+       "WHYY"
+      ]
+     },
+     {
+      "fact": "Foundation statement described project as hub for learning and civic engagement",
+      "outlets": [
+       "Spotlight Delaware"
+      ]
+     },
+     {
+      "fact": "Jill Biden reportedly wants Joe to inaugurate programming at the site",
+      "outlets": [
+       "Spotlight Delaware"
+      ]
+     },
+     {
+      "fact": "Decision could limit library's appeal for researchers when records open in 2030",
+      "outlets": [
+       "Spotlight Delaware"
+      ]
+     },
+     {
+      "fact": "Recent presidential libraries each have more than 60,000 square feet",
+      "outlets": [
+       "Spotlight Delaware"
+      ]
+     },
+     {
+      "fact": "Obama Presidential Center occupies 19-acre campus in Chicago",
+      "outlets": [
+       "WHYY"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "philadelphia"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Philadelphia sheriff defends office finances, seeks more staffing funds",
+   "summary": "Sheriff Rochelle Bilal and her staff spent hours defending issues stemming from unaccounted checks and financial mismanagement, and asked City Council for more money for staffing.",
+   "articles": [
+    {
+     "outlet": "WHYY",
+     "author": "Tom MacDonald",
+     "title": "Philadelphia sheriff defends office finances, asks City Council for more money for staffing",
+     "link": "https://whyy.org/articles/philadelphia-sheriff-city-council-hearing/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/philadelphia-sheriff-rochelle-bilal-2026-12-07-tm-scaled.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "philadelphia"
+   ]
+  }
+ ]
+}

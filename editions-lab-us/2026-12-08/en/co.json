@@ -1,0 +1,403 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "co",
+ "name": "Colorado",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Economy & trade",
+   "headline": "Colorado employment numbers tracking worse than economists expected",
+   "summary": "Colorado is on track to gain fewer jobs in 2026 than most businesses and lawmakers anticipated. Local economists forecast the state will add 13,000 jobs in 2027, with growth expected in certain sectors.",
+   "articles": [
+    {
+     "outlet": "CPR News",
+     "author": "",
+     "title": "Employment numbers tracking worse than Colorado economists expected",
+     "link": "https://www.cpr.org/2026/12/07/employment-numbers-colorado-worse-than-expected/",
+     "angle": "Details on how 2026 job numbers are falling short of expectations.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Colorado employment tracking worse than expected",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Colorado is on track to gain fewer jobs in 2026 than anticipated",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Colorado Sun",
+     "author": "Tamara Chuang",
+     "title": "What local economists expect to happen in Colorado next year",
+     "link": "https://coloradosun.com/2026/12/07/gdp-economy-leeds-jobs-2027/",
+     "angle": "Where the forecasted 13,000 jobs in 2027 are likely to appear.",
+     "also_in": [],
+     "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2023/11/high-cost-justice-wilson-mortgage-os-1-scaled.jpg?fit=1024%2C682&ssl=1",
+     "image_credit": "",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "Local economists' expectations for Colorado's economy",
+      "claims": [
+       "Colorado likely to lose jobs for second straight year",
+       "Living in Colorado increasingly a struggle for lower-income households",
+       "Colorado numbers expected to be revised lower",
+       "Labor force could grow by 5,000 to 3.18 million",
+       "AI tools softening job market in information sector"
+      ],
+      "loaded": [
+       "increasing struggle"
+      ],
+      "sources": [
+       {
+        "name": "Colorado Business Economic Outlook",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "University of Colorado",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Brian Lewandowski, CU Business Research Division",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Adam Illig, Leeds Business Research Division",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "U.S. Bureau of Labor Statistics",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "State Demography Office",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "U.S. Census Bureau",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Rich Wobbekin",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Colorado Business Economic Outlook released by University of Colorado",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Colorado is on track to gain fewer jobs in 2026 than anticipated",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Colorado is on track to gain fewer jobs in 2026 than anticipated",
+      "outlets": [
+       "CPR News"
+      ]
+     },
+     {
+      "fact": "Most businesses and lawmakers expected Colorado to gain more jobs",
+      "outlets": [
+       "CPR News"
+      ]
+     },
+     {
+      "fact": "It wasn't going to be a banner year for workforce growth",
+      "outlets": [
+       "CPR News"
+      ]
+     },
+     {
+      "fact": "Colorado likely to lose jobs for second straight year in 2026",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Colorado labor force is shrinking",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Fewer people moving to Colorado",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Colorado GDP grew 2.6% in Q2 2026, ninth fastest for real GDP growth",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Colorado Business Economic Outlook released by University of Colorado",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Colorado ranked ninth highest for per-capita personal income at $90,033",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "2027 forecast: higher GDP growth, unemployment stability, income gains, modest job growth",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "CU's Business Research Division expects broader economy to show signs of health",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Labor force losses have hit bottom; flat growth projected for 2027",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Preliminary data estimates Colorado will add 2,000 jobs in 2026",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "U.S. Bureau of Labor Statistics indicated U.S. job growth overstated by 178,000",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Colorado lost 7,700 jobs in 2025",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Healthcare and education are Colorado's strongest job industries",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Healthcare accounted for 83% of job gains in 2025",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Job growth expected to be less concentrated in 2027 across six industries",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Labor force could grow by about 5,000 workers to about 3.18 million",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Healthcare jobs rising because state is aging faster than in the past",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "65-and-older population growing fastest of any age group",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "State Demography Office forecasting negative net migration for 2026",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "U.S. population growth slowing due to decline in international migration",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Every state except Montana and West Virginia saw growth declines since July 2024",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Information sector continues to decline in Colorado",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "AI tools increasing productivity but softening job market in information sector",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     },
+     {
+      "fact": "Drought has hurt ski industry and farming",
+      "outlets": [
+       "Colorado Sun"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "State politics",
+   "headline": "Wave of local ballot measures boosts Colorado childcare funding",
+   "summary": "Communities across Colorado are turning to local ballot measures to increase childcare funding, signaling what supporters say is an urgent need for a fix to a problem long left to individual families.",
+   "articles": [
+    {
+     "outlet": "Colorado Sun",
+     "author": "Erica Breunlin",
+     "title": "Wave of local ballot measures boosting Colorado childcare funding signals urgent need for fix",
+     "link": "https://coloradosun.com/2026/12/07/local-childcare-ballot-measures-larimer-boulder-parachute-aspen/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/10/PreSchool-03.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Investigation details Colorado's clemency process that freed Tina Peters",
+   "summary": "Colorado Gov. Jared Polis bypassed his own clemency process to free Tina Peters, a former Mesa County clerk, from prison early. The investigation offers four key takeaways from that process.",
+   "articles": [
+    {
+     "outlet": "Colorado Sun",
+     "author": "Brian Eason",
+     "title": "4 takeaways from our investigation into Colorado’s secretive clemency process that freed Tina Peters",
+     "link": "https://coloradosun.com/2026/12/07/tina-peters-jared-polis-clemency-investigation-key-takeaways/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/12/Capitol-Building-18.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "HUD investigates CU Boulder over housing for students of color",
+   "summary": "The Department of Housing and Urban Development announced Thursday that it is investigating 28 schools, including CU Boulder. A government letter said it is scrutinizing residential communities on campus, including those designated for Black, Latino, and Indigenous students.",
+   "articles": [
+    {
+     "outlet": "CPR News",
+     "author": "",
+     "title": "HUD launches investigation into CU Boulder over housing communities geared toward students of color",
+     "link": "https://www.cpr.org/2026/12/07/investigation-cu-housing-discrimination/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "State says Roan Plateau oil and gas lease sale threatens rare fish",
+   "summary": "The Bureau of Land Management will offer 126,440 acres on Colorado's Western Slope for oil and gas exploration Tuesday. The state says the lease sale threatens a rare fish and that federal agencies don't understand Colorado water protection rules, while environmental groups are suing to pull four Roan Plateau parcels from the sale.",
+   "articles": [
+    {
+     "outlet": "Colorado Sun",
+     "author": "Mark Jaffe",
+     "title": "Roan Plateau lease sale threatens rare fish, shows feds don’t understand Colorado water protection rules, state says",
+     "link": "https://coloradosun.com/2026/12/07/roan-plateau-blm-oil-and-gas-lease-sales-objection-lawsuit/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/07/roanplateau-cosun-070826-4-scaled.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Weld County anti-data center petition signers feel betrayed",
+   "summary": "Thousands of Weld County residents signed an anti-data center petition, but now say they feel betrayed. Global AI said it donated 250 acres, and a company opposing it abandoned its campaign.",
+   "articles": [
+    {
+     "outlet": "CPR News",
+     "author": "",
+     "title": "Thousands of Weld County residents signed an anti-data center petition. Now, they feel betrayed.",
+     "link": "https://www.cpr.org/2026/12/07/anti-data-center-measures-weld-county/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://wp-cpr.s3.amazonaws.com/uploads/2026/08/260807-GLOBAL-AI-DATA-CENTER-WELD-COUNTY-WINDSOR-MAP-KEVINJBEATY-01.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

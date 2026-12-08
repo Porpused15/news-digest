@@ -1,0 +1,635 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "cincinnati",
+ "name": "Cincinnati, OH-KY-IN",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Local politics",
+   "headline": "St. Clair Township bans data centers; Amazon project ends",
+   "summary": "St. Clair Township trustees voted to ban data centers, a move that has halted a proposed Amazon Web Services project. The decision came during a special session on Dec. 7.",
+   "articles": [
+    {
+     "outlet": "Local 12",
+     "author": "",
+     "title": "Tri-State township bans data centers; Amazon ends project tied to annexation plan",
+     "link": "https://local12.com/news/local/township-bans-data-centers-amazon-ends-project-tied-annexation-plan-annex-st-clair-township-banning-voters-voting-electricty-tech-technology-generators-water-air-quality-cincinnati-ohio",
+     "angle": "Connects the township's ban directly to the cancellation of the Amazon project and annexation plans.",
+     "also_in": [],
+     "image": "https://local12.com/resources/media2/16x9/1280/986/center/90/f50e4bc6-e766-4c87-83c9-0423e8b2ca38-9eec676ced404a05bd9a287aad625525.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Township bans data centers; Amazon ends project.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Dustin Gadd",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Daniel Repier",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Amy Napier",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Amazon",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "St. Clair Township trustees",
+       "Amazon Web Services",
+       "Landowner opposed to ban"
+      ],
+      "lead_with": "St. Clair Township trustees voted to ban data centers.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "St. Clair Township trustees": 0.67,
+       "Amazon Web Services": 0,
+       "Daniel Repier": 0
+      },
+      "tilt_rel": {
+       "St. Clair Township trustees": -0.33,
+       "Amazon Web Services": -1.33,
+       "Daniel Repier": 1.67
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "WCPO",
+     "author": "Katie Barrier, Journal-News",
+     "title": "St. Clair Township trustees vote to ban data centers",
+     "link": "https://www.wcpo.com/news/local-news/butler-county/st-clair-township/st-clair-township-trustees-vote-to-ban-data-centers",
+     "angle": "Focuses on the trustee vote and the specific date of the special session.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Trustees vote to ban data centers in St. Clair Township.",
+      "claims": [
+       "The vote may stop a large-scale AWS development.",
+       "Prologis filed a lawsuit arguing the development should be allowed to proceed.",
+       "Prologis is asking the court to protect $42.3 million investment."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "John Glenn",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Prologis",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Amazon",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Butler County Planning Commission",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "St. Clair Township trustees",
+       "Amazon Web Services"
+      ],
+      "lead_with": "St. Clair Township trustees voted to ban data centers.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "St. Clair Township trustees": 1.0,
+       "Amazon Web Services": 1.04,
+       "Daniel Repier": -2.0
+      },
+      "tilt_rel": {
+       "St. Clair Township trustees": 0.33,
+       "Amazon Web Services": 1.33,
+       "Daniel Repier": -1.67
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "The move halted a proposed Amazon Web Services project."
+     ],
+     "loaded": [],
+     "lead_with": "St. Clair Township trustees voted to ban data centers.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 7,
+     "left_out": [
+      "The project was tied to a plan by the city of Trenton to annex land.",
+      "The zoning commission recommended a full ban on data centers.",
+      "Trustees approved the resolution unanimously.",
+      "Amazon said it decided to end the project.",
+      "Amazon said the project is 'not the right fit' after further evaluation."
+     ],
+     "tilt": {
+      "St. Clair Township trustees": 0.67,
+      "Amazon Web Services": -1.29,
+      "Daniel Repier": 0.67
+     },
+     "tilt_rel": {
+      "St. Clair Township trustees": -0.16,
+      "Amazon Web Services": -1.67,
+      "Daniel Repier": 1.83
+     }
+    },
+    "only": [
+     {
+      "fact": "The decision came during a special session on Dec. 7.",
+      "outlets": [
+       "WCPO"
+      ]
+     },
+     {
+      "fact": "Trustees first put a one-year moratorium on data centers.",
+      "outlets": [
+       "Local 12"
+      ]
+     },
+     {
+      "fact": "Trustee Dustin Gadd said Amazon went straight to the city of Trenton.",
+      "outlets": [
+       "Local 12"
+      ]
+     },
+     {
+      "fact": "Farmer Daniel Repier had planned to sell land for the project.",
+      "outlets": [
+       "Local 12"
+      ]
+     },
+     {
+      "fact": "Repier said he was disappointed and believed the township was missing revenue.",
+      "outlets": [
+       "Local 12"
+      ]
+     },
+     {
+      "fact": "Neighbor Amy Napier supported the trustees' decision.",
+      "outlets": [
+       "Local 12"
+      ]
+     },
+     {
+      "fact": "Napier raised concerns about air quality from diesel generators.",
+      "outlets": [
+       "Local 12"
+      ]
+     },
+     {
+      "fact": "Under the new approach, even a small data center requires a zoning amendment.",
+      "outlets": [
+       "Local 12"
+      ]
+     },
+     {
+      "fact": "The proposed AWS data center was a $5-million, 18-building project across 600 acres.",
+      "outlets": [
+       "WCPO"
+      ]
+     },
+     {
+      "fact": "About 358 acres of the land sit in St. Clair Township.",
+      "outlets": [
+       "WCPO"
+      ]
+     },
+     {
+      "fact": "The city of Trenton and property owners withdrew the annexation petition in September.",
+      "outlets": [
+       "WCPO"
+      ]
+     },
+     {
+      "fact": "The Butler County Planning Commission unanimously recommended approval of the resolution.",
+      "outlets": [
+       "WCPO"
+      ]
+     },
+     {
+      "fact": "Trenton voters passed an amendment banning data centers over 25 megawatts.",
+      "outlets": [
+       "WCPO"
+      ]
+     },
+     {
+      "fact": "Prologis filed a lawsuit against Trenton over a separate data center project.",
+      "outlets": [
+       "WCPO"
+      ]
+     },
+     {
+      "fact": "Prologis argues the development should proceed because Trenton approved it before the vote.",
+      "outlets": [
+       "WCPO"
+      ]
+     },
+     {
+      "fact": "The Butler County Planning Commission passed a six-month moratorium on data centers.",
+      "outlets": [
+       "WCPO"
+      ]
+     },
+     {
+      "fact": "Amazon has invested more than $70 billion in Ohio since 2010.",
+      "outlets": [
+       "WCPO"
+      ]
+     },
+     {
+      "fact": "Amazon said it supports over 35,000 employees and 60,000 indirect jobs in Ohio.",
+      "outlets": [
+       "WCPO"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "St. Clair Township trustees",
+     "Amazon Web Services",
+     "Landowner opposed to ban"
+    ],
+    "field_tilt": {
+     "St. Clair Township trustees": 0.83,
+     "Amazon Web Services": 0.52,
+     "Daniel Repier": -1.0
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   },
+   "regions": [
+    "cincinnati"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Cincinnati water bills could rise over 50% under new plan",
+   "summary": "Cincinnati residents could face water bill increases exceeding 50% over the next several years. City Council's Budget Committee voted to advance the proposed rate increase to the full council.",
+   "articles": [
+    {
+     "outlet": "Local 12",
+     "author": "",
+     "title": "Cincinnati residents face potential 50%+ water bill hike as rate plan moves forward",
+     "link": "https://local12.com/news/local/cincinnati-residents-face-potential-water-bill-hike-rate-plan-moves-forward-bills-payment-cost-price-amendment-budget-discussion-city-council",
+     "angle": "",
+     "also_in": [],
+     "image": "https://local12.com/resources/media2/16x9/1920/986/center/90/206dd140-9e24-479b-97bc-5f64dad7d035-Water.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cincinnati"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Port acquires former railway land for Mill Creek trail",
+   "summary": "The Port of Greater Cincinnati purchased two miles of former CSX railway land for $1.8 million to create a bike and walking path. Officials estimate construction will cost $10 million and link six neighborhoods.",
+   "articles": [
+    {
+     "outlet": "WVXU",
+     "author": "Nick Swartsell",
+     "title": "Former railway land acquired for bike and walking path along Mill Creek",
+     "link": "https://www.wvxu.org/local-news/2026-12-07/former-railway-land-acquired-for-bike-and-walking-path-along-mill-creek-cincinnati",
+     "angle": "Specifies the neighborhoods along the route and the purchase price.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/d9f2496/2147483647/strip/false/crop/4000x3000+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2e%2F9b%2Fce9b27fe40d0ab7ceaa5dbbd6645%2Fmill-creek-trail.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Railway land becoming bike and walking path",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Andrew Garth",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Wade Johnston",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Derrick Feagin",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Tristate Trails",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "South Cumminsville Community Council",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Port of Greater Cincinnati purchased former CSX railway land.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Local 12",
+     "author": "",
+     "title": "Port acquires railroad allowing for new Cincinnati West Side bicycle, pedestrian trail",
+     "link": "https://local12.com/news/local/port-acquires-railroad-allowing-for-new-cincinnati-west-side-bicycle-pedestrian-trail",
+     "angle": "Details the estimated construction costs and the timeline for funding applications.",
+     "also_in": [],
+     "image": "https://local12.com/resources/media2/16x9/1024/986/0x53/90/8c26d71a-b9f3-46c3-b87d-5c9625c7daa8-finalbiketrail1.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Port acquires railroad for new trail",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Port of Greater Cincinnati purchased former CSX railway land.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Port of Greater Cincinnati purchased former CSX railway land.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 3,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Purchase price was $1.8 million.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "More than two miles of land was purchased.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Trail would link six neighborhoods.",
+      "outlets": [
+       "Local 12"
+      ]
+     },
+     {
+      "fact": "Funding came from private donors via Tristate Trails.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Hamilton County contributed roughly $917,000.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "City of Cincinnati contributed $265,000.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Reimagining the Civic Commons contributed $220,000.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Trail is part of CROWN project to connect 34 miles.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Officials pitched trail as way to spur neighborhood development.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Neighborhood has lost jobs, population, and opportunities to disinvestment.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Officials have been in talks with CSX since 2022.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "CSX filed with federal government in September to vacate railway land.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Federal government granted railway vacation in October.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Sale was finalized Dec. 4.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Trail could eventually stretch to Queensgate.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Reaching $10 million will likely take several years.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Funding applications going out in 2027.",
+      "outlets": [
+       "Local 12"
+      ]
+     },
+     {
+      "fact": "Neighborhoods have faced decades of deindustrialization.",
+      "outlets": [
+       "Local 12"
+      ]
+     },
+     {
+      "fact": "Some residents expressed concerns about development the trail could bring.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Western Hills Viaduct replacement construction is underway nearby.",
+      "outlets": [
+       "WVXU"
+      ]
+     },
+     {
+      "fact": "Historic industrial buildings in the area are being rehabilitated.",
+      "outlets": [
+       "WVXU"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "cincinnati"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Hamilton's Build Back the Block initiative adds new homes",
+   "summary": "Hamilton's Build Back the Block initiative is converting vacant lots into new housing. Two homes have already sold as the city aims to build 100 new homes across various neighborhoods.",
+   "articles": [
+    {
+     "outlet": "WCPO",
+     "author": "Stephen Knobel",
+     "title": "Hamilton's Build Back the Block initiative turns vacant lots into new homes, with more on the way",
+     "link": "https://www.wcpo.com/news/local-news/hamiltons-build-back-the-block-initiative-turns-vacant-lots-into-new-homes-with-more-on-the-way",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cincinnati"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Brown County mayor outlines charges against police chief",
+   "summary": "The mayor of Sardinia sent a document to the village council detailing plans to file administrative charges against the police chief.",
+   "articles": [
+    {
+     "outlet": "Local 12",
+     "author": "",
+     "title": "Brown County mayor cites multiple reasons for charges against police chief",
+     "link": "https://local12.com/news/local/brown-county-mayor-cites-multiple-reasons-for-charges-against-sardinia-police-chief-brian-perry-immoral-conduct-neglect-incompetency-cincinnati-ohio",
+     "angle": "",
+     "also_in": [],
+     "image": "https://local12.com/resources/media2/16x9/1280/986/center/90/85570977-2c7c-461c-b85e-f93134d8fbf7-Sard3.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cincinnati"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Colerain Township offers secure pickup for holiday packages",
+   "summary": "Colerain Township is allowing residents to have packages delivered to the municipal building to prevent theft. Residents must show identification proving they live in the township to pick up items.",
+   "articles": [
+    {
+     "outlet": "Local 12",
+     "author": "",
+     "title": "Colerain Township offers residents a way to protect holiday deliveries from theft",
+     "link": "https://local12.com/news/local/colerain-township-offers-residents-a-way-to-protect-holiday-deliveries-from-theft-cincinnati-packages-porch-pirates-delivered-police-station",
+     "angle": "",
+     "also_in": [],
+     "image": "https://local12.com/resources/media2/16x9/1920/986/center/90/e3906a6b-5ca8-49db-b7a9-a9e326d301d1-d5b2308a63b34db3a1c6ffdf672fdf22.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cincinnati"
+   ]
+  }
+ ]
+}

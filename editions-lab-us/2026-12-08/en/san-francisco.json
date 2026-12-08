@@ -1,0 +1,412 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "san-francisco",
+ "name": "San Francisco-Oakland-Fremont, CA",
+ "scanned": 1044,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Local politics",
+   "headline": "San Francisco mayor pitches 49ers on return with new training facility",
+   "summary": "San Francisco Mayor London Breed and developer Fifth Space are teaming up to lure the 49ers back to the city with a proposed mixed-use training facility in District 10. The bid faces competition from Santa Clara and San Jose.",
+   "articles": [
+    {
+     "outlet": "San Francisco Standard",
+     "author": "Kevin V. Nguyen",
+     "title": "Lurie pitches the 49ers on a San Francisco homecoming with a new training facility",
+     "link": "https://sfstandard.com/2026/12/07/lurie-pitches-49ers-san-francisco-homecoming-its-new-training-facility/",
+     "angle": "Details the mayor's pitch and the Fifth Space development partnership.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Lurie pitches 49ers on homecoming with new training facility",
+      "claims": [],
+      "loaded": [
+       "homecoming"
+      ],
+      "sources": [
+       {
+        "name": "Al Guido",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Mayor Daniel Lurie",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Enrique Landa",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Theo Ellington",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "The Athletic",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Lurie spokesperson",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Team source",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "San Francisco city government (Lurie administration)",
+       "San Francisco 49ers"
+      ],
+      "lead_with": "SF Mayor and developer Fifth Space are teaming up to lure 49ers back.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City and County of San Francisco": 0.5,
+       "San Francisco 49ers": -0.5
+      },
+      "tilt_rel": {
+       "City and County of San Francisco": 0.5,
+       "San Francisco 49ers": -0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Mission Local",
+     "author": "Marina Newman",
+     "title": "S.F. is putting in bid to bring 49ers back to southeast",
+     "link": "https://missionlocal.org/2026/12/sf-49er-southeast-district-10/",
+     "angle": "Focuses on Supervisor Shamann Walton's support and the economic boost for southeast San Francisco.",
+     "also_in": [],
+     "image": "https://i0.wp.com/missionlocal.org/wp-content/uploads/2025/07/IMG_2473-scaled.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "SF putting in bid to bring 49ers back to southeast",
+      "claims": [
+       "Economists have disputed the benefits of large stadiums."
+      ],
+      "loaded": [
+       "underbelly of San Francisco"
+      ],
+      "sources": [
+       {
+        "name": "Mayor Daniel Lurie",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Theo Ellington",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Al Guido",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Shamann Walton",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Enrique Landa",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Economists",
+        "primary": false,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "San Francisco city government (Lurie administration)",
+       "San Francisco 49ers"
+      ],
+      "lead_with": "SF Mayor and developer Fifth Space are teaming up to lure 49ers back.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City and County of San Francisco": 0,
+       "San Francisco 49ers": 0
+      },
+      "tilt_rel": {
+       "City and County of San Francisco": -0.5,
+       "San Francisco 49ers": 0.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "SF Mayor and developer Fifth Space are teaming up to lure 49ers back.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 10,
+     "left_out": [
+      "The 49ers left Candlestick Park for Levi's Stadium in 2014.",
+      "CEO Al Guido said no decisions have been made.",
+      "The team is evaluating Bay Area opportunities for a training facility.",
+      "Fifth Space is leading redevelopment of Potrero Power Station in Dogpatch.",
+      "Specific sites in SF have yet to be identified.",
+      "Incoming Supervisor Ellington said any project needs community input.",
+      "Lurie said the project would be funded responsibly."
+     ],
+     "tilt": {
+      "City and County of San Francisco": 1.5,
+      "San Francisco 49ers": -1.5
+     },
+     "tilt_rel": {
+      "City and County of San Francisco": 1.25,
+      "San Francisco 49ers": -1.25
+     }
+    },
+    "only": [
+     {
+      "fact": "SF, San Jose, and Santa Clara are the lead candidates.",
+      "outlets": [
+       "San Francisco Standard"
+      ]
+     },
+     {
+      "fact": "Lurie said the administration began speaking with the team in summer.",
+      "outlets": [
+       "San Francisco Standard"
+      ]
+     },
+     {
+      "fact": "The 49ers' practice facilities are adjacent to Levi's Stadium.",
+      "outlets": [
+       "San Francisco Standard"
+      ]
+     },
+     {
+      "fact": "Lurie said the project would deliver affordable housing and jobs.",
+      "outlets": [
+       "San Francisco Standard"
+      ]
+     },
+     {
+      "fact": "The mayor's office drew inspiration from the LA Rams' Rams Village.",
+      "outlets": [
+       "San Francisco Standard"
+      ]
+     },
+     {
+      "fact": "Candlestick Park site is being redeveloped by FivePoint Holdings.",
+      "outlets": [
+       "San Francisco Standard"
+      ]
+     },
+     {
+      "fact": "Ellington said affordable housing, infrastructure, and jobs should be components.",
+      "outlets": [
+       "San Francisco Standard"
+      ]
+     },
+     {
+      "fact": "The 49ers are celebrating their 80th anniversary.",
+      "outlets": [
+       "San Francisco Standard"
+      ]
+     },
+     {
+      "fact": "The team is happy with current facilities but wants to modernize.",
+      "outlets": [
+       "San Francisco Standard"
+      ]
+     },
+     {
+      "fact": "The team has no intention of relocating from Levi's Stadium.",
+      "outlets": [
+       "San Francisco Standard"
+      ]
+     },
+     {
+      "fact": "District 10 has struggled economically.",
+      "outlets": [
+       "Mission Local"
+      ]
+     },
+     {
+      "fact": "The bid would include affordable housing, parks, and commercial space.",
+      "outlets": [
+       "Mission Local"
+      ]
+     },
+     {
+      "fact": "Outgoing Supervisor Walton said the move would bring jobs and economic viability.",
+      "outlets": [
+       "Mission Local"
+      ]
+     },
+     {
+      "fact": "Economists have disputed the benefits of large stadiums to communities.",
+      "outlets": [
+       "Mission Local"
+      ]
+     },
+     {
+      "fact": "It is unknown whether taxpayers would fund the training facility.",
+      "outlets": [
+       "Mission Local"
+      ]
+     },
+     {
+      "fact": "Ellington said a facility could fit into Fifth Space's Dogpatch projects.",
+      "outlets": [
+       "Mission Local"
+      ]
+     },
+     {
+      "fact": "Dogpatch Power Station project is slated for approximately 2,600 units.",
+      "outlets": [
+       "Mission Local"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "San Francisco city government (Lurie administration)",
+     "San Francisco 49ers"
+    ],
+    "field_tilt": {
+     "City and County of San Francisco": 0.25,
+     "San Francisco 49ers": -0.25
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.38
+    }
+   },
+   "regions": [
+    "san-francisco"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "San Francisco supervisors advance legislation to regulate AI labs",
+   "summary": "San Francisco supervisors advanced legislation that would raise the hurdle for tech companies to use certain light industrial spaces in the city, in a move aimed at regulating AI labs.",
+   "articles": [
+    {
+     "outlet": "Mission Local",
+     "author": "Kelly Waldron",
+     "title": "S.F. supervisors move to regulate AI labs",
+     "link": "https://missionlocal.org/2026/12/pdr-zoning-control-fielder-land-use/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/missionlocal.org/wp-content/uploads/2025/11/101525_MMG_Supervisors-7-scaled.jpg?fit=1024%2C844&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "san-francisco"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Report says SF pharmacy co-ops unlikely to improve access",
+   "summary": "San Francisco has lost 46 pharmacies in a decade, a 36% decline that impacts its most vulnerable residents. A report finds that pharmacy co-ops are unlikely to improve access, but other programs might.",
+   "articles": [
+    {
+     "outlet": "Mission Local",
+     "author": "Junyao Yang",
+     "title": "S.F. pharmacy co-ops likely won’t improve access, report says. But other programs might.",
+     "link": "https://missionlocal.org/2026/12/san-francisco-pharmacy-access-report-coop/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/missionlocal.org/wp-content/uploads/2026/12/Potrero-Walgreens-scaled.jpg?fit=1024%2C768&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "san-francisco"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Oakland's online governance platform knocked out for over 24 hours",
+   "summary": "Legistar, the platform that hosts meeting agendas, minutes, reports and contracts for Oakland's city government and board of education, has been down for more than 24 hours due to an outage.",
+   "articles": [
+    {
+     "outlet": "The Oaklandside",
+     "author": "Ashley McBride",
+     "title": "Outage knocks out Legistar, the city of Oakland’s online governance platform",
+     "link": "https://oaklandside.org/2026/12/07/outage-knocks-out-legistar-the-city-of-oaklands-online-governance-platform/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://oaklandside.org/wp-content/uploads/2023/04/large-Oakland-City-Hall-08.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "san-francisco"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Solar energy startup eyeing East Oakland factory site",
+   "summary": "A solar energy startup is considering an East Oakland factory site as the city hopes to attract an advanced renewable energy manufacturer by offering a $6 million tax break.",
+   "articles": [
+    {
+     "outlet": "The Oaklandside",
+     "author": "Darwin BondGraham",
+     "title": "Solar energy startup eying East Oakland factory site",
+     "link": "https://oaklandside.org/2026/12/07/solar-energy-startup-swift-east-oakland-factory-tax-break/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://oaklandside.org/wp-content/uploads/2026/12/5441-international-ge-building.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "san-francisco"
+   ]
+  }
+ ]
+}
