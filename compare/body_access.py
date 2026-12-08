@@ -21,25 +21,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-sys.path.insert(0, str(ROOT / "regions"))
 sys.path.insert(0, str(Path(__file__).parent))
-import trafilatura  # noqa: E402
-
-import check_feeds  # noqa: E402
-import fetching  # noqa: E402
+import bodies as fetcher  # noqa: E402
 import prefilter  # noqa: E402
-from bias_test import encoders  # noqa: E402
+from coverage import encoders  # noqa: E402
 
-FULL = 1500  # characters of extracted body that count as the article, not a teaser or paywall
-
-
-def body(url):
-    status, raw = fetching.polite_get(url)
-    if status != 200 or not raw:
-        return None, f"HTTP {status}"
-    text = trafilatura.extract(raw.decode("utf-8", "replace"), include_comments=False, include_tables=False,
-                               favor_precision=True) or ""
-    return text, None
+FULL = fetcher.FULL
 
 
 def main():
@@ -58,34 +45,13 @@ def main():
     bodies = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
     per = defaultdict(lambda: defaultdict(int))
-    ai_bots = {}
-    result = {}  # link -> "full" | reason
     links = list(dict.fromkeys(items[i]["link"] for st in chosen for i in st["ids"]))
     outlet_of = {items[i]["link"]: items[i]["outlet"] for st in chosen for i in st["ids"]}
     print(f"{len(chosen)} stories, {len(links)} articles", flush=True)
-    for n, link in enumerate(links, 1):
-        o = outlet_of[link]
-        if link in bodies and len(bodies[link]) >= FULL:
-            result[link] = "full"
-        elif not check_feeds.allowed(link):
-            result[link] = "robots.txt disallows"
-        else:
-            forbids, blocked = check_feeds.ai_stance(link)
-            ai_bots[o] = blocked
-            if forbids:
-                result[link] = "forbids AI use"
-            else:
-                text, err = body(link)
-                if err:
-                    result[link] = err
-                elif len(text) < FULL:
-                    result[link] = "teaser or paywall"
-                else:
-                    bodies[link] = text
-                    result[link] = "full"
-        per[o][result[link]] += 1
-        if n % 10 == 0:
-            print(f"  {n}/{len(links)}", flush=True)
+    result, bots = fetcher.fetch(links, bodies)
+    ai_bots = {outlet_of[link]: b for link, b in bots.items()}
+    for link in links:
+        per[outlet_of[link]][result[link]] += 1
     path.write_text(json.dumps(bodies, ensure_ascii=False), encoding="utf-8")
 
     print("\nPer outlet (articles):")

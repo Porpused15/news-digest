@@ -1,0 +1,17 @@
+# Lab editions: after the morning editions succeed (news-editions.service has OnSuccess= this),
+# NEWS mode again (Qwen4, voice off) for as long as the lab takes, then voice mode back on.
+#   sudo cp systemd/news-lab.service systemd/news-editions.service /etc/systemd/system/ && sudo systemctl daemon-reload
+# Run now:  sudo systemctl start news-lab      Log:  journalctl -u news-lab
+[Unit]
+Description=News digest lab editions (bodies, coverage, candidate prompts; Qwen4)
+Wants=network-online.target
+After=network-online.target news-editions.service
+
+[Service]
+Type=oneshot
+User=jralf
+WorkingDirectory=/home/jralf/news-digest
+ExecStartPre=+/usr/local/bin/mode-news
+ExecStart=/home/jralf/news-digest/scripts/lab_editions.sh
+ExecStopPost=+/usr/local/bin/mode-voice
+TimeoutStartSec=8h

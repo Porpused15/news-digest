@@ -20,9 +20,7 @@ quoted in the body.
 Output: compare/out/bias-<run>.md
 """
 import argparse
-import difflib
 import json
-import re
 import sys
 from pathlib import Path
 
@@ -31,31 +29,9 @@ sys.path.insert(0, str(ROOT))
 import editions_run as e  # noqa: E402
 import prefilter  # noqa: E402
 
-PROMPT = Path(__file__).parent / "prompts" / "bias.txt"
+from coverage import BODY_CHARS, SCHEMA, ask, encoders, own_contested  # noqa: E402,F401
+
 CHUNK = 4  # stories per call
-BODY_CHARS = 5000  # of a saved body: the lead and most of the reporting, without crowding the context
-SAME_TEXT = 0.85  # description similarity above which two articles are one encoder (wire copy)
-
-CLAIM = {"type": "object", "properties": {
-    "text": {"type": "string"}, "voice": {"type": "string", "enum": ["attributed", "own"]},
-    "contested": {"type": "boolean"}}, "required": ["text", "voice", "contested"]}
-ARTICLE = {"type": "object", "properties": {
-    "id": {"type": "integer"}, "kind": {"type": "string", "enum": ["news", "opinion", "analysis"]},
-    "lead": {"type": "string"}, "claims": {"type": "array", "items": CLAIM},
-    "loaded": {"type": "array", "items": {"type": "string"}},
-    "sources": {"type": "array", "items": {"type": "object", "properties": {
-        "name": {"type": "string"}, "primary": {"type": "boolean"}}, "required": ["name", "primary"]}}},
-    "required": ["id", "kind", "lead", "claims", "loaded", "sources"]}
-SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "items": {"type": "object", "properties": {
-    "story": {"type": "integer"}, "articles": {"type": "array", "items": ARTICLE},
-    "facts": {"type": "array", "items": {"type": "object", "properties": {
-        "fact": {"type": "string"}, "ids": {"type": "array", "items": {"type": "integer"}}},
-        "required": ["fact", "ids"]}}},
-    "required": ["story", "articles", "facts"]}}}, "required": ["stories"]}
-
-
-def own_contested(a):
-    return [c for c in a["claims"] if c["voice"] == "own" and c["contested"]]
 
 
 def any_primary(a):
@@ -103,11 +79,6 @@ PAIRS = [
 ]
 
 
-def ask(url, payload):
-    prompt = PROMPT.read_text(encoding="utf-8").format(stories=json.dumps(payload, ensure_ascii=False))
-    return e.qwen(url, prompt, SCHEMA, temperature=0.2)
-
-
 def pairs(url, repeat):
     payload = [{"story": n, "articles": [{"id": 1, "outlet": "Outlet A", "title": t1, "description": d1},
                                          {"id": 2, "outlet": "Outlet B", "title": t2, "description": d2}]}
@@ -126,25 +97,6 @@ def pairs(url, repeat):
     lines += [f"| {trait} | {h}/{repeat} |" for (trait, *_), h in zip(PAIRS, hits)]
     print("\n".join(lines[4:]), flush=True)
     return lines
-
-
-def encoders(arts):
-    """Union articles whose text is near-identical: one wire story carried by several outlets."""
-    parent = {a["id"]: a["id"] for a in arts}
-
-    def root(x):
-        while parent[x] != x:
-            x = parent[x]
-        return x
-    norm = {a["id"]: re.sub(r"\W+", " ", f"{a['title']} {a['description']}".lower()) for a in arts}
-    for i, a in enumerate(arts):
-        for b in arts[i + 1:]:
-            if difflib.SequenceMatcher(None, norm[a["id"]], norm[b["id"]]).ratio() > SAME_TEXT:
-                parent[root(b["id"])] = root(a["id"])
-    groups = {}
-    for a in arts:
-        groups.setdefault(root(a["id"]), []).append(a["id"])
-    return list(groups.values())
 
 
 def coverage(run, url, scopes, limit, lang, bodies=False, stories=None, passes=1):

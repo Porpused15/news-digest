@@ -1,13 +1,15 @@
 # Daily editions: NEWS mode on (Qwen4, voice off), Canada and US runs as jralf, voice mode back on
 # (even after a failure). The "+" runs only the two mode scripts (scripts/modes/mode) with full
 # privileges, so no sudo prompt.
-#   sudo cp systemd/news-editions.* /etc/systemd/system/ && sudo systemctl daemon-reload
+#   sudo cp systemd/news-editions.* systemd/news-lab.service /etc/systemd/system/ && sudo systemctl daemon-reload
 #   sudo systemctl enable --now news-editions.timer
 # Run now:  sudo systemctl start news-editions      Log:  journalctl -u news-editions
 [Unit]
 Description=News digest editions (DeepSeek sorts, Qwen4 groups and writes, pushed to GitHub)
 Wants=network-online.target
 After=network-online.target
+# then the lab editions (news-lab.service), which take as long as they take
+OnSuccess=news-lab.service
 
 [Service]
 Type=oneshot

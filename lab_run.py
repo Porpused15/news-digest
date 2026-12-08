@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""The lab editions: the morning run's stories, read again with no deadline, for the Lab app.
+
+It fetches nothing new and sorts or groups nothing: it takes the day's run (runs/<date>/ or
+runs/us-<date>/, written by editions_run.py) and
+1. rewrites the summaries with the candidate prompts, when prompts/editions/next/ (or next/us/ for the
+   US) has a write.txt; otherwise keeps the run's own text;
+2. fetches the bodies of the articles in stories with two or more outlets, where the outlets allow it
+   (bodies.py; kept in the run folder, never published);
+3. reads how each of those stories was covered (coverage.py): per article its lead, the contested
+   claims it makes in its own voice, loaded words and sources; per story the facts only one source
+   has, the outlets that ran the same text, and the same reading of our own summary;
+4. publishes it all to editions-lab/ (editions-lab-us/), in the main editions' format plus "coverage".
+
+    python3 lab_run.py --country ca --qwen http://127.0.0.1:8094 --push
+"""
+import argparse
+import json
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
+from pathlib import Path
+
+import editions_run as e
+import prefilter
+
+ROOT = Path(__file__).resolve().parent
+OUT = {"ca": "editions-lab", "us": "editions-lab-us"}
+
+
+def candidate_prompts(code):
+    folder = ROOT / "prompts" / "editions" / "next" / ("us" if code == "us" else "")
+    return folder if (folder / "write.txt").exists() else None
+
+
+def rewrite(items, stories, langs, url, source_first):
+    """Every story written again with e.CFG.prompts: in its articles' language first, then translated
+    (as editions_run.py --source-first), or in each language directly."""
+    for st in stories:
+        st["text"], st["names"] = {}, {}
+    if source_first and len(langs) > 1:
+        src = [e.source_lang(items, st, langs) for st in stories]
+        with ThreadPoolExecutor(len(langs)) as pool:
+            list(pool.map(lambda lang: e.write(items, [s for s, x in zip(stories, src) if x == lang], lang, url), langs))
+        for lang in langs:
+            for other in langs:
+                todo = [s for s, x in zip(stories, src) if x == other != lang and other in s["text"]]
+                if todo:
+                    e.write(items, todo, lang, url, source=other)
+    else:
+        for lang in langs:
+            e.write(items, stories, lang, url)
+
+
+def read_coverage(items, stories, url, bodies, workers):
+    """st["coverage"] for each story with two or more outlets, one story per call, calls side by side."""
+    import coverage
+    multi = [st for st in stories if len({items[i]["outlet"] for i in st["ids"]}) >= 2 and st.get("text")]
+    print(f"Reading coverage of {len(multi)} stories ...", flush=True)
+
+    def one(st):
+        lang = "en" if "en" in st["text"] else next(iter(st["text"]))
+        headline, summary, _ = st["text"][lang]
+        p = coverage.payload_for(0, items, st, headline, summary, bodies)
+        ans = next(iter(coverage.ask(url, [p])), None)
+        if ans:
+            st["coverage"] = coverage.story_coverage(items, st, p, ans, bodies)
+        return bool(ans)
+    t = time.monotonic()
+    with ThreadPoolExecutor(workers) as pool:
+        done = sum(pool.map(one, multi))
+    print(f"  {done} of {len(multi)} read ({round(time.monotonic() - t)} s)", flush=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--country", choices=["ca", "us"], default="ca")
+    ap.add_argument("--date", help="the run's date (default: today)")
+    ap.add_argument("--qwen", metavar="URL", default="http://127.0.0.1:8094")
+    ap.add_argument("--no-bodies", action="store_true", help="read leads only")
+    ap.add_argument("--keep-text", action="store_true", help="don't rewrite, even with candidate prompts")
+    ap.add_argument("--workers", type=int, default=e.QWEN_PARALLEL)
+    ap.add_argument("--push", action="store_true")
+    a = ap.parse_args()
+    e.configure(a.country)
+    date = a.date or datetime.now(e.CFG.tz).strftime("%Y-%m-%d")
+    run_dir = ROOT / "runs" / (date if e.CFG.id == "canada" else f"{e.CFG.id}-{date}")
+    files = sorted(run_dir.glob("stories-*.json"))
+    if not (run_dir / "articles.json").exists() or not files:
+        sys.exit(f"No run in {run_dir}: nothing for the lab.")
+    t0 = time.monotonic()
+    raw = json.loads((run_dir / "articles.json").read_text(encoding="utf-8"))["items"]
+    items = [it for it in raw if not prefilter.drop_reason(it, country=e.CFG.id)]  # what the run's ids refer to
+    stories = json.loads(files[-1].read_text(encoding="utf-8"))["stories"]
+    for st in stories:  # saved as JSON: notes keyed by strings, text as lists
+        st["text"] = {lang: (h, s, {int(k): v for k, v in notes.items()}) for lang, (h, s, notes) in st.get("text", {}).items()}
+    langs = list(e.CFG.languages)
+    regions = json.loads(e.CFG.regions_file.read_text(encoding="utf-8"))["regions"]
+    count = {}
+    for r in regions:
+        for p in r["provinces"]:
+            count[p] = count.get(p, 0) + 1
+    for r in regions:  # as editions_run.main
+        r["whole_province"] = r.get("whole_province") or (len(r["provinces"]) == 1 and count[r["provinces"][0]] == 1)
+    print(f"Lab {e.CFG.id} {date}: {len(stories)} stories from {files[-1].name}", flush=True)
+
+    prompts = None if a.keep_text else candidate_prompts(a.country)
+    if prompts:
+        e.CFG.prompts = prompts
+        print(f"Rewriting with {prompts.relative_to(ROOT)} ...", flush=True)
+        rewrite(items, stories, langs, a.qwen, source_first=len(langs) > 1)
+
+    bodies = {}
+    if not a.no_bodies:
+        import bodies as fetcher
+        path = run_dir / "bodies.json"
+        bodies = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        links = list(dict.fromkeys(items[i]["link"] for st in stories
+                                   if len({items[j]["outlet"] for j in st["ids"]}) >= 2 for i in st["ids"]))
+        print(f"Fetching bodies of {len(links)} articles ...", flush=True)
+        result, _ = fetcher.fetch(links, bodies)
+        path.write_text(json.dumps(bodies, ensure_ascii=False), encoding="utf-8")
+        print(f"  {sum(v == 'full' for v in result.values())} full texts", flush=True)
+
+    read_coverage(items, stories, a.qwen, bodies, a.workers)
+    (run_dir / "lab-stories.json").write_text(json.dumps({"stories": stories}, ensure_ascii=False, indent=1,
+                                                         default=list), encoding="utf-8")
+    e.CFG.out = ROOT / OUT[a.country]
+    note = ("Lab: " + (f"summaries from {prompts.relative_to(ROOT)}, " if prompts else "") +
+            ("coverage read from article bodies where outlets allow it" if bodies else "coverage read from leads"))
+    for lang in langs:
+        e.publish(date, items, stories, regions, [lang], len(items), note)
+        print(f"Published {e.CFG.out.name}/{date}/{lang} ({round(time.monotonic() - t0)} s)", flush=True)
+        if a.push:
+            e.git_push(date, lang, "qwen, lab")
+    print(f"Qwen: {e.USAGE['local_out']:,} tokens written")
+
+
+if __name__ == "__main__":
+    main()
