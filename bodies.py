@@ -18,7 +18,13 @@ FULL = 1500  # characters of extracted body that count as the article, not a tea
 
 
 def body(url):
-    status, raw = fetching.polite_get(url)
+    """(text, None), or (None, why not). A site that times out or drops the connection costs its
+    article's body, not the run (polite_get raises network errors; its other callers handle them)."""
+    import http.client
+    try:
+        status, raw = fetching.polite_get(url)
+    except (OSError, http.client.HTTPException) as e:  # URLError, TimeoutError, resets, SSL errors
+        return None, f"unreachable ({type(e).__name__})"
     if status != 200 or not raw:
         return None, f"HTTP {status}"
     text = trafilatura.extract(raw.decode("utf-8", "replace"), include_comments=False, include_tables=False,
