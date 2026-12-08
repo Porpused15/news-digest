@@ -1,0 +1,265 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "saskatoon",
+ "name": "Saskatoon & Northern Saskatchewan",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "Un rapport détaille la mort d'un homme en détention de la RCMP à La Ronge",
+   "summary": "L'équipe Saskatchewanoise d'enquête sur les incidents graves (Serious Incident Response Team) a publié son premier rapport sur la mort d'un homme de 57 ans en détention à la RCMP de La Ronge, le 2 décembre. La Serious Incident Response Team dit que l'homme était un résident d'un foyer pour sans-abri qui avait été arrêté pour ivresse publique.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Randi LaRocque",
+     "title": "Preliminary watchdog report details timeline of man's death in La Ronge RCMP custody",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/sirt-prelim-report-la-ronge-death-9.7451616?cmp=rss",
+     "angle": "Couvre la chronologie dans le rapport préliminaire.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.3593992,1747924749000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Preliminary watchdog report details timeline of death.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Serious Incident Response Team (SIRT)",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SIRT (police watchdog)"
+      ],
+      "lead_with": "SIRT released a report on the death of a man in RCMP custody in La Ronge.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Serious Incident Response Team (Saskatchewan)": 0.5,
+       "Royal Canadian Mounted Police": -0.54
+      },
+      "tilt_rel": {
+       "Serious Incident Response Team (Saskatchewan)": 0.0,
+       "Royal Canadian Mounted Police": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Rory MacLean",
+     "title": "La Ronge man who died in police custody was a shelter resident: SIRT",
+     "link": "https://www.ctvnews.ca/saskatoon/article/la-ronge-man-who-died-in-police-custody-was-a-shelter-resident-sirt/",
+     "angle": "Ajoute que l'homme était un résident d'un foyer ayant été arrêté pour ivresse publique.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/D5GQPRBIRVE4VB4V6SWQMTQNPM.png?auth=f92b928606e6a6a96aa0b87ed97a8e51963dd1280e3e884b328936bfc5abb327&smart=true&width=854&height=490",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Man who died in custody was a shelter resident.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Serious Incident Response Team (SIRT)",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SIRT (police watchdog)"
+      ],
+      "lead_with": "The man was a homeless shelter resident.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Serious Incident Response Team (Saskatchewan)": 0.5,
+       "Royal Canadian Mounted Police": -0.54
+      },
+      "tilt_rel": {
+       "Serious Incident Response Team (Saskatchewan)": 0.0,
+       "Royal Canadian Mounted Police": 0.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "SIRT released a report on the death of a man in RCMP custody in La Ronge.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 3,
+     "left_out": [],
+     "tilt": {
+      "Serious Incident Response Team (Saskatchewan)": 0.5,
+      "Royal Canadian Mounted Police": -0.54
+     },
+     "tilt_rel": {
+      "Serious Incident Response Team (Saskatchewan)": 0.0,
+      "Royal Canadian Mounted Police": 0.0
+     }
+    },
+    "only": [
+     {
+      "fact": "The man was 57 years old.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The death occurred on Dec. 2.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "SIRT's report is preliminary; a final report is expected within 90 days.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "La Ronge RCMP received a call about an intoxicated shelter resident who threatened people.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Two officers encountered the man seated in a wheelchair outside the shelter.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Officers arrested the man and placed him in a marked RCMP truck.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Officers found the man in medical distress after unloading him at the detachment.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "EMS was called and pronounced the man dead at approximately 8:23 p.m.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "SIRT will examine police conduct and circumstances surrounding the death.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "SIRT investigates civilian deaths after police interaction under the provincial Police Act.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The man died outside the La Ronge RCMP detachment.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "SIRT (police watchdog)",
+     "RCMP"
+    ],
+    "field_tilt": {
+     "Royal Canadian Mounted Police": -0.54,
+     "Serious Incident Response Team (Saskatchewan)": 0.5
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "saskatoon"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Saskatoon vendra le dernier terrain de premier plan de River Landing pour 10,75 M$",
+   "summary": "L'hôtel de ville de Saskatoon veut mettre en vente un terrain riverain de premier plan à River Landing pour 10,75 millions de dollars, même s'il n'a reçu aucune offre pour un lot adjacent affiché depuis deux ans à 10,5 millions de dollars.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Phil Tank",
+     "title": "Saskatoon poised to sell last prime River Landing parcel for $10.75M",
+     "link": "https://www.cbc.ca/news/canada/saskatoon/saskatoon-riversdale-river-landing-parcel-sale-city-development-planning-downtown-9.7449623?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/7fe1668a-d8a7-4299-9694-add384d5191b,1796500359747/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C264%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Une ville de la Saskatchewan examinera les centres d'accueil et les zones tampons",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "StarPhoenix",
+     "author": "",
+     "title": "City to discuss drop-in centres, buffer zones and anti-abortion flyers",
+     "link": "https://thestarphoenix.com/news/city-to-discuss-drop-in-centres-buffer-zones-and-anti-abortion-flyers/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thestarphoenix.com/wp-content/uploads/sites/3/2026/12/0614-news-drop-in-centre01_303676044.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  }
+ ]
+}

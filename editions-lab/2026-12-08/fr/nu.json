@@ -1,0 +1,219 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "nu",
+ "name": "Nunavut",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "RCMP saisissent 6 kg de cocaïne à Iqaluit, plus grosse saisie de l'histoire",
+   "summary": "RCMP disent avoir saisi six kilograms de cocaïne et 44 000 $ à Iqaluit, dans ce qu'ils décrivent comme la plus grosse saisie de stupéfiants de l'histoire du territoire, surpassant une saisie de cinq kilograms en août. Quatre personnes ont été accusées de trafic et de possession en vue du trafic; trois sont du Nunavut et une du Québec.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Iqaluit RCMP seize 6 kg of cocaine in what police say is the territory's biggest bust",
+     "link": "https://www.cbc.ca/news/canada/north/iqaluit-rcmp-seize-6-kg-of-cocaine-in-what-police-say-is-the-territory-s-biggest-bust-9.7451342?cmp=rss",
+     "angle": "CBC rapporte les accusations portées et l'origine des quatre accusés.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/cd075d5a-c523-4ca6-9423-f7039db9f1de,1796670862586/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C741%2C795%2C447%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "RCMP charge four people after cocaine seizure.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "RCMP",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Four people have been charged with trafficking and possession for trafficking.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "NNSL",
+     "author": "none",
+     "title": "Six kilograms of cocaine and $44,000 seized in Iqaluit by RCMP",
+     "link": "https://yellowknifer.com/2026/12/07/six-kilograms-of-cocaine-and-44000-seized-in-iqaluit-by-rcmp/",
+     "angle": "NNSL ajoute la saisie de 44 000 $ et le contexte sur la saisie d'août dernier.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Six kilograms of cocaine and $44,000 seized.",
+      "claims": [],
+      "loaded": [
+       "dope"
+      ],
+      "sources": [
+       {
+        "name": "Police release (Monday)",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Cpl. Ashley Daley, Nunavut RCMP",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "RCMP seized six kilograms of cocaine in Iqaluit.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "RCMP describe it as the largest drug bust in Nunavut's history.",
+     "lead_agree": 0,
+     "lead_of": 2,
+     "shared": 4,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "$44,000 in cash was seized alongside the cocaine.",
+      "outlets": [
+       "NNSL"
+      ]
+     },
+     {
+      "fact": "It surpasses a five-kilogram seizure made earlier in 2026.",
+      "outlets": [
+       "NNSL"
+      ]
+     },
+     {
+      "fact": "A 2024 Chevrolet Colorado pickup truck was also seized.",
+      "outlets": [
+       "NNSL"
+      ]
+     },
+     {
+      "fact": "The operation took place on Nov. 30.",
+      "outlets": [
+       "NNSL"
+      ]
+     },
+     {
+      "fact": "Charges have not yet been proven in court.",
+      "outlets": [
+       "NNSL"
+      ]
+     },
+     {
+      "fact": "Police have an active arrest warrant for Nowdlak.",
+      "outlets": [
+       "NNSL"
+      ]
+     },
+     {
+      "fact": "The investigation involved multiple RCMP units and Canada Post investigators.",
+      "outlets": [
+       "NNSL"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Une panne de courant prive des parties de Gjoa Haven d'électricité",
+   "summary": "Des parties de Gjoa Haven étaient toujours sans électricité lundi après une panne de courant touchant toute la collectivité, survenue dimanche à 16 h 38, selon une mise à jour de Qulliq Energy Corp sur sa page Facebook.",
+   "articles": [
+    {
+     "outlet": "Nunatsiaq News",
+     "author": "Nehaa Bimal",
+     "title": "Power outage leaves parts of Gjoa Haven without electricity overnight",
+     "link": "https://nunatsiaq.com/stories/article/power-outage-leaves-parts-of-gjoa-haven-without-electricity-overnight/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/12/A-14800.95_sidebar.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les Forces armées évaluent l'acheminement de générateurs à Rankin Inlet",
+   "summary": "Un Canadian Armed Forces a déclaré qu'un plan est en cours pour acheminer des équipements de générateurs par avion à Rankin Inlet, mais qu'il est trop tôt pour dire comment il prendra forme exactement.",
+   "articles": [
+    {
+     "outlet": "Nunatsiaq News",
+     "author": "Miriam Lafontaine",
+     "title": "‘Nothing firm yet’: Military assesses how to fly generators to Rankin Inlet",
+     "link": "https://nunatsiaq.com/stories/article/nothing-firm-yet-military-assesses-how-to-fly-generators-to-rankin-inlet/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/12/A-14800.95_sidebar.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Une rencontre à Iqaluit met les officiels de la Défense sur la défensive",
+   "summary": "Une femme d'Iqaluit a confronté une coronelle de l'Air Force lors d'un événement public, mettant les officiels de la Défense sur la défensive. Le reportage est publié en inuktitut.",
+   "articles": [
+    {
+     "outlet": "Nunatsiaq News",
+     "author": "Andrea",
+     "title": "ᐃᖃᓗᖕᓂ ᖁᙱᐊᖅᑐᑦ ᐃᓕᓯᕗᑦ ᓴᐳᔾᔨᔨᒃᑯᓐᓂᑦ ᐱᓕᕆᔨᕐᔪᐊᖑᔪᓂ ᐃᒻᒥᓂᒃ ᓴᐳᔾᔨᓯᒪᓂᕐᒧᑦ",
+     "link": "https://nunatsiaq.com/stories/article/iqaluit-audience-puts-defence-officials_inuk/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/12/DNDseession-secondary-officials_inuk-400x271.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

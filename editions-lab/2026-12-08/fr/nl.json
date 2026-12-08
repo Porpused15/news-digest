@@ -1,0 +1,740 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "nl",
+ "name": "Newfoundland and Labrador",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Travail",
+   "headline": "PAL Airlines et ses pilotes concluent un entente provisoire",
+   "summary": "PAL Airlines et le syndicat qui représente ses 190 pilotes ont conclu une entente contractuelle provisoire, évitant ainsi une grève possible avant la saison des voyages des Fêtes. L'entente doit encore être approuvée.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "PAL Airlines, pilots reach tentative deal to avert potential strike",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/pal-pilots-tentative-deal-9.7451045?cmp=rss",
+     "angle": "Précise le nombre de pilotes visés et indique que l'entente doit encore être approuvée.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f3f10c59-b8b7-450f-9548-95e6725038ae,1790105161289/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Tentative deal averts potential strike.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "PAL Airlines Facebook statement",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Conrad Reid",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Con O'Brien",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Laura Howells",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "PAL Airlines",
+       "PAL Airlines pilots"
+      ],
+      "lead_with": "The tentative deal averts a possible strike before the holiday travel season.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 8,
+      "left_out": [
+       "PAL Airlines is based in St. John's, Newfoundland and Labrador.",
+       "Porter Airlines pilots voted for a strike mandate."
+      ],
+      "tilt": {
+       "PAL Airlines": 0,
+       "Air Line Pilots Association": 0
+      },
+      "tilt_rel": {
+       "PAL Airlines": 0.25,
+       "Air Line Pilots Association": -0.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "PAL Airlines reaches tentative agreement with pilots, heading off possible strike",
+     "link": "https://globalnews.ca/news/12182125/pal-airlines-tentative-agreement-pilots/",
+     "angle": "Indique que l'entente survient avant la saison des voyages des Fêtes.",
+     "also_in": [
+      "The Globe and Mail",
+      "Toronto Star"
+     ],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/f32820d24d053ef18c9b1c962329c27bcae27f5d9ce4837119865e56bd54ae93_8a7692.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Tentative agreement averts possible strike.",
+      "claims": [
+       "The strike threat caused considerable anxiety in regions served by PAL."
+      ],
+      "loaded": [
+       "considerable anxiety"
+      ],
+      "sources": [
+       {
+        "name": "PAL Airlines statement",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Capt. Conrad Reid",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "ALPA news release",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "ALPA website",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Inuit Nunatsiavut government",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "PAL Airlines",
+       "PAL Airlines pilots"
+      ],
+      "lead_with": "The tentative deal averts a possible strike before the holiday travel season.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 7,
+      "left_out": [
+       "A round of conciliation ended Nov. 16 without resolution."
+      ],
+      "tilt": {
+       "PAL Airlines": 0,
+       "Air Line Pilots Association": 0
+      },
+      "tilt_rel": {
+       "PAL Airlines": 0.25,
+       "Air Line Pilots Association": -0.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "PAL Airlines et ses pilotes évitent la grève",
+     "link": "https://ici.radio-canada.ca/article/info/2305552/pal-airlines-pilotes-greve-entente",
+     "angle": "Fournit le contexte sur les opérations de PAL Airlines, basée à Saint-Jean, qui dessert plusieurs destinations dans l'Atlantique et au Québec.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/pal-airlines-quebec-maritime-transport-regional-42213.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "PAL Airlines and pilots avoid strike.",
+      "claims": [
+       "Federal conciliation ended Nov. 16 without significant progress in the union's view."
+      ],
+      "loaded": [
+       "Un soupir de soulagement (A sigh of relief)"
+      ],
+      "sources": [
+       {
+        "name": "PAL Airlines joint statement",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "ALPA news release",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "PAL Airlines",
+       "PAL Airlines pilots"
+      ],
+      "lead_with": "The tentative deal averts a possible strike before the holiday travel season.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 8,
+      "left_out": [
+       "Capt. Conrad Reid is chair of ALPA's PAL unit.",
+       "PAL flight attendants had already ratified a new collective agreement."
+      ],
+      "tilt": {
+       "PAL Airlines": -0.5,
+       "Air Line Pilots Association": 0.5
+      },
+      "tilt_rel": {
+       "PAL Airlines": -0.5,
+       "Air Line Pilots Association": 0.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "The tentative deal averts a possible strike before the holiday travel season.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 11,
+     "left_out": [
+      "PAL Airlines is based in St. John's, Newfoundland and Labrador.",
+      "Contract talks began in July 2025.",
+      "A round of conciliation ended Nov. 16 without resolution.",
+      "Pilots voted in favour of a strike mandate.",
+      "Capt. Conrad Reid is chair of ALPA's PAL unit.",
+      "PAL flight attendants had already ratified a new collective agreement.",
+      "Porter Airlines pilots voted for a strike mandate."
+     ],
+     "tilt": {
+      "PAL Airlines": 0,
+      "Air Line Pilots Association": 0
+     },
+     "tilt_rel": {
+      "PAL Airlines": 0.17,
+      "Air Line Pilots Association": -0.17
+     }
+    },
+    "only": [
+     {
+      "fact": "99% of eligible pilots voted; 99% supported the strike mandate.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Reid said the deal achieves significant gains on scheduling and pay.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "PAL pilots now have pay comparable to Porter and Air Canada Jazz.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Some passengers cancelled trips to avoid strike risk.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The band Irish Descendants cancelled Labrador shows due to strike risk.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The tentative agreement would deliver more pay and better conditions.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "A billboard in St. John's displayed a message from the pilots.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Nunatsiavut government worked on contingency plans for medical flights.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "ALPA is opening a strike centre in Toronto for Porter pilots.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "PAL operates Air Canada Express flights in eastern Canada.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The strike threat caused anxiety in Labrador communities with no other air travel.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Reid said pilots had worked under an outdated contract for too long.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The tentative agreement was announced Monday, Dec. 7.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Details of the tentative agreement have not been disclosed.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Porter pilots voted 93% in favour of a strike mandate on Dec. 4.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Porter pilots could be in a legal strike position from Dec. 14.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "PAL Airlines",
+     "PAL Airlines pilots"
+    ],
+    "field_tilt": {
+     "PAL Airlines": -0.17,
+     "Air Line Pilots Association": 0.17
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "La revue conclut que le nouveau Churchill River ne fait pas de TN l'principal bénéficiaire",
+   "summary": "Un trio de reviseurs chargés de réévaluer une entente hydroélectrique Churchill River a examiné le plus récent accord sur la table et a conclu qu'il ne garantit toujours pas que Terre-Neuve-et-Labrador soit un principal bénéficiaire des actifs hydroélectriques. La revue de la DCIA et de la CIIR recommande de donner au public un « rôle de premier plan ».",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Ashley Fitzpatrick",
+     "title": "New Churchill power deal does not overcome shortfalls of 2024, says committee that reviewed old deal",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/new-churchill-power-deal-does-not-overcome-shortfalls-of-2024-says-committee-that-reviewed-old-deal-9.7451730?cmp=rss",
+     "angle": "Détaille les conclusions des reviseurs sur les raisons pour lesquelles le plus récent accord ne fait pas de Terre-Neuve-et-Labrador un principal bénéficiaire.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/eaffad4b-b7d8-4667-92b7-edb55f167c75,1778950100421/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "New deal does not overcome shortfalls of 2024 deal",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Independent Review Committee (former members)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Michael Wilson (IRC member)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "John Hogan (Liberal Leader)",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Jim Dinn (NDP Leader)",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Radio-Canada",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [
+       "Radio-Canada"
+      ],
+      "sides_named": [
+       "Former Independent Review Committee members",
+       "Newfoundland and Labrador opposition parties"
+      ],
+      "lead_with": "New deal does not resolve IRC's central finding on provincial benefit.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Progressive Conservative Party of Newfoundland and Labrador": -0.92,
+       "Independent Review Committee (Churchill River)": 1.17,
+       "Liberal Party of Newfoundland and Labrador": 0
+      },
+      "tilt_rel": {
+       "Progressive Conservative Party of Newfoundland and Labrador": 1.33,
+       "Independent Review Committee (Churchill River)": -1.67,
+       "Liberal Party of Newfoundland and Labrador": 0.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Sara Strickland",
+     "title": "NL Will Not be Principal Beneficiary of Churchill River Assets Finds Review of DCIA, IRC Recommends Giving Public ‘Meaningful Say’",
+     "link": "https://vocm.com/2026/12/08/319183/",
+     "angle": "Met en lumière la recommandation de la revue, soit de donner au public un « rôle de premier plan ».",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/08/churchill-falls-infrastructure-nalcor.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "NL will not be principal beneficiary of Churchill River assets",
+      "claims": [
+       "Many concerns initially raised by the IRC remain unresolved.",
+       "Some issues were better addressed in the previous MOU than now."
+      ],
+      "loaded": [
+       "major weaknesses"
+      ],
+      "sources": [
+       {
+        "name": "Independent Review Committee (former members)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "John Hogan (Liberal Leader)",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Former Independent Review Committee members",
+       "Newfoundland and Labrador opposition parties"
+      ],
+      "lead_with": "Review concludes NL is not guaranteed to be principal beneficiary of hydro assets.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Progressive Conservative Party of Newfoundland and Labrador": -2.25,
+       "Independent Review Committee (Churchill River)": 2.84,
+       "Liberal Party of Newfoundland and Labrador": 0
+      },
+      "tilt_rel": {
+       "Progressive Conservative Party of Newfoundland and Labrador": -1.33,
+       "Independent Review Committee (Churchill River)": 1.67,
+       "Liberal Party of Newfoundland and Labrador": -0.33
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Review concluded NL is not a primary beneficiary of the hydro assets."
+     ],
+     "loaded": [],
+     "lead_with": "Review concludes NL is not guaranteed to be principal beneficiary of hydro assets.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 3,
+     "left_out": [
+      "Power sales are at a fixed price with CPI adjustment, no market link.",
+      "Liberal Leader Hogan questioned Wakeham's standing to sign final contracts."
+     ],
+     "tilt": {
+      "Progressive Conservative Party of Newfoundland and Labrador": 0,
+      "Independent Review Committee (Churchill River)": 1.84,
+      "Liberal Party of Newfoundland and Labrador": -1.39
+     },
+     "tilt_rel": {
+      "Progressive Conservative Party of Newfoundland and Labrador": 1.33,
+      "Independent Review Committee (Churchill River)": -0.17,
+      "Liberal Party of Newfoundland and Labrador": -1.17
+     }
+    },
+    "only": [
+     {
+      "fact": "Three former IRC members reassessed the new Churchill River power deal.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Review recommends giving the public a 'meaningful say' before final approval.",
+      "outlets": [
+       "VOCM"
+      ]
+     },
+     {
+      "fact": "Review covers the DCIA and the IRC's prior work.",
+      "outlets": [
+       "VOCM"
+      ]
+     },
+     {
+      "fact": "IRC was a three-person team led by former Emera president Chris Huskilson.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "PC government asked the IRC to review the 2024 memorandum of understanding.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "IRC is no longer an official entity but members gathered independently.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "New deal does not resolve IRC's central finding on provincial benefit.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "PC government claims deal offers more power; review says projects are optional for HQ.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Province would sign agreements before cost, size, feasibility of projects are known.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Briefing memo and discussion paper sent to House of Assembly members Monday.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hogan said premier has heard no negative feedback to his deal.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP Leader Dinn called attempts at a power deal a collective failure.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wakeham and Quebec Premier St-Pierre Plamondon scheduled to meet Monday.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "IRC found no meaningful improvement from previous MOU in several areas.",
+      "outlets": [
+       "VOCM"
+      ]
+     },
+     {
+      "fact": "NL gains little power after 2041 under the DCIA.",
+      "outlets": [
+       "VOCM"
+      ]
+     },
+     {
+      "fact": "Gull Island development remains in Hydro Quebec's hands.",
+      "outlets": [
+       "VOCM"
+      ]
+     },
+     {
+      "fact": "Churchill Falls upgrades are larger, uncertain, financed by CF(L)Co.",
+      "outlets": [
+       "VOCM"
+      ]
+     },
+     {
+      "fact": "51-year fixed price on power with no reopener clause.",
+      "outlets": [
+       "VOCM"
+      ]
+     },
+     {
+      "fact": "Hogan says DCIA proves why Wakeham blocked IRC members from speaking.",
+      "outlets": [
+       "VOCM"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Newfoundland and Labrador PC government",
+     "Former Independent Review Committee members",
+     "Newfoundland and Labrador opposition parties"
+    ],
+    "field_tilt": {
+     "Progressive Conservative Party of Newfoundland and Labrador": -1.58,
+     "Independent Review Committee (Churchill River)": 2.0
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Une avocate innue qualifie la conclusion de l'enquête « à saveur douce-amère »",
+   "summary": "L'avocate Jolene Ashini, qui a travaillé pour la Innu Nation lors de l'enquête sur la façon dont les innus du Labrador ont vécu et été touchés par le système de protection de l'enfance, a décrit la conclusion du rapport comme étant à saveur douce-amère. Elle espère que les 56 recommandations du rapport seront mises en œuvre pour rendre les enfants innus plus en sécurité.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Conclusion of Innu child welfare inquiry is ‘bittersweet,’ says Innu lawyer",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-inquiry-jolene-ashini-9.7451112?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1aedc966-1152-43e1-a595-9170686fbd36,1796664152733/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "La critique libérale de la santé dit que les soins à TN « dérivent vers le bas »",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "NL’s health care in a ‘downward spiral,’ says Liberal health critic",
+     "link": "https://thetelegram.com/news/health/nls-health-care-in-a-downward-spiral-says-liberal-health-critic/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2026/12/1020-tg-dl-health-centre_306117183.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Une respirathérapeute de TN vit « un cauchemar » après l'accès d'une collègue à son dossier médical",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "NL respiratory therapist living ‘a nightmare’ after colleague accessed her medical records",
+     "link": "https://thetelegram.com/news/health/nl-respiratory-therapist-living-a-nightmare-after-colleague-accessed-her-medical-records/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2026/12/1206-tg-debbie-blagdon-story-kg6672.tg_306677603.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un ancien procureuteur de Mike Murray critique la Commission de libération conditionnelle",
+   "summary": "L'ancien procureuteur de la Couronne Mike Murray affirme que la Commission de libération conditionnelle a « une attitude assez désinvolte envers le risque ». Il soutient que, dans les cas où un contrevenant est considéré comme présentant un risque élevé de récidive, comme dans l'affaire de Scott Gauthier, plus d'importance devrait être accordée à la sécurité publique.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Elizabeth Whitten",
+     "title": "Parole board has ‘fairly cavalier attitude towards risk,’ says retired N.L. Crown prosecutor",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/parole-scott-gauthier-mike-murray-9.7450724?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d602e93e-25ea-4c31-8a9f-66df619e9478,1796651955088/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C317%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "T.-N.-L. veut consulter davantage sur le remboursement des droits de scolarité",
+   "summary": "Un organisme représentant 25 000 étudiants accuse Saint-Jean de tarder à mettre en œuvre une promesse phare liée au remboursement des droits de scolarité.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Remboursement des droits de scolarité : T.-N.-L. veut consulter davantage",
+     "link": "https://ici.radio-canada.ca/article/info/2305487/remboursement-droits-scolarite-promesse-consultation",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paul-dinn-ministre-education.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

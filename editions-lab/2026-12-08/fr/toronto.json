@@ -1,0 +1,1633 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "toronto",
+ "name": "Greater Toronto Area",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Toronto déclare une éclosion de mpox après une hausse des cas",
+   "summary": "Toronto Public Health a déclaré une éclosion de mpox dans la ville après une hausse marquée des cas. L'agence de la santé exhorte les résidents admissibles à vérifier leur statut vaccinal et à compléter la série de deux doses du vaccin.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Mpox outbreak declared in Toronto due to 'significant' jump in cases: TPH",
+     "link": "https://www.cbc.ca/news/canada/toronto/toronto-public-health-mpox-outbreak-9.7451264?cmp=rss",
+     "angle": "Rapporte l'appel de Santé publique Toronto aux résidents admissibles de vérifier leur statut vaccinal et de compléter la série de deux doses.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/27193507-9a7f-496f-b0ca-f775871eab8b,1732405599975/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2577%2C1449%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mpox outbreak declared due to significant jump in cases",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Toronto Public Health",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dr. Michelle Murti",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Public Health Agency of Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 13,
+      "left_out": [
+       "Confirmed cases have topped 100"
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto public health declares mpox outbreak as 113 cases confirmed since september",
+     "link": "https://www.thestar.com/news/gta/toronto-public-health-declares-mpox-outbreak-as-113-cases-confirmed-since-september/article_99ddf8da-91a8-45e0-8bf9-114969fc67ca.html",
+     "angle": "Rapporte 113 cas confirmés depuis le mois de septembre.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "TPH declares outbreak; 113 cases confirmed since September",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Toronto Public Health",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dr. Michelle Murti",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Public Health Ontario",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 16,
+      "left_out": [
+       "Cases have reached volumes not seen since mpox was introduced to Canada in 2022",
+       "Over 2,300 mpox cases in Canada since 2022 with no associated deaths",
+       "No specific treatment exists to prevent mpox; vaccination is the best prevention",
+       "Two strains exist: clade I and clade II; Toronto seeing local transmission of clade I",
+       "Vaccine is free and available to eligible people, including those without an Ontario health card",
+       "Confirmed cases have topped 100"
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Toronto déclare une éclosion de mpox après une hausse marquée des cas",
+     "link": "https://ici.radio-canada.ca/article/info/2305644/eclosion-mpox-toronto-cliniques-vaccination",
+     "angle": "Reportage en français citant 113 cas confirmés et 6 hospitalisations depuis le 1er septembre.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mpox-cellule-microscope-variole-virus.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Toronto declares mpox outbreak after marked rise in cases",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Santé publique Toronto",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dr. Michelle Murti",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Agence de la santé publique du Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "La Presse canadienne",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [
+       "CBC News",
+       "The Canadian Press"
+      ],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 14,
+      "left_out": [
+       "113 confirmed mpox cases and six hospitalizations in Toronto since Sept. 1",
+       "Two strains exist: clade I and clade II; Toronto seeing local transmission of clade I",
+       "Confirmed cases have topped 100"
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Chris Fox",
+     "title": "Mpox outbreak declared in Toronto",
+     "link": "https://www.ctvnews.ca/toronto/article/mpox-outbreak-declared-in-toronto/",
+     "angle": "Brève sur la déclaration de l'éclosion.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/EQFCBMAPWMOPL3KDKUTDXPG52Y.jpg?auth=a3456d4955982792850087e608bc66c86e9f912dd790350941613ab1fcc4ba69&smart=true&width=1400&height=1012",
+     "image_credit": "Graham Hughes",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mpox outbreak declared in Toronto",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 16,
+      "left_out": [
+       "TPH urges eligible residents to check vaccination status and complete two-dose series",
+       "113 confirmed mpox cases and six hospitalizations in Toronto since Sept. 1",
+       "TPH is hosting pop-up vaccination clinics over the next two weeks",
+       "Dr. Michelle Murti is Toronto's medical officer of health",
+       "Cases have reached volumes not seen since mpox was introduced to Canada in 2022",
+       "Gay, bisexual and other men who have sex with men are the most affected group",
+       "Mpox spreads through close contact with skin lesions, body fluids, respiratory secretions, or contaminated items",
+       "Over 2,300 mpox cases in Canada since 2022 with no associated deaths",
+       "Mpox has circulated in Canada since 2022 amid a global outbreak from central and west Africa",
+       "No specific treatment exists to prevent mpox; vaccination is the best prevention",
+       "Two strains exist: clade I and clade II; Toronto seeing local transmission of clade I",
+       "Vaccine is free and available to eligible people, including those without an Ontario health card",
+       "Symptoms include rash, fever, swollen lymph nodes, headache, muscle aches, fatigue",
+       "Confirmed cases have topped 100"
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Mpox outbreak declared in Toronto as number of confirmed cases top 100",
+     "link": "https://www.theglobeandmail.com/canada/toronto/article-toronto-mpox-outbreak/",
+     "angle": "Explique comment se propage le mpox, par contact rapproché avec des lésions cutanées, des fluides corporels ou des sécrétions respiratoires.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/IS6VSYSJORGM3PMS2WXTGEWC6Q.jpg?auth=74d29ec39d1da445a8a9d00310a3752c4edd456f6a237bea9de86c40f582eff4&smart=true&width=3000&height=2169",
+     "image_credit": "Graham Hughes",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mpox outbreak declared as cases top 100",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Toronto Public Health",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 15,
+      "left_out": [
+       "The declaration followed a rise in mpox cases",
+       "TPH urges eligible residents to check vaccination status and complete two-dose series",
+       "113 confirmed mpox cases and six hospitalizations in Toronto since Sept. 1",
+       "TPH is hosting pop-up vaccination clinics over the next two weeks",
+       "Dr. Michelle Murti is Toronto's medical officer of health",
+       "Cases have reached volumes not seen since mpox was introduced to Canada in 2022",
+       "Gay, bisexual and other men who have sex with men are the most affected group",
+       "Over 2,300 mpox cases in Canada since 2022 with no associated deaths",
+       "Mpox has circulated in Canada since 2022 amid a global outbreak from central and west Africa",
+       "No specific treatment exists to prevent mpox; vaccination is the best prevention",
+       "Two strains exist: clade I and clade II; Toronto seeing local transmission of clade I",
+       "Vaccine is free and available to eligible people, including those without an Ontario health card",
+       "Symptoms include rash, fever, swollen lymph nodes, headache, muscle aches, fatigue"
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Mpox outbreak declared in toronto as number of confirmed cases tops 100",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/mpox-outbreak-declared-in-toronto-as-number-of-confirmed-cases-tops-100/article_b4c4e3fb-f20b-5c35-a2d5-08bd7529b4bc.html",
+     "angle": "Brève sur la déclaration de l'éclosion.",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mpox outbreak declared as confirmed cases top 100",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Toronto Public Health",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Public Health Agency of Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 14,
+      "left_out": [
+       "Dr. Michelle Murti is Toronto's medical officer of health",
+       "Cases have reached volumes not seen since mpox was introduced to Canada in 2022",
+       "Gay, bisexual and other men who have sex with men are the most affected group",
+       "Vaccine is free and available to eligible people, including those without an Ontario health card"
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+     "lead_agree": 6,
+     "lead_of": 6,
+     "shared": 16,
+     "left_out": [
+      "113 confirmed mpox cases and six hospitalizations in Toronto since Sept. 1",
+      "TPH is hosting pop-up vaccination clinics over the next two weeks",
+      "Dr. Michelle Murti is Toronto's medical officer of health",
+      "Cases have reached volumes not seen since mpox was introduced to Canada in 2022",
+      "Gay, bisexual and other men who have sex with men are the most affected group",
+      "Mpox spreads through close contact with skin lesions, body fluids, respiratory secretions, or contaminated items",
+      "Over 2,300 mpox cases in Canada since 2022 with no associated deaths",
+      "Mpox has circulated in Canada since 2022 amid a global outbreak from central and west Africa",
+      "No specific treatment exists to prevent mpox; vaccination is the best prevention",
+      "Two strains exist: clade I and clade II; Toronto seeing local transmission of clade I",
+      "Vaccine is free and available to eligible people, including those without an Ontario health card",
+      "Symptoms include rash, fever, swollen lymph nodes, headache, muscle aches, fatigue",
+      "Confirmed cases have topped 100"
+     ]
+    },
+    "only": [
+     {
+      "fact": "TPH previously warned of a rise in cases in early October when 14 infections were recorded",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Toronto had 41 confirmed cases in 2026 vs. 118 in the same period in 2025; 158 total in 2025",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Ontario's previous mpox outbreak was declared over in December 2022",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Cases show a sudden and sharp rise; increase among people living downtown",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "toronto",
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Les libéraux arrachent Brantford-Brant-Sud, conservent Scarborough North",
+   "summary": "La candidate libérale Joy O'Donnell a remporté la élection partielle dans Brantford-Brant-Sud, arrachant le siège fédéral aux Conservatives, tandis que les libéraux ont conservé Scarborough North lors de deux élections partielles fédérales tenues en Ontario lundi soir. L'ancienne conseillère scolaire Toronto District School Board James Li a été élu dans Scarborough North.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Travis Fortnum, Jeffery Tram",
+     "title": "Liberal Joy O'Donnell wins in Brantford-Brant South, taking federal seat from Conservatives",
+     "link": "https://www.cbc.ca/news/canada/hamilton/brantford-brant-south-byelection-winner-9.7451758?cmp=rss",
+     "angle": "Projection de la CBC sur la victoire de O'Donnell à Brantford-Brant-Sud.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/fedc691f-606f-435c-b295-c289e5cfebef,1796703248039/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C324%2C3936%2C2214%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "O'Donnell wins Brantford-Brant South, taking seat from Conservatives",
+      "claims": [
+       "O'Donnell stood to gain from a centre-right vote split",
+       "Conservative party directed all negative campaign messaging at Carrol",
+       "Brantford is among most vulnerable cities to American tariffs"
+      ],
+      "loaded": [
+       "controversial appointment",
+       "bristled"
+      ],
+      "sources": [
+       {
+        "name": "Joy O'Donnell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kevin Davis",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Dave Carrol",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Pierre Poilievre",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Julie Damato",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Carrie Hill",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Julie Simmons, University of Guelph",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "CBC News party sources",
+        "primary": false,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "Conservative Party of Canada",
+       "Independent candidate Dave Carrol"
+      ],
+      "lead_with": "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 15,
+      "left_out": [
+       "Liberals retained Scarborough North in Ontario byelection",
+       "James Li, former TDSB trustee, elected in Scarborough North",
+       "Li acknowledged a shooting in the riding hours before polls closed",
+       "Prime Minister Mark Carney congratulated Li on X",
+       "Li faced four candidates in Scarborough North byelection",
+       "Scarborough North has been a Liberal stronghold since 2015",
+       "Li promised to fight alongside Carney for resident safety"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -2.39,
+       "Conservative Party of Canada": 0.63,
+       "Dave Carrol": 1.67
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -1.8,
+       "Conservative Party of Canada": 3.2,
+       "Dave Carrol": -1.4
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Meredith Bond",
+     "title": "Liberals flip seat in Brantford-Brant South, retain Scarborough North in Ontario federal byelections",
+     "link": "https://toronto.citynews.ca/2026/12/07/polls-close-for-federal-byelections-in-ontario/",
+     "angle": "Traite des deux élections partielles, avec O'Donnell en tête à 44 % et les détails de son discours de victoire.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals flip Brantford-Brant South, retain Scarborough North",
+      "claims": [
+       "Byelection was poised as a test for Poilievre"
+      ],
+      "loaded": [
+       "handily"
+      ],
+      "sources": [
+       {
+        "name": "Joy O'Donnell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kevin Davis",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "James Li",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "Conservative Party of Canada"
+      ],
+      "lead_with": "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 14,
+      "left_out": [
+       "Brock won more than 52% of the vote in 2025 federal election",
+       "Brantford-Brant South has been a Conservative stronghold for nearly 20 years",
+       "O'Donnell was banking on Prime Minister Mark Carney's popularity",
+       "O'Donnell ran in 2025 general election, securing 41% of the vote",
+       "This was one of six federal byelections held Monday"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 0.61,
+       "Conservative Party of Canada": -1.37,
+       "Dave Carrol": 0.67
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 1.8,
+       "Conservative Party of Canada": 0.8,
+       "Dave Carrol": -2.6
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Joanna Lavoie",
+     "title": "Liberals retain Scarborough North stronghold, former TDSB trustee James Li heading to Ottawa",
+     "link": "https://www.ctvnews.ca/toronto/article/liberals-retain-scarborough-north-stronghold-former-tdsb-trustee-james-li-heading-to-ottawa/",
+     "angle": "Rapporte la victoire de James Li dans Scarborough North et la déclaration de la course par CTV.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LPIWCORRKZA4ZJH2WCJX2RF4VA.jpg?auth=d2436b1c8dbd0210d7c197f275d1bf86eea646ae40b5e389283e09236c3558e2&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals retain Scarborough North stronghold",
+      "claims": [],
+      "loaded": [
+       "stronghold"
+      ],
+      "sources": [
+       {
+        "name": "CTV News",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Liberals retained Scarborough North in Ontario byelection",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 26,
+      "left_out": [
+       "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+       "O'Donnell took the seat from the Conservatives",
+       "Byelections held Monday night in Ontario",
+       "O'Donnell had 44.5% of the vote with nearly all polls counted",
+       "Conservative candidate Kevin Davis had 34.5% of the vote",
+       "Independent Dave Carrol had 15.9% of the vote",
+       "O'Donnell is president of local chamber of commerce and financial planner",
+       "Byelection called after Conservative MP Larry Brock resigned in September",
+       "Brock won more than 52% of the vote in 2025 federal election",
+       "Brantford-Brant South has been a Conservative stronghold for nearly 20 years",
+       "Poilievre appointed Davis as candidate rather than holding local nomination contest",
+       "Carrol ran as independent after being passed over for nomination",
+       "Davis thanked Poilievre in concession speech",
+       "Davis said residents want relief from cost of groceries and housing",
+       "Davis said residents want federal government to crack down on crime",
+       "Davis said residents want immigration levels reflecting housing and healthcare capacity",
+       "O'Donnell was banking on Prime Minister Mark Carney's popularity",
+       "O'Donnell ran in 2025 general election, securing 41% of the vote",
+       "This was one of six federal byelections held Monday",
+       "Li acknowledged a shooting in the riding hours before polls closed",
+       "Prime Minister Mark Carney congratulated Li on X",
+       "Li faced four candidates in Scarborough North byelection",
+       "Scarborough North has been a Liberal stronghold since 2015",
+       "Li promised to fight alongside Carney for resident safety"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -2.73,
+       "Conservative Party of Canada": -1.71,
+       "Dave Carrol": 4.33
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -2.21,
+       "Conservative Party of Canada": 0.39,
+       "Dave Carrol": 1.79
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Élections partielles fédérales : doublé libéral en Ontario",
+     "link": "https://ici.radio-canada.ca/article/info/2305739/brantford-brant-sud-scarborough-nord-partielles",
+     "angle": "Sommaire en français du doublé libéral.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/joy-odonnell-brantford-brant-sud.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberal double in Ontario byelections",
+      "claims": [
+       "O'Donnell campaigned on Carney's popularity",
+       "O'Donnell benefited from division on the right",
+       "O'Donnell avoided saying what position she'd take if conservative voters' interests conflict with Ottawa"
+      ],
+      "loaded": [
+       "doublé",
+       "raflé",
+       "château fort",
+       "imposer",
+       "bastion",
+       "Aucune surprise"
+      ],
+      "sources": [
+       {
+        "name": "Mark Carney (X post)",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Joy O'Donnell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "James Li",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Toronto Police",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [
+       "CBC News"
+      ],
+      "sides_named": [
+       "Liberal Party of Canada"
+      ],
+      "lead_with": "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 21,
+      "left_out": [
+       "O'Donnell had 44.5% of the vote with nearly all polls counted",
+       "Conservative candidate Kevin Davis had 34.5% of the vote",
+       "Independent Dave Carrol had 15.9% of the vote",
+       "O'Donnell is president of local chamber of commerce and financial planner",
+       "Byelection called after Conservative MP Larry Brock resigned in September",
+       "Brock won more than 52% of the vote in 2025 federal election",
+       "Brantford-Brant South has been a Conservative stronghold for nearly 20 years",
+       "Davis thanked Poilievre in concession speech",
+       "Davis said residents want relief from cost of groceries and housing",
+       "Davis said residents want federal government to crack down on crime",
+       "Davis said residents want immigration levels reflecting housing and healthcare capacity",
+       "O'Donnell ran in 2025 general election, securing 41% of the vote",
+       "This was one of six federal byelections held Monday"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 3.61,
+       "Conservative Party of Canada": -6.37,
+       "Dave Carrol": 2.67
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 5.4,
+       "Conservative Party of Canada": -5.2,
+       "Dave Carrol": -0.2
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Brantford Expositor",
+     "author": "",
+     "title": "Joy O’Donnell leads local Liberals to federal election victory for first time since 2008",
+     "link": "https://www.brantfordexpositor.ca/news/joy-odonnell-leads-local-liberals-to-federal-election-victory-for-first-time-since-2008/",
+     "angle": "Souligne que la victoire est la première fédérale des libéraux locaux depuis 2008.",
+     "also_in": [],
+     "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/1210-br-joy-odonnell-.br_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "O'Donnell leads Liberals to first Brantford victory since 2008",
+      "claims": [
+       "Brantford-Brant South was considered most important of six byelections",
+       "It's unclear how O'Donnell's win will affect Poilievre's leadership"
+      ],
+      "loaded": [
+       "dominated",
+       "elated",
+       "swept"
+      ],
+      "sources": [
+       {
+        "name": "Joy O'Donnell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kevin Davis",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Mekayel Omier, U of T Young Liberals",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Arielle Kayabaga, Liberal MP",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "Conservative Party of Canada"
+      ],
+      "lead_with": "First time Liberals won Brantford-Brant South since 2008",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 22,
+      "left_out": [
+       "Liberals retained Scarborough North in Ontario byelection",
+       "James Li, former TDSB trustee, elected in Scarborough North",
+       "Byelections held Monday night in Ontario",
+       "O'Donnell had 44.5% of the vote with nearly all polls counted",
+       "Conservative candidate Kevin Davis had 34.5% of the vote",
+       "Independent Dave Carrol had 15.9% of the vote",
+       "Poilievre appointed Davis as candidate rather than holding local nomination contest",
+       "Carrol ran as independent after being passed over for nomination",
+       "Davis thanked Poilievre in concession speech",
+       "Davis said residents want relief from cost of groceries and housing",
+       "Davis said residents want federal government to crack down on crime",
+       "Davis said residents want immigration levels reflecting housing and healthcare capacity",
+       "Li acknowledged a shooting in the riding hours before polls closed",
+       "Prime Minister Mark Carney congratulated Li on X",
+       "Li faced four candidates in Scarborough North byelection",
+       "Scarborough North has been a Liberal stronghold since 2015",
+       "Li promised to fight alongside Carney for resident safety"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 0,
+       "Conservative Party of Canada": -2.37,
+       "Dave Carrol": 2.67
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 0.6,
+       "Conservative Party of Canada": -0.4,
+       "Dave Carrol": -0.2
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Cp newsalert liberals defeat conservatvies in brantford brant south byelection",
+     "link": "https://www.thestar.com/news/ontario/cp-newsalert-liberals-defeat-conservatvies-in-brantford-brant-south-byelection/article_dfba8c04-e018-53b3-86a4-0eae5983cf38.html",
+     "angle": "Brève sur la victoire libérale à Brantford-Brant-Sud.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals defeat Conservatives in Brantford-Brant South byelection",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 26,
+      "left_out": [
+       "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+       "O'Donnell took the seat from the Conservatives",
+       "Liberals retained Scarborough North in Ontario byelection",
+       "James Li, former TDSB trustee, elected in Scarborough North",
+       "Byelections held Monday night in Ontario",
+       "O'Donnell had 44.5% of the vote with nearly all polls counted",
+       "Conservative candidate Kevin Davis had 34.5% of the vote",
+       "Independent Dave Carrol had 15.9% of the vote",
+       "O'Donnell is president of local chamber of commerce and financial planner",
+       "Byelection called after Conservative MP Larry Brock resigned in September",
+       "Brock won more than 52% of the vote in 2025 federal election",
+       "Brantford-Brant South has been a Conservative stronghold for nearly 20 years",
+       "Poilievre appointed Davis as candidate rather than holding local nomination contest",
+       "Carrol ran as independent after being passed over for nomination",
+       "Davis thanked Poilievre in concession speech",
+       "Davis said residents want relief from cost of groceries and housing",
+       "Davis said residents want federal government to crack down on crime",
+       "Davis said residents want immigration levels reflecting housing and healthcare capacity",
+       "O'Donnell was banking on Prime Minister Mark Carney's popularity",
+       "O'Donnell ran in 2025 general election, securing 41% of the vote",
+       "This was one of six federal byelections held Monday",
+       "Li acknowledged a shooting in the riding hours before polls closed",
+       "Prime Minister Mark Carney congratulated Li on X",
+       "Li faced four candidates in Scarborough North byelection",
+       "Scarborough North has been a Liberal stronghold since 2015",
+       "Li promised to fight alongside Carney for resident safety"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -4.06,
+       "Conservative Party of Canada": -1.04,
+       "Dave Carrol": 5.0
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -3.8,
+       "Conservative Party of Canada": 1.2,
+       "Dave Carrol": 2.6
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+     "lead_agree": 4,
+     "lead_of": 6,
+     "shared": 26,
+     "left_out": [
+      "O'Donnell had 44.5% of the vote with nearly all polls counted",
+      "Conservative candidate Kevin Davis had 34.5% of the vote",
+      "Independent Dave Carrol had 15.9% of the vote",
+      "O'Donnell is president of local chamber of commerce and financial planner",
+      "Byelection called after Conservative MP Larry Brock resigned in September",
+      "Brock won more than 52% of the vote in 2025 federal election",
+      "Brantford-Brant South has been a Conservative stronghold for nearly 20 years",
+      "Poilievre appointed Davis as candidate rather than holding local nomination contest",
+      "Carrol ran as independent after being passed over for nomination",
+      "Davis thanked Poilievre in concession speech",
+      "Davis said residents want relief from cost of groceries and housing",
+      "Davis said residents want federal government to crack down on crime",
+      "Davis said residents want immigration levels reflecting housing and healthcare capacity",
+      "O'Donnell was banking on Prime Minister Mark Carney's popularity",
+      "O'Donnell ran in 2025 general election, securing 41% of the vote",
+      "This was one of six federal byelections held Monday",
+      "Li acknowledged a shooting in the riding hours before polls closed",
+      "Prime Minister Mark Carney congratulated Li on X",
+      "Li faced four candidates in Scarborough North byelection",
+      "Scarborough North has been a Liberal stronghold since 2015",
+      "Li promised to fight alongside Carney for resident safety"
+     ],
+     "tilt": {
+      "Liberal Party of Canada": -1.39,
+      "Conservative Party of Canada": -2.37,
+      "Dave Carrol": 3.67
+     },
+     "tilt_rel": {
+      "Liberal Party of Canada": -0.5,
+      "Conservative Party of Canada": -0.33,
+      "Dave Carrol": 0.83
+     }
+    },
+    "only": [
+     {
+      "fact": "O'Donnell stood to gain from a centre-right vote split",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Dave Carrol had been seeking nomination and was endorsed by Brock",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Brantford is among most vulnerable Canadian cities to American tariffs",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Conservative party directed negative campaign messaging at Carrol",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Conservative party sent letter saying 'A vote for Carrol is a vote for the Liberal'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Carrol said his campaign brought questions about democracy into national conversation",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Conservatives had lost all six byelections held before Monday",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Brantford-Brant South byelection was considered most important of six",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "It was unclear how O'Donnell's win would affect Poilievre's leadership",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "O'Donnell earned 27,032 votes in 2025, placing second to Brock",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "Brock won re-election in 2025 with 34,501 votes",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "O'Donnell served as director of Grand Erie Public Health Board",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "O'Donnell is a member of Rotary Club of Brantford",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "O'Donnell said her campaign was boosted by Carney's popularity",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "James Li has 72% of vote in Scarborough North with almost all polls reporting",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Shaun Chen resigned after injuries left him with significant health issues",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Chen has since been elected to represent Scarborough North at municipal level",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Liberals picked up seat in Saint-Hyacinthe–Bagot–Acton in Quebec",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Liberals had not won Saint-Hyacinthe–Bagot–Acton since 1984",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Conservatives retained seat in Saskatchewan's Yorkton-Mellville",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "NDP held Rosemont–La Petite-Patrie and Laurier–Sainte-Marie in Quebec",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "First time Liberals won Brantford-Brant South since 2008",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "Li won Scarborough North easily against Conservative, NDP, Green, and centrist candidates",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Shooting near Finch East and Sandhurst Circle forced temporary closure of a polling station",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A man was shot and hospitalized in indeterminate condition",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "O'Donnell avoided saying what position she'd take if conservative voters' interests conflict with Ottawa",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Carrol had support of two former Conservative MPs in seeking open nomination",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Li has MBA from Schulich School of Business and is a CPA",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Li has eight years experience as school trustee in Toronto",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Liberals won Scarborough-Sud-Ouest and University-Rosedale in April, Beaches-East York in August",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mekayel Omier, U of T Young Liberals member, campaigned in Brantford",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "Liberal MP Arielle Kayabaga said people are happy with Prime Minister's agenda",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "Julie Simmons, U of Guelph political science professor, said O'Donnell win shows Carney is popular",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Carrie Hill voted motivated by concerns over Bill C-39 and impact on Indigenous communities",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "O'Donnell celebrated win at Piper Arms pub in Brantford",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Davis served as Brantford mayor for eight years",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Carrol was a longtime Conservative party volunteer and pastor",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Poilievre spent considerable time campaigning in the riding",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "O'Donnell promised to represent all citizens including conservative-leaning voters",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Li arrived in Canada in 1996",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Liberal Party of Canada",
+     "Conservative Party of Canada",
+     "Independent candidate Dave Carrol"
+    ],
+    "field_tilt": {
+     "Conservative Party of Canada": -2.04,
+     "Dave Carrol": 2.84,
+     "Liberal Party of Canada": -0.83
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "hamilton-niagara",
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un policier de Toronto inculpé après une collision blessant gravement un homme",
+   "summary": "L'organisme de surveillance policière de l'Ontario, la Special Investigations Unit, dit qu'un policier de Toronto a été inculpé de conduite dangereuse causant des lésions corporelles après une collision impliquant deux voitures en mai qui a gravement blessé un homme de 72 ans à Scarborough.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Toronto police officer charged after 2-car collision leaves man, 72, with serious injuries: SIU",
+     "link": "https://www.cbc.ca/news/canada/toronto/collision-siu-scarborough-9.7451194?cmp=rss",
+     "angle": "Détaille l'inculpation de conduite dangereuse d'un véhicule causant des lésions corporelles.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.3837448,1698949852000/full/max/0/default.jpg?im=Crop%2Crect%3D%281516%2C397%2C1748%2C983%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Officer charged after collision leaving man seriously injured.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Special Investigations Unit",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SIU and injured man"
+      ],
+      "lead_with": "A Toronto police officer has been charged.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "Toronto Police Services Board": -1.0,
+       "Special Investigations Unit of Ontario": 1.01
+      },
+      "tilt_rel": {
+       "Toronto Police Services Board": 0.0,
+       "Special Investigations Unit of Ontario": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Joshua McGinnis",
+     "title": "Toronto police officer charged following May collision that seriously injured 72-year-old man",
+     "link": "https://www.ctvnews.ca/toronto/article/toronto-police-officer-charged-following-may-collision-that-seriously-injured-72-year-old-man/",
+     "angle": "Souligne que la collision a eu lieu à Scarborough et que la Special Investigations Unit a jugé qu'il y avait des motifs raisonnables d'inculper.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/7CW24KU3HJAWBNZJH7QDB2ZQ2Y.jpeg?auth=3208207b6ac5992824256b0243075f51a33dbebb332231d2d277771b1c808b4a&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Officer charged following collision that seriously injured man.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Special Investigations Unit",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SIU and injured man"
+      ],
+      "lead_with": "A Toronto police officer has been charged.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 4,
+      "left_out": [
+       "The collision involved two cars."
+      ],
+      "tilt": {
+       "Toronto Police Services Board": -1.0,
+       "Special Investigations Unit of Ontario": 1.01
+      },
+      "tilt_rel": {
+       "Toronto Police Services Board": 0.0,
+       "Special Investigations Unit of Ontario": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Toronto cop charged after man was seriously injured in collision watchdog",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/toronto-cop-charged-after-man-was-seriously-injured-in-collision-watchdog/article_38d0c474-4bd2-5d9a-b77e-f97e1d7d2abb.html",
+     "angle": "Brève sur l'inculpation.",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Toronto cop charged after man seriously injured in collision.",
+      "claims": [],
+      "loaded": [
+       "cop"
+      ],
+      "sources": [
+       {
+        "name": "Special Investigations Unit",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SIU and injured man"
+      ],
+      "lead_with": "A Toronto police officer has been charged.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 4,
+      "left_out": [
+       "The SIU announced the charge."
+      ],
+      "tilt": {
+       "Toronto Police Services Board": -1.0,
+       "Special Investigations Unit of Ontario": 1.01
+      },
+      "tilt_rel": {
+       "Toronto Police Services Board": 0.0,
+       "Special Investigations Unit of Ontario": 0.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "A Toronto police officer has been charged.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 5,
+     "left_out": [],
+     "tilt": {
+      "Toronto Police Services Board": -1.0,
+      "Special Investigations Unit of Ontario": 1.01
+     },
+     "tilt_rel": {
+      "Toronto Police Services Board": 0.0,
+      "Special Investigations Unit of Ontario": 0.0
+     }
+    },
+    "only": [
+     {
+      "fact": "The charge is dangerous operation of a vehicle causing bodily harm.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The collision took place in Scarborough.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The SIU found reasonable grounds to lay the charge.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Toronto Police Services Board",
+     "SIU and injured man"
+    ],
+    "field_tilt": {
+     "Special Investigations Unit of Ontario": 1.01,
+     "Toronto Police Services Board": -1.0
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Un rapport interne : la structure de gestion de la TTC ralentit les décisions",
+   "summary": "Une évaluation interne obtenue par CBC News conclut que la TTC a du mal à prendre des décisions rapidement et supporte des coûts administratifs plus élevés en raison de sa façon d'être organisée. Le document soulève aussi des inquiétudes sur la manière dont l'agence de transport fonctionne plus largement.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Isaac Callan",
+     "title": "Management structure at TTC leading to slow decisions, higher costs, internal report reveals",
+     "link": "https://www.cbc.ca/news/canada/toronto/ttc-internal-problems-assessment-9.7445537?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/432214f1-d0aa-4a0f-a7b4-317b861348af,1796248665447/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4096%2C2304%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Le LRT de Finch après un an : ce qui a changé, ce qui manque",
+   "summary": "Cela fait un an que le LRT a ouvert sur Finch West, avec une vitesse que certains ont jugée exaspérante. Le journaliste Haydn Watters de la CBC a emprunté la ligne pour savoir ce qui s'est amélioré, ce qui manque encore et les leçons apprises pour l'ensemble du réseau de transport de Toronto.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "The Finch LRT started super slow. One year in, has it finally sped up?",
+     "link": "https://www.cbc.ca/player/play/9.7451511?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ee2391ce-5835-4caf-8c07-cb5a2cbf021e,1796677525590/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Des impayés croissants sur des hypothèques à risque à Toronto",
+   "summary": "Les impayés d'hypothèques privées augmentent rapidement dans les régions de Toronto et de Hamilton, selon The Globe and Mail.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Shane Dingman",
+     "title": "Toronto has a growing pocket of risky mortgages with overdue payments",
+     "link": "https://www.theglobeandmail.com/business/article-toronto-has-a-growing-pocket-of-risky-mortgages-with-overdue-payments/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/M2EE5X3RSNF4NL4EAOC52E7TLM.JPG?auth=fdac4fb446d489cb863e7282e9c4979cb0fb3d1b618a7b520a7327095fa9d4eb&smart=true&width=7338&height=4892",
+     "image_credit": "Chris Young"
+    }
+   ],
+   "regions": [
+    "toronto",
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Toronto en tête pour les logements de jardin et de ruelle",
+   "summary": "Les suites de jardin et les logements de ruelle représentent une part croissante des nouvelles habitations à Toronto, selon des données nouvellement rendues publiques.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Joshua Freeman",
+     "title": "Toronto leading province in growth of laneway and garden homes",
+     "link": "https://www.ctvnews.ca/toronto/article/toronto-leading-province-in-growth-of-laneway-and-garden-homes/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/IRIDE7DXGXUBAP423HPGOR2UPU.jpg?auth=42604854055684539c3fdb7e8ae1a90aa5763ecf16f743585e8b45438292b949&smart=true&width=800&height=450",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un nouveau centre chirurgical à Toronto vise des heures gagnées",
+   "summary": "Un hôpital de l'est de Toronto a commencé à effectuer certaines procédures ambulatoires dans une clinique externe, une mesure qui, selon lui, pourrait libérer près de 4000 heures par temps chirurgical par an pour des chirurgies plus complexes.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Alex Arsenych",
+     "title": "A new surgical centre in Toronto’s east end aims to free up thousands of hours of operating room time",
+     "link": "https://www.ctvnews.ca/toronto/article/a-new-surgical-centre-in-torontos-east-end-aims-to-free-up-thousands-of-hours-of-operating-room-time/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/474DDQKJ3BCTBLPXWETRWGBBAA.jpeg?auth=54d53f7aa63d1bbc4cd78e9df221f59f55f83cc689f28dbf2cbd31ff43d8a998&smart=true&width=4032&height=3024",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Les travailleurs communautaires sonnent l'alarme à Queen et Bathurst",
+   "summary": "Des travailleurs de proximité et des commerçants disent que les problèmes de toxicomanie et d'itinérance à l'intersection de Queen et de Bathurst se sont aggravés depuis la fermeture du site de consommation supervisée du coin. CBC News a suivi une équipe qui répondait aux surdoses et qui tentait d'atténuer la souffrance.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Haydn Watters",
+     "title": "Why community support workers are sounding the alarm about addiction at Toronto's Queen and Bathurst",
+     "link": "https://www.cbc.ca/news/canada/toronto/overdose-drug-queen-bathurst-9.7442169?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/fb259608-be63-4961-8973-3548daaafc73,1796666216184/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C371%2C4183%2C2352%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Une conseillère de North York veut renommer un centre communautaire",
+   "summary": "Une conseillère de North York veut renommer un centre communautaire en l'honneur de sa prédécesseuse John Filion, selon le Toronto Star.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Why a north york councillor wants to rename a community centre after her beloved predecessor john filion",
+     "link": "https://www.thestar.com/news/gta/why-a-north-york-councillor-wants-to-rename-a-community-centre-after-her-beloved-predecessor-john-filion/article_0f177347-c6e4-4268-8325-f750d89ab16d.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Femme d'Oakville disparue depuis 98 ans, vue en janvier 2022",
+   "summary": "Une femme de 98 ans d'Oakville est disparue depuis janvier 2022, selon le Hamilton Spectator.",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Missing oakville woman 98 last seen in january 2022",
+     "link": "https://www.thespec.com/news/missing-oakville-woman-98-last-seen-in-january-2022/article_5682922a-bbe7-576c-8b8e-139b50c9f1e3.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Déni de recomptage dans la course serrée du Clarington district 1",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Recount denied in tight clarington ward 1 race",
+     "link": "https://www.thepeterboroughexaminer.com/news/recount-denied-in-tight-clarington-ward-1-race/article_64b4d997-d1d6-5e20-82bb-dc4ed4a4255f.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Quatre garçons de Durham portés disparus cet automne, la police craint",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Four durham boys have gone missing this fall police fear some were lured far from home",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/four-durham-boys-have-gone-missing-this-fall-police-fear-some-were-lured-far-from-home/article_d30a5835-230f-5864-8d6e-56c2c0c4b82e.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Le terroriste néonazi Kristoffer Nippak restera en prison en attente d'appel",
+   "summary": "Le Torontois Kristoffer Nippak, identifié comme terroriste néonazi, avait demandé vendredi à résider chez ses parents en attendant l'audition de son appel. Sa demande a été refusée et il demeurera en prison.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le terroriste néonazi Kristoffer Nippak restera en prison en attendant son appel",
+     "link": "https://ici.radio-canada.ca/article/info/2305664/terrorisme-neonazi-proces-nippak-atomwaffen",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/terrorisme-neonazi-proces-nippak-atowaffen-division-98385.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  }
+ ]
+}

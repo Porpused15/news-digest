@@ -1,0 +1,234 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "ns",
+ "name": "Nova Scotia",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les factures d'électricité augmenteront de 6,5 % au Nova Scotia en janvier",
+   "summary": "Les tarifs de l'électricité augmenteront de 6,5 % au Nova Scotia en janvier. Halifax Examiner rapporte que le Conseil de l'énergie a rejeté un argument voulant que les actionnaires de Nova Scotia Power devraient payer pour la fermeture des centrales au charbon.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Jonathan MacInnis",
+     "title": "Nova Scotians prepare for an additional electricity rate hike",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/nova-scotians-prepare-for-an-additional-electricity-rate-hike/",
+     "angle": "Aperçu général de l'augmentation des tarifs touchant les Néo-Écossais.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/MLW6XGB3LNC7PF3KTHDNPS2HXQ.jpeg?auth=259713752e3403a94a187e5481807f2d1df7983129636c5a2d0dc4741e41d3b8&smart=true&width=4032&height=2268",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Nova Scotians bracing for rate hike",
+      "claims": [],
+      "loaded": [
+       "bracing"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Many Nova Scotians are bracing for a rate hike on their power bills.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Nova Scotia Power": 0,
+       "Nova Scotia Energy Board": 0,
+       "Ratepayers facing higher bills": 0
+      },
+      "tilt_rel": {
+       "Nova Scotia Power": 0.33,
+       "Nova Scotia Energy Board": 0.33,
+       "Ratepayers facing higher bills": -0.67
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Halifax Examiner",
+     "author": "Jennifer Henderson",
+     "title": "Power bills to rise 6.5% in January",
+     "link": "https://www.halifaxexaminer.ca/economy/energy/power-bills-to-rise-6-5-in-january/",
+     "angle": "Détaille la décision du Conseil de l'énergie de rejeter la responsabilité des actionnaires pour la fermeture des centrales au charbon.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.halifaxexaminer.ca/wp-content/uploads/2026/10/Point-Tupper-generating-station-1-1.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Rate increase of 6.5% in January",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Nova Scotia electricity rates are set to increase by 6.5% in January.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Nova Scotia Power": 0,
+       "Nova Scotia Energy Board": 0,
+       "Ratepayers facing higher bills": 0.67
+      },
+      "tilt_rel": {
+       "Nova Scotia Power": -0.33,
+       "Nova Scotia Energy Board": -0.33,
+       "Ratepayers facing higher bills": 0.67
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Nova Scotia electricity rates are set to increase by 6.5% in January.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Nova Scotia Power": 0,
+      "Nova Scotia Energy Board": 0,
+      "Ratepayers facing higher bills": 0.67
+     },
+     "tilt_rel": {
+      "Nova Scotia Power": -0.17,
+      "Nova Scotia Energy Board": -0.17,
+      "Ratepayers facing higher bills": 0.34
+     }
+    },
+    "only": [
+     {
+      "fact": "Nova Scotia electricity rates are set to increase by 6.5% in January.",
+      "outlets": [
+       "Halifax Examiner"
+      ]
+     },
+     {
+      "fact": "The Energy Board rejected an argument that Nova Scotia Power shareholders should pay for coal plant closures.",
+      "outlets": [
+       "Halifax Examiner"
+      ]
+     },
+     {
+      "fact": "Many Nova Scotians are bracing for a rate hike on their power bills.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Nova Scotia Power and its shareholders",
+     "Energy Board",
+     "Ratepayers facing higher bills"
+    ],
+    "field_tilt": {
+     "Ratepayers facing higher bills": 0.34
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Santé",
+   "headline": "Nova Scotia fait face à une pénurie d'hygiénistes dentaires",
+   "summary": "Le Nova Scotia fait face à une pénurie d'hygiénistes dentaires même si le nombre de praticiens augmente. Des personnes du secteur disent à CBC News que la pénurie est causée par un plus grand nombre de patients du Canadian Dental Care Plan, la croissance de la population et le vieillissement de la main-d'œuvre.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Frances Willick",
+     "title": "N.S. grapples with dental hygienist shortage despite rising number of practitioners",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/n-s-grapples-with-dental-hygienist-shortage-despite-rising-number-of-practitioners-9.7450658?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7165535,1796666433206/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4185%2C2354%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Une entreprise québécoise plus proche de l'hydrogène commercial le long de Cobequid",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Quebec company closer to producing commercial hydrogen along Nova Scotia’s Cobequid fault system",
+     "link": "https://halifaxherald.com/business/local-business/quebec-qimc-commercial-hydrogen-cobequid-fault-system/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/tch-1811-qimc1_306621227.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Tina Northrup de East Coast Environmental Law sur les changements proposés aux évaluations",
+   "summary": "Tina Northrup de East Coast Environmental Law discute des changements proposés aux processus d'évaluation environnementale, disant que les changements ne semblent pas accorder assez d'attention à la préservation des protections existantes et sont si concentrés sur l'accélération que tout le reste passe à la trappe.",
+   "articles": [
+    {
+     "outlet": "Halifax Examiner",
+     "author": "Joan Baxter",
+     "title": "The ABCs of environmental assessments (EAs) with Tina Northrup of East Coast Environmental Law",
+     "link": "https://www.halifaxexaminer.ca/environment/the-abcs-of-environmental-assessments-eas-with-tina-northrup-of-east-coast-environmental-law/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.halifaxexaminer.ca/wp-content/uploads/2026/11/20261107-13-No-Data-Centre-please-sign-raincoat_5876-scaled.jpg?fit=1024%2C768&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le NDP du NS exige des mises à jour sur les projets de santé",
+   "summary": "Le chef de l'opposition officielle du Nova Scotia exige que le gouvernement provincial fournisse aux collectivités des mises à jour sur l'état des projets d'infrastructure de santé promis.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Michael Gorman",
+     "title": "N.S. NDP calls for more information about promised health-care projects",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/ndp-claudia-chender-health-care-hospitals-michelle-thompson-cobequid-new-waterford-9.7451154?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/6e467594-0980-4083-86a3-20d24309bda0,1796665558143/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

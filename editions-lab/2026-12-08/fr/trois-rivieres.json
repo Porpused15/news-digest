@@ -1,0 +1,177 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "trois-rivieres",
+ "name": "Trois-Rivières, Mauricie & Centre-du-Québec",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les audiences publiques du BAPE sur TES Canada débutent lundi",
+   "summary": "Les audiences publiques du Bureau d'audiences publiques sur l'environnement pour le projet de TES Canada commencent lundi, avec une forte mobilisation citoyenne à Sainte-Thècle où 550 personnes suivaient la première séance. Le ministre de l'Environnement a également prolongé les audiences de deux mois.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les audiences publiques du BAPE pour le projet de TES Canada débutent lundi",
+     "link": "https://ici.radio-canada.ca/article/info/2305406/audiences-bape-tes-projet-mauricie",
+     "angle": "Cadre général du mandat du BAPE pour le projet Mauricie.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/la-semaine-verte-eoliennes-terres-agricoles-hydro-quebec-39402.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Forte mobilisation citoyenne pour la première audience du BAPE à Sainte-Thècle",
+     "link": "https://ici.radio-canada.ca/article/info/2305768/premiere-soiree-bape-projet-mauricie",
+     "angle": "Forte participation citoyenne à la première audience à Sainte-Thècle.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/audiences-publiques-bape-tes-canada-jour-1-83125.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les audiences du BAPE sur TES Canada prolongées de deux mois",
+     "link": "https://ici.radio-canada.ca/article/info/2305513/projet-tes-canada-audiences-calendrier",
+     "angle": "Prolongation des audiences de deux mois décidée par le ministre de l'Environnement.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/eolienne-capchat-gaspesie-parc-eolien-52212.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Hausse des taxes foncières à Nicolet et Drummondville",
+   "summary": "Pour la première fois en au moins 10 ans, la hausse des taxes foncières à Nicolet dépasse les 3 %, atteignant 4,5 %. À Drummondville, le contribuable moyen payera 138 $ de plus que l'an dernier, la ville ayant adopté un budget de 203,1 M$ pour 2027, soit 9,3 % de plus qu'en 2026.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Hausse de taxes foncières de 4,5 % à Nicolet",
+     "link": "https://ici.radio-canada.ca/article/info/2305638/budget-municipal-nicolet-entretien-infrastructures-taxes-foncieres",
+     "angle": "Détails sur la hausse de 4,5 % à Nicolet, record en au moins une décennie.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hotel-ville-municipalite-nicolet.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le contribuable moyen payera 138$ en taxes de plus que l’an dernier à Drummondville",
+     "link": "https://ici.radio-canada.ca/article/info/2305601/budget-2027-drummondville-taxes",
+     "angle": "Budget de Drummondville pour 2027 et impact de 138 $ par contribuable.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hotel-ville-drummondville-71650.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Des fonds d'Hydro-Québec pour plus de logements à La Tuque",
+   "summary": "Un fonds municipal sera soutenu par des fonds d'Hydro-Québec pour financer la construction de nouveaux logements à La Tuque.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des fonds d’Hydro-Québec pour plus de logements à La Tuque",
+     "link": "https://ici.radio-canada.ca/article/info/2305629/financement-logements-hydro-quebec-la-tuque",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logements-la-tuque-hydro-quebec-financement-92017.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "La police de Trois-Rivières vérifie pneus d'hiver et facultés affaiblies",
+   "summary": "La police de Trois-Rivières effectue des vérifications auprès des automobilistes pour s'assurer qu'ils ont leurs pneus d'hiver et que leurs facultés ne sont pas affaiblies.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Pneus d’hiver et alcool au volant, la police aux aguets",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10829540/pneus-hiver-et-alcool-au-volant-police-aux-aguets",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/police-verification-pneus-hiver-conforme.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "La réfection de la route 361 à Batiscan suscite des commentaires",
+   "summary": "Des utilisateurs de la route 361 à Sainte-Geneviève-de-Batiscan commentent les améliorations apportées à cette route.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Est-ce que la réfection de la route 361 a été suffisante à Batiscan?",
+     "link": "https://ici.radio-canada.ca/article/info/2305460/refection-route-361-batiscan-securite",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/courbe-route-361-batiscan-travaux.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Plus de cartes d'embarquement au CSS du Cemin-du-Roy",
+   "summary": "La 3e phase d'implantation des cartes d'embarquement touche 87 des 220 autobus du Centre de services scolaire du Cemin-du-Roy.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Encore plus de cartes d’embarquement au CSS du Cemin-du-Roy",
+     "link": "https://ici.radio-canada.ca/article/info/2305641/projet-carte-embarquement-autobus-scolaire",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/autobus-ecoles-dsfne-chauffeur-conducteur-scolaire.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  }
+ ]
+}

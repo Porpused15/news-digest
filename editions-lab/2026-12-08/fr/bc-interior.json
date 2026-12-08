@@ -1,0 +1,89 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "bc-interior",
+ "name": "Okanagan, Kamloops & Kootenays",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Sept blessés dans un accident d'autobus sur la Trans-Canada près de Revelstoke",
+   "summary": "Sept passagers ont été blessés et extraits d'un autocar accidenté sur la route Trans-Canada près de Revelstoke le 7 décembre. L'industrie des transports a exprimé sa tristesse au sujet de l'incident.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "none",
+     "title": "7 injured passengers rescued from Trans-Canada Highway bus crash near Revelstoke",
+     "link": "https://vicnews.com/2026/12/07/7-injured-passengers-rescued-from-trans-canada-highway-bus-crash-near-revelstoke/",
+     "angle": "",
+     "also_in": [
+      "Nanaimo News Bulletin"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Lake Country économise 1 M $ sur un projet d'eaux usées",
+   "summary": "La District of Lake Country dit avoir économisé 1 million de dollars en terminant un projet d'infrastructure d'eaux usées avec son propre personnel plutôt qu'avec des contractants. La municipalité a installé un deuxième tuyau d'égout sous pression, plus grand, entre la station de relevage de la Lodge Rd. et l'usine de traitement des eaux usées.",
+   "articles": [
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Lake Country saves $1M on wastewater infrastructure project (Lake Country)",
+     "link": "https://www.castanet.net/news/Lake-Country/640379/Lake-Country-saves-1M-on-wastewater-infrastructure-project",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Logement et accessibilité à Kelowna insuffisants, selon le portrait",
+   "summary": "Des décennies après Man in Motion World Tour de Rick Hansen, les personnes ayant des défis d'accessibilité à Kelowna se battent encore pour un logement abordable auquel elles peuvent avoir accès et des quartiers qu'elles peuvent parcourir.",
+   "articles": [
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Kelowna housing, neighbourhood accessibility falls short of what's needed (Kelowna)",
+     "link": "https://www.castanet.net/news/Kelowna/640369/Kelowna-housing-neighbourhood-accessibility-falls-short-of-what-s-needed",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "peterborough",
+ "name": "Peterborough, Kawarthas & Northumberland",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "La police de Peterborough propose une hausse de 5,96 % du budget pour 2027",
+   "summary": "La police de Peterborough propose une demande budgétaire nette révisée de 43,75 millions de dollars pour 2027, soit une hausse de 5,96 %. Cela représente environ 402 000 $ de moins que la hausse de 6,9 % prévue au budget préliminaire de la ville. Le conseil de police doit examiner la demande le 8 décembre.",
+   "articles": [
+    {
+     "outlet": "kawarthaNOW",
+     "author": "Bruce Head",
+     "title": "Peterborough police proposing 5.96% operating budget increase for 2027",
+     "link": "https://kawarthanow.com/2026/12/07/peterborough-police-proposing-5-96-operating-budget-increase-for-2027/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "peterborough"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "The Mount Community Centre présente ses plans pour la propriété de la rue Argyle à Peterborough",
+   "summary": "The Mount Community Centre a tenu une porte ouverte le samedi pour présenter les plans concernant sa propriété de la rue Argyle à Peterborough, y compris 50 à 60 logements et des locataires du secteur de la santé. Le centre a également présenté une campagne de financement pour 2027 visant à améliorer l'accessibilité sur le site.",
+   "articles": [
+    {
+     "outlet": "kawarthaNOW",
+     "author": "Bethan Bates, Local Journalism Initiative Reporter",
+     "title": "The Mount Community Centre in Peterborough shares its plans for Argyle Street property",
+     "link": "https://kawarthanow.com/2026/12/07/the-mount-community-centre-in-peterborough-shares-its-plans-for-argyle-street-property/",
+     "angle": "Détaille les plans présentés lors de la porte ouverte, y compris le nombre de logements, les locataires du secteur de la santé et la campagne de financement de 2027 pour l'accessibilité.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Open house sharing plans for Argyle Street property",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Steve Kylie",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Rhonda Gilchrist",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "John Tinlin",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Michael Eamon",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The Mount Community Centre held a Saturday open house for its Argyle Street property.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "The mount community centre hosts open house in peterborough",
+     "link": "https://www.thepeterboroughexaminer.com/news/the-mount-community-centre-hosts-open-house-in-peterborough/article_4ac2054e-0bdf-5085-857e-c42648bf4910.html",
+     "angle": "Couverture de l'événement de porte ouverte en soi.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Open house hosted by The Mount Community Centre",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The Mount Community Centre held a Saturday open house for its Argyle Street property.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "The Mount Community Centre held a Saturday open house for its Argyle Street property.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "The Mount Community Centre held a Saturday open house for its Argyle Street property.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Plans include 50 to 60 apartments at the Argyle Street property.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Plans include healthcare tenants at the Argyle Street property.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "A 2027 fundraising campaign is planned for accessibility improvements.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The Mount acquired 780 Argyle Street about a year ago.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Rhonda Gilchrist is executive director of The Mount, appointed June.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Gilchrist previously worked at United Way Peterborough & District for nearly nine years.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Mayor Michael Eamon gave a land acknowledgement at the event.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Steve Kylie is board chair and founding member of The Mount.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Former mayor Jeff Leal supported the purchase of the Argyle Street property.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The Mount owns the former Mount St. Joseph at 1545 Monaghan Road since 2013.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The Monaghan Road property was the Sisters of St. Joseph motherhouse since 1895.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "PPRN purchased the Monaghan Road property in August 2013 and transferred it to The Mount.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The Mount's mission is to relieve poverty through non-profit housing and community facilities.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The Mount renovated the Monaghan convent into 79 occupied residential units.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The Argyle Street building is 115,000 square feet on six acres.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The building was Nicholls Civic Hospital from 1889 until 1951.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Eastern Pentecostal Bible College owned the property from 1951 to 2010.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Trent University used part of the building for Traill College Annex from 2003.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The annex closed in 2024.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The building has 139 dormitory bedrooms and two staff apartments.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Plan is to convert 139 dormitory bedrooms into 50-60 self-contained apartments.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The Mount is also speaking with groups interested in communal dormitory-style accommodation.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "There is no set timeline for completing and renting all proposed apartments.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The Mount relies on charitable donations and grants, not core government funding.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Rowan Tree Children's School is currently a tenant at the Argyle Street property.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "BGC Kawarthas signed a 10-year lease in January 2026 for the annex building.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Peterborough Family Health Team expected to sign a lease in January 2027.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The space would house the Connect Clinic.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Commercial tenant rent will help fund construction of affordable apartments.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "peterborough"
+   ]
+  }
+ ]
+}

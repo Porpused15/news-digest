@@ -1,0 +1,304 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "saint-john",
+ "name": "Saint John & Southern New Brunswick",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Logement",
+   "headline": "Des résidents de St. Stephen s'opposent au projet de logement abordable",
+   "summary": "Plus de 250 résidents ont assisté à une rencontre communautaire organisée par Neighbourhood Works, un organisme sans but lucratif local, au Centre communautaire de la rue Victoria, au sujet d'un projet de logement abordable proposé dans un quartier résidentiel. Plusieurs résidents s'opposaient au projet.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Ian Curran",
+     "title": "Non-profit's proposal for new low income housing in St. Stephen faces opposition",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/st-stephen-community-meeting-sees-public-backlash-9.7451216?cmp=rss",
+     "angle": "Met l'accent sur le nombre de résidents présents et leur opposition au projet.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/297a580d-d269-48a0-bdcb-b77d85c226fb,1796666000623/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C515%2C4032%2C2268%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Non-profit's housing proposal faces community opposition.",
+      "claims": [],
+      "loaded": [
+       "controversial shelter",
+       "packed"
+      ],
+      "sources": [
+       {
+        "name": "Jim Stuart",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "David Whittingham",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Zack Chute",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "David Hickey",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Steve Backman",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Neighbourhood Works (non-profit proposing housing)",
+       "St. Stephen residents opposing the project"
+      ],
+      "lead_with": "Many residents were opposed to the project.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Neighbourhood Works": -1.0,
+       "St. Stephen residents": 1.0
+      },
+      "tilt_rel": {
+       "Neighbourhood Works": -1.0,
+       "St. Stephen residents": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Avery MacRae",
+     "title": "Neighbourhood Works hosts lively information session for new N.B. housing development",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/neighbourhood-works-hosts-lively-information-session-for-new-nb-housing-development/",
+     "angle": "Décrit la salle comble et le ton de la séance d'information.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/ENMZ5YJ3QVFKXBYLJ4MMM4HGWM.jpeg?auth=0e3abc5d22bc94d44479ea545b861ee7b10bb8fe463006caabb2dd08aa2d5338&smart=true&width=4032&height=2268",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Lively information session for proposed housing development.",
+      "claims": [],
+      "loaded": [
+       "lively",
+       "eager"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "More than 250 residents attended a community meeting in St. Stephen.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Neighbourhood Works": 0,
+       "St. Stephen residents": 0
+      },
+      "tilt_rel": {
+       "Neighbourhood Works": 1.0,
+       "St. Stephen residents": -1.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [
+      "push back"
+     ],
+     "lead_with": "Many residents were opposed to the project.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 3,
+     "left_out": [],
+     "tilt": {
+      "Neighbourhood Works": -1.0,
+      "St. Stephen residents": 1.0
+     },
+     "tilt_rel": {
+      "Neighbourhood Works": -0.5,
+      "St. Stephen residents": 0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Many residents were opposed to the project.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The project, called The Pines, would create up to 40 long-term bridge apartment units.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The project aims to house an estimated 70 homeless individuals.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Residents yelled mid-presentation, saying they don't trust Neighbourhood Works.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Neighbourhood Works opened an emergency homeless shelter two years ago in a residential area.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nearby residents and business owners reported increased drug and crime activity after the shelter opened.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The Pines would not house high-acuity clients and would enforce strict rules.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Residents would have lease terms of three to nine months and meet with case workers.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Unhoused people would need skills development and rehabilitation before moving in.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Close to a hundred residents protested outside holding signs and chanting.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Not all residents at the meeting were opposed to the project.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Housing minister David Hickey attended but did not indicate support or opposition.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hickey said the province wants to close the current emergency shelter.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The current shelter was approved by the Higgs government.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Neighbourhood Works (non-profit proposing housing)",
+     "St. Stephen residents opposing the project"
+    ],
+    "field_tilt": {
+     "St. Stephen residents": 0.5,
+     "Neighbourhood Works": -0.5
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "saint-john"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Début du procès des commerçants de Grand Manan contre le projet de quai",
+   "summary": "Des commerçants de Grand Manan intentent un recours contre le gouvernement fédéral au sujet d'un projet de restauration de quai qui, selon eux, a causé du bruit, des impacts sur des puits et une ingérence déraisonnable dans leurs activités commerciales.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Nipun Tiwari",
+     "title": "Trial begins in Grand Manan business owners' lawsuit over federal wharf project construction",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/grand-manan-north-head-whart-sampson-stackhouse-9.7451729?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7568805,1750799337000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1158%2C4284%2C2409%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saint-john"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Campobello, l'île coupée du Canada six mois par année",
+   "summary": "L'île Campobello, au Nouveau-Brunswick, est coupée du Canada six mois par année. Même si ses habitants sont citoyens canadiens, ils dépendent des États-Unis pour subvenir à leurs besoins.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Campobello : l’île coupée du Canada six mois par année",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10829313/campobello-ile-coupee-canada-six-mois-par-annee",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vignette-vv-campobello.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saint-john"
+   ]
+  }
+ ]
+}

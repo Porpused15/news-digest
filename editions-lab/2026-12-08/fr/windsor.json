@@ -1,0 +1,590 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "windsor",
+ "name": "Windsor-Essex & Chatham-Kent",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Travail",
+   "headline": "L'usine Windsor de Stellantis risque de perdre le 3e quart et deux semaines d'arrêt",
+   "summary": "Des nouvelles selon lesquelles Stellantis pourrait mettre fin au 3e quart de travail à son Windsor Assembly Plant ont suscité l'inquiétude chez les travailleurs et des experts de l'industrie automobile, le syndicat Unifor disant que les ventes de véhicules sont derrière la menace de mettre 1700 personnes au chômage. L'usine sera également à l'arrêt pendant deux semaines en janvier.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Justin Fiacconi",
+     "title": "Autoworkers, experts worried about impact of possible third shift loss at Stellantis Windsor Assembly Plant",
+     "link": "https://www.cbc.ca/news/canada/windsor/potential-elimination-third-shift-stellantis-windsor-plant-concern-9.7451447?cmp=rss",
+     "angle": "Traite des inquiétudes des travailleurs de l'usine et d'experts de l'industrie automobile au sujet de la perte possible du 3e quart.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5ffebf3e-94c0-44c6-ae39-d529e70ca2e9,1771352456463/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Workers and experts worried about possible third-shift loss.",
+      "claims": [
+       "Stellantis might end the third shift at Windsor Assembly Plant.",
+       "Volume reductions are affecting the plant due to poor market conditions.",
+       "Cutting the third shift could leave about 1,700 workers jobless."
+      ],
+      "loaded": [
+       "fierce",
+       "a serious problem",
+       "a blow"
+      ],
+      "sources": [
+       {
+        "name": "Aidan McDonald",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Unifor",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Mohammed Musbah",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Canadian Vehicle Manufacturers' Association",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Peter Frise",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Stellantis",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Sam Fiorani",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Greig Mordue",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Fred Francis",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Lisa Gretzky",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Stellantis",
+       "Unifor union and affected workers"
+      ],
+      "lead_with": "Stellantis may end the third shift at Windsor Assembly Plant.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Stellantis": 0,
+       "Unifor": 0
+      },
+      "tilt_rel": {
+       "Stellantis": 0.5,
+       "Unifor": -0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Michelle Maluske",
+     "title": "‘There’s a volume problem in Windsor’: Unifor explains threat of losing third shift",
+     "link": "https://www.ctvnews.ca/windsor/article/theres-a-volume-problem-in-windsor-unifor-explains-threat-of-losing-third-shift/",
+     "angle": "Le président de la Unifor locale 444, James Stewart, explique comment les ventes de véhicules sont derrière la menace pesant sur 1700 emplois.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4LNHRAPAKQ6OWZTVEBCN46O6B4.jpg?auth=261c10fd83332c98624df84a7ba12398397171390adb51951e210830f974cd22&smart=true&width=960&height=720",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Unifor explains threat of losing third shift.",
+      "claims": [
+       "The threat could put 1,700 people back out of work."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "James Stewart",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Unifor union and affected workers"
+      ],
+      "lead_with": "Stellantis may end the third shift at Windsor Assembly Plant.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Stellantis": -1.0,
+       "Unifor": 1.0
+      },
+      "tilt_rel": {
+       "Stellantis": -0.83,
+       "Unifor": 0.83
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Dustin Coffman",
+     "title": "UWindsor professor says Stellantis uncertainty exposes broader auto sector challenges",
+     "link": "https://www.ctvnews.ca/windsor/news/article/uwindsor-professor-says-stellantis-uncertainty-exposes-broader-auto-sector-challenges/",
+     "angle": "Un professeur de la University of Windsor dit que la situation révèle des défis plus vastes auxquels le secteur manufacturier canadien est confronté.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/2PAYXO7F2FDUVG7J4JUNXKX3AE.jpg?auth=3ba56ad2b3f34520b355e6c1d8d4abf7522c9820f9454de36acb5c6058208a5d&smart=true&width=2048&height=1536",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Professor says uncertainty signals broader auto sector challenges.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "University of Windsor political science professor",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Unifor union and affected workers"
+      ],
+      "lead_with": "A UWindsor professor says uncertainty signals broader auto sector challenges.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [
+       "Stellantis may end the third shift at Windsor Assembly Plant.",
+       "The threat could put 1,700 people out of work."
+      ],
+      "tilt": {
+       "Stellantis": -0.5,
+       "Unifor": 0.5
+      },
+      "tilt_rel": {
+       "Stellantis": -0.17,
+       "Unifor": 0.17
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Dustin Coffman",
+     "title": "Windsor Assembly Plant to start new year with two weeks of downtime",
+     "link": "https://www.ctvnews.ca/windsor/article/windsor-assembly-plant-to-start-new-year-with-two-weeks-of-downtime/",
+     "angle": "Rapporte que l'usine sera à l'arrêt pendant les semaines du 4 et du 11 janvier.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/56XJG4IS4ZDYJIE3OLTHKLXNEU.JPG?auth=b1a3200449ccde9b104abd45b9c1cab5ddfed74d8be4253ed945ab0ff5593071&smart=true&width=5273&height=3515",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Windsor Assembly Plant faces two weeks of January downtime.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Unifor",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Unifor union and affected workers"
+      ],
+      "lead_with": "The plant will be idle for two weeks in January.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [
+       "Stellantis may end the third shift at Windsor Assembly Plant.",
+       "The threat could put 1,700 people out of work."
+      ],
+      "tilt": {
+       "Stellantis": 0,
+       "Unifor": 0
+      },
+      "tilt_rel": {
+       "Stellantis": 0.5,
+       "Unifor": -0.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Stellantis may end the third shift at Windsor Assembly Plant.",
+      "The threat could put 1,700 people out of work."
+     ],
+     "loaded": [],
+     "lead_with": "Stellantis may end the third shift at Windsor Assembly Plant.",
+     "lead_agree": 2,
+     "lead_of": 4,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Stellantis": -1.0,
+      "Unifor": 1.0
+     },
+     "tilt_rel": {
+      "Stellantis": -0.62,
+      "Unifor": 0.62
+     }
+    },
+    "only": [
+     {
+      "fact": "Unifor says vehicle sales are behind the threat.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The plant will be idle for two weeks in January.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The third shift returned in February.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Unifor says Stellantis notified it of a possible cut.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Volume reductions are affecting the plant due to poor market conditions.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The two sides have been in negotiations since August.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Periodic layoffs have occurred since late September.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Stellantis attributes layoffs to tariffs and low customer demand.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The third shift was originally set to return in 2025.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The shift was eliminated in 2020.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The shift's return was delayed until February.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Each auto assembly job creates roughly 10 other jobs.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Stellantis said it will evaluate and adjust manufacturing operations.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Stellantis is engaged in discussions with Unifor for a negotiated agreement.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The Dodge Charger and Chrysler Pacifica are made at the plant.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The minivan market is stable but competitive with no room to grow.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Stellantis is having trouble finding a market for the Charger.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Moving to two shifts would give Stellantis more flexibility.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Stellantis cannot rapidly move production south of the border.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Windsor Mayor Fred Francis is working to protect plant jobs.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "MPP Lisa Gretzky called the elimination 'heartbreaking.'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Unifor announced the plant will be idle weeks of Jan. 4 and 11.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "A UWindsor professor says uncertainty signals broader auto sector challenges.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Stellantis",
+     "Unifor union and affected workers"
+    ],
+    "field_tilt": {
+     "Unifor": 0.38,
+     "Stellantis": -0.38
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "St. Clair College lance un centre de développement de la main-d'œuvre",
+   "summary": "St. Clair College élargit ses services de formation de la main-d'œuvre et de développement professionnel alors que les travailleurs et les employeurs naviguent dans une économie en mutation de plus en plus rapide.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Chris Campbell",
+     "title": "St. Clair College launches workforce development centre amid economic uncertainty",
+     "link": "https://www.ctvnews.ca/windsor/article/st-clair-college-launches-workforce-development-centre-amid-economic-uncertainty/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/TXPA2PJW5ZCGRKD4DALUXAHGUA.jpg?auth=06c3609f6ce9634afd80796652316e9d770824644e28fae9ede0a9f6047a885f&smart=true&width=2048&height=1536",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Windsor connaît une forte hausse des maisons de jardin, selon Municipal Property Assessment Corporation",
+   "summary": "Windsor connaît une hausse significative des maisons de jardin, selon de nouvelles données de Municipal Property Assessment Corporation.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Lori Berg",
+     "title": "Windsor sees sharp increase in backyard homes, MPAC data shows",
+     "link": "https://www.ctvnews.ca/windsor/article/windsor-sees-sharp-increase-in-backyard-homes-mpac-data-shows/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/YPCDTKXZ7VFG7K7TYRPEB5MRAU.jpg?auth=aefab26098dc7cf3994315e05a7f7a5227d7a5152d7e4c98c65dcd1118f3448b&smart=true&width=4252&height=2835",
+     "image_credit": "Wirestock"
+    }
+   ],
+   "regions": [
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le nombre de traitements contre le jeu grimpe à Windsor-Essex",
+   "summary": "Un nombre croissant de personnes à Windsor-Essex cherchent un traitement pour des dépendances au jeu alors que la prévalence des publicités de paris en ligne fait l'objet d'un examen minutieux.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Robert Lothian",
+     "title": "Windsor-Essex gambling treatment numbers climb as calls grow for ad restrictions",
+     "link": "https://www.ctvnews.ca/london/article/windsor-essex-gambling-treatment-numbers-climb-as-calls-grow-for-ad-restrictions/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/3YUBGUVBN5GD3ANCS4SJ6AZ5P4.jpeg?auth=5fc9aec0d6771fdffbd90daa71f28ea502d2a6d580ebcd0794c86a08b2d0bf67&smart=true&width=813&height=457",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Les crimes contre la propriété à Windsor ont augmenté de 21 %",
+   "summary": "Les crimes contre la propriété à Windsor ont augmenté de 21 % par rapport à novembre dernier.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Kate Otterbein",
+     "title": "Windsor property crimes increased 21 per cent over last year",
+     "link": "https://www.ctvnews.ca/windsor/article/windsor-property-crimes-increased-21-per-cent-over-last-year/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/PWYRMRGJFJBONEUXWUNNUD3HFQ.jpeg?auth=e9dcfe666b4a5aa5b9dd7afb9102a81b56f5ab61da39c03899d4a0a71fa5a49f&smart=true&width=813&height=457",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "L'équipe de crise jeunesse répond à 170 appels, garde la plupart",
+   "summary": "Un programme de Windsor visant à aider les jeunes en crise de santé mentale montre des signes precoces de succès, la plupart des jeunes évitant un passage aux urgences.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Dustin Coffman, Meagan Delaurier",
+     "title": "Youth crisis team responds to 170 calls, keeps most out of hospital",
+     "link": "https://www.ctvnews.ca/windsor/article/youth-crisis-team-responds-to-170-calls-keeps-most-out-of-hospital/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/3YUBGUVBN5GD3ANCS4SJ6AZ5P4.jpeg?auth=5fc9aec0d6771fdffbd90daa71f28ea502d2a6d580ebcd0794c86a08b2d0bf67&smart=true&width=813&height=457",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "La ville dit que le système d'hébergement a la capacité nécessaire",
+   "summary": "La Ville de Windsor dit que les résidents experiencing l'itinérance auront des endroits où se mettre à l'abri du froid cet hiver, mais contrairement aux années précédentes, aucun centre de réchauffement saisonnier distinct n'est ajouté.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Dustin Coffman, Meagan Delaurier",
+     "title": "City says shelter system has capacity heading into winter",
+     "link": "https://www.ctvnews.ca/windsor/article/city-says-shelter-system-has-capacity-heading-into-winter/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/WR2EMRHG7BCSFJIVWBTJ3OVZ4E.png?auth=bbd0e3edd2810d203f9c361ca2e966932e340a5409a5f5b758517fd374185e6b&smart=true&width=1280&height=720",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Les nouveaux membres du conseil de police de Windsor exposent",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Windsor Star",
+     "author": "",
+     "title": "New Windsor police board members outline priorities",
+     "link": "https://windsorstar.com/news/windsor-essex-politics/union-leader-city-councillors-sworn-in-to-windsor-police-board/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://windsorstar.com/wp-content/uploads/sites/10/2026/12/policeboard1.wn_.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "windsor"
+   ]
+  }
+ ]
+}

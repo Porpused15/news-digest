@@ -1,0 +1,1219 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "bc",
+ "name": "British Columbia",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "Un juge américain refuse la libération de la complice présumée de Tumbler Ridge",
+   "summary": "Un juge américain à Seattle a ordonné que Melody Bryant, complice présumée dans la tuerie de Tumbler Ridge, en Colombie-Britannique, demeure en détention dans l'État de Washington en attendant son procès. Judge Kymberly Evanson a statué qu'il n'y avait aucune garantie de sécurité pour la communauté ni de comparution en cour si Bryant était libérée. Bryant, qui utilise des pronoms féminins, a plaidé non coupable en octobre à un chef de complot en vue de meurtre.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "U.S. judge orders Tumbler Ridge co-accused to remain in custody",
+     "link": "https://www.ctvnews.ca/vancouver/article/us-judge-orders-tumbler-ridge-co-accused-to-remain-in-custody/",
+     "angle": "Sommaire de la Canadian Press sur la décision de détention.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/C725PRIORQQLQLIUOYRZ4D77P4.jpg?auth=6fc618dedc7c39bf36b18ad3e9ea3267b91008010481c8cf422759766241ffc9&smart=true&width=1400&height=948",
+     "image_credit": "Christinne Muschi",
+     "coverage": {
+      "kind": "news",
+      "lead": "Judge orders co-accused to remain in custody",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "U.S. judge ordered Bryant to remain in custody in Washington state",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 28,
+      "left_out": [
+       "Judge Kymberly Evanson ruled detention appropriate",
+       "No guarantee of community safety or court appearance if released",
+       "Bryant uses female pronouns",
+       "Bryant pleaded not guilty in October to conspiracy to murder",
+       "Bryant is 30 years old",
+       "Bryant is also charged under the name James Cody Bryant",
+       "Bryant filed motion for release pending trial",
+       "Trial scheduled for December 6, 2027",
+       "Bryant held in SeaTac detention centre in Seattle",
+       "Bryant helped Van Rootselaar plan the massacre through online chats",
+       "Bryant promised to help livestream the shooting",
+       "Bryant advised Van Rootselaar how to start getaway vehicle",
+       "Bryant knew Van Rootselaar had killed two family members on day of murders",
+       "Bryant did not call police but helped start the car",
+       "Defense lawyer Greg Murphy argued government couldn't identify danger if released",
+       "Bryant was free for seven months after police first interviewed her",
+       "Murphy said Bryant didn't want anyone to die",
+       "Greenberg said Bryant knew she was helping carry out a massacre",
+       "Van Rootselaar killed her mother and half brother at home first",
+       "Bryant's attorneys did not initially have access to 74,000 text messages",
+       "Bryant is a U.S. citizen / Washington state resident",
+       "Bryant is from Bellingham, Washington",
+       "Emily Langlie is communications director of U.S. Attorney's Office",
+       "Evidence consists almost entirely of 73,858 texts on 7,000 pages",
+       "Greenberg said violence was imminent and Bryant continued conspiracy",
+       "Bryant is charged with conspiracy to murder persons in a foreign country"
+      ],
+      "tilt": {
+       "United States Department of Justice": -1.0,
+       "Federal Public Defender": 1.17
+      },
+      "tilt_rel": {
+       "United States Department of Justice": -1.0,
+       "Federal Public Defender": 1.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Caroline Barghout, Andrew Kurjata",
+     "title": "Alleged co-conspirator in Tumbler Ridge shooting will stay behind bars",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/melody-bryant-tumbler-ridge-prison-9.7451889?cmp=rss",
+     "angle": "Détaille le raisonnement de la juge Evanson sur pourquoi la détention est appropriée.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/33c9c3a6-5329-43ea-b789-d8bf2550ecc4,1795648276364/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C474%2C4032%2C2268%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Alleged co-conspirator will stay behind bars",
+      "claims": [
+       "Judge denied application saying detention appropriate given victims were minors and firearms used"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Judge Kymberly Evanson",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Greg Murphy",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Assistant U.S. Attorney Todd Greenberg",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "U.S. government / prosecution",
+       "Defense of Melody Bryant"
+      ],
+      "lead_with": "U.S. judge ordered Bryant to remain in custody in Washington state",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "Bryant uses female pronouns",
+       "Bryant's attorneys did not initially have access to 74,000 text messages",
+       "Bryant is from Bellingham, Washington",
+       "Emily Langlie is communications director of U.S. Attorney's Office",
+       "Evidence consists almost entirely of 73,858 texts on 7,000 pages"
+      ],
+      "tilt": {
+       "United States Department of Justice": 1.5,
+       "Federal Public Defender": -1.33
+      },
+      "tilt_rel": {
+       "United States Department of Justice": 2.0,
+       "Federal Public Defender": -2.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "For the 2nd time, a judge has declined to release US resident charged in Canada school shooting",
+     "link": "https://vancouver.citynews.ca/2026/12/07/texts-show-u-s-resident-charged-in-tumbler-ridge-school-shooting-isnt-a-danger-to-the-public-lawyers-say/",
+     "angle": "Note qu'il s'agit de la deuxième fois qu'un juge refuse de libérer Bryant.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Judge declines release for second time",
+      "claims": [
+       "FBI did not arrest Bryant for nearly eight months after learning of messages"
+      ],
+      "loaded": [
+       "one of the worst school shootings in Canada's history"
+      ],
+      "sources": [
+       {
+        "name": "Assistant federal public defenders Dennis Carroll and Greg Murphy",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Assistant U.S. Attorney Todd Greenberg",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "U.S. District Judge Kymberly K. Evanson",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "AP",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "Associated Press"
+      ],
+      "sides_named": [
+       "U.S. government / prosecution",
+       "Defense of Melody Bryant"
+      ],
+      "lead_with": "U.S. judge ordered Bryant to remain in custody in Washington state",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 16,
+      "left_out": [
+       "No guarantee of community safety or court appearance if released",
+       "Bryant uses female pronouns",
+       "Bryant pleaded not guilty in October to conspiracy to murder",
+       "Bryant held in SeaTac detention centre in Seattle",
+       "Murphy said Bryant didn't want anyone to die",
+       "Emily Langlie is communications director of U.S. Attorney's Office"
+      ],
+      "tilt": {
+       "United States Department of Justice": 0.5,
+       "Federal Public Defender": 0
+      },
+      "tilt_rel": {
+       "United States Department of Justice": 0.8,
+       "Federal Public Defender": -0.8
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "U.S. judge orders alleged Tumbler Ridge shooting co-conspirator to remain in custody (BC)",
+     "link": "https://www.castanet.net/news/BC/640386/U-S-judge-orders-alleged-Tumbler-Ridge-shooting-co-conspirator-to-remain-in-custody",
+     "angle": "Comprend le nom complet de Bryant, ses pronoms et le plaidoyer de non-culpabilité d'octobre.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Judge orders co-conspirator to remain in custody",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "U.S. judge ordered Bryant to remain in custody in Washington state",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 27,
+      "left_out": [
+       "Judge Kymberly Evanson ruled detention appropriate",
+       "No guarantee of community safety or court appearance if released",
+       "Bryant is 30 years old",
+       "Bryant is also charged under the name James Cody Bryant",
+       "Bryant filed motion for release pending trial",
+       "Trial scheduled for December 6, 2027",
+       "Bryant held in SeaTac detention centre in Seattle",
+       "Bryant helped Van Rootselaar plan the massacre through online chats",
+       "Bryant promised to help livestream the shooting",
+       "Bryant advised Van Rootselaar how to start getaway vehicle",
+       "Bryant knew Van Rootselaar had killed two family members on day of murders",
+       "Bryant did not call police but helped start the car",
+       "Defense lawyer Greg Murphy argued government couldn't identify danger if released",
+       "Bryant was free for seven months after police first interviewed her",
+       "Murphy said Bryant didn't want anyone to die",
+       "Greenberg said Bryant knew she was helping carry out a massacre",
+       "Van Rootselaar killed her mother and half brother at home first",
+       "Bryant's attorneys did not initially have access to 74,000 text messages",
+       "Bryant is a U.S. citizen / Washington state resident",
+       "Bryant is from Bellingham, Washington",
+       "Emily Langlie is communications director of U.S. Attorney's Office",
+       "Evidence consists almost entirely of 73,858 texts on 7,000 pages",
+       "Greenberg said violence was imminent and Bryant continued conspiracy",
+       "Bryant is charged with conspiracy to murder persons in a foreign country"
+      ],
+      "tilt": {
+       "United States Department of Justice": -1.5,
+       "Federal Public Defender": 1.67
+      },
+      "tilt_rel": {
+       "United States Department of Justice": -1.6,
+       "Federal Public Defender": 1.6
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La complice présumée de la tuerie de Tumbler Ridge ne sera pas libérée",
+     "link": "https://ici.radio-canada.ca/article/info/2305485/james-bryant-tribunal-demande-liberte",
+     "angle": "Reportage en français avec l'âge de Bryant et la date de comparution au tribunal de Seattle.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/james-cody-bryant-sketch-seattle-court-tumbler-ridge-dessin.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Presumed accomplice will not be released",
+      "claims": [],
+      "loaded": [
+       "complice"
+      ],
+      "sources": [
+       {
+        "name": "Emily Langlie, federal prosecutor, W.D. Washington",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "La Presse canadienne",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "U.S. government / prosecution"
+      ],
+      "lead_with": "U.S. judge ordered Bryant to remain in custody in Washington state",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 25,
+      "left_out": [
+       "Bryant uses female pronouns",
+       "Bryant is also charged under the name James Cody Bryant",
+       "Trial scheduled for December 6, 2027",
+       "Bryant helped Van Rootselaar plan the massacre through online chats",
+       "Bryant promised to help livestream the shooting",
+       "Bryant advised Van Rootselaar how to start getaway vehicle",
+       "Bryant knew Van Rootselaar had killed two family members on day of murders",
+       "Bryant did not call police but helped start the car",
+       "Defense lawyer Greg Murphy argued government couldn't identify danger if released",
+       "Bryant was free for seven months after police first interviewed her",
+       "Greenberg said Bryant knew she was helping carry out a massacre",
+       "Van Rootselaar killed her mother and half brother at home first",
+       "Evidence consists almost entirely of 73,858 texts on 7,000 pages",
+       "Greenberg said violence was imminent and Bryant continued conspiracy"
+      ],
+      "tilt": {
+       "United States Department of Justice": -1.5,
+       "Federal Public Defender": 1.67
+      },
+      "tilt_rel": {
+       "United States Department of Justice": -1.6,
+       "Federal Public Defender": 1.6
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Prince George Citizen",
+     "author": "Bob Mackin, Local Journalism Initiative",
+     "title": "Accused Tumbler Ridge accomplice remains jailed",
+     "link": "https://www.princegeorgecitizen.com/local-news/accused-tumbler-ridge-accomplice-remains-jailed-13104589",
+     "angle": "Récit du journal local avec la déclaration du juge sur la sécurité de la communauté.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/princegeorgematters/pgc-tumbler-ridge-shooting-vigil-6.jpg;w=960",
+     "image_credit": "Citizen photo by Chuck Nisbett",
+     "coverage": {
+      "kind": "news",
+      "lead": "Accused accomplice remains jailed",
+      "claims": [
+       "Bryant allegedly coached Van Rootselaar to kill family members then travel to school"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Emily Langlie, communications director, U.S. Attorney's Office",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Assistant U.S. Attorney Todd Greenberg",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Lawyers for the accused",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Judge Kymberly Evanson",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Magistrate Judge Mary Alice Theiler",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "U.S. government / prosecution",
+       "Defense of Melody Bryant"
+      ],
+      "lead_with": "U.S. judge ordered Bryant to remain in custody in Washington state",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 25,
+      "left_out": [
+       "Bryant pleaded not guilty in October to conspiracy to murder",
+       "Bryant is 30 years old",
+       "Bryant is also charged under the name James Cody Bryant",
+       "Trial scheduled for December 6, 2027",
+       "Bryant promised to help livestream the shooting",
+       "Bryant knew Van Rootselaar had killed two family members on day of murders",
+       "Bryant did not call police but helped start the car",
+       "Defense lawyer Greg Murphy argued government couldn't identify danger if released",
+       "Bryant was free for seven months after police first interviewed her",
+       "Murphy said Bryant didn't want anyone to die",
+       "Greenberg said Bryant knew she was helping carry out a massacre",
+       "Van Rootselaar killed her mother and half brother at home first",
+       "Bryant's attorneys did not initially have access to 74,000 text messages",
+       "Bryant is a U.S. citizen / Washington state resident",
+       "Greenberg said violence was imminent and Bryant continued conspiracy"
+      ],
+      "tilt": {
+       "United States Department of Justice": 1.0,
+       "Federal Public Defender": -0.83
+      },
+      "tilt_rel": {
+       "United States Department of Justice": 1.4,
+       "Federal Public Defender": -1.4
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Judge ruled no guarantee of community safety or court appearance if released"
+     ],
+     "loaded": [],
+     "lead_with": "U.S. judge ordered Bryant to remain in custody in Washington state",
+     "lead_agree": 6,
+     "lead_of": 6,
+     "shared": 28,
+     "left_out": [
+      "Bryant is 30 years old",
+      "Bryant is also charged under the name James Cody Bryant",
+      "Bryant filed motion for release pending trial",
+      "Trial scheduled for December 6, 2027",
+      "Bryant held in SeaTac detention centre in Seattle",
+      "Bryant helped Van Rootselaar plan the massacre through online chats",
+      "Bryant promised to help livestream the shooting",
+      "Bryant advised Van Rootselaar how to start getaway vehicle",
+      "Bryant knew Van Rootselaar had killed two family members on day of murders",
+      "Bryant did not call police but helped start the car",
+      "Defense lawyer Greg Murphy argued government couldn't identify danger if released",
+      "Bryant was free for seven months after police first interviewed her",
+      "Murphy said Bryant didn't want anyone to die",
+      "Greenberg said Bryant knew she was helping carry out a massacre",
+      "Van Rootselaar killed her mother and half brother at home first",
+      "Bryant's attorneys did not initially have access to 74,000 text messages",
+      "Bryant is a U.S. citizen / Washington state resident",
+      "Bryant is from Bellingham, Washington",
+      "Emily Langlie is communications director of U.S. Attorney's Office",
+      "Evidence consists almost entirely of 73,858 texts on 7,000 pages",
+      "Greenberg said violence was imminent and Bryant continued conspiracy",
+      "Bryant is charged with conspiracy to murder persons in a foreign country"
+     ],
+     "tilt": {
+      "United States Department of Justice": 0.5,
+      "Federal Public Defender": 0
+     },
+     "tilt_rel": {
+      "United States Department of Justice": 0.67,
+      "Federal Public Defender": -0.67
+     }
+    },
+    "only": [
+     {
+      "fact": "U.S. government argued it couldn't adequately monitor Bryant due to online crimes",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Murphy argued roommates would ensure no unmonitored electronic device use",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Murphy argued case involves private exchange, not broader online threat",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Murphy said Bryant didn't know who the target was or when",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Prosecutor Greenberg said Bryant's roommates are also romantic partners",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Greenberg noted Bryant knew Van Rootselaar couldn't drive",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar killed eight people and wounded 27",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar killed herself after the attack",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Bryant sent money for a lighter and shoes",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "FBI interviewed Bryant days after shooting but did not arrest for nearly eight months",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Defense argued texts show Bryant believed Van Rootselaar was troubled but decent",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Defense argued Bryant didn't know about school attack when told how to start car",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Defense argued money for lighter was not for explosive use",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar told Bryant 'Without you I'd have done it way sooner'",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Prosecutors acknowledged Bryant at times tried to dissuade Van Rootselaar",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Greenberg argued Bryant could have stopped the murders",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Bryant and Van Rootselaar met online about three years ago",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar was twice institutionalized as danger to herself",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Bryant and Van Rootselaar in daily contact six months before massacre",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Defense argued Bryant acted as 'nonjudgmental sounding board'",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Bryant previously denied bail in October",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Victims were minors",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bryant cooperated with investigators in two voluntary interviews",
+      "outlets": [
+       "Prince George Citizen"
+      ]
+     },
+     {
+      "fact": "Bryant cried during first interview and expressed horror at crimes",
+      "outlets": [
+       "Prince George Citizen"
+      ]
+     },
+     {
+      "fact": "Magistrate Judge Mary Alice Theiler originally ordered Bryant detained in October",
+      "outlets": [
+       "Prince George Citizen"
+      ]
+     },
+     {
+      "fact": "Greenberg filed application Nov. 25 to dismiss bail application",
+      "outlets": [
+       "Prince George Citizen"
+      ]
+     },
+     {
+      "fact": "Prosecution argued future online behaviour would make release particularly dangerous",
+      "outlets": [
+       "Prince George Citizen"
+      ]
+     },
+     {
+      "fact": "Murphy said only thing that changed is government brought charges",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Murphy said any danger is limited to single exchange",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar killed three girls, two boys, and a staff member at school",
+      "outlets": [
+       "Prince George Citizen"
+      ]
+     },
+     {
+      "fact": "Greenberg noted Bryant made comments about self-harm and stabbing",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Judge found defense arguments made it a closer call",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Offence carries maximum sentence of life in prison and $250,000 US fine",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar sought technical advice from ChatGPT on mass killings",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "BC government, survivors, and victims' families suing OpenAI in U.S. court",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Livestream feed cut out so killings were not broadcast",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Bryant helped test livestream in August 2025 and January 2026",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar acknowledged Bryant was trying to silently discourage her",
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "U.S. government / prosecution",
+     "Defense of Melody Bryant"
+    ],
+    "field_tilt": {
+     "United States Department of Justice": -0.17,
+     "Federal Public Defender": 0.39
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Escalade record de violence contre les jeunes de la C.-B., selon un rapport",
+   "summary": "Le représentant de la Colombie-Britannique pour les enfants et les jeunes, Jennifer Charlesworth, signale une escalade record de violence contre des mineurs et de jeunes adultes qui reçoivent des services gouvernementaux. Son bureau a reçu près de 7 400 rapports de blessures graves et de préjudices.",
+   "articles": [
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "B.C. children receiving government services face \"escalation\" of violence: youth rep (BC)",
+     "link": "https://www.castanet.net/news/BC/640377/B-C-children-receiving-government-services-face-escalation-of-violence-youth-rep",
+     "angle": "Comprend le chiffre précis de près de 7 400 rapports et nomme la représentante.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "B.C. youth face escalation of violence, per youth rep.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jennifer Charlesworth / Representative for Children and Youth",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Latest report shows record-setting escalation of violence against minors and young adults receiving government services.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "B.C. children receiving government services face ‘escalation’ of violence: youth rep",
+     "link": "https://www.ctvnews.ca/vancouver/article/bc-children-receiving-government-services-face-escalation-of-violence-youth-rep/",
+     "angle": "Reportage d'agence de la Canadian Press sur les conclusions du rapport.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/4FY3JBRJTNFIYY73A6YHTKMQUE.jpg?auth=3a6aecfaa76e3c837f5552315a6a36aaa07c6705675bd9c1873ab4cb9d8caccc&smart=true&width=1400&height=974",
+     "image_credit": "DARRYL DYCK",
+     "coverage": {
+      "kind": "news",
+      "lead": "B.C. youth face escalation of violence, per youth rep.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Representative for Children and Youth",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Latest report shows record-setting escalation of violence against minors and young adults receiving government services.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [
+       "Office received almost 7,400 reports of serious injuries and harms."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Wolfgang Depner, The Canadian Press",
+     "title": "B.C. children receiving government services face 'escalation' of harm: youth rep",
+     "link": "https://www.guelphtoday.com/national-news/bc-children-receiving-government-services-face-escalation-of-harm-youth-rep-13104419",
+     "angle": "Précise que le rapport porte sur les blessures graves et les préjudices.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d50423100637f0393440a34f467780355bdac48adbb168c38f4edc34b1c4d14c.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "B.C. youth face escalation of harm, per youth rep.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jennifer Charlesworth / Representative for Children and Youth",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Latest report shows record-setting escalation of violence against minors and young adults receiving government services.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Latest report shows record-setting escalation of violence against minors and young adults receiving government services.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 3,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "63 per cent increase over five years; highest since oversight body formed in 2007.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Report covers fiscal year 2025-26.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "109 deaths of children who recently received government services.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "More than 3,000 instances of critical, life-altering injuries.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Indigenous children experience disproportionately high reports of serious injuries and harms.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Those with disabilities are overrepresented.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Charlesworth cites societal pressures, income and housing precarity, online exposures, toxic drug crisis, unco-ordinated services.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Charlesworth calls for stronger mental health services, group home quality review, equitable disability support, upholding children's rights.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Representative for Children and Youth is an independent oversight office for young people under 27 in B.C.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Report first published Dec. 7, 2026 by The Canadian Press.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le premier ministre Doerkson rencontre le premier ministre et ses homologues",
+   "summary": "Le premier ministre de la Colombie-Britannique, Lorne Doerkson, a rencontré le premier ministre du Canada, d'autres premiers ministres et des dirigeants inuit lors d'une rencontre historique. Doerkson, 45 jours après l'élection d'un gouvernement conservateur majoritaire, a tracé les grandes lignes de politiques en santé, en ressources énergétiques et en éducation, et utilisera la rencontre pour échanger avec ses homologues provinciaux.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Rob Buffam",
+     "title": "B.C. premier meets with prime minister, other premiers, Inuit Leaders",
+     "link": "https://www.ctvnews.ca/vancouver/article/bc-premier-meets-with-prime-minister-other-premiers-inuit-leaders/",
+     "angle": "Bref reportage sur les propos de Doerkson aux journalistes avant la rencontre.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/2OQTFYEYMFCALFHVWPS2CPCG6M.jpeg?auth=76ef639658b3f24ce46bfc0ec2a03b853f2e68ad74832dd534117462ee41f705&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Premier meets with PM, premiers, Inuit leaders",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "B.C. Premier Lorne Doerkson met with Canada's prime minister, other premiers, and Inuit leaders.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Premier Conseil de la Fédération pour Lorne Doerkson",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/phare-ouest/segments/rattrapage/2549151/lorne-doerkson-a-rencontre-premiers-ministres-canada",
+     "angle": "Profil en français des priorités de départ de Doerkson et des attributions de portefeuille depuis l'élection.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lorne-doerkson-conservateurs-cb-72025.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Premier attends Council of the Federation meeting",
+      "claims": [
+       "Doerkson will have the opportunity to exchange views with counterparts across the country."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Frédéric Boily",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "B.C. Premier Lorne Doerkson met with Canada's prime minister, other premiers, and Inuit leaders.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Doerkson will use the meeting to exchange views with provincial counterparts."
+     ],
+     "loaded": [],
+     "lead_with": "B.C. Premier Lorne Doerkson met with Canada's prime minister, other premiers, and Inuit leaders.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "B.C. Premier Lorne Doerkson met with Canada's prime minister, other premiers, and Inuit leaders.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The meeting is described as historic.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "B.C. elected a majority conservative government 45 days ago.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Doerkson has outlined policies on health, energy resources, and education.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Doerkson's team received mandate letters for their portfolios.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Doerkson spoke briefly to reporters on his way into the meeting.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The meeting is the 2026-2027 Winter Meeting of Canadian premiers and territorial leaders.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Doerkson will use the meeting to exchange views with provincial counterparts.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Santé",
+   "headline": "De nouvelles cliniques mobiles de dépistage du cancer déployées en Colombie-Britannique",
+   "summary": "De nouvelles cliniques mobiles de dépistage du cancer sont déployées en Colombie-Britannique. Elles remplaceront notamment les cliniques en fin de vie et devraient permettre d'aller dans 270 communautés.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "De nouvelles cliniques mobiles de dépistage du cancer déployées en Colombie-Britannique",
+     "link": "https://ici.radio-canada.ca/article/info/2305578/cliniques-mobiles-depistage-cancer-cb",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cliniques-mobiles-depistage-cancer-cb.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Décès de Jean Riou, grand bâtisseur de la francophonie en Colombie-Britannique",
+   "summary": "Jean Riou, un pilier de la francophonie britanno-colombienne, s'est éteint le 5 décembre à l'âge de 85 ans. Il a contribué à la création de plusieurs organismes francophones, dont la Société francophone de Maillardville et le Centre culturel francophone de Vancouver.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Décès de Jean Riou, grand bâtisseur de la francophonie en C.-B.",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/panorama/segments/rattrapage/2549809/deces-jean-riou-un-pilier-francophonie-maurice-guibord",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jean-riou-francophonie-44071.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les épaulards résidents du Sud socialisent plus, se reposent moins, étude",
+   "summary": "Une étude conclut que les épaulards résidents du Sud, en voie de disparition, passent moins de temps au repos et plus de temps à socialiser. San Juan Islands, à l'est de Vancouver Island, pourrait être plus important pour les baleines qu'on ne le pensait jusqu'ici.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Megan Yamoah",
+     "title": "Southern resident killer whales are spending less time resting and more time socializing, study finds",
+     "link": "https://www.ctvnews.ca/vancouver/vancouver-island/article/southern-resident-killer-whales-are-spending-less-time-resting-and-more-time-socializing-study-finds/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/RKKDMKVT6VGB5PDBYF5O73HUNU.jpeg?auth=b4aba22927e010d3880e7e72d25f8ae3095f3f07adf34147360b738eb71031e2&smart=true&width=3931&height=3145",
+     "image_credit": "Monika Wieland Shields"
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Les élèves de maternelle de la C.-B. partent l'école à un point bas",
+   "summary": "Un nouveau rapport montre que les élèves de maternelle de la Colombie-Britannique commencent l'école à un plus bas de 20 ans dans des domaines clés du développement.",
+   "articles": [
+    {
+     "outlet": "The Tyee",
+     "author": "Michelle Gamage",
+     "title": "The Kids Are Not All Right, Study Finds",
+     "link": "https://thetyee.ca/News/2026/12/08/Kids-Not-All-Right-Study-Finds/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thetyee.ca/News/2026/12/07/KidSled.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Comment la politique et la désinformation ont sapé la loi de la C.-B.",
+   "summary": "L'Assemblée législative de la Colombie-Britannique a adopté à l'unanimité une loi de réconciliation en octobre 2019 sous le gouvernement néo-démocrate de John Horgan, alors premier ministre, mais certains de ces mêmes députés ont passé des années à miner la loi, qui est maintenant sur le point d'être abrogée.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Penny Daflos",
+     "title": "How politics and misinformation hijacked the DRIPA discourse in B.C.",
+     "link": "https://www.ctvnews.ca/vancouver/article/how-politics-and-misinformation-hijacked-the-dripa-discourse-in-bc/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/J6O2O7IKS5HZZLMVPI4MUP3YCU.png?auth=1fde42cc386f10ef7a4c0b4cf3836f60294e08e1ae2aeab544a70a4718512515&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Un document divulgué montre un coût de 60 M $ pour ramener les employés",
+   "summary": "Un document divulgué montre que le coût pour les contribuateurs serait de près de 60 millions de dollars pour ramener tous les employés du service public de base au bureau, un objectif que le premier ministre Lorne Doerkson a poursuivi.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "Mark Page",
+     "title": "Cost to taxpayers nearly $60M to get all gov’t workers back in office: Leaked doc",
+     "link": "https://vicnews.com/2026/12/07/cost-to-taxpayers-nearly-60m-to-get-all-govt-workers-back-in-office-leaked-doc/",
+     "angle": "",
+     "also_in": [
+      "Nanaimo News Bulletin"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un acupuncteur de la C.-B. restreint face à des allégations de violations",
+   "summary": "Une ordonnance de protection sommaire a été émise à l'égard d'un acupuncteur et praticien de médecine traditionnelle chinoise de Coquitlam, en Colombie-Britannique, alors qu'il fait l'objet d'une enquête pour des allégations de violations graves des limites professionnelles.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Kaija Jussinoja",
+     "title": "Limits imposed on B.C. acupuncturist following allegations of ‘serious boundary’ violations",
+     "link": "https://www.ctvnews.ca/vancouver/article/limits-imposed-on-bc-acupuncturist-following-allegations-of-serious-boundary-violations/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/TI6RHI2TERMFELMHILPUXHB7LE.jpg?auth=d71c7f4cf688a231b49873d5d98f219ba45737fe29a88d1c07a956da74064773&smart=true&width=1020&height=573",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Le CSF déplore le flou après le retrait de SOGI 123",
+   "summary": "Le Conseil des francophones de la Colombie-Britannique (CSF) déplore le flou entourant la situation après le retrait du programme SOGI 123, qui vise à prévenir la discrimination basée sur l'orientation sexuelle et l'identité de genre.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le CSF déplore le flou après le retrait de SOGI 123",
+     "link": "https://ici.radio-canada.ca/article/info/2305223/orientation-genre-intimidation-lynne-block",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ecole-cascades-duncan-84982.png",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

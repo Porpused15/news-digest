@@ -1,0 +1,197 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "bas-saint-laurent-gaspesie",
+ "name": "Bas-Saint-Laurent & Gaspésie",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "La MRC de Rivière-du-Loup restreint la construction en zone d'érosion",
+   "summary": "La MRC de Rivière-du-Loup cible entre 200 et 300 bâtiments à Notre-Dame-du-Portage et L'Isle-Verte situés en zone d'érosion côtière.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La MRC de Rivière-du-Loup serre la vis en zone d’érosion côtière",
+     "link": "https://ici.radio-canada.ca/article/info/2305620/erosion-littoral-saint-laurent-infrastructures-construction-securite",
+     "angle": "Portée de la mesure et nombre de bâtiments visés dans les deux municipalités.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/berges-notre-dame-du-portage.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des aboiteaux utilisés à Saint-André-de-Kamouraska contre les grandes marées",
+   "summary": "À Saint-André-de-Kamouraska, les aboiteaux sont utilisés pour protéger les infrastructures lors des grandes marées, mais cette solution n'est toujours pas reconnue par le gouvernement du Québec.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des aboiteaux pour se protéger des grandes marées",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10829137/aboiteaux-pour-se-proteger-grandes-marees",
+     "angle": "Portrait de l'utilisation des aboiteaux et du manque de reconnaissance provinciale.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/saint-andre-de-kamouraska-aboiteau-fleuve-saint-laurent-aboiteaustandre261120266.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des munitions dans le fleuve inquiètent un spécialiste des bélugas",
+   "summary": "Un vétérinaire spécialiste de la santé des bélugas du Saint-Laurent s'inquiète de la présence de munitions potentiellement toxiques dans le parc marin du Saguenay-Saint-Laurent.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Munitions dans le fleuve : un danger pour les bélugas?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2549008/danger-munitions-dans-saint-laurent-pour-belugas",
+     "angle": "Témoignage d'un vétérinaire sur le danger potentiel pour les bélugas.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/beluga-marineland-30242.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "L'itinérance en région : plus de logements sociaux réclamés",
+   "summary": "La directrice générale de l'Auberge du Cœur Le Transit affirme qu'il faut développer davantage de logements sociaux pour endiguer la crise de l'itinérance en région. Par ailleurs, un couple qui a vécu trois ans à la rue à Saint-Jean-sur-Richelieu s'est stabilisé en Gaspésie.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des besoins en région pour combattre l’itinérance",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2549003/manteaux-a-partager-a-auberge-transit",
+     "angle": "Position de la directrice générale de l'Auberge du Cœur Le Transit sur les besoins en logements sociaux.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sudbury-sans-abri.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un toit et du calme en Gaspésie pour tourner la page de la rue",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-escale/segments/rattrapage/2549025/un-toit-et-calme-en-haute-gaspesie-pour-tourner-page-rue",
+     "angle": "Témoignage d'un couple sorti de la rue grâce à un projet en Gaspésie.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/michael-essiambre-jessika-bouchard-itinerance-gaspesie-ville.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Le Faubourg du Ruisseau, premier écoquartier de la Gaspésie, fait son point de situation",
+   "summary": "Annoncé en mai 2025 par la Ville de Gaspé et le promoteur Gestion Bourgade, le Faubourg du Ruisseau promet jusqu'à 320 logements dès sa première phase dans un marché locatif au taux d'inoccupation quasi nul.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Faubourg du Ruisseau : où en est le premier écoquartier de la Gaspésie?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/plein-phare/segments/rattrapage/2549661/faubourg-ruisseau-ou-en-est-premier-ecoquartier-gaspesie",
+     "angle": "État d'avancement du projet et contexte du marché locatif gaspésien.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ecoquartier-gaspe-faubourg-ruisseau-logements.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Un passage piétonnier jugé dangereux devant le Carrefour Gaspé",
+   "summary": "Un piéton s'inquiète de la dangerosité d'un passage piétonnier devant le Carrefour Gaspé, où son femme a failli être heurtée par un véhicule.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un passage piétonnier jugé dangereux à Gaspé",
+     "link": "https://ici.radio-canada.ca/article/info/2305180/passage-pietons-dangereux-gaspe",
+     "angle": "Témoignage d'un piéton sur un incident survenu devant le Carrefour Gaspé.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/voiture-passage-pieton-gaspe.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Crise budgétaire évitée à Rimouski",
+   "summary": "Rimouski a évité une crise budgétaire. La hausse de la taxe foncière résidentielle est fixée à 4,59 %.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Crise budgétaire évitée à Rimouski",
+     "link": "https://ici.radio-canada.ca/article/info/2305596/budget-ville-rimouski-2026-taxes",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/budget-2027-de-la-ville-de-rimouski-huit-clos-presentation-du-budget-img3540.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Des maires de la Gaspésie veulent contenir les hausses de taxes",
+   "summary": "À Sainte-Anne-des-Monts et à Gaspé, les élus cherchent l'équilibre entre les besoins croissants en infrastructures et la capacité de payer des citoyens.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des maires de la Gaspésie souhaitent contenir les hausses de taxes",
+     "link": "https://ici.radio-canada.ca/videos/1-10829099/maires-gaspesie-souhaitent-contenir-hausses-taxes",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/des-pieces-dequipements-et-de-remplacements-pour-les-travaux-daqueduc-dans-la-cours-des-travaux-publiques-de-la-ville-de-rimouski-a7s07280copy.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  }
+ ]
+}

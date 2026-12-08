@@ -1,0 +1,644 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "mb",
+ "name": "Manitoba",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Le Manitoba reporte la mise sous tutelle de la plus grande régie",
+   "summary": "Le gouvernement du Manitoba a accepté de reporter la prise en charge des responsabilités du conseil d'administration de la plus grande régie de la protection de l'enfance de la province, après qu'un juge a accordé un report d'une semaine. L'organisme cherche à contester cette décision en cour, et des dirigeants des Premières Nations affirment que c'est le sous-financement du gouvernement, et non l'organisme, qui est responsable de ses problèmes.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Bryce Hoye",
+     "title": "Takeover of Manitoba's largest child welfare authority by provincial administrator delayed a week",
+     "link": "https://www.cbc.ca/news/canada/manitoba/southern-first-nations-network-of-care-order-postponed-9.7451174?cmp=rss",
+     "angle": "CBC rapporte que le juge a accordé un report d'une semaine et que la province ne prendra pas immédiatement les responsabilités du conseil d'administration.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/fa5e63af-b1c8-47ff-93f9-61f577f97ec5,1796415238225/full/max/0/default.jpg?im=Crop%2Crect%3D%28255%2C55%2C1664%2C936%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Judge delays takeover of Manitoba's largest child welfare authority.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Nahanni Fontaine",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Jerry Daniels",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Justice Colleen Suche",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Department of Families annual report",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Daniels affidavit",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Daniels email to Fontaine",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "provincial spokesperson",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Manitoba government",
+       "Southern Chiefs' Organization and First Nations leaders"
+      ],
+      "lead_with": "Manitoba government agreed to delay takeover after judge granted one-week postponement.",
+      "lead_agree": 2,
+      "lead_of": 4,
+      "shared": 11,
+      "left_out": [
+       "Tara Petti was named as administrator; she was previously terminated as CEO.",
+       "Southern Network CEO Shirlene Asham said province is looking for a scapegoat."
+      ],
+      "tilt": {
+       "Government of Manitoba": 1.0,
+       "Southern Chiefs' Organization": -1.0
+      },
+      "tilt_rel": {
+       "Government of Manitoba": -1.0,
+       "Southern Chiefs' Organization": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Manitoba delays takeover of key child services agency as First Nations push back",
+     "link": "https://globalnews.ca/news/12182214/manitoba-delays-takeover-southern-first-nations-network-care/",
+     "angle": "Global présente le report comme une réponse à une contestation en cour des Premières Nations et à l'argument selon lequel le sous-financement est la cause des problèmes.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2024/05/6_69b59e.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Manitoba delays takeover as First Nations push back.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jerry Daniels",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Kyra Wilson",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Nahanni Fontaine",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Shirlene Asham",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Sherry Gott",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Manitoba Families department annual report",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "SCO legal brief",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Manitoba government",
+       "Southern Chiefs' Organization and First Nations leaders"
+      ],
+      "lead_with": "Manitoba government agreed to delay takeover after judge granted one-week postponement.",
+      "lead_agree": 2,
+      "lead_of": 4,
+      "shared": 12,
+      "left_out": [
+       "Daniels called the order unconstitutional and in bad faith.",
+       "Agencies face funding shortfalls; some could not meet payroll.",
+       "SCO argues timing of order was to deflect criticism about rising numbers in care."
+      ],
+      "tilt": {
+       "Government of Manitoba": 1.5,
+       "Southern Chiefs' Organization": -1.5
+      },
+      "tilt_rel": {
+       "Government of Manitoba": -0.38,
+       "Southern Chiefs' Organization": 0.38
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Manitoba agrees to delay takeover of key child services agency",
+     "link": "https://www.ctvnews.ca/winnipeg/article/manitoba-agrees-to-delay-takeover-of-key-child-services-agency/",
+     "angle": "CTV confirme que l'organisme lui-même cherche à contester la mise sous tutelle en cour.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/2NC5ROUPLNF2VMHQZ7CJGEL5EA.jpeg?auth=f4bab894e69bb69c537e9e981259c1ba9884200f230b07b149305fc8b8a3ab8b&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Manitoba agrees to delay takeover of child services agency.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Manitoba government agreed to delay takeover after judge granted one-week postponement.",
+      "lead_agree": 2,
+      "lead_of": 4,
+      "shared": 19,
+      "left_out": [
+       "Southern First Nations Network of Care is Manitoba's largest child welfare authority.",
+       "First Nations leaders say government underfunding, not the agency, is to blame.",
+       "Families Minister Nahanni Fontaine dissolved the board of the Southern Network.",
+       "Fontaine cited concerns about the organization's ability to keep children safe.",
+       "SCO filed for emergency injunction citing constitutionally protected self-government rights.",
+       "SCO Grand Chief Jerry Daniels accused the province of shifting responsibility.",
+       "Southern Network oversees care for 4,449 children, 47% of Manitoba's total.",
+       "Indigenous children make up 92% of children in care in Manitoba.",
+       "Number of children in care rose by 222 in 2025-26.",
+       "Daniels called the order unconstitutional and in bad faith.",
+       "A four-year-old girl died in care at Long Plain First Nation in August.",
+       "Fontaine said she saw limited progress on priorities and insufficient safety assurances.",
+       "Tara Petti was named as administrator; she was previously terminated as CEO.",
+       "Southern Network CEO Shirlene Asham said province is looking for a scapegoat.",
+       "Agencies face funding shortfalls; some could not meet payroll.",
+       "SCO argues timing of order was to deflect criticism about rising numbers in care.",
+       "Province said it had no further comment because the issue is before the courts."
+      ],
+      "tilt": {
+       "Government of Manitoba": 3.0,
+       "Southern Chiefs' Organization": -3.0
+      },
+      "tilt_rel": {
+       "Government of Manitoba": 1.5,
+       "Southern Chiefs' Organization": -1.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Manitoba agrees to delay takeover of key child services agency amid court battle",
+     "link": "https://winnipeg.citynews.ca/2026/12/07/manitoba-agrees-to-delay-takeover-of-key-child-services-agency-amid-court-battle/",
+     "angle": "CityNews comprend des commentaires du grand chef Jerry Daniels de Southern Chiefs' Organization, qui dit que la prise de contrôle par la province ne règlera rien.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Manitoba delays takeover amid court battle with First Nations.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jerry Daniels",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Kyra Wilson",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Nahanni Fontaine",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Shirlene Asham",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Sherry Gott",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Manitoba Families department annual report",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "SCO legal brief",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Manitoba government",
+       "Southern Chiefs' Organization and First Nations leaders"
+      ],
+      "lead_with": "Manitoba government agreed to delay takeover after judge granted one-week postponement.",
+      "lead_agree": 2,
+      "lead_of": 4,
+      "shared": 12,
+      "left_out": [
+       "Daniels called the order unconstitutional and in bad faith.",
+       "Agencies face funding shortfalls; some could not meet payroll.",
+       "SCO argues timing of order was to deflect criticism about rising numbers in care."
+      ],
+      "tilt": {
+       "Government of Manitoba": 1.5,
+       "Southern Chiefs' Organization": -1.5
+      },
+      "tilt_rel": {
+       "Government of Manitoba": -0.38,
+       "Southern Chiefs' Organization": 0.38
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Ozten Shebahkeget",
+     "title": "Families minister was 'increasingly hostile' before ordering child welfare authority's takeover: affidavit",
+     "link": "https://www.cbc.ca/news/canada/manitoba/nahanni-fontaine-sco-affidavits-9.7451957?cmp=rss",
+     "angle": "CBC rapporte, d'après une déclaration sous serment, que la ministre des Familles est devenue de plus en plus hostile envers la directrice générale de la régie avant d'ordonner la mise sous tutelle.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/4fa37a34-c830-4554-a4ba-ca0c01cf0767,1776813250253/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C77%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Families minister was 'increasingly hostile' before ordering takeover.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Shirlene Asham",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Jerry Daniels",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Nahanni Fontaine",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Asham affidavit",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Daniels affidavit",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Department of Families annual report",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "court records (Petti wrongful dismissal)",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "provincial spokesperson",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Manitoba government",
+       "Southern Chiefs' Organization and First Nations leaders"
+      ],
+      "lead_with": "Asham said Fontaine became increasingly hostile and used profanity.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 14,
+      "left_out": [
+       "First Nations leaders say government underfunding, not the agency, is to blame.",
+       "SCO filed for emergency injunction citing constitutionally protected self-government rights.",
+       "SCO Grand Chief Jerry Daniels accused the province of shifting responsibility.",
+       "Indigenous children make up 92% of children in care in Manitoba.",
+       "A four-year-old girl died in care at Long Plain First Nation in August."
+      ],
+      "tilt": {
+       "Government of Manitoba": 1.0,
+       "Southern Chiefs' Organization": -1.0
+      },
+      "tilt_rel": {
+       "Government of Manitoba": -1.0,
+       "Southern Chiefs' Organization": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Critiques contre la mise sous tutelle de la protection de l'enfance",
+     "link": "https://ici.radio-canada.ca/videos/1-10829451/critiques-contre-mise-sous-tutelle-protection-enfance",
+     "angle": "Radio-Canada rapporte l'argument de Southern Chiefs' Organization voulant que la mise sous tutelle viole les droits constitutionnels à l'autonomie gouvernementale des Premières Nations et détourne les critiques concernant la hausse du nombre d'enfants autochtones pris en charge.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/enfant-autochtone-16783.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Critiques against takeover of child welfare authority.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jerry Daniels",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Southern Chiefs' Organization",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Southern Chiefs' Organization and First Nations leaders"
+      ],
+      "lead_with": "SCO denounced the decision and said it violates constitutional rights to self-government.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 19,
+      "left_out": [
+       "Manitoba government agreed to delay takeover after judge granted one-week postponement.",
+       "Southern First Nations Network of Care is Manitoba's largest child welfare authority.",
+       "The agency is seeking to challenge the move in court.",
+       "First Nations leaders say government underfunding, not the agency, is to blame.",
+       "Families Minister Nahanni Fontaine dissolved the board of the Southern Network.",
+       "Fontaine cited concerns about the organization's ability to keep children safe.",
+       "SCO filed for emergency injunction citing constitutionally protected self-government rights.",
+       "SCO Grand Chief Jerry Daniels accused the province of shifting responsibility.",
+       "Southern Network oversees care for 4,449 children, 47% of Manitoba's total.",
+       "Indigenous children make up 92% of children in care in Manitoba.",
+       "Number of children in care rose by 222 in 2025-26.",
+       "Daniels called the order unconstitutional and in bad faith.",
+       "A four-year-old girl died in care at Long Plain First Nation in August.",
+       "Fontaine said she saw limited progress on priorities and insufficient safety assurances.",
+       "Tara Petti was named as administrator; she was previously terminated as CEO.",
+       "Southern Network CEO Shirlene Asham said province is looking for a scapegoat.",
+       "Agencies face funding shortfalls; some could not meet payroll.",
+       "SCO argues timing of order was to deflect criticism about rising numbers in care.",
+       "Province said it had no further comment because the issue is before the courts."
+      ],
+      "tilt": {
+       "Government of Manitoba": 2.5,
+       "Southern Chiefs' Organization": -2.5
+      },
+      "tilt_rel": {
+       "Government of Manitoba": 0.88,
+       "Southern Chiefs' Organization": -0.88
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Manitoba government agreed to delay takeover after judge granted one-week postponement.",
+     "lead_agree": 3,
+     "lead_of": 5,
+     "shared": 19,
+     "left_out": [
+      "Families Minister Nahanni Fontaine dissolved the board of the Southern Network.",
+      "Fontaine cited concerns about the organization's ability to keep children safe.",
+      "SCO filed for emergency injunction citing constitutionally protected self-government rights.",
+      "SCO Grand Chief Jerry Daniels accused the province of shifting responsibility.",
+      "Southern Network oversees care for 4,449 children, 47% of Manitoba's total.",
+      "Indigenous children make up 92% of children in care in Manitoba.",
+      "Number of children in care rose by 222 in 2025-26.",
+      "Daniels called the order unconstitutional and in bad faith.",
+      "A four-year-old girl died in care at Long Plain First Nation in August.",
+      "Fontaine said she saw limited progress on priorities and insufficient safety assurances.",
+      "Tara Petti was named as administrator; she was previously terminated as CEO.",
+      "Southern Network CEO Shirlene Asham said province is looking for a scapegoat.",
+      "Agencies face funding shortfalls; some could not meet payroll.",
+      "SCO argues timing of order was to deflect criticism about rising numbers in care.",
+      "Province said it had no further comment because the issue is before the courts."
+     ],
+     "tilt": {
+      "Government of Manitoba": 2.5,
+      "Southern Chiefs' Organization": -2.5
+     },
+     "tilt_rel": {
+      "Government of Manitoba": 0.7,
+      "Southern Chiefs' Organization": -0.7
+     }
+    },
+    "only": [
+     {
+      "fact": "SCO represents more than 30 First Nations in Manitoba.",
+      "outlets": [
+       "Global News",
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Manitoba Advocate for Children and Youth said funding model is not enough.",
+      "outlets": [
+       "Global News",
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Asham said Fontaine became increasingly hostile and used profanity.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Petti sued the Southern Network for wrongful dismissal in 2019.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "SCO said it would seek a court injunction to stop the takeover.",
+      "outlets": [
+       "Global News",
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Assembly of Manitoba Chiefs Grand Chief Kyra Wilson said government must work with First Nations.",
+      "outlets": [
+       "Global News",
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "SCO denounced the decision and said it violates constitutional rights to self-government.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Daniels said the province is deflecting criticism about rising Indigenous children in care.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [
+     [
+      "Global News",
+      "CityNews"
+     ]
+    ],
+    "sides": [
+     "Manitoba government",
+     "Southern Chiefs' Organization and First Nations leaders"
+    ],
+    "field_tilt": {
+     "Government of Manitoba": 1.8,
+     "Southern Chiefs' Organization": -1.8
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "On se demande si les Manitobains voulaient vraiment l'heure d'été permanente",
+   "summary": "Cela fait un peu plus d'un mois que le Manitoba est passé à l'heure d'été permanente. CBC News examine comment la province a consulté la population sur ce changement et comment elle en est arrivée là.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Did Manitobans really want permanent daylight time?",
+     "link": "https://www.cbc.ca/player/play/9.7451261?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0bdd545c-0290-47f8-8d37-f52ab9a0acec,1796669840724/full/max/0/default.jpg?im=Crop%2Crect%3D%2816%2C10%2C1880%2C1057%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Wab Kinew ne s’excusera « jamais » pour ses propos sur la loi sur la laïcité",
+   "summary": "Le premier ministre manitobain Wab Kinew avait qualifié la loi québécoise sur la laïcité de « racisme législatif ». Il affirme qu’il ne s’excusera « jamais » pour ces propos.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Wab Kinew affirme qu’il ne s’excusera « jamais » pour ses propos sur la loi sur la laïcité",
+     "link": "https://ici.radio-canada.ca/article/info/2305545/kinew-pspp-quebec-loi-laicite",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/kinew-pspp-quebec-loi-laicite-jamais.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La SFM réclame des investissements dans la francophonie pour le budget 2027",
+   "summary": "Le Manitoba lance les consultations du budget 2027, mais le financement de sa stratégie bilingue reste flou. La Société francophone du Manitoba réclame des investissements dans la francophonie.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La SFM réclame des investissements dans la francophonie pour le budget 2027",
+     "link": "https://ici.radio-canada.ca/article/info/2305520/budget-2027-francophone-consultation",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bilinguisme-francophonie-oif-manitoba-enseignement.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

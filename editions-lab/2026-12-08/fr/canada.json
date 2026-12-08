@@ -1,0 +1,5164 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "canada",
+ "name": "Canada",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique fédérale",
+   "headline": "Liberals et NDP gagnent des sièges lors des élections partielles fédérales",
+   "summary": "Les Liberals ont arraché des sièges aux Conservatives et aux Bloc Québécois au cours d'une série de six élections partielles fédérales tenues lundi, tandis que les NDP ont doublé leur nombre de sièges au Québec. Les NDP ont conservé Rosemont—La Petite-Patrie et ont remporté Laurier—Sainte-Marie à Montréal, et les Liberals ont enlevé Saint-Hyacinthe—Bagot—Acton aux Bloc Québécois.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Holly Cabrera",
+     "title": "NDP doubles number of Quebec seats, taking 2 of 3 byelection ridings in the province",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-results-dec-7-federal-byelections-9.7452076?cmp=rss",
+     "angle": "Détails sur les gains des NDP au Québec, y compris les deux circonscriptions montréalaises qu'ils ont remportées ou conservées.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a3583a69-f892-4399-bdb4-98a2777584c9,1796711705268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C816%2C5712%2C3213%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "NDP doubles Quebec seats, wins two of three byelections",
+      "claims": [
+       "Trade tensions with the U.S. and supply management were likely central issues.",
+       "Seat became vacant after Guilbeault quit politics over climate backsliding.",
+       "Bill C-39 aims to shorten review times for major projects.",
+       "Bill C-39 has drawn criticism from environmentalists."
+      ],
+      "loaded": [
+       "pulling off an upset",
+       "Liberal star candidate"
+      ],
+      "sources": [
+       {
+        "name": "Pierre Poilievre / Prime Minister Carney",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Nimâ Machouf",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "New Democratic Party"
+      ],
+      "lead_with": "NDP won two of three Quebec byelections.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 39,
+      "left_out": [
+       "Liberals took seats from Conservatives and Bloc Québécois.",
+       "Conservatives had held Brantford—Brant South since 2008.",
+       "The Brantford loss raises questions about Poilievre's leadership.",
+       "Liberal Joy O'Donnell won Brantford—Brant South.",
+       "Poilievre spent significant time campaigning in Brantford—Brant South.",
+       "Conservative candidate was Brantford Mayor Kevin Davis.",
+       "NDP leader Avi Lewis campaigned in Quebec ridings.",
+       "Liberal James Li won Scarborough North.",
+       "Conservative Nelson Pohl retained Yorkton—Melville.",
+       "Conservatives have held Yorkton—Melville for more than 30 years.",
+       "Manufacturing is major in Brantford—Brant South; U.S. tariffs affect riding.",
+       "Poilievre bypassed nomination process to tap Davis as candidate.",
+       "Dave Carrol sought nomination with backing of several former MPs.",
+       "Polls in Scarborough North stayed open after an emergency situation.",
+       "Toronto Police reported a shooting near a Scarborough North polling area.",
+       "NDP held the only seat it won east of Manitoba in 2025.",
+       "Poilievre says he fully intends to lead into the next election.",
+       "Pohl said he received a call from Poilievre.",
+       "O'Donnell is the local chamber of commerce president.",
+       "Brantford—Brant South was seen as a must-win for Poilievre.",
+       "Poilievre has faced increasing questions about his future as party leader.",
+       "Davis thanked supporters and set sights on next general election.",
+       "Pohl told crowd he would fight Liberal government's overreach."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 0.44,
+       "New Democratic Party": 4.67,
+       "Conservative Party of Canada": -9.54,
+       "Bloc Québécois": 4.54
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -0.65,
+       "New Democratic Party": 5.35,
+       "Conservative Party of Canada": -6.25,
+       "Bloc Québécois": 1.55
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Stephanie Levitz, Laura Stone",
+     "title": "Liberals, NDP make gains in federal by-elections as Conservatives suffer key loss",
+     "link": "https://www.theglobeandmail.com/politics/article-polls-close-in-six-federal-by-elections-seen-as-key-tests-for-party/",
+     "angle": "Se concentre sur la défaite des conservateurs à Brantford—Brant-Sud et sur les questions soulevées au sujet du leadership de Pierre Poilievre.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/ULOT4EGPAZCZRIQFHUM72GKY34.JPG?auth=35815ac2374d9d6f03b29d2222751d6ae99096e8cfdd9a6909ae33b3d111cedc&smart=true&width=3872&height=2581",
+     "image_credit": "Christopher Katsarov",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals and NDP gain; Conservatives suffer key loss",
+      "claims": [
+       "Defeat raises questions about Poilievre's leadership."
+      ],
+      "loaded": [
+       "key loss",
+       "suffer"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Conservatives suffered a key loss in Brantford—Brant South.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 41,
+      "left_out": [
+       "Six federal byelections were held Monday.",
+       "Liberals took seats from Conservatives and Bloc Québécois.",
+       "NDP held Rosemont—La Petite—Patrie.",
+       "NDP picked up Laurier—Sainte—Marie in Montreal.",
+       "Liberals flipped Saint—Hyacinthe—Bagot—Acton from the Bloc Québécois.",
+       "Liberal candidate Chantal Soucy won Saint-Hyacinthe—Bagot—Acton.",
+       "Soucy served 12 years in Quebec's National Assembly under CAQ.",
+       "Liberals had not held Saint-Hyacinthe—Bagot—Acton since 1984.",
+       "NDP's Pierre Céré held Rosemont—La Petite—Patrie.",
+       "Seat became vacant after Alexandre Boulerice resigned to run provincially.",
+       "NDP's Nimâ Machouf won Laurier—Sainte—Marie.",
+       "Liberal candidate Guy Cormier conceded Laurier—Sainte—Marie.",
+       "Seat became vacant after Steven Guilbeault quit politics over climate backsliding.",
+       "Machouf finished second behind Guilbeault in every general election since 2019.",
+       "Bill C-39 passed, aiming to shorten review times for major projects.",
+       "Bill C-39 has drawn criticism from environmentalists.",
+       "Liberal Joy O'Donnell won Brantford—Brant South.",
+       "Poilievre spent significant time campaigning in Brantford—Brant South.",
+       "Conservative candidate was Brantford Mayor Kevin Davis.",
+       "NDP leader Avi Lewis campaigned in Quebec ridings.",
+       "Liberal James Li won Scarborough North.",
+       "Conservative Nelson Pohl retained Yorkton—Melville.",
+       "Conservatives have held Yorkton—Melville for more than 30 years.",
+       "Manufacturing is major in Brantford—Brant South; U.S. tariffs affect riding.",
+       "Poilievre bypassed nomination process to tap Davis as candidate.",
+       "Dave Carrol sought nomination with backing of several former MPs.",
+       "Polls in Scarborough North stayed open after an emergency situation.",
+       "Toronto Police reported a shooting near a Scarborough North polling area.",
+       "NDP held the only seat it won east of Manitoba in 2025.",
+       "Poilievre says he fully intends to lead into the next election.",
+       "Machouf is an epidemiologist specializing in infectious diseases.",
+       "Cormier is former CEO of Desjardins Group.",
+       "Céré is a longtime community organizer and social activist.",
+       "Pohl said he received a call from Poilievre.",
+       "O'Donnell is the local chamber of commerce president.",
+       "Brantford—Brant South was seen as a must-win for Poilievre.",
+       "Poilievre has faced increasing questions about his future as party leader.",
+       "Davis thanked supporters and set sights on next general election.",
+       "Pohl told crowd he would fight Liberal government's overreach."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -0.56,
+       "New Democratic Party": -1.33,
+       "Conservative Party of Canada": -5.54,
+       "Bloc Québécois": 7.54
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -1.85,
+       "New Democratic Party": -1.85,
+       "Conservative Party of Canada": -1.45,
+       "Bloc Québécois": 5.15
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "David Baxter, The Canadian Press",
+     "title": "Liberals take seats from Tories, Bloc, but lose one to NDP in byelections",
+     "link": "https://www.guelphtoday.com/national-news/liberals-take-seats-from-tories-bloc-but-lose-one-to-ndp-in-byelections-13100242",
+     "angle": "Souligne que les NDP ont aussi pris un siège aux Liberals.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "iPolitics"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0971d8ade47d909681fff030693e5302429ffe891ecbf0f5d459ecd8cd58c96e.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals take seats from Tories and Bloc, lose one to NDP",
+      "claims": [
+       "Results will likely raise more questions about Poilievre's future.",
+       "NDP win in Laurier—Sainte—Marie could be most surprising of the night.",
+       "Cormier was considered a star candidate for the Liberals.",
+       "Liberals won Brantford—Brant South, striking a major blow to Poilievre.",
+       "Montreal results may be seen as referendum on Carney's environment policies.",
+       "Bill C-39 will fast-track major projects despite objections from environmental groups."
+      ],
+      "loaded": [
+       "major byelection wins",
+       "major blow",
+       "star candidate",
+       "most surprising win"
+      ],
+      "sources": [
+       {
+        "name": "Nimâ Machouf",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Joy O'Donnell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kevin Davis",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Pierre Poilievre",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Avi Lewis",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Nelson Pohl",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "New Democratic Party",
+       "Conservative Party of Canada"
+      ],
+      "lead_with": "Liberals took seats from Conservatives and Bloc Québécois.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 34,
+      "left_out": [
+       "Manufacturing is major in Brantford—Brant South; U.S. tariffs affect riding.",
+       "Poilievre bypassed nomination process to tap Davis as candidate.",
+       "Dave Carrol sought nomination with backing of several former MPs.",
+       "Polls in Scarborough North stayed open after an emergency situation.",
+       "Toronto Police reported a shooting near a Scarborough North polling area.",
+       "NDP held the only seat it won east of Manitoba in 2025.",
+       "Poilievre says he fully intends to lead into the next election.",
+       "Brantford—Brant South was seen as a must-win for Poilievre.",
+       "Poilievre has faced increasing questions about his future as party leader."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 2.69,
+       "New Democratic Party": 1.92,
+       "Conservative Party of Canada": -4.29,
+       "Bloc Québécois": 0
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 2.05,
+       "New Democratic Party": 2.05,
+       "Conservative Party of Canada": 0.05,
+       "Bloc Québécois": -4.15
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "CTVNews.ca Staff",
+     "title": "Liberals flip Ontario seat, NDP take Quebec riding in byelection upsets",
+     "link": "https://www.ctvnews.ca/canada/article/liberals-projected-to-flip-seats-from-conservatives-bloc-ndp-retain-lone-seat-in-quebec-live-updates-here/",
+     "angle": "La projection de CTV concernant le basculement libéral à Brantford—Brant-Sud.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/MEMLHK3TNZCGJIBT43B3IZLQNM.jpg?auth=de731caf468f9239a4b3c9226370055d1e3cb1828304ca2f3b1cdf2d06776aee&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals flip Ontario seat, NDP take Quebec riding",
+      "claims": [],
+      "loaded": [
+       "upsets"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Liberals took seats from Conservatives and Bloc Québécois.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 41,
+      "left_out": [
+       "NDP held Rosemont—La Petite—Patrie.",
+       "NDP picked up Laurier—Sainte—Marie in Montreal.",
+       "Liberals flipped Saint—Hyacinthe—Bagot—Acton from the Bloc Québécois.",
+       "The Brantford loss raises questions about Poilievre's leadership.",
+       "Liberal candidate Chantal Soucy won Saint-Hyacinthe—Bagot—Acton.",
+       "Soucy served 12 years in Quebec's National Assembly under CAQ.",
+       "Liberals had not held Saint-Hyacinthe—Bagot—Acton since 1984.",
+       "NDP's Pierre Céré held Rosemont—La Petite—Patrie.",
+       "Seat became vacant after Alexandre Boulerice resigned to run provincially.",
+       "NDP's Nimâ Machouf won Laurier—Sainte—Marie.",
+       "Liberal candidate Guy Cormier conceded Laurier—Sainte—Marie.",
+       "Seat became vacant after Steven Guilbeault quit politics over climate backsliding.",
+       "Machouf finished second behind Guilbeault in every general election since 2019.",
+       "Bill C-39 passed, aiming to shorten review times for major projects.",
+       "Bill C-39 has drawn criticism from environmentalists.",
+       "Liberal Joy O'Donnell won Brantford—Brant South.",
+       "Poilievre spent significant time campaigning in Brantford—Brant South.",
+       "Conservative candidate was Brantford Mayor Kevin Davis.",
+       "NDP leader Avi Lewis campaigned in Quebec ridings.",
+       "Liberal James Li won Scarborough North.",
+       "Conservative Nelson Pohl retained Yorkton—Melville.",
+       "Conservatives have held Yorkton—Melville for more than 30 years.",
+       "Manufacturing is major in Brantford—Brant South; U.S. tariffs affect riding.",
+       "Poilievre bypassed nomination process to tap Davis as candidate.",
+       "Dave Carrol sought nomination with backing of several former MPs.",
+       "Polls in Scarborough North stayed open after an emergency situation.",
+       "Toronto Police reported a shooting near a Scarborough North polling area.",
+       "NDP held the only seat it won east of Manitoba in 2025.",
+       "Poilievre says he fully intends to lead into the next election.",
+       "Machouf is an epidemiologist specializing in infectious diseases.",
+       "Cormier is former CEO of Desjardins Group.",
+       "Céré is a longtime community organizer and social activist.",
+       "Pohl said he received a call from Poilievre.",
+       "O'Donnell is the local chamber of commerce president.",
+       "Brantford—Brant South was seen as a must-win for Poilievre.",
+       "Poilievre has faced increasing questions about his future as party leader.",
+       "Davis thanked supporters and set sights on next general election.",
+       "Pohl told crowd he would fight Liberal government's overreach."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 0,
+       "New Democratic Party": -1.58,
+       "Conservative Party of Canada": -5.79,
+       "Bloc Québécois": 7.29
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -0.95,
+       "New Democratic Party": -2.15,
+       "Conservative Party of Canada": -1.75,
+       "Bloc Québécois": 4.85
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Liberals takes seats from Conservatives, Bloc in hotly watched byelections",
+     "link": "https://globalnews.ca/news/12183250/byelections-2026-results/",
+     "angle": "Nomme les candidats — Kevin Davis et Joy O'Donnell — dans la course à Brantford—Brant-Sud.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/11/0bae7cda17db9e60e0875b68ee83383307d2d58726804c6078039b29c3e8b653.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals take seats from Conservatives and Bloc in byelections",
+      "claims": [
+       "Result delivers a blow to Poilievre, who campaigned hard in the area.",
+       "Riding is considered one of the most progressive in Quebec.",
+       "Environment policy and Bill C-39 likely played a role in results.",
+       "NDP seemed poised to increase vote share in the riding.",
+       "Manufacturing is major in Brantford—Brant South; U.S. tariffs affect riding.",
+       "Brantford—Brant South was seen as a must-win for Poilievre.",
+       "Poilievre has faced increasing questions about his future as party leader."
+      ],
+      "loaded": [
+       "big byelection wins",
+       "snatching victory",
+       "delivering a blow",
+       "hotly watched"
+      ],
+      "sources": [
+       {
+        "name": "Joy O'Donnell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kevin Davis",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Nimâ Machouf",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Pierre Céré",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Nelson Pohl",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Elections Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Toronto Police",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 4,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "New Democratic Party",
+       "Conservative Party of Canada"
+      ],
+      "lead_with": "Liberals took seats from Conservatives and Bloc Québécois.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 28,
+      "left_out": [
+       "Soucy served 12 years in Quebec's National Assembly under CAQ.",
+       "Machouf finished second behind Guilbeault in every general election since 2019.",
+       "NDP leader Avi Lewis campaigned in Quebec ridings."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 0.69,
+       "New Democratic Party": 0,
+       "Conservative Party of Canada": 0.71,
+       "Bloc Québécois": -1.21
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -0.35,
+       "New Democratic Party": -0.35,
+       "Conservative Party of Canada": 6.05,
+       "Bloc Québécois": -5.35
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Liberals takes seats from BQ and Conservatives in series of byelections Monday night",
+     "link": "https://montreal.citynews.ca/2026/12/07/liberals-flip-que-riding-conservatives-hold-onto-sask-seat/",
+     "angle": "Confirme le total de six élections partielles et nomme la victorieuse libérale Chantal Soucy à Saint-Hyacinthe—Bagot—Acton.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals take seats from BQ and Conservatives in byelections",
+      "claims": [
+       "Result delivers a blow to Poilievre.",
+       "Brantford—Brant South was seen as a must-win for Poilievre.",
+       "Poilievre has faced increasing questions about his future as party leader.",
+       "Manufacturing is major in Brantford—Brant South; U.S. tariffs affect riding.",
+       "Liberals continued 'elbows up' momentum from last year's general election.",
+       "Results could be seen as a litmus test for party leaders."
+      ],
+      "loaded": [
+       "delivering a blow",
+       "bypassed"
+      ],
+      "sources": [
+       {
+        "name": "Joy O'Donnell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kevin Davis",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Nelson Pohl",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Elections Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Toronto Police",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Avi Lewis",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 4,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "New Democratic Party",
+       "Conservative Party of Canada"
+      ],
+      "lead_with": "Liberals took seats from Conservatives and Bloc Québécois.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 31,
+      "left_out": [
+       "NDP picked up Laurier—Sainte—Marie in Montreal.",
+       "Soucy served 12 years in Quebec's National Assembly under CAQ.",
+       "Liberals had not held Saint-Hyacinthe—Bagot—Acton since 1984.",
+       "NDP's Nimâ Machouf won Laurier—Sainte—Marie.",
+       "Liberal candidate Guy Cormier conceded Laurier—Sainte—Marie.",
+       "Seat became vacant after Steven Guilbeault quit politics over climate backsliding.",
+       "Machouf finished second behind Guilbeault in every general election since 2019.",
+       "Bill C-39 passed, aiming to shorten review times for major projects.",
+       "Bill C-39 has drawn criticism from environmentalists.",
+       "Poilievre spent significant time campaigning in Brantford—Brant South.",
+       "Machouf is an epidemiologist specializing in infectious diseases.",
+       "Cormier is former CEO of Desjardins Group.",
+       "Céré is a longtime community organizer and social activist.",
+       "Pohl said he received a call from Poilievre.",
+       "Davis thanked supporters and set sights on next general election.",
+       "Pohl told crowd he would fight Liberal government's overreach."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 2.44,
+       "New Democratic Party": -2.33,
+       "Conservative Party of Canada": -1.54,
+       "Bloc Québécois": 1.54
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 1.75,
+       "New Democratic Party": -3.05,
+       "Conservative Party of Canada": 3.35,
+       "Bloc Québécois": -2.05
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Liberals took seats from Conservatives and Bloc Québécois.",
+     "lead_agree": 4,
+     "lead_of": 6,
+     "shared": 41,
+     "left_out": [
+      "Conservatives had held Brantford—Brant South since 2008.",
+      "The Brantford loss raises questions about Poilievre's leadership.",
+      "Liberal candidate Chantal Soucy won Saint-Hyacinthe—Bagot—Acton.",
+      "Soucy served 12 years in Quebec's National Assembly under CAQ.",
+      "Liberals had not held Saint-Hyacinthe—Bagot—Acton since 1984.",
+      "NDP's Pierre Céré held Rosemont—La Petite—Patrie.",
+      "Seat became vacant after Alexandre Boulerice resigned to run provincially.",
+      "NDP's Nimâ Machouf won Laurier—Sainte—Marie.",
+      "Liberal candidate Guy Cormier conceded Laurier—Sainte—Marie.",
+      "Seat became vacant after Steven Guilbeault quit politics over climate backsliding.",
+      "Machouf finished second behind Guilbeault in every general election since 2019.",
+      "Bill C-39 passed, aiming to shorten review times for major projects.",
+      "Bill C-39 has drawn criticism from environmentalists.",
+      "Liberal Joy O'Donnell won Brantford—Brant South.",
+      "Poilievre spent significant time campaigning in Brantford—Brant South.",
+      "Conservative candidate was Brantford Mayor Kevin Davis.",
+      "NDP leader Avi Lewis campaigned in Quebec ridings.",
+      "Liberal James Li won Scarborough North.",
+      "Conservative Nelson Pohl retained Yorkton—Melville.",
+      "Conservatives have held Yorkton—Melville for more than 30 years.",
+      "Manufacturing is major in Brantford—Brant South; U.S. tariffs affect riding.",
+      "Poilievre bypassed nomination process to tap Davis as candidate.",
+      "Dave Carrol sought nomination with backing of several former MPs.",
+      "Polls in Scarborough North stayed open after an emergency situation.",
+      "Toronto Police reported a shooting near a Scarborough North polling area.",
+      "NDP held the only seat it won east of Manitoba in 2025.",
+      "Poilievre says he fully intends to lead into the next election.",
+      "Machouf is an epidemiologist specializing in infectious diseases.",
+      "Cormier is former CEO of Desjardins Group.",
+      "Céré is a longtime community organizer and social activist.",
+      "Pohl said he received a call from Poilievre.",
+      "O'Donnell is the local chamber of commerce president.",
+      "Brantford—Brant South was seen as a must-win for Poilievre.",
+      "Poilievre has faced increasing questions about his future as party leader.",
+      "Davis thanked supporters and set sights on next general election.",
+      "Pohl told crowd he would fight Liberal government's overreach."
+     ],
+     "tilt": {
+      "Liberal Party of Canada": 0.69,
+      "New Democratic Party": 0,
+      "Conservative Party of Canada": -7.29,
+      "Bloc Québécois": 6.79
+     },
+     "tilt_rel": {
+      "Liberal Party of Canada": -0.29,
+      "New Democratic Party": -0.29,
+      "Conservative Party of Canada": -2.96,
+      "Bloc Québécois": 3.54
+     }
+    },
+    "only": [
+     {
+      "fact": "NDP doubled its number of Quebec seats.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Liberals lost Brantford—Brant South to the Conservatives.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "NDP won two of three Quebec byelections.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bloc Québécois has dominated the seat since its founding.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Seat was vacant after Simon-Pierre Savard-Tremblay stepped down.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP lost both Montreal seats it was contesting to Liberals previously.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Machouf declared victory shortly after midnight.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Carney recruited Cormier to run without a nomination contest.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Lewis said voters weren't satisfied with government on cost of living and environment.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Pohl's margin was smaller than in the 2025 general election.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "NDP's Rosemont seat was the NDP's lone Quebec MP seat since 2019.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Balance of power in House of Commons is not in question.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "NDP rally in Montreal attracted more than 300 people last month.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Yorkton—Melville was in play after retirement of MP Cathay Wagantall.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Liberals increased vote share by 10 points in Scarborough North.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "NDP held Rosemont—La Petite—Patrie, its last seat from 2011 orange wave.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Liberals lost both Montreal seats contested to the NDP.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Soucy chose not to run for re-election provincially earlier this year.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Guilbeault resigned 10 months after leaving cabinet over environment policies.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Liberals continued 'elbows up' momentum from last year's general election.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Results could be seen as a litmus test for party leaders.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "NDP seemed poised to increase vote share in Rosemont—La Petite—Patrie.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Laurier—Sainte—Marie is considered one of the most progressive ridings in Quebec.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Environment policy and Bill C-39 likely played a role in NDP results.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "NDP's Céré said 'The people have spoken' to supporters.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Machouf called the win a huge victory for the left in Canada.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Liberals had hoped to pick up Rosemont—La Petite—Patrie.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "NDP won Rosemont—La Petite—Patrie, which Liberals had held for a decade.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Trade tensions with the U.S. and supply management were likely central issues.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Carney emphasized Soucy's provincial track record on social media.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Guilbeault held the riding since 2019 with 52.1% of vote in last election.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP put significant effort into both Quebec races.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Lewis said NDP achieved the impossible in a social media post.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Many analysts thought Liberals would win both Montreal seats.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Montreal results may be seen as referendum on Carney's environment policies.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Liberals took two major byelection wins Monday.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "NDP win in Laurier—Sainte—Marie could be most surprising of the night.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Cormier was considered a star candidate for the Liberals.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Carney thanked Cormier on social media after results.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "NDP win in Laurier—Sainte—Marie was an upset.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP doubled its presence in Quebec province.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Soucy served as president of Network of Women Parliamentarians of Francophonie.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Savard-Tremblay won Soucy's former provincial seat for Parti Québécois.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Boulerice won provincial riding of Gouin for Québec Solidaire.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Céré ran in 2014-15 Parti Québécois leadership race.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Machouf's family fled political repression under the Iranian regime.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP's Céré defeated Liberal candidate Jean-Sébastien Vallée in Rosemont.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Liberal star candidate Guy Cormier was defeated by Machouf.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP win in Laurier—Sainte—Marie defeated a Liberal star candidate.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Conservatives suffered a key loss in Brantford—Brant South.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "Defeat in Brantford raises questions about Poilievre's leadership.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Liberal Party of Canada",
+     "New Democratic Party",
+     "Conservative Party of Canada",
+     "Bloc Québécois"
+    ],
+    "field_tilt": {
+     "Conservative Party of Canada": -4.33,
+     "Bloc Québécois": 3.28,
+     "New Democratic Party": 0.22,
+     "Liberal Party of Canada": 0.95
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Des jeunes des Premières Nations manifestent contre Bill C-39 alors que des chefs se rassemblent à Ottawa",
+   "summary": "Des organisateurs jeunes des Premières Nations dirigent une manifestation contre Bill C-39, la loi Building Canada Strong Act, alors que des centaines de chefs des Assembly of First Nations se rassemblent cette semaine à Ottawa. Les jeunes militants défilent vers la colline du Parlement mardi au sujet de la loi sur les grands projets, dont certains disent qu'elle porte atteinte aux droits et aux territoires des Premières Nations.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Brett Forester",
+     "title": "First Nations youth to protest Bill C-39 as Assembly of First Nations chiefs gather in Ottawa",
+     "link": "https://www.cbc.ca/news/indigenous/bill-c39-first-nations-youth-9.7451287?cmp=rss",
+     "angle": "Détaille le message spécifique des organisateurs jeunes aux Assembly of First Nations, au Sénat et aux législateurs fédéraux autochtones.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/b71e2443-5372-4049-8a1b-a3c9548dcdc7,1796678206545/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C165%2C3334%2C1875%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Youth organizers urge opposition to Bill C-39",
+      "claims": [
+       "Carney government has touted the bill as necessary to diversify trade and grow economy",
+       "Bill is over 200 pages and rushed through the House",
+       "Youth want amendments requiring government to uphold UNDRIP"
+      ],
+      "loaded": [
+       "rushed through the House",
+       "weak"
+      ],
+      "sources": [
+       {
+        "name": "Katisha Paul",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Dara Wawatie-Chabot",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Jeffrey Copenace",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Eva Clayton",
+        "primary": true,
+        "side": 4
+       },
+       {
+        "name": "Jaime Battiste",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Federal Court papers",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "First Nations youth organizers and allied groups",
+       "Government of Canada",
+       "First Nations leaders supporting the bill"
+      ],
+      "lead_with": "Youth organizers urge AFN, Senate and Indigenous lawmakers to oppose the bill",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 9,
+      "left_out": [
+       "Bill changes Canada Labour Code rules on government intervention in labour disputes",
+       "Some First Nations organizing transportation for community members to attend",
+       "Environment Minister Julie Dabrusin testified before Senate committee",
+       "Dabrusin says preliminary work before approval does not guarantee final approval"
+      ],
+      "tilt": {
+       "Assembly of First Nations youth organizers": 2.5,
+       "Government of Canada": -2.33,
+       "Union of BC Indian Chiefs": -0.5,
+       "Nisga'a Nation": 0.5
+      },
+      "tilt_rel": {
+       "Assembly of First Nations youth organizers": 2.9,
+       "Government of Canada": -1.7,
+       "Union of BC Indian Chiefs": -1.1,
+       "Nisga'a Nation": -0.1
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Youth lead day of action against Bill C-39 during Assembly of First Nations gathering",
+     "link": "https://www.ctvnews.ca/canada/article/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/",
+     "angle": "Décrit la marche prévue vers la colline du Parlement et la foule attendue.",
+     "also_in": [
+      "Toronto Star",
+      "iPolitics"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/GAAC6RDRATY2D7FHTMP4TWTI64.jpg?auth=d35b6fa5bcad7a9522420584f9979b2d5b04220eef205cb94f4df438681d9a57&smart=true&width=1400&height=930",
+     "image_credit": "Spencer Colby",
+     "coverage": {
+      "kind": "news",
+      "lead": "Youth lead protest against Bill C-39",
+      "claims": [
+       "They are expected to draw a large crowd of supporters"
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "First Nations youth organizers are leading a protest against Bill C-39",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 11,
+      "left_out": [
+       "Bill C-39 is the Building Canada Strong Act",
+       "Hundreds of AFN chiefs are gathering in Ottawa this week",
+       "Bill C-39 is major projects legislation to streamline approvals",
+       "Some say the bill infringes on First Nations rights and territories",
+       "Bill now moves to the Senate",
+       "Bill changes Canada Labour Code rules on government intervention in labour disputes",
+       "Some First Nations organizing transportation for community members to attend",
+       "Environment Minister Julie Dabrusin testified before Senate committee",
+       "Dabrusin says preliminary work before approval does not guarantee final approval"
+      ],
+      "tilt": {
+       "Assembly of First Nations youth organizers": 0.75,
+       "Government of Canada": -2.08,
+       "Union of BC Indian Chiefs": 0.75,
+       "Nisga'a Nation": 0.75
+      },
+      "tilt_rel": {
+       "Assembly of First Nations youth organizers": 0.8,
+       "Government of Canada": -1.4,
+       "Union of BC Indian Chiefs": 0.4,
+       "Nisga'a Nation": 0.2
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Willow Fiddler",
+     "title": "Indigenous-led protest against Building Canada Strong Act planned for Tuesday in Ottawa",
+     "link": "https://www.theglobeandmail.com/canada/article-indigenous-led-protest-against-building-canada-strong-act-planned-for/",
+     "angle": "Souligne que certaines Premières Nations envoient des autobus de membres de la communauté, ce qui rappelle Idle No More.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/24OHECCBLNAVNPAXNKT6ITH4QI.JPG?auth=a41a325c7d24c0ea76fc433d4b9f135b1227d62400c0da7915745fb15ed1b543&smart=true&width=3000&height=1987",
+     "image_credit": "Dave Chan",
+     "coverage": {
+      "kind": "news",
+      "lead": "Indigenous-led protest planned in Ottawa",
+      "claims": [
+       "Protest draws comparisons to the Idle No More movement"
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "First Nations youth organizers are leading a protest against Bill C-39",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 10,
+      "left_out": [
+       "Hundreds of AFN chiefs are gathering in Ottawa this week",
+       "Youth plan to march to Parliament Hill on Tuesday",
+       "Bill C-39 is major projects legislation to streamline approvals",
+       "Some say the bill infringes on First Nations rights and territories",
+       "Bill now moves to the Senate",
+       "Bill changes Canada Labour Code rules on government intervention in labour disputes",
+       "Environment Minister Julie Dabrusin testified before Senate committee",
+       "Dabrusin says preliminary work before approval does not guarantee final approval"
+      ],
+      "tilt": {
+       "Assembly of First Nations youth organizers": 0.75,
+       "Government of Canada": -2.08,
+       "Union of BC Indian Chiefs": 0.75,
+       "Nisga'a Nation": 0.75
+      },
+      "tilt_rel": {
+       "Assembly of First Nations youth organizers": 0.8,
+       "Government of Canada": -1.4,
+       "Union of BC Indian Chiefs": 0.4,
+       "Nisga'a Nation": 0.2
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Alessia Passafiume, The Canadian Press",
+     "title": "Chiefs set to gather in Ottawa as youth lead protest against major projects bill",
+     "link": "https://www.guelphtoday.com/national-news/chiefs-set-to-gather-in-ottawa-as-youth-lead-protest-against-major-projects-bill-13105087",
+     "angle": "Offre le contexte de la réunion des Assembly of First Nations et le calendrier par rapport à l'approbation de la loi par les députés libéraux.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/fa3f8392fb079ef2395a4e6d096b9fc5920f45af37d46e4a7459f954fb96f700.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Chiefs gather as youth protest major projects bill",
+      "claims": [],
+      "loaded": [
+       "controversial"
+      ],
+      "sources": [
+       {
+        "name": "Cindy Woodhouse Nepinak",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Ramon Kataquapit",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Alvin Fiddler",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "First Nations youth organizers and allied groups"
+      ],
+      "lead_with": "Hundreds of AFN chiefs are gathering in Ottawa this week",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "Environment Minister Julie Dabrusin testified before Senate committee",
+       "Dabrusin says preliminary work before approval does not guarantee final approval"
+      ],
+      "tilt": {
+       "Assembly of First Nations youth organizers": 1.25,
+       "Government of Canada": -1.58,
+       "Union of BC Indian Chiefs": 0,
+       "Nisga'a Nation": 0
+      },
+      "tilt_rel": {
+       "Assembly of First Nations youth organizers": 1.4,
+       "Government of Canada": -0.8,
+       "Union of BC Indian Chiefs": -0.2,
+       "Nisga'a Nation": -0.4
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Senators grill ministers on environmental, labour concerns in major projects bill",
+     "link": "https://ottawa.citynews.ca/2026/12/07/senators-grill-ministers-on-environmental-labour-concerns-in-major-projects-bill/",
+     "angle": "Traite des questions posées par les sénateurs aux ministres au sujet des préoccupations environnementales et labouratoires dans le projet de loi.",
+     "also_in": [
+      "CBC News",
+      "CTV News",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Senators question ministers on bill concerns",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Julie Dabrusin",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada"
+      ],
+      "lead_with": "Environment Minister Julie Dabrusin testified before Senate committee",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 9,
+      "left_out": [
+       "First Nations youth organizers are leading a protest against Bill C-39",
+       "Bill C-39 is the Building Canada Strong Act",
+       "Hundreds of AFN chiefs are gathering in Ottawa this week",
+       "Youth plan to march to Parliament Hill on Tuesday",
+       "Some say the bill infringes on First Nations rights and territories",
+       "Bill changes Canada Labour Code rules on government intervention in labour disputes",
+       "Some First Nations organizing transportation for community members to attend"
+      ],
+      "tilt": {
+       "Assembly of First Nations youth organizers": -3.0,
+       "Government of Canada": 1.17,
+       "Union of BC Indian Chiefs": 1.0,
+       "Nisga'a Nation": 1.0
+      },
+      "tilt_rel": {
+       "Assembly of First Nations youth organizers": -3.7,
+       "Government of Canada": 2.5,
+       "Union of BC Indian Chiefs": 0.7,
+       "Nisga'a Nation": 0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Senators grill ministers on environmental, labour concerns in major projects bill (Canada)",
+     "link": "https://www.castanet.net/news/Canada/640366/Senators-grill-ministers-on-environmental-labour-concerns-in-major-projects-bill",
+     "angle": "Détaille le témoignage de la ministre de l'Environnement Julie Dabrusin et de la ministre Patty Hajdu devant les sénateurs.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Senators question ministers on bill concerns",
+      "claims": [
+       "Government has yet to define the term national interest"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Julie Dabrusin",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Patty Hajdu",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Clément Gignac",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "First Nations youth organizers and allied groups",
+       "Government of Canada"
+      ],
+      "lead_with": "Environment Minister Julie Dabrusin testified before Senate committee",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 8,
+      "left_out": [
+       "First Nations youth organizers are leading a protest against Bill C-39",
+       "Bill C-39 is the Building Canada Strong Act",
+       "Hundreds of AFN chiefs are gathering in Ottawa this week",
+       "Youth plan to march to Parliament Hill on Tuesday",
+       "Some say the bill infringes on First Nations rights and territories",
+       "Some First Nations organizing transportation for community members to attend"
+      ],
+      "tilt": {
+       "Assembly of First Nations youth organizers": -1.75,
+       "Government of Canada": 1.42,
+       "Union of BC Indian Chiefs": 0,
+       "Nisga'a Nation": 0
+      },
+      "tilt_rel": {
+       "Assembly of First Nations youth organizers": -2.2,
+       "Government of Canada": 2.8,
+       "Union of BC Indian Chiefs": -0.2,
+       "Nisga'a Nation": -0.4
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "First Nations youth organizers are leading a protest against Bill C-39",
+     "lead_agree": 2,
+     "lead_of": 6,
+     "shared": 11,
+     "left_out": [
+      "Bill now moves to the Senate",
+      "Bill changes Canada Labour Code rules on government intervention in labour disputes",
+      "Some First Nations organizing transportation for community members to attend",
+      "Environment Minister Julie Dabrusin testified before Senate committee",
+      "Dabrusin says preliminary work before approval does not guarantee final approval"
+     ],
+     "tilt": {
+      "Assembly of First Nations youth organizers": 0.5,
+      "Government of Canada": -1.33,
+      "Union of BC Indian Chiefs": 0.5,
+      "Nisga'a Nation": 0.5
+     },
+     "tilt_rel": {
+      "Assembly of First Nations youth organizers": 0.42,
+      "Government of Canada": -0.42,
+      "Union of BC Indian Chiefs": 0.08,
+      "Nisga'a Nation": -0.08
+     }
+    },
+    "only": [
+     {
+      "fact": "Youth organizers urge AFN, Senate and Indigenous lawmakers to oppose the bill",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Katisha Paul is founder of NEPENEḴ and co-organizer of the day of action",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Paul says AFN draft resolutions about Bill C-39 are weak",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Carney government says bill is needed to diversify trade and grow economy",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bill is over 200 pages and was rushed through the House",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bill raised concerns from environmentalists, labour unions and some First Nations",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Dara Wawatie-Chabot co-founded Algonquin Youth Collective",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wawatie-Chabot described Liberal MPs' behaviour as immature with fake smiles",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Liberal MPs were reportedly fighting against the bill internally",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Opposition parties voted unanimously against the bill",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "No Liberals broke ranks; bill passed third reading",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Eva Clayton, president of Nisga'a Nation, has supported the legislation",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "First Nations in N.W.T. welcomed Mackenzie Valley highway designation",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Pacific Link pipeline designation faces at least 17 court applications",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Jeffrey Copenace moved a draft resolution for AFN to intervene in legal challenges",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Copenace says there is fear of unlimited government power over treaty rights",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Liberal MP Jaime Battiste says fears about rights are a misconception",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Battiste says no federal legislation can override Aboriginal rights in Constitution",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Youth organizers say government has a track record of breaking promises",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Youth want amendments requiring government to uphold UNDRIP",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Union of BC Indian Chiefs and Chiefs of Ontario urge Senate to reject bill",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bill allows creation of special zones for faster project approvals",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "National Chief Cindy Woodhouse Nepinak says First Nations are watching rights being attacked",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Woodhouse Nepinak says relationship between First Nations and government is fragile",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Several federal ministers expected to attend the AFN gathering",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Carney is not expected to attend the AFN gathering",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "AFN represents roughly 630 chiefs",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Draft package contains 38 resolutions on various topics",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Several chiefs expected to join Tuesday's youth rally",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Ramon Kataquapit said opposition will continue until government drops C-39",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Chiefs of Ontario are backing the rally",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Bloc Québécois, Green, Conservative and NDP MPs expected at rally",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Nishnawbe Aski Nation Grand Chief Fiddler praised young activists",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Protest draws comparisons to Idle No More movement",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "Jobs Minister Patty Hajdu also appeared before Senate committee",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Bill proposes cutting review times and creating zones of national interest",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Government has yet to define the term national interest",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Bill proposes more federal mediation in collective bargaining",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Sen. Clément Gignac questioned whether preliminary work must be non-permanent",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Dabrusin said preliminary work is supposed to be reversible",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Liberals used their majority to pass the bill through the House",
+      "outlets": [
+       "Castanet"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "First Nations youth organizers and allied groups",
+     "Government of Canada",
+     "First Nations leaders opposing the bill",
+     "First Nations leaders supporting the bill"
+    ],
+    "field_tilt": {
+     "Government of Canada": -0.91,
+     "Assembly of First Nations youth organizers": 0.08,
+     "Union of BC Indian Chiefs": 0.33,
+     "Nisga'a Nation": 0.5
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Carney publiera une feuille de route sur l'infrastructure de défense dans l'Arctique",
+   "summary": "Le premier ministre Mark Carney a annoncé que le gouvernement fédéral publiera mardi une feuille de route sur l'infrastructure de défense du Nord, à la suite d'une rencontre tenue lundi avec des premiers ministres et des dirigeants inuit à Mississauga (Ontario). Cette rencontre, la première depuis l'élection de nouveaux gouvernements au Québec et en Colombie-Britannique, portait aussi sur le commerce intérieur et la sécurité dans l'Arctique.",
+   "articles": [
+    {
+     "outlet": "Nunatsiaq News",
+     "author": "Dominique Gené - Local Journalism Initiative Reporter",
+     "title": "Carney to release Arctic defence infrastructure roadmap",
+     "link": "https://nunatsiaq.com/stories/article/carney-to-release-arctic-defence-infrastructure-roadmap/",
+     "angle": "Rapporte l'annonce de la feuille de route par Carney et le calendrier de sa publication.",
+     "also_in": [],
+     "image": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/12/A-14800.95_sidebar.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Heather Wright",
+     "title": "Meeting between PM, premiers and Inuit leaders billed important ‘first step’ in Arctic security, sovereignty",
+     "link": "https://www.ctvnews.ca/politics/article/meeting-between-pm-premiers-and-inuit-leaders-billed-important-first-step-in-arctic-security-sovereignty/",
+     "angle": "Détaille les points à l'ordre du jour et comprend la caractérisation de la rencontre par le président d'Inuit Tapiriit Kanatami.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DELMCGCX4Q73U7VAEMYTLGRVMQ.jpg?auth=a7b0aeb6f556109ac3664c4292fbc0088c4934c4fec709306c1a9318f388962b&smart=true&width=1400&height=972",
+     "image_credit": "Justin Tang"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Inuit leader hopes to build on ‘respectful’ meeting with Carney, premiers",
+     "link": "https://www.theglobeandmail.com/canada/article-carney-meets-premiers-inuit-leaders-trade-major-projects/",
+     "angle": "Cite le dirigeant inuit Natan Obed sur la volonté de faire suite à la rencontre et d'inclure sa communauté dans les discussions nationales.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/U2RD7FFXGRCZ7A7NZSPAE335QQ.JPG?auth=2500795bd134e6eff848f6464e5e9d510e749d2fb24cc7cfde4f50136b5a1c1c&smart=true&width=7297&height=5069",
+     "image_credit": "Justin Tang"
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Carney meeting premiers, Inuit leaders with internal trade in focus",
+     "link": "https://globalnews.ca/news/12181681/carney-premiers-meeting-dec-2026/",
+     "angle": "Souligne le commerce intérieur comme sujet de préoccupation et indique qu'il s'agit de la première rencontre depuis les élections au Québec et en Colombie-Britannique.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/ee8b4a3ba7dc732af2d85ad11494e8adc98b35c294ba47869a4b1580a1225da4.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Trade push major projects in focus as carney meets with premiers inuit leaders",
+     "link": "https://www.thestar.com/business/trade-push-major-projects-in-focus-as-carney-meets-with-premiers-inuit-leaders/article_80d33a56-7355-5248-a113-8af7424050df.html",
+     "angle": "Ajoute le commerce et les grands projets à la liste des sujets discutés.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une première rencontre « respectueuse » entre dirigeants inuit et premiers ministres",
+     "link": "https://ici.radio-canada.ca/article/info/2305710/inuit-premiers-ministres-arctique-carney",
+     "angle": "La couverture de Radio-Canada sur le dirigeant inuit qui espère d'autres rencontres de ce genre à l'avenir.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/natan-obed-mark-carney.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Santé Canada lance une enquête indépendante sur le Prometrium",
+   "summary": "Santé Canada a ouvert une enquête indépendante sur le médicament hormonal Prometrium, après une hausse marquée des plaintes. Plus de 2 900 rapports ont été reçus, plusieurs femmes disant que leurs symptômes de ménopause sont revenus malgré la prise du médicament.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Traitement hormonal défectueux: Santé Canada lance une enquête indépendante",
+     "link": "https://www.journaldequebec.com/2026/12/07/sante-canada-lance-une-enquete-independante",
+     "angle": "Raconte la vague de dénonciations de femmes qui a déclenché l'enquête.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/440315_2958568cd5b055-b05d-414a-86cf-1873606e1dfe_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=101&w=1746&h=1051&width=1440",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Defective hormone treatment; Health Canada launches investigation.",
+      "claims": [],
+      "loaded": [
+       "défectueux (defective)",
+       "explosent (explode)"
+      ],
+      "sources": [],
+      "headline": "overstated",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Health Canada opened an independent investigation into Prometrium.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Health Canada": 0,
+       "Women reporting adverse effects": 0
+      },
+      "tilt_rel": {
+       "Health Canada": 0.0,
+       "Women reporting adverse effects": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Menopause pill complaints are pouring in. Will Health Canada tests resolve the mystery?",
+     "link": "https://www.cbc.ca/player/play/9.7451624?cmp=rss",
+     "angle": "Détaille le nombre de rapports reçus et les problèmes signalés avec les versions génériques du médicament.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/9a8fcd79-fa3b-4158-aa0e-33a5b0b5aba5,1796683272094/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Menopause pill complaints pouring in; investigation may resolve mystery.",
+      "claims": [],
+      "loaded": [
+       "pouring in",
+       "mystery"
+      ],
+      "sources": [
+       {
+        "name": "Health Canada",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Health Canada"
+      ],
+      "lead_with": "More than 2,900 reports of adverse effects have been received.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [
+       "Health Canada opened an independent investigation into Prometrium."
+      ],
+      "tilt": {
+       "Health Canada": -0.5,
+       "Women reporting adverse effects": 0.5
+      },
+      "tilt_rel": {
+       "Health Canada": -0.75,
+       "Women reporting adverse effects": 0.75
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Santé Canada lance une enquête sur le Prometrium",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/votre-retour/segments/rattrapage/2549377/sante-canada-lance-une-enquete-sur-medicament-prometrium",
+     "angle": "Ajoute les réactions d'un duo mobilisé pour la santé des femmes à l'annonce de l'enquête.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/generateur-images/16x9/prometrium-hormone-wendie-gervais-medicament-votre-retour-ohdio.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Health Canada launches investigation into Prometrium after complaints rise.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Marie-Ève Rocheleau",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Marie-Pier Pagé",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Health Canada",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Health Canada",
+       "Women reporting adverse effects"
+      ],
+      "lead_with": "Health Canada opened an independent investigation into Prometrium.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Health Canada": 0.5,
+       "Women reporting adverse effects": -0.5
+      },
+      "tilt_rel": {
+       "Health Canada": 0.75,
+       "Women reporting adverse effects": -0.75
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Health Canada opened an independent investigation into Prometrium.",
+     "lead_agree": 2,
+     "lead_of": 3,
+     "shared": 1,
+     "left_out": [],
+     "tilt": {
+      "Health Canada": 0.5,
+      "Women reporting adverse effects": -0.5
+     },
+     "tilt_rel": {
+      "Health Canada": 0.5,
+      "Women reporting adverse effects": -0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "More than 2,900 reports of adverse effects have been received.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Women say menopause symptoms returned despite taking the medication.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Some women report similar issues with generic versions of the drug.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Complaints surged over the past week following a wave of reports from women.",
+      "outlets": [
+       "Journal de Québec"
+      ]
+     },
+     {
+      "fact": "Prometrium is a hormone drug intended to relieve menopause or perimenopause symptoms.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Marie-Ève Rocheleau launched the initiative 'La Pilule ne passe plus'.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Rocheleau says no interim solution exists for women while the investigation proceeds.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Rocheleau wants a provincial special commission on women's health.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Marie-Pier Pagé is a nurse practitioner specializing in hormone therapy.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Pagé says the scientific testing protocol must be closely examined.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The duo advocates preventive withdrawal of the drug pending investigation results.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Pagé expressed doubts about the generic version of the drug.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Health Canada",
+     "Women reporting adverse effects"
+    ],
+    "field_tilt": null,
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Données de 18 000 personnes compromises dans une cyberattaque au ministère de l'Immigration",
+   "summary": "Le Immigration, Refugees and Citizenship Canada a confirmé un incident de cybersécurité qui a compromis les données personnelles d'environ 18 000 personnes. Les titulaires de cartes d'accès de Immigration, Réfugiés et Citoyenneté Canada touchés ont été avisés.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Immigration department says personal data of about 18,000 people hit by cyberattack",
+     "link": "https://montreal.citynews.ca/2026/12/07/immigration-department-says-personal-data-of-about-18000-people-hit-by-cyberattack/",
+     "angle": "Confirmation brève de l'incident.",
+     "also_in": [
+      "CTV News",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Immigration department confirms cyberattack on 18,000 people's data.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Personal data of about 18,000 people was compromised.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 4,
+      "left_out": [
+       "Affected individuals held IRCC access cards.",
+       "Affected individuals with IRCC access cards have been notified."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Immigration department confirms hack compromised personal data of about 18,000 people",
+     "link": "https://www.theglobeandmail.com/canada/article-immigration-department-hack-cyberattack/",
+     "angle": "Souligne que les personnes touchées qui détenaient des cartes d'accès de SRCC ont été avisées.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/HDAED3XNZBFOVKTZ44X6OE7BQI.jpg?auth=e7660316dc7ae53f7fcd16aa51aacda2944766cd145a57ec7851c6bdd425b294&smart=true&width=8091&height=4929",
+     "image_credit": "Sean Kilpatrick",
+     "coverage": {
+      "kind": "news",
+      "lead": "Immigration department confirms hack of 18,000 people's data.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Personal data of about 18,000 people was compromised.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Immigration department says personal data of about 18,000 people hit by cyberattack (Canada)",
+     "link": "https://www.castanet.net/news/Canada/640383/Immigration-department-says-personal-data-of-about-18-000-people-hit-by-cyberattack",
+     "angle": "Ajoute que l'incident a été signalé pour la première fois par CBC News.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Immigration department confirms cyberattack on 18,000 people's data.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [
+       "CBC News"
+      ],
+      "sides_named": [],
+      "lead_with": "Personal data of about 18,000 people was compromised.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Personal data of about 18,000 people was compromised.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 4,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "The incident was first reported by CBC News.",
+      "outlets": [
+       "Castanet"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Ottawa accorde 40 M$ à Parks Canada et promet de conserver tous les gardes",
+   "summary": "Le gouvernement fédéral s'engage à verser 40 millions de dollars supplémentaires par année à Parks Canada et promet de conserver tous les gardes de parcs. Il demeure incertain que les fermetures de postes de gardes dans le Nord annoncées précédemment aient lieu, et les NDP demandent au gouvernement d'annuler les compressions prévues.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Viktor Elias",
+     "title": "Parks Canada gets $40M funding boost from Ottawa, pledge to keep all park wardens",
+     "link": "https://www.cbc.ca/news/canada/north/parks-canada-warden-jobs-funding-northern-detachments-9.7451096?cmp=rss",
+     "angle": "Souligne l'incertitude quant à l'application des fermetures de postes de gardes prévues dans le Nord.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/b6334288-5fc5-4e3d-8425-63c484d14e22,1796674434065/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C782%2C5712%2C3213%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Funding boost and warden retention pledge",
+      "claims": [
+       "Not clear whether announcement means reversing northern detachment closures."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Julie Dabrusin",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Parks Canada",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "CBC's Yukon Morning",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada"
+      ],
+      "lead_with": "Federal government committing additional $40 million annually to Parks Canada.",
+      "lead_agree": 3,
+      "lead_of": 4,
+      "shared": 9,
+      "left_out": [
+       "NDP calls on government to reverse planned cuts.",
+       "Former Banff superintendent Kevin Van Tighem warned cuts could be devastating.",
+       "NDP MP Heather McPherson called for all budget cuts and job losses halted.",
+       "McPherson said cuts could impact wildlife, environment, visitor experience."
+      ],
+      "tilt": {
+       "Government of Canada": 2.67,
+       "New Democratic Party": -2.33
+      },
+      "tilt_rel": {
+       "Government of Canada": 1.25,
+       "New Democratic Party": -1.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Greg Colgan",
+     "title": "Federal government to give Parks Canada extra $40M, impact on jobs unknown",
+     "link": "https://www.cbc.ca/news/canada/calgary/parks-canada-funding-federal-government-9.7451704?cmp=rss",
+     "angle": "Cite la déclaration de la ministre de l'Environnement Julie Dabrusin et note que l'incidence sur les emplois est inconnue.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/301b15a9-15cc-437a-ad1a-9d34232bb1cd,1789160929641/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C370%2C5035%2C2832%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Government giving extra $40M, job impact unknown",
+      "claims": [
+       "Federal government rolling back some planned cuts to Parks Canada.",
+       "Not fully clear how new funding could impact budget plans."
+      ],
+      "loaded": [
+       "rolling back"
+      ],
+      "sources": [
+       {
+        "name": "Julie Dabrusin",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kevin Van Tighem",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Andrew Campbell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Heather McPherson",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Parks Canada",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada",
+       "NDP"
+      ],
+      "lead_with": "Federal government committing additional $40 million annually to Parks Canada.",
+      "lead_agree": 3,
+      "lead_of": 4,
+      "shared": 8,
+      "left_out": [
+       "Unclear whether previously announced warden detachment closures will go ahead.",
+       "Dabrusin's statement did not specify impact on other at-risk employees."
+      ],
+      "tilt": {
+       "Government of Canada": 1.67,
+       "New Democratic Party": -1.33
+      },
+      "tilt_rel": {
+       "Government of Canada": 0.0,
+       "New Democratic Party": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ottawa promet 40 M$ pour Parcs Canada, mais des questions demeurent à Banff",
+     "link": "https://ici.radio-canada.ca/article/info/2305606/banff-budget-emplois-parcs-nationaux",
+     "angle": "Couverture en français, y compris les préoccupations soulevées par un ancien employé et une politicienne au sujet des compressions budgétaires.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/moraine-lake-banff-parc-national-alberta-canada.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ottawa promises $40M but questions remain in Banff",
+      "claims": [
+       "Former employee and politician raise alarm over potential budget cuts."
+      ],
+      "loaded": [
+       "tirent la sonnette d'alarme (raise the alarm)"
+      ],
+      "sources": [
+       {
+        "name": "Heather McPherson",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Kevin Van Tighem",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Julie Dabrusin",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada",
+       "NDP"
+      ],
+      "lead_with": "Federal government committing additional $40 million annually to Parks Canada.",
+      "lead_agree": 3,
+      "lead_of": 4,
+      "shared": 6,
+      "left_out": [
+       "Parks Canada plans to cut ~500 full-time equivalent positions."
+      ],
+      "tilt": {
+       "Government of Canada": 0,
+       "New Democratic Party": 0
+      },
+      "tilt_rel": {
+       "Government of Canada": -1.88,
+       "New Democratic Party": 1.88
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Parcs Canada bénéficiera de 40 millions $ de plus pour conserver ses gardes de parcs",
+     "link": "https://ici.radio-canada.ca/article/info/2305656/parcs-canada-investissement-gardes-parcs",
+     "angle": "Situe l'augmentation du financement par rapport à l'intention annoncée de Parks Canada de réduire 500 postes.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/parcs-canada.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Parks Canada gets $40M more to keep wardens",
+      "claims": [],
+      "loaded": [
+       "vague de compressions (wave of cuts)",
+       "suppressions massives (massive eliminations)",
+       "vivement dénoncé (strongly denounced)"
+      ],
+      "sources": [
+       {
+        "name": "Julie Dabrusin",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kristy Thomas",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Radio-Canada",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada",
+       "NDP"
+      ],
+      "lead_with": "Federal government committing additional $40 million annually to Parks Canada.",
+      "lead_agree": 3,
+      "lead_of": 4,
+      "shared": 11,
+      "left_out": [
+       "Unclear whether previously announced warden detachment closures will go ahead.",
+       "NDP calls on government to reverse planned cuts.",
+       "Dabrusin's statement did not specify impact on other at-risk employees.",
+       "Former Banff superintendent Kevin Van Tighem warned cuts could be devastating.",
+       "NDP MP Heather McPherson called for all budget cuts and job losses halted.",
+       "McPherson said cuts could impact wildlife, environment, visitor experience."
+      ],
+      "tilt": {
+       "Government of Canada": 2.67,
+       "New Democratic Party": -2.33
+      },
+      "tilt_rel": {
+       "Government of Canada": 1.25,
+       "New Democratic Party": -1.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Melissa Gilligan",
+     "title": "Alberta MP calls on feds to reverse planned Parks Canada cuts",
+     "link": "https://www.ctvnews.ca/calgary/article/alberta-mp-calls-on-feds-to-reverse-planned-parks-canada-cuts/",
+     "angle": "Traite de l'appel des NDP d'annuler les compressions prévues, en avertissant des risques pour la sécurité des visiteurs et pour la conservation.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KXJQYA23OJH77LEAFVMHHKORGA.jpg?auth=24be2bfca1b613a92ccf7d1dfa6e62671f19e7067085262eedaef3cc9975caed&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Alberta MP calls for reversal of Parks Canada cuts",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "NDP",
+        "primary": false,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "NDP"
+      ],
+      "lead_with": "NDP calls on government to reverse planned cuts.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 11,
+      "left_out": [
+       "Federal government committing additional $40 million annually to Parks Canada.",
+       "Government pledges to retain all park wardens.",
+       "Unclear whether previously announced warden detachment closures will go ahead.",
+       "Parks Canada plans to cut ~500 full-time equivalent positions.",
+       "Cuts stem from expenditure review requiring $145M in savings over three years.",
+       "Announcement made by Minister Julie Dabrusin on social media.",
+       "Dabrusin's statement did not specify impact on other at-risk employees.",
+       "Former Banff superintendent Kevin Van Tighem warned cuts could be devastating.",
+       "NDP MP Heather McPherson called for all budget cuts and job losses halted.",
+       "McPherson said cuts could impact wildlife, environment, visitor experience."
+      ],
+      "tilt": {
+       "Government of Canada": 1.17,
+       "New Democratic Party": -0.83
+      },
+      "tilt_rel": {
+       "Government of Canada": -0.62,
+       "New Democratic Party": 0.62
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Unclear whether previously announced warden detachment closures will go ahead."
+     ],
+     "loaded": [],
+     "lead_with": "Federal government committing additional $40 million annually to Parks Canada.",
+     "lead_agree": 4,
+     "lead_of": 5,
+     "shared": 11,
+     "left_out": [
+      "Parks Canada plans to cut ~500 full-time equivalent positions.",
+      "Cuts stem from expenditure review requiring $145M in savings over three years.",
+      "Announcement made by Minister Julie Dabrusin on social media.",
+      "Dabrusin's statement did not specify impact on other at-risk employees.",
+      "Former Banff superintendent Kevin Van Tighem warned cuts could be devastating.",
+      "NDP MP Heather McPherson called for all budget cuts and job losses halted.",
+      "McPherson said cuts could impact wildlife, environment, visitor experience."
+     ],
+     "tilt": {
+      "Government of Canada": 2.67,
+      "New Democratic Party": -2.33
+     },
+     "tilt_rel": {
+      "Government of Canada": 1.0,
+      "New Democratic Party": -1.0
+     }
+    },
+    "only": [
+     {
+      "fact": "Three northern warden detachments planned for closure in Yukon, N.W.T., Alberta.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Law enforcement services in the North would be centralized in Yellowknife.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "PM Carney expressed doubt weeks earlier that warden changes would go ahead.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "58 of 137 Yukon employees and 67 of 147 N.W.T. employees affected.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Parks Canada interim CEO said agency would review how investment informs transformation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Roughly 3,000 letters sent to employees about job changes or eliminations.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Radio-Canada reported at least 13 park warden detachments would be closed.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Affected detachments included Fundy, Gulf Islands, and Elk Island.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "CUPE regional VP Kristy Thomas denounced coming cuts as disappointing and frustrating.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Van Tighem noted revenue decline from free national park admission.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "McPherson said announcement made by message on X, lacking real detail.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Minister's spokesperson confirmed full $40M goes to Parks Canada.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Cuts could put visitor safety and conservation at risk, NDP warns.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government of Canada",
+     "NDP"
+    ],
+    "field_tilt": {
+     "Government of Canada": 1.64,
+     "New Democratic Party": -1.36
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Carney ne dira pas s'il assistera au rassemblement de Modi à Toronto",
+   "summary": "Le premier ministre Mark Carney ne dit pas s'il assistera à un rassemblement que le premier ministre indien Narendra Modi prévoit tenir au Rogers Centre de Toronto vendredi, et qui devrait attirer plus de 30 000 personnes. Global News rapporte que, selon des sources, Carney est susceptible d'y assister.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "PM Carney won’t say if he will attend Indian PM Narendra Modi’s rally in Toronto",
+     "link": "https://www.ctvnews.ca/politics/article/carney-wont-say-if-he-will-attend-indian-pm-narendra-modis-rally-in-toronto/",
+     "angle": "Reportage direct sur la réponse évasive de Carney.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/6JQE7MZYMNEFNSKTSRVGOBTGIU.jpg?auth=4afde18711ace213a9b4f3d18ebdf7c7a05f451f9557fb3243267d31a0004b39&smart=true&width=1400&height=933",
+     "image_credit": "Christopher Katsarov",
+     "coverage": {
+      "kind": "news",
+      "lead": "Carney won't say if he'll attend Modi rally.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Carney is not saying whether he will attend Modi's Toronto rally.",
+      "lead_agree": 4,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "The rally is expected to draw more than 30,000 people.",
+       "Global News reports sources say Carney is likely to attend.",
+       "Modi will visit Toronto Dec. 11 and Ottawa Dec. 12.",
+       "Carney said similar rallies occurred in 2015 and other countries.",
+       "Canada-India relations ruptured in 2023 over Nijjar assassination allegations.",
+       "Carney invited Modi to G7 summit in Alberta June 2025.",
+       "Carney visited India in early 2026.",
+       "Carney said he is building trading and people-to-people ties with India.",
+       "Canada seeks to reduce reliance on US, which buys ~70% of exports.",
+       "Critics say trade push has come at expense of human rights.",
+       "Critics say Carney has downplayed foreign interference concerns.",
+       "India denies involvement in Nijjar killing and targeting dissidents.",
+       "Sikhs for Justice plans protest campaign beginning Dec. 11.",
+       "Carney said national security talks with India at highest level.",
+       "India High Commission did not respond to rally details request."
+      ],
+      "tilt": {
+       "Government of Canada": -0.83,
+       "Sikh Federation of Canada": 1.0
+      },
+      "tilt_rel": {
+       "Government of Canada": -0.4,
+       "Sikh Federation of Canada": 0.4
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Steven Chase, Campbell Clark",
+     "title": "Carney won’t say whether he will join Modi rally in Toronto",
+     "link": "https://www.theglobeandmail.com/politics/article-mark-carney-narendra-modi-rally-toronto-rogers-centre-december-7/",
+     "angle": "Ajoute la taille attendue du rassemblement au Rogers Centre.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/UAYTIE5YDVGNRJBGUO4HFV6HCE.JPG?auth=c816b28dfa214b5055e529adc3e8577a1ffa5d7c3786f49508b747164842dfb1&smart=true&width=5500&height=3718",
+     "image_credit": "Hollie Adams",
+     "coverage": {
+      "kind": "news",
+      "lead": "Carney won't say if he'll join Modi rally.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Carney is not saying whether he will attend Modi's Toronto rally.",
+      "lead_agree": 4,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "Global News reports sources say Carney is likely to attend.",
+       "Modi will visit Toronto Dec. 11 and Ottawa Dec. 12.",
+       "Carney said similar rallies occurred in 2015 and other countries.",
+       "Canada-India relations ruptured in 2023 over Nijjar assassination allegations.",
+       "Carney invited Modi to G7 summit in Alberta June 2025.",
+       "Carney visited India in early 2026.",
+       "Carney said he is building trading and people-to-people ties with India.",
+       "Canada seeks to reduce reliance on US, which buys ~70% of exports.",
+       "Critics say trade push has come at expense of human rights.",
+       "Critics say Carney has downplayed foreign interference concerns.",
+       "India denies involvement in Nijjar killing and targeting dissidents.",
+       "Sikhs for Justice plans protest campaign beginning Dec. 11.",
+       "Carney said national security talks with India at highest level.",
+       "India High Commission did not respond to rally details request."
+      ],
+      "tilt": {
+       "Government of Canada": -0.83,
+       "Sikh Federation of Canada": 1.0
+      },
+      "tilt_rel": {
+       "Government of Canada": -0.4,
+       "Sikh Federation of Canada": 0.4
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Carney won’t say if he will attend Indian PM Narendra Modi’s rally in Toronto (Canada)",
+     "link": "https://www.castanet.net/news/Canada/640370/Carney-won-t-say-if-he-will-attend-Indian-PM-Narendra-Modi-s-rally-in-Toronto",
+     "angle": "Comprend une citation partielle de Carney sur son impatience à l'égard de la visite.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Carney won't say if he'll attend Modi's rally.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "The Globe and Mail",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "India's high commissioner to Canada",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [
+       "The Globe and Mail"
+      ],
+      "sides_named": [
+       "Government of Canada"
+      ],
+      "lead_with": "Carney is not saying whether he will attend Modi's Toronto rally.",
+      "lead_agree": 4,
+      "lead_of": 5,
+      "shared": 12,
+      "left_out": [
+       "Global News reports sources say Carney is likely to attend.",
+       "Canada seeks to reduce reliance on US, which buys ~70% of exports.",
+       "Critics say trade push has come at expense of human rights.",
+       "Critics say Carney has downplayed foreign interference concerns.",
+       "India denies involvement in Nijjar killing and targeting dissidents.",
+       "Sikhs for Justice plans protest campaign beginning Dec. 11.",
+       "India High Commission did not respond to rally details request."
+      ],
+      "tilt": {
+       "Government of Canada": 2.17,
+       "Sikh Federation of Canada": -2.0
+      },
+      "tilt_rel": {
+       "Government of Canada": 3.2,
+       "Sikh Federation of Canada": -3.2
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Carney likely to attend Modi rally in Toronto, sources say",
+     "link": "https://globalnews.ca/news/12181870/mark-carney-narendra-modi-toronto-rally/",
+     "angle": "Rapporte que, selon des sources, Carney est susceptible d'assister au rassemblement, et fait référence à sa visite anterior en Inde.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/carney-modi.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Sources say Carney likely to attend Modi rally.",
+      "claims": [
+       "Trade deal could double bilateral trade over four years."
+      ],
+      "loaded": [
+       "courting"
+      ],
+      "sources": [
+       {
+        "name": "Two unnamed sources with knowledge of Carney's plans",
+        "primary": false,
+        "side": 1
+       },
+       {
+        "name": "Carney's office",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "India's envoy in Ottawa",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Canadian officials",
+        "primary": false,
+        "side": 1
+       },
+       {
+        "name": "Critics",
+        "primary": false,
+        "side": 2
+       },
+       {
+        "name": "Justin Trudeau",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "India",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Sikhs for Justice",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada",
+       "Sikh activists and critics of Modi government"
+      ],
+      "lead_with": "Global News reports sources say Carney is likely to attend.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 8,
+      "left_out": [
+       "Carney is not saying whether he will attend Modi's Toronto rally.",
+       "Carney said similar rallies occurred in 2015 and other countries.",
+       "Carney said he is building trading and people-to-people ties with India.",
+       "Carney said national security talks with India at highest level."
+      ],
+      "tilt": {
+       "Government of Canada": 0,
+       "Sikh Federation of Canada": 0.5
+      },
+      "tilt_rel": {
+       "Government of Canada": 0.2,
+       "Sikh Federation of Canada": -0.2
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Carney won’t say if he’ll attend rally with Modi in Toronto this week",
+     "link": "https://nationalpost.com/news/carney-wont-say-whether-he-will-attend-rally-with-modi-in-toronto-this-week/",
+     "angle": "La couverture de National Post sur la même histoire.",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/0929-na-carney-india_301787659.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Carney won't say if he'll attend Modi rally.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Carney is not saying whether he will attend Modi's Toronto rally.",
+      "lead_agree": 4,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "Modi is planning a rally at Rogers Centre in Toronto on Friday.",
+       "The rally is expected to draw more than 30,000 people.",
+       "Global News reports sources say Carney is likely to attend.",
+       "Modi will visit Toronto Dec. 11 and Ottawa Dec. 12.",
+       "Carney said similar rallies occurred in 2015 and other countries.",
+       "Canada-India relations ruptured in 2023 over Nijjar assassination allegations.",
+       "Carney invited Modi to G7 summit in Alberta June 2025.",
+       "Carney visited India in early 2026.",
+       "Carney said he is building trading and people-to-people ties with India.",
+       "Canada seeks to reduce reliance on US, which buys ~70% of exports.",
+       "Critics say trade push has come at expense of human rights.",
+       "Critics say Carney has downplayed foreign interference concerns.",
+       "India denies involvement in Nijjar killing and targeting dissidents.",
+       "Sikhs for Justice plans protest campaign beginning Dec. 11.",
+       "Carney said national security talks with India at highest level.",
+       "India High Commission did not respond to rally details request."
+      ],
+      "tilt": {
+       "Government of Canada": -0.83,
+       "Sikh Federation of Canada": 1.0
+      },
+      "tilt_rel": {
+       "Government of Canada": -0.4,
+       "Sikh Federation of Canada": 0.4
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Mark carney won t say if he s going to toronto rally for indian prime minister narendra modi",
+     "link": "https://www.thestar.com/politics/federal/mark-carney-won-t-say-if-he-s-going-to-toronto-rally-for-indian-prime-minister-narendra-modi/article_80ccb948-dd48-47ac-b064-45025439393a.html",
+     "angle": "La couverture du Toronto Star sur la même histoire.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Carney downplaying Modi rally amid criticism over priorities.",
+      "claims": [
+       "Carney is downplaying the planned rally.",
+       "Carney dodged question about appropriateness of attending rally.",
+       "Trade deal aims to double two-way trade to $70B/year by 2030.",
+       "Liberal MPs and Sikh activists pushed back on that confidence."
+      ],
+      "loaded": [
+       "downplaying",
+       "dodging",
+       "gunned down",
+       "intense criticism",
+       "sparked"
+      ],
+      "sources": [
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Audrey Champoux (Carney spokesperson)",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Reuters",
+        "primary": false,
+        "side": 1
+       },
+       {
+        "name": "Indian High Commission",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Hannah Jensen (Ford spokesperson)",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Justin Trudeau",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "RCMP",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "India",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Moninder Singh (Sikh Federation of Canada)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Supriya Dwivedi",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "CSIS",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "High-ranking government official",
+        "primary": false,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "Reuters"
+      ],
+      "sides_named": [
+       "Government of Canada",
+       "Sikh activists and critics of Modi government"
+      ],
+      "lead_with": "Carney is not saying whether he will attend Modi's Toronto rally.",
+      "lead_agree": 4,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "The rally is expected to draw more than 30,000 people.",
+       "Modi will visit Toronto Dec. 11 and Ottawa Dec. 12.",
+       "Carney invited Modi to G7 summit in Alberta June 2025."
+      ],
+      "tilt": {
+       "Government of Canada": -2.33,
+       "Sikh Federation of Canada": 2.5
+      },
+      "tilt_rel": {
+       "Government of Canada": -2.2,
+       "Sikh Federation of Canada": 2.2
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Carney is not saying whether he will attend Modi's Toronto rally.",
+     "lead_agree": 5,
+     "lead_of": 6,
+     "shared": 17,
+     "left_out": [
+      "Modi will visit Toronto Dec. 11 and Ottawa Dec. 12.",
+      "Carney said similar rallies occurred in 2015 and other countries.",
+      "Canada-India relations ruptured in 2023 over Nijjar assassination allegations.",
+      "Carney invited Modi to G7 summit in Alberta June 2025.",
+      "Carney visited India in early 2026.",
+      "Carney said he is building trading and people-to-people ties with India.",
+      "Canada seeks to reduce reliance on US, which buys ~70% of exports.",
+      "Critics say trade push has come at expense of human rights.",
+      "Critics say Carney has downplayed foreign interference concerns.",
+      "India denies involvement in Nijjar killing and targeting dissidents.",
+      "Sikhs for Justice plans protest campaign beginning Dec. 11.",
+      "Carney said national security talks with India at highest level.",
+      "India High Commission did not respond to rally details request."
+     ],
+     "tilt": {
+      "Government of Canada": 0,
+      "Sikh Federation of Canada": 0
+     },
+     "tilt_rel": {
+      "Government of Canada": 0.67,
+      "Sikh Federation of Canada": -0.67
+     }
+    },
+    "only": [
+     {
+      "fact": "India's high commissioner says free-trade agreement near finalization.",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Four Indian nationals charged with murder in Nijjar killing (May 2024).",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Carney's office declined to comment on attendance details.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Modi's visit is his first bilateral visit to Canada in over a decade.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Trade deal could double bilateral trade over four years.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Harper attended Modi rally in Toronto in 2015.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Trump and Albanese also attended Modi rallies.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Carney declined to comment on Nijjar investigation.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "RCMP cited multiple ongoing investigations into Indian agents.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Premier Doug Ford will not attend Modi's rally.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Sikh Federation leader says Carney attending would send wrong message.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Supriya Dwivedi called Carney's response 'spineless.'",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "CSIS named India as main perpetrator of foreign interference.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Trade deal aims to double two-way trade to $70B/year by 2030.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Nijjar supported creating Sikh homeland in Punjab.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Reuters reported Carney planned to attend the rally.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Nijjar was gunned down outside a gurdwara in Surrey, B.C.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Moninder Singh said police warned him of imminent threat to his family.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Government official said Ottawa was confident New Delhi no longer linked to crime.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Liberal MPs and Sikh activists pushed back on that confidence claim.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government of Canada",
+     "Sikh activists and critics of Modi government"
+    ],
+    "field_tilt": {
+     "Sikh Federation of Canada": 0.67,
+     "Government of Canada": -0.44
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Ancien employé d'Hydro-Québec acquitté d'accusations d'espionnage",
+   "summary": "Un juge a acquitté Yuesheng Wang, un ancien chercheur d'Hydro-Québec et ressortissant chinois, des accusations selon lesquelles il aurait obtenu ou transmis des secrets industriels au profit de la Chine. Le juge a statué que la preuve ne démontrait pas les allégations.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Maura Forrest",
+     "title": "Former Hydro-Québec employee Yuesheng Wang acquitted of espionage charges",
+     "link": "https://www.theglobeandmail.com/canada/article-yuesheng-wang-acquitted-of-economic-espionage-charges-china/",
+     "angle": "Détaille la décision du juge selon laquelle la preuve ne démontrait pas que Wang avait obtenu ou transmis des secrets industriels.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/HQU63Z2QRRFRJPLQ7UTPVGKIAU.jpg?auth=e9cfa3550a386ac7b5a9a429a9e62acba8928a94531318353af05fcffca461d7&smart=true&width=2592&height=1728",
+     "image_credit": "Christinne Muschi",
+     "coverage": {
+      "kind": "news",
+      "lead": "Acquittal of former Hydro-Québec employee on espionage charges.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Yuesheng Wang, a former Hydro-Québec researcher and Chinese national, was acquitted of espionage charges.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Government of Quebec": 0,
+       "Yuesheng Wang": 0.67,
+       "Hydro-Québec": 0
+      },
+      "tilt_rel": {
+       "Government of Quebec": 0.34,
+       "Yuesheng Wang": -0.16,
+       "Hydro-Québec": -0.17
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Former Hydro-Québec employee acquitted of espionage charges",
+     "link": "https://www.theglobeandmail.com/canada/video-former-hydro-quebec-employee-acquitted-of-espionage-charges/",
+     "angle": "Se penche sur les avocats de Wang et sur ses perspectives après l'acquittement.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-07-2026%2Ft_2ca3c53928394520afbf4a2ea0b20a32_name_af92f96a6078adf2e1bc25b661cb95b43e9fdb73913fccc9e3103e87d48ead40.jpg?auth=3146311fd60f6d3462d3c7bb45a6573a28fd38ac40eea357428998050a23011f&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Acquittal framed through lawyers' hope for solace.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Lawyers for Yuesheng Wang",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Yuesheng Wang and his defence lawyers"
+      ],
+      "lead_with": "Yuesheng Wang, a former Hydro-Québec researcher and Chinese national, was acquitted of espionage charges.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [
+       "The judge ruled the evidence did not prove the allegations.",
+       "Wang was charged with obtaining or transmitting trade secrets for China."
+      ],
+      "tilt": {
+       "Government of Quebec": -1.02,
+       "Yuesheng Wang": 1.0,
+       "Hydro-Québec": 0
+      },
+      "tilt_rel": {
+       "Government of Quebec": -0.67,
+       "Yuesheng Wang": 0.33,
+       "Hydro-Québec": 0.33
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Cp newsalert former hydro qu bec worker acquitted of spying for the benefit of china",
+     "link": "https://www.thestar.com/news/canada/cp-newsalert-former-hydro-qu-bec-worker-acquitted-of-spying-for-the-benefit-of-china/article_417f3250-1411-53f0-a7aa-6a2f190bcb72.html",
+     "angle": "La couverture de l'acquittement par le Toronto Star.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Acquittal after four-year legal saga over economic espionage charges.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Judge Jean-Philippe Marcoux",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Federal prosecutor Claudine Dib",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Gary Martin",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Alexandra Boulanger",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Hydro-Québec spokesperson",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Crown prosecution",
+       "Yuesheng Wang and his defence lawyers",
+       "Hydro-Québec"
+      ],
+      "lead_with": "Yuesheng Wang, a former Hydro-Québec researcher and Chinese national, was acquitted of espionage charges.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Government of Quebec": 0,
+       "Yuesheng Wang": 0.67,
+       "Hydro-Québec": 0
+      },
+      "tilt_rel": {
+       "Government of Quebec": 0.34,
+       "Yuesheng Wang": -0.16,
+       "Hydro-Québec": -0.17
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Yuesheng Wang, a former Hydro-Québec researcher and Chinese national, was acquitted of espionage charges.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 3,
+     "left_out": [],
+     "tilt": {
+      "Government of Quebec": 0,
+      "Yuesheng Wang": 0.67,
+      "Hydro-Québec": 0
+     },
+     "tilt_rel": {
+      "Government of Quebec": 0.22,
+      "Yuesheng Wang": -0.11,
+      "Hydro-Québec": -0.11
+     }
+    },
+    "only": [
+     {
+      "fact": "Wang worked at Hydro-Québec's research institute from 2016 to 2022.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "An academic paper in March 2022 including Wang's name triggered an internal probe.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang was arrested in November 2022 after the case was transferred to the RCMP.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang was the first person charged with economic espionage under Canada's Security of Information Act.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "The Crown alleged Wang applied to Chinese universities under the Thousand Talents program.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang testified he spoke neither French nor English and received no proper training.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang said he applied to jobs elsewhere due to language barriers, tension with managers, and permit problems.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang said the information he shared was open source from his academic career.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Judge Marcoux found Wang's story credible and that the Crown failed to prove criminal intent.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "The judge said shared documents were based on self-promotion and general scientific knowledge.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "The judge called some of Wang's actions inappropriate and reprehensible but not criminal.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Federal prosecutor Claudine Dib said she would study the decision before deciding on appeal.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang's lawyers said the legal saga had devastating consequences on their client.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang has been unable to work or access health care due to lack of immigration status.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang's lawyer Gary Martin said the Hydro-Québec investigation was botched.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Martin said racial undertones played a role in what happened.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Martin suggested Wang would have grounds for a civil case against Hydro-Québec.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Hydro-Québec said it acted responsibly by reporting concerns and collaborating with the investigation.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Hydro-Québec revoked Wang's access privileges and dismissed him for ethics breaches.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Hydro-Québec said the verdict does not call into question its decision to dismiss Wang.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang's lawyers said they were happy to see their client acquitted.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "The verdict was delivered on a Monday in Longueuil, Quebec.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "The decision was 120 pages long.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang listened to the verdict with a Mandarin-language interpreter.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "CETEES studies advanced battery technologies and energy storage systems.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "The Crown alleged Wang committed to assisting Chinese entities in commercializing battery technologies.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang was also acquitted of unauthorized computer use, breach of trust, and related charges.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Wang is a Montreal resident.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Crown prosecution",
+     "Yuesheng Wang and his defence lawyers",
+     "Hydro-Québec"
+    ],
+    "field_tilt": {
+     "Yuesheng Wang": 0.78,
+     "Government of Quebec": -0.34
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le Bureau de la concurrence fait appel de l'amende de 15 M$ infligée à Rogers",
+   "summary": "Le Competition Bureau fait appel d'une amende de 15 millions de dollars infligée à Rogers dans une décision entourant les forfaits de données illimités. La juge a déclaré qu'elle n'avait pas le pouvoir discrétionnaire d'imposer une sanction plus élevée.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Competition bureau appealing rogers 15m penalty in ruling around infinite plans",
+     "link": "https://www.thestar.com/business/competition-bureau-appealing-rogers-15m-penalty-in-ruling-around-infinite-plans/article_ad097a3c-9d39-5df9-aa3f-9fd87c3a8393.html",
+     "angle": "Le reportage du Toronto Star sur l'appel.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bureau seeking higher penalty against Rogers",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Competition Bureau",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Zac Carreiro (Rogers spokesperson)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Competition Tribunal decision (Judge Jocelyne Gagné)",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jeanne Pratt (interim commissioner of competition)",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Rogers defence filing",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Competition Bureau",
+       "Rogers Communications"
+      ],
+      "lead_with": "Competition Bureau is appealing a $15-million penalty imposed on Rogers.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Competition Bureau": 0,
+       "Rogers Communications": 0
+      },
+      "tilt_rel": {
+       "Competition Bureau": 0.0,
+       "Rogers Communications": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Bureau de la concurrence fait appel de l’amende de 15 millions $ infligée à Rogers",
+     "link": "https://ici.radio-canada.ca/article/info/2305653/bureau-concurrence-amende-rogers-appel",
+     "angle": "Comprend la déclaration de la juge selon laquelle elle n'avait pas le pouvoir discrétionnaire d'imposer une peine plus élevée.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rogers-internet-telecommunications-panne-canada.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bureau appealing $15M penalty against Rogers",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Competition Bureau",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Zac Carreiro (Rogers spokesperson)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Competition Tribunal decision (Judge Jocelyne Gagné)",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jeanne Pratt (interim commissioner of competition)",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Rogers defence filing",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Competition Bureau",
+       "Rogers Communications"
+      ],
+      "lead_with": "Competition Bureau is appealing a $15-million penalty imposed on Rogers.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Competition Bureau": 0,
+       "Rogers Communications": 0
+      },
+      "tilt_rel": {
+       "Competition Bureau": 0.0,
+       "Rogers Communications": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Competition Bureau is appealing a $15-million penalty imposed on Rogers.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 27,
+     "left_out": [
+      "The appeal concerns misleading marketing practices around Rogers' 'Infinite' wireless plans.",
+      "The Competition Tribunal ordered Rogers to pay $15 million and issue a corrective notice.",
+      "The tribunal did not require Rogers to financially compensate customers.",
+      "The Bureau filed its appeal with the Federal Court of Appeal.",
+      "The Bureau argues the Competition Act allows the tribunal to order customer refunds.",
+      "The Bureau filed an application with the Competition Tribunal in December 2024.",
+      "The Bureau alleged Rogers ads created a false impression of limitless data.",
+      "Service was severely throttled once a data cap was reached.",
+      "Rogers spokesperson Zac Carreiro called the continued pursuit 'unfortunate.'",
+      "Rogers plans to cross-appeal, disagreeing with certain aspects of the decision.",
+      "Rogers introduced unlimited data plans in 2019 to eliminate overage fees.",
+      "The tribunal noted the plans reflected a positive development for consumers.",
+      "Unlimited data plans are now commonplace across the industry.",
+      "Rogers said the Bureau was unreasonably targeting it for a common ad format.",
+      "The Bureau had asked for $15M plus refunds, or $135M without refunds.",
+      "Interim commissioner Jeanne Pratt did not provide evidence Rogers derived benefit.",
+      "The Bureau's appeal argues the tribunal misinterpreted the consumer payment remedy.",
+      "The Bureau says the penalty's goal is compliance, not restitution.",
+      "The appeal argues Gagné erred in finding Rogers derived no benefit.",
+      "The law allows up to $15M, triple the benefit, or 3% of gross revenue.",
+      "Other Canadian telecoms also advertise 'unlimited' plans with reduced speeds.",
+      "Competitors usually note actual speeds in footnotes, like Rogers.",
+      "Rogers said Infinite customers get effectively unlimited high-speed data practically.",
+      "Gagné's decision stated Infinite plans were truly beneficial to consumers.",
+      "Infinite plans triggered an immediate response from Bell and Telus."
+     ],
+     "tilt": {
+      "Competition Bureau": 3.0,
+      "Rogers Communications": -3.0
+     },
+     "tilt_rel": {
+      "Competition Bureau": 3.0,
+      "Rogers Communications": -3.0
+     }
+    },
+    "only": [],
+    "same": [],
+    "sides": [
+     "Competition Bureau",
+     "Rogers Communications"
+    ],
+    "field_tilt": null,
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "L'ARC prend des mesures pour réduire les irritants fiscaux des petites entreprises",
+   "summary": "L'Canada Revenue Agency dit travailler à réduire la charge administrative des petites entreprises en matière de production de déclarations fiscales. Le plan vise à simplifier l'expérience du client, à utiliser la technologie moderne pour améliorer les résultats et à réduire le montant des impôts impayés.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Craig Lord",
+     "title": "Canada Revenue Agency moves to reduce common tax irritants for small businesses",
+     "link": "https://www.cbc.ca/news/politics/cra-tax-measures-plan-9.7451416?cmp=rss",
+     "angle": "Le reportage de CBC sur les efforts de l'ARC pour réduire la charge administrative.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://i.cbc.ca/ais/12102564-2d35-40c6-a020-6c921a961039,1796673287421/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C154%2C2864%2C1611%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "CRA three-year plan to reduce small business tax irritants",
+      "claims": [],
+      "loaded": [
+       "tax woes",
+       "nibbling around the edges"
+      ],
+      "sources": [
+       {
+        "name": "Wayne Long",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "CRA report published in spring",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Dan Kelly",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Canada Revenue Agency",
+       "Small business advocates"
+      ],
+      "lead_with": "CRA is working to reduce administrative burden on small businesses filing taxes.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Canada Revenue Agency": 0.5,
+       "Canadian Federation of Independent Business": 0
+      },
+      "tilt_rel": {
+       "Canada Revenue Agency": -0.25,
+       "Canadian Federation of Independent Business": 0.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Craig Lord",
+     "title": "CRA moves to reduce common tax irritants for small businesses",
+     "link": "https://www.theglobeandmail.com/canada/article-cra-tax-irritants-small-business/",
+     "angle": "Ajoute des détails sur le focus du plan sur la simplification de l'expérience du client et l'utilisation de la technologie moderne.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/RRTZRN3GJZDXFBGJR2XBV2KRFA.jpg?auth=c10133102cb82f83a4668185d57a1222f52cb7e80a8a9b27977d312dce9e3d3b&smart=true&width=5039&height=3359",
+     "image_credit": "Giordano Ciampini",
+     "coverage": {
+      "kind": "news",
+      "lead": "CRA plan to reduce common tax irritants for small businesses",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "CRA is working to reduce administrative burden on small businesses filing taxes.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Canada Revenue Agency": 0.5,
+       "Canadian Federation of Independent Business": 0
+      },
+      "tilt_rel": {
+       "Canada Revenue Agency": -0.25,
+       "Canadian Federation of Independent Business": 0.25
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’ARC prend des mesures pour alléger les difficultés fiscales des petites entreprises",
+     "link": "https://ici.radio-canada.ca/article/info/2305570/arc-mesures-fiscales-petites-entreprises",
+     "angle": "Couverture en français signalant que l'ARC veut rendre le système fiscal plus facile à comprendre et simplifier la production des déclarations.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/agence-du-revenu-du-canada-arc-ottawa-administration-central-edifice-avenue-mackenzie.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "CRA announces measures to ease small business tax difficulties",
+      "claims": [
+       "Conservatives called measures superficial; demanded royal commission on tax reform."
+      ],
+      "loaded": [
+       "mesures superficielles"
+      ],
+      "sources": [
+       {
+        "name": "Wayne Long",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "CRA report",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Canada Revenue Agency"
+      ],
+      "lead_with": "CRA is working to reduce administrative burden on small businesses filing taxes.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Canada Revenue Agency": 1.0,
+       "Canadian Federation of Independent Business": -0.83
+      },
+      "tilt_rel": {
+       "Canada Revenue Agency": 0.5,
+       "Canadian Federation of Independent Business": -0.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "CRA is working to reduce administrative burden on small businesses filing taxes.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Canada Revenue Agency": 0.5,
+      "Canadian Federation of Independent Business": 0
+     },
+     "tilt_rel": {
+      "Canada Revenue Agency": -0.17,
+      "Canadian Federation of Independent Business": 0.17
+     }
+    },
+    "only": [],
+    "same": [],
+    "sides": [
+     "Canada Revenue Agency",
+     "Small business advocates"
+    ],
+    "field_tilt": {
+     "Canadian Federation of Independent Business": -0.28,
+     "Canada Revenue Agency": 0.67
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Carney dit qu'Ottawa n'abandonnera pas les règles sur les émissions malgré la pression de l'Ontario",
+   "summary": "Le premier ministre Mark Carney a dit que le gouvernement fédéral n'était pas enclin à supprimer la tarification industrielle du carbone ni les exigences fédérales sur les émissions d'échappement, malgré les appels des constructeurs automobiles et du gouvernement de l'Ontario en ce sens. Carney a également contesté une affirmation du gouvernement Ford selon laquelle les frais sur les gaz à effet de serre auraient une incidence de 330 millions de dollars.",
+   "articles": [
+    {
+     "outlet": "iPolitics",
+     "author": "Barbara Patrocinio",
+     "title": "Carney says Ottawa won’t scrap emissions rules despite Ontario’s push",
+     "link": "https://ipolitics.ca/2026/12/07/carney-says-ottawa-wont-scrap-emissions-rules-despite-ontarios-push/",
+     "angle": "Rapporte la réponse directe de Carney sur le maintien à la fois de la tarification industrielle du carbone et des règles sur les émissions d'échappement.",
+     "also_in": [],
+     "image": "https://www.ipolitics.ca/wp-content/uploads/2026/11/CP177049948.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Carney won't revisit emissions policies; cites U.S. tariffs as greater threat.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Vic Fedeli",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Julie Dabrusin",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "ClearBlue Markets",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Senior federal government source",
+        "primary": false,
+        "side": 1
+       },
+       {
+        "name": "Stellantis",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada",
+       "Government of Ontario",
+       "Stellantis"
+      ],
+      "lead_with": "Carney said the federal government is not inclined to remove industrial carbon pricing or tailpipe emissions requirements.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Canada": 0.84,
+       "Government of Ontario": 0,
+       "Stellantis": 0
+      },
+      "tilt_rel": {
+       "Government of Canada": 0.0,
+       "Government of Ontario": -1.0,
+       "Stellantis": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Trillium",
+     "author": "Katherine DeClerq",
+     "title": "‘They may have rounded up’: Mark Carney disputes claim that GHG emission fees have $330M impact",
+     "link": "https://www.thetrillium.ca/insider-news/energy-and-the-environment/they-may-have-rounded-up-mark-carney-disputes-claim-that-ghg-emission-fees-have-330m-impact-13104016",
+     "angle": "Traite de la contestation par Carney de l'affirmation du gouvernement Ford concernant l'incidence de 330 millions de dollars des frais sur les émissions.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/trillium/images/prime-minister-carney-dec-7-2026.JPG;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Carney disputes $330M GHG emission fee impact claim.",
+      "claims": [
+       "The Ford government argues carbon pricing hinders competition."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Government of Ontario",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada",
+       "Government of Ontario"
+      ],
+      "lead_with": "Carney disputed the Ford government's claim that GHG emission fees have a $330-million impact.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Canada": 0.84,
+       "Government of Ontario": 0.68,
+       "Stellantis": -1.33
+      },
+      "tilt_rel": {
+       "Government of Canada": 0.0,
+       "Government of Ontario": 1.0,
+       "Stellantis": -1.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Carney said the federal government is not inclined to remove industrial carbon pricing or tailpipe emissions requirements.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Government of Canada": 1.5,
+      "Government of Ontario": -0.66,
+      "Stellantis": -0.67
+     },
+     "tilt_rel": {
+      "Government of Canada": 0.66,
+      "Government of Ontario": -0.84,
+      "Stellantis": 0.16
+     }
+    },
+    "only": [
+     {
+      "fact": "Carney said the federal government is not inclined to remove industrial carbon pricing or tailpipe emissions requirements.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Automakers and the Ontario government called for removal of federal emissions-related costs.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Carney disputed the Ford government's claim that GHG emission fees have a $330-million impact.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Carney said U.S. tariffs remain the far greater threat to Canada's auto sector.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Carney met with heads of companies responsible for majority of Canadian vehicle production for 45 minutes.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Carney said carbon pricing and vehicle emissions standards were not raised during the meeting.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Carney said tailpipe emissions requirements relate to cars sold domestically, not manufactured for export.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Ontario Economic Development Minister Vic Fedeli has been pressing Ottawa to remove emissions-related costs.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Stellantis told the provincial government it could save approximately $330 million annually if costs were removed.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "A senior federal source told iPolitics that the government's estimates put compliance costs at less than a third of the claimed amount.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Carney noted Stellantis had previously cited estimates roughly twice as high.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Carney said it was not for him to determine if Stellantis made a mistake in earlier estimates.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "ClearBlue Markets analysis found eight regulated automotive facilities had combined compliance obligation of 44,278 tonnes in 2023.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "ClearBlue analysis estimated $2.8 million in costs for the automotive sector.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "The sector generated 50,701 tradable emissions performance units, exceeding its compliance obligation.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "ClearBlue estimated net sector-wide cash outlay of approximately $560,000.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Figures relate to Ontario's carbon pricing system, not federal vehicle emissions standards.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Fedeli defended the $330-million estimate, saying it refers to the federal tailpipe emissions regime.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Fedeli accused critics of conflating two separate policies.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Federal Environment Minister Julie Dabrusin said emissions requirements do not apply to vehicles manufactured for export.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Carney said Ottawa is prepared to work with Ontario on additional measures to support the sector.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "Carney said any cooperation would not be tied to the specific emissions policy changes requested.",
+      "outlets": [
+       "iPolitics"
+      ]
+     },
+     {
+      "fact": "The Ford government has been calling for the end of industrial carbon pricing.",
+      "outlets": [
+       "The Trillium"
+      ]
+     },
+     {
+      "fact": "The Ford government argues carbon pricing hinders competition.",
+      "outlets": [
+       "The Trillium"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government of Canada",
+     "Government of Ontario",
+     "Stellantis"
+    ],
+    "field_tilt": {
+     "Government of Ontario": 0.34,
+     "Government of Canada": 0.84,
+     "Stellantis": -0.67
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Transports",
+   "headline": "Une association de transporteurs appelle à un registre pour freiner les transporteurs caméléons",
+   "summary": "L'association nationale des transporteurs routiers appelle à la création d'un registre public pour freiner les transporteurs caméléons — des entreprises de camionnage qui ferment en un lieu pour rouvrir ailleurs. La recommandation fait suite à une enquête du Globe and Mail sur des entreprises qui exploitent les lacunes de communication entre les provinces.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Sara Mojtehedzadeh",
+     "title": "National trucking association calls for public registry to curb chameleon carriers",
+     "link": "https://www.theglobeandmail.com/canada/article-national-trucking-association-calls-for-public-registry-curb-chameleon/",
+     "angle": "Rapporte la recommandation de l'association des transporteurs en faveur d'un registre public.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/KXHUUEDEYFEPJCHUMQVB4HEV4E.JPG?auth=412516243879b247506260be351525c32db8c5b362e6003b4edeb549a054315e&smart=true&width=6000&height=4000",
+     "image_credit": "Sammy Kogan"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "How shady trucking companies dodge the law",
+     "link": "https://www.theglobeandmail.com/canada/video-how-shady-trucking-companies-dodge-the-law/",
+     "angle": "L'enquête sous-jacente qui détaille comment les lacunes de vérification et la communication insuffisante permettent aux mauvais acteurs de se déplacer d'une province à l'autre.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-07-2026%2Ft_83a8d5838c0740efb39640309fc18a4a_name_SKOGAN_TRUCKS_FINAL_v_01_Sammy_Kogan_frame.jpg?auth=f32f86326714147ba98e9a26040f8947d5b663a8398bf40b6076ba7dac6cb03c&smart=true&width=2160&height=3840",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Nouvelle variante du SARS-CoV-2 découverte d'abord en Ontario est maintenant dominante",
+   "summary": "Une nouvelle variante du SARS-CoV-2 appelée PJ.2.1, découverte pour la première fois par Public Health Ontario en mai, est maintenant la souche dominante à travers le pays. Par ailleurs, les cas de grippe diminuent et les cas de SARS-CoV-2 augmentent au cours de ce que les responsables de la santé publique qualifient de saison virale inhabituelle.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Shaunahunt",
+     "title": "New COVID-19 dominant variant first discovered in Ontario",
+     "link": "https://toronto.citynews.ca/2026/12/07/new-covid-19-dominant-variant-first-discovered-in-ontario/",
+     "angle": "Détaille l'origine de la variante PJ.2.1 en Ontario et sa montée en puissance à l'échelle nationale.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "New dominant variant first found in Ontario.",
+      "claims": [],
+      "loaded": [
+       "super mutated strain",
+       "roll up your sleeve"
+      ],
+      "sources": [
+       {
+        "name": "Dr. Isaac Bogoch",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dr. Allison McGeer",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "World Health Organization",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "National wastewater surveillance",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "PJ.2.1 was first discovered by Public Health Ontario in May.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Alanna Smith",
+     "title": "Flu cases down, COVID-19 cases up in ‘unusual’ viral season, public health officials say",
+     "link": "https://www.theglobeandmail.com/canada/article-flu-cases-down-covid-19-cases-up-in-unusual-viral-season-public-health/",
+     "angle": "Un regard plus large sur la saison virale inhabituelle, avec un taux de positivité des tests de gripme de 14 %.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/KFMLV3ZWS5GVXNPDSECIKZB4V4.JPG?auth=17a1d61e95cf560847c6cd67f0afd3be546df929548b0d982e0c438c963aab70&smart=true&width=6123&height=4082",
+     "image_credit": "Lars Hagberg",
+     "coverage": {
+      "kind": "news",
+      "lead": "Flu down, cases up in unusual season.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "National data",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Public health officials",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Public health officials call the season unusual.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "PJ.2.1 is now the dominant strain across Canada.",
+     "lead_agree": 0,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "A new SARS-CoV-2 variant called PJ.2.1 exists.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "PJ.2.1 was first discovered by Public Health Ontario in May.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "PJ.2.1 is now the dominant strain across Canada.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Flu cases are down in the current viral season.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "SARS-CoV-2 cases are up in the current viral season.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "Public health officials call the season unusual.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "PJ.2.1 is a sublineage of the Omicron variant.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Some international media dubbed PJ.2.1 'Canadian.'",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "PJ.2.1 is highly mutated and monitored by WHO.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Experts say WHO monitoring does not mean more dangerous.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Influenza A and RSV levels are moderate per wastewater surveillance.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "High levels of PJ.2.1 reported in Ontario and Toronto.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Experts warn a wave could arrive around the holidays.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Experts say now is an ideal time to get vaccinated.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "14 per cent of flu tests are coming back positive.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "14 per cent flu positivity is a slight decline from seasonal high.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Un groupe de concessionnaires automobiles presse Ottawa d'imposer des garde-fous pour les véhicules chinois",
+   "summary": "L'Canadian Automobile Dealers Association exhorte le gouvernement fédéral à adopter des garde-fous garantissant que les véhicules chinois entrant au Canada respectent les pratiques courantes de l'industrie. Le gouvernement fédéral a conclu un accord avec la Chine plus tôt cette année permettant l'importation de jusqu'à 49 000 véhicules électriques chinois par année à un tarif de 6,1 %. ",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Automobile dealers group presses Ottawa to enact ‘guardrails’ for Chinese vehicles",
+     "link": "https://montreal.citynews.ca/2026/12/07/automobile-dealers-group-presses-ottawa-to-enact-guardrails-for-chinese-vehicles/",
+     "angle": "Rapporte l'appel de l'association des concessionnaires en faveur de garde-fous.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Dealers group pressing Ottawa for guardrails on Chinese vehicles.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Tim Reuss",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Canadian Automobile Dealers Association"
+      ],
+      "lead_with": "CADA is urging the federal government to adopt guardrails for Chinese vehicles.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Canadian Automobile Dealers Association": 0.96,
+       "Government of Canada": -0.83
+      },
+      "tilt_rel": {
+       "Canadian Automobile Dealers Association": -1.0,
+       "Government of Canada": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Feds urged to adopt ‘guardrails’ for Chinese vehicles by auto dealers group",
+     "link": "https://globalnews.ca/news/12182761/chinese-vehicle-guardrails-needed-canada-auto-dealers/",
+     "angle": "Ajoute le contexte de l'accord fédéral avec la Chine permettant l'importation de 49 000 VE par année à un tarif de 6,1 %.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/95d6596c621ec1be37f45eafa23b0d93fbd11d1123cdb5bdf33fee255b952efb.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Dealers group urging Ottawa for guardrails on Chinese vehicles.",
+      "claims": [
+       "CADA wants Chinese brands to join consumer protection and dispute resolution program.",
+       "Guardrails include franchise model, Canadian business practices, employment and investment requirements."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Tim Reuss",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Canadian Automobile Dealers Association",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Canadian Automobile Dealers Association"
+      ],
+      "lead_with": "CADA is urging the federal government to adopt guardrails for Chinese vehicles.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Canadian Automobile Dealers Association": 1.96,
+       "Government of Canada": -1.83
+      },
+      "tilt_rel": {
+       "Canadian Automobile Dealers Association": 1.0,
+       "Government of Canada": -1.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Guardrails would ensure Chinese vehicles adhere to common industry practices."
+     ],
+     "loaded": [],
+     "lead_with": "CADA is urging the federal government to adopt guardrails for Chinese vehicles.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 13,
+     "left_out": [
+      "Chinese vehicle brands enter Canada under a quota agreement between the two countries.",
+      "Brands must comply with consumer protection, mediation, arbitration, warranty, and recall criteria.",
+      "Tim Reuss is CADA's president and CEO.",
+      "Recommendations based on experiences in Latin America and Australia where new brands exited.",
+      "In those markets, exits left consumers and dealers without parts, warranty, or recall support.",
+      "Tariff on Chinese EVs reduced from 100% to 6.1%.",
+      "By 2030, half of imported vehicles to cost under $35,000.",
+      "Chinese EVs would account for less than 3% of domestic auto market.",
+      "Up to three brands preparing to sell Chinese vehicles in Canada in early 2027."
+     ],
+     "tilt": {
+      "Canadian Automobile Dealers Association": -1.04,
+      "Government of Canada": 1.17
+     },
+     "tilt_rel": {
+      "Canadian Automobile Dealers Association": -2.5,
+      "Government of Canada": 2.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Chinese brands' proposed dealer agreements do not fully comply with CADA standards.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "CADA wrote a letter last week to PM Carney and federal ministers requesting urgent action.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "CADA represents more than 3,500 dealers across Canada.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Arbitration and mediation rights in place in Canada for over 20 years.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Chinese brands granted federal certification for environmental and safety standards.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "First vehicles expected on sale in Canada by end of January or early February 2027.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "CADA wants Chinese brands to join consumer protection and dispute resolution program.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Guardrails include franchise model, Canadian business practices, employment and investment requirements.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "National Automobile Dealer Arbitration Program must be included in dealer agreements.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "CADA wants Chinese brands to join a Canadian manufacturers or importers association.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "For first five years, brands must provide monetary reserve or insurance for warranty, parts, recall costs.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Canadian Automobile Dealers Association",
+     "Government of Canada"
+    ],
+    "field_tilt": {
+     "Government of Canada": -1.33,
+     "Canadian Automobile Dealers Association": 1.46
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Saisies de drogue en hausse aux frontières du Québec, demandes d'asile en baisse",
+   "summary": "Les véhicules volés et les demandeurs d'asile sont en forte baisse aux frontières du Québec, mais les saisies de drogue sont en hausse, selon l'CBSA.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Daniel J. Rowe",
+     "title": "Drug seizures up at Quebec borders, asylum claims way down",
+     "link": "https://www.ctvnews.ca/montreal/article/drugs-seizures-up-at-quebec-borders-asylum-claims-way-down/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/26G7HAQUPZHSFI6NEFWAR7VJRE.jpg?auth=d16989e09a8f3bed58e75ccb3b93f5c3ecc2290c338ce1835ac3155fe71ce354&smart=true&width=4500&height=3000",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "L'organe de surveillance de la RCMP publiera un rapport sur un groupe d'intervention controversé",
+   "summary": "L'organe de surveillance civile de la RCMP est sur le point de publier un rapport sur une unité controversée dépêchée en Colombie-Britannique pour faire face aux personnes protestant contre l'exploitation forestière en vieil arbre et les projets de gazoduc.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Darryl Greer, The Canadian Press",
+     "title": "RCMP watchdog to release report on controversial community-industry response group",
+     "link": "https://www.guelphtoday.com/national-news/rcmp-watchdog-to-release-report-on-controversial-community-industry-response-group-13105084",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0f846a16621b5232021b9df3dc36d8364dfeadbd1c914797ae4dab620e0ee4fd.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Ottawa veut reporter la publication du dossier d'espionnage sur des leaders autochtones",
+   "summary": "Le gouvernement fédéral demande le report de la publication d'un dossier d'espionnage visant des leaders autochtones. Il justifie ce retard par des raisons de sécurité nationale.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ottawa veut le report de publication du dossier d’espionnage sur des leaders autochtones",
+     "link": "https://ici.radio-canada.ca/article/info/2305495/grc-espionnage-chefs-autochtones-saskatchewan",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/enquete-cbc-surveillance-autopchtone-grc-document-red-power.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Statistics Canada signale une baisse de la production de blé et de canola en 2026",
+   "summary": "Le Statistics Canada a signalé une baisse de la production de blé et de canola à travers le Canada au cours de la saison de croissance 2026.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Ryan Young",
+     "title": "Statistics Canada reports lower wheat, canola production in 2026",
+     "link": "https://www.sasktoday.ca/agriculture/statistics-canada-reports-lower-wheat-canola-production-in-2026-13103915",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/farmphotosca/grain-truck-unloading-soybeans.jpg;w=960",
+     "image_credit": "FarmPhotos.ca"
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Vérification des faits : plus de 29 000 Canadiens sont-ils morts sur une liste d'attente?",
+   "summary": "Un rapport suggérant que plus de 29 000 personnes au Canada sont mortes en attendant des chirurgies ou d'autres interventions a attiré l'attention de politiciens à l'échelle nationale. CBC examine si ce chiffre résiste à l'examen.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Fact check: Did more than 29,000 Canadians die on a waiting list?",
+     "link": "https://www.cbc.ca/player/play/9.7451579?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/41e0a909-824e-46c1-ab76-805dc176c918,1796697579398/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C45%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Ottawa envisage de modifier la loi sur les phares après une réaction publique négative",
+   "summary": "Le sondage de Transport Canada sur les phares a recueilli des centaines de milliers de réponses de Canadiens qui expriment des préoccupations au sujet de l'éblouissement et le désir de voir les règles fédérales mises à jour. Transport Canada dit qu'il doit d'abord s'aligner avec ses partenaires internationaux et rassembler davantage de preuves reliant les phares plus lumineux aux collisions avant de modifier la loi.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Ottawa knows drivers are mad about bright headlights. Will they will change the law?",
+     "link": "https://www.cbc.ca/player/play/9.7451680?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/de6f9919-a81f-482b-aac6-a3edbd102ca8,1796684909582/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C176%2C715%2C402%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le haut commandement des FCA dit que le Canada doit se préparer à un conflit de plus grande ampleur",
+   "summary": "Alors que la présence de maintien de la paix des Canadian Armed Forces au Kosovo tire à sa fin ce mois-ci après près de deux décennies, le haut commandement des Forces armées canadiennes dit que le Canada devrait se préparer à un conflit de plus grande ampleur.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Janice Dickson",
+     "title": "As peacekeeping missions end, CAF leadership says Canada should prepare for larger conflict",
+     "link": "https://www.theglobeandmail.com/canada/article-as-peacekeeping-missions-end-canada-should-prepare-for-larger-conflict/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/K23TQGFUDZMNDG7GW67XJ7DMGU.JPG?auth=58e3dfa141d7c7e552a56034f304974be2acc67cad2ccc21e13c9555a99816f1&smart=true&width=5000&height=3333",
+     "image_credit": "OGNEN TEOFILOVSKI"
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La Supreme Court décidera si le voleur du portrait de Churchill ira en prison",
+   "summary": "La Supreme Court examine un cas de vol d'œuvre d'art involving le vol de The Roaring Lion en 2022 depuis le Château Laurier, et décidera si l'homme qui a volé le célèbre portrait de Churchill devrait aller en prison.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "David Ebner",
+     "title": "A man stole a famous Churchill portrait. The Supreme Court will decide if he should go to prison",
+     "link": "https://www.theglobeandmail.com/canada/article-stolen-churchill-portrait-supreme-court-roaring-lion-yousuf-karsh/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/2G35YWNACVFXPA44MUKLJR3SUU.JPG?auth=d6f1c27223ec8a79bf12209d8ccce6d064fd8d3ba5d6b83718f7bfe9215fd6dc&smart=true&width=4500&height=3000",
+     "image_credit": "Dave Chan"
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Les Canadiens appuient un accord commercial avec la Chine, selon un sondage",
+   "summary": "Un sondage révèle que plus de la moitié des Canadiens appuient un accord commercial avec la Chine, motivés en partie par des préoccupations liées à la dépendance excessive à l'égard des États-Unis. Cependant, plus de la moitié expriment aussi un certain niveau de méfiance à l'égard de Pékin comme partenaire commercial fiable.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Meera Raman",
+     "title": "Canadians back China trade deal amid concerns of over reliance on U.S., poll finds",
+     "link": "https://www.theglobeandmail.com/canada/article-canadians-back-china-trade-deal-amid-concerns-of-over-reliance-on-us/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/VR6QJ7OBVFEHFPBJRPPHR5B7YU.jpg?auth=f9dcd27114ed6156a41f16832baffe94ea9e0d82bbe26bc803dd730a84110338&smart=true&width=7379&height=5062",
+     "image_credit": "Adrian Wyld"
+    }
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Un projet de loi sur la sécurité numérique pourrait freiner la liberté d'expression en ligne",
+   "summary": "Des militants avertissent qu'un projet de loi sur la sécurité numérique pourrait freiner la liberté d'expression en ligne. Le député conservateur Roman Baber met en garde que le seuil abaissé de ce qui serait considéré comme de la haine pourrait amener les plateformes de médias sociaux à retirer des discours licites.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Marie Woolf",
+     "title": "Digital-safety bill could chill free speech online, advocates warn",
+     "link": "https://www.theglobeandmail.com/politics/article-digital-safety-bill-could-chill-free-speech-online-advocates-warn/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/XKU5E574P5B2DGCJP7ULNFGVEQ.jpg?auth=1ba9c7a89f813825a4eed2e30385c78b20a126454107749f39b1b1186e511a77&smart=true&width=5642&height=3761",
+     "image_credit": "Kin Cheung"
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "On s'attend largement à ce que la Bank of Canada relève son taux directeur cette semaine",
+   "summary": "On s'attend largement à ce que la Bank of Canada relève son taux d'intérêt directeur pour la deuxième fois consécutive cette semaine.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Bank of canada widely expected to hike key rate for 2nd time in a row this week",
+     "link": "https://www.thestar.com/business/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/article_b1d0d6be-a05d-5397-bbef-a1a52ac2d2aa.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Des professionnels de la santé juifs obligés de surveiller leurs propos au travail, dit un avocat",
+   "summary": "Un avocat dit que des professionnels de la santé juifs se sentent obligés de surveiller ce qu'ils disent au travail.",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Jewish health professionals forced to ‘watch what they say at work,’ lawyer says",
+     "link": "https://nationalpost.com/news/canada/jewish-health-professionals-careful-what-they-say-at-work/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/unions-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Plus de migrants dangereux expulsés du Canada cette année, selon l'agence frontalière",
+   "summary": "La revue statistique annuelle de l'agence frontalière montre que davantage de migrants dangereux ont été expulsés du Canada cette année.",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "More dangerous migrants removed from Canada this year, border agency says in annual statistics review",
+     "link": "https://nationalpost.com/news/crime-justice/more-dangerous-migrants-removed-from-canada-this-year-border-agency-says-in-annual-statistics-review/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/cbsa-mail-guns-20261008_305666761.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un ancien dirigeant appelle l'entourlement de l'entente de police RCMP-Chine « unconscionable »",
+   "summary": "Un ancien dirigeant a déclaré à un comité que l'entourlement de l'entente de police RCMP-Chine est « unconscionable ».",
+   "articles": [
+    {
+     "outlet": "The Hub",
+     "author": "The Hub Staff",
+     "title": "Former official tells committee it is ‘unconscionable’ to keep RCMP-China police agreement secret",
+     "link": "https://thehub.ca/2026/12/07/former-official-tells-committee-it-is-unconscionable-to-keep-rcmp-china-police-agreement-secret/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Reporters sans frontières déplore les poursuites contre des journalistes environnementaux",
+   "summary": "Reporters sans frontières déplore les nombreuses poursuites judiciaires déposées contre des journalistes qui écrivent sur l'environnement, les exposant à l'autocensure et à des frais d'avocats élevés.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Autocensure et frais d’avocats : écrire sur l’environnement au risque d’un procès",
+     "link": "https://ici.radio-canada.ca/article/info/2305616/censure-frais-avocats-environnement-proces-journalistes",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/chaines-specialisees/16x9/pipeline-alberta-canada-markets-67753.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Veterans Affairs prolonge un contrat de réadaptation de 1,1 G$ controversé",
+   "summary": "Le ministère de Veterans Affairs a prolongé un contrat de réadaptation de 1,1 billion de dollars controversé, passant outre la demande d'un comité et avant la conclusion d'un examen indépendant.",
+   "articles": [
+    {
+     "outlet": "The Trillium",
+     "author": "FX Plante",
+     "title": "A ‘slap in the face’: Veterans Affairs extends controversial $1.1B rehab contract",
+     "link": "https://www.thetrillium.ca/news/politics/a-slap-in-the-face-veterans-affairs-extends-controversial-11b-rehab-contract-13093082",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/trillium/cp177252102.JPG;w=960",
+     "image_credit": "THE CANADIAN PRESS/Patrick Doyle"
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Health Canada rappelle un médicament ASA Equate Compliments Life",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Canada medicine recall asa equate compliments life",
+     "link": "https://www.thepeterboroughexaminer.com/news/canada-medicine-recall-asa-equate-compliments-life/article_c5163657-e37b-541d-bf18-04e66f09b90b.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le crédit d'impôt pour aidants naturels au Canada",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Canada caregiver tax credit",
+     "link": "https://www.thepeterboroughexaminer.com/news/canada-caregiver-tax-credit/article_82b3d356-86af-51d6-9ec2-c7f1ccc9bcff.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Une cyberattaque contre Interac suscite un avis des banques canadiennes",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Interac cyberattack data breach canadian banks warning",
+     "link": "https://www.thepeterboroughexaminer.com/news/interac-cyberattack-data-breach-canadian-banks-warning/article_68feefb9-9182-5dba-b422-97fde48d085e.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Health Canada rappelle des casques Polaris",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Health canada polaris helmets lead recall",
+     "link": "https://www.thepeterboroughexaminer.com/news/health-canada-polaris-helmets-lead-recall/article_23ff163d-2124-5136-8adf-08757abe6bd4.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Les premiers du Canada se rencontrent à Toronto pour discuter du commerce intérieur",
+   "summary": "Les premiers du Canada doivent se rencontrer à Toronto, le commerce interprovincial devant être au cœur des discussions.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Liam Casey, The Canadian Press",
+     "title": "Canada's premiers expected to discuss internal trade, development at Toronto meeting",
+     "link": "https://www.guelphtoday.com/national-news/canadas-premiers-expected-to-discuss-internal-trade-development-at-toronto-meeting-13105086",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c4b6dad0cef0f2f1ee0cea4d20e7bac97a19b4d57bc2eeca044633122d11ba73.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "OpenAI affirme que la tireuse de Tumbler Ridge n'a rien dit à ChatGPT",
+   "summary": "OpenAI et son chef de la direction, Sam Altman, font face à des dizaines de poursuite judiciaires pour ce que les demandeurs qualifient de manquement de la société à aviser les services policiers. La société affirme que la tireuse n'a jamais dit à ChatGPT qu'elle envisageait d'attaquer l'école.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Jesse Winter",
+     "title": "Tumbler Ridge shooter never told ChatGPT that she planned to attack school, OpenAI argues",
+     "link": "https://www.theglobeandmail.com/canada/article-tumbler-ridge-shooter-never-told-chatgpt-that-she-planned-to-attack/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/76X247UERNCONG7UG5BJTSE5W4.jpg?auth=0845afbeeb3c34a1d3bd117b3d045ecf0d542f5564338e6fd33819e3d62cfc75&smart=true&width=8129&height=5508",
+     "image_credit": "Christinne Muschi"
+    }
+   ]
+  }
+ ]
+}

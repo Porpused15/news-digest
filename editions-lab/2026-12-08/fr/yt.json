@@ -1,0 +1,95 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "yt",
+ "name": "Yukon",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Le Yukon réclame une solution flexible après l'interdiction des évacuations nocturnes",
+   "summary": "Des modifications réglementaires de Transport Canada empêchent désormais les ambulances aériennes d'atterrir à l'aéroport de Dawson City dans le noir. Les responsables du Yukon soulèvent leurs inquiétudes et réclament une solution flexible.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Chris MacIntyre",
+     "title": "Yukon officials seek 'flexible solution' after federal changes halt nighttime medevacs in Dawson City",
+     "link": "https://www.cbc.ca/news/canada/north/yukon-officials-seek-flexible-solution-after-federal-changes-halt-nighttime-medevacs-in-dawson-city-9.7451555?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/68724a5a-fb9b-4fe1-9151-07d6cb1052d1,1796416014600/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C292%2C5616%2C3159%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Les écoles de Whitehorse à pleine capacité, selon le ministre de l'Éducation",
+   "summary": "Les écoles primaires et secondaires des villes du Yukon sont à pleine capacité ou s'en approchent, selon le ministre de l'Éducation du territoire. Le président de l'association des enseignants du territoire dit que cela peut nuire à la programmation et à la sécurité dans les écoles.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Ariel Tozman",
+     "title": "Whitehorse school capacity ‘very concerning’ as enrolment pushes limit",
+     "link": "https://www.cbc.ca/news/canada/north/whitehorse-school-enrollment-9.7450425?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/e39f7c56-48d2-41aa-9b09-044adf13e457,1796602826966/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Le refus du contrat des employés gouvernementaux « regrettable », dit le premier ministre",
+   "summary": "Le premier ministre Currie Dixon affirme que le contrat proposé était une bonne entente pour le Yukon dans son ensemble. Certains travailleurs syndiqués disent que les hausses salariales annuelles de 3 % proposées ne suivraient pas le rythme de l'inflation.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Caitrin Pilkington",
+     "title": "'Unfortunate' that government workers rejected contract, Yukon premier says",
+     "link": "https://www.cbc.ca/news/canada/north/its-unfortunate-yukon-government-reacts-to-failed-deal-with-its-workers-9.7451419?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0e819e86-dad8-4c6b-9743-5f8231e62f29,1796674688825/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Début des travaux au parc de Whistle Bend, patinoire visée pour 2027",
+   "summary": "Les travaux de préparation du terrain sont en cours sur le parc de 1,5 hectare, rue Leota, dans la subdivision de Whistle Bend. De nouvelles installations sont prévues pour l'an prochain, et une patinoire est envisagée pour 2027.",
+   "articles": [
+    {
+     "outlet": "Yukon News",
+     "author": "Jake Howarth",
+     "title": "Work underway on Whistle Bend’s Leota Street Park, rink eyed for 2027",
+     "link": "https://yukon-news.com/2026/12/07/work-underway-on-whistle-bends-leota-street-park-rink-eyed-for-2027/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

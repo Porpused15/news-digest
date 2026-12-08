@@ -1,0 +1,981 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "regina",
+ "name": "Regina & Southern Saskatchewan",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique fédérale",
+   "headline": "Le conservateur Nelson Pohl remporte la élection partielle dans Yorkton-Melville",
+   "summary": "Le candidat conservateur Nelson Pohl a battu le candidat libéral et maire de Yorkton Aaron Kienle dans l'élection partielle fédérale de Yorkton-Melville, avec CBC News et CTV News qui projettent tous deux la conservation du siège par les conservateurs. Le siège était détenu par Cathay Wagantall, qui a démissionné à la fin du mois d'août.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Andrea Moss, Local Journalism Initiative Reporter, SaskToday",
+     "title": "Update: Yorkton-Melville byelection: Over 21,700 votes counted, 23 polls remaining",
+     "link": "https://www.sasktoday.ca/yorkton-today/yorkton-news/update-nelson-pohl-wins-yorkton-melville-byelection-as-counting-continues-13104789",
+     "angle": "Mise à jour anticipée du dépouillement avec des résultats partiels.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/25f0b4bc30c1f67b42389d0d67bbd5f8fdcc95bddab9e2e2d3d9c070dde74db6.jpg;w=960",
+     "image_credit": "Photo submitted",
+     "coverage": {
+      "kind": "news",
+      "lead": "Vote count update: Pohl leads with 64.2%.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Elections Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Cindy Katcher",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Pohl secured 13,924 votes (64.2%) with 175 of 198 polls reporting.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [
+       "CBC News and CTV News projected a Conservative hold."
+      ],
+      "tilt": {
+       "Conservative Party of Canada": 0,
+       "Liberal Party of Canada": 0
+      },
+      "tilt_rel": {
+       "Conservative Party of Canada": 0.2,
+       "Liberal Party of Canada": -0.2
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Alexander Quon",
+     "title": "Nelson Pohl says he'll fight for farmers, ranchers as Conservatives projected to retain Yorkton-Melville",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/yorkton-melville-2026-byelection-9.7448056?cmp=rss",
+     "angle": "Les propos de M. Pohl sur la lutte pour les agriculteurs et les éleveurs.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/4b108ceb-d488-4ecb-a1fb-ff34b937664d,1796704535998/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C147%2C4032%2C2268%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Pohl projected winner; promises to fight for farmers.",
+      "claims": [
+       "Kienle earned the Liberals their best result in the riding in decades."
+      ],
+      "loaded": [
+       "crowded field",
+       "right-wing stronghold"
+      ],
+      "sources": [
+       {
+        "name": "Nelson Pohl",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Aaron Kienle",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Justin Leifso",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "David Weiman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Barb Spearey",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Cathay Wagantall",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Conservative Party of Canada",
+       "Liberal Party of Canada"
+      ],
+      "lead_with": "Conservative candidate Nelson Pohl won the Yorkton-Melville federal byelection.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "Conservative Party of Canada": 0.96,
+       "Liberal Party of Canada": -1.06
+      },
+      "tilt_rel": {
+       "Conservative Party of Canada": 1.4,
+       "Liberal Party of Canada": -1.4
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "David Prisciak",
+     "title": "Yorkton-Melville remains Conservative stronghold with Pohl victory",
+     "link": "https://www.ctvnews.ca/regina/article/yorkton-melville-remains-conservative-stronghold-with-pohl-victory/",
+     "angle": "La projection de CTV et la couverture de la victoire.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/HXO2RVMYG5ASBKYYWMRQ7LV7QU.jpeg?auth=94ea8f72345e7e422895b36a51e8f8aa58ec6504702c07fecf582e7f663eb803&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Yorkton-Melville remains Conservative with Pohl victory.",
+      "claims": [],
+      "loaded": [
+       "Tory blue"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Conservative candidate Nelson Pohl won the Yorkton-Melville federal byelection.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 6,
+      "left_out": [
+       "Liberal candidate and Yorkton Mayor Aaron Kienle was defeated.",
+       "Cathay Wagantall held the seat and resigned at the end of August.",
+       "Pohl secured 13,924 votes (64.2%) with 175 of 198 polls reporting.",
+       "Kienle received 5,903 votes (27.2%).",
+       "Six candidates contested the byelection."
+      ],
+      "tilt": {
+       "Conservative Party of Canada": 0,
+       "Liberal Party of Canada": 0
+      },
+      "tilt_rel": {
+       "Conservative Party of Canada": 0.2,
+       "Liberal Party of Canada": -0.2
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Jeremy Simes, The Canadian Press",
+     "title": "CP NewsAlert: Conservatives hold onto Saskatchewan riding of Yorkton-Melville",
+     "link": "https://www.guelphtoday.com/national-news/cp-newsalert-conservatives-hold-onto-saskatchewan-riding-of-yorkton-melville-13104941",
+     "angle": "Sommaire de l'agence Canadian Press sur le résultat.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/090198905a7fa9be02fa83f0905370be9b99231ee3ce2095f96a3f270ce1c11c.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Conservatives hold Yorkton-Melville seat.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Conservative candidate Nelson Pohl won the Yorkton-Melville federal byelection.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "CBC News and CTV News projected a Conservative hold.",
+       "Cathay Wagantall held the seat and resigned at the end of August.",
+       "Pohl secured 13,924 votes (64.2%) with 175 of 198 polls reporting.",
+       "Kienle received 5,903 votes (27.2%).",
+       "Six candidates contested the byelection."
+      ],
+      "tilt": {
+       "Conservative Party of Canada": 0,
+       "Liberal Party of Canada": 0
+      },
+      "tilt_rel": {
+       "Conservative Party of Canada": 0.2,
+       "Liberal Party of Canada": -0.2
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "StarPhoenix",
+     "author": "",
+     "title": "Conservatives hold Yorkton-Melville seat",
+     "link": "https://thestarphoenix.com/news/saskatchewan-news/conservatives-hold-yorkton-melville-seat/",
+     "angle": "Brève confirmation du résultat.",
+     "also_in": [],
+     "image": "https://thestarphoenix.com/wp-content/uploads/sites/3/2026/12/brantford-byelection-20261207_306685053.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Conservatives hold Yorkton-Melville seat.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Conservative candidate Nelson Pohl won the Yorkton-Melville federal byelection.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "Liberal candidate and Yorkton Mayor Aaron Kienle was defeated.",
+       "CBC News and CTV News projected a Conservative hold.",
+       "Cathay Wagantall held the seat and resigned at the end of August.",
+       "Pohl secured 13,924 votes (64.2%) with 175 of 198 polls reporting.",
+       "Kienle received 5,903 votes (27.2%).",
+       "Six candidates contested the byelection."
+      ],
+      "tilt": {
+       "Conservative Party of Canada": -0.54,
+       "Liberal Party of Canada": 0.44
+      },
+      "tilt_rel": {
+       "Conservative Party of Canada": -0.4,
+       "Liberal Party of Canada": 0.4
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les électeurs de Yorkton-Melville choisiront leur député fédéral lundi",
+     "link": "https://ici.radio-canada.ca/videos/1-10829666/electeurs-yorkton-melville-choisiront-leur-depute-federal-lundi",
+     "angle": "Couverture en français d'avant le vote expliquant la vacance.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/election-yorkton-melville-candidats.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Yorkton-Melville voters head to polls for new MP.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Cathay Wagantall held the seat and resigned at the end of August.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "Conservative candidate Nelson Pohl won the Yorkton-Melville federal byelection.",
+       "Liberal candidate and Yorkton Mayor Aaron Kienle was defeated.",
+       "CBC News and CTV News projected a Conservative hold.",
+       "Pohl secured 13,924 votes (64.2%) with 175 of 198 polls reporting.",
+       "Kienle received 5,903 votes (27.2%).",
+       "Six candidates contested the byelection."
+      ],
+      "tilt": {
+       "Conservative Party of Canada": -1.54,
+       "Liberal Party of Canada": 1.44
+      },
+      "tilt_rel": {
+       "Conservative Party of Canada": -1.6,
+       "Liberal Party of Canada": 1.6
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Conservative candidate Nelson Pohl won the Yorkton-Melville federal byelection.",
+     "lead_agree": 4,
+     "lead_of": 6,
+     "shared": 7,
+     "left_out": [
+      "Pohl secured 13,924 votes (64.2%) with 175 of 198 polls reporting.",
+      "Kienle received 5,903 votes (27.2%).",
+      "Six candidates contested the byelection."
+     ],
+     "tilt": {
+      "Conservative Party of Canada": 0.46,
+      "Liberal Party of Canada": -0.56
+     },
+     "tilt_rel": {
+      "Conservative Party of Canada": 0.67,
+      "Liberal Party of Canada": -0.67
+     }
+    },
+    "only": [
+     {
+      "fact": "NDP candidate Tammy Bobyk-Jacquemart received 1,251 votes (5.8%).",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Green candidate Valerie Brooks received 312 votes.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "PPC candidate Dionne Fehler received 196 votes.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Independent candidate Travis Patron received 115 votes.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "21,701 valid votes counted; turnout at 39.45%.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Results remain unofficial until validated by the returning officer.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Voting ended at 8:30 p.m. Dec. 7.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Ballots are hand-counted across 174 polling stations.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Returning officer Cindy Katcher has been with Elections Canada over 40 years.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Pohl is a farmer and small-business owner.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Pohl promised to fight for farmers and ranchers under attack by the Liberal government.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Pohl promised to tackle rural crime and restore common sense to immigration.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wagantall held the seat for nearly 10 years.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Yorkton-Melville has never sent a Liberal candidate to Ottawa.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Since 1993, Yorkton-Melville has sent Reform, Alliance, or Conservative MPs.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wagantall won in 2025 with 77% of the vote.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Conservative vote share dropped from 77% to about 64%.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Kienle earned the Liberals their best result in the riding in decades.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Kienle said he is excited to return to his role as mayor.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Kienle said there was not a big Liberal foundation to work off of.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Justin Leifso is a professor of politics at the University of Victoria.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Leifso said Carney remains one of the most popular politicians in Canada.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Leifso said Carney's campaign visit may have contributed to the Liberal surge.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Prime Minister Mark Carney campaigned in Yorkton ahead of the byelection.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The last sitting PM to visit Yorkton was Stephen Harper in 2010.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "David Weiman said rural Saskatchewan has been hit by tariffs and rising costs.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Barb Spearey said she voted Conservative for 20 years but nothing changed.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The byelection was one of six held across the country on Monday.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Conservative Party of Canada",
+     "Liberal Party of Canada"
+    ],
+    "field_tilt": {
+     "Conservative Party of Canada": -0.19,
+     "Liberal Party of Canada": 0.14
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un homme plaide coupable de meurtres au premier degré sur Carry the Kettle Nakoda Nation",
+   "summary": "L'homme accusé d'un meurtre quadruple sur la Première Nation Carry the Kettle Nakoda a plaidé coupable à quatre chefs de meurtre au deuxième degré.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Alex Kozroski",
+     "title": "Man admits to shooting, killing 4 on Carry the Kettle Nakoda Nation",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/carry-the-kettle-killer-confesses-9.7451409?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7456137,1770308758895/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C784%2C1941%2C1091%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Un enfant tué par balles par un autre enfant à Esterhazy, en Saskatchewan",
+   "summary": "La RCMP a été appelée dans une maison d'Esterhazy, en Saskatchewan, vers 18 h 35 le 4 décembre, après qu'un enfant a tué par balles un autre enfant qui était apparenté à lui. Les responsables municipaux offrent leur soutien et leurs condoléances à la collectivité.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Sask. town officials encourage compassion after child fatally shot by young relative",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/esterhazy-child-shot-statement-9.7451136?cmp=rss",
+     "angle": "Met l'accent sur la réaction des responsables municipaux et leur soutien à la collectivité.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/09e80d03-e7f1-4286-9a2d-a85e2d26ea64,1796664467529/full/max/0/default.jpg?im=Crop%2Crect%3D%281379%2C1170%2C4478%2C2518%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Town officials encourage compassion after fatal child shooting.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Esterhazy RCMP",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Esterhazy mayor and council",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Quintin M. Robertson, Good Spirit School Division",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Town officials are offering support and condolences to the community.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Aaron D'Andrea",
+     "title": "Child dead after being shot by another child in Saskatchewan home: RCMP",
+     "link": "https://globalnews.ca/news/12181744/esterhazy-saskatchewan-child-fatal-shooting/",
+     "angle": "Donne l'heure de l'appel et des détails sur l'emplacement.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/e21119f660ab7d373850eb7f532300fbffaaecff1506d0ee439ea3f76625b788.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Child dead after being shot by another child.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "RCMP",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "A child fatally shot another child who was related to them.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [
+       "Town officials are offering support and condolences to the community."
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Child fatally shot by another child in Saskatchewan | Hanomansing Live",
+     "link": "https://www.cbc.ca/player/play/9.7451987?cmp=rss",
+     "angle": "Couverture vidéo de l'incident et de la réaction de la collectivité.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/2b61eeb2-47b6-4301-ae86-b7561378b988,1796694973039/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C5159%2C2901%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Officials offer support after child fatally shot another child.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Town officials are offering support and condolences to the community.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 6,
+      "left_out": [
+       "RCMP were called to a home in Esterhazy, Sask., around 6:35 p.m. Dec. 4.",
+       "Both the shooter and the victim were under the age of 12.",
+       "Paramedics pronounced the victim dead at the scene.",
+       "Saskatchewan RCMP's homicide investigation unit is still investigating.",
+       "RCMP did not provide further details about the children's relationship."
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "A child fatally shot another child who was related to them.",
+     "lead_agree": 1,
+     "lead_of": 3,
+     "shared": 7,
+     "left_out": [
+      "Both the shooter and the victim were under the age of 12.",
+      "Paramedics pronounced the victim dead at the scene.",
+      "Saskatchewan RCMP's homicide investigation unit is still investigating.",
+      "RCMP did not provide further details about the children's relationship."
+     ]
+    },
+    "only": [
+     {
+      "fact": "No charges will be pursued due to the Criminal Code and Youth Criminal Justice Act.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Esterhazy is about 180 kilometres northeast of Regina.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Investigators said there is no risk to public safety.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The Good Spirit School Division offered a statement of condolence.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Additional mental health supports are available at local schools.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Town officials said they would not provide further comment.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "It is not clear what led to the shooting.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de Regina approuve le budget de 142,6 M$ du service de police",
+   "summary": "Le conseil municipal de Regina a approuvé le budget opérationnel brut de 142,6 millions de dollars du Regina Police Service, dont 124,8 millions de dollars financés par les contribuables de la ville, comprenant une augmentation de 8,7 millions de dollars. Le conseil et les représentants du Regina Police Service ont convenu que davantage de soutiens communautaires sont nécessaires.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Dan Sherven",
+     "title": "Regina council approves $8.7 million increase to RPS budget",
+     "link": "https://www.sasktoday.ca/regina-today/regina-news/regina-council-approves-87-million-increase-to-rps-budget-13104243",
+     "angle": "Se penche sur l'augmentation de 8,7 millions de dollars et les soutiens communautaires.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/regina-city-council-dec-7-budget/20261207_131947.jpg;w=960",
+     "image_credit": "Dan Sherven"
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Donovan Maess",
+     "title": "Regina city council approves $142.6 million RPS budget",
+     "link": "https://www.ctvnews.ca/regina/article/regina-city-council-approves-1426-million-rps-budget/",
+     "angle": "Donne le chiffre budgétaire complet et la part des contribuables.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/TR6EIGWNT5DXHF3SSFBXN5P6RM.jpg?auth=62a6581e5b1dd2c41b7a2154bacd6b7e5974408a20d838bce74ee5c16a248523&smart=true&width=1920&height=1080",
+     "image_credit": "Donovan Maess"
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Le service d'eau rétabli à Moose Jaw après une rupture; un cratère se forme",
+   "summary": "Le service d'eau est en cours de rétablissement pour les résidents de Moose Jaw après une importante rupture d'aqueduc lundi. Un cratère qui s'agrandit rapidement près du site de la rupture affecte les conditions routières autour de la rue Main Street South et de la rue Manitoba Street East, avec une fermeture de route confirmée.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Daniel Reech, Ardenn Lloyd",
+     "title": "Water service returns to Moose Jaw after main break, boil water advisory in place",
+     "link": "https://www.ctvnews.ca/regina/article/water-service-returns-to-moose-jaw-after-main-break-boil-water-advisory-in-place/",
+     "angle": "Couvre le rétablissement du service d'eau.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/NIMQWPGUKVHOJETJGSCMLSSYT4.jpg?auth=43a3744cc599aa26910dd3593f70b69721481147d3ea357cea02ed07bb800adc&smart=true&width=4032&height=2268",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Water service returning; boil water advisory noted.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Water service is being restored to Moose Jaw residents.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "SaskToday",
+     "author": "Aaron Walker",
+     "title": "Growing sinkhole marks latest development at water main break site",
+     "link": "https://www.sasktoday.ca/southwest/newsletter-southwest/growing-sinkhole-marks-latest-development-at-water-main-break-site-13103948",
+     "angle": "Détaille le cratère et les fermetures de route sur le site.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/moose-jaw/city-of-moose-jaw/city-of-moose-jaw-construction-updates/december-2026/water-feeder-break-underpass-2026/sinkhole-water-main-1.jpg;w=960",
+     "image_credit": "Code 3 Media",
+     "coverage": {
+      "kind": "news",
+      "lead": "Growing sinkhole as latest development at break site.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Bevan Harlton",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "City of Moose Jaw",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "A rapidly growing sinkhole formed near the break site.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Water service is being restored to Moose Jaw residents.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "A rapidly growing sinkhole formed near the break site.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "The sinkhole is affecting road conditions around Main Street South and Manitoba Street East.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "A boil water advisory is in place.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The feeder-main break flooded the underpass near Plaxton Lake.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Water service was disrupted across much of Moose Jaw.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "The damaged area continued to expand through the afternoon.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "The City of Moose Jaw has not provided details on the sinkhole's extent.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Crews isolated the damaged feeder line around 10 a.m.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Water pressure was restored across most of the city.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Escaping water lifted a section of the centre median north of the underpass.",
+      "outlets": [
+       "SaskToday"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Le SCFP dénonce des coupes à l'Université de Regina",
+   "summary": "Le Syndicat canadien de la fonction publique craint que des suppressions de postes et de services touchent des facultés de l'Université de Regina, dont celle de la Cité universitaire francophone.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le SCFP dénonce des suppressions de postes et de services à l’Université de Regina",
+     "link": "https://ici.radio-canada.ca/article/info/2305640/universite-regina-syndicat-suppression-poste",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/universite-regina-affiche.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Trois chiffres clés pour les résidents de Regina alors que le conseil examine le budget 2027",
+   "summary": "Alors que le conseil municipal de Regina entame ses délibérations sur les dépenses de l'an prochain, trois chiffres se démarquent comme les plus importants pour les résidents à garder à l'esprit.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Donovan Maess",
+     "title": "Three numbers Regina residents should keep in mind as council begins 2027 budget deliberations",
+     "link": "https://www.ctvnews.ca/regina/article/three-numbers-regina-residents-should-keep-in-mind-as-council-begins-2027-budget-deliberations/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/NGXJN3GNCOWSQDDTVZFXELY4JM.jpg?auth=74fb4d13f0f701135d3901ab1827cb47504e0b33eca4f299275f104719300e34&smart=true&width=1020&height=573",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  }
+ ]
+}

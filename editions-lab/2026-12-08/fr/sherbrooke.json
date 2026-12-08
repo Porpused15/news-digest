@@ -1,0 +1,242 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "sherbrooke",
+ "name": "Sherbrooke & Eastern Townships",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique fédérale",
+   "headline": "Les libéraux et les néo-démocrates gagnent trois élections partielles fédérales au Québec",
+   "summary": "Les libéraux et les néo-démocrates ont remporté lundi trois élections partielles fédérales au Québec, dans Laurier — Sainte-Marie, Rosemont — La Petite-Patrie et Saint-Hyacinthe — Bagot — Acton. Les néo-démocrates ont raflé les deux circonscriptions montréalaises, battant les libéraux dans chacune, tandis que les libéraux ont contenu le Bloc Québécois à Saint-Hyacinthe — Bagot — Acton.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Liberals, NDP win Quebec byelections",
+     "link": "https://montreal.citynews.ca/2026/12/07/polls-close-for-federal-byelections-in-quebec/",
+     "angle": "Aperçu des trois résultats des élections partielles au Québec et précision qu'elles ne changeront pas l'équilibre des pouvoirs.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "CP NewsAlert: NDP upsets Liberals in Montreal byelection in Laurier—Sainte-Marie",
+     "link": "https://www.guelphtoday.com/national-news/cp-newsalert-ndp-upsets-liberals-in-montreal-byelection-in-lauriersainte-marie-13105035",
+     "angle": "Rapporte la surprise néo-démocrate à Laurier — Sainte-Marie, la circonscription de l'ancien ministre de l'Environnement Steven Guilbeault.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/8da152f54e99be84bf06de9d4de36b6dd129a1ecc5b802bffd00d595636578f5.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "CP NewsAlert: NDP holds off Liberals to win Rosemont—La Petite-Patrie riding",
+     "link": "https://www.guelphtoday.com/national-news/cp-newsalert-ndp-holds-off-liberals-to-win-rosemontla-petite-patrie-riding-13104957",
+     "angle": "Détaille la victoire néo-démocrate à Rosemont — La Petite-Patrie, nommant les candidats Pierre Céré et Jean-Sébastien Vallée.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "CP NewsAlert: Liberals defeat Bloc in Saint-Hyacinthe—Bagot—Acton byelection",
+     "link": "https://www.guelphtoday.com/national-news/cp-newsalert-liberals-defeat-bloc-in-saint-hyacinthebagotacton-byelection-13104956",
+     "angle": "Rapporte la victoire libérale à Saint-Hyacinthe — Bagot — Acton face au Bloc Québécois.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/379d96cbcb5d9d5fcf1a95626e913e77531adf42b89981b6814dcd2cc7ad6e23.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Federal byelections: NDP ‘achieve the impossible,’ win two Montreal ridings",
+     "link": "https://montrealgazette.com/news/canada/canadian-politics/dec-7-2026-federal-byelections-results/",
+     "angle": "Cadrage, en titre, des deux victoires néo-démocrates à Montréal.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/KA0A5829.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "« On pensait que ce serait plus facile pour Guy »; les libéraux surpris par leurs défaites",
+     "link": "https://ici.radio-canada.ca/article/info/2305760/parti-liberal-defaite-montreal-elections",
+     "angle": "Couvre la déception et la surprise des libéraux face à leurs défaites à Montréal.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/des-partisans-au-rassemblement-du-parti-liberal-du-canada-a-montreal-img_1094.jpg",
+     "image_credit": ""
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "NDP won both Montreal ridings, defeating Liberals in each.",
+     "lead_agree": 0,
+     "lead_of": 0,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Liberal Party of Canada": 0,
+      "New Democratic Party": 0.84,
+      "Bloc Québécois": 0
+     },
+     "tilt_rel": null
+    },
+    "only": [
+     {
+      "fact": "Three federal byelections held in Quebec on Monday.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Ridings: Laurier—Sainte-Marie, Rosemont—La Petite-Patrie, Saint-Hyacinthe—Bagot—Acton.",
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Liberal Party of Canada",
+     "New Democratic Party",
+     "Bloc Québécois"
+    ],
+    "field_tilt": null,
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "montreal",
+    "sherbrooke"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "L'Université de Sherbrooke victime d'une cyberattaque",
+   "summary": "L'Université de Sherbrooke a été visée par une cyberattaque survenue au cours des derniers jours, selon l'établissement. Cet incident illustre la multiplication des cybermenaces, selon Radio-Canada.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’Université de Sherbrooke victime d’une cyberattaque",
+     "link": "https://ici.radio-canada.ca/article/info/2305451/udes-cyberattaque-informatique-services-prevention",
+     "angle": "Faits de la cyberattaque et confirmation par l'université.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/universite-sherbrooke-udes-uds-pavillon-logo.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "ANALYSE | Les cyberattaques feront-elles partie de notre quotidien?",
+     "link": "https://ici.radio-canada.ca/article/info/2305612/cybersecurite-udes-ia-multiplication",
+     "angle": "Analyse sur la multiplication des cyberattaques comme menace quotidienne.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cybersecurite-fraude-antivirus-cadenas-82656.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "sherbrooke"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Une clinique dentaire communautaire ouvre à Sherbrooke",
+   "summary": "La clinique d'hygiène dentaire communautaire L'Esméraldent a accueilli ses premiers clients, vers des soins dentaires plus accessibles à Sherbrooke.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Vers des soins dentaires pour tous à Sherbrooke",
+     "link": "https://ici.radio-canada.ca/article/info/2305547/esmeraldent-clinique-dentaire-communautaire",
+     "angle": "Ouverture de la clinique et premiers clients accueillis.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/esmeraldent-clinique-dentaire-communautaire.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "sherbrooke"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "L'école du Jardin-des-Lacs s'agrandit après 14 ans d'attente",
+   "summary": "L'école du Jardin-des-Lacs de Saint-Denis-de-Brompton a procédé à des déménagements pour s'agrandir, après 14 ans d'attente.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’école du Jardin-des-Lacs s’agrandit après 14 ans d’attente",
+     "link": "https://ici.radio-canada.ca/article/info/2305585/agrandissement-ecole-jardin-des-lacs-saint-denis-brompton",
+     "angle": "Détails du jour de déménagement et de l'agrandissement de l'école.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ecole-jardin-des-lacs-agrandissement-saint-denis-brompton-22120.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "sherbrooke"
+   ]
+  }
+ ]
+}

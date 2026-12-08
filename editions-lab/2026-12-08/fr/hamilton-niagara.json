@@ -1,0 +1,1568 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "hamilton-niagara",
+ "name": "Hamilton, Niagara & Brant",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique fédérale",
+   "headline": "Les libéraux arrachent Brantford-Brant-Sud, conservent Scarborough North",
+   "summary": "La candidate libérale Joy O'Donnell a remporté la élection partielle dans Brantford-Brant-Sud, arrachant le siège fédéral aux Conservatives, tandis que les libéraux ont conservé Scarborough North lors de deux élections partielles fédérales tenues en Ontario lundi soir. L'ancienne conseillère scolaire Toronto District School Board James Li a été élu dans Scarborough North.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Travis Fortnum, Jeffery Tram",
+     "title": "Liberal Joy O'Donnell wins in Brantford-Brant South, taking federal seat from Conservatives",
+     "link": "https://www.cbc.ca/news/canada/hamilton/brantford-brant-south-byelection-winner-9.7451758?cmp=rss",
+     "angle": "Projection de la CBC sur la victoire de O'Donnell à Brantford-Brant-Sud.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/fedc691f-606f-435c-b295-c289e5cfebef,1796703248039/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C324%2C3936%2C2214%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "O'Donnell wins Brantford-Brant South, taking seat from Conservatives",
+      "claims": [
+       "O'Donnell stood to gain from a centre-right vote split",
+       "Conservative party directed all negative campaign messaging at Carrol",
+       "Brantford is among most vulnerable cities to American tariffs"
+      ],
+      "loaded": [
+       "controversial appointment",
+       "bristled"
+      ],
+      "sources": [
+       {
+        "name": "Joy O'Donnell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kevin Davis",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Dave Carrol",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Pierre Poilievre",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Julie Damato",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Carrie Hill",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Julie Simmons, University of Guelph",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "CBC News party sources",
+        "primary": false,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "Conservative Party of Canada",
+       "Independent candidate Dave Carrol"
+      ],
+      "lead_with": "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 15,
+      "left_out": [
+       "Liberals retained Scarborough North in Ontario byelection",
+       "James Li, former TDSB trustee, elected in Scarborough North",
+       "Li acknowledged a shooting in the riding hours before polls closed",
+       "Prime Minister Mark Carney congratulated Li on X",
+       "Li faced four candidates in Scarborough North byelection",
+       "Scarborough North has been a Liberal stronghold since 2015",
+       "Li promised to fight alongside Carney for resident safety"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -2.39,
+       "Conservative Party of Canada": 0.63,
+       "Dave Carrol": 1.67
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -1.8,
+       "Conservative Party of Canada": 3.2,
+       "Dave Carrol": -1.4
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Meredith Bond",
+     "title": "Liberals flip seat in Brantford-Brant South, retain Scarborough North in Ontario federal byelections",
+     "link": "https://toronto.citynews.ca/2026/12/07/polls-close-for-federal-byelections-in-ontario/",
+     "angle": "Traite des deux élections partielles, avec O'Donnell en tête à 44 % et les détails de son discours de victoire.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals flip Brantford-Brant South, retain Scarborough North",
+      "claims": [
+       "Byelection was poised as a test for Poilievre"
+      ],
+      "loaded": [
+       "handily"
+      ],
+      "sources": [
+       {
+        "name": "Joy O'Donnell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kevin Davis",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "James Li",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "Conservative Party of Canada"
+      ],
+      "lead_with": "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 14,
+      "left_out": [
+       "Brock won more than 52% of the vote in 2025 federal election",
+       "Brantford-Brant South has been a Conservative stronghold for nearly 20 years",
+       "O'Donnell was banking on Prime Minister Mark Carney's popularity",
+       "O'Donnell ran in 2025 general election, securing 41% of the vote",
+       "This was one of six federal byelections held Monday"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 0.61,
+       "Conservative Party of Canada": -1.37,
+       "Dave Carrol": 0.67
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 1.8,
+       "Conservative Party of Canada": 0.8,
+       "Dave Carrol": -2.6
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Joanna Lavoie",
+     "title": "Liberals retain Scarborough North stronghold, former TDSB trustee James Li heading to Ottawa",
+     "link": "https://www.ctvnews.ca/toronto/article/liberals-retain-scarborough-north-stronghold-former-tdsb-trustee-james-li-heading-to-ottawa/",
+     "angle": "Rapporte la victoire de James Li dans Scarborough North et la déclaration de la course par CTV.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LPIWCORRKZA4ZJH2WCJX2RF4VA.jpg?auth=d2436b1c8dbd0210d7c197f275d1bf86eea646ae40b5e389283e09236c3558e2&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals retain Scarborough North stronghold",
+      "claims": [],
+      "loaded": [
+       "stronghold"
+      ],
+      "sources": [
+       {
+        "name": "CTV News",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Liberals retained Scarborough North in Ontario byelection",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 26,
+      "left_out": [
+       "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+       "O'Donnell took the seat from the Conservatives",
+       "Byelections held Monday night in Ontario",
+       "O'Donnell had 44.5% of the vote with nearly all polls counted",
+       "Conservative candidate Kevin Davis had 34.5% of the vote",
+       "Independent Dave Carrol had 15.9% of the vote",
+       "O'Donnell is president of local chamber of commerce and financial planner",
+       "Byelection called after Conservative MP Larry Brock resigned in September",
+       "Brock won more than 52% of the vote in 2025 federal election",
+       "Brantford-Brant South has been a Conservative stronghold for nearly 20 years",
+       "Poilievre appointed Davis as candidate rather than holding local nomination contest",
+       "Carrol ran as independent after being passed over for nomination",
+       "Davis thanked Poilievre in concession speech",
+       "Davis said residents want relief from cost of groceries and housing",
+       "Davis said residents want federal government to crack down on crime",
+       "Davis said residents want immigration levels reflecting housing and healthcare capacity",
+       "O'Donnell was banking on Prime Minister Mark Carney's popularity",
+       "O'Donnell ran in 2025 general election, securing 41% of the vote",
+       "This was one of six federal byelections held Monday",
+       "Li acknowledged a shooting in the riding hours before polls closed",
+       "Prime Minister Mark Carney congratulated Li on X",
+       "Li faced four candidates in Scarborough North byelection",
+       "Scarborough North has been a Liberal stronghold since 2015",
+       "Li promised to fight alongside Carney for resident safety"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -2.73,
+       "Conservative Party of Canada": -1.71,
+       "Dave Carrol": 4.33
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -2.21,
+       "Conservative Party of Canada": 0.39,
+       "Dave Carrol": 1.79
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Élections partielles fédérales : doublé libéral en Ontario",
+     "link": "https://ici.radio-canada.ca/article/info/2305739/brantford-brant-sud-scarborough-nord-partielles",
+     "angle": "Sommaire en français du doublé libéral.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/joy-odonnell-brantford-brant-sud.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberal double in Ontario byelections",
+      "claims": [
+       "O'Donnell campaigned on Carney's popularity",
+       "O'Donnell benefited from division on the right",
+       "O'Donnell avoided saying what position she'd take if conservative voters' interests conflict with Ottawa"
+      ],
+      "loaded": [
+       "doublé",
+       "raflé",
+       "château fort",
+       "imposer",
+       "bastion",
+       "Aucune surprise"
+      ],
+      "sources": [
+       {
+        "name": "Mark Carney (X post)",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Joy O'Donnell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "James Li",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Toronto Police",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [
+       "CBC News"
+      ],
+      "sides_named": [
+       "Liberal Party of Canada"
+      ],
+      "lead_with": "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 21,
+      "left_out": [
+       "O'Donnell had 44.5% of the vote with nearly all polls counted",
+       "Conservative candidate Kevin Davis had 34.5% of the vote",
+       "Independent Dave Carrol had 15.9% of the vote",
+       "O'Donnell is president of local chamber of commerce and financial planner",
+       "Byelection called after Conservative MP Larry Brock resigned in September",
+       "Brock won more than 52% of the vote in 2025 federal election",
+       "Brantford-Brant South has been a Conservative stronghold for nearly 20 years",
+       "Davis thanked Poilievre in concession speech",
+       "Davis said residents want relief from cost of groceries and housing",
+       "Davis said residents want federal government to crack down on crime",
+       "Davis said residents want immigration levels reflecting housing and healthcare capacity",
+       "O'Donnell ran in 2025 general election, securing 41% of the vote",
+       "This was one of six federal byelections held Monday"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 3.61,
+       "Conservative Party of Canada": -6.37,
+       "Dave Carrol": 2.67
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 5.4,
+       "Conservative Party of Canada": -5.2,
+       "Dave Carrol": -0.2
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Brantford Expositor",
+     "author": "",
+     "title": "Joy O’Donnell leads local Liberals to federal election victory for first time since 2008",
+     "link": "https://www.brantfordexpositor.ca/news/joy-odonnell-leads-local-liberals-to-federal-election-victory-for-first-time-since-2008/",
+     "angle": "Souligne que la victoire est la première fédérale des libéraux locaux depuis 2008.",
+     "also_in": [],
+     "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/1210-br-joy-odonnell-.br_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "O'Donnell leads Liberals to first Brantford victory since 2008",
+      "claims": [
+       "Brantford-Brant South was considered most important of six byelections",
+       "It's unclear how O'Donnell's win will affect Poilievre's leadership"
+      ],
+      "loaded": [
+       "dominated",
+       "elated",
+       "swept"
+      ],
+      "sources": [
+       {
+        "name": "Joy O'Donnell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kevin Davis",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Mekayel Omier, U of T Young Liberals",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Arielle Kayabaga, Liberal MP",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "Conservative Party of Canada"
+      ],
+      "lead_with": "First time Liberals won Brantford-Brant South since 2008",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 22,
+      "left_out": [
+       "Liberals retained Scarborough North in Ontario byelection",
+       "James Li, former TDSB trustee, elected in Scarborough North",
+       "Byelections held Monday night in Ontario",
+       "O'Donnell had 44.5% of the vote with nearly all polls counted",
+       "Conservative candidate Kevin Davis had 34.5% of the vote",
+       "Independent Dave Carrol had 15.9% of the vote",
+       "Poilievre appointed Davis as candidate rather than holding local nomination contest",
+       "Carrol ran as independent after being passed over for nomination",
+       "Davis thanked Poilievre in concession speech",
+       "Davis said residents want relief from cost of groceries and housing",
+       "Davis said residents want federal government to crack down on crime",
+       "Davis said residents want immigration levels reflecting housing and healthcare capacity",
+       "Li acknowledged a shooting in the riding hours before polls closed",
+       "Prime Minister Mark Carney congratulated Li on X",
+       "Li faced four candidates in Scarborough North byelection",
+       "Scarborough North has been a Liberal stronghold since 2015",
+       "Li promised to fight alongside Carney for resident safety"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 0,
+       "Conservative Party of Canada": -2.37,
+       "Dave Carrol": 2.67
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 0.6,
+       "Conservative Party of Canada": -0.4,
+       "Dave Carrol": -0.2
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Cp newsalert liberals defeat conservatvies in brantford brant south byelection",
+     "link": "https://www.thestar.com/news/ontario/cp-newsalert-liberals-defeat-conservatvies-in-brantford-brant-south-byelection/article_dfba8c04-e018-53b3-86a4-0eae5983cf38.html",
+     "angle": "Brève sur la victoire libérale à Brantford-Brant-Sud.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals defeat Conservatives in Brantford-Brant South byelection",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 26,
+      "left_out": [
+       "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+       "O'Donnell took the seat from the Conservatives",
+       "Liberals retained Scarborough North in Ontario byelection",
+       "James Li, former TDSB trustee, elected in Scarborough North",
+       "Byelections held Monday night in Ontario",
+       "O'Donnell had 44.5% of the vote with nearly all polls counted",
+       "Conservative candidate Kevin Davis had 34.5% of the vote",
+       "Independent Dave Carrol had 15.9% of the vote",
+       "O'Donnell is president of local chamber of commerce and financial planner",
+       "Byelection called after Conservative MP Larry Brock resigned in September",
+       "Brock won more than 52% of the vote in 2025 federal election",
+       "Brantford-Brant South has been a Conservative stronghold for nearly 20 years",
+       "Poilievre appointed Davis as candidate rather than holding local nomination contest",
+       "Carrol ran as independent after being passed over for nomination",
+       "Davis thanked Poilievre in concession speech",
+       "Davis said residents want relief from cost of groceries and housing",
+       "Davis said residents want federal government to crack down on crime",
+       "Davis said residents want immigration levels reflecting housing and healthcare capacity",
+       "O'Donnell was banking on Prime Minister Mark Carney's popularity",
+       "O'Donnell ran in 2025 general election, securing 41% of the vote",
+       "This was one of six federal byelections held Monday",
+       "Li acknowledged a shooting in the riding hours before polls closed",
+       "Prime Minister Mark Carney congratulated Li on X",
+       "Li faced four candidates in Scarborough North byelection",
+       "Scarborough North has been a Liberal stronghold since 2015",
+       "Li promised to fight alongside Carney for resident safety"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -4.06,
+       "Conservative Party of Canada": -1.04,
+       "Dave Carrol": 5.0
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -3.8,
+       "Conservative Party of Canada": 1.2,
+       "Dave Carrol": 2.6
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Liberal candidate Joy O'Donnell won the Brantford-Brant South byelection",
+     "lead_agree": 4,
+     "lead_of": 6,
+     "shared": 26,
+     "left_out": [
+      "O'Donnell had 44.5% of the vote with nearly all polls counted",
+      "Conservative candidate Kevin Davis had 34.5% of the vote",
+      "Independent Dave Carrol had 15.9% of the vote",
+      "O'Donnell is president of local chamber of commerce and financial planner",
+      "Byelection called after Conservative MP Larry Brock resigned in September",
+      "Brock won more than 52% of the vote in 2025 federal election",
+      "Brantford-Brant South has been a Conservative stronghold for nearly 20 years",
+      "Poilievre appointed Davis as candidate rather than holding local nomination contest",
+      "Carrol ran as independent after being passed over for nomination",
+      "Davis thanked Poilievre in concession speech",
+      "Davis said residents want relief from cost of groceries and housing",
+      "Davis said residents want federal government to crack down on crime",
+      "Davis said residents want immigration levels reflecting housing and healthcare capacity",
+      "O'Donnell was banking on Prime Minister Mark Carney's popularity",
+      "O'Donnell ran in 2025 general election, securing 41% of the vote",
+      "This was one of six federal byelections held Monday",
+      "Li acknowledged a shooting in the riding hours before polls closed",
+      "Prime Minister Mark Carney congratulated Li on X",
+      "Li faced four candidates in Scarborough North byelection",
+      "Scarborough North has been a Liberal stronghold since 2015",
+      "Li promised to fight alongside Carney for resident safety"
+     ],
+     "tilt": {
+      "Liberal Party of Canada": -1.39,
+      "Conservative Party of Canada": -2.37,
+      "Dave Carrol": 3.67
+     },
+     "tilt_rel": {
+      "Liberal Party of Canada": -0.5,
+      "Conservative Party of Canada": -0.33,
+      "Dave Carrol": 0.83
+     }
+    },
+    "only": [
+     {
+      "fact": "O'Donnell stood to gain from a centre-right vote split",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Dave Carrol had been seeking nomination and was endorsed by Brock",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Brantford is among most vulnerable Canadian cities to American tariffs",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Conservative party directed negative campaign messaging at Carrol",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Conservative party sent letter saying 'A vote for Carrol is a vote for the Liberal'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Carrol said his campaign brought questions about democracy into national conversation",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Conservatives had lost all six byelections held before Monday",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Brantford-Brant South byelection was considered most important of six",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "It was unclear how O'Donnell's win would affect Poilievre's leadership",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "O'Donnell earned 27,032 votes in 2025, placing second to Brock",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "Brock won re-election in 2025 with 34,501 votes",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "O'Donnell served as director of Grand Erie Public Health Board",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "O'Donnell is a member of Rotary Club of Brantford",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "O'Donnell said her campaign was boosted by Carney's popularity",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "James Li has 72% of vote in Scarborough North with almost all polls reporting",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Shaun Chen resigned after injuries left him with significant health issues",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Chen has since been elected to represent Scarborough North at municipal level",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Liberals picked up seat in Saint-Hyacinthe–Bagot–Acton in Quebec",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Liberals had not won Saint-Hyacinthe–Bagot–Acton since 1984",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Conservatives retained seat in Saskatchewan's Yorkton-Mellville",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "NDP held Rosemont–La Petite-Patrie and Laurier–Sainte-Marie in Quebec",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "First time Liberals won Brantford-Brant South since 2008",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "Li won Scarborough North easily against Conservative, NDP, Green, and centrist candidates",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Shooting near Finch East and Sandhurst Circle forced temporary closure of a polling station",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A man was shot and hospitalized in indeterminate condition",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "O'Donnell avoided saying what position she'd take if conservative voters' interests conflict with Ottawa",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Carrol had support of two former Conservative MPs in seeking open nomination",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Li has MBA from Schulich School of Business and is a CPA",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Li has eight years experience as school trustee in Toronto",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Liberals won Scarborough-Sud-Ouest and University-Rosedale in April, Beaches-East York in August",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mekayel Omier, U of T Young Liberals member, campaigned in Brantford",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "Liberal MP Arielle Kayabaga said people are happy with Prime Minister's agenda",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "Julie Simmons, U of Guelph political science professor, said O'Donnell win shows Carney is popular",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Carrie Hill voted motivated by concerns over Bill C-39 and impact on Indigenous communities",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "O'Donnell celebrated win at Piper Arms pub in Brantford",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Davis served as Brantford mayor for eight years",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Carrol was a longtime Conservative party volunteer and pastor",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Poilievre spent considerable time campaigning in the riding",
+      "outlets": [
+       "Brantford Expositor"
+      ]
+     },
+     {
+      "fact": "O'Donnell promised to represent all citizens including conservative-leaning voters",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Li arrived in Canada in 1996",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Liberal Party of Canada",
+     "Conservative Party of Canada",
+     "Independent candidate Dave Carrol"
+    ],
+    "field_tilt": {
+     "Conservative Party of Canada": -2.04,
+     "Dave Carrol": 2.84,
+     "Liberal Party of Canada": -0.83
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "hamilton-niagara",
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Hamilton : pause du transport, taxe sur logements vacants, conseil de police",
+   "summary": "Des conseillers municipaux de Hamilton se sont réunis mercredi pour discuter d'un vote visant à suspendre l'expansion du service de bus HSR Next, d'une motion pour dissoudre le comité citoyen qui nomme des résidents au Hamilton Police Services Board, et d'une motion pour abroger la taxe municipale sur les logements vacants. Des groupes de plaidoyer ont exhorté les résidents à y assister.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Justin Chandler",
+     "title": "Changes to transit plan, vacant unit tax, police board all on agenda of hefty council meeting this week",
+     "link": "https://www.cbc.ca/news/canada/hamilton/hamilton-city-council-december-9-lookahead-9.7451411?cmp=rss",
+     "angle": "Détaille l'ordre du jour complet du conseil, y compris la pause du transport, l'abrogation de la taxe sur logements vacants et les changements au conseil de police.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/4041e8e3-f0b0-4d9e-92bc-7a1da75477af,1796678837526/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4240%2C2385%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Hefty council agenda with transit, housing, tax, police items.",
+      "claims": [
+       "The items represent reversals of initiatives from the last term of council.",
+       "The last-minute motion meant the public could not delegate to councillors."
+      ],
+      "loaded": [
+       "hefty",
+       "vexed",
+       "public outcry"
+      ],
+      "sources": [
+       {
+        "name": "Coun. Mike Spadafora",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Mayor Keanin Loomis",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Coun. Matt Francis",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Coun. Fred Bennink",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Dr. Anjali Menezes",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Hamilton Anti-Racism Resource Centre",
+        "primary": false,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Hamilton councillors seeking policy reversals",
+       "Advocacy groups and residents opposing the changes"
+      ],
+      "lead_with": "Hamilton city councillors met Wednesday to discuss multiple agenda items.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Hamilton City Council": -1.5,
+       "Hamilton advocacy groups": 1.5
+      },
+      "tilt_rel": {
+       "Hamilton City Council": -0.75,
+       "Hamilton advocacy groups": 0.75
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Aura Carreño Rosas",
+     "title": "Hamilton groups urge residents to 'fill the council chambers' ahead of HSR Next vote",
+     "link": "https://www.cbc.ca/news/canada/hamilton/hsr-next-hamilton-groups-9.7451273?cmp=rss",
+     "angle": "Traite des groupes de plaidoyer qui exhortent les résidents à remplir la salle du conseil avant le vote sur HSR Next.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3de5e8d1-2cd6-48a0-84f0-6924b5c921b0,1763042199326/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C55%2C1223%2C687%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Groups urge residents to attend council ahead of HSR vote.",
+      "claims": [
+       "The last-minute motion meant the public could not delegate to councillors."
+      ],
+      "loaded": [
+       "controversy"
+      ],
+      "sources": [
+       {
+        "name": "Marc Davignon (ACORN)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Environment Hamilton",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "ACORN",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Nancy Purser (city director of transit)",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Coun. Mike Spadafora",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Green Venture",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Brad Clark (former city councillor)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Hamilton & District Labour Council",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Hamilton 350",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Hamilton councillors seeking policy reversals",
+       "Advocacy groups and residents opposing the changes"
+      ],
+      "lead_with": "Advocacy groups urged residents to attend council.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [
+       "A motion seeks to repeal the city's vacant unit tax."
+      ],
+      "tilt": {
+       "Hamilton City Council": -1.0,
+       "Hamilton advocacy groups": 1.0
+      },
+      "tilt_rel": {
+       "Hamilton City Council": 0.0,
+       "Hamilton advocacy groups": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Hamilton council moves to repeal vacant unit tax",
+     "link": "https://www.thespec.com/news/council/hamilton-council-moves-to-repeal-vacant-unit-tax/article_1762de5e-430e-5c89-9331-7bf3f84108fd.html",
+     "angle": "Rapporte que le conseil a adopté une motion pour abroger la taxe sur logements vacants.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Council moves to repeal the vacant unit tax.",
+      "claims": [
+       "The tax was meant to encourage owners to fill or sell empty properties amid a housing crisis."
+      ],
+      "loaded": [
+       "predatory",
+       "insurmountable",
+       "scratch and claw"
+      ],
+      "sources": [
+       {
+        "name": "Coun. Jonathan Stathakos",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Coun. Matt Francis",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Coun. Cameron Kroetsch",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Clayton Pereira (city director of revenue services)",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Hamilton councillors seeking policy reversals",
+       "Advocacy groups and residents opposing the changes"
+      ],
+      "lead_with": "A motion seeks to repeal the city's vacant unit tax.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 5,
+      "left_out": [
+       "Council will vote to pause the HSR Next bus service expansion.",
+       "The HSR Next pause motion was a last-minute motion; the public could not delegate beforehand.",
+       "HSR Next is a seven-year plan to improve bus service across the city.",
+       "Coun. Spadafora said the pause would not cut jobs, service, or routes.",
+       "Spadafora cited affordability and concerns over the 2027 budget as reasons for the pause."
+      ],
+      "tilt": {
+       "Hamilton City Council": -0.5,
+       "Hamilton advocacy groups": 0.5
+      },
+      "tilt_rel": {
+       "Hamilton City Council": 0.75,
+       "Hamilton advocacy groups": -0.75
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Hamilton city councillors met Wednesday to discuss multiple agenda items.",
+     "lead_agree": 1,
+     "lead_of": 3,
+     "shared": 6,
+     "left_out": [
+      "The HSR Next pause motion was a last-minute motion; the public could not delegate beforehand.",
+      "HSR Next is a seven-year plan to improve bus service across the city.",
+      "Coun. Spadafora said the pause would not cut jobs, service, or routes.",
+      "Spadafora cited affordability and concerns over the 2027 budget as reasons for the pause."
+     ],
+     "tilt": {
+      "Hamilton City Council": 0,
+      "Hamilton advocacy groups": 0
+     },
+     "tilt_rel": {
+      "Hamilton City Council": 1.0,
+      "Hamilton advocacy groups": -1.0
+     }
+    },
+    "only": [
+     {
+      "fact": "Hamilton city councillors met Wednesday to discuss multiple agenda items.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A motion seeks to disband the citizen committee that appoints residents to the police services board.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Advocacy groups urged residents to attend council.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Eleven councillors voted for the HSR Next pause at the Nov. 30 committee meeting.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "About 110 people submitted comments to Wednesday's meeting on the transit decision.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Over 300 people had submitted correspondence by Monday afternoon.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Environment Hamilton and ACORN called the move 'undemocratic and anti-transit.'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "HSR Next promises a 55% increase in service hours, 450 new full-time jobs, and a $56-million cost increase.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nancy Purser said HSR Next addresses growth, aging population, and equity-deserving areas.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Three councillors opposed the motion at the Nov. 30 committee meeting.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Mayor Loomis said he takes concerns about the pause seriously.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Coun. Francis moved a motion to discontinue an affordable housing development in a Stoney Creek parking lot.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The development would mean losing 57 of 162 parking spots, adding back 30.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "City staff said the parking lot was at most 80% full on four weekdays monitored.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Coun. Bennink is moving a motion to disband the police services board selection committee.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The newer selection committee was established in response to community feedback, including from the Hamilton Anti-Racism Resource Centre.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Dr. Anjali Menezes resigned from the police board in June, calling for it to be dissolved.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bennink was a citizen appointee on the board before resigning in 2023 and rejoined as a provincial appointee.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The citizen position on the police board is currently vacant.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "New Ward 9 councillor Jonathan Stathakos put forward a motion to repeal the vacant unit tax.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "The tax was meant to encourage owners to fill or sell empty properties amid a housing crisis.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Net proceeds from the tax are reserved for affordable housing.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Critics argue there is no evidence the tax has affected housing.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Critics question the tax's true financial impact.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Roughly 178,000 eligible owners must file occupancy declarations.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Proponents say the tax is generating revenue for the city.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Proponents say more time is needed to track the tax's efficacy.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "The tax was most recently approved by the previous council in August.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Staff forecasted about $7.94 million in net proceeds for 2024, with $6.3 million collected.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "For 2025, staff forecasted about $9.1 million in net proceeds.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Stathakos's motion notes payments are not tracked separately, making breakdown difficult.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Coun. Francis said there is no proof the tax has freed up housing.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Francis said residents who owe both vacant unit tax and arrears cannot get a breakdown.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Francis said seniors called him in tears because money was automatically deducted for groceries.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Stathakos said his biggest concern is the impact on young families in Upper Stoney Creek.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Stathakos called the problems with the tax 'insurmountable.'",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Coun. Kroetsch said the tax generates revenue and covers staff needed to run the program.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Kroetsch questioned claims in the motion and noted the agenda was released late Friday.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Kroetsch believes the pushback boils down to wanting to get rid of a tax because it's a tax.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Council previously voted to waive the $500 late appeal fee for some residents.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Kroetsch said he'd like to see the motion deferred for further discussion.",
+      "outlets": [
+       "Hamilton Spectator"
+      ]
+     },
+     {
+      "fact": "Spadafora's motion would pause the program for two years and seek alternative funding.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Purser said the motion's wording could mean fare increases or moving services from lower-demand areas.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Green Venture said the pause costs two lost years of better service and higher catch-up costs.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Former councillor Brad Clark said council can still refer the item back for public consultation.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Hamilton councillors seeking policy reversals",
+     "Advocacy groups and residents opposing the changes"
+    ],
+    "field_tilt": {
+     "Hamilton City Council": -1.0,
+     "Hamilton advocacy groups": 1.0
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Des impayés croissants sur des hypothèques à risque à Toronto",
+   "summary": "Les impayés d'hypothèques privées augmentent rapidement dans les régions de Toronto et de Hamilton, selon The Globe and Mail.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Shane Dingman",
+     "title": "Toronto has a growing pocket of risky mortgages with overdue payments",
+     "link": "https://www.theglobeandmail.com/business/article-toronto-has-a-growing-pocket-of-risky-mortgages-with-overdue-payments/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/M2EE5X3RSNF4NL4EAOC52E7TLM.JPG?auth=fdac4fb446d489cb863e7282e9c4979cb0fb3d1b618a7b520a7327095fa9d4eb&smart=true&width=7338&height=4892",
+     "image_credit": "Chris Young"
+    }
+   ],
+   "regions": [
+    "toronto",
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un espace vert pavé aux chutes Niagara suscite la controverse",
+   "summary": "Un espace vert près des chutes Niagara a été pavé pour accueillir une attraction fondée sur la saga Avatar de James Cameron, ce qui a suscité le mécontentement du public.",
+   "articles": [
+    {
+     "outlet": "Toronto Sun",
+     "author": "Brian Towie",
+     "title": "Paved over Niagara Falls greenspace draws backlash",
+     "link": "https://torontosun.com/news/provincial/paved-over-niagara-falls-greenspace-draws-backlash",
+     "angle": "",
+     "also_in": [],
+     "image": "https://smartcdn.gprod.postmedia.digital/torontosun/wp-content/uploads/2026/12/5.Niagara-Falls-and-Table-Rock-Centre-perspective-credit-Niagar.jpg?quality=100&strip=all",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "L'UEO innocent un policier de Niagara après les blessures d'un suspect SIU",
+   "summary": "L'Unité spéciale des enquêtes sur les faits policiers (UEO) a innocenté un policier de la Police régionale de Niagara Niagara Regional Police Service d'une faute criminelle après qu'un suspect dans une affaire de meurtre a été grièvement blessé alors qu'il était arrêté l'été dernier à St. Catharines.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Kayla McLean",
+     "title": "SIU clears Niagara police officer after homicide suspect injured during arrest in St. Catharines",
+     "link": "https://www.cbc.ca/news/canada/hamilton/siu-clears-niagara-police-officer-after-homicide-suspect-injured-during-arrest-in-st-catharines-9.7451262?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7327786,1726750967000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C375%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Une campagne pour préserver une école de 1859 à Jordan",
+   "summary": "Une campagne a été lancée pour préserver une école de 1859 à Jordan, dans la région de Niagara, selon le Hamilton Spectator.",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Campaign launched to preserve 1859 schoolhouse in jordan niagara",
+     "link": "https://www.thespec.com/news/niagara-region/campaign-launched-to-preserve-1859-schoolhouse-in-jordan-niagara/article_631f7cad-34d6-5801-8caf-da688bff7900.html",
+     "angle": "",
+     "also_in": [
+      "St. Catharines Standard"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Poursuite sur un biodigésteur à Grimsby, peut-être jusqu'en 2028",
+   "summary": "Une poursuite au sujet d'un biodigésteur à Grimsby ne pourrait pas être entendue en cour avant 2028, selon le Hamilton Spectator.",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Grimsby biodigester lawsuit may not see court until 2028",
+     "link": "https://www.thespec.com/news/niagara-region/grimsby-biodigester-lawsuit-may-not-see-court-until-2028/article_3f7bad7e-4290-5194-a2ef-a27ece2a5d07.html",
+     "angle": "",
+     "also_in": [
+      "St. Catharines Standard"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Mise à jour sur Brantford Downtown Revitalization Project",
+   "summary": "Le Brantford Expositor fait état de la plus récente mise à jour du Brantford Downtown Revitalization Project.",
+   "articles": [
+    {
+     "outlet": "Brantford Expositor",
+     "author": "",
+     "title": "Brantford Downtown Revitalization Project update",
+     "link": "https://www.brantfordexpositor.ca/news/brantford-downtown-revitalization-project-update/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/10/1103-br-traffic-flow-3.br_.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Une clinique de traitement du VIH Positive Living ouvre à Niagara",
+   "summary": "Le St. Catharines Standard fait état d'une clinique de traitement du VIH Positive Living à Niagara.",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Positive living hiv treatment clinic niagara",
+     "link": "https://www.stcatharinesstandard.ca/news/niagara-region/positive-living-hiv-treatment-clinic-niagara/article_31f0cc82-6786-5c86-9a6f-aa0ea20adec0.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Réforme électorale à Niagara Falls",
+   "summary": "Le St. Catharines Standard fait état de la réforme électorale à Niagara Falls.",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Niagara falls electoral reform",
+     "link": "https://www.stcatharinesstandard.ca/news/council/niagara-falls-electoral-reform/article_e251aa4b-5a69-5106-a963-f2512fa93140.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Un drapeau palestinien à Niagara Falls",
+   "summary": "Le St. Catharines Standard fait état de la présence d'un drapeau palestinien à Niagara Falls.",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Niagara falls palestinian flag",
+     "link": "https://www.stcatharinesstandard.ca/news/council/niagara-falls-palestinian-flag/article_5b8a30a0-e54f-5546-8bb8-3096644e921c.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  }
+ ]
+}

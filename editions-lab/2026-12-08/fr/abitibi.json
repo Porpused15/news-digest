@@ -1,0 +1,147 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "abitibi",
+ "name": "Abitibi-Témiscamingue & Nord-du-Québec",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Winneway transporte le dossier des services policiers devant les tribunaux",
+   "summary": "La communauté de Winneway porte devant les tribunaux la question des services policiers. Les policiers de la SQ doivent parcourir environ 100 km pour se rendre dans cette communauté.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Services policiers : Winneway transporte le dossier devant les tribunaux",
+     "link": "https://ici.radio-canada.ca/article/info/2305595/winneway-police-securite-justice",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/steeve-mathias-loing-point.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "L'Abitibi-Témiscamingue vise un modèle mondial de régénération des territoires",
+   "summary": "Le Pôle d'innovation régénérative, à Rouyn-Noranda, cite en exemple la réhabilitation du lac Osisko dans le cadre de la démarche de régénération des territoires en Abitibi-Témiscamingue.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’Abitibi-Témiscamingue veut devenir un modèle mondial de régénération des territoires",
+     "link": "https://ici.radio-canada.ca/article/info/2305384/pole-innovation-lac-osisko-rouyn",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/so2-rouyn-noranda-fonderie-horne-lac-osisko.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Transport scolaire et cours annulés dans plusieurs écoles de l'Abitibi",
+   "summary": "Les cours sont annulés pour la journée dans les écoles des CSS Harricana et CSS Lac-Abitibi en raison de l'annulation du transport scolaire.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le transport scolaire est annulé pour la journée dans plusieurs écoles de l’Abitibi",
+     "link": "https://ici.radio-canada.ca/article/info/2305454/autobus-eleves-ecoles-lac-abitibi-harricana",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/arret-autobus-scolaire-jaune-neige-hiver.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Rappel d'un produit de Fromage au village contaminé potentiellement",
+   "summary": "Le fromage Fleurs d'ail de Fromage au village fait l'objet d'un rappel car il pourrait être contaminé par la bactérie Listeria monocytogenes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un produit de Fromage au village fait l’objet d’un rappel",
+     "link": "https://ici.radio-canada.ca/article/info/2305483/bacterie-listeria-fromage-ail-lorrainville-inspection",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fromage-au-village-lorrainville.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Facture d'environ 25 000 $ pour la distillerie Alpha Tango",
+   "summary": "Les propriétaires de la distillerie Alpha Tango de Val-d'Or ont reçu une facture d'environ 25 000 $ en lien avec la réforme de la collecte sélective, en attendant la mise en place de la consigne des bouteilles en verre. Ce type de facture fait réagir plusieurs entreprises dans la province.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Alpha Tango : une facture « salée » en attendant la consigne des bouteilles en verre",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/des-matins-en-or/segments/rattrapage/2549190/factures-salees-pour-distilleries",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alpha-tango-val-dor-affaires-economie-distilleries-daniel-corriveau-alex-gaudreault.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Sarah Aloupa réélue présidente de Kativik Ilisarniliriniq",
+   "summary": "Sarah Aloupa a été réélue présidente de la commission scolaire du Nunavik, Kativik Ilisarniliriniq, lors de la première réunion de son conseil de commissaires nouvellement élu. Les commissaires l'ont réélue pour un mandat de trois ans lors de cette réunion tenue à Montréal.",
+   "articles": [
+    {
+     "outlet": "Nunatsiaq News",
+     "author": "Dominique Gené - Local Journalism Initiative Reporter",
+     "title": "Sarah Aloupa re-elected president of Kativik Ilisarniliriniq",
+     "link": "https://nunatsiaq.com/stories/article/sarah-aloupa-re-elected-president-of-kativik-ilisarniliriniq/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  }
+ ]
+}

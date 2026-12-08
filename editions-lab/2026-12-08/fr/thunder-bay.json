@@ -1,0 +1,380 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "thunder-bay",
+ "name": "Thunder Bay & Northwestern Ontario",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Logement",
+   "headline": "L'itinérance à Thunder Bay atteint un sommet avec 729 personnes recensées",
+   "summary": "Un recensement ponctuel du Lakehead Social Planning Council a relevé 729 personnes experiencing homelessness à Thunder Bay, une hausse de 12 % par rapport à 2025. Le conseil espère que le rapport pourra servir à plaider pour plus de ressources.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sarah Law",
+     "title": "Over 700 known to be experiencing homelessness in Thunder Bay, Ont., 12% rise over 2025: report",
+     "link": "https://www.cbc.ca/news/canada/thunder-bay/thunder-bay-point-in-time-count-9.7451462?cmp=rss",
+     "angle": "Comprend des réactions locales, dont celle d'un couple qui peine à se loger depuis l'incendie de sa maison.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/fff947db-43bb-43a2-963d-993db83b6f09,1796676291540/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C600%2C5760%2C3240%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Rising homelessness count, framed through two affected individuals.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Lakehead Social Planning Council",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Bonnie Krysowaty, LSPC director of community projects and initiatives",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Ruby Mitchell",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Miles Krezonski",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Brendan Carlin, Shelter House executive director",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "729 people were counted as experiencing homelessness in Thunder Bay.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "TBNewsWatch",
+     "author": "TBT News Staff",
+     "title": "VIDEO: Thunder Bay homelessness reaches record high in latest count",
+     "link": "https://www.tbnewswatch.com/tbt-news-stories/video-thunder-bay-homelessness-reaches-record-high-in-latest-count-13104647",
+     "angle": "Reportage vidéo sur le recensement à un sommet historique.",
+     "also_in": [],
+     "image": "https://i.ytimg.com/vi/b7whHpjzQiw/0.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Record-high homelessness count in Thunder Bay.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Lakehead Social Planning Council",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "729 people were counted as experiencing homelessness in Thunder Bay.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "729 people were counted as experiencing homelessness in Thunder Bay.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "The count represents a 12 per cent increase over the previous year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The count was conducted on Oct. 15.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The council hopes the report can be used to advocate for more resources.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Thunder Bay has the highest opioid-related death rate in Ontario.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ruby Mitchell and Miles Krezonski's home burned down about two years ago.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Mitchell and Krezonski have been staying in emergency shelters while seeking addiction treatment.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Mitchell says they have applied repeatedly but their names are not on housing wait-lists.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "This year's count focused on where people were staying; in-depth counts occur every three years.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Shelter House in Thunder Bay offers 71 emergency shelter beds.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Shelter House has been at maximum capacity for the last six months.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Thunder Bay is a hub for surrounding communities with a high transient population.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "LSPC plans to present the count to city council on Dec. 15.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Homelessness in Thunder Bay has reached a record high.",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Victoria Avenue rouvre au passage de l'ancien site du centre d'achat Victoriaville",
+   "summary": "Le secteur de Victoria Avenue entre Archibald Street N et Brodie Street N, où se dressait autrefois le centre d'achat Victoriaville, a officiellement rouvert à la circulation après la démolition du centre d'achat et les travaux routiers qui ont suivi.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Matt Prokopchuk",
+     "title": "Hope and excitement: Stretch of Victoria Ave officially opens",
+     "link": "https://www.tbnewswatch.com/local-news/hope-and-excitement-stretch-of-victoria-ave-officially-opens-13103047",
+     "angle": "Détaille l'ouverture officielle et les travaux routiers ayant mené à la réouverture.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/victoria-avenue-reopens/victoria-avenue-open-3.jpg;w=960",
+     "image_credit": "Clint Fleury"
+    },
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Max Silverstein",
+     "title": "VIDEO: Victoria Avenue reopens to traffic through former Victoriaville Mall site",
+     "link": "https://www.tbnewswatch.com/tbt-news-stories/video-victoria-avenue-reopens-to-traffic-through-former-victoriaville-mall-site-13104650",
+     "angle": "Reportage vidéo sur la réouverture.",
+     "also_in": [],
+     "image": "https://i.ytimg.com/vi/YjySU3hnJEE/0.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Thunder Bay bonifie la cybersécurité alors que les services passent en ligne",
+   "summary": "Alors que Thunder Bay transfère davantage de services municipaux sur des plateformes numériques, les responsables de la ville intensifient leurs efforts pour protéger les renseignements des résidents contre les cybermenaces. Un expert en cybersécurité met en garde : les municipalités font face à des cyberattaques inévitables, et la question n'est pas de savoir si, mais quand.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Jessah Clement",
+     "title": "VIDEO: Thunder Bay enhances cyber security measures as municipal services move online",
+     "link": "https://www.tbnewswatch.com/tbt-news-stories/video-thunder-bay-enhances-cyber-security-measures-as-municipal-services-move-online-13104643",
+     "angle": "Traite des mesures précises prises par la ville pour renforcer la cybersécurité.",
+     "also_in": [],
+     "image": "https://i.ytimg.com/vi/cbj65OqyXMo/0.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Clint Fleury, Local Journalism Initiative Reporter",
+     "title": "Expert warns municipalities face inevitable cyber threats",
+     "link": "https://www.tbnewswatch.com/local-journalism-initiative-lji/expert-warns-municipalities-face-inevitable-cyber-threats-13102906",
+     "angle": "Présente la mise en garde d'un expert sur le caractère inévitable des cyberattaques visant les municipalités.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2025/january/data-breach/data-breach.jpg;w=960",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Thunder Bay propose une refonte de la gestion de ses fonds de réserve",
+   "summary": "Le Finance Standing Committee de Thunder Bay examinera une proposition visant à transformer la façon dont la ville gère ses fonds de réserve destinés à des projets futurs.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "TBT News Staff",
+     "title": "VIDEO: Thunder Bay proposes changes to reserve fund management",
+     "link": "https://www.tbnewswatch.com/tbt-news-stories/video-thunder-bay-proposes-changes-to-reserve-fund-management-13104633",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.ytimg.com/vi/pF_JcLMVM30/0.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La ville élabore un indice des prix municipal pour suivre la hausse",
+   "summary": "Des employés municipaux ont mis au point un calcul d'inflation proposé pour suivre la hausse des coûts. Le premier comité permanent des finances et de l'administration de ce mandat du conseil donnera son rétroaction sur l'indice proposé.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Clint Fleury, Local Journalism Initiative Reporter",
+     "title": "City staff develops municipal price index to track rising costs",
+     "link": "https://www.tbnewswatch.com/local-journalism-initiative-lji/city-staff-develops-municipal-price-index-to-track-rising-costs-13103580",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/city-hall/city-hall-dec-4-2026.jpg;w=960",
+     "image_credit": "Clint Fleury"
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "La police de Thunder Bay recherche une adolescente disparue de 13 ans",
+   "summary": "La police de Thunder Bay recherche Kasey Charlie, 13 ans, qui a été vue pour la dernière fois dans le secteur des rues Arthur et Edward le vendredi 4 décembre, vers 16 h 45.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Newswatch Staff",
+     "title": "City police seek missing 13-year-old",
+     "link": "https://www.tbnewswatch.com/local-news/city-police-seek-missing-13-year-old-13103203",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/kasey-charlie-missing/kasey-charlie-1.jpeg;w=960",
+     "image_credit": "Thunder Bay Police Service/supplied photo"
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "La flambée des prix des aliments épuise les banques alimentaires rurales",
+   "summary": "Selon Food Banks Canada, le recours aux banques alimentaires a augmenté de plus de 115 % depuis 2019, avec plus de 2,3 millions de visites par mois. La flambée des prix des aliments exerce une pression supplémentaire sur les banques alimentaires rurales.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Carl Clutchey, Local Journalism Initiative Reporter",
+     "title": "High food prices put strain on rural food banks",
+     "link": "https://www.tbnewswatch.com/local-news/high-food-prices-put-strain-on-rural-food-banks-13102709",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2021/december/food-bank-one.JPG;w=960",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Thunder Bay centralise ses services aux résidents dans un guichet unique",
+   "summary": "Un nouveau guichet unique à Thunder Bay permettra d'accéder aux services et renseignements municipaux non urgents.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Thunder Bay centralise ses services aux résidents",
+     "link": "https://ici.radio-canada.ca/article/info/2305523/thunder-bay-services-municipaux-guichet-unique-lancement",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hotel-ville-thunder-bay-25991.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  }
+ ]
+}

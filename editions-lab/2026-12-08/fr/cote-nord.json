@@ -1,0 +1,107 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "cote-nord",
+ "name": "Côte-Nord",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Rivière-au-Tonnerre sous administration provisoire après des démissions",
+   "summary": "Après une vague de démissions, le conseil municipal de Rivière-au-Tonnerre n'a plus le quorum requis. La Commission municipale du Québec le remplace temporairement.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Rivière-au-Tonnerre sous administration provisoire après une vague de démissions",
+     "link": "https://ici.radio-canada.ca/article/info/2305655/demission-administration-provisoire-maire-conseiller",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/imagerie/16x9/riviere-au-tonnerre-sheldrake-cote-nord-hiver.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Il y a 30 ans, la route 138 arrivait à Natashquan",
+   "summary": "Le 7 décembre 2026 marque le 30e anniversaire de l'ouverture officielle de la route 138 jusqu'à Natashquan. Jusqu'en 1996, les villages d'Aguanish, Natashquan et Nutashkuan vivaient coupés du reste de la région.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Il y a 30 ans, la route 138 arrivait à Natashquan",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18123/histoire-natashquan-30-ans-route-138",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/imagerie/16x9/en-bref-route-138-natashquan-prolongement-anniversaire-30-ans.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Tempête hivernale : conseil municipal de Sept-Îles reporté",
+   "summary": "La séance du conseil municipal de Sept-Îles a été reportée en raison d'une tempête hivernale. Presque toutes les écoles primaires et secondaires de la région sont touchées, sauf à l'est et au nord.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Tempête hivernale : la séance du conseil municipal de Sept-Îles reportée",
+     "link": "https://ici.radio-canada.ca/article/info/2305461/tempete-neige-ecole-cote-nord",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/imagerie/16x9/neige-sept-iles-tempete-67622.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Sébastien L'Écuyer élu préfet en Minganie",
+   "summary": "Sébastien L'Écuyer a remporté l'élection de préfet de la Minganie avec 736 voix, contre 519 pour l'ancienne députée Lorraine Richard.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Sébastien L’Écuyer est élu préfet en Minganie",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/bonjour-la-cote/segments/rattrapage/2549047/sebastien-lecuyer-elu-prefet-en-minganie",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sebastien-lecuyer-maire-baie-johan-beetz.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  }
+ ]
+}

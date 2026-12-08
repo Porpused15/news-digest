@@ -1,0 +1,301 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "nt",
+ "name": "Northwest Territories",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Inuvik Gas demande une pause dans la plainte tarifaire pour des discussions",
+   "summary": "Inuvik Gas demande au Public Utilities Board du temps pour mener des discussions avec la Town of Inuvik au sujet d'une plainte concernant la récente hausse des tarifs de gaz naturel de l'entreprise. L'entreprise dit être déjà en pourparlers avec la ville pour régler la plainte.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "Inuvik Gas asks for pause in rate complaint for talks with town",
+     "link": "https://cabinradio.ca/325344/news/beaufort-delta/inuvik/inuvik-gas-asks-for-pause-in-rate-complaint-for-talks-with-town/",
+     "angle": "Rapporte la demande formelle auprès de l'office réglementaire d'un pause dans le processus de plainte.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Inuvik Gas asks for pause in rate complaint.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Inuvik Gas",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Inuvik Gas"
+      ],
+      "lead_with": "Inuvik Gas asked the Public Utilities Board to pause its complaint procedure.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Inuvik Gas Ltd.": 1.0,
+       "Town of Inuvik": -1.0
+      },
+      "tilt_rel": {
+       "Inuvik Gas Ltd.": 0.5,
+       "Town of Inuvik": -0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Inuvik Gas, town in talks over complaint about rate hike",
+     "link": "https://www.cbc.ca/news/canada/north/inuvik-gas-town-in-talks-over-complaint-about-rate-hike-9.7451222?cmp=rss",
+     "angle": "Confirme que les discussions entre l'entreprise et la ville sont déjà en cours.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6949798,1784302290944/full/max/0/default.jpg?im=Crop%2Crect%3D%2885%2C0%2C1619%2C910%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Inuvik Gas and town in talks over rate hike complaint.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Robin Gaskell",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Peter Clarkson",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Northwest Territories Public Utilities Board",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Inuvik Gas",
+       "Town of Inuvik"
+      ],
+      "lead_with": "The pause request is to allow settlement discussions with the Town of Inuvik.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Inuvik Gas Ltd.": 0.5,
+       "Town of Inuvik": -0.5
+      },
+      "tilt_rel": {
+       "Inuvik Gas Ltd.": -0.5,
+       "Town of Inuvik": 0.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Inuvik Gas asked the Public Utilities Board to pause its complaint procedure.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 3,
+     "left_out": [],
+     "tilt": {
+      "Inuvik Gas Ltd.": 1.0,
+      "Town of Inuvik": -1.0
+     },
+     "tilt_rel": {
+      "Inuvik Gas Ltd.": 0.25,
+      "Town of Inuvik": -0.25
+     }
+    },
+    "only": [
+     {
+      "fact": "Inuvik Gas says it is already in talks with the town to settle the complaint.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The letter to the board was sent on a Friday by general manager Robin Gaskell.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The town filed its complaint in July after the rate hike was announced.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Mayor Peter Clarkson said the hike would substantially impact residents and public finances.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The board approved an interim refundable hike of $6 per gigajoule in August.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The approved amount was less than the $10 per gigajoule the company requested.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The company argued its request was driven by legitimate cost pressures.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The board noted a deterioration in supply circumstances and no rate changes since 2012.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The board said the approved rate hikes were temporary, pending a final decision.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Inuvik Gas asked the board to extend its response deadline last month.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Gaskell promised to provide an update on the talks by Dec. 18.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Inuvik Gas",
+     "Town of Inuvik"
+    ],
+    "field_tilt": {
+     "Town of Inuvik": -0.75,
+     "Inuvik Gas Ltd.": 0.75
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Les collisions causées par la conduite avec facultés affaiblies diminuent de près de moitié",
+   "summary": "La police affirme que les collisions causées par la conduite avec facultés affaiblies dans les T.N.-O. ont diminué de près de moitié. Les agents attribuent ce déclin à des tests plus fréquents qui repèrent davantage de conducteurs, même lorsqu'ils ne paraissent pas visiblement ébroués, y compris ceux qui ont peut-être consommé du cannabis plutôt que de l'alcool.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jessica Davey-Quantick",
+     "title": "Drunk driving collisions drop by nearly half in the N.W.T.",
+     "link": "https://www.cbc.ca/news/canada/north/drunk-driving-collisions-drop-by-nearly-half-in-the-n-w-t-9.7448469?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7489040,1742499870000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C695%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Parks Canada abandonne le plan de relocaliser les gardiens des parcs vers Yellowknife",
+   "summary": "Le gouvernement fédéral a annoncé lundi que Parks Canada ne relocalisera plus les gardiens des parcs des T.N.-O. à Yellowknife. Les gardiens demeureront à leurs postes actuels.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Natasha Bulowski",
+     "title": "NWT wardens to remain ‘as they were’ as Parks Canada changes course",
+     "link": "https://cabinradio.ca/325400/news/economy/labour/nwt-wardens-to-remain-as-they-were-as-parks-canada-changes-course/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "GNWT et Ottawa négocient au sujet des accompagnateurs en transport médical",
+   "summary": "Des négociations sont en cours pour transférer au GNWT certains pouvoirs décisionnels relatifs aux accompagnateurs en transport médical, qui appartiennent actuellement au gouvernement fédéral.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Alice Twa",
+     "title": "GNWT and Ottawa negotiating over medical travel escorts",
+     "link": "https://cabinradio.ca/323895/news/health/gnwt-and-ottawa-negotiating-over-medical-travel-escorts/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Des ministres territoriaux signent un MUD sur MMIWG2S+ et MMIP",
+   "summary": "Des ministres territoriaux ont signé un mémorandum d'entente pour collaborer sur les Femmes, filles et personnes deux-esprits autochtones disparues et assassinées, et plus (MMIWG2S+), ainsi que sur les Personnes autochtones disparues et assassinées (MMIP). Le ministre Lucy Kuptana a déclaré : « Nous devons continuer à travailler à la prévention. »",
+   "articles": [
+    {
+     "outlet": "NNSL",
+     "author": "none",
+     "title": "Territorial ministers sign MOU to collaborate on MMIWG2S+ and MMIP",
+     "link": "https://yellowknifer.com/2026/12/07/territorial-ministers-sign-mou-to-collaborate-on-mmiwg2s-and-mmip/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

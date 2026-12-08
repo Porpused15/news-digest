@@ -1,0 +1,380 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "kitchener",
+ "name": "Kitchener-Waterloo, Guelph & Midwestern Ontario",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "Aucune inculpation dans la collision ontarienne qui a tué cinq frères et sœurs",
+   "summary": "La Ontario Provincial Police dit qu'aucune inculpation ne sera intentée après avoir conclu l'enquête sur la collision du 12 juin entre un fourgon et un VUS dans le canton de Mapleton, qui a tué six personnes, dont cinq frères et sœurs de la famille Doerksen family.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lauren Kuivenhoven",
+     "title": "No charges pursued in crash that killed 5 siblings in Ontario's Mapleton Township in June, police close case",
+     "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/mapletown-township-ontario-crash-family-members-killed-june-9.7451542?cmp=rss",
+     "angle": "Rapporte la décision de la Ontario Provincial Police de ne pas intenté d'inculpations après avoir conclu l'enquête.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f302ce3a-9113-4ba9-a277-689177b63457,1784822651256/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C524%2C294%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "No charges after OPP investigation into fatal crash.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Ontario Provincial Police",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Greg Monforton and Partners, Injury Lawyers",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Joanna Sweet",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "No charges will be pursued.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 7,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Jennifer Baker",
+     "title": "No charges laid in crash that killed six people, five of them children",
+     "link": "https://www.ctvnews.ca/kitchener/article/no-charges-laid-in-crash-that-killed-six-people-five-of-them-children/",
+     "angle": "Précise l'emplacement de la collision à l'intersection de la 4th Line et du chemin Wellington 12, au nord de Kitchener.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/P242S5ZASRGYFDNPLUIMHR235Y.jpg?auth=67a2d448860bcb3323583094efe285744f70c83ef20b5ef83a8f80afff2f0e71&smart=true&width=995&height=515",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "No charges laid in crash that killed six, five children.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "No charges will be pursued.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 21,
+      "left_out": [
+       "OPP conducted collision reconstruction, forensic examination, and review of all available evidence.",
+       "OPP news release stated circumstances do not permit charges to be pursued.",
+       "Eight Doerksen family members were in the van.",
+       "Children killed: Peter (12), Helena (10), Sara (8), Maggie (6), Susy (4).",
+       "Baby brother suffered a broken leg.",
+       "Parents were injured in the crash.",
+       "Mother Judit was taken to hospital.",
+       "Another couple, Peter and Elizabeth Bartsch, were in the van.",
+       "Elizabeth Bartsch was taken to hospital with injuries.",
+       "SUV driver was a 42-year-old man from Brampton.",
+       "SUV driver died in hospital.",
+       "Collision occurred around 7:30 p.m. ET on June 12.",
+       "Doerksen family hired a lawyer in July to help investigate the crash.",
+       "Greg Monforton and Partners, Injury Lawyers, based in Windsor, Ont.",
+       "Law firm said crash believed to have occurred when SUV failed to obey a stop sign."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Waterloo Region Record",
+     "author": "",
+     "title": "No charges in tragic mapleton crash that killed 6 people",
+     "link": "https://www.therecord.com/news/waterloo-region/no-charges-in-tragic-mapleton-crash-that-killed-6-people/article_c5c11f04-6de6-5ecd-b600-bbbf013c1ab4.html",
+     "angle": "Brève sur la décision de ne pas porter d'inculpations.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "No charges in tragic Mapleton crash that killed six.",
+      "claims": [],
+      "loaded": [
+       "tragic"
+      ],
+      "sources": [
+       {
+        "name": "Ontario Provincial Police",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Greg Monforton & Partners",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "No charges will be pursued.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 7,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "OrilliaMatters",
+     "author": "Canadian Press",
+     "title": "No charges will be laid in rural crash that killed 5 children: OPP",
+     "link": "https://www.orilliamatters.com/police-beat/no-charges-will-be-laid-in-rural-crash-that-killed-5-children-opp-13104841",
+     "angle": "Cite la police disant que les circonstances ne permettent pas d'intenter des inculpations.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/bd60264f4b4be2aef41ca19968763db301f57852423e2f33efc09b3297423730.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "No charges in rural crash that killed five children.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Ontario Provincial Police",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "No charges will be pursued.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 21,
+      "left_out": [
+       "Six people were killed in the collision.",
+       "Collision occurred on June 12.",
+       "OPP conducted collision reconstruction, forensic examination, and review of all available evidence.",
+       "Eight Doerksen family members were in the van.",
+       "Children killed: Peter (12), Helena (10), Sara (8), Maggie (6), Susy (4).",
+       "Baby brother suffered a broken leg.",
+       "Parents were injured in the crash.",
+       "Mother Judit was taken to hospital.",
+       "Another couple, Peter and Elizabeth Bartsch, were in the van.",
+       "Elizabeth Bartsch was taken to hospital with injuries.",
+       "SUV driver was a 42-year-old man from Brampton.",
+       "SUV driver died in hospital.",
+       "Collision occurred around 7:30 p.m. ET on June 12.",
+       "Collision occurred at intersection of 4th Line and Wellington Road 12.",
+       "Doerksen family hired a lawyer in July to help investigate the crash.",
+       "Greg Monforton and Partners, Injury Lawyers, based in Windsor, Ont.",
+       "Law firm said crash believed to have occurred when SUV failed to obey a stop sign."
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "No charges will be pursued.",
+     "lead_agree": 4,
+     "lead_of": 4,
+     "shared": 21,
+     "left_out": [
+      "OPP conducted collision reconstruction, forensic examination, and review of all available evidence.",
+      "OPP news release stated circumstances do not permit charges to be pursued.",
+      "Eight Doerksen family members were in the van.",
+      "Children killed: Peter (12), Helena (10), Sara (8), Maggie (6), Susy (4).",
+      "Baby brother suffered a broken leg.",
+      "Parents were injured in the crash.",
+      "Mother Judit was taken to hospital.",
+      "Another couple, Peter and Elizabeth Bartsch, were in the van.",
+      "Elizabeth Bartsch was taken to hospital with injuries.",
+      "SUV driver was a 42-year-old man from Brampton.",
+      "SUV driver died in hospital.",
+      "Collision occurred around 7:30 p.m. ET on June 12.",
+      "Collision occurred at intersection of 4th Line and Wellington Road 12.",
+      "Doerksen family hired a lawyer in July to help investigate the crash.",
+      "Greg Monforton and Partners, Injury Lawyers, based in Windsor, Ont.",
+      "Law firm said crash believed to have occurred when SUV failed to obey a stop sign."
+     ]
+    },
+    "only": [
+     {
+      "fact": "Ten people total were in the van.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "SUV driver was the only occupant of the SUV.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Police news release did not specify the cause of the collision.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Managing partner Joanna Sweet spoke to CBC News in July.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Sweet said van's driver witnessed SUV going through the stop sign and striking the van.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "SUV struck the rear of the van where the five children were seated.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "OPP extended sincere condolences to all those affected.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     },
+     {
+      "fact": "SUV driver died a week later on June 19.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     },
+     {
+      "fact": "Parents named Cornelius Doerksen Froese and Judit Doerksen.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     },
+     {
+      "fact": "Youngest family member was a 15-month-old boy.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     },
+     {
+      "fact": "Judit suffered injuries to kidney, liver, gallbladder, pelvic bone, broken ribs, bruising, and trauma.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     },
+     {
+      "fact": "Hundreds of mourners attended funeral at Wallenstein Bible Chapel on June 20.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     },
+     {
+      "fact": "Children were buried at True Gospel Cemetery in Newton.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     },
+     {
+      "fact": "Law firm said survivors need answers.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     },
+     {
+      "fact": "Crash garnered national attention with condolences from Premier Doug Ford and PM Mark Carney.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     },
+     {
+      "fact": "Six individuals were seriously injured.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     },
+     {
+      "fact": "Helena died later in hospital.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     },
+     {
+      "fact": "Peter, Sara, Maggie, and Susy were pronounced dead at the scene.",
+      "outlets": [
+       "Waterloo Region Record"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Après un décès, des résidents réclament des actions sur Clyde Road",
+   "summary": "Près de six mois après que Nathan Smith a été tué par un véhicule qui roulait, selon les allégations, à plus de 191 km/h dans une zone de 50 km/h alors qu'il tondait sa pelouse le long de Clyde Road, à North Dumfries, des voisins disent que la vitesse excessive demeure un problème et demandent au gouvernement d'en faire davantage.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Aastha Shetty",
+     "title": "Speeding on Clyde Road in North Dumfries becoming 'unbearable,' say residents",
+     "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/speeding-on-clyde-road-in-north-dumfries-becoming-unbearable-say-residents-9.7439818?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.2950821,1423515920000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  }
+ ]
+}

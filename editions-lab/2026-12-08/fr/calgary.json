@@ -1,0 +1,832 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "calgary",
+ "name": "Calgary & Southern Alberta",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Débat budgétaire de Calgary en 3e semaine, peu de soulagement fiscal",
+   "summary": "Le débat budgétaire de quatre ans de Calgary city council s'étire en une troisième semaine, avec plus de 30 amendements débattus et au moins 150 de plus attendus. Peu de progrès ont été faits pour réduire la hausse foncière proposée de 14,93 %, bien que le conseil ait approuvé un amendement réduisant les hausses prévues des frais de location d'arénas pour les sports jeunesse.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Adam MacVicar",
+     "title": "Proposed tax increase sits at 14.93% as Calgary city council continues marathon debate",
+     "link": "https://globalnews.ca/news/12182583/proposed-tax-increase-sits-at-14-93-as-calgary-city-council-continues-marathon-debate/",
+     "angle": "Suit l'ampleur du débat sur les amendements et le chiffre actuel de la proposition fiscale.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/6P-BUDGET-DEBATE-UPDATE-THUMBNAIL.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Tax increase at 14.93% amid marathon council debate.",
+      "claims": [],
+      "loaded": [
+       "marathon"
+      ],
+      "sources": [
+       {
+        "name": "Mayor Jeromy Farkas",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Coun. Andre Chabot",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Coun. Rob Ward",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Coun. Kim Tyers",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Coun. Andrew Yule",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Coun. Myke Atkinson",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Coun. DJ Kelly",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Kevin Kobelka, Hockey Calgary",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Calgary city council",
+       "Councillors seeking larger tax cuts"
+      ],
+      "lead_with": "Proposed property tax increase sits at 14.93%, down from 15%.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 12,
+      "left_out": [
+       "Chabot proposed the arena fee amendment to ease burden on youth.",
+       "Council unanimously approved the arena fee amendment 15-0.",
+       "City has 19 indoor ice arenas for hockey, ringette, and figure skating.",
+       "Original fee increases aimed to align with market rates.",
+       "Amendment costs city roughly $400,000 in expected revenue for 2027.",
+       "Amendment covers only 2027; new fee structure report due for possible 2028 implementation.",
+       "Kobelka advocates for-profit groups to pay more for rink rentals.",
+       "Kobelka focused on reducing planned hikes from 2028 to 2030."
+      ],
+      "tilt": {
+       "Calgary City Council": 0,
+       "Government of Alberta": -0.5
+      },
+      "tilt_rel": {
+       "Calgary City Council": 0.45,
+       "Government of Alberta": -0.44
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Jordan Kanygin",
+     "title": "Calgary Budget: Many failed amendments, little movement on reducing property tax hike",
+     "link": "https://www.ctvnews.ca/calgary/article/calgary-budget-many-failed-amendments-little-movement-on-reducing-property-tax-hike/",
+     "angle": "Résume combien d'amendements ont échoué et pourquoi peu de progrès ont été faits.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/MMDZ6KYZ5JB7JEPJ22QJJZL4GA.bmp?auth=6a166dafb034652071fb265f29d4a439ad6eaaac3c13b5ee89141b46dea5ecae&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Many failed amendments, little movement on tax hike.",
+      "claims": [],
+      "loaded": [
+       "Many failed amendments"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Little movement made to reduce the proposed tax increase.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 13,
+      "left_out": [
+       "Council approved amendment cutting planned arena rental fee hikes for youth sports.",
+       "Prime-time minor sports ice rental increase reduced to 10% from 17.7%.",
+       "Non-prime-time minor sports ice rental increase reduced to 32.2% from 62%.",
+       "Adult ice rental rates increased more than originally proposed.",
+       "Hockey Calgary's Kobelka says rates going down is welcome but ice is 65% of costs.",
+       "Chabot proposed the arena fee amendment to ease burden on youth.",
+       "Council unanimously approved the arena fee amendment 15-0.",
+       "City has 19 indoor ice arenas for hockey, ringette, and figure skating.",
+       "Original fee increases aimed to align with market rates.",
+       "Amendment costs city roughly $400,000 in expected revenue for 2027.",
+       "Amendment covers only 2027; new fee structure report due for possible 2028 implementation.",
+       "Kobelka advocates for-profit groups to pay more for rink rentals.",
+       "Kobelka focused on reducing planned hikes from 2028 to 2030."
+      ],
+      "tilt": {
+       "Calgary City Council": -0.66,
+       "Government of Alberta": 0.5
+      },
+      "tilt_rel": {
+       "Calgary City Council": -0.89,
+       "Government of Alberta": 0.89
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Andrew Jeffrey",
+     "title": "Calgary council cuts back planned hike on arena rentals for youth sports next year",
+     "link": "https://www.cbc.ca/news/canada/calgary/ice-rink-rental-hike-cut-9.7451332?cmp=rss",
+     "angle": "Traite l'amendement précis réduisant les hausses des frais de location d'arénas pour les sports jeunesse.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/41bf8e73-eceb-44be-acf8-f6fef9d20cca,1796669550915/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Council cuts planned arena rental hike for youth sports.",
+      "claims": [
+       "Proposed budget raises arena rental fees, hitting youth sports hard."
+      ],
+      "loaded": [
+       "particularly hit youth sports hard"
+      ],
+      "sources": [
+       {
+        "name": "Coun. Andre Chabot",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Kevin Kobelka, Hockey Calgary",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "City administration",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Calgary city council"
+      ],
+      "lead_with": "Council approved amendment cutting planned arena rental fee hikes for youth sports.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 6,
+      "left_out": [
+       "Calgary council's four-year budget debate has stretched into a third week.",
+       "Little movement made to reduce the proposed tax increase."
+      ],
+      "tilt": {
+       "Calgary City Council": 0,
+       "Government of Alberta": 0
+      },
+      "tilt_rel": {
+       "Calgary City Council": -0.01,
+       "Government of Alberta": -0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Calgary réduit la hausse prévue des prix de location de patinoires",
+     "link": "https://ici.radio-canada.ca/article/info/2305719/arena-calgary-prix-location",
+     "angle": "Couverture en français de la décision sur les frais de location d'arénas.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hockey-feminin-calgary-canada-ligue-34064.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Council reduces planned arena rental price increase.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Coun. Andre Chabot",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Kevin Kobelka, Hockey Calgary",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "City administration representative",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Calgary city council"
+      ],
+      "lead_with": "Council approved amendment cutting planned arena rental fee hikes for youth sports.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 7,
+      "left_out": [
+       "Calgary council's four-year budget debate has stretched into a third week.",
+       "Little movement made to reduce the proposed tax increase.",
+       "Adult ice rental rates increased more than originally proposed."
+      ],
+      "tilt": {
+       "Calgary City Council": 0,
+       "Government of Alberta": -0.5
+      },
+      "tilt_rel": {
+       "Calgary City Council": 0.45,
+       "Government of Alberta": -0.44
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Calgary council's four-year budget debate has stretched into a third week.",
+     "lead_agree": 0,
+     "lead_of": 4,
+     "shared": 15,
+     "left_out": [
+      "Prime-time minor sports ice rental increase reduced to 10% from 17.7%.",
+      "Non-prime-time minor sports ice rental increase reduced to 32.2% from 62%.",
+      "Adult ice rental rates increased more than originally proposed.",
+      "Hockey Calgary's Kobelka says rates going down is welcome but ice is 65% of costs.",
+      "Chabot proposed the arena fee amendment to ease burden on youth.",
+      "Council unanimously approved the arena fee amendment 15-0.",
+      "City has 19 indoor ice arenas for hockey, ringette, and figure skating.",
+      "Original fee increases aimed to align with market rates.",
+      "Amendment costs city roughly $400,000 in expected revenue for 2027.",
+      "Amendment covers only 2027; new fee structure report due for possible 2028 implementation.",
+      "Kobelka advocates for-profit groups to pay more for rink rentals.",
+      "Kobelka focused on reducing planned hikes from 2028 to 2030."
+     ],
+     "tilt": {
+      "Calgary City Council": 0,
+      "Government of Alberta": 0
+     },
+     "tilt_rel": {
+      "Calgary City Council": -0.35,
+      "Government of Alberta": 0.33
+     }
+    },
+    "only": [
+     {
+      "fact": "More than 30 amendments have been debated so far.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "More than 150 amendments remain to be debated.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Proposed property tax increase sits at 14.93%, down from 15%.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Mayor Farkas says minimum 12.5% tax increase needed for safety and infrastructure.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Farkas blames provincial and federal cost-shifting for high tax increase.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Coun. Chabot says council members have made up their minds on most votes.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Funding maintained for downtown office conversions ($70M), transit pass ($25M), transit service ($12M).",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Chabot's attempt to eliminate free transit for kids under 12 was defeated.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Attempt to re-allocate $28M from police to fire department failed.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Cuts found: $2.4M admin office space, $1M downtown marketing, $10M industrial incentive.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Yule's amendments cut $20M from cemeteries and moved $25M from bridge project.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Atkinson's amendment deferred four growth applications, eliminating $259.7M from capital budget.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Atkinson says his amendment won't limit city growth or serviced land supply.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Youth field sports fees frozen at 2026 rates; junior golf capped at 75% of adult fees.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Coun. DJ Kelly says new recreation fee strategy coming to council next year.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Calgary city council",
+     "Councillors seeking larger tax cuts",
+     "Senior governments over municipal cost-shifting"
+    ],
+    "field_tilt": {
+     "Calgary City Council": -0.17,
+     "Government of Alberta": -0.12
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Les dépenses de la Green Line LRT de Calgary frôlent 2 G$",
+   "summary": "Calgary a dépensé près de 2 G$ dans son projet de Green Line LRT alors que la construction s'accélère le long de la portion sud-est du tracé. Les dépenses devraient atteindre 361 M$ en 2026.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Mason DePatie",
+     "title": "Calgary’s Green Line spending nears $2 billion as construction ramps up",
+     "link": "https://www.ctvnews.ca/calgary/article/calgarys-green-line-spending-nears-2-billion-as-construction-ramps-up/",
+     "angle": "Rapporte le total actuel des dépenses et les progrès de la construction sur le segment sud-est.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/ABC33CPD6VF55H74JLZWTBHPNY.jpg?auth=0777261e38eee13069f99023a8d9cb5cf2ddff8575464b52511ecd4fccd41bd8&smart=true&width=1624&height=913",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Spending nearing $2 billion amid construction ramp-up.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Calgary has spent nearly $2 billion on its Green Line LRT project.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "‘Great progress’: Green Line construction advances as 2026 spending projected to hit $361M",
+     "link": "https://calgaryherald.com/news/great-progress-green-line-construction-advances-as-2026-spending-projected-to-hit-361m/",
+     "angle": "Met en lumière le chiffre de dépenses projeté pour 2026.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/Greenline_Construction005.Ca-copy.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Construction progress with $361M projected for 2026.",
+      "claims": [
+       "2026 spending projected to hit $361 million."
+      ],
+      "loaded": [
+       "'Great progress'"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Spending is projected to hit $361 million in 2026.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Spending is projected to hit $361 million in 2026."
+     ],
+     "loaded": [],
+     "lead_with": "Calgary has spent nearly $2 billion on its Green Line LRT project.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Calgary has spent nearly $2 billion on its Green Line LRT project.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Construction is ramping up along the southeast portion of the route.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Spending is projected to hit $361 million in 2026.",
+      "outlets": [
+       "Calgary Herald"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La police de Calgary bonifie la lutte contre la conduite avec",
+   "summary": "Le Calgary Police Service ajoute des agents pour mater les conducteurs avec facultés affaiblies pendant les Fêtes. Le RCMP augmentera aussi la surveillance en décembre dans le cadre d'une campagne Checkstop.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Michael Franklin",
+     "title": "Calgary police warn of dangers of impaired driving as Checkstop campaign begins",
+     "link": "https://www.ctvnews.ca/calgary/article/calgary-police-warn-of-dangers-of-impaired-driving-as-checkstop-campaign-begins/",
+     "angle": "Traite de la campagne Checkstop du Calgary Police Service et des agents de patrouille ajoutés.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KSKK3JQJVRWLW6R4GBRA2R7HAI.jpg?auth=1ef9a4c107533b15c0bc421d7c7596097b7e6a15060df6f2e3d72745cd6425c9&smart=true&width=928&height=522",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Calgary police warn of impaired-driving dangers as Checkstop begins.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Calgary Police Service",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Calgary Police Service is adding more officers to crack down on impaired drivers.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Calgary police, RCMP to increase impaired-driving enforcement in December",
+     "link": "https://calgaryherald.com/news/calgary-police-to-increase-impaired-driving-enforcement-in-december/",
+     "angle": "Signale la participation conjointe du RCMP à la surveillance en décembre.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/20231208_checkstop_roadside_calgary_jw007_280958904.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Calgary police and RCMP increasing impaired-driving enforcement in December.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The RCMP will also increase enforcement in December.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Calgary Police Service is adding more officers to crack down on impaired drivers.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Calgary Police Service is adding more officers to crack down on impaired drivers.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The increased enforcement is timed to the holiday season.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The RCMP will also increase enforcement in December.",
+      "outlets": [
+       "Calgary Herald"
+      ]
+     },
+     {
+      "fact": "The enforcement is part of a Checkstop campaign.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Les restrictions d'eau à l'extérieur à Calgary devraient être levées",
+   "summary": "La City of Calgary indique que les restrictions d'eau de niveau 4 à l'extérieur sont sur la bonne voie pour être levées cette semaine. Le tuyau original de Bearspaw South Feeder Main a été rempli après des travaux de réparation le fin de semaine, et les équipes le rincent maintenant et effectuent des tests de qualité de l'eau.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Melissa Gilligan",
+     "title": "Calgary water restrictions should be lifted this week",
+     "link": "https://www.ctvnews.ca/calgary/article/calgary-water-restrictions-should-be-lifted-this-week/",
+     "angle": "Mise à jour brève confirmant le calendrier pour la levée des restrictions.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JSPUVDMJHQOX64D33DTTHNF4FI.png?auth=39af979a547387a5a032f5f587c31cefba337b025985f6e9aacc053924e9293b&smart=true&width=736&height=413",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Restrictions should be lifted this week",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "City of Calgary",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "City of Calgary says Stage 4 outdoor water restrictions on track to be lifted this week.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Calgary outdoor water restrictions expected to lift later this week",
+     "link": "https://calgary.citynews.ca/2026/12/07/calgary-water-restrictions-lift-later-this-week-bearspaw-feeder-main/",
+     "angle": "Détaille les travaux de réparation du tuyau et les tests de qualité de l'eau en cours.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Restrictions expected to lift later this week",
+      "claims": [
+       "Outdoor water restrictions are expected to be lifted later this week."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "City of Calgary",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "City of Calgary says Stage 4 outdoor water restrictions on track to be lifted this week.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "City of Calgary says Stage 4 outdoor water restrictions on track to be lifted this week.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Original Bearspaw South Feeder Main pipe has been filled after weekend repair work.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Crews are flushing the pipe and conducting water-quality testing.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "City made the announcement on Monday.",
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Calgary ajoute 40 $ à l'abonnement de stationnement des stations",
+   "summary": "Calgary city council a approuvé une hausse de 40 $ du tarif mensuel de stationnement aux stations CTrain.",
+   "articles": [
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "City council adds $40 to monthly parking rate at CTrain stations",
+     "link": "https://calgaryherald.com/news/calgary-city-hall/city-council-approves-raising-monthly-parking-rates-ctrain-stations/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/CTrain-calgary-development-012324-gya-2-copy.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Airdrie : hausse foncière de 24 $ par mois pour les résidents",
+   "summary": "Airdrie city council a approuvé un budget qui se traduira par une hausse foncière de 24 $ par mois pour les résidents.",
+   "articles": [
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Airdrie residents to see $24-a-month property tax increase as council approves budget",
+     "link": "https://calgaryherald.com/airdrie/2027-tax-increase/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/05/airdrie-city-hall.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Les Calgariens vivent plus longtemps que le reste des Albertaines",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Calgarians living longer than the rest of Albertans",
+     "link": "https://calgaryherald.com/news/health/calgarians-living-longer-rest-of-albertans/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/1124-weather-copy.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  }
+ ]
+}

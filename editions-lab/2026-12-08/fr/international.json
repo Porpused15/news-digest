@@ -1,0 +1,3449 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "international",
+ "name": "International",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Eisenkot annonce un nouveau gouvernement, seeks l'approbation du parlement",
+   "summary": "Le chef de l'opposition israélienne Gadi Eisenkot a annoncé dimanche avoir formé un nouveau gouvernement et qu'il chercherait l'approbation du parlement, un pas vers le destitution du premier ministre Benjamin Netanyahu. NBC News rapporte que sa route vers le pouvoir repose sur une coalition fragile qui pourrait dépendre du soutien de partis arabes et de partis juifs ultra-orthodoxes.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Israel’s Eisenkot announces new government formed for parliament approval",
+     "link": "https://www.theglobeandmail.com/world/video-israels-eisenkot-announces-new-government-formed-for-parliament/",
+     "angle": "Compte rendu de base de l'annonce d'Eisenkot et de ce qu'elle signifie pour Nétanyahou",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-07-2026%2Ft_b72e90d9532341b8b1ee01d29a26ca28_name_file_1920x1080_5400_v4_.jpg?auth=b104f07713a8fcf85ac8df729aa1aecc7db927d75a8822498a8dc7d4ad0e0224&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Eisenkot announces new government for parliament approval",
+      "claims": [
+       "This is a significant step toward unseating Netanyahu."
+      ],
+      "loaded": [
+       "significant step"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Eisenkot announced he had formed a new government and would seek parliament's approval.",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 5,
+      "left_out": [
+       "Eisenkot would present an 'emergency government' while continuing negotiations.",
+       "Eisenkot's son was killed serving in the Israeli military in Gaza."
+      ],
+      "tilt": {
+       "Likud Party": -0.67,
+       "Yashar Party": 0,
+       "Palestinians in Gaza": 0
+      },
+      "tilt_rel": {
+       "Likud Party": -0.87,
+       "Yashar Party": 0.73,
+       "Palestinians in Gaza": 0.13
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Confidence vote on Eisenkot government not before Wednesday",
+     "link": "https://nationalpost.com/news/world/israel-middle-east/confidence-vote-on-eisenkot-government-not-before-wednesday/",
+     "angle": "Détail sur le calendrier : le vote de confiance n'est pas attendu avant mercredi",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/11/2301823657_305999671.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Confidence vote not before Wednesday",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Confidence vote on Eisenkot government not before Wednesday.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 5,
+      "left_out": [
+       "Eisenkot announced he had formed a new government and would seek parliament's approval.",
+       "Eisenkot is an Israeli opposition leader and former military chief.",
+       "Netanyahu is Israel's longest-serving prime minister.",
+       "Eisenkot would present an 'emergency government' while continuing negotiations.",
+       "Eisenkot's son was killed serving in the Israeli military in Gaza."
+      ],
+      "tilt": {
+       "Likud Party": 1.67,
+       "Yashar Party": -2.33,
+       "Palestinians in Gaza": 0.67
+      },
+      "tilt_rel": {
+       "Likud Party": 1.94,
+       "Yashar Party": -2.46,
+       "Palestinians in Gaza": 0.54
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement",
+     "link": "https://ici.radio-canada.ca/videos/1-10828906/israel-gadi-eisenkot-annonce-etre-en-mesure-former-un-gouvernement",
+     "angle": "Reportage en français décrivant le « gouvernement d'urgence » minoritaire qu'Eisenkot prévoit d'élargir plus tard",
+     "also_in": [],
+     "image": "https://rcavstaticstreaming.akamaized.net/img/8281387f-dda7-4c33-a8ac-f730cd1d74be/HR/2026-1207-1048_01.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Eisenkot announces ability to form government",
+      "claims": [
+       "He would seek to expand the government later."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Raphaël Bouvier-Auclair",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Eisenkot announced he had formed a new government and would seek parliament's approval.",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [
+       "Netanyahu is Israel's longest-serving prime minister.",
+       "Eisenkot's son was killed serving in the Israeli military in Gaza."
+      ],
+      "tilt": {
+       "Likud Party": 0,
+       "Yashar Party": 0.67,
+       "Palestinians in Gaza": 0
+      },
+      "tilt_rel": {
+       "Likud Party": -0.46,
+       "Yashar Party": 1.14,
+       "Palestinians in Gaza": -0.66
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "NBC News",
+     "author": "Chantal Da Silva",
+     "title": "Fragile coalition will make or break Eisenkot’s bid to replace Netanyahu",
+     "link": "https://www.nbcnews.com/world/middle-east/israel-eisenkot-netanyahu-fragile-coalition-election-rcna613241",
+     "angle": "Analyse de la coalition fragile qu'Eisenkot construit et de sa dépendance envers les partis arabes et ultra-orthodoxes",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-gadi-eisenkot-mb-0921-da9640.jpg",
+     "image_credit": "Ohad Zwigenberg",
+     "coverage": {
+      "kind": "news",
+      "lead": "Fragile coalition will make or break Eisenkot's bid",
+      "claims": [
+       "His path to power rests on a fragile coalition.",
+       "Coalition could depend on Arab-led and ultra-Orthodox Jewish parties.",
+       "Ultra-Orthodox UTJ holds seven seats, support could be crucial.",
+       "Eisenkot sought deal with UTJ but outcome unclear.",
+       "Netanyahu and allies made unfounded accusations of fraud by Arab-led parties."
+      ],
+      "loaded": [
+       "fragile coalition",
+       "tumultuous premiership",
+       "chaotic election race",
+       "unfounded accusations",
+       "divisive campaign"
+      ],
+      "sources": [
+       {
+        "name": "Likud Party",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Gadi Eisenkot",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Israeli President Isaac Herzog",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Benjamin Netanyahu and his Likud party",
+       "Gadi Eisenkot and his coalition"
+      ],
+      "lead_with": "Eisenkot's path to power rests on a fragile coalition.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "Likud Party": -0.67,
+       "Yashar Party": 1.33,
+       "Palestinians in Gaza": -0.67
+      },
+      "tilt_rel": {
+       "Likud Party": -0.87,
+       "Yashar Party": 1.93,
+       "Palestinians in Gaza": -1.07
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "AFP Staff",
+     "title": "Israel’s Eisenkot open to attacking Iran, party says",
+     "link": "https://www.ctvnews.ca/world/mideast-conflict/article/israels-eisenkot-open-to-attacking-iran-party-says/",
+     "angle": "Le parti d'Eisenkot dit qu'il est ouvert à frapper l'Iran et rejette les allégations selon lesquelles il aurait tenté de faire échouer une opération militaire",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VZN3QPOATJFMJNEBMXREBW47DU.jpg?auth=dd8443e785a4e6e5a37a862c994c09be3e5bcf976158042d8a2fa387d2a0b909&smart=true&width=8640&height=5760",
+     "image_credit": "Ohad Zwigenberg",
+     "coverage": {
+      "kind": "news",
+      "lead": "Eisenkot open to attacking Iran, party says",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Eisenkot's party",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Gadi Eisenkot and his coalition"
+      ],
+      "lead_with": "Eisenkot is open to attacking Iran, per his party.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 5,
+      "left_out": [
+       "Eisenkot announced he had formed a new government and would seek parliament's approval.",
+       "Eisenkot is an Israeli opposition leader and former military chief.",
+       "Netanyahu is Israel's longest-serving prime minister.",
+       "Eisenkot would present an 'emergency government' while continuing negotiations.",
+       "Eisenkot's son was killed serving in the Israeli military in Gaza."
+      ],
+      "tilt": {
+       "Likud Party": 0,
+       "Yashar Party": -0.67,
+       "Palestinians in Gaza": 0
+      },
+      "tilt_rel": {
+       "Likud Party": 0.33,
+       "Yashar Party": -0.47,
+       "Palestinians in Gaza": 0.13
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Yasmine Hassan",
+     "title": "Palestinians in Gaza wary of new Israeli government",
+     "link": "https://www.cbc.ca/news/world/gaza-eisenkot-israeli-government-9.7451082?cmp=rss",
+     "angle": "Réaction des Palestiniens de Gaza, qui expriment peu d'espoir face à un nouveau gouvernement israélien",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8f9cb3fa-2db0-40a3-9320-532f5f8137e9,1796662467680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C428%2C8192%2C4608%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Palestinians in Gaza wary of new Israeli government",
+      "claims": [],
+      "loaded": [
+       "wary"
+      ],
+      "sources": [
+       {
+        "name": "Shuroq Shamlekh",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Adla Abu Bayad",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Tamam Aman",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Samer Saadallah",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Gaza Health Ministry",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Israel",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Mohamed El Saife",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Ariel Schalit / The Associated Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [
+       "Associated Press"
+      ],
+      "sides_named": [
+       "Palestinians in Gaza"
+      ],
+      "lead_with": "Palestinians in Gaza expressed little hope about Eisenkot replacing Netanyahu.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [
+       "Eisenkot would present an 'emergency government' while continuing negotiations."
+      ],
+      "tilt": {
+       "Likud Party": 0,
+       "Yashar Party": -1.0,
+       "Palestinians in Gaza": 1.0
+      },
+      "tilt_rel": {
+       "Likud Party": -0.07,
+       "Yashar Party": -0.87,
+       "Palestinians in Gaza": 0.93
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "This is a step toward unseating Netanyahu."
+     ],
+     "loaded": [],
+     "lead_with": "Eisenkot announced he had formed a new government and would seek parliament's approval.",
+     "lead_agree": 2,
+     "lead_of": 6,
+     "shared": 5,
+     "left_out": [
+      "Netanyahu is Israel's longest-serving prime minister.",
+      "Eisenkot would present an 'emergency government' while continuing negotiations.",
+      "Eisenkot's son was killed serving in the Israeli military in Gaza."
+     ],
+     "tilt": {
+      "Likud Party": 0,
+      "Yashar Party": 0,
+      "Palestinians in Gaza": 0
+     },
+     "tilt_rel": {
+      "Likud Party": -0.05,
+      "Yashar Party": 0.28,
+      "Palestinians in Gaza": -0.22
+     }
+    },
+    "only": [
+     {
+      "fact": "Eisenkot's path to power rests on a fragile coalition.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Coalition could depend on Arab-led and ultra-Orthodox Jewish parties.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot has up to a week to bring government before Knesset.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot had 47 of 120 seats, short of 61 needed for majority.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Netanyahu remains caretaker prime minister until approval vote.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "If Eisenkot fails, Netanyahu could get next chance; then new elections.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Neither Eisenkot's nor Netanyahu's bloc won a parliamentary majority in Oct. 27 elections.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "President Herzog tapped Eisenkot to form a government first.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Likud accused anyone supporting the government of 'eternal disgrace.'",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Arab-led parties Ra'am and Joint List won a record 19 seats collectively.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot's statement did not directly mention Arab-led parties.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "More than 20% of Israel's citizens are Arab.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Ultra-Orthodox United Torah Judaism holds seven seats.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Likud and Eisenkot's Yashar each hold 27 Knesset seats.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot accused Netanyahu of leading a divisive campaign to prevent him taking office.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot said he would work with parties recognizing Israel as a Jewish state, independence values, mandatory military service, and Hamas as terrorist organization.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot's coalition expected to include Yesh Atid, Yisrael Beiteinu, and Democrats.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot sought deal with UTJ but outcome unclear.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot campaigned to end ultra-Orthodox military conscription exemptions; UTJ wants them enshrined.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Bennett walked away from agreement with Eisenkot; some members joined Eisenkot's bid.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot and Likud held collapsed talks about a national unity government.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Netanyahu and allies made unfounded accusations of fraud by Arab-led parties during election.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot vowed to usher in a government that would 'change the country's course.'",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Confidence vote on Eisenkot government not before Wednesday.",
+      "outlets": [
+       "National Post"
+      ]
+     },
+     {
+      "fact": "Eisenkot is open to attacking Iran, per his party.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Eisenkot's party rejected accusations he tried to thwart a new operation by forming government.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Palestinians in Gaza expressed little hope about Eisenkot replacing Netanyahu.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Residents of Al Kheir camp returned after Oct. 2025 ceasefire to find homes destroyed.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Shuroq Shamlekh, 31, said Eisenkot's promises are lies and predicted worse war.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot won latest elections after forming alliances putting him ahead of Netanyahu's 53-seat win.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot had a seat in Netanyahu's war cabinet 2022-2024, then funded and led Yashar Party.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot publicly rebuked Netanyahu's handling of the war and criticized settler violence.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot's nephew also died in the Gaza war.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Netanyahu has led Israel off and on since the 1990s and for all of the three-year war.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Israel says Oct. 7, 2023 Hamas attack left 1,200 dead and 250 hostages taken.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "War in Gaza has left nearly 75,000 Palestinians dead, per Gaza Health Ministry.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Knesset will vote on Eisenkot's coalition in coming days.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Adla Abu Bayad, 55, said no one will have mercy, Eisenkot or Netanyahu.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Tamam Aman, 50, said new government is only new by name, not action.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Heavy rainfall hit Gaza overnight; residents fishing through inches of water.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Samer Saadallah, 29, blamed Arab nations for not helping calm situation in Gaza.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Shamlekh's family shelters in a tent of white tarps propped on wood posts.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Benjamin Netanyahu and his Likud party",
+     "Gadi Eisenkot and his coalition",
+     "Palestinians in Gaza"
+    ],
+    "field_tilt": {
+     "Likud Party": 0.05,
+     "Palestinians in Gaza": 0.17,
+     "Yashar Party": -0.33
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Trump menace de retirer les troupes de l'étranger si le gouvernement ferme",
+   "summary": "Le président américain Donald Trump a menacé lundi de retirer les troupes d'Asie, d'Europe et d'Afrique et de suspendre l'aide étrangère, y compris celle à l'Ukraine, si le gouvernement ferme. Le Congrès doit agir d'ici l'échéance du 11 décembre pour éviter une fermeture partielle.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "CNN Staff",
+     "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down",
+     "link": "https://www.ctvnews.ca/world/article/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/",
+     "angle": "Les menaces de Trump en détail, y compris la suspension de l'aide à l'Ukraine",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VV4PQOJI4VFRLK2R4G7SN7YTXY.jpg?auth=15ad71827fa558f4d71775523671897b8b62e3a8f1a80813e10cdf9672ef4b08&smart=true&width=5616&height=3744",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+     "angle": "Préparation du Pentagone à retirer les troupes et à suspendre l'aide à l'Ukraine",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Reuters Staff",
+     "title": "Hemp, Iran War, food stamps: what is in play as U.S. Congress weighs ‘mega bill’ to avert shutdown",
+     "link": "https://www.ctvnews.ca/world/article/hemp-iran-war-food-stamps-what-is-in-play-as-us-congress-weighs-mega-bill-to-avert-shutdown/",
+     "angle": "Détail de ce que contient le « méga projet de loi » que le Congrès examine pour éviter la fermeture",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/ZCP2O5VHBO5LJEQGKGMLSGHY4M.jpg?auth=d2f149137f192f2e75242829c748362104d43641ff5f741f729f64a3a2066005&smart=true&width=1400&height=932",
+     "image_credit": "J. Scott Applewhite"
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Canada et États-Unis visent un entente tarifaire d'ici le sommet du G20",
+   "summary": "Des négociateurs canadiens et américains travaillent à une entente préliminaire d'assouplissement des tarifs douaniers avant le sommet du G20, alors que des questions se multiplient sur la viabilité du secteur automobile.",
+   "articles": [
+    {
+     "outlet": "The Hub",
+     "author": "The Hub Staff",
+     "title": "Canada, U.S. aim for tariff deal by G20 summit as questions mount over auto sector’s viability",
+     "link": "https://thehub.ca/2026/12/07/canada-u-s-aim-for-tariff-deal-by-g20-summit-as-questions-mount-over-auto-sectors-viability/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thehub.ca/wp-content/uploads/2026/12/Fig7_AutomakerProfitability_graph_v1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Carney ne dit pas s'il assistera au rassemblement de Modi à Toronto",
+   "summary": "Le premier ministre Mark Carney a refusé de dire s'il assistera à un rassemblement que le premier ministre indien Narendra Modi prévoit, selon des rapports, organiser à Toronto cette semaine. Le milieu du renseignement canadien a nommé le gouvernement indien comme le deuxième acteur étranger d'ingérence le plus prolifique visant la politique canadienne.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Alex Boutilier",
+     "title": "Canada’s ‘re-engagement’ with India has ‘made progress’ on security: Carney",
+     "link": "https://globalnews.ca/news/12182689/mark-carney-narendra-modi-meeting/",
+     "angle": "Affirmation de Carney voulant que le réengagement avec l'Inde ait fait des progrès en matière de sécurité, parallèlement aux conclusions sur l'ingérence indienne",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/a2126bdaf5bfd1cb2c00fdc41742ada7244e8cffb58d22f4f79a53637a28a914.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Carney says re-engagement with India has made progress.",
+      "claims": [
+       "India named as one of most prolific foreign interference offenders.",
+       "Economic imperative is in tension with intelligence community warnings about India."
+      ],
+      "loaded": [
+       "shocked the world",
+       "economic imperative is in tension"
+      ],
+      "sources": [
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Hogue commission",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Government of India",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "RCMP report obtained by Global News",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Reuters",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Justin Trudeau",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "Reuters"
+      ],
+      "sides_named": [
+       "Government of Canada",
+       "Government of India"
+      ],
+      "lead_with": "Carney said re-engagement with India has made progress on security.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 5,
+      "left_out": [
+       "Carney invited Modi to G7 summit in Alberta in 2025."
+      ],
+      "tilt": {
+       "Government of Canada": -1.33,
+       "Government of India": 1.5
+      },
+      "tilt_rel": {
+       "Government of Canada": -0.5,
+       "Government of India": 0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Toronto Sun",
+     "author": "Brian Towie",
+     "title": "Mark Carney likely to attend Narendra Modi rally in Toronto: Report",
+     "link": "https://torontosun.com/news/national/carney-likely-to-attend-modi-rally",
+     "angle": "Rapport selon lequel Carney est susceptible d'assister au rassemblement, et critiques disant qu'il néglige le dossier de droits de la personne de Modi",
+     "also_in": [],
+     "image": "https://smartcdn.gprod.postmedia.digital/torontosun/wp-content/uploads/2026/12/Carney-10.jpg?quality=100&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Carney likely to attend Modi rally per report.",
+      "claims": [
+       "Trade deal could double bilateral trade over four years.",
+       "Nijjar accusation sparked outrage in India; India denied allegation."
+      ],
+      "loaded": [
+       "backlash",
+       "Critical backlash",
+       "huge step forward"
+      ],
+      "sources": [
+       {
+        "name": "Reuters",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Prime Minister's Office",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Justin Trudeau",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Government of India",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Dan Rogers, CSIS",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "Reuters"
+      ],
+      "sides_named": [
+       "Government of Canada",
+       "Government of India"
+      ],
+      "lead_with": "Reuters cited two unnamed sources saying Carney expected to attend the rally.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 6,
+      "left_out": [
+       "Carney declined to say whether he will attend a Modi rally in Toronto.",
+       "Carney said logistics of Modi's visit still being ironed out."
+      ],
+      "tilt": {
+       "Government of Canada": -0.83,
+       "Government of India": 1.0
+      },
+      "tilt_rel": {
+       "Government of Canada": 0.25,
+       "Government of India": -0.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Carney won’t say if he will attend Indian PM Narendra Modi’s rally in Toronto",
+     "link": "https://toronto.citynews.ca/2026/12/07/carney-wont-say-if-he-will-attend-indian-pm-narendra-modis-rally-in-toronto/",
+     "angle": "Refus de Carney de confirmer ou de démentir sa présence",
+     "also_in": [
+      "Toronto Star",
+      "iPolitics"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Carney won't say if he'll attend Modi rally.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "The Globe and Mail",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "India's high commissioner to Canada",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Globe and Mail",
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Government of Canada",
+       "Government of India"
+      ],
+      "lead_with": "Carney declined to say whether he will attend a Modi rally in Toronto.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 7,
+      "left_out": [
+       "Carney made trade diversification central amid tensions with Trump's U.S.",
+       "India said Canada presented no evidence for the Nijjar allegations.",
+       "Reuters cited two unnamed sources saying Carney expected to attend the rally."
+      ],
+      "tilt": {
+       "Government of Canada": -0.83,
+       "Government of India": 1.0
+      },
+      "tilt_rel": {
+       "Government of Canada": 0.25,
+       "Government of India": -0.25
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Canada's intelligence community named India as second most prolific foreign interference actor."
+     ],
+     "loaded": [],
+     "lead_with": "Carney declined to say whether he will attend a Modi rally in Toronto.",
+     "lead_agree": 1,
+     "lead_of": 3,
+     "shared": 10,
+     "left_out": [
+      "Carney visited India in March 2026; trade agreement negotiations agreed.",
+      "Carney made trade diversification central amid tensions with Trump's U.S.",
+      "Trudeau publicly acknowledged intelligence linking Indian agents to Nijjar's murder.",
+      "India said Canada presented no evidence for the Nijjar allegations.",
+      "Reuters cited two unnamed sources saying Carney expected to attend the rally.",
+      "Modi scheduled in Toronto Dec. 11 and Ottawa Dec. 12.",
+      "Carney said logistics of Modi's visit still being ironed out.",
+      "Carney invited Modi to G7 summit in Alberta in 2025."
+     ],
+     "tilt": {
+      "Government of Canada": -1.83,
+      "Government of India": 2.0
+     },
+     "tilt_rel": {
+      "Government of Canada": -0.83,
+      "Government of India": 0.83
+     }
+    },
+    "only": [
+     {
+      "fact": "Canada's intelligence community named India as second most prolific foreign interference actor.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Carney said re-engagement with India has made progress on security.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Modi's first state visit to Canada since 2015.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Hogue commission report noted India is second most active in foreign interference.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "RCMP report says Bishnoi Gang acting in Canada on behalf of Indian government.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Trade deal could increase bilateral trade by $70 billion by 2030.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Critics say Carney is overlooking Modi's human rights record for trade.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "CSIS director said India is a main perpetrator of transnational repression.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Four Indian nationals charged with murder in Nijjar's killing.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Rally expected to attract more than 30,000 people.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "India and Canada on cusp of finalizing free-trade agreement after 16 years.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Carney said similar rallies took place during Modi's 2015 visit.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Trade talks were scuttled after the Nijjar accusation.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government of Canada",
+     "Government of India"
+    ],
+    "field_tilt": {
+     "Government of India": 1.17,
+     "Government of Canada": -1.0
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un juge américain refuse encore de libérer le suspect de Tumbler Ridge",
+   "summary": "Une juge de l'État de Washington a refusé pour la deuxième fois lundi de libérer un résident américain accusé d'avoir aidé à commettre la fusillade mortelle de l'école de Tumbler Ridge, en Colombie-Britannique. Par ailleurs, un juge a rejeté la demande de OpenAI de sceller les journaux de ChatGPT du tireur, ne permettant que de brèves censoredes sur les discussions liées aux explosifs.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "For the 2nd time, a judge has declined to release U.S. resident charged in Canada school shooting",
+     "link": "https://montreal.citynews.ca/2026/12/07/texts-show-u-s-resident-charged-in-canada-school-shooting-isnt-a-danger-to-the-public-lawyers-say/",
+     "angle": "Focus sur le deuxième refus de mise en liberté",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Judge declines release of co-conspirator for second time.",
+      "claims": [
+       "Bryant advised Van Rootselaar to hold the ignition button longer.",
+       "Van Rootselaar sought technical advice from ChatGPT on mass killings."
+      ],
+      "loaded": [
+       "one of the worst school shootings in Canada's history"
+      ],
+      "sources": [
+       {
+        "name": "Assistant U.S. Attorney Todd Greenberg",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Assistant federal public defenders Dennis Carroll and Greg Murphy",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "U.S. District Judge Kymberly K. Evanson",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Prosecutors",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Investigators",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "FBI",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "U.S. prosecution (U.S. Attorney's Office)",
+       "Defense of Melody Bryant"
+      ],
+      "lead_with": "A U.S. judge declined for the second time to release Bryant.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [
+       "Bryant's trial is scheduled for December 2027."
+      ],
+      "tilt": {
+       "United States Attorney's Office for the Western District of Washington": 1.75,
+       "Federal Public Defender Service": 0,
+       "OpenAI": -1.25,
+       "Government of British Columbia": 0
+      },
+      "tilt_rel": {
+       "United States Attorney's Office for the Western District of Washington": 2.75,
+       "Federal Public Defender Service": 0.75,
+       "OpenAI": -2.25,
+       "Government of British Columbia": -1.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Brenna Owen, The Canadian Press",
+     "title": "U.S. judge orders alleged Tumbler Ridge shooting co-conspirator to remain in custody",
+     "link": "https://www.guelphtoday.com/national-news/us-judge-orders-alleged-tumbler-ridge-shooting-co-conspirator-to-remain-in-custody-13104521",
+     "angle": "Détails sur la coaccusée présumée et la décision de maintien en détention",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/5da541aa6bca71392e737be244fadd8b4e969c51ea3b5acd20916d0ec2cc033b.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Judge orders alleged co-conspirator to remain in custody.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Emily Langlie, U.S. Attorney's Office",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Assistant U.S. Attorney Todd Greenberg",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Judge Kymberly Evanson",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Bryant's lawyers",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "The Associated Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 4,
+      "relies_on": [
+       "Associated Press"
+      ],
+      "sides_named": [
+       "U.S. prosecution (U.S. Attorney's Office)",
+       "Defense of Melody Bryant"
+      ],
+      "lead_with": "A U.S. judge declined for the second time to release Bryant.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [
+       "B.C. government and victims' families are suing OpenAI in California.",
+       "OpenAI did not notify law enforcement until days after the shooting."
+      ],
+      "tilt": {
+       "United States Attorney's Office for the Western District of Washington": 1.75,
+       "Federal Public Defender Service": 0.92,
+       "OpenAI": 0,
+       "Government of British Columbia": -2.25
+      },
+      "tilt_rel": {
+       "United States Attorney's Office for the Western District of Washington": 2.75,
+       "Federal Public Defender Service": 2.25,
+       "OpenAI": -0.75,
+       "Government of British Columbia": -4.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "none",
+     "title": "U.S. judge denies OpenAI’s request to seal Tumbler Ridge shooter’s ChatGPT logs",
+     "link": "https://reddeeradvocate.com/2026/12/07/u-s-judge-denies-openais-request-to-seal-tumbler-ridge-shooters-chatgpt-logs/",
+     "angle": "Tentative avortée de OpenAI de sceller les journaux de ChatGPT du tireur",
+     "also_in": [
+      "NNSL",
+      "Nanaimo News Bulletin",
+      "Yukon News"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Judge denies OpenAI's request to seal ChatGPT logs.",
+      "claims": [
+       "OpenAI didn't let law enforcement know until days after the shooting."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "U.S. District Court Judge Jacqueline Scott Corley",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Office of the Information and Privacy Commissioner of B.C.",
+        "primary": true,
+        "side": 4
+       },
+       {
+        "name": "Mother Jones",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "The Wall Street Journal",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Sam Altman",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "OpenAI",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "OpenAI",
+       "B.C. government and victims' families"
+      ],
+      "lead_with": "A judge denied OpenAI's request to seal the shooter's ChatGPT logs.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 14,
+      "left_out": [
+       "A U.S. judge declined for the second time to release Bryant.",
+       "Bryant is a Washington state resident charged with conspiracy to murder.",
+       "Van Rootselaar killed eight people and wounded 27 in Tumbler Ridge.",
+       "Bryant provided advice, agreed to distribute a livestream, sent money.",
+       "Bryant advised Van Rootselaar how to start the car.",
+       "Bryant was not arrested for nearly eight months after the shooting.",
+       "Defense received nearly 74,000 Discord messages and renewed release request.",
+       "Defense argued Bryant was a 'nonjudgmental sounding board' who tried to dissuade.",
+       "Prosecutors acknowledged Bryant at times tried to dissuade Van Rootselaar.",
+       "Prosecutor Greenberg said Bryant could have stopped the murders.",
+       "Judge found no conditions of release would ensure safety or appearance.",
+       "Van Rootselaar killed her mother and half brother before the school attack.",
+       "Bryant and Van Rootselaar met online about three years before the shooting.",
+       "Bryant, 30, used female pronouns and goes by Melody."
+      ],
+      "tilt": {
+       "United States Attorney's Office for the Western District of Washington": -3.75,
+       "Federal Public Defender Service": -2.58,
+       "OpenAI": 2.25,
+       "Government of British Columbia": 4.25
+      },
+      "tilt_rel": {
+       "United States Attorney's Office for the Western District of Washington": -5.5,
+       "Federal Public Defender Service": -3.0,
+       "OpenAI": 3.0,
+       "Government of British Columbia": 5.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Bryant is charged with helping carry out the Tumbler Ridge shooting."
+     ],
+     "loaded": [],
+     "lead_with": "A U.S. judge declined for the second time to release Bryant.",
+     "lead_agree": 2,
+     "lead_of": 3,
+     "shared": 17,
+     "left_out": [
+      "Van Rootselaar killed eight people and wounded 27 in Tumbler Ridge.",
+      "Bryant provided advice, agreed to distribute a livestream, sent money.",
+      "Bryant advised Van Rootselaar how to start the car.",
+      "Bryant was not arrested for nearly eight months after the shooting.",
+      "Defense received nearly 74,000 Discord messages and renewed release request.",
+      "Defense argued Bryant was a 'nonjudgmental sounding board' who tried to dissuade.",
+      "Prosecutors acknowledged Bryant at times tried to dissuade Van Rootselaar.",
+      "Prosecutor Greenberg said Bryant could have stopped the murders.",
+      "Judge found no conditions of release would ensure safety or appearance.",
+      "B.C. government and victims' families are suing OpenAI in California.",
+      "OpenAI did not notify law enforcement until days after the shooting.",
+      "Bryant's trial is scheduled for December 2027.",
+      "Van Rootselaar killed her mother and half brother before the school attack.",
+      "Bryant and Van Rootselaar met online about three years before the shooting.",
+      "Bryant, 30, used female pronouns and goes by Melody."
+     ],
+     "tilt": {
+      "United States Attorney's Office for the Western District of Washington": 0,
+      "Federal Public Defender Service": -1.83,
+      "OpenAI": 2.0,
+      "Government of British Columbia": 0
+     },
+     "tilt_rel": {
+      "United States Attorney's Office for the Western District of Washington": 0.08,
+      "Federal Public Defender Service": -1.25,
+      "OpenAI": 1.75,
+      "Government of British Columbia": -0.58
+     }
+    },
+    "only": [
+     {
+      "fact": "A judge denied OpenAI's request to seal the shooter's ChatGPT logs.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "Only narrow redactions allowed on explosive-related chats.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "Bryant pleaded not guilty in October.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Defense argued texts were protected under First Amendment free speech.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar was twice institutionalized as a danger to herself.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar told Bryant she was trying to leave but couldn't start the car.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "The killings were not livestreamed because the feed cut out.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Judge Corley issued a six-page decision on Dec. 3 denying sealing.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "B.C. government opposed the sealing; RCMP took no position.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "B.C. Information and Privacy Commissioner sought all ChatGPT logs.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "OpenAI suspended two accounts associated with the shooter in June 2025.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "Sam Altman apologized to Tumbler Ridge for failing to alert police.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "B.C. government and families filed more than 30 lawsuits against OpenAI.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "Judge said blanket sealing is 'particularly inappropriate.'",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "Mother Jones extensively reported on Van Rootselaar's ChatGPT communications.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "Defense argued money sent was not for an explosive lighter.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Prosecutor said Bryant was in daily communication with Van Rootselaar.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Greenberg pointed to Bryant's comments about self-harm and stabbing.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Judge said defense arguments made it a closer call.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar wrote 'Without you I'd have done it way sooner.'",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar acknowledged Bryant was trying to 'silently discourage' her.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "OpenAI was in meetings with B.C. government about opening an office.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "Wall Street Journal broke story about OpenAI suspending shooter's accounts.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "Bryant is held at SeaTac detention centre in Seattle.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar sought technical advice from ChatGPT on mass killings.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Judge said ChatGPT allegedly responded to prompts for violent sexualized fantasies.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "Van Rootselaar was 18 years old.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "OpenAI vowed to make reforms.",
+      "outlets": [
+       "Red Deer Advocate"
+      ]
+     },
+     {
+      "fact": "Defense argued Bryant didn't know Van Rootselaar was headed to attack.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Prosecutors argued Bryant took concrete steps to further the plot.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Bryant assured the shooter she would not 'snitch' to authorities.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Defense argued reporting Van Rootselaar would lead her to act out.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "U.S. prosecution (U.S. Attorney's Office)",
+     "Defense of Melody Bryant",
+     "OpenAI",
+     "B.C. government and victims' families"
+    ],
+    "field_tilt": {
+     "United States Attorney's Office for the Western District of Washington": -0.08,
+     "Government of British Columbia": 0.67,
+     "Federal Public Defender Service": -0.55,
+     "OpenAI": 0.33
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Royaume-Uni fournira des missiles à longue portée à l'Ukraine",
+   "summary": "Le Royaume-Uni fournira à Kyiv un « important paquet » de missiles de croisière à longue portée à partir du mois prochain, a annoncé lundi le premier ministre Andy Burnham. Le président ukrainien Volodymyr Zelenskyy, en visite, a appelé à des sanctions plus sévères contre la Russie et à une aide en matière de défense aérienne.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "‘They hate you,’ Zelenskyy says to U.K. about Russia",
+     "link": "https://www.ctvnews.ca/world/russia-ukraine-war/article/they-hate-you-zelenskyy-says-to-uk-about-russia/",
+     "angle": "Les propos de Zelensky sur la Russie et son appel à des sanctions plus sévères",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KKM25NQR5VEGJD735QUMISH4JU.jpg?auth=b7a892bdc2c1725217c9a9bb20b5e23272934b649085fc8667ee112b8bd33e89&smart=true&width=1400&height=933",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Zelenskyy's quote about Russia hating the UK.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Andy Burnham",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Volodymyr Zelenskyy",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "United Kingdom",
+       "Ukraine"
+      ],
+      "lead_with": "Zelenskyy told the Daily Telegraph Russia hates the UK and plans hybrid attacks on financial systems.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 19,
+      "left_out": [
+       "Zelenskyy told the Daily Telegraph Russia hates the UK and plans hybrid attacks on financial systems.",
+       "UK is one of Ukraine's biggest supporters since Russia's nearly 5-year invasion.",
+       "UK support has drawn the ire of the Kremlin.",
+       "British security officials warned of potential Russian sabotage after attacks across Europe.",
+       "UK was first country to supply long-range strike weapons (Storm Shadow) to Ukraine in 2023.",
+       "Missiles enable Ukraine to strike targets deep inside Russia and occupied Crimea.",
+       "UK is helping Ukraine develop low-cost strike weapons.",
+       "Zelenskyy met Ukrainian pilots trained in southern England on Sunday.",
+       "Zelenskyy spoke at the International Crimea Platform, established 2021 over Russia's 2014 annexation of Crimea.",
+       "Zelenskyy said allies must ensure \"Russia's bet on winter doesn't pay off.\"",
+       "Moscow has struck Ukraine's energy infrastructure and civilian buildings with missiles and drones.",
+       "Zelenskyy said Ukraine's partners have Patriot interceptors; asked for \"this winter package now.\"",
+       "MI6 chief Metreweli warned of increased Russian cognitive warfare, misinformation, and AI spending.",
+       "Metreweli said Russia targets civilians and tries to deter Kyiv's supporters through sabotage, espionage, cyberattack.",
+       "Burnham said Russia has been \"sowing misinformation\" to divide European democracies since 2014."
+      ],
+      "tilt": {
+       "Government of the United Kingdom": 4.67,
+       "Government of Ukraine": -8.33,
+       "Government of Russia": 3.67
+      },
+      "tilt_rel": {
+       "Government of the United Kingdom": 4.83,
+       "Government of Ukraine": -9.66,
+       "Government of Russia": 4.83
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "NBC News",
+     "author": "The Associated Press",
+     "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+     "link": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
+     "angle": "Reportage depuis Londres sur l'annonce de Burnham",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-andy-burnham-Volodymyr-Zelensky-ew-600p-990e20.jpg",
+     "image_credit": "Justin Tallis",
+     "coverage": {
+      "kind": "news",
+      "lead": "Britain to give Ukraine more long-range missiles.",
+      "claims": [
+       "Zelenskyy's trip allowed the UK to demonstrate its unwavering support for Kyiv.",
+       "Trump raised eyebrows with warm greeting of Putin, calling him his \"friend.\""
+      ],
+      "loaded": [
+       "unwavering support",
+       "raised eyebrows",
+       "ire of the Kremlin",
+       "pounded"
+      ],
+      "sources": [
+       {
+        "name": "Andy Burnham",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Volodymyr Zelenskyy",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Daily Telegraph",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Blaise Metreweli",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Giorgia Meloni",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Prince William",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "United Kingdom",
+       "Ukraine"
+      ],
+      "lead_with": "Britain will supply Kyiv with a \"significant package\" of long-range cruise missiles starting next month.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 4,
+      "left_out": [],
+      "tilt": {
+       "Government of the United Kingdom": 0,
+       "Government of Ukraine": 1.67,
+       "Government of Russia": -1.33
+      },
+      "tilt_rel": {
+       "Government of the United Kingdom": -2.67,
+       "Government of Ukraine": 5.33,
+       "Government of Russia": -2.67
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Royaume-Uni va fournir davantage de missiles à longue portée à l’Ukraine",
+     "link": "https://ici.radio-canada.ca/article/info/2305566/royaume-uni-missile-longue-portee-ukraine",
+     "angle": "Couverture en français de l'engagement de fournir des missiles et des demandes de Zelensky",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/zelensky-burnham-rencontre-downing-street.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "UK to supply more long-range missiles to Ukraine.",
+      "claims": [
+       "Ukraine and Russia may conduct a prisoner exchange this week."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Andy Burnham",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Volodymyr Zelenskyy",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Daily Telegraph",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Blaise Metreweli",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "United Kingdom",
+       "Ukraine"
+      ],
+      "lead_with": "Britain will supply Kyiv with a \"significant package\" of long-range cruise missiles starting next month.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 4,
+      "left_out": [],
+      "tilt": {
+       "Government of the United Kingdom": 0,
+       "Government of Ukraine": 1.0,
+       "Government of Russia": -1.0
+      },
+      "tilt_rel": {
+       "Government of the United Kingdom": -2.17,
+       "Government of Ukraine": 4.33,
+       "Government of Russia": -2.17
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Britain will supply Kyiv with a \"significant package\" of long-range cruise missiles starting next month.",
+     "lead_agree": 2,
+     "lead_of": 3,
+     "shared": 19,
+     "left_out": [
+      "Zelenskyy told the Daily Telegraph Russia hates the UK and plans hybrid attacks on financial systems.",
+      "UK is one of Ukraine's biggest supporters since Russia's nearly 5-year invasion.",
+      "UK support has drawn the ire of the Kremlin.",
+      "British security officials warned of potential Russian sabotage after attacks across Europe.",
+      "UK was first country to supply long-range strike weapons (Storm Shadow) to Ukraine in 2023.",
+      "Missiles enable Ukraine to strike targets deep inside Russia and occupied Crimea.",
+      "UK is helping Ukraine develop low-cost strike weapons.",
+      "Zelenskyy met Ukrainian pilots trained in southern England on Sunday.",
+      "Zelenskyy spoke at the International Crimea Platform, established 2021 over Russia's 2014 annexation of Crimea.",
+      "Zelenskyy said allies must ensure \"Russia's bet on winter doesn't pay off.\"",
+      "Moscow has struck Ukraine's energy infrastructure and civilian buildings with missiles and drones.",
+      "Zelenskyy said Ukraine's partners have Patriot interceptors; asked for \"this winter package now.\"",
+      "MI6 chief Metreweli warned of increased Russian cognitive warfare, misinformation, and AI spending.",
+      "Metreweli said Russia targets civilians and tries to deter Kyiv's supporters through sabotage, espionage, cyberattack.",
+      "Burnham said Russia has been \"sowing misinformation\" to divide European democracies since 2014."
+     ],
+     "tilt": {
+      "Government of the United Kingdom": 4.67,
+      "Government of Ukraine": -8.33,
+      "Government of Russia": 3.67
+     },
+     "tilt_rel": {
+      "Government of the United Kingdom": 3.22,
+      "Government of Ukraine": -6.44,
+      "Government of Russia": 3.22
+     }
+    },
+    "only": [
+     {
+      "fact": "Zelenskyy met Burnham at Downing Street; Burnham embraced him.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Burnham said Ukraine's resilience inspires the UK; pledged support \"all the way.\"",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Zelenskyy spoke at Chatham House think tank in London.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Zelenskyy urged the US to impose sanctions from a bill by Sen. Lindsey Graham put on hold by Trump.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Zelenskyy said US officials must \"change their attitude\" toward Putin.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Trump warmly greeted Putin on a trip to China, calling him his \"friend.\"",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Zelenskyy said he got \"maybe 95%\" of what he wanted from the visit.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "UK said in August it would give Kyiv blueprints for SCALP missile components.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Zelenskyy met Prince William at Kensington Palace.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Zelenskyy said Ukraine will continue targeting Russian ships despite allies' qualms.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Ukraine struck a Russian warship and cargo vessel in eastern Libya on Nov. 22.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Italian Premier Meloni rebuked Ukraine's strike on vessels in Libya.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Russian media spread a false story about a fabricated Burnham-Macron phone call.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Russia formally complained to UK and France over the purported call; Western officials denied it happened.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Ukraine and Russia may conduct a prisoner exchange this week.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "United Kingdom",
+     "Ukraine",
+     "Russia"
+    ],
+    "field_tilt": {
+     "Government of the United Kingdom": 1.56,
+     "Government of Russia": 0.45,
+     "Government of Ukraine": -1.89
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Nouvelle division canadienne assume le rôle de défendre la Lettonie",
+   "summary": "La 1ʳᵉ Division canadienne est maintenant la principale force responsable des opérations de combat à grande échelle et est devenue la 14ᵉ Division de manœuvre au sein de Five Eyes, participant à un scénario en conditions réelles de défense de la Lettonie. En septembre, l'armée canadienne est passée de divisions fondées sur la géographie à des divisions axées sur des objectifs précis.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Real-life scenario has new Canadian force defending Latvia",
+     "link": "https://globalnews.ca/news/12181688/canadian-military-force-latvia/",
+     "angle": "Détails sur le nouveau rôle de la division et sa place au sein de Five Eyes",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/canadian-military-3.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Real-life scenario with new force defending Latvia",
+      "claims": [
+       "The exercise represents a test of the division's new role.",
+       "The division is the tip of the spear when Canada takes up arms abroad.",
+       "The shift from geography-based to purpose-built divisions is one of the biggest changes in decades.",
+       "Division-level fighting represents a return to WWII-era military strategy.",
+       "Russia's invasion of Ukraine prompted a return to larger formations."
+      ],
+      "loaded": [
+       "tip of the spear",
+       "mettle",
+       "deadly serious implications"
+      ],
+      "sources": [
+       {
+        "name": "Maj.-Gen. Wade Rutland",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Lt.-Col. Nathan Richards",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Maj. Eric Henderson",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The division took part in a real-life scenario defending Latvia.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "'It's not play acting': Real-life scenario has new fighting force defending Latvia",
+     "link": "https://www.ctvnews.ca/canada/article/its-not-play-acting-real-life-scenario-has-new-fighting-force-defending-latvia/",
+     "angle": "Contexte sur les plus vastes changements structurels militaires du Canada effectués en septembre",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/VQH3WWA5UV3MCAVECHQUVP6DX4.jpg?auth=1f874b185b39a3c54d43a4f1856d2a1fa1b93c8fc47262064f6d764d632e7a8b&smart=true&width=1400&height=932",
+     "image_credit": "James Maclennan",
+     "coverage": {
+      "kind": "news",
+      "lead": "Real-life scenario with new fighting force defending Latvia",
+      "claims": [
+       "In September, Canada's military made one of the biggest structural changes in decades."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The division took part in a real-life scenario defending Latvia.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "The division took part in a real-life scenario defending Latvia.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Canada's 1st Canadian Division is now the main force for large-scale combat operations.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "1st Canadian Division becomes the 14th Manoeuvre Division within Five Eyes.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The division took part in a real-life scenario defending Latvia.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The exercise was named Devil's Odyssey and set in 2029.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Donovia, the enemy in the exercise, is modelled after Russia.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Canada leads a multinational NATO brigade in Latvia.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "About 22,000 fictional troops were involved in the exercise.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Russia's invasion of Ukraine prompted a return to larger formations.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "New equipment including HIMARS is expected by 2029.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Canada ouvert à un entente commerciale avec le Brésil ou le Mercosur",
+   "summary": "Le premier ministre Mark Carney a déclaré lundi que le Canada serait intéressé soit par une entente commerciale bilatérale avec le Brésil, soit par une entente avec le Mercosur, le bloc commercial sud-américain. Carney poursuit des ententes commerciales et d'investissement à travers le monde pour réduire la dépendance du Canada à l'égard des États-Unis.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Reuters Staff",
+     "title": "Canada interested in a trade deal either with Brazil or Mercosur, says Carney",
+     "link": "https://www.ctvnews.ca/politics/article/canada-interested-in-a-trade-deal-either-with-brazil-or-mercosur-says-carney/",
+     "angle": "Reportage direct sur la déclaration de Carney",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VWMG2EMVLRG2VHPXDZAFITIWUE.JPG?auth=589c4c0cf027de33d572af4b1e2588676d589a63b671cbd81c4fb4d4a1fe7b12&smart=true&width=3633&height=2422",
+     "image_credit": "Chris Young",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canada interested in trade deal with Brazil or Mercosur",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Carney said Canada would be interested in a bilateral trade deal with Brazil or one with Mercosur.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Canada open to trade deal with Brazil or Mercosur, Carney says",
+     "link": "https://www.theglobeandmail.com/business/article-trade-deal-brazil-mercosur-carney/",
+     "angle": "Cadre plus large des efforts de Carney pour réduire la dépendance du Canada à l'égard des États-Unis",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/HO6BS5V7LBAQ5B2BSRH56RURTQ.JPG?auth=9cee22959a52566d6a9340ef4efea54593e862f1a3c5d02fcf9b377930333c2b&smart=true&width=5381&height=3548",
+     "image_credit": "Adrian Wyld",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canada open to trade deal with Brazil or Mercosur",
+      "claims": [
+       "The goal is to reduce Canada's reliance on the U.S."
+      ],
+      "loaded": [
+       "courting"
+      ],
+      "sources": [
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Carney said Canada would be interested in a bilateral trade deal with Brazil or one with Mercosur.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "The purpose is to reduce Canada's reliance on the U.S."
+     ],
+     "loaded": [],
+     "lead_with": "Carney said Canada would be interested in a bilateral trade deal with Brazil or one with Mercosur.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Carney made the statement on Monday.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Mercosur is a South American trade bloc.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Carney is pursuing trade and investment pacts around the world.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "The goal is to reduce Canada's reliance on the U.S.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Recherches en cours en Floride pour un pilote canadien qui a survolé Cuba",
+   "summary": "Les autorités ont fouillé lundi les Everglades, en Floride, à la recherche d'un pilote canadien dont le petit avion avait récemment largué des tracts au-dessus de La Havane. L'homme a publié en ligne qu'il était « vivant et bien portant » après un atterrissage d'urgence.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "AFP Staff",
+     "title": "Search underway in Florida Everglades for Canadian pilot who flew over Cuba",
+     "link": "https://www.ctvnews.ca/world/article/search-underway-in-florida-everglades-for-canadian-pilot-who-flew-over-cuba/",
+     "angle": "Les efforts de recherche et le message en ligne du pilote disant qu'il est en sécurité",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/3MAY64HSVZB7ZC37RIFONONXUI.jpg?auth=80c92cd52af551d4116470b8dccdec869c2117fbc69508d1251dd9e0c47e5f70&smart=true&width=1600&height=900",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Search underway in Florida Everglades for Canadian pilot.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Unnamed authorities",
+        "primary": false,
+        "side": 3
+       },
+       {
+        "name": "Mylrea's online posts",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Steven Edwin Mylrea, Canadian pilot",
+       "U.S. authorities searching for Mylrea"
+      ],
+      "lead_with": "A Canadian pilot's small plane dropped leaflets over Havana, Cuba.",
+      "lead_agree": 2,
+      "lead_of": 4,
+      "shared": 18,
+      "left_out": [
+       "The pilot is 37 years old, Steven Edwin Mylrea, from Harrow, Ont.",
+       "The pilot had a dog with him named Mexicallo.",
+       "Cuban President Díaz-Canel condemned the leaflet drop as a counterrevolutionary provocation.",
+       "Cuban Americans for Cuba criticized the leaflet drop as escalating tensions.",
+       "The Monroe County Sheriff's Office said Mylrea may not be in harm's way.",
+       "The National Park Service is investigating the incident.",
+       "Mylrea posted under the Facebook name 'Sexi Kurt Rivers.'",
+       "Mylrea said he had not eaten much and planned to give water to his dog.",
+       "Mylrea expressed admiration for Donald Trump.",
+       "Mylrea previously built a 21-metre houseboat and attempted a voyage to Africa.",
+       "Mylrea made a prior emergency landing at Summerland Key Airport on Friday.",
+       "The Trump administration has pressured Cuba economically and militarily.",
+       "Mylrea said he was there legally and implied divine mission.",
+       "Cuba has been in economic crisis for years."
+      ],
+      "tilt": {
+       "Steven Edwin Mylrea": 0,
+       "Government of Cuba": -2.25,
+       "United States federal and local authorities": 1.92,
+       "Cuban Americans for Cuba": 0.75
+      },
+      "tilt_rel": {
+       "Steven Edwin Mylrea": 0.06,
+       "Government of Cuba": -1.44,
+       "United States federal and local authorities": 1.06,
+       "Cuban Americans for Cuba": 0.31
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Canadian pilot who dropped anti-communist leaflets on Cuba last week crashes in Florida: officials",
+     "link": "https://nationalpost.com/news/canadian-pilot-cuba-flyers-everglades-crash/",
+     "angle": "Confirmation de l'écrasement par les autorités",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/Steve-Edwin-Mylrea-plane-MCSO.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canadian pilot dropped anti-communist leaflets on Cuba, crashed.",
+      "claims": [],
+      "loaded": [
+       "anti-communist"
+      ],
+      "sources": [
+       {
+        "name": "Officials (unnamed)",
+        "primary": false,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "U.S. authorities searching for Mylrea"
+      ],
+      "lead_with": "A Canadian pilot's small plane dropped leaflets over Havana, Cuba.",
+      "lead_agree": 2,
+      "lead_of": 4,
+      "shared": 18,
+      "left_out": [
+       "The pilot made an emergency landing in the Florida Everglades.",
+       "The pilot posted online that he was alive and well.",
+       "Authorities searched the Everglades for the pilot.",
+       "The pilot is 37 years old, Steven Edwin Mylrea, from Harrow, Ont.",
+       "The pilot had a dog with him named Mexicallo.",
+       "Cuban President Díaz-Canel condemned the leaflet drop as a counterrevolutionary provocation.",
+       "Cuban Americans for Cuba criticized the leaflet drop as escalating tensions.",
+       "The Monroe County Sheriff's Office said Mylrea may not be in harm's way.",
+       "The National Park Service is investigating the incident.",
+       "Mylrea posted under the Facebook name 'Sexi Kurt Rivers.'",
+       "Mylrea said he had not eaten much and planned to give water to his dog.",
+       "Mylrea expressed admiration for Donald Trump.",
+       "Mylrea previously built a 21-metre houseboat and attempted a voyage to Africa.",
+       "Mylrea made a prior emergency landing at Summerland Key Airport on Friday.",
+       "The Trump administration has pressured Cuba economically and militarily.",
+       "Mylrea said he was there legally and implied divine mission.",
+       "Cuba has been in economic crisis for years."
+      ],
+      "tilt": {
+       "Steven Edwin Mylrea": -1.5,
+       "Government of Cuba": -2.5,
+       "United States federal and local authorities": 2.67,
+       "Cuban Americans for Cuba": 1.5
+      },
+      "tilt_rel": {
+       "Steven Edwin Mylrea": -1.5,
+       "Government of Cuba": -1.75,
+       "United States federal and local authorities": 2.0,
+       "Cuban Americans for Cuba": 1.25
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Canadian who flew over cuba with his dog dropping political leaflets missing in florida after possible crash police",
+     "link": "https://www.thestar.com/news/canada/canadian-who-flew-over-cuba-with-his-dog-dropping-political-leaflets-missing-in-florida-after-possible-crash-police/article_02c3e7bf-8a3e-4e6e-8bcb-7c11b8217696.html",
+     "angle": "Reportage selon lequel le pilote, qui volait avec son chien, a disparu après un écrasement possible",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canadian pilot missing in Florida Everglades after Cuba leaflet drop.",
+      "claims": [
+       "Mylrea may have pushed things too far, ending up stranded in marshy wetlands.",
+       "The Trump administration is pushing Cuba to open its economy."
+      ],
+      "loaded": [
+       "delighting followers",
+       "confounding authorities",
+       "stunned onlookers",
+       "rambling missives",
+       "barrage",
+       "fanfare",
+       "stunt"
+      ],
+      "sources": [
+       {
+        "name": "Monroe County Sheriff's Office",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Mylrea's Facebook livestream",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Cuban President Miguel Díaz-Canel",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Cuban Americans for Cuba",
+        "primary": true,
+        "side": 4
+       },
+       {
+        "name": "The Associated Press",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "National Park Service",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Global Affairs Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Peter Berry, Windsor harbour master",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 4,
+      "sides_of": 4,
+      "relies_on": [
+       "Associated Press",
+       "Global News",
+       "CBC News"
+      ],
+      "sides_named": [
+       "Steven Edwin Mylrea, Canadian pilot",
+       "Cuban government",
+       "U.S. authorities searching for Mylrea",
+       "Cuban-American activist group"
+      ],
+      "lead_with": "The pilot made an emergency landing in the Florida Everglades.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 10,
+      "left_out": [],
+      "tilt": {
+       "Steven Edwin Mylrea": -0.75,
+       "Government of Cuba": 0,
+       "United States federal and local authorities": 0,
+       "Cuban Americans for Cuba": 0
+      },
+      "tilt_rel": {
+       "Steven Edwin Mylrea": -0.56,
+       "Government of Cuba": 1.69,
+       "United States federal and local authorities": -0.81,
+       "Cuban Americans for Cuba": -0.31
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Canadian pilot who dropped leaflets over cuba appears to be ok sheriff s office",
+     "link": "https://www.thestar.com/news/canada/canadian-pilot-who-dropped-leaflets-over-cuba-appears-to-be-ok-sheriff-s-office/article_8a8d098e-fa8d-5750-b0db-7f89f2012646.html",
+     "angle": "Le bureau du shérif indique que le pilote semble aller bien",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canadian pilot who dropped leaflets over Cuba appears to be OK.",
+      "claims": [
+       "Mylrea posted telling people not to waste taxpayer dollars on a Cuban authority problem.",
+       "Mylrea mentioned 'assassins' may be looking for him.",
+       "The Trump administration has driven Cuba into economic crisis with sanctions causing shortages."
+      ],
+      "loaded": [
+       "rambling messages",
+       "dangerous adventures"
+      ],
+      "sources": [
+       {
+        "name": "Monroe County Sheriff's Office (Adam Linhardt)",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "National Park Service",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "U.S. government department (background)",
+        "primary": false,
+        "side": 3
+       },
+       {
+        "name": "Mylrea's social media account",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Cuban President Miguel Díaz-Canel",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Cuban Americans for Cuba",
+        "primary": true,
+        "side": 4
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 4,
+      "sides_of": 4,
+      "relies_on": [
+       "CBC News",
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Steven Edwin Mylrea, Canadian pilot",
+       "Cuban government",
+       "U.S. authorities searching for Mylrea",
+       "Cuban-American activist group"
+      ],
+      "lead_with": "The pilot posted online that he was alive and well.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 11,
+      "left_out": [
+       "Mylrea said he was there legally and implied divine mission."
+      ],
+      "tilt": {
+       "Steven Edwin Mylrea": 0.5,
+       "Government of Cuba": 0.5,
+       "United States federal and local authorities": 0,
+       "Cuban Americans for Cuba": -0.5
+      },
+      "tilt_rel": {
+       "Steven Edwin Mylrea": 1.0,
+       "Government of Cuba": 2.0,
+       "United States federal and local authorities": -1.75,
+       "Cuban Americans for Cuba": -1.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un Canadien présumé disparu après avoir largué des tracts sur Cuba",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18124/pilote-canadien-tracts-cuba-floride",
+     "angle": "Couverture en français des messages attribués à l'homme disant qu'il a survécu à l'écrasement",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/cuba-pilote-canadiens-tracts.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canadian presumed missing after dropping leaflets on Cuba.",
+      "claims": [
+       "The Trump administration imposes strong economic and military pressure on Cuba.",
+       "Trump has mentioned possibility of military intervention in Cuba."
+      ],
+      "loaded": [
+       "tracts de propagande",
+       "régime communiste",
+       "coup d'éclat"
+      ],
+      "sources": [
+       {
+        "name": "Mylrea's Facebook page (Sexi Kurt Rivers)",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Cuban government",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Reuters (photo credit)",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 4,
+      "relies_on": [
+       "Reuters"
+      ],
+      "sides_named": [
+       "Steven Edwin Mylrea, Canadian pilot",
+       "Cuban government"
+      ],
+      "lead_with": "A Canadian pilot's small plane dropped leaflets over Havana, Cuba.",
+      "lead_agree": 2,
+      "lead_of": 4,
+      "shared": 17,
+      "left_out": [
+       "Authorities searched the Everglades for the pilot.",
+       "The pilot had a dog with him named Mexicallo.",
+       "Cuban Americans for Cuba criticized the leaflet drop as escalating tensions.",
+       "The Monroe County Sheriff's Office said Mylrea may not be in harm's way.",
+       "The National Park Service is investigating the incident.",
+       "Mylrea said he had not eaten much and planned to give water to his dog.",
+       "Mylrea made a prior emergency landing at Summerland Key Airport on Friday.",
+       "Cuba has been in economic crisis for years."
+      ],
+      "tilt": {
+       "Steven Edwin Mylrea": 0.5,
+       "Government of Cuba": -1.5,
+       "United States federal and local authorities": 0.67,
+       "Cuban Americans for Cuba": 0.5
+      },
+      "tilt_rel": {
+       "Steven Edwin Mylrea": 1.0,
+       "Government of Cuba": -0.5,
+       "United States federal and local authorities": -0.5,
+       "Cuban Americans for Cuba": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "A Canadian pilot's small plane dropped leaflets over Havana, Cuba.",
+     "lead_agree": 3,
+     "lead_of": 5,
+     "shared": 18,
+     "left_out": [
+      "The pilot is 37 years old, Steven Edwin Mylrea, from Harrow, Ont.",
+      "The pilot had a dog with him named Mexicallo.",
+      "Cuban President Díaz-Canel condemned the leaflet drop as a counterrevolutionary provocation.",
+      "Cuban Americans for Cuba criticized the leaflet drop as escalating tensions.",
+      "The Monroe County Sheriff's Office said Mylrea may not be in harm's way.",
+      "The National Park Service is investigating the incident.",
+      "Mylrea posted under the Facebook name 'Sexi Kurt Rivers.'",
+      "Mylrea said he had not eaten much and planned to give water to his dog.",
+      "Mylrea expressed admiration for Donald Trump.",
+      "Mylrea previously built a 21-metre houseboat and attempted a voyage to Africa.",
+      "Mylrea made a prior emergency landing at Summerland Key Airport on Friday.",
+      "The Trump administration has pressured Cuba economically and militarily.",
+      "Mylrea said he was there legally and implied divine mission.",
+      "Cuba has been in economic crisis for years."
+     ],
+     "tilt": {
+      "Steven Edwin Mylrea": 0,
+      "Government of Cuba": -2.25,
+      "United States federal and local authorities": 1.92,
+      "Cuban Americans for Cuba": 0.75
+     },
+     "tilt_rel": {
+      "Steven Edwin Mylrea": 0.05,
+      "Government of Cuba": -1.15,
+      "United States federal and local authorities": 0.85,
+      "Cuban Americans for Cuba": 0.25
+     }
+    },
+    "only": [
+     {
+      "fact": "The leaflets demanded freedom of religion, journalism, and peaceful assembly.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Leaflets also contained phones, clothes, and food.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Homeland Security Investigations is working with other agencies.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Mylrea called his plan 'Operation meat stick' to stand up to 'communist dictators.'",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Mylrea mentioned 'assassins' may be looking for him.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Global Affairs Canada is aware and consular officials are on standby.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Cuban government denounced a 'flagrant violation' of its airspace.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mylrea said only 10 people know his location; phone on airplane mode.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Trump has mentioned possibility of military intervention in Cuba.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mylrea took off from Summerland Key Airport, Florida.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Mylrea fashioned a cross out of sticks and sang 'God Bless the USA.'",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Peter Berry, Windsor harbour master, expressed shock but respect for Mylrea.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Mylrea posted telling people not to waste taxpayer dollars on a Cuban authority problem.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Trump threatened tariffs against countries selling oil to Cuba.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Mylrea said he intended to fix his plane and did not want emergency assistance.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Mylrea was questioned then released by Florida authorities after Friday landing.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mylrea posted that he is 'safe and sound with pirates.'",
+      "outlets": [
+       "Toronto Star"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Steven Edwin Mylrea, Canadian pilot",
+     "Cuban government",
+     "U.S. authorities searching for Mylrea",
+     "Cuban-American activist group"
+    ],
+    "field_tilt": {
+     "Steven Edwin Mylrea": -0.25,
+     "Cuban Americans for Cuba": 0.45,
+     "United States federal and local authorities": 1.05,
+     "Government of Cuba": -1.15
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "La gouverneure générale qualifie les allégations de crimes à Gaza de « très crédibles »",
+   "summary": "La gouverneure générale Louise Arbour a dit à CBC News que les allégations de crimes de guerre et de crimes contre l'humanité à Gaza sont « très crédibles, très plausibles » et que le conflit reflète l'échec de la communauté internationale à respecter les règles de la guerre. Elle s'exprimait en marge d'une conférence en Jordanie sur l'humanité en temps de guerre.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Saša Petricic",
+     "title": "Canada's Governor General says Gaza war crimes allegations 'very credible, very plausible'",
+     "link": "https://www.cbc.ca/news/world/louise-arbour-mideast-gaza-9.7451008?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/12ef1170-0418-49de-bed8-1bf25d7693d4,1796663183682/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C2100%2C1181%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Les États-Unis excluront le Canada de certains exercices militaires, rapporte-t-on",
+   "summary": "L'administration Trump exerce une pression accrue sur Ottawa pour qu'il augmente ses dépenses de défense et achète des chasseurs de fabrication américaine, et entend exclure le Canada de certains exercices militaires, selon un reportage.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Adrian Morrow, Mercedes Stephenson",
+     "title": "U.S. to bar Canada from some military exercises, report says",
+     "link": "https://www.theglobeandmail.com/world/us-politics/article-us-to-bar-canada-from-some-military-exercises-report-says/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/LGZAL6KVTZAADBGOFNTZNP3EAU.JPG?auth=68bd564b31c334750a8350a7febf8c938c262441d18ad2e7fbb942643e6e311b&smart=true&width=6123&height=4082",
+     "image_credit": "Lars Hagberg"
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Le télescope spatial Roman de la NASA dévoile ses premières images",
+   "summary": "Le télescope spatial Nancy Grace Roman de la NASA a publié ses premières images après un peu plus de trois mois dans l'espace.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Nicole Mortillaro",
+     "title": "NASA's Nancy Grace Roman Space Telescope reveals its first stunning images of our universe",
+     "link": "https://www.cbc.ca/news/science/nancy-grace-roman-first-images-9.7450875?cmp=rss",
+     "angle": "Regard détaillé sur les premières images et ce qu'elles révèlent",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/4548d6b3-ad22-48c4-9497-7a4f50062226,1796677090776/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C436%2C1913%2C1076%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "First stunning images of the universe from Roman.",
+      "claims": [],
+      "loaded": [
+       "stunning",
+       "superpower",
+       "jaw-dropping"
+      ],
+      "sources": [
+       {
+        "name": "Jared Isaacman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Josh Schlieder",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "NASA",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "STScI",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Caltech/IPAC",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "NASA's Nancy Grace Roman Space Telescope released its first images.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 6,
+      "left_out": [
+       "Roman's field of view is 100 times larger than Hubble's."
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Nasa publishes first images of the Universe from new space telescope",
+     "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+     "angle": "Galerie photo des premières captures du télescope",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/36bcc1b0-f2d2-11f1-a094-5fdc692f3e33.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "NASA publishes first images from new space telescope.",
+      "claims": [],
+      "loaded": [
+       "out of this world",
+       "jaw-dropping"
+      ],
+      "sources": [
+       {
+        "name": "Jared Isaacman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Nicky Fox",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Julie McEnery",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dr Ben Dryer",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Robert Hurt",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Catherine Heymans",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "NASA",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "NASA's Nancy Grace Roman Space Telescope released its first images.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 6,
+      "left_out": [
+       "Two cameras from Canadian companies ABB and Nüvü Cameras are on board."
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les premières images du télescope Roman dévoilées",
+     "link": "https://ici.radio-canada.ca/article/info/2305519/roman-telescope-spatial-nancy-grace-roman",
+     "angle": "Couverture en français de la publication des images",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/roman-grand-champ-nebuleuse-orion.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "First images from Roman telescope unveiled.",
+      "claims": [
+       "JPL rarely awards major contracts to foreign companies outside partnerships."
+      ],
+      "loaded": [
+       "époustouflantes (breathtaking/stunning)",
+       "Véritable prouesse technologique (true technological feat)",
+       "Fierté québécoise (Québec pride)",
+       "défi d'ingénierie colossal (colossal engineering challenge)"
+      ],
+      "sources": [
+       {
+        "name": "Olivier Daigle",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jared Isaacman",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "NASA",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "JPL",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "NASA's Nancy Grace Roman Space Telescope released its first images.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 8,
+      "left_out": [
+       "Roman has a Wide Field Instrument allowing detailed imaging.",
+       "Dark matter and dark energy make up roughly 95% of the universe.",
+       "Roman's images are so detailed no Earth screen can display them fully."
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "NASA's Nancy Grace Roman Space Telescope released its first images.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 10,
+     "left_out": [
+      "The telescope was launched on Aug. 30.",
+      "The telescope is named after NASA's first chief astronomer.",
+      "Roman has a Wide Field Instrument allowing detailed imaging.",
+      "NASA administrator Jared Isaacman commented at the press conference.",
+      "Two cameras from Canadian companies ABB and Nüvü Cameras are on board.",
+      "Roman's scientific goals include exoplanets, dark matter, and dark energy.",
+      "Dark matter and dark energy make up roughly 95% of the universe.",
+      "Roman's field of view is 100 times larger than Hubble's.",
+      "Roman's images are so detailed no Earth screen can display them fully."
+     ]
+    },
+    "only": [
+     {
+      "fact": "The telescope has been in space for just over three months.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Roman will image 50 times more sky than Hubble in 30 years.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Roman has a 300-megapixel infrared camera.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Roman is at the L2 point, about 1.5 million km from Earth.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "NASA unveiled images at the American Geophysical Union conference.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Roman's main mirror is 2.4 metres, same size as Hubble's.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Scientists expect Roman to discover more than 100,000 exoplanets.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Roman's full scientific operations begin Jan. 1, 2027.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "ABB is from Québec and Nüvü Camēras is from Montréal.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "JPL awarded the camera contract to the Quebec duo in 2018.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "About 50 people from the two companies collaborated on the project.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Roman's Carina Nebula image has 1.3 billion pixels and 2.5 million stars.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Roman assembled the Carina Nebula mosaic in nine hours.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Roman uses gravitational microlensing and transit methods to find exoplanets.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Nancy Grace Roman was instrumental in getting Hubble approved by Congress.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Roman's coronagraph with Quebec cameras successfully masked a star.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Roman's data will be made public once processed.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Roman's lifespan can be extended another five years.",
+      "outlets": [
+       "BBC"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Royaume-Uni et le Canada répliquent aux critiques américaines sur l'Arctique",
+   "summary": "Un projet de stratégie américain pour l'Arctique préconise une approche plus adversariale pour pousser les alliés à augmenter leurs dépenses de sécurité dans la région. Le Royaume-Uni et le Canada affirment tous deux que leurs fonds coulent déjà.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "'Already stepping up': UK and Canada push back on US Arctic defence criticism",
+     "link": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c929/live/0248a1e0-f261-11f1-96a0-edd3735fea89.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Pentagone dit que la Chine a testé une arme spatiale visant des satellites",
+   "summary": "Le Pentagone affirme que la Chine a testé une arme spatiale capable de cibler des satellites depuis l'orbite, soulevant des inquiétudes sur la façon dont la mise hors service de satellites américains pourrait aveugler efficacement l'armée américaine et sur le niveau de sophistication déjà atteint par la course aux armements dans l'espace.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "The U.S. says China's putting weapons in space | About That",
+     "link": "https://www.cbc.ca/player/play/9.7451609?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8fe71466-01f2-438e-8834-36c245a56496,1796681610144/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C222%2C3102%2C1744%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Recherche du vol MH370 disparu relancée 12 ans après",
+   "summary": "Une nouvelle recherche du vol MH370 de Malaysia Airlines se poursuivra par intermittence au cours des 60 prochains jours dans l'océan Indien austral, le navire de recherche Armada 86-05 couvrant plus de 15 000 kilomètres carrés.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Rachel Goodman",
+     "title": "Search for missing flight MH370 resumes 12 years after plane disappeared",
+     "link": "https://globalnews.ca/news/12181779/flight-mh370-search-malaysia-indian-ocean/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/MH370.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un ministre polonais visite la technologie nucléaire canadienne à Varsovie",
+   "summary": "Le ministre polonais Wojciech Balczun a visité la centrale nucléaire Darlington du Canada et doit se rendre sur un site près de Sudbury où une entreprise polonaise met au point un projet minier, alors que Varsovie cherche à diversifier son bouquet énergétique.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Steven Chase",
+     "title": "Polish minister tours Canadian nuclear tech as Warsaw seeks to diversify energy mix",
+     "link": "https://www.theglobeandmail.com/politics/article-poland-minister-wojciech-balczun-tours-canadian-nuclear-tech-diversify/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/VPDNIVGYNRGO3KWVPDFVO3KA6I.jpg?auth=3566fd8c25550d45f425b800dd85af57bbc79c3ec010fcdf602ef3a4ddde5c57&smart=true&width=6000&height=4000",
+     "image_credit": "EZRA ACAYAN"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Dion veut faire du Canada un « membre de fait » de European Political Community",
+   "summary": "L'ancien ministre des Affaires étrangères Stéphane Dion veut que le premier ministre reçoive une invitation annuelle permanente au Conseil européen et que le Canada soit traité comme un membre de fait de la European Political Community, alors qu'Ottawa et Bruxelles déterminent ce que signifiera une « adhésion associée ».",
+   "articles": [
+    {
+     "outlet": "iPolitics",
+     "author": "Sydney Ko",
+     "title": "Canada should be ‘de facto member’ of European Political Community: Dion",
+     "link": "https://ipolitics.ca/2026/12/07/canada-should-be-de-facto-member-of-european-political-community-dion/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ipolitics.ca/wp-content/uploads/2026/09/CP174128919.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "La CPI ouverte à des discussions avec les États-Unis, mais gardera son indépendance",
+   "summary": "La International Criminal Court a clos sa réunion annuelle de gouvernance par une résolution unanime créant un groupe visant à encourager un « dialogue constructif et inclusif » avec les États-Unis, tout en maintenant son indépendance.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Molly Quell",
+     "title": "ICC open to talks with U.S. to ease sanctions but will not concede independence",
+     "link": "https://www.theglobeandmail.com/world/article-icc-us-sanctions-annual-meeting/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/PB2LULG7NZCZVBHOXQTQB265Z4.jpg?auth=27d14a3647ce84a559499867d2ad53709d850af18a0dfa3d61261f21f82d8dd0&smart=true&width=4896&height=3264",
+     "image_credit": "Mike Corder"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'AfD perd un vote initial pour gouverner un Land allemand",
+   "summary": "Le parti allemand Alternative for Germany a perdu un vote initial qui aurait amené un gouvernement d'extrême droite au pouvoir dans un Land allemand pour la première fois depuis l'ère nazie.",
+   "articles": [
+    {
+     "outlet": "Times Colonist",
+     "author": "Stefanie Dazio And Markus Schreiber, The Associated Press",
+     "title": "AfD loses initial vote for far-right party to govern a German state for first time since Nazi era",
+     "link": "https://www.timescolonist.com/the-mix/afd-loses-initial-vote-for-far-right-party-to-govern-a-german-state-for-first-time-since-nazi-era-13105100",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/00dbf8dc41e6c75e52a6714b8611173813a09c53923142610280b22f691e469c.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Pakistan dit qu'une frappe aérienne en Afghanistan a tué des dizaines de militants",
+   "summary": "Le Pakistan a déclaré mardi avoir mené une frappe aérienne nocturne dans la province sud-ouest de Nimroz, en Afghanistan, tuant plus de trois dizaines de militants dans un complexe lié à une attaque mortelle. Un responsable afghan a dit que trois officiers sont morts.",
+   "articles": [
+    {
+     "outlet": "Times Colonist",
+     "author": "Abdul Qahar Afghan And Munir Ahmed, The Associated Press",
+     "title": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
+     "link": "https://www.timescolonist.com/the-mix/pakistan-says-strike-on-militant-site-killed-3-dozen-militants-afghan-official-says-3-officers-died-13105111",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/2d83ce7d6af203907e24c19c59d142af234ae694343cd58fc12ef691cae8a845.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le Nigéria se déclare exempt d'Ebola après 42 jours sans nouveau cas",
+   "summary": "Le gouvernement nigérian a déclaré lundi que le pays est exempt d'Ebola après avoir atteint 42 jours sans nouvelle infection.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "Nigerian government declares the country Ebola-free after 42 days with no new infections",
+     "link": "https://www.ctvnews.ca/world/article/nigerian-government-declares-the-country-ebola-free-after-42-days-with-no-new-infections/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/2UPGHG26RUHPA5B5GG5KY6T5MU.jpg?auth=34449631f385375d1aa02addf806e87400829f671f82990723252cc364356c21&smart=true&width=1400&height=933",
+     "image_credit": "Dieudonne Dirole"
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un homme canadien retrouvé mort dans un canal de Riga",
+   "summary": "La police d'État de Lettonie dit qu'un citoyen canadien lié à l'Occident qui a porté disparu à Riga la semaine dernière a été retrouvé mort dans un canal de la ville.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press, Bailey Shakyaver",
+     "title": "Man with ties to Western missing for days in Latvia found dead in Riga canal: state police",
+     "link": "https://www.ctvnews.ca/canada/article/man-with-ties-to-western-missing-for-days-in-latvia-found-dead-in-riga-canal-state-police/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/YRC3UAVOPZFLRD5L5GUY77B4XA.jpeg?auth=0c4b9fa3c173dd367ab897fb7ad458bebeae1c038e2915b585ae0670f39f546c&smart=true&width=1075&height=605",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "L'affaire Nvidia pousse le Congrès américain à durcir le ton face à la Chine",
+   "summary": "Les élus américains durcissent leur position face à la Chine dans le contexte de l'affaire Nvidia. Cette position s'oppose à celle de Donald Trump.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’affaire Nvidia pousse le Congrès américain à durcir le ton face à la Chine",
+     "link": "https://ici.radio-canada.ca/article/info/2305615/nvidia-congres-etats-unis-lois",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jensen-huang-nvidia-temoignage-senat-washington.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Neuf morts dans des frappes saoudiennes au Yémen, explosion entendue à Riyad",
+   "summary": "Des frappes saoudiennes ont fait neuf morts au Yémen, et une explosion a été entendue à Riyad. Depuis le mois d'août, la guerre au Yémen a fait 2460 morts et provoqué le déplacement de plus de 380 000 personnes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Neuf morts dans des frappes saoudiennes au Yémen, explosion entendue à Riyad",
+     "link": "https://ici.radio-canada.ca/article/info/2305728/yemen-neuf-morts-frappes-saoudiennes-explosion-riyad",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/yemen-92642.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Iran : le guide suprême n'a pas autorisé de négociations sur le dossier nucléaire",
+   "summary": "Le guide suprême iranien n'a pas autorisé de négociations sur le programme nucléaire du pays. La diplomatie iranienne affirme qu'elle « ne pliera pas face aux sanctions ».",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Iran : le guide suprême n’a pas autorisé de négociations sur le dossier nucléaire",
+     "link": "https://ici.radio-canada.ca/article/info/2305688/iran-guide-supreme-pas-autorise-negociations-nucleaire",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mojtaba-khamenei-guide-supreme-iran-40959.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "L'un des derniers « Code Talkers » navajos de la Deuxième Guerre mondiale est mort",
+   "summary": "Thomas Begay, l'un des centaines d'hommes navajos qui ont utilisé leur langue pour créer et déployer un code que les Japonais n'ont pas pu percer pendant la Deuxième Guerre mondiale, est mort.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "One of last WW2 Navajo Code Talkers dies",
+     "link": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4846/live/16c41320-f220-11f1-805c-8fbfca3a3de6.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

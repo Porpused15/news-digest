@@ -1,0 +1,432 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "edmonton",
+ "name": "Edmonton & Northern Alberta",
+ "scanned": 1240,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Edmonton investit 1 M$ pour agrandir les espaces d'accueil",
+   "summary": "La City of Edmonton investit une fois de plus 1 M$ pour doubler les places de jour destinées aux Edmontoniens sans-abri cet hiver. Quatre refuges prolongeront aussi leurs heures d'ouverture grâce au financement de la Ville.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Alex Antoneshyn",
+     "title": "City to again fund doubling of day spaces during winter",
+     "link": "https://www.ctvnews.ca/edmonton/article/city-to-again-fund-doubling-of-day-spaces-during-winter/",
+     "angle": "Rapporte l'engagement financier et le plan de doubler les places de jour.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/E5CDHI3PRHWD4TI3V56L3NKJQE.jpg?auth=0e659ecd1bf66982f0e7cb78e55993009f111660327a77f55bff851c49aa65bc&smart=true&width=639&height=360",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "City again funds doubling of day spaces for winter.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "City of Edmonton is investing $1 million to expand day spaces for homeless Edmontonians this winter.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "From emergency births to breaking gang chains, day spaces set to create more winter miracles with $1 million renewal from city",
+     "link": "https://edmontonjournal.com/news/edmonton-day-spaces-winter-1-million-renewal/",
+     "angle": "Détaille la gamme de services offerts par les espaces d'accueil, des naissances d'urgence aux interventions ganglétiques.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/knack-at-ihuman_306682307.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Day spaces to create winter miracles with $1 million renewal.",
+      "claims": [
+       "Day spaces have produced emergency births and broken gang chains."
+      ],
+      "loaded": [
+       "miracles"
+      ],
+      "sources": [],
+      "headline": "overstated",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "City of Edmonton is investing $1 million to expand day spaces for homeless Edmontonians this winter.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [
+       "City of Edmonton is investing $1 million to expand day spaces for homeless Edmontonians this winter.",
+       "The funding is a renewal of similar city council funding from last year."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des heures d’ouverture élargies pour des refuges de sans-abri à Edmonton",
+     "link": "https://ici.radio-canada.ca/article/info/2305594/refuges-sans-abri-hiver-edmonton",
+     "angle": "Couverture en français soulignant les heures élargies dans quatre refuges.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/refuges-sans-abri-hiver-edmonton.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Four Edmonton shelters expand hours with city financial aid.",
+      "claims": [],
+      "loaded": [
+       "dangereux (dangerous)",
+       "éprouvante (gruelling)"
+      ],
+      "sources": [
+       {
+        "name": "Andrew Knack, Mayor of Edmonton",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Berryl Bacchus, iHuman Youth Society",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Four shelters will extend their opening hours through city funding.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "City of Edmonton is investing $1 million to expand day spaces for homeless Edmontonians this winter.",
+     "lead_agree": 2,
+     "lead_of": 3,
+     "shared": 2,
+     "left_out": [
+      "The funding is a renewal of similar city council funding from last year."
+     ]
+    },
+    "only": [
+     {
+      "fact": "Four shelters will extend their opening hours through city funding.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The investment doubles day spaces for homeless Edmontonians.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Funds will also hire additional staff and offer shuttle service for warm stops.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mayor Andrew Knack says it is imperative to help shelters ahead of winter.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Recent winters have seen difficulties finding additional indoor spaces.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Some people risk frostbite and the situation can be gruelling.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Berryl Bacchus is executive director of iHuman Youth Society.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bacchus says iHuman is the only place for comfort and stability for many teens.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bacchus says there is a 20-day window to support youth before they fall into crime, drugs, or prostitution.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Knack says combating homelessness is central to his mandate.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Knack is in discussions with Minister Dan Williams about funding.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Knack's first motion after election was to allocate $1 million for day shelter spaces.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "iHuman recorded 8,400 visits from over 1,370 homeless youth last winter.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Edmonton city council is planning for the 2027-2030 municipal budget.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The headline references emergency births and breaking gang chains.",
+      "outlets": [
+       "Edmonton Journal"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Parks Canada met à jour la liste des sites endommagés par le feu",
+   "summary": "Parks Canada a publié une liste mise à jour des secteurs de Jasper National Park qui sont soit fermés, soit encore en construction à la suite de l'incendie de juillet 2024.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Karyn Mulcahy",
+     "title": "These fire-damaged locations are still under construction in Jasper National Park",
+     "link": "https://www.ctvnews.ca/edmonton/article/these-fire-damaged-locations-are-still-under-construction-in-jasper-national-park/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/R5UVIDKIIRFJVCQRM7T4WEDXSQ.jpg?auth=17168e32de1aad1e47cb02fe274a47ebdaa07ec881710ae744b90edb1c0f83aa&smart=true&width=1600&height=900",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "La police saisit des pilules contrefaites contenant un opioïde",
+   "summary": "Des policiers du centre-ouest de l'Alberta mettent le public en garde après avoir saisi à Whitecourt des comprimés d'oxycodone contrefaits contenant de la chlorphine, un opioïde de synthèse puissant.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Angela Amato",
+     "title": "Police warn of synthetic opioid found in counterfeit prescription pills",
+     "link": "https://www.ctvnews.ca/edmonton/article/police-warn-of-synthetic-opioid-found-in-counterfeit-prescription-pills/",
+     "angle": "Identifie l'opioïde de synthèse précis et le médicament dont les pilules imitaient l'apparence.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/GN63R3KBVNA7TGJMNE4JFNG2SM.png?auth=ec723a04e778bec9e24203f086ce78aae78a4a268094c68becb1d543be0d7c47&smart=true&width=2085&height=1407",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Police warning about synthetic opioid in counterfeit pills.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Police are warning the public about the counterfeit pills.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Counterfeit prescription drugs seized in Whitecourt",
+     "link": "https://edmontonjournal.com/whitecourt/counterfeit-drugs-seized-in-whitecourt-chlorphine/",
+     "angle": "Confirme que la saisie a eu lieu à Whitecourt.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/1208-ej-wctpills.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Counterfeit prescription drugs seized in Whitecourt.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Police in west-central Alberta seized counterfeit oxycodone tablets.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Police in west-central Alberta seized counterfeit oxycodone tablets.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "The counterfeit tablets contained chlorphine, a potent synthetic opioid.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The seizure occurred in Whitecourt.",
+      "outlets": [
+       "Edmonton Journal"
+      ]
+     },
+     {
+      "fact": "Police are warning the public about the counterfeit pills.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "L'administration recommande de supprimer le pont de la rue 66",
+   "summary": "L'administration municipale a recommandé que le pont de la rue 66 soit supprimé dans le cadre du projet Yellowhead Trail Freeway Conversion de près d'un milliard de dollars.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Angela Amato",
+     "title": "66 Street overpass on Yellowhead Trail questioned by city admin",
+     "link": "https://www.ctvnews.ca/edmonton/article/66-street-overpass-on-yellowhead-trail-questioned-by-city-admin/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/24K6V6MEK7AMRI3BXLGNYNZ64E.jpg?auth=9ab713cd909280ca32fcca7cb004c16e5e2445506508933b907ea5aedaaece5f&smart=true&width=1020&height=574",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Spruce Grove allonge les heures de déneigement en vertu d'une politique mise à jour",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Spruce Grove expands snow removal hours under updated policy",
+     "link": "https://edmontonjournal.com/spruce-grove/spruce-grove-expands-snow-removal-hours-under-updated-policy/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2022/05/spruce-grove-8-sp.0527-sb-sg-council-1.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Des receveurs de greffes de l'U of A racontent le retour en santé et l'espoir",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "‘We found a heart for you’: U of A transplant recipients tell stories of restored health and hope",
+     "link": "https://edmontonjournal.com/news/health/university-of-alberta-transplants-organ-donations/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/20261127db011.ej_306521531.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "edmonton"
+   ]
+  }
+ ]
+}
