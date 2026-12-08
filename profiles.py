@@ -8,6 +8,11 @@ measure, so a profile is a set of rates side by side, never a score:
   speaking for itself);
 - facts per article that no other source in the story carried (what it adds, or what the others left out);
 
+An outlet is who wrote the words: wire copy (The Canadian Press, AP, Reuters...) counts for the
+wire service wherever it ran, and copies of one text with no wire byline are left out (no one to
+credit). Only rows read with the latest instrument (coverage prompt and model) are added up: a
+changed reader would otherwise be mixed with the old one.
+
 News, opinion and analysis are kept apart (taking a side is an opinion piece's job), and so are
 articles read from full bodies and from feed leads only: a lead is a few dozen words chosen to
 hook, so its rates per 1,000 words aren't comparable with a whole article's. The rows come
@@ -38,10 +43,17 @@ def rows(country, days, today=None):
     return out
 
 
+def latest_instrument(rs):
+    return max(rs, key=lambda r: r["date"]).get("instrument") if rs else None
+
+
 def profile(rs, days):
+    inst = latest_instrument(rs)
     groups = defaultdict(list)
     for r in rs:
-        groups[(r["outlet"], r["kind"], r["read"])].append(r)
+        if r.get("instrument") != inst or r.get("unattributed_copy"):
+            continue
+        groups[(r.get("source", r["outlet"]), r["kind"], r["read"])].append(r)
     result = []
     for (outlet, kind, read), g in groups.items():
         words = sum(r["words"] for r in g) or 1
@@ -61,6 +73,7 @@ def profile(rs, days):
 def write(country, out_dir, days=28, today=None):
     rs = rows(country, days, today)
     doc = {"days": days, "through": (today or date.today()).isoformat(), "articles": len(rs),
+           "instrument": latest_instrument(rs),
            "outlets": profile(rs, days)}
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "outlets.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -72,7 +85,9 @@ def main():
     ap.add_argument("--country", choices=["ca", "us"], default="ca")
     ap.add_argument("--days", type=int, default=28)
     a = ap.parse_args()
-    ps = profile(rows(a.country, a.days), a.days)
+    rs = rows(a.country, a.days)
+    print(f"Instrument: {latest_instrument(rs)}")
+    ps = profile(rs, a.days)
     print(f"{'outlet':28} {'kind':8} {'read':4} {'art':>4} {'claims/1k':>9} {'loaded/1k':>9} "
           f"{'src/art':>7} {'primary':>7} {'only/art':>8}")
     for p in ps:

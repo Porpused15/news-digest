@@ -75,8 +75,12 @@ def read_coverage(items, stories, url, bodies, workers):
     print(f"  {done} of {len(multi)} read ({round(time.monotonic() - t)} s)", flush=True)
 
 
-def traits_rows(items, stories, bodies, date):
-    """One row per article read today, for the outlet profiles (profiles.py): counts, not texts."""
+def traits_rows(items, stories, bodies, date, instrument):
+    """One row per article read today, for the outlet profiles (profiles.py): counts, not texts.
+    "source" is who wrote it: the wire service when the byline says so (a CP story on CityNews is
+    CP's), else the outlet; copies of the same text with no wire byline can't be credited to anyone
+    and are marked, not profiled. "instrument" is the reading's prompt and model: profiles only add
+    up rows read the same way."""
     import coverage
     out = []
     for n, st in enumerate(stories):
@@ -84,17 +88,37 @@ def traits_rows(items, stories, bodies, date):
         if not cov:
             continue
         only = [o for f in cov["only"] for o in f["outlets"]]
+        copied = {o for g in cov["same"] for o in g}
         for i in st["ids"]:
             t = cov["articles"].get(i)
             if not t:
                 continue
-            out.append({"date": date, "scope": st["scope"], "story": n, "outlet": items[i]["outlet"],
+            outlet = items[i]["outlet"]
+            wire = coverage.wire_of(items[i])
+            out.append({"date": date, "scope": st["scope"], "story": n, "outlet": outlet,
+                        "source": wire or outlet, "wire": bool(wire),
+                        "unattributed_copy": outlet in copied and not wire,
                         "kind": t["kind"], "read": t["read"],
                         "words": len(coverage.text_of(items[i], bodies).split()),
                         "claims": len(t["claims"]), "loaded": len(t["loaded"]),
                         "sources": len(t["sources"]), "primary": sum(s["primary"] for s in t["sources"]),
-                        "only": only.count(items[i]["outlet"])})
+                        "only": only.count(outlet), "instrument": instrument})
     return out
+
+
+def instrument(url):
+    """The reading's identity: the coverage prompt's hash and the model the server has loaded."""
+    import coverage
+    import hashlib
+    import urllib.request
+    model = "unknown"
+    try:
+        with urllib.request.urlopen(url.rstrip("/") + "/v1/models", timeout=10) as r:
+            model = json.loads(r.read())["data"][0]["id"]
+    except (OSError, KeyError, IndexError, ValueError):
+        pass
+    prompt = hashlib.sha1(coverage.PROMPT.read_bytes()).hexdigest()[:8]
+    return f"{Path(model).name}|prompt {prompt}"
 
 
 def main():
@@ -158,7 +182,7 @@ def main():
 
     read_coverage(items, stories, a.qwen, bodies, a.workers)
     (run_dir / "lab-traits.json").write_text(json.dumps(
-        {"articles": traits_rows(items, stories, bodies, date)}, ensure_ascii=False), encoding="utf-8")
+        {"articles": traits_rows(items, stories, bodies, date, instrument(a.qwen))}, ensure_ascii=False), encoding="utf-8")
     (run_dir / "lab-stories.json").write_text(json.dumps({"stories": stories}, ensure_ascii=False, indent=1,
                                                          default=list), encoding="utf-8")
     e.CFG.out = ROOT / OUT[a.country]

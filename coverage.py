@@ -31,6 +31,33 @@ SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "items":
     "required": ["story", "articles", "facts"]}}}, "required": ["stories"]}
 
 
+# The URL settles what the model may misread: a column under /opinion/ is opinion however it reads.
+KIND_PATHS = [(re.compile(r"/(opinions?|editorials?|columnists?|columns?|commentary|letters|chroniques?|"
+                          r"editoriaux|editorial|courrier-des-lecteurs)/", re.I), "opinion"),
+              (re.compile(r"/(analysis|analyse|explainer)/", re.I), "analysis")]
+# Wire services: their copy is theirs wherever it runs (bylines as the feeds give them).
+WIRES = [(re.compile(r"canadian press|presse canadienne|\bCP\b", re.I), "The Canadian Press"),
+         (re.compile(r"associated press|\bAP\b", re.I), "Associated Press"),
+         (re.compile(r"reuters", re.I), "Reuters"),
+         (re.compile(r"agence france-presse|\bAFP\b", re.I), "AFP"),
+         (re.compile(r"bloomberg", re.I), "Bloomberg")]
+
+
+def kind_by_url(link, kind):
+    for rx, k in KIND_PATHS:
+        if rx.search(link or ""):
+            return k
+    return kind
+
+
+def wire_of(item):
+    """The wire service that wrote an item, from its byline, or None."""
+    for rx, name in WIRES:
+        if rx.search(item.get("author") or ""):
+            return name
+    return None
+
+
 def own_contested(a):
     return [c for c in a["claims"] if c["voice"] == "own" and c["contested"]]
 
@@ -82,13 +109,13 @@ def story_coverage(items, st, payload, answer, bodies):
     groups = encoders(arts)
     source_of = {aid: g[0] for g in groups for aid in g}
 
-    def traits(t):
-        return {"kind": t["kind"], "lead": t["lead"], "claims": [c["text"] for c in own_contested(t)],
+    def traits(t, link):
+        return {"kind": kind_by_url(link, t["kind"]), "lead": t["lead"], "claims": [c["text"] for c in own_contested(t)],
                 "loaded": t["loaded"], "sources": t["sources"]}
     articles = {}
     for aid, i in item_of.items():
         if aid in by_id:
-            articles[i] = traits(by_id[aid]) | {"read": "body" if items[i].get("link") in bodies else "lead"}
+            articles[i] = traits(by_id[aid], items[i].get("link")) | {"read": "body" if items[i].get("link") in bodies else "lead"}
     only = []
     for f in answer["facts"]:
         ids = [x for x in f["ids"] if x in item_of]
