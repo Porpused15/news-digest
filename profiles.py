@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Outlet profiles: each outlet's coverage traits added up over the lab's recent days. Bias belongs
-to the encoder (the outlet), not to one article, and a family-resemblance concept has no single
-measure, so a profile is a set of rates side by side, never a score:
+to the encoder (the outlet), not to one article. Bias is a family-resemblance category: no single
+measure defines it, so a profile is a set of rates side by side. A verdict across them (k of n
+strands above baseline, one rule for every outlet) is possible later, once the reading is validated
+and the profiles have enough days; for now there is none:
 
 - own-voice contested claims and loaded words per 1,000 words read;
 - sources per article and the share of them that are primary (a document, data, the person or body

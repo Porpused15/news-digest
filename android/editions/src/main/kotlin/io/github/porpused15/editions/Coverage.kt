@@ -16,8 +16,9 @@ import androidx.compose.ui.unit.dp
 import kotlinx.serialization.Serializable
 
 // "How it was covered" (Lab app): traits read from each article by the lab pipeline (lab_run.py,
-// coverage.py), shown as they are, with no score or verdict. Bias has strands, not a definition:
-// the reader sees each outlet's choices and our own summary's, side by side.
+// coverage.py), shown as they are, with no score or verdict yet. Bias has strands, not a single
+// defining trait; a verdict across them waits for a validated reading. Meanwhile the reader sees
+// each outlet's choices and our own summary's, side by side.
 
 @Serializable
 data class CoverageSource(val name: String, val primary: Boolean = false)

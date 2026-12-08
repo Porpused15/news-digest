@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bias traits, recorded and not scored (Pinker's family-resemblance view: show the strands, no verdict).
+"""Bias traits, recorded and not yet scored: these tests check the reading before any verdict rests on it.
 Nothing is published; the pipeline is untouched.
 
 1. Minimal pairs: made-up article pairs that differ in one trait (attributed vs own voice, loaded word
