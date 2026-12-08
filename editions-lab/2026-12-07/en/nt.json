@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "nt",
+ "name": "Northwest Territories",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "911 services restored in the N.W.T.",
+   "summary": "911 services are back online in the Northwest Territories after the RCMP warned residents on Sunday that they may not be able to reach the line.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jessica Davey-Quantick",
+     "title": "911 services restored in the N.W.T.",
+     "link": "https://www.cbc.ca/news/canada/911-services-restored-in-the-n-w-t-9.7450250?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.5091588,1730485913000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5184%2C2916%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Status of Women Council holds vigil in Yellowknife",
+   "summary": "The Status of Women Council held a vigil in Yellowknife at 1:30 p.m. on Sunday to mark the National Day of Remembrance and Action on Violence Against Women.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "Status of Women Council holds Sunday vigil in Yellowknife",
+     "link": "https://cabinradio.ca/325162/news/yellowknife/status-of-women-council-holds-sunday-vigil-in-yellowknife/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

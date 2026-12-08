@@ -1,0 +1,2185 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "canada",
+ "name": "Canada",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Federal politics",
+   "headline": "Voters head to polls Monday for federal byelections in three provinces",
+   "summary": "Voters in six ridings across Ontario, Quebec and Saskatchewan are heading to the polls Monday to choose new MPs, with the most attention on the southwestern Ontario riding of Brantford-Brant South. CBC says the results could show how broad Prime Minister Mark Carney's electoral appeal is and test Conservative Leader Pierre Poilievre's political future, while GuelphToday reports the byelections are key tests for Conservative and NDP leaders and how voters are responding to Carney's agenda as Canadians shift their focus to cost.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Benjamin Lopez Steven",
+     "title": "Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan",
+     "link": "https://www.cbc.ca/news/politics/byelections-quebec-saskatchewan-ontario-9.7450269?cmp=rss",
+     "angle": "Frames the results as a test of Carney's appeal and Poilievre's political future.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/671866a7-a4ca-4f35-9c75-b3501d525658,1796584485048/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C293%2C5070%2C2851%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Voters head to polls in three provinces Monday",
+      "claims": [
+       "Byelections could show how broad Carney's electoral appeal is",
+       "Byelections could test Poilievre's political future",
+       "Polls suggest Carney is the most popular politician in Quebec",
+       "Polls suggest Conservatives highly likely to win Yorkton-Melville",
+       "Independent Dave Carrol, a popular local pastor, may upend the race"
+      ],
+      "loaded": [
+       "uphill battle",
+       "could spell trouble",
+       "squaring off",
+       "passed over him"
+      ],
+      "sources": [
+       {
+        "name": "CBC News party sources",
+        "primary": false
+       },
+       {
+        "name": "338Canada",
+        "primary": false
+       },
+       {
+        "name": "Antoni Nerestant",
+        "primary": false
+       },
+       {
+        "name": "John Paul Tasker",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Aya Dufour",
+     "title": "Six federal by-elections to test party leaders Monday",
+     "link": "https://www.theglobeandmail.com/politics/article-six-federal-by-elections-ontario-quebec-saskatchewan-monday/",
+     "angle": "Brief overview noting the vote tests all party leaders.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/6HVTV6IKHBEKNH4EZXNXBPUQWY.JPG?auth=21ff92e6a68899b9e0accd02e3d79f9344e42c1e4d928088f90f63e374f2f0f6&smart=true&width=7730&height=5153",
+     "image_credit": "Spencer Colby",
+     "coverage": {
+      "kind": "news",
+      "lead": "Six by-elections to test party leaders Monday",
+      "claims": [
+       "By-elections will test party leaders"
+      ],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "David Baxter, The Canadian Press",
+     "title": "Voters head to polls in six byelections, with tests for all leaders on the ballot",
+     "link": "https://www.guelphtoday.com/national-news/voters-head-to-polls-in-six-byelections-with-tests-for-all-leaders-on-the-ballot-13100242",
+     "angle": "Adds the NDP leaders' stake and voter focus on cost of living.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star",
+      "iPolitics",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/afed8a14130be2355a176692ccfe04ba34ca5845cff5c34c540c0146b492de26.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Six byelections with tests for all leaders",
+      "claims": [
+       "Byelections are key tests for Conservative and NDP leaders",
+       "Byelections test how voters respond to Carney's agenda",
+       "Canadians are shifting focus to cost-of-living pressures",
+       "Results not expected to tip balance of power away from Liberal majority",
+       "Byelections can be seen as litmus test for parties",
+       "Conservative strategists hoping affordability focus helps in Brantford",
+       "Questions swirling around Poilievre's future may intensify or ease based on results",
+       "Riding feeling effects of U.S. tariffs amid trade deal talk",
+       "Carrol now running as independent with potential to split Conservative vote",
+       "Split vote could create avenue for Liberals to flip the riding",
+       "Liberals looking to continue 'elbows up' momentum from 2025 election",
+       "Some believe losing riding would damage Poilievre",
+       "NDP Leader Avi Lewis faces test in Montreal",
+       "NDP looking to hold last seat east of Winnipeg"
+      ],
+      "loaded": [
+       "questions swirling",
+       "bypassed the nomination process",
+       "clawing its way back to relevance",
+       "far and away"
+      ],
+      "sources": [
+       {
+        "name": "Abacus Data",
+        "primary": false
+       },
+       {
+        "name": "David Coletto",
+        "primary": true
+       },
+       {
+        "name": "Canadian Research Insights Council",
+        "primary": false
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Six byelections vote dec 7 and three party leaders have very different goals",
+     "link": "https://www.thestar.com/politics/federal/six-byelections-vote-dec-7-and-three-party-leaders-have-very-different-goals/article_63789ddf-7a5b-4930-948e-d8556c2a76e2.html",
+     "angle": "Notes the three party leaders have very different goals in the vote.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Six byelections, three leaders with different goals",
+      "claims": [
+       "Byelections worth watching for Liberals, Conservatives, and NDP",
+       "Carney Liberals leading in public opinion polls",
+       "Liberals seeking to make inroads east to west and left to right",
+       "Liberals hoping economically oriented brand will expand vote share",
+       "Liberals well-positioned to increase majority, polls suggest",
+       "Liberals hoping to flip NDP-held Rosemont-La Petite-Patrie",
+       "Liberals hoping to retain Laurier-Sainte-Marie",
+       "Saint-Hyacinthe-Bagot-Acton appears likely to remain with Bloc Québécois",
+       "Liberals could pull off three-for-three sweep in Quebec",
+       "Stakes highest for Poilievre of any federal leader",
+       "Byelections could entrench Carney's political dominance",
+       "Poilievre's future could be tested if Liberals capture Brantford",
+       "Two conservative-aligned contenders sparked concerns about vote split",
+       "Vote split potentially favours Liberals",
+       "Conservatives remain confident they'll retain Yorkton-Melville"
+      ],
+      "loaded": [
+       "regrouping NDP",
+       "staunch Conservative stronghold",
+       "staunch",
+       "entrench Carney's political dominance",
+       "hawking",
+       "clawing its way back to relevance",
+       "vital fight",
+       "regrouping"
+      ],
+      "sources": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Sara Strickland",
+     "title": "Six Byelections Taking Place Across Three Provinces Today",
+     "link": "https://vocm.com/2026/12/07/six-byelections-taking-place-across-three-provinces-today/",
+     "angle": "Brief report on the byelections across three provinces.",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2025/04/elections-canada-election-2.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Six byelections across three provinces today",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CambridgeToday",
+     "author": "Canadian Press",
+     "title": "BR-Byelections",
+     "link": "https://www.cambridgetoday.ca/national-news/br-byelections-13100241",
+     "angle": "Highlights Brantford-Brant South as the riding drawing the most attention.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Six byelections today, most attention on Brantford",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Quebec ridings previously held by Bloc Québécois, NDP, and Liberal MPs respectively",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Liberals won previous two federal byelections in Quebec (Terrebonne in April, Chicoutimi-Le Fjord in August)",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Quebec now governed provincially by sovereigntist Parti Québécois",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Polls suggest Carney is the most popular politician in Quebec",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Conservatives have lost all six federal byelections so far this year",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "338Canada has called Brantford race a toss-up",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Rosemary Barton will host CBC live coverage beginning at 9:30 p.m. ET",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Abacus Data poll: 63% say cost of living is top issue, health care/economy 36%, housing/Trump 30%",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Abacus Data survey conducted Nov. 27–Dec. 1 with random sample of 2,000 Canadian adults",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "CRIC says online surveys cannot be assigned a margin of error",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Conservatives have held Brantford-Brant South since 2008",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Joy O'Donnell is Brantford Chamber of Commerce president",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Alexandre Boulerice resigned after entering Quebec politics earlier this year",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Boulerice was last remaining MP from 2011 'orange wave'",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "NDP rally attracted more than 300 people in Montreal last month",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Carney called byelections Nov. 1 following string of MP resignations",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Liberals secured 14% in Yorkton-Melville last year vs Conservatives' 77%",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Former Yorkton mayor Aaron Kienle is Liberal candidate in Yorkton-Melville",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Guilbeault vacated Laurier-Sainte-Marie over break with Liberals on climate agenda",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Scarborough North is only riding Carney did not visit during five-week campaign",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Poilievre weathered staff departures and four MP defections to Liberal benches",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Farmer Nelson Pohl running as Conservative in Yorkton-Melville",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Pohl skipped local debate staged by chamber of commerce",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Avi Lewis handily won NDP leadership in March",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Lewis has yet to lead party through a federal campaign or byelection",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Byelections could show breadth of Carney's electoral appeal",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Canadians shifting focus to cost-of-living pressures",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Results not expected to tip balance of power away from Liberal majority",
+      "outlets": [
+       "GuelphToday"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Bank of Canada widely expected to raise interest rates Wednesday",
+   "summary": "Canada's major banks all expect the Bank of Canada to raise its benchmark interest rate on Wednesday, which would mark a second consecutive hike and take the rate to 2.75 per cent — the middle of the bank's neutral range, according to The Globe and Mail. The central bank has been concerned about inflation, but others worry a rate hike will further slow an already weak economy, CBC reports. The Hub notes that November job gains of 24,000 and a falling unemployment rate bolstered forecasts of the hike.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Peter Armstrong",
+     "title": "All signs point to Bank of Canada raising interest rates this week",
+     "link": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
+     "angle": "Highlights the tension between inflation concerns and fears of slowing the economy.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/c3aa0428-0bc7-44b0-a52d-2447768c4c0a,1796428875052/full/max/0/default.jpg?im=Crop%2Crect%3D%28764%2C579%2C7166%2C4030%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "All signs point to a Bank of Canada rate hike",
+      "claims": [
+       "Inflation is almost entirely driven by energy costs",
+       "The economy was weak before the trade war and made weaker by tariffs"
+      ],
+      "loaded": [
+       "ghost of inflation cycles past",
+       "haunt",
+       "solid green light",
+       "pretty ugly streak"
+      ],
+      "sources": [
+       {
+        "name": "Tiff Macklem (Bank of Canada Governor)",
+        "primary": true
+       },
+       {
+        "name": "C.D. Howe Institute Monetary Policy Council",
+        "primary": true
+       },
+       {
+        "name": "Claire Fan (Royal Bank of Canada)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Times Colonist",
+     "author": "Craig Lord, The Canadian Press",
+     "title": "Bank of Canada widely expected to hike key rate for 2nd time in a row this week",
+     "link": "https://www.timescolonist.com/the-mix/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week-13100232",
+     "angle": "Reports recent data suggesting the economy can handle another hike.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ec9c064167060592f7fec16ba26ee5afdd35bb1f89538b52b13c63391c94d76d.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bank of Canada widely expected to hike rate for second time",
+      "claims": [
+       "Core inflation metrics remained well-behaved"
+      ],
+      "loaded": [
+       "well-behaved",
+       "sealed the deal"
+      ],
+      "sources": [
+       {
+        "name": "Jeremy Kronick (C.D. Howe Institute)",
+        "primary": true
+       },
+       {
+        "name": "C.D. Howe Institute Monetary Policy Council",
+        "primary": true
+       },
+       {
+        "name": "Doug Porter (BMO)",
+        "primary": true
+       },
+       {
+        "name": "LSEG Data & Analytics",
+        "primary": false
+       },
+       {
+        "name": "Desjardins Economics",
+        "primary": true
+       },
+       {
+        "name": "Statistics Canada",
+        "primary": true
+       },
+       {
+        "name": "Bank of Canada quarterly surveys",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Mark Rendell",
+     "title": "Bank of Canada looks set for second consecutive rate hike",
+     "link": "https://www.theglobeandmail.com/business/article-bank-of-canada-set-for-second-consecutive-interest-rate-hike/",
+     "angle": "Explains where 2.75 per cent sits within the bank's neutral range.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/ROHPIRD6RVCPNE6O7M7Q54X4TE.jpg?auth=645ceb85e57805a398c397b2eb2dfec6f9e3ed36dd7a3082c5417449135ece24&smart=true&width=6847&height=4292",
+     "image_credit": "Adrian Wyld",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bank of Canada looks set for second consecutive rate hike",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Hub",
+     "author": "The Hub Staff",
+     "title": "Job gains of 24,000 bolster forecasts of a second Bank of Canada rate hike",
+     "link": "https://thehub.ca/2026/12/06/job-gains-of-24000-bolster-forecasts-of-a-second-bank-of-canada-rate-hike/",
+     "angle": "Details the November jobs data that bolstered hike forecasts.",
+     "also_in": [],
+     "image": "https://thehub.ca/wp-content/uploads/2026/11/GrowthInCanadasBureaucracy_graph_v2.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Job gains of 24,000 bolster forecasts of a second rate hike",
+      "claims": [
+       "Most of the drop in jobless rate came from fewer people looking for work"
+      ],
+      "loaded": [
+       "pretty ugly streak",
+       "big relief"
+      ],
+      "sources": [
+       {
+        "name": "Statistics Canada",
+        "primary": true
+       },
+       {
+        "name": "Reuters poll",
+        "primary": false
+       },
+       {
+        "name": "Doug Porter (BMO)",
+        "primary": true
+       },
+       {
+        "name": "LSEG data",
+        "primary": false
+       },
+       {
+        "name": "Alicia Planincic (Business Council of Alberta)",
+        "primary": true
+       },
+       {
+        "name": "Budget 2026",
+        "primary": true
+       },
+       {
+        "name": "Treasury Board data",
+        "primary": true
+       },
+       {
+        "name": "Jason Childs (Fraser Institute / University of Regina)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "All six major Canadian banks forecast a rate hike",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Macklem said the bank was too slow reacting to post-COVID inflation",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "U.S. Federal Reserve also expected to raise rates this week",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "GDP grew at annualized 2.2% in Q3, ahead of expectations",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "GDP fell 0.3% in September, steepest monthly drop since Dec. 2022",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Employment fell by more than 114,000 over three months before November",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Private-sector employment rose by 70,000 in November",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Full-time work grew by about 47,000 in November",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Prime rate would rise to 4.95% from 4.7% after a quarter-point hike",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "A quarter-point hike adds about $1,250/year on a $500,000 variable mortgage",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Private employers added 178,000 positions since February",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Government payrolls shed a net 125,000 employees since May",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Federal public service headcount trimmed to 332,000 as of August",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Canadian governments added 950,000 jobs from 2015 to 2024",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Reuters poll found 24 of 30 economists expect a rate hike",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Employment rate held at 60.5% in November",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Average hourly wages were 2.4% higher than a year earlier",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Economy is still down a net 22,000 jobs this year",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Bank held rate at 2.25% through first six decisions of 2026",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Desjardins estimates fiscal stimulus adds 0.1–0.2 points to inflation",
+      "outlets": [
+       "Times Colonist"
+      ]
+     },
+     {
+      "fact": "Trump threatened steep auto tariffs on Jan. 1",
+      "outlets": [
+       "Times Colonist"
+      ]
+     },
+     {
+      "fact": "Federal 2026 budget laid out significant spending plans",
+      "outlets": [
+       "Times Colonist"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Polytechnique massacre marked 37 years later amid concerns over rising misogyny",
+   "summary": "White roses were laid Sunday outside a Montreal engineering school in memory of the 14 women murdered 37 years ago, as the school's president warned about the rise of misogyny among young people. Ceremonies honouring victims were held across Canada. Castanet reports that survivor and gun-control advocate Nathalie Provost embraced former prime minister Justin Trudeau beneath beams of light illuminating the Montreal sky. CBC and Radio-Canada report that Prime Minister Mark Carney did not attend the Montreal ceremony — the first time since 2017 that a Canadian prime minister has been absent.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Polytechnique marks 37th anniversary of massacre amid concerns over rising misogyny",
+     "link": "https://ottawa.citynews.ca/2026/12/06/polytechnique-marks-37th-anniversary-of-massacre-amid-concerns-over-rising-misogyny/",
+     "angle": "Focuses on the school president's warning about rising misogyny among young people.",
+     "also_in": [
+      "Sudbury.com",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "37th anniversary and rising misogyny concerns",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Maud Cohen (Polytechnique Montréal president)",
+        "primary": true
+       },
+       {
+        "name": "Claudel Descôteaux (undergraduate student association president)",
+        "primary": true
+       },
+       {
+        "name": "PolySeSouvient",
+        "primary": true
+       },
+       {
+        "name": "Mark Carney (Prime Minister)",
+        "primary": true
+       },
+       {
+        "name": "Catherine Gentilcore (Quebec deputy premier)",
+        "primary": true
+       },
+       {
+        "name": "Paul St-Pierre Plamondon (Quebec Premier)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Sean Previl",
+     "title": "École Polytechnique victims honoured with ceremonies across Canada",
+     "link": "https://globalnews.ca/news/12181076/ecole-polytechnique-37th-anniversary-ceremonies/",
+     "angle": "Covers ceremonies held across Canada, not just Montreal.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/ecole-polytechnique-memorial.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ceremonies honouring Polytechnique victims across Canada",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jacqueline Wallace (Polytechnique VP communications)",
+        "primary": true
+       },
+       {
+        "name": "Camille Pillot (biomedical engineering PhD student)",
+        "primary": true
+       },
+       {
+        "name": "Mark Carney (Prime Minister)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Beams of light illuminate Montreal sky on 37th anniversary of Polytechnique massacre (Canada)",
+     "link": "https://www.castanet.net/news/Canada/640269/Beams-of-light-illuminate-Montreal-sky-on-37th-anniversary-of-Polytechnique-massacre",
+     "angle": "Details the Montreal illumination event and Provost's embrace of Trudeau.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Beams of light illuminate Montreal sky for anniversary",
+      "claims": [],
+      "loaded": [
+       "anti-feminist attack"
+      ],
+      "sources": [
+       {
+        "name": "Nathalie Provost (survivor, secretary of state)",
+        "primary": true
+       },
+       {
+        "name": "Serge St-Arneault (brother of victim)",
+        "primary": true
+       },
+       {
+        "name": "Mark Carney (Prime Minister)",
+        "primary": true
+       },
+       {
+        "name": "PolySeSouvient",
+        "primary": true
+       },
+       {
+        "name": "Maud Cohen (Polytechnique Montréal president)",
+        "primary": true
+       },
+       {
+        "name": "Soraya Martinez Ferrada (Montreal Mayor)",
+        "primary": true
+       },
+       {
+        "name": "Paul St-Pierre Plamondon (Quebec Premier)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "PM Carney will not attend Montreal ceremony on anniversary of Polytechnique massacre",
+     "link": "https://www.cbc.ca/news/canada/montreal/prime-minister-absent-polytechnique-massacre-ceremony-9.7450228?cmp=rss",
+     "angle": "Reports Carney's absence from the ceremony, confirmed by Radio-Canada sources.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d9eb247b-cbcc-4c85-ad58-5085436e9925,1796585108098/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C332%2C6370%2C3583%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "PM Carney not attending Montreal ceremony",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Radio-Canada sources",
+        "primary": false
+       },
+       {
+        "name": "Serge St-Arneault (brother of victim)",
+        "primary": true
+       },
+       {
+        "name": "PolySeSouvient",
+        "primary": true
+       },
+       {
+        "name": "Nathalie Provost (survivor, MP)",
+        "primary": true
+       },
+       {
+        "name": "PM office (statement to CBC)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Mark Carney absent de la cérémonie commémorant l’attentat de Polytechnique",
+     "link": "https://ici.radio-canada.ca/article/info/2305383/mark-canrey-absence-polytechnique-commemorations",
+     "angle": "Notes this is the first absence by a Canadian PM since 2017.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-diana-fox-carney-feminicide-polytechnique-36e-anniversaire-36-ans.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "PM Carney absent from Polytechnique commemoration ceremony",
+      "claims": [],
+      "loaded": [
+       "antiféministe"
+      ],
+      "sources": [
+       {
+        "name": "Radio-Canada source familiar with ceremony planning",
+        "primary": false
+       },
+       {
+        "name": "Carney's office (spokesperson)",
+        "primary": true
+       },
+       {
+        "name": "Serge St-Arneault (brother of victim)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Ceremonies honouring victims were held across Canada",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Provost embraced former PM Justin Trudeau at the ceremony",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Trudeau's government banned assault-style firearms in 2020",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "13 victims were students, one was an employee",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Annual ceremony has run for about 30 years",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Sunday marked the 13th consecutive year of the light ceremony",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Quebec deputy premier Catherine Gentilcore highlighted femicide task force",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Federal ministers Fraser, Joly, Miller attended",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Five federal representatives attended the ceremony",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "PolySeSouvient gave Carney government an 'F' on gun control",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Liberals fell short on all five gun-control campaign commitments",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Provost was less critical but not completely satisfied with government",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lieutenant-Governor Manon Jeanotte attended the ceremony",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The shooter was motivated by hatred of feminists and separated men from women",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Viviane Audet played piano inside the Mount Royal chalet",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Jacqueline Wallace is Polytechnique's VP communications and external relations",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Camille Pillot is a biomedical engineering PhD student at Polytechnique",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Claudel Descôteaux is president of Polytechnique's undergraduate student association",
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Carney meets with premiers and Inuit leaders on trade and major projects",
+   "summary": "Prime Minister Mark Carney met Monday with Canada's premiers and Inuit leaders in Mississauga, Ont., with strengthening interprovincial trade and Ottawa's major projects legislation high on the agenda. CBC reports that Inuit leaders said they are ready to partner on infrastructure and energy projects but want assurances they will be involved in plans from the start, calling it a historic first ministers' meeting. Radio-Canada reports that First Nations chiefs gathered with an agenda including major projects, drinking water, the Indian Act and child welfare.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "Trade push, major projects in focus as Carney meets with premiers, Inuit leaders",
+     "link": "https://www.guelphtoday.com/national-news/trade-push-major-projects-in-focus-as-carney-meets-with-premiers-inuit-leaders-13100240",
+     "angle": "Focuses on interprovincial trade and major projects legislation as top issues.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star",
+      "Winnipeg Free Press",
+      "iPolitics",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d55c1db1b8b07075dfa54b9719b2c704f21f30fa3286e8acc530336b8fe7f9cf.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Trade push and major projects at Carney-premiers-Inuit meeting",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Obed (ITK president)",
+        "primary": true
+       },
+       {
+        "name": "Mark Carney (PM)",
+        "primary": true
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Olivia Stefanovich",
+     "title": "Inuit leaders seek equal partnership in Arctic projects at historic first ministers’ meeting",
+     "link": "https://www.cbc.ca/news/politics/inuit-first-ministers-meeting-9.7450402?cmp=rss",
+     "angle": "Details Inuit leaders' demands for equal partnership and early involvement.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/4baa072c-757a-4da4-b7e6-4a7c41f3c599,1796598553395/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C396%2C7601%2C4275%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Inuit leaders seek equal partnership in Arctic projects",
+      "claims": [
+       "Inuit leaders ready to partner on infrastructure and energy projects",
+       "Inuit leaders want assurances they will be involved from the start",
+       "Churchill deep-water port upgrades could send LNG ships through Arctic waters",
+       "Ottawa considering lifting moratorium on offshore oil and gas drilling in Western Arctic"
+      ],
+      "loaded": [
+       "historic",
+       "outright rejection"
+      ],
+      "sources": [
+       {
+        "name": "Pita Aatami (Makivvik president)",
+        "primary": true
+       },
+       {
+        "name": "Gloria Uluqsi (NTI president)",
+        "primary": true
+       },
+       {
+        "name": "Natan Obed (ITK president)",
+        "primary": true
+       },
+       {
+        "name": "CBC News",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Sara Strickland",
+     "title": "Canada’s Premiers in Toronto for Winter Meeting",
+     "link": "https://vocm.com/2026/12/07/319048/",
+     "angle": "Brief report on the premiers' winter meeting.",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/07/premier-tony-wakeham-premiers-meetings-pei.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canada's premiers in Toronto for winter meeting",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Tony Wakeham/Facebook",
+        "primary": false
+       }
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les chefs des Premières Nations se réunissent après une année tumultueuse",
+     "link": "https://ici.radio-canada.ca/article/autochtones/2305158/chefs-premieres-nations-assemblee-2026-c39",
+     "angle": "Covers the First Nations chiefs' agenda: drinking water, the Indian Act, child welfare.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/apn-logo-generique.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "First Nations chiefs gather after turbulent year",
+      "claims": [
+       "2026 marked important and controversial federal announcements for First Nations",
+       "C-39 contains provisions undermining existing environmental protections",
+       "Carney's explanation never sufficed to calm concerns",
+       "No clarification on how First Nations can protect water from upstream activities",
+       "Carney's desire to reform or abolish the Indian Act dominated October summit",
+       "Some leaders left summit feeling frustrated that PM's remarks eclipsed other topics"
+      ],
+      "loaded": [
+       "tumultueuse",
+       "plus que chargé",
+       "froissés",
+       "source d'irritation"
+      ],
+      "sources": [
+       {
+        "name": "Cindy Woodhouse Nepinak (AFN national chief)",
+        "primary": true
+       },
+       {
+        "name": "Francis Verreault-Paul (APNQL chief)",
+        "primary": true
+       },
+       {
+        "name": "Mark Carney (PM)",
+        "primary": true
+       },
+       {
+        "name": "Wab Kinew (Manitoba premier)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [
+      "historic"
+     ]
+    },
+    "only": [
+     {
+      "fact": "Inuit leaders said they are ready to partner on infrastructure and energy projects",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Inuit leaders want assurances they will be involved in plans from the start",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "ITK president Obed called the meeting \"respectful\"",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "51 Inuit Arctic communities form the foundation of Canada's sovereignty in the region",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Canada's infrastructure and Arctic defence projects will affect Inuit territories",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Carney said central focus was ensuring Arctic investments strengthen communities",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Government will release Tuesday a plan to engage Inuit communities",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Federal government promised $50 million in February for Canada's first Inuit-led university",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "First time Inuit leadership met with premiers and PM in a multilateral setting",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Quebec Premier St-Pierre Plamondon and Alberta Premier Smith skipped the meeting",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Obed called Plamondon's absence \"unfortunate\"",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Nunavik Inuit are second-largest population of Inuit in the country",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Port of Montreal is single largest port for resupply across 51 Inuit communities",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Carney said the absence is \"a question of respect\"",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Carney listed four priorities: communication, sovereignty, major projects, social services",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Makivvik president Aatami considering lifting mining moratorium in Nunavik",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nunavik has more than 500,000 sq km rich in critical minerals",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Aatami wants employment priority, community upgrades, and 50% equity stake opportunities",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "First-ever meeting between PM, premiers, and Inuit leaders",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Inuit leaders say there hasn't been enough consultation on major project proposals",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Churchill deep-water port upgrades could send LNG ships through Arctic waters",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Aatami and Uluqsi aren't against Churchill port project but want Inuit involvement",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Second first ministers' meeting with Indigenous people Carney is holding",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Canada–Métis Nation Summit also being arranged",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Senate set to review Bill C-39",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ottawa considering lifting moratorium on offshore oil and gas drilling in Western Arctic",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Inuit leaders say federal government imposed drilling ban unilaterally in 2016",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Obed wants premiers to understand Inuit receive services across jurisdictions",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Trade war with the United States is ongoing",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Canada's premiers are in Toronto for a winter meeting",
+      "outlets": [
+       "VOCM"
+      ]
+     },
+     {
+      "fact": "First Nations chiefs gathering in Ottawa from Tuesday for annual AFN assembly",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "C-39's one-project-one-review-one-year principle doesn't account for First Nations consultation constraints",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "C-39 contains provisions undermining existing environmental protections",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Carney repeatedly said C-39 won't harm Section 35 Indigenous rights",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "APNQL chief Verreault-Paul said insufficient time means it's not real consultation",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Protest against C-39 planned in Ottawa Tuesday morning",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bill C-37 recognizes First Nations jurisdiction over water on their lands",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "First Nations lands term covers only reserves, not off-reserve water sources",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Carney promised Indigenous leaders would dictate agenda at October summit",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Carney's desire to reform or abolish the Indian Act dominated October summit",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Manitoba Premier Kinew first raised Indian Act reform in closed discussions",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Some leaders left October summit frustrated that PM's remarks eclipsed other topics",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "First Nations chiefs gathered with agenda including major projects, drinking water, Indian Act, child welfare",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Bill C-39 passes as protests over environmental protections continue",
+   "summary": "Bill C-39 has passed, with Minister Patty Hajdu defending the bill as protests against it are planned in Ottawa on Tuesday. Radio-Canada reports the bill marks a major turning point in environmental protection in Canada.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Maya Ekman, Local Journalism Initiative",
+     "title": "Bill C-39 passes as protests continue",
+     "link": "https://www.nwonewswatch.com/local-journalism-initiative-lji/bill-c-39-passes-as-protests-continue-13096506",
+     "angle": "Reports Hajdu's defence of the bill and upcoming Ottawa protests.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/june/complex-fednor-announcement/patty-hajdu.JPG;w=960",
+     "image_credit": "Matt Prokopchuk",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bill C-39 passes despite protests and backlash",
+      "claims": [
+       "Bill passed despite nation-wide protests and backlash from Indigenous, environmental, and labour-rights groups"
+      ],
+      "loaded": [
+       "backlash",
+       "nation-wide"
+      ],
+      "sources": [
+       {
+        "name": "Minister Patty Hajdu",
+        "primary": true
+       },
+       {
+        "name": "Algonquin Youth Collective",
+        "primary": true
+       },
+       {
+        "name": "NEPENEK",
+        "primary": true
+       },
+       {
+        "name": "Nishnawbe Aski Nation",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Comment le projet loi C-39 change la protection de la nature",
+     "link": "https://ici.radio-canada.ca/article/info/2304926/c-39-interet-national-senat-gouvernement-carney-environnement",
+     "angle": "Analyzes how Bill C-39 changes environmental protections.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/oiseaux-delta-vancouver-port.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bill C-39 a major turning point in environmental protection",
+      "claims": [
+       "If given royal assent, the bill will give more power to ministers",
+       "The bill would facilitate financial compensation instead of prioritizing avoidance or reduction of impacts"
+      ],
+      "loaded": [
+       "turnant majeur",
+       "le plus grave recul",
+       "contourner",
+       "affaiblir",
+       "très risqués",
+       "préoccupante",
+       "dégâts"
+      ],
+      "sources": [
+       {
+        "name": "Geneviève Paul, Centre québécois du droit de l'environnement",
+        "primary": true
+       },
+       {
+        "name": "Villy Christensen, UBC professor",
+        "primary": true
+       },
+       {
+        "name": "Marie Auger-Méthé, UBC professor",
+        "primary": true
+       },
+       {
+        "name": "Bureau des grands projets (Major Projects Office)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Minister Patty Hajdu is the MP for Thunder Bay – Superior North",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "Minister Patty Hajdu defended the bill",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "Protests against Bill C-39 are planned in Ottawa",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "Radio-Canada reports the bill marks a major turning point in environmental protection",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Groups are marching to Ottawa's Human Rights Monument and the House of Commons",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "Bill C-39 passed despite protests from Indigenous, environmental, and labour-rights groups",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "A protest is planned for noon Dec. 8 on the Indigenous-led National Day of Action to Stop Bill C-39",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "The bill creates a Crown Indigenous Consultation Hub to streamline consultations",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "The bill does not guarantee permitting, it speeds up the process",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "Algonquin Youth Collective and NEPENEK issued a joint news release urging the senate to vote against Bill C-39",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "The release says the bill lacks free, prior and informed consent of Indigenous Peoples",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "The release says the bill dismantles environmental safeguards amid climate and biodiversity crises",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "The senate will deliberate and propose amendments if needed",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "Nishnawbe Aski Nation was not available for an interview",
+      "outlets": [
+       "TBNewsWatch"
+      ]
+     },
+     {
+      "fact": "Geneviève Paul is director general of the Centre québécois du droit de l'environnement",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bill C-39 aims to accelerate major economic projects within one year maximum",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "If given royal assent, the bill will give more power to ministers",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Roberts Bank Terminal 2 expansion and Pacific Link pipeline declared projects of national interest",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Pacific Link is an approximately 1,250 km pipeline from Alberta to Roberts Bank",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Villy Christensen is a professor at UBC who worked on the Roberts Bank environmental assessment",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Roberts Bank Terminal 2 is subject to 370 federal environmental conditions",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A minister can override environmental decisions and lift conditions under C-39",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mitigation measures could be set aside if judged too costly",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Marie Auger-Méthé is an associate professor of ecology at UBC and co-president of the Canadian Society for Ecology and Evolution",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The Major Projects Office says the goal is realistic, achievable, enforceable conditions",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Construction can start before environmental and health assessments are finished under C-39",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Some pipelines could be completely exempted from impact assessment under C-39",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The bill allows designating entire regions of interest for streamlined project approval",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The bill would facilitate financial compensation instead of prioritizing avoidance or reduction of impacts",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Coastal GasLink is a 670 km gas pipeline to the LNG Canada export facility in Kitimat, BC",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The Pacific Link pipeline would use the existing Trans Mountain pipeline corridor",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Public safety",
+   "headline": "CSIS employees reported open disrespect and harassment to ombudsperson",
+   "summary": "Canadian Security Intelligence Service employees reported systemic issues rooted in unprofessional conduct, including open disrespect, dismissive communication and at times harassment or discrimination, according to a new report by the service's ombudsperson. Global News reports that the first annual report by ombudsperson Elianne Hall says these behaviours were frequently compounded by unresolved workplace conflicts.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Spy agency employees complained to ombudsperson about open disrespect, harassment",
+     "link": "https://winnipeg.citynews.ca/2026/12/06/spy-agency-employees-complained-to-ombudsperson-about-open-disrespect-harassment/",
+     "angle": "Details the range of complaints including discrimination and dismissive communication.",
+     "also_in": [
+      "CTV News",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Spy agency employees complained to ombudsperson about disrespect",
+      "claims": [
+       "Bosses were told he should not be partnered with young women"
+      ],
+      "loaded": [
+       "spy agency"
+      ],
+      "sources": [
+       {
+        "name": "CSIS ombudsperson Elianne Hall",
+        "primary": true
+       },
+       {
+        "name": "CSIS Office of the Ombuds report 2025-26",
+        "primary": true
+       },
+       {
+        "name": "David Vigneault",
+        "primary": true
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false
+       },
+       {
+        "name": "CSIS director David Vigneault (town-hall commitment)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "CSIS employees reported open disrespect, harassment to ombudsperson",
+     "link": "https://globalnews.ca/news/12181062/csis-employees-harassment-ombudsperson-report/",
+     "angle": "Notes this is the ombudsperson's first annual report and names Elianne Hall.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/7e28655d059137bb17dc92ef65abd40c12b30d152a466733f0099c6309bb28eb.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "CSIS employees reported disrespect, harassment to ombudsperson",
+      "claims": [
+       "Bosses were told he should not be partnered with young women"
+      ],
+      "loaded": [
+       "spy agency"
+      ],
+      "sources": [
+       {
+        "name": "CSIS ombudsperson Elianne Hall",
+        "primary": true
+       },
+       {
+        "name": "CSIS Office of the Ombuds report 2025-26",
+        "primary": true
+       },
+       {
+        "name": "David Vigneault",
+        "primary": true
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false
+       },
+       {
+        "name": "CSIS director David Vigneault (town-hall commitment)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [],
+    "same": [
+     [
+      "CityNews",
+      "Global News"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Foreign interference prosecution near collapse after RCMP record-keeping failures",
+   "summary": "A foreign interference prosecution in Ottawa is on the verge of collapse after an RCMP-led team that investigates threats to national security repeatedly failed to disclose large amounts of records, CBC News has learned.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Kristy Nease",
+     "title": "Chinese foreign interference prosecution could collapse after RCMP repeatedly bungles records",
+     "link": "https://www.cbc.ca/news/canada/ottawa/chinese-foreign-interference-prosecution-could-collapse-after-rcmp-repeatedly-bungles-records-9.7442234?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8f41921c-1eb3-44dd-bccf-7cf4e1f4d888,1796333165007/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Indigenous affairs",
+   "headline": "Feds seek court delay of release of RCMP spy file on First Nations leaders",
+   "summary": "The federal government has begun a court challenge to delay the release of the RCMP's decades-old intelligence dossier compiled on the predecessor of the Federation of Sovereign Indigenous Nations, which represents 74 First Nations in Saskatchewan. The government cites the need to consult CSIS over national security concerns.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Brett Forester",
+     "title": "Feds ask court to delay release of RCMP spy file on Sask. First Nations leaders",
+     "link": "https://www.cbc.ca/news/indigenous/fsin-rcmp-surveillance-file-9.7448503?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/58077f6f-4a80-48e3-a8cd-6b10db2b5628,1782317800056/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Wife of ISIS killer seeks entry to Canada, officials say she's in suicide bomb squad",
+   "summary": "The case of an alleged member of an ISIS women's battalion is unfolding in court under unusual secrecy, Global News reports. Officials say the wife of an ISIS killer is part of a suicide bomb squad and is seeking to enter Canada.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "stewartbellglobalnewsca",
+     "title": "ISIS killer’s wife wants into Canada, officials say she’s in suicide bomb squad",
+     "link": "https://globalnews.ca/news/12171896/isis-woman-attacks-federal-court-canada/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2018/05/isis-fighters-women-e1525643656162.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Union says cuts to security positions worsening drone problem at Atlantic prisons",
+   "summary": "As prisons across the country grapple with drones smuggling drugs, weapons and cellphones, the union for correctional workers says recent cuts to security positions, including in the Atlantic region, are making the problem even worse. The union says fighting technology with technology won't solve the issue.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Paula Dayan-Perez",
+     "title": "'Fighting technology with technology’ won’t solve drone issue at Atlantic prisons, union says",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/nl-drones-maritime-prisons-9.7448409?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/9e3126eb-044e-48c3-97ca-901bd69aa3d7,1796405739474/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C462%2C1200%2C675%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Cellphone retailers fail university researchers' secret shopper test again",
+   "summary": "Out of 96 secret shopper visits to cellphone stores and kiosks, only one handed over a blank contract when asked, according to a new round of testing by university researchers. Most sales representatives scribbled terms on sticky notes and scraps of paper, and some agents exposed other customers' private information.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Erica Johnson, Ana Komnenic",
+     "title": "Cellphone retailers fail university researchers' secret shopper test — again",
+     "link": "https://www.cbc.ca/news/gopublic/cellphone-contract-details-fees-9.7447190?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/20dcff75-41fa-4460-a675-21bad99eb22a,1796343475688/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C6941%2C3904%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Scammers posing as airline agents plant fake phone numbers on Canadian sites",
+   "summary": "A travel scam involving fake airline agent phone numbers planted on trusted Canadian websites has been popping up online, CityNews reports.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Scammers posing as airline agents plant fake phone numbers on trusted Canadian sites",
+     "link": "https://kitchener.citynews.ca/2026/12/06/scammers-posing-as-airline-agents-plant-fake-phone-numbers-on-trusted-canadian-sites/",
+     "angle": "",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Interac detects and contains AI-assisted data security incident",
+   "summary": "Interac said Saturday it detected an AI-assisted data security incident but that it was contained and customer services like debit, e-transfer and verification were not affected.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Interac says AI-assisted 'data security incident' detected, contained",
+     "link": "https://www.cbc.ca/news/canada/interac-data-security-9.7450260?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d62289bb-bd59-422c-b10e-569399c61d33,1796584344401/full/max/0/default.jpg?im=Crop%2Crect%3D%28380%2C398%2C1978%2C1112%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Canada Post raising stamp prices in March",
+   "summary": "Canada Post is increasing the price of stamps in March. The price will rise to $1.85 per stamp for those purchased in booklet, coil or pane, while single stamps will increase to $2.",
+   "articles": [
+    {
+     "outlet": "OrilliaMatters",
+     "author": "OrilliaMatters Staff",
+     "title": "Got mail? Canada Post hiking price of stamps in March",
+     "link": "https://www.orilliamatters.com/local-news/got-mail-canada-post-hiking-price-of-stamps-in-march-13096316",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/adobestock_314711592.jpeg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Competition Bureau escalates probe into GFL's $5.4-billion waste takeover",
+   "summary": "The Competition Bureau has escalated its investigation into GFL Environmental's $5.4-billion acquisition of Secure Waste, months after the deal closed. A recent court order authorized the bureau to examine GFL CEO Patrick Dovigi under oath and compel documents and text messages.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Tim Kiladze",
+     "title": "Competition Bureau escalates probe into GFL’s $5.4-billion Secure Waste takeover months after deal closed",
+     "link": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/4FCJ64LADNBVNNDQWX3DACQ4Y4.JPG?auth=e3804969342c42588ae12825116ef28747ab0c6461ff248caae745b97d2a68c0&smart=true&width=6000&height=4000",
+     "image_credit": "Sammy Kogan"
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Fight over how to regulate political influencers grows",
+   "summary": "A growing regulatory fight over political influencers is unfolding, the Toronto Star reports.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Inside the growing fight over how to regulate political influencers",
+     "link": "https://www.thestar.com/politics/inside-the-growing-fight-over-how-to-regulate-political-influencers/article_db0237d2-e363-494b-af07-af2e8723e507.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Liberals and Bloc shut down committee motion on ocean envoy appointment",
+   "summary": "The Liberal and Bloc Québécois parties shut down a committee motion to call for the appointment of ocean envoy Diana Fox Carney, The Hub reports.",
+   "articles": [
+    {
+     "outlet": "The Hub",
+     "author": "The Hub Staff",
+     "title": "Liberals and Bloc shut down committee motion to call ocean envoy Diana Fox Carney",
+     "link": "https://thehub.ca/2026/12/06/liberals-and-bloc-shut-down-committee-motion-to-call-ocean-envoy-diana-fox-carney/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Calgary Zoo joins national push for consistent exotic animal welfare rules",
+   "summary": "The Wilder Institute/Calgary Zoo has joined four other large facilities accredited by the Association of Zoos and Aquariums in calling on Ottawa to establish consistent national standards for the care, housing and ownership of exotic animals in human care.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Leo Ernewein",
+     "title": "Calgary Zoo joins national push for consistent exotic animal welfare rules",
+     "link": "https://calgary.citynews.ca/2026/12/06/calgary-zoo-joins-national-push-for-consistent-exotic-animal-welfare-rules/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Calgary athletes and sport leaders react to end of Own the Podium",
+   "summary": "A major shift in Canadian Olympic funding is drawing mixed reactions from Calgary's high-performance sports community following the end of Own the Podium, the non-profit group launched in 2005 ahead of the 2010 Vancouver Winter Games that assesses medal potential and recommends how federal funding should be directed to Olympic and Paralympic athletes.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Leo Ernewein",
+     "title": "Calgary athletes, sport leaders react to end of Olympic funding program Own the Podium",
+     "link": "https://calgary.citynews.ca/2026/12/06/calgary-athletes-sport-leaders-react-to-end-of-olympic-funding-program-own-the-podium/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Canadian cheese recalled over potential Listeria contamination",
+   "summary": "A garlic-flavoured cheese sold in Ontario and Quebec has been recalled over possible contamination with Listeria monocytogenes.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Archie Niari",
+     "title": "Canadian cheese recalled over potential health risk",
+     "link": "https://www.ctvnews.ca/canada/article/fleurs-dail-cheese-recalled-over-listeria-risk/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VTXX2IPZGVFV7ILNMMRDTDG7GE.jpeg?auth=fa96968a1f27a74a96ecd0d408331a53dc27f4a10d57240a107602daeb37a3d9&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Climate minister won't say if government will set new emissions targets",
+   "summary": "Environment and Climate Change Minister Julie Dabrusin would not say whether the Liberals will set new benchmarks to measure emissions reduction progress ahead of 2050. The question comes after the federal government's new climate plan, the Net Zero Action Agenda, abandoned the 2030 emissions reduction target set under former prime minister Justin Trudeau.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Spencer Van Dyk",
+     "title": "Environment and Climate Change Minister won’t say whether Carney government will set new emissions targets",
+     "link": "https://www.ctvnews.ca/politics/article/will-carney-government-ever-set-emissions-reduction-targets-minister-wont-say/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/S7VSHUXB5B4PR36HILPL2COCSY.jpg?auth=7d89ee8c5cb54adc5ddd21d9c44808c329478dbdd31dfe6abba9ba967a3e30e5&smart=true&width=1400&height=1019",
+     "image_credit": "Justin Tang"
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Sen. Brazeau continues to push his alcohol labelling bill",
+   "summary": "After the failure of his first bill at Order Paper Notice stage and the defeat of his second in a vote in the Senate, Sen. Brazeau refuses to give up his cause related to Santé Canada labelling on alcohol.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Étiquetage de Santé Canada sur l’alcool : le sénateur Brazeau ne baisse pas les bras",
+     "link": "https://ici.radio-canada.ca/article/info/2305066/projet-loi-brazeau-avertissement-alcool-rejet-senat",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alcool-cancer-senat-patrick-brazeau-biere-vin-maladie-sante-publique.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Unemployment rate falls below 6 per cent in November",
+   "summary": "The unemployment rate fell below 6 per cent in November. Among 15- to 24-year-olds, however, it stands at 14 per cent, a figure above the national average of 13.4 per cent.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le taux de chômage passe sous la barre des 6 % en novembre",
+     "link": "https://ici.radio-canada.ca/article/info/2305407/emploi-cb-chomage-novembre-2026",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/travaileur-ouvrier-chantier-generique.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

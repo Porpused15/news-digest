@@ -1,0 +1,294 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "winnipeg",
+ "name": "Winnipeg, Interlake & Northern Manitoba",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Other public interest",
+   "headline": "Outgoing CMHR CEO urges continued support after resignation",
+   "summary": "Isha Khan, who resigned Thursday as CEO of the Canadian Museum for Human Rights in Winnipeg, is calling on donors and funders to continue supporting the museum. The Globe and Mail reports the resignation came as a surprise to the board, and the management team is now working on a succession plan.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Nathan Liewicki",
+     "title": "Outgoing CEO of CMHR encourages support for national museum following resignation",
+     "link": "https://www.cbc.ca/news/canada/manitoba/outgoing-ceo-winnipeg-museum-support-resignation-9.7450467?cmp=rss",
+     "angle": "Details how Khan's appeal reached donors, through a Friday email from the Friends of the CMHR.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.2551257,1796598498363/full/max/0/default.jpg?im=Crop%2Crect%3D%28155%2C21%2C464%2C261%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Outgoing CEO encourages continued support for museum after resignation",
+      "claims": [
+       "Khan came under fire before the June launch of the exhibit Palestine Uprooted: Nakba Past and Present",
+       "The exhibit explores the Nakba, the displacement of approximately 750,000 Palestinians in 1948",
+       "CIJA welcomed Khan's resignation as a chance for the museum to refocus on its mandate",
+       "CIJA is asking Culture Minister Marc Miller to analyze the museum's board composition",
+       "Miller previously called on the museum to change the Nakba exhibit",
+       "A board member resigned over the 'one-sided' exhibit on displaced Palestinians"
+      ],
+      "loaded": [
+       "polarizing exhibit",
+       "came under fire",
+       "blowback",
+       "heartbreaking"
+      ],
+      "sources": [
+       {
+        "name": "Isha Khan (email and letter to staff)",
+        "primary": true
+       },
+       {
+        "name": "Museum official (shared Khan's letter with CBC)",
+        "primary": true
+       },
+       {
+        "name": "Gustavo Zentner, CIJA Prairies vice-president",
+        "primary": true
+       },
+       {
+        "name": "Avi Lewis, NDP Leader",
+        "primary": true
+       },
+       {
+        "name": "Sandra Bender, former CMHR gallery host",
+        "primary": true
+       },
+       {
+        "name": "Marc Miller, federal Culture Minister",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Brandon Sun",
+     "author": "Aaron Epp",
+     "title": "CMHR CEO appeals for museum support despite resignation",
+     "link": "https://www.brandonsun.com/national/2026/12/07/cmhr-ceo-appeals-for-museum-support-despite-resignation",
+     "angle": "Notes the resignation was over controversy surrounding an exhibition.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Outgoing CEO appeals for museum support despite resignation",
+      "claims": [
+       "Khan resigned Thursday over controversy surrounding the Palestine Uprooted exhibition",
+       "Khan repeatedly defended the exhibit and the museum's independent curatorial process",
+       "The exhibition explores the forced displacement of about 750,000 Palestinians in the late 1940s"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Isha Khan (email and letter to staff)",
+        "primary": true
+       },
+       {
+        "name": "Benjie Nycum, chairperson of Friends of CMHR",
+        "primary": true
+       },
+       {
+        "name": "Gail Asper, honorary board trustee",
+        "primary": true
+       },
+       {
+        "name": "Winnipeg Free Press",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Temur Durrani",
+     "title": "CEO’s resignation from Canadian Museum for Human Rights came as a surprise to board",
+     "link": "https://www.theglobeandmail.com/canada/article-canadian-museum-human-rights-ceo-resign-surprise-palestine-nakba/",
+     "angle": "Reports the board was surprised by the departure and that management is scrambling to craft a succession plan.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/XI4BQ43ISNGUPKSAXA223VPJXI.JPG?auth=24c606cd19da2543e89d4b6446400b324f57a7e6e87ae608da403ffab2613306&smart=true&width=6000&height=3932",
+     "image_credit": "John Woods",
+     "coverage": {
+      "kind": "news",
+      "lead": "CEO resignation came as surprise to museum board",
+      "claims": [],
+      "loaded": [
+       "scrambling"
+      ],
+      "sources": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "The resignation came as a surprise to the board",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "The management team is working on a succession plan",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "CIJA welcomed Khan's resignation as a chance for the museum to refocus",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CIJA wants the exhibit paused and its online resource materials reviewed",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CIJA is asking Culture Minister Marc Miller to analyze the museum's board composition",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Miller previously called on the museum to change the Nakba exhibit",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP Leader Avi Lewis said Miller's comments were an attack on the museum's independence",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Sandra Bender called Miller's comments on the exhibit 'wildly inappropriate'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bender thinks a new board of trustees would benefit the museum",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A board member resigned over the 'one-sided' exhibit on displaced Palestinians",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Khan intends to stay on as CEO until Dec. 31",
+      "outlets": [
+       "Brandon Sun"
+      ]
+     },
+     {
+      "fact": "The CMHR is a federal Crown corporation located at The Forks",
+      "outlets": [
+       "Brandon Sun"
+      ]
+     },
+     {
+      "fact": "Khan was given another five-year term in 2025",
+      "outlets": [
+       "Brandon Sun"
+      ]
+     },
+     {
+      "fact": "Khan repeatedly defended the exhibit and the museum's independent curatorial process",
+      "outlets": [
+       "Brandon Sun"
+      ]
+     },
+     {
+      "fact": "Some Jewish organizations said the museum failed to hold meaningful consultations with Jews",
+      "outlets": [
+       "Brandon Sun"
+      ]
+     },
+     {
+      "fact": "Some Jewish organizations said the exhibition was one-sided and historically incomplete",
+      "outlets": [
+       "Brandon Sun"
+      ]
+     },
+     {
+      "fact": "Benjie Nycum and Gail Asper could not be reached for comment Saturday",
+      "outlets": [
+       "Brandon Sun"
+      ]
+     },
+     {
+      "fact": "Gail Asper's family spearheaded efforts to establish the museum in Winnipeg",
+      "outlets": [
+       "Brandon Sun"
+      ]
+     },
+     {
+      "fact": "CBC News reached out to Miller's office for comment Sunday but did not hear back",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": []
+   },
+   "regions": [
+    "winnipeg"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Elderly couple accuses Winnipeg police of excessive force",
+   "summary": "An elderly couple says Winnipeg police intervened excessively when the man had called an ambulance for his partner, according to the couple.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un couple d’aînés accuse la police de Winnipeg d’avoir usé de la force abusivement",
+     "link": "https://ici.radio-canada.ca/article/info/2305402/couple-police-winnpeg-force-accusation",
+     "angle": "Police responded when the man had called an ambulance for his partner, according to the couple.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/couple-police-winnpeg-force-stephenson.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "winnipeg"
+   ]
+  }
+ ]
+}

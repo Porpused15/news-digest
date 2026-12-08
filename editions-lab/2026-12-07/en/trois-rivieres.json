@@ -1,0 +1,77 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "trois-rivieres",
+ "name": "Trois-Rivières, Mauricie & Centre-du-Québec",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "Public hearings on TES Canada begin Monday",
+   "summary": "The Bureau d'audiences publiques sur l'environnement will begin public hearings Monday on the TES Canada project, linked to Projet Mauricie. The mandate of the BAPE will be to weigh the arguments in favour of and against the project.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les audiences publiques du BAPE pour le projet de TES Canada débutent lundi",
+     "link": "https://ici.radio-canada.ca/article/info/2305406/audiences-bape-tes-projet-mauricie",
+     "angle": "Covers the launch of the hearings and the mandate of the BAPE.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/la-semaine-verte-eoliennes-terres-agricoles-hydro-quebec-39402.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Cinq choses à savoir sur le BAPE de TES Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2304862/bape-tes-canada-quoi-savoir",
+     "angle": "Presents five key elements to better understand the process.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bape-tes-canada-commissaire.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "High cost of suspending employee convicted of sexual assault in Shawinigan",
+   "summary": "An employee convicted of sexual assault has been suspended with pay since Jan. 21, 2026, which is generating significant costs.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Facture salée pour la suspension d’un employé coupable d’agression sexuelle à Shawinigan",
+     "link": "https://ici.radio-canada.ca/article/info/2305382/frais-shawinigan-suspension-agression-sexuelle",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hotel-de-ville-shawinigan-exterieur-hiver.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  }
+ ]
+}

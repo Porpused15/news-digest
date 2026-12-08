@@ -1,0 +1,176 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "calgary",
+ "name": "Calgary & Southern Alberta",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "MADD joins police at Calgary impaired-driving checkstop",
+   "summary": "Mothers Against Drunk Driving (MADD) Calgary joined police, RCMP and Alberta Sheriffs at a checkstop Saturday night to mark National Impaired Driving Prevention Day. About 1,250 vehicles were screened by officers near Spruce Grove.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Stephen Hunt",
+     "title": "‘We’re stuck doing a life sentence’: MADD joins police, sheriffs, RCMP at Stoney Trail checkstop",
+     "link": "https://www.ctvnews.ca/calgary/article/were-stuck-doing-a-life-sentence-madd-joins-police-sheriffs-rcmp-at-stoney-trail-checkstop/",
+     "angle": "Covers the MADD involvement and the occasion of National Impaired Driving Prevention Day.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LL4SHXLGGJGYTLZLQWW65ZVC2U.jpeg?auth=39c85597354e009a8be3364056ea50bf404211c832c6ea2bc9ec372a3919c777&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "MADD joins police at Stoney Trail checkstop",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Alcool au volant : les contrôles routiers rassurent des automobilistes",
+     "link": "https://ici.radio-canada.ca/article/info/2305426/alcool-volant-controle-conducteurs-grc",
+     "angle": "Reports the number of vehicles checked and drivers' reactions.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alcool-volant-controle-conducteurs-grc-21549.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Drivers welcome impaired-driving roadblocks near Spruce Grove",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Aglia Lessard",
+        "primary": true
+       },
+       {
+        "name": "Craig Goebbel",
+        "primary": true
+       },
+       {
+        "name": "Natascha McBride",
+        "primary": true
+       },
+       {
+        "name": "Kareen Croteau, RCMP",
+        "primary": true
+       },
+       {
+        "name": "RCMP",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "The checkstop marked National Impaired Driving Prevention Day.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "About 1,250 vehicles were screened.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The checkstop was near Spruce Grove, west of Edmonton.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The checkstop was on Stoney Trail.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The operation was part of National Road Safety Week.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "It was jointly organized by RCMP, Edmonton Police Service and Alberta Sheriffs.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "RCMP reported three criminal impaired-driving offences.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Two licences were suspended during the operation.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Alberta prohibits driving with blood alcohol at or above 0.05%.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "At 80 mg per 100 mL, first offence carries at least $1,000 fine and up to 10 years imprisonment.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Only one lane was open in each direction during the operation.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Operations of this scale occur once a year near the holidays.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": []
+   },
+   "regions": [
+    "calgary",
+    "edmonton"
+   ]
+  }
+ ]
+}

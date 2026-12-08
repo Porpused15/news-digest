@@ -1,0 +1,474 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "ottawa-gatineau",
+ "name": "Ottawa–Gatineau & Eastern Ontario",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Other public interest",
+   "headline": "aréna Tom-Brown to be partially closed for eight weeks",
+   "summary": "As of Dec. 14, the rink will be closed for several hours on weekdays for eight weeks.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’aréna Tom-Brown partiellement fermé pendant 8 semaines",
+     "link": "https://ici.radio-canada.ca/article/info/2304346/fermeture-partielle-arena-tom-brown-travaux",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/arena-tom-brown-ottawa-sans-abri-itinerant.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Canada marks 37th anniversary of Polytechnique massacre",
+   "summary": "Communities across Canada marked the 37th anniversary of the Polytechnique massacre, in which 14 women were killed in Montreal, with vigils and commemorations. In Ottawa, flags flew at half-mast as Canadians marked the National Day of Remembrance and Action on Violence Against Women.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto vigil marks 37 years since cole polytechnique massacre killed 14 women in montreal",
+     "link": "https://www.thestar.com/news/gta/toronto-vigil-marks-37-years-since-cole-polytechnique-massacre-killed-14-women-in-montreal/article_ec19f90b-846d-4294-8dae-25e316f6cf0c.html",
+     "angle": "Covers the Toronto vigil marking the 37th anniversary of the massacre.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Toronto vigil marks 37 years since Polytechnique massacre.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Michael Serapio",
+     "title": "Ottawa commemorates 37th anniversary of the Polytechnique massacre",
+     "link": "https://www.ctvnews.ca/canada/article/ottawa-commemorates-37th-anniversary-of-the-polytechnique-massacre/",
+     "angle": "Reports on Ottawa's commemoration and the Enclave monument in Minto Park.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/YO53Y3MOHRD6RD5IC6J4NDUVEE.JPG?auth=24de9e97a61330198fb01dbf9c1c301bc343f507534572dc716b3cb70b5c9f4f&smart=true&width=3500&height=2578",
+     "image_credit": "Graham Hughes",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ottawa commemorates 37th anniversary of Polytechnique massacre.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Camille Wilson",
+     "title": "Ottawa marks National Day of Remembrance and Action on Violence Against Women",
+     "link": "https://www.ctvnews.ca/ottawa/article/ottawa-marks-national-day-of-remembrance-and-action-on-violence-against-women-2/",
+     "angle": "Details the National Day of Remembrance observance in the capital, including flags at half-mast.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/UDJBMMIDMRBOHHCSNCM3F4TQXA.jpeg?auth=596cffa3998f32bbf6ea740caa987c968f24bb812c2e642aa86fc76056c62015&smart=true&width=1179&height=659",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ottawa marks National Day of Remembrance for women.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "« La honte doit changer de camp » : la région se souvient des victimes de féminicides",
+     "link": "https://ici.radio-canada.ca/article/info/2305398/journee-violence-femmes-gatineau-ontario",
+     "angle": "Covers remembrance across the Ottawa–Gatineau and Brockville region, where several femicides shook the area in 2026.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/feminicides-violence-femmes-gatineau-vigile.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Region remembers femicide victims; marchers chose to make noise.",
+      "claims": [
+       "The attack was an antifeminist assassination.",
+       "The attack was motivated by frustrations toward feminists and allies.",
+       "Federal law C-16 opens the door to criminalizing coercive control between partners."
+      ],
+      "loaded": [
+       "enlevait la vie (took the life)",
+       "bouleversé la région (shook the region)",
+       "un jour tragique (a tragic day)"
+      ],
+      "sources": [
+       {
+        "name": "Deirdre Duncan (mother of Shannon Jean Hickey)",
+        "primary": true
+       },
+       {
+        "name": "Coalition féministe contre la violence envers les femmes (CFVF)",
+        "primary": false
+       },
+       {
+        "name": "Nathalie Provost",
+        "primary": true
+       },
+       {
+        "name": "Miriane Bergeron (Cascades project lead)",
+        "primary": true
+       },
+       {
+        "name": "Doriane Côté (SPVG inspector)",
+        "primary": true
+       },
+       {
+        "name": "Charlotte Tremblay (journalist)",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "OrilliaMatters",
+     "author": "Anna Proctor",
+     "title": "'We can't let them die in vain': Candles illuminate a sombre night of remembrance in Orillia (8 photos)",
+     "link": "https://www.orilliamatters.com/local-news/we-cant-let-them-die-in-vain-candles-illuminate-a-sombre-night-of-remembrance-in-orillia-8-photos-13099838",
+     "angle": "Photos and voices from a candlelight vigil in Orillia.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/education/2026-12-06-vigil-16-candles-two.jpg;w=960",
+     "image_credit": "Anna Proctor for OrilliaMatters",
+     "coverage": {
+      "kind": "news",
+      "lead": "Orillia candlelight vigil honours Polytechnique victims, calls for action.",
+      "claims": [],
+      "loaded": [
+       "sombre",
+       "resounding message",
+       "stark truth",
+       "epidemic of violence",
+       "tip of the iceberg",
+       "misogyny and disrespect"
+      ],
+      "sources": [
+       {
+        "name": "Diane Porteous (CFUW Orillia President)",
+        "primary": true
+       },
+       {
+        "name": "Krista Storey (Green Haven executive director)",
+        "primary": true
+       },
+       {
+        "name": "Kim Kneeshaw (NSVS Executive Director)",
+        "primary": true
+       },
+       {
+        "name": "Krystal Brooks (Indigenous advocate)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Chatham Daily News",
+     "author": "",
+     "title": "Memorial returns to help increase awareness of violence against women",
+     "link": "https://www.chathamdailynews.ca/news/memorial-returns-to-help-increase-awareness-of-violence-against-women/",
+     "angle": "Reports on a memorial returning to raise awareness of violence against women in Chatham.",
+     "also_in": [],
+     "image": "https://www.chathamdailynews.ca/wp-content/uploads/sites/11/2026/12/1208-cd-remembrance1.cd_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Chatham memorial raises awareness of violence against women.",
+      "claims": [],
+      "loaded": [
+       "senseless act",
+       "horrible day",
+       "horrific day",
+       "scourge"
+      ],
+      "sources": [
+       {
+        "name": "Linda Soulliere (Chatham-Kent Sexual Assault Crisis Centre executive director)",
+        "primary": true
+       },
+       {
+        "name": "Alysson Storey (Chatham Coun.)",
+        "primary": true
+       },
+       {
+        "name": "Bob Smith (Chatham resident)",
+        "primary": true
+       },
+       {
+        "name": "Karen Hunter (Chatham-Kent Women's Centre executive director)",
+        "primary": true
+       },
+       {
+        "name": "Kayla Coates (sexual assault crisis centre support worker)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Flags flew at half-mast in Ottawa.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "A vigil was held in Toronto.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "A monument called Enclave has stood in Ottawa's Minto Park for 34 years.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Vigils were held in Gatineau, Ottawa, and eastern Ontario.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The Gatineau march started at aréna Pierre-Lafontaine and ended at parc Mémoire d'Elles.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Participants in the Gatineau march chose to make noise to express anger.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Marc Lépine killed 14 women with a legally purchased semi-automatic rifle and knife, then died.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A manifesto was found on Marc Lépine after his death.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Shannon Jean Hickey was killed in a femicide in May 2026.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "22 presumed femicides occurred in Quebec since early 2026.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The Quebec government announced an emergency femicide-fighting unit.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Loi Gabie Renaud was adopted in 2026.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Federal law C-16 addresses coercive control between partners.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "SPVG increased domestic violence investigators to six.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A candlelight vigil was held at St. Paul's Centre in Orillia.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "The Orillia vigil was hosted by CFUW Orillia with Green Haven and NSVS.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "Over 200 women were turned away from Green Haven shelter last year.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "Ontario government funds only 60% of shelter operating costs.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "Intimate partner violence calls to NSVS rose 64% from 2023 to 2025.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "More than 50 people attended the Orillia vigil.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "Indigenous advocate Krystal Brooks spoke at the Orillia vigil.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "40 women in Ontario have died to intimate partner violence since last year.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "A memorial was held at Chatham's Maple Leaf Cemetery.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "A woman is murdered every two days across Canada.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "Chatham-Kent police respond to over 1,500 domestic violence calls per year.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "Theresa Vince was murdered by her boss at Chatham Sears in June 1996.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "Over 4,000 Indigenous women and girls have been murdered since the 1980s.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "Indigenous women are 12 times more likely to be murdered or go missing.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "Another symbolic funeral is planned for May 2027 in Chatham-Kent.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     }
+    ],
+    "same": []
+   },
+   "regions": [
+    "toronto",
+    "ottawa-gatineau",
+    "barrie",
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Ottawa and Gatineau bid to host Defence, Security and Resilience Bank",
+   "summary": "Ottawa and Gatineau announced they submitted a bid to host the global headquarters of the Defence, Security and Resilience Bank, in an effort to position the capital as a frontrunner for defence and security. On Dec. 2, Ottawa Mayor Mark Sutcliffe and Gatineau Mayor Maude Marquis-Bissonnette invited leaders in the economic and defence sectors to get involved.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Emma Amodio",
+     "title": "Ottawa and Gatineau join together to support defence and security mission",
+     "link": "https://ottawa.citynews.ca/2026/12/06/ottawa-and-gatineau-join-together-to-support-defence-and-security-mission/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Federal government asked Ottawa to halt downtown campaign, documents show",
+   "summary": "The federal government asked the City of Ottawa to stop a planned advertising campaign encouraging public servants to spend more time downtown at the end of the workday, according to city staff messages. The request came as media reports outlined the campaign in July.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Josh Pringle",
+     "title": "Feds asked City of Ottawa to stop campaign to encourage public servants to stay downtown after work: documents",
+     "link": "https://www.ctvnews.ca/ottawa/article/feds-asked-city-of-ottawa-to-stop-campaign-to-encourage-public-servants-to-stay-downtown-after-work-documents/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/EL7FVDJYZ6YQK3EC4URTFPNTNE.jpg?auth=4ee82af25acf0dbc34240468bbfe8b1629d81194adc38b3345969d56020ea251&smart=true&width=1020&height=574",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "saguenay",
+ "name": "Saguenay–Lac-Saint-Jean",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "Quebec maintains decision to close haemodialysis service in Dolbeau",
+   "summary": "Despite the criticism, Quebec is maintaining its decision. Dolbeau-Mistassini isn't giving up and wants to form a committee to find solutions.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Service d’hémodialyse à Dolbeau : Québec maintient sa décision malgré les critiques",
+     "link": "https://ici.radio-canada.ca/article/info/2305404/hopital-hemodialyse-traitement-distance-deplacement",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hemodialyse-sang-machine-rein.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Parents decry lack of school support for children with a learning disability",
+   "summary": "After benefiting from the Agir tôt program, some children are left without appropriate school follow-up.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des parents dénoncent le manque de soutien scolaire pour les enfants atteints d’un TDL",
+     "link": "https://ici.radio-canada.ca/article/info/2305160/css-orthophoniste-services-suivis-trouble-developpemental-langage",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/routine-outils-affiche-tdl.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  }
+ ]
+}

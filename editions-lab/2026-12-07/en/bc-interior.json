@@ -1,0 +1,261 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "bc-interior",
+ "name": "Okanagan, Kamloops & Kootenays",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Housing",
+   "headline": "Kamloops Community Land Trust advances with new director and housing project",
+   "summary": "The Kamloops Community Land Trust has taken shape with a new director as construction begins on 377 Tranquille Rd., a six-storey, 85-unit attainable housing project. The building is expected to reach the lockup stage by the end of the year.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Dave Dormer",
+     "title": "Kamloops Community Land Trust takes shape with new director, 377 Tranquille Rd. project",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/kamloops-community-land-trust-foundation-tranquille-9.7449774?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5a644d86-cccf-4069-bae7-ff3d900bdab3,1796512352852/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1651%2C4284%2C2409%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Communities in B.C. mark National Day of Remembrance against gender-based violence",
+   "summary": "Remembrance events were held across B.C. for the National Day of Remembrance and Action on Violence Against Women, marking the 1989 Polytechnique massacre in which 14 women were killed. Events took place in Nanaimo and the South Okanagan.",
+   "articles": [
+    {
+     "outlet": "Nanaimo News Bulletin",
+     "author": "Olivier Laurin",
+     "title": "‘Not an isolated incident’: B.C. walk sheds light on gender-based violence",
+     "link": "https://nanaimobulletin.com/2026/12/06/not-an-isolated-incident-b-c-walk-sheds-light-on-gender-based-violence/",
+     "angle": "Nanaimo-area walk highlighting gender-based violence and the legacy of the 1989 Polytechnique massacre",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "B.C. walk highlights ongoing gender-based violence",
+      "claims": [],
+      "loaded": [
+       "shook the entire country",
+       "reverberated around the world",
+       "anti-feminist attack",
+       "epidemic",
+       "tragic"
+      ],
+      "sources": [
+       {
+        "name": "Bahar Dehnadi, executive director of VWTH",
+        "primary": true
+       },
+       {
+        "name": "Victoria Mayor Marianne Alto",
+        "primary": true
+       },
+       {
+        "name": "Former MLA Katrina Chen",
+        "primary": true
+       },
+       {
+        "name": "Marlene Goley of The Cridge Centre for the Family",
+        "primary": true
+       },
+       {
+        "name": "WEAVE coalition",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "South Okanagan marks National Day of Remembrance and Action on Violence Against Women (Penticton)",
+     "link": "https://www.castanet.net/news/Penticton/640264/South-Okanagan-marks-National-Day-of-Remembrance-and-Action-on-Violence-Against-Women",
+     "angle": "South Okanagan remembrance event and statement from Community Policing",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "South Okanagan marks National Day of Remembrance",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Community Policing - South Okanagan Similkameen (social media)",
+        "primary": true
+       },
+       {
+        "name": "City of Penticton",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "On Dec. 6, 1989, an armed man entered École Polytechnique in Montréal.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "The shooter entered a mechanical engineering class of roughly 60 students.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "He ordered men to leave and told women to stay.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "He declared he was fighting feminism.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "He shot nine women in the room, killing six.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "He moved through corridors, cafeteria, and another classroom killing eight more.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "He fatally shot himself.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "The attack is the deadliest school shooting in Canadian history.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "WEAVE organized a walk in Greater Victoria to the B.C. Legislature.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "Participants gathered at Centennial Square and walked along Government Street.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "Speakers included Mayor Marianne Alto, former MLA Katrina Chen, and survivor advocates.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "Bahar Dehnadi is executive director of Victoria Women's Transition House Society.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "44% of Canadian women and girls have reported being affected by intimate partner violence.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "In B.C., the figure rises to 48%.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "South Okanagan Similkameen Community Policing held a remembrance on Sunday.",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "An average of 14 women die by intimate partner violence each year in B.C.",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "The City of Penticton also shared a message against gender-based violence.",
+      "outlets": [
+       "Castanet"
+      ]
+     }
+    ],
+    "same": []
+   },
+   "regions": [
+    "victoria",
+    "bc-interior"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Rockslide closes Green Lake Road south of Okanagan Falls",
+   "summary": "A rockslide closed Green Lake Road south of Okanagan Falls on Sunday afternoon, at the same location as a rockslide on Nov. 13. The Regional District of Okanagan-Similkameen confirmed the road closure.",
+   "articles": [
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Rockslide closes Green Lake Road south of Okanagan Falls (Penticton)",
+     "link": "https://www.castanet.net/news/Penticton/640253/Rockslide-closes-Green-Lake-Road-south-of-Okanagan-Falls",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "red-deer",
+ "name": "Red Deer & Central Alberta",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Municipal politics",
+   "headline": "Red Deer County rejects rezoning for proposed data centre",
+   "summary": "Red Deer County council has decided not to rezone a plot of land next to Junction 42 from agricultural to medium industrial use. The land could have been used to build a data centre.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lina Elsaadi",
+     "title": "Red Deer County council pulls plug on rezoning land for proposed data centre",
+     "link": "https://www.cbc.ca/news/canada/edmonton/red-deer-county-rejects-data-centre-rezoning-9.7448542?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/045923e2-3eb6-42c1-a3fa-e2b1f5d348c5,1796409771968/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3989%2C2243%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "red-deer"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Former Red Deer mayor seeks e-bike, e-scooter rules after being struck",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Former Red Deer mayor calls for more e-bike, e-scooter legislation after being struck while walking",
+     "link": "https://edmontonjournal.com/news/former-red-deer-may-ken-johnston-ebikes-escooters/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/img_0015_306634597.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "red-deer"
+   ]
+  }
+ ]
+}

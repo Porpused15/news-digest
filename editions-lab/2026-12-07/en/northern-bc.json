@@ -1,0 +1,47 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "northern-bc",
+ "name": "Prince George & Northern BC",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Municipal politics",
+   "headline": "Key decisions ahead for Prince George arenas and performing arts centre",
+   "summary": "CBC explains what is at stake for the CN Centre, Kopar Memorial Arena and a proposed performing arts centre as part of Prince George's downtown plan.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Hanna Petersen",
+     "title": "What's next for Prince George's arenas and a new performing arts centre? Key decisions explained",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/kopar-memorial-arena-cn-centre-performing-arts-centre-civic-core-review-9.7447136?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/50826acc-43b3-452c-89e4-dfe22cd4e7bf,1796347041381/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-bc"
+   ]
+  }
+ ]
+}

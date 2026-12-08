@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "cote-nord",
+ "name": "Côte-Nord",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Other public interest",
+   "headline": "Sept-Îles high school students launch food drive to tackle food insecurity",
+   "summary": "Students at Queen Elizabeth High School in Sept-Îles, Que., learned about food insecurity in their region and decided to start their own food drive.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sonali Karnick",
+     "title": "Sept-Îles, Que., high school students take tackling food insecurity into their own hands",
+     "link": "https://www.cbc.ca/player/play/9.7449496?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6338582,1791132704928/full/max/0/default.jpg?im=Crop%2Crect%3D%2810%2C92%2C963%2C541%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Voting day for the Minganie prefecture",
+   "summary": "Citizens of the Minganie territory can vote this Sunday until 8 p.m.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Jour de vote pour la préfecture de Minganie",
+     "link": "https://ici.radio-canada.ca/article/info/2305367/vote-prefecture-minganie",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mrc-minganie-havre-saint-pierre.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  }
+ ]
+}

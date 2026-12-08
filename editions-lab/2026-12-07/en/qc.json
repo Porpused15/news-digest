@@ -1,0 +1,719 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Advocates sound alarm over rising misogyny and femicides in Quebec",
+   "summary": "Advocates working with women affected by domestic violence say more people are openly expressing misogynistic views as Quebec records a rise in femicides. Women's shelters are at capacity as rising living costs make it harder for victims to leave abusive partners, according to The Globe and Mail.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Erika Morris",
+     "title": "Misogynistic views growing amid rise in Quebec femicides, advocates say",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-femicides-misogyny-9.7450140?cmp=rss",
+     "angle": "CBC's report on advocates' concerns about growing misogynistic speech",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3f5d13f5-d3fa-4258-a5aa-51c304e71797,1789862371999/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C574%2C4032%2C2268%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Advocates say misogynistic views grow amid femicide rise.",
+      "claims": [
+       "The need for additional resources is urgent."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Claudine Thibaudeau, clinical coordinator, Quebec domestic violence hotline",
+        "primary": true
+       },
+       {
+        "name": "Quebec feminist coalition tracking femicides",
+        "primary": true
+       },
+       {
+        "name": "Ontario Association of Interval & Transition Houses",
+        "primary": true
+       },
+       {
+        "name": "Statistics Canada",
+        "primary": true
+       },
+       {
+        "name": "Louise Riendeau, spokesperson, Quebec women's shelter network",
+        "primary": true
+       },
+       {
+        "name": "Les 3 sex*",
+        "primary": true
+       },
+       {
+        "name": "2025 CROP survey",
+        "primary": true
+       },
+       {
+        "name": "Tina Cacheux, spokesperson, Les 3 sex*",
+        "primary": true
+       },
+       {
+        "name": "Quebec Premier Paul St-Pierre Plamondon",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Advocates sound alarm as misogynist views grow amid rise in Quebec femicides",
+     "link": "https://www.ctvnews.ca/montreal/article/advocates-sound-alarm-as-misogynist-views-grow-amid-rise-in-quebec-femicides/",
+     "angle": "CTV News coverage of the same concerns from domestic violence advocates",
+     "also_in": [
+      "CityNews",
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/U4TLCZVV5ENZUVFXFDN6W4I4LI.jpg?auth=45920f7464111029db500040c92801612a21f5c65c59ab927883a28926158f14&smart=true&width=1400&height=975",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Advocates sound alarm as misogynist views grow in Quebec.",
+      "claims": [],
+      "loaded": [
+       "sound alarm"
+      ],
+      "sources": [
+       {
+        "name": "Advocates working with women affected by domestic violence",
+        "primary": false
+       }
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Lola Kalder",
+     "title": "Normalization of domestic violence in public discourse raises concerns",
+     "link": "https://montreal.citynews.ca/2026/12/06/normalization-of-domestic-violence-raises-concerns/",
+     "angle": "Adds detail on anti-feminist rhetoric in public discourse and its effect on victims",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Normalization of domestic violence in public discourse raises concerns.",
+      "claims": [
+       "The need for additional resources is urgent.",
+       "Advocates' calls appear to have been heard by the Premier."
+      ],
+      "loaded": [
+       "Normalization"
+      ],
+      "sources": [
+       {
+        "name": "Claudine Thibaudeau, head of clinical support, SOS violence conjugale",
+        "primary": true
+       },
+       {
+        "name": "Quebec feminist coalition tracking femicides",
+        "primary": true
+       },
+       {
+        "name": "Ontario Association of Interval and Transition Houses",
+        "primary": true
+       },
+       {
+        "name": "Statistics Canada",
+        "primary": true
+       },
+       {
+        "name": "Louise Riendeau, spokesperson, Regroupement des maisons pour femmes victimes de violence conjugale",
+        "primary": true
+       },
+       {
+        "name": "Les 3 sex*",
+        "primary": true
+       },
+       {
+        "name": "2025 CROP survey",
+        "primary": true
+       },
+       {
+        "name": "Tina Cacheux, spokesperson, Les 3 sex*",
+        "primary": true
+       },
+       {
+        "name": "Quebec Premier Paul St-Pierre Plamondon",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Erika Morris",
+     "title": "Quebec advocates sound alarm over rising femicides and growing misogyny",
+     "link": "https://www.theglobeandmail.com/canada/article-quebec-advocates-sound-alarm-over-rising-femicides-and-growing/",
+     "angle": "Reports that women's shelters are at capacity amid rising living costs",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/5Y2TYLDQ7VE3XL3HNVMHRM4WVE.JPG?auth=87f830b16fdd7f7a621bef99e0a6170b554c17fe9dc088b0c99515ceec358c62&smart=true&width=4000&height=2672",
+     "image_credit": "Adil Boukind",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec advocates sound alarm over femicides and misogyny.",
+      "claims": [
+       "Rising living costs make it harder for victims to leave abusive partners."
+      ],
+      "loaded": [
+       "sound alarm"
+      ],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les discours anti-femmes de plus en plus populaires chez les jeunes",
+     "link": "https://ici.radio-canada.ca/article/info/2305393/centre-feminin-saguenay-violence-reseaux-sociaux-masculinisme",
+     "angle": "French-language coverage focusing on anti-feminist discourse among young people and school prevention requests",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/femme-violence-conjugale-partenaires-intimes-journee.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Anti-feminist discourse growing among young people in Quebec.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jeanne Palardy, coordinator, Centre féminin du Saguenay",
+        "primary": true
+       },
+       {
+        "name": "Sébastien Ouellet, director general, Centre de ressources pour hommes Optimum",
+        "primary": true
+       },
+       {
+        "name": "Institut de la statistique du Québec",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Sherbrooke Record",
+     "author": "Matthew Mccully",
+     "title": "Almost half of Canadian women",
+     "link": "https://www.sherbrookerecord.com/almost-half-of-canadian-women/",
+     "angle": "Presents a statistic on the prevalence of violence against Canadian women",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Almost half of Canadian women affected by violence.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jennifer Stinson, LDWC Volunteer Governing Board Director",
+        "primary": false
+       }
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Rising living costs make it harder for victims to leave abusive partners."
+     ],
+     "loaded": [
+      "sound alarm"
+     ]
+    },
+    "only": [
+     {
+      "fact": "Organizations notice increased anti-feminist discourse among youth in Quebec.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schools are requesting prevention workshops on healthy relationships.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Quebec government announced creation of a crisis unit to fight femicides.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Over 20 presumed femicides recorded in Quebec since start of year.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Nearly 40% of Quebec women report experiencing partner violence in their lifetime.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Jeanne Palardy is coordinator at Centre féminin du Saguenay.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Sébastien Ouellet is director general of Centre de ressources pour hommes Optimum.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The men's resource centre now has waiting lists for help requests.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Almost half of Canadian women have experienced violence.",
+      "outlets": [
+       "Sherbrooke Record"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Duhaime says Quebec bill freezing MNA salaries doesn't go far enough",
+   "summary": "Conservative Leader Éric Duhaime is calling on Premier Paul St-Pierre Plamondon to amend a bill freezing MNA salaries, arguing it does not go far enough, particularly regarding salaries of Crown corporation executives. Duhaime made the request in a letter sent to the premier on Sunday.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Duhaime says Quebec bill to freeze MNA salaries doesn’t go far enough",
+     "link": "https://www.ctvnews.ca/montreal/article/duhaime-says-quebec-bill-to-freeze-mna-salaries-doesnt-go-far-enough/",
+     "angle": "CTV News report on Duhaime's call to amend the salary freeze bill",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/B2JQQ7KUYDWYZ4DIVYTF2E3DPE.jpg?auth=4a89e3b0d9c2017a2ed63194d3fa7ff08eaa48c1caf891f9b9286fd11e135ff7&smart=true&width=1400&height=974",
+     "image_credit": "Jacques Boissinot",
+     "coverage": {
+      "kind": "news",
+      "lead": "Duhaime says salary freeze bill insufficient",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Éric Duhaime",
+        "primary": true
+       },
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true
+       }
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Lola Kalder",
+     "title": "Duhaime wants changes to Quebec bill freezing politicians’ salaries",
+     "link": "https://montreal.citynews.ca/2026/12/06/duhaime-wants-changes-to-qc-bill-freezing-salaries/",
+     "angle": "Adds that Duhaime sent a formal letter to the premier and details his party's intentions",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Duhaime wants changes to salary freeze bill",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Éric Duhaime",
+        "primary": true
+       },
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true
+       },
+       {
+        "name": "Alain Therrien",
+        "primary": true
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false
+       },
+       {
+        "name": "La Presse Canadienne",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Duhaime sent a letter to the premier on Sunday",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "The Conservative Party intends to amend Bill 1 to expand its scope",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Duhaime asked for commitment to a second phase of salary freezes",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Current parliamentary session ends Friday, Dec. 11",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Conservative Party wants to delay passing Bill 1 if conditions not met",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Duhaime criticized the legislation as lacking ambition",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Parti Québécois introduced the bill Thursday",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "The bill proposes to freeze MNAs' salaries until a balanced budget",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Government estimates freeze would save $15 million over four years",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Government target is to balance the budget within two years",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Legislation affects 127 MNAs and 131 senior executives at seven Crown corporations",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Quebec has 49 Crown corporations; only seven are covered by the bill",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Duhaime said St-Pierre Plamondon showed openness to his requests",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Treasury Board President Alain Therrien cited salary inversion risk",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "St-Pierre Plamondon said his government wants to lead by example",
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "PQ to introduce bill repealing tax cut on certain grocery items",
+   "summary": "The Parti Québécois will introduce a bill to repeal a measure that removed the provincial sales tax from various grocery items such as pre-cut fruit. Premier Paul St-Pierre Plamondon announced the plan on Sunday evening during an appearance on the program Tout le monde en.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Adriana Gentile",
+     "title": "The PQ wants to abolish the CAQ’s tax cut on certain grocery items",
+     "link": "https://montreal.citynews.ca/2026/12/06/pq-abolish-caq-tax-cut-grocery-items/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Google and industry actors prepare to face Hydro-Québec in data centres hearing",
+   "summary": "Critics of Hydro-Québec's plan to increase energy rates for data centres are set to take the stand in a Quebec energy regulator hearing.",
+   "articles": [
+    {
+     "outlet": "Times Colonist",
+     "author": "The Canadian Press",
+     "title": "Google, other industry actors prepare to face Hydro-Québec in data centres hearing",
+     "link": "https://www.timescolonist.com/the-mix/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing-13100231",
+     "angle": "Times Colonist report on critics preparing for the regulatory hearing",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/fa2547f0104a966997ce4fc9751157d3377f48dd2aad451262edb844d75aff1b.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Data centre sector pleads against rate hike at hearing.",
+      "claims": [],
+      "loaded": [
+       "wreak havoc",
+       "jacking up",
+       "power-hungry",
+       "humming facilities",
+       "hefty demands",
+       "creaky energy systems",
+       "drastic hike",
+       "industry exodus"
+      ],
+      "sources": [
+       {
+        "name": "Gabriel Angeli",
+        "primary": true
+       },
+       {
+        "name": "Brady Yauch",
+        "primary": true
+       },
+       {
+        "name": "Luke Rossy",
+        "primary": true
+       },
+       {
+        "name": "Hydro-Québec",
+        "primary": true
+       },
+       {
+        "name": "Régie de l'énergie",
+        "primary": true
+       },
+       {
+        "name": "Hydro-Québec consultants",
+        "primary": false
+       },
+       {
+        "name": "Quebec hotel and restaurant association",
+        "primary": true
+       },
+       {
+        "name": "Rossy sworn statement",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Google other industry actors prepare to face hydro qu bec in data centres hearing",
+     "link": "https://www.thestar.com/business/google-other-industry-actors-prepare-to-face-hydro-qu-bec-in-data-centres-hearing/article_baec6589-8277-55c0-a683-e52924e483a3.html",
+     "angle": "Toronto Star's coverage of the same hearing",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Data centre sector pleads against rate hike at hearing.",
+      "claims": [],
+      "loaded": [
+       "wreak havoc",
+       "jacking up",
+       "power-hungry",
+       "humming facilities",
+       "hefty demands",
+       "creaky energy systems",
+       "drastic hike",
+       "industry exodus"
+      ],
+      "sources": [
+       {
+        "name": "Gabriel Angeli",
+        "primary": true
+       },
+       {
+        "name": "Brady Yauch",
+        "primary": true
+       },
+       {
+        "name": "Luke Rossy",
+        "primary": true
+       },
+       {
+        "name": "Hydro-Québec",
+        "primary": true
+       },
+       {
+        "name": "Régie de l'énergie",
+        "primary": true
+       },
+       {
+        "name": "Hydro-Québec consultants",
+        "primary": false
+       },
+       {
+        "name": "Quebec hotel and restaurant association",
+        "primary": true
+       },
+       {
+        "name": "Rossy sworn statement",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [],
+    "same": [
+     [
+      "Times Colonist",
+      "Toronto Star"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Firm SAP able to influence SAAQclic tender with impunity",
+   "summary": "An inquiry by the lobbying commissioner reveals that gaps in the law benefited the company SAP in the SAAQclic project.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Fiasco SAAQclic : SAP a pu influencer l’appel d’offres en toute impunité",
+     "link": "https://ici.radio-canada.ca/article/info/2305418/fiasco-saaqclic-lobbyisme-sap-cossette",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sap-logiciel-fiasco-saaqclic.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Quebec pharmacists gain new powers at Jean Coutu and Brunet pharmacies",
+   "summary": "As of Dec. 9, pharmacists in Quebec will be able to perform new professional acts, such as adjusting the treatment for a chronic illness.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Petite révolution dans les pharmacies Jean Coutu et Brunet",
+     "link": "https://www.journaldequebec.com/2026/12/06/jean-coutu-transforme-ses-pharmacies",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/460606_2967787a29a5e0-3315-4ad7-b5ff-8bbbaff17f85_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=5712&h=4284&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "PQ backtracking on promise to suspend Tel Aviv office, QS says",
+   "summary": "The Parti Québécois government is backtracking on its promise to suspend activities at the Quebec office in Tel Aviv, according to Québec solidaire.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "PQ backtracking on promise to suspend activities at Quebec office in Tel Aviv, QS says",
+     "link": "https://www.ctvnews.ca/montreal/article/pq-backtracking-on-promise-to-suspend-activities-at-quebec-office-in-tel-aviv-qs-says/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LILXNDK32Q2LPP6QIMGZPE5JAA.jpg?auth=2a6c0164bb7f109926dbb71eaa601e95f5d9461d912402267224460bf76ad17e&smart=true&width=2000&height=1334",
+     "image_credit": "Alex Wong"
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Paul St-Pierre Plamondon criticizes government for spreading itself thin",
+   "summary": "During his appearance on the show Tout le monde en parle, Paul St-Pierre Plamondon said the government must stop spreading itself too thin, discussing the start of his mandate.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le gouvernement doit arrêter de s’éparpiller, selon Paul St-Pierre Plamondon",
+     "link": "https://ici.radio-canada.ca/article/info/2305443/pspp-tout-le-monde-en-parle",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/tout-le-monde-en-parle-lepage-paul-st-pierre-plamondon.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

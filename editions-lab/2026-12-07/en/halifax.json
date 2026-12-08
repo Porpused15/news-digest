@@ -1,0 +1,217 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "halifax",
+ "name": "Halifax & Mainland Nova Scotia",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Other public interest",
+   "headline": "Ceremonies mark 109th anniversary of the Halifax Explosion",
+   "summary": "Dozens of people took part in ceremonies in Halifax and Dartmouth on Sunday to mark the 109th anniversary of the Halifax Explosion. On the Dartmouth waterfront, more than a dozen people gathered to honour Turtle Grove, an Indigenous community destroyed in the blast.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Jesse Huot",
+     "title": "Ceremonies mark 109th anniversary of the Halifax Explosion",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/ceremonies-mark-109th-anniversary-of-the-halifax-explosion/",
+     "angle": "General account of the ceremonies held across Halifax and Dartmouth.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LOSTTGHPVZBFBMOJXYGMYPNWFE.jpg?auth=9a642df34e4158121e9cb89adaae985ef1696b791812cac010049f5f761d0211&smart=true&width=4032&height=2268",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Anniversary ceremonies in Halifax and Dartmouth.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Community remembers Indigenous casualties 109 years after Halifax Explosion",
+     "link": "https://www.cbc.ca/player/play/9.7450422?cmp=rss",
+     "angle": "Focuses on the gathering on the Dartmouth waterfront to honour Turtle Grove and its Indigenous casualties.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8071cd91-a668-4d2e-bf2f-29a14cf1978c,1796595742917/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Indigenous casualties remembered 109 years after explosion.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Giuliana Grillo (CBC reporter)",
+        "primary": false
+       }
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Halifax Explosion memorial service provides important history lesson",
+     "link": "https://halifaxherald.com/news/halifax-explosion-memorial-service-provides-important-history-lesson/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/cr-memorial-serivce_306668293.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Memorial service provides history lesson.",
+      "claims": [],
+      "loaded": [
+       "important history lesson"
+      ],
+      "sources": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Dozens of people took part in ceremonies in Halifax and Dartmouth.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Ceremonies were held on Sunday.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "More than a dozen people gathered on the Dartmouth waterfront.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Turtle Grove was an Indigenous community destroyed in the Halifax Explosion.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A memorial service was held for the Halifax Explosion.",
+      "outlets": [
+       "Chronicle Herald"
+      ]
+     }
+    ],
+    "same": []
+   },
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Hospice Halifax adds cuddle beds across all 10 rooms",
+   "summary": "Every room at Hospice Halifax now has a cuddle bed after a three-year fundraiser. Tasha Keith started the campaign after her husband died there in 2023.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Ben Dornan",
+     "title": "Hospice Halifax adds cuddle beds across all 10 rooms",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/hospice-halifax-beds-9.7450123?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8f05063e-d104-4d03-b4dd-cd01e6fb07bd,1796569989884/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Power restored for more than 13,000 Halifax customers",
+   "summary": "Power is back on for more than 13,000 Nova Scotia Power customers on the Halifax peninsula after equipment damage at the Kempt Road substation on Sunday evening.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Power restored for more than 13,000 Nova Scotia Power customers in Halifax",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/power-restored-for-more-than-13-000-nova-scotia-power-customers-in-halifax-9.7450439?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/53980327-0c76-4c6e-8efd-8ebd2c210725,1796596755910/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C32%2C1244%2C699%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "More than 100 great white sharks spotted off Nova Scotia",
+   "summary": "A research team has observed more than 100 great white sharks off Nova Scotia. The team now hopes to carry out an annual census of these large predators.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plus de 100 grands requins blancs observés au large de la Nouvelle-Écosse",
+     "link": "https://ici.radio-canada.ca/article/info/2305360/grand-requin-blanc-nouvelle-ecosse-neil-hammerschlag",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/requin-blanc-liverpool-nouvelle-ecosse.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Parcel cleared for proposed regional recreation facility",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Land deal yet to close, but parcel cleared for proposed regional recreation facility",
+     "link": "https://halifaxherald.com/annapolis-valley/land-deal-yet-to-close-but-parcel-cleared-for-proposed-regional-recreation-facility/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/1210-av-rec-land2_306631553.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  }
+ ]
+}

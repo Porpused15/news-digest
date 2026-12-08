@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "quebec-city",
+ "name": "Québec City & Chaudière-Appalaches",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Housing",
+   "headline": "About 40 residents of Cap-Santé RPA rehoused after water damage",
+   "summary": "Residents were rehoused in Quebec City following water damage, but will have to find a new residence since the leases are being terminated at the end of December.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une quarantaine de résidents d’une RPA de Cap-Santé relogés après un dégât d’eau",
+     "link": "https://ici.radio-canada.ca/article/info/2305417/manoir-cap-sante-fermeture-personnes-agees",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manoir-cap-sante-residence-aines-rpa.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Group wants to set up a women's shelter on the Côte-de-Beaupré",
+   "summary": "Organizations are calling on Paul St-Pierre Plamondon's government for a clear plan and funding to carry out the project.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un organisme veut aménager une maison d’hébergement pour femmes sur la Côte-de-Beaupré",
+     "link": "https://ici.radio-canada.ca/article/info/2305390/violence-feminicide-hebergement-cote-de-beaupre",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifestation-12-jours-action-violence-femme-quebec.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  }
+ ]
+}

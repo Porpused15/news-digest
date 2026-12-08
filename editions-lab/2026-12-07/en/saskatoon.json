@@ -1,0 +1,47 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "saskatoon",
+ "name": "Saskatoon & Northern Saskatchewan",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Housing",
+   "headline": "Yorkton approves $750,000 rental development fund and new housing incentive policy",
+   "summary": "Yorkton council has approved a new housing incentive policy and a $750,000 fund for rental developments.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Andrea Moss, Local Journalism Initiative Reporter, SaskToday",
+     "title": "Yorkton approves new housing incentive policy, creates $750K rental development fund",
+     "link": "https://www.sasktoday.ca/yorkton-today/yorkton-news/yorkton-approves-new-housing-incentive-policy-creates-750k-rental-development-fund-13090721",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/city-images/city-hall-yorkton.jpg;w=960",
+     "image_credit": "Yorkton This Week file photo"
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  }
+ ]
+}

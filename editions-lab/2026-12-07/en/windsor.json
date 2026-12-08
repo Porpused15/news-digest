@@ -1,0 +1,756 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "windsor",
+ "name": "Windsor-Essex & Chatham-Kent",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Canada marks 37th anniversary of Polytechnique massacre",
+   "summary": "Communities across Canada marked the 37th anniversary of the Polytechnique massacre, in which 14 women were killed in Montreal, with vigils and commemorations. In Ottawa, flags flew at half-mast as Canadians marked the National Day of Remembrance and Action on Violence Against Women.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto vigil marks 37 years since cole polytechnique massacre killed 14 women in montreal",
+     "link": "https://www.thestar.com/news/gta/toronto-vigil-marks-37-years-since-cole-polytechnique-massacre-killed-14-women-in-montreal/article_ec19f90b-846d-4294-8dae-25e316f6cf0c.html",
+     "angle": "Covers the Toronto vigil marking the 37th anniversary of the massacre.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Toronto vigil marks 37 years since Polytechnique massacre.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Michael Serapio",
+     "title": "Ottawa commemorates 37th anniversary of the Polytechnique massacre",
+     "link": "https://www.ctvnews.ca/canada/article/ottawa-commemorates-37th-anniversary-of-the-polytechnique-massacre/",
+     "angle": "Reports on Ottawa's commemoration and the Enclave monument in Minto Park.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/YO53Y3MOHRD6RD5IC6J4NDUVEE.JPG?auth=24de9e97a61330198fb01dbf9c1c301bc343f507534572dc716b3cb70b5c9f4f&smart=true&width=3500&height=2578",
+     "image_credit": "Graham Hughes",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ottawa commemorates 37th anniversary of Polytechnique massacre.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Camille Wilson",
+     "title": "Ottawa marks National Day of Remembrance and Action on Violence Against Women",
+     "link": "https://www.ctvnews.ca/ottawa/article/ottawa-marks-national-day-of-remembrance-and-action-on-violence-against-women-2/",
+     "angle": "Details the National Day of Remembrance observance in the capital, including flags at half-mast.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/UDJBMMIDMRBOHHCSNCM3F4TQXA.jpeg?auth=596cffa3998f32bbf6ea740caa987c968f24bb812c2e642aa86fc76056c62015&smart=true&width=1179&height=659",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ottawa marks National Day of Remembrance for women.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "« La honte doit changer de camp » : la région se souvient des victimes de féminicides",
+     "link": "https://ici.radio-canada.ca/article/info/2305398/journee-violence-femmes-gatineau-ontario",
+     "angle": "Covers remembrance across the Ottawa–Gatineau and Brockville region, where several femicides shook the area in 2026.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/feminicides-violence-femmes-gatineau-vigile.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Region remembers femicide victims; marchers chose to make noise.",
+      "claims": [
+       "The attack was an antifeminist assassination.",
+       "The attack was motivated by frustrations toward feminists and allies.",
+       "Federal law C-16 opens the door to criminalizing coercive control between partners."
+      ],
+      "loaded": [
+       "enlevait la vie (took the life)",
+       "bouleversé la région (shook the region)",
+       "un jour tragique (a tragic day)"
+      ],
+      "sources": [
+       {
+        "name": "Deirdre Duncan (mother of Shannon Jean Hickey)",
+        "primary": true
+       },
+       {
+        "name": "Coalition féministe contre la violence envers les femmes (CFVF)",
+        "primary": false
+       },
+       {
+        "name": "Nathalie Provost",
+        "primary": true
+       },
+       {
+        "name": "Miriane Bergeron (Cascades project lead)",
+        "primary": true
+       },
+       {
+        "name": "Doriane Côté (SPVG inspector)",
+        "primary": true
+       },
+       {
+        "name": "Charlotte Tremblay (journalist)",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "OrilliaMatters",
+     "author": "Anna Proctor",
+     "title": "'We can't let them die in vain': Candles illuminate a sombre night of remembrance in Orillia (8 photos)",
+     "link": "https://www.orilliamatters.com/local-news/we-cant-let-them-die-in-vain-candles-illuminate-a-sombre-night-of-remembrance-in-orillia-8-photos-13099838",
+     "angle": "Photos and voices from a candlelight vigil in Orillia.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/education/2026-12-06-vigil-16-candles-two.jpg;w=960",
+     "image_credit": "Anna Proctor for OrilliaMatters",
+     "coverage": {
+      "kind": "news",
+      "lead": "Orillia candlelight vigil honours Polytechnique victims, calls for action.",
+      "claims": [],
+      "loaded": [
+       "sombre",
+       "resounding message",
+       "stark truth",
+       "epidemic of violence",
+       "tip of the iceberg",
+       "misogyny and disrespect"
+      ],
+      "sources": [
+       {
+        "name": "Diane Porteous (CFUW Orillia President)",
+        "primary": true
+       },
+       {
+        "name": "Krista Storey (Green Haven executive director)",
+        "primary": true
+       },
+       {
+        "name": "Kim Kneeshaw (NSVS Executive Director)",
+        "primary": true
+       },
+       {
+        "name": "Krystal Brooks (Indigenous advocate)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Chatham Daily News",
+     "author": "",
+     "title": "Memorial returns to help increase awareness of violence against women",
+     "link": "https://www.chathamdailynews.ca/news/memorial-returns-to-help-increase-awareness-of-violence-against-women/",
+     "angle": "Reports on a memorial returning to raise awareness of violence against women in Chatham.",
+     "also_in": [],
+     "image": "https://www.chathamdailynews.ca/wp-content/uploads/sites/11/2026/12/1208-cd-remembrance1.cd_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Chatham memorial raises awareness of violence against women.",
+      "claims": [],
+      "loaded": [
+       "senseless act",
+       "horrible day",
+       "horrific day",
+       "scourge"
+      ],
+      "sources": [
+       {
+        "name": "Linda Soulliere (Chatham-Kent Sexual Assault Crisis Centre executive director)",
+        "primary": true
+       },
+       {
+        "name": "Alysson Storey (Chatham Coun.)",
+        "primary": true
+       },
+       {
+        "name": "Bob Smith (Chatham resident)",
+        "primary": true
+       },
+       {
+        "name": "Karen Hunter (Chatham-Kent Women's Centre executive director)",
+        "primary": true
+       },
+       {
+        "name": "Kayla Coates (sexual assault crisis centre support worker)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Flags flew at half-mast in Ottawa.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "A vigil was held in Toronto.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "A monument called Enclave has stood in Ottawa's Minto Park for 34 years.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Vigils were held in Gatineau, Ottawa, and eastern Ontario.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The Gatineau march started at aréna Pierre-Lafontaine and ended at parc Mémoire d'Elles.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Participants in the Gatineau march chose to make noise to express anger.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Marc Lépine killed 14 women with a legally purchased semi-automatic rifle and knife, then died.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A manifesto was found on Marc Lépine after his death.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Shannon Jean Hickey was killed in a femicide in May 2026.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "22 presumed femicides occurred in Quebec since early 2026.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The Quebec government announced an emergency femicide-fighting unit.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Loi Gabie Renaud was adopted in 2026.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Federal law C-16 addresses coercive control between partners.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "SPVG increased domestic violence investigators to six.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A candlelight vigil was held at St. Paul's Centre in Orillia.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "The Orillia vigil was hosted by CFUW Orillia with Green Haven and NSVS.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "Over 200 women were turned away from Green Haven shelter last year.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "Ontario government funds only 60% of shelter operating costs.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "Intimate partner violence calls to NSVS rose 64% from 2023 to 2025.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "More than 50 people attended the Orillia vigil.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "Indigenous advocate Krystal Brooks spoke at the Orillia vigil.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "40 women in Ontario have died to intimate partner violence since last year.",
+      "outlets": [
+       "OrilliaMatters"
+      ]
+     },
+     {
+      "fact": "A memorial was held at Chatham's Maple Leaf Cemetery.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "A woman is murdered every two days across Canada.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "Chatham-Kent police respond to over 1,500 domestic violence calls per year.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "Theresa Vince was murdered by her boss at Chatham Sears in June 1996.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "Over 4,000 Indigenous women and girls have been murdered since the 1980s.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "Indigenous women are 12 times more likely to be murdered or go missing.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     },
+     {
+      "fact": "Another symbolic funeral is planned for May 2027 in Chatham-Kent.",
+      "outlets": [
+       "Chatham Daily News"
+      ]
+     }
+    ],
+    "same": []
+   },
+   "regions": [
+    "toronto",
+    "ottawa-gatineau",
+    "barrie",
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Labour",
+   "headline": "Stellantis may cut third shift at Windsor plant, union says",
+   "summary": "Stellantis has warned Unifor it may cut the third shift at its Windsor Assembly Plant, putting hundreds of jobs in limbo as weak vehicle demand forces production slowdowns into next year. The union says it has not received the required six-month notice before any reduction in shifts.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Justin Escoto",
+     "title": "Windsor's Stellantis plant may cut 3rd shift: union",
+     "link": "https://www.cbc.ca/news/canada/windsor/stellantis-warns-unifor-third-shift-cut-9.7450155?cmp=rss",
+     "angle": "Details the warning, the cause in weak demand, and the number of jobs affected.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ff388d43-5dc9-4561-bcb8-78cdbba2008d,1746568525354/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Stellantis Windsor plant may cut third shift",
+      "claims": [
+       "Hundreds of jobs are at risk"
+      ],
+      "loaded": [
+       "at risk",
+       "fierce",
+       "embroiled"
+      ],
+      "sources": [
+       {
+        "name": "Unifor statement",
+        "primary": true
+       },
+       {
+        "name": "Unifor social media",
+        "primary": true
+       },
+       {
+        "name": "Stellantis spokesperson",
+        "primary": true
+       },
+       {
+        "name": "CBC News",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’usine Stellantis de Windsor pourrait supprimer un quart de travail, selon Unifor",
+     "link": "https://ici.radio-canada.ca/article/info/2305415/stellantis-windsor-usine-quart-de-travail-unifor",
+     "angle": "Reports the union's claim that the required six-month notice was not given.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/industrie-automobile-stellantis-windsor-voitures.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Stellantis Windsor plant may cut a shift",
+      "claims": [
+       "2026 has been a difficult year for Windsor plant workers"
+      ],
+      "loaded": [
+       "difficult year",
+       "englués (mired)",
+       "ardues (arduous)",
+       "dévastatrice (devastating)"
+      ],
+      "sources": [
+       {
+        "name": "Unifor social media notice",
+        "primary": true
+       },
+       {
+        "name": "Stellantis spokesperson",
+        "primary": true
+       },
+       {
+        "name": "CBC News",
+        "primary": false
+       },
+       {
+        "name": "Stellantis Canada press release",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Windsor Star",
+     "author": "",
+     "title": "Union warns third shift at Windsor Assembly Plant could be cut",
+     "link": "https://windsorstar.com/news/union-warns-third-shift-at-windsor-assembly-plant-could-be-cut/",
+     "angle": "Union's warning on the possible third-shift cut.",
+     "also_in": [],
+     "image": "https://windsorstar.com/wp-content/uploads/sites/10/2026/09/stellantis1.wn_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Union warns third shift could be cut",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Hundreds of jobs are in limbo"
+     ],
+     "loaded": [
+      "in limbo"
+     ]
+    },
+    "only": [
+     {
+      "fact": "Windsor plant ran three shifts from 1993 to 2020",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Night shift was eliminated in 2020",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Stellantis Canada said third shift showed commitment to Canadian manufacturing",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hundreds of jobs are at risk or in limbo",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": []
+   },
+   "regions": [
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Flood advisory issued for Pelee Island and Lake Erie shoreline",
+   "summary": "The Essex Region Conservation Authority has issued a Shoreline Conditions Statement for Pelee Island and the Lake Erie shoreline as winds are forecast to reach 45–55 km/h Sunday afternoon. Strong winds and rainfall are expected to continue through Monday morning.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Justin Escoto",
+     "title": "Flood advisory issued for Pelee Island, Lake Erie shoreline due to forecast wind",
+     "link": "https://www.cbc.ca/news/canada/windsor/flood-advisory-issued-for-pelee-island-lake-erie-9.7450334?cmp=rss",
+     "angle": "Gives the forecast wind speeds and timing from the conservation authority.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6130959,1692316652000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C334%2C2048%2C1152%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Flood advisory for Pelee Island and Lake Erie shoreline.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Essex Region Conservation Authority (ERCA)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Koylan Azofeifa Rueda",
+     "title": "Shoreline conditions statement issued as strong winds approach",
+     "link": "https://www.ctvnews.ca/windsor/article/shoreline-conditions-statement-issued-as-strong-winds-approach/",
+     "angle": "Notes that strong winds and rainfall are expected through Monday morning.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VWLS7LZSCPS6DVWYFTVFC2W2DQ.png?auth=b4b64402cd011bf42bf75ff438a4242d2530f7e283ee47edfe8554f7b62b3923&smart=true&width=1252&height=704",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Shoreline conditions statement issued as strong winds approach.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Essex Region Conservation Authority issued a Shoreline Conditions Statement.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Winds forecast to reach sustained 45–55 km/h Sunday afternoon.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Gusts forecast to reach 75 km/h.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Strong winds and rainfall expected through Monday morning.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Winds will shift east and northeast around midnight Monday.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Winds continue through Monday noon before dissipating.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Most impacted areas: south/east Pelee Island shoreline and Point Pelee National Park.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lake levels are lower compared to previous years.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Concern for damage from direct wave impact on shoreline structures and debris.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Risk of flooding and accelerated nearshore erosion from increased wave activity.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Statement remains in effect until noon December 7.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Public advised to take extra caution near waterways and shorelines.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Slippery banks, waves, and fast-moving water can be dangerous.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "ERCA urges keeping children, pets, livestock away from water and shorelines.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "ERCA will continue monitoring and issue updated advisories.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": []
+   },
+   "regions": [
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Invasive spotted lanternfly found in Windsor",
+   "summary": "An invasive spotted lanternfly has been found in Windsor, according to the Peterborough Examiner.",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Invasive spotted lanternfly windsor ontario",
+     "link": "https://www.thepeterboroughexaminer.com/news/invasive-spotted-lanternfly-windsor-ontario/article_b987bd14-6649-5c69-aad1-48ea1d9ef7d1.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "windsor"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Windsor-Essex gambling treatment numbers climb as calls grow for ad restrictions",
+   "summary": "A growing number of people in Windsor-Essex are seeking treatment for gambling addictions as the prevalence of online betting advertisements comes under scrutiny.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Robert Lothian",
+     "title": "Windsor-Essex gambling treatment numbers climb as calls grow for ad restrictions",
+     "link": "https://www.ctvnews.ca/london/article/windsor-essex-gambling-treatment-numbers-climb-as-calls-grow-for-ad-restrictions/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/3YUBGUVBN5GD3ANCS4SJ6AZ5P4.jpeg?auth=5fc9aec0d6771fdffbd90daa71f28ea502d2a6d580ebcd0794c86a08b2d0bf67&smart=true&width=813&height=457",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "windsor"
+   ]
+  }
+ ]
+}

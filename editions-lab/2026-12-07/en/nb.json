@@ -1,0 +1,44 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "nb",
+ "name": "New Brunswick",
+ "scanned": 579,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Provincial politics",
+   "headline": "Megan Mitton elected leader of the Parti vert du Nouveau-Brunswick",
+   "summary": "Megan Mitton, a MLA since 2018, has been elected leader of the Parti vert du Nouveau-Brunswick. She was the only candidate in the race for the leadership.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Megan Mitton est élue cheffe du Parti vert du Nouveau-Brunswick",
+     "link": "https://ici.radio-canada.ca/article/info/2305306/nouvelle-cheffe-parti-vert-nb",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouvelle-cheffe-parti-vert-nb-1899.jpeg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
