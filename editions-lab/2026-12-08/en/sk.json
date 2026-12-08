@@ -1,0 +1,961 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "sk",
+ "name": "Saskatchewan",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Labour",
+   "headline": "Sask. nurses vote overwhelmingly in favour of strike mandate",
+   "summary": "The Saskatchewan Union of Nurses said 10,499 members, or 98.8 per cent of those who voted, supported strike action. The union remains at the bargaining table with the province.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Aishwarya Dudha",
+     "title": "Sask. nurses vote in favour of strike mandate",
+     "link": "https://www.cbc.ca/news/canada/saskatoon/sun-nurses-strike-vote-9.7451169?cmp=rss",
+     "angle": "Gives the exact vote count and percentage.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3e80cad2-aa8d-4f97-9cbc-139309c0237c,1796666938535/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C314%2C5449%2C3065%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Nurses gave union overwhelming strike mandate.",
+      "claims": [],
+      "loaded": [
+       "overwhelming",
+       "sticking points"
+      ],
+      "sources": [
+       {
+        "name": "Saskatchewan Union of Nurses",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Bryce Boynton",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Jeremy Cockrill",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Madison Leclair",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "CUPE Local 5430 news release",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Saskatchewan Union of Nurses",
+       "Government of Saskatchewan"
+      ],
+      "lead_with": "98.8% of those who voted supported the strike mandate.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Saskatchewan Union of Nurses": 0,
+       "Government of Saskatchewan": 0
+      },
+      "tilt_rel": {
+       "Saskatchewan Union of Nurses": -1.67,
+       "Government of Saskatchewan": 1.67
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Tavi Dhillon",
+     "title": "‘Our nurses are frustrated’: 98.8% of Saskatchewan nurses union votes for job action",
+     "link": "https://globalnews.ca/news/12182026/saskatchewan-nurses-union-votes-99-job-action/",
+     "angle": "Notes the union is still at the bargaining table with the province.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/saskatchewan-nurses-union-strike-mandate.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Nurses frustrated, 98.8% voted for job action.",
+      "claims": [
+       "SUN is committed to working with the provincial government to reach a fair deal.",
+       "The union seeks a written commitment that nurse moves will be voluntary.",
+       "The union is asking for competitive wages in line with other Western provinces."
+      ],
+      "loaded": [
+       "frustrated"
+      ],
+      "sources": [
+       {
+        "name": "Bryce Boynton",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Saskatchewan Union of Nurses",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Scott Moe",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Jeremy Cockrill",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Saskatchewan Union of Nurses",
+       "Government of Saskatchewan"
+      ],
+      "lead_with": "98.8% of those who voted supported the strike mandate.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Saskatchewan Union of Nurses": 1.5,
+       "Government of Saskatchewan": -1.5
+      },
+      "tilt_rel": {
+       "Saskatchewan Union of Nurses": 0.33,
+       "Government of Saskatchewan": -0.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Daniel Reech",
+     "title": "‘Ready to act’: Sask. nurses vote 99% in favour of strike",
+     "link": "https://www.ctvnews.ca/regina/article/ready-to-act-sask-nurses-vote-99-in-favour-of-strike/",
+     "angle": "Short roundup confirming the near-unanimous vote.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/B544SI7CCBBYHAGITDBC6JB2MY.jpg?auth=59c02dbea06619ec21837c57ecd7d1753795d7278dd271ec68d7b824ce53e2f8&smart=true&width=1920&height=1080",
+     "image_credit": "Donovan Maess",
+     "coverage": {
+      "kind": "news",
+      "lead": "Nurses almost unanimously voted to strike.",
+      "claims": [],
+      "loaded": [
+       "Ready to act"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "98.8% of those who voted supported the strike mandate.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 8,
+      "left_out": [
+       "10,499 SUN members voted in the strike mandate vote.",
+       "The union remains at the bargaining table with the province.",
+       "SUN represents about 11,000 nurses in Saskatchewan.",
+       "Cockrill said the best path forward is through collective bargaining.",
+       "Cockrill said the government is encouraged by progress at bargaining tables.",
+       "Union plans to return to the bargaining table next week.",
+       "The vote doesn't mean nurses are immediately walking off the job."
+      ],
+      "tilt": {
+       "Saskatchewan Union of Nurses": 1.5,
+       "Government of Saskatchewan": -1.5
+      },
+      "tilt_rel": {
+       "Saskatchewan Union of Nurses": 0.33,
+       "Government of Saskatchewan": -0.33
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "10 500 infirmières de la province votent en faveur d’un mouvement de grève",
+     "link": "https://ici.radio-canada.ca/videos/1-10829675/10-500-infirmieres-province-votent-en-faveur-un-mouvement-greve",
+     "angle": "French-language coverage of the same vote.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tracy-zambory-syndicat-infirmieres-manifestation-11423.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "10,500 nurses voted in favour of strike action.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Saskatchewan Union of Nurses",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Saskatchewan Union of Nurses"
+      ],
+      "lead_with": "98.8% of those who voted supported the strike mandate.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 8,
+      "left_out": [
+       "The union remains at the bargaining table with the province.",
+       "SUN represents about 11,000 nurses in Saskatchewan.",
+       "Cockrill said the best path forward is through collective bargaining.",
+       "Cockrill said the government is encouraged by progress at bargaining tables.",
+       "Union plans to return to the bargaining table next week.",
+       "The vote doesn't mean nurses are immediately walking off the job."
+      ],
+      "tilt": {
+       "Saskatchewan Union of Nurses": 2.0,
+       "Government of Saskatchewan": -2.0
+      },
+      "tilt_rel": {
+       "Saskatchewan Union of Nurses": 1.0,
+       "Government of Saskatchewan": -1.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [
+      "overwhelmingly"
+     ],
+     "lead_with": "98.8% of those who voted supported the strike mandate.",
+     "lead_agree": 4,
+     "lead_of": 4,
+     "shared": 8,
+     "left_out": [
+      "SUN represents about 11,000 nurses in Saskatchewan.",
+      "Cockrill said the best path forward is through collective bargaining.",
+      "Cockrill said the government is encouraged by progress at bargaining tables.",
+      "Union plans to return to the bargaining table next week.",
+      "The vote doesn't mean nurses are immediately walking off the job."
+     ],
+     "tilt": {
+      "Saskatchewan Union of Nurses": 2.0,
+      "Government of Saskatchewan": -2.0
+     },
+     "tilt_rel": {
+      "Saskatchewan Union of Nurses": 0.75,
+      "Government of Saskatchewan": -0.75
+     }
+    },
+    "only": [
+     {
+      "fact": "The union's last contract expired March 31, 2024.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A main sticking point is the province moving nurses between units and facilities.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Health Minister Cockrill publicly stated moves would be voluntary.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Union says it isn't seeing voluntary language in writing at the table.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Union president Boynton called a Regina-to-Weyburn move example 'absolutely bizarre.'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Cockrill said the government is committed to a negotiated agreement.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Union says Saskatchewan nurses are paid up to 30% less than Western colleagues.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Union wants contract language on nurse-to-patient ratios.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Boynton said nurses care for 8-9 patients on some units, up to 80 in long-term care.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CUPE Local 5430 backed job action in September with 13,358 of 13,492 ballots.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "About 8,400 SUN members struck in April 1999.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Government passed back-to-work legislation within six hours in 1999.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nurses ignored the law and stayed on picket lines for 10 days.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Union won't set a strike date until it has talked with members.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Union seeks written commitment that nurse moves will be voluntary.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Union is asking for competitive wages in line with other Western provinces.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Premier Moe said a strike mandate vote is 'part of the process.'",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Moe said deals are never found on the picket lines.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Province intends to work towards a long-term agreement with SUN.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Cockrill said the vote showed people want to get to an agreement.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Cockrill said points of agreement have been reached in recent sessions.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "A strike requires notification, mediation, and a 14-day cooling-off period.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Boynton said nurses are frustrated and ready to walk if things don't improve.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Boynton said the vote sends a clear message for realistic conversations.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Boynton called the vote result a show of unity first in the organization's history.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A mandatory 48-hour strike notice is required before workers can walk off.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Nurse Madison Leclair told CBC she was worried about being assigned to other communities.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Boynton said essential services would be maintained in any strike.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Boynton said the province has been reluctant to commit verbally stated positions to paper.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The union put the province on notice for potential job action.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Saskatchewan Union of Nurses",
+     "Government of Saskatchewan"
+    ],
+    "field_tilt": {
+     "Saskatchewan Union of Nurses": 1.25,
+     "Government of Saskatchewan": -1.25
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Sask. Premier expels MLA from caucus over conflict of interest",
+   "summary": "Premier Scott Moe expelled Humboldt-Watrous MLA Racquel Hilbert from the Saskatchewan Party caucus over a conflict of interest involving her renting office space from a company in which her children are majority shareholders.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Phil Tank",
+     "title": "Humboldt MLA expelled from Saskatchewan Party caucus due to conflict of interest, premier says",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/humboldt-legislature-caucus-conflict-interest-commissioner-9.7451135?cmp=rss",
+     "angle": "Details the nature of the conflict of interest.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/2ab0860c-8c6f-4395-a1de-04427905fc8e,1796666132038/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C88%2C400%2C225%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "MLA expelled over conflict of interest, premier says",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Premier Scott Moe",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Provincial conflict of interest commissioner",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Racquel Hilbert",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Discover Humboldt",
+        "primary": false,
+        "side": 2
+       },
+       {
+        "name": "Jordan McPhail",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Province of Saskatchewan news release",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Hilbert's MLA disclosure statement",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Saskatchewan Party government",
+       "Racquel Hilbert",
+       "Saskatchewan NDP"
+      ],
+      "lead_with": "Hilbert expelled from Saskatchewan Party caucus",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 8,
+      "left_out": [],
+      "tilt": {
+       "Saskatchewan Party of Canada": 0.67,
+       "Racquel Hilbert": 0,
+       "Saskatchewan New Democratic Party": 0
+      },
+      "tilt_rel": {
+       "Saskatchewan Party of Canada": 2.67,
+       "Racquel Hilbert": 0.33,
+       "Saskatchewan New Democratic Party": -3.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Tavi Dhillon",
+     "title": "MLA removed from Saskatchewan Party caucus over conflict of interest finding",
+     "link": "https://globalnews.ca/news/12182107/racquel-hilbert-removed-saskatchewan-partycaucus/",
+     "angle": "Confirms the removal and timing.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/saskatchewan-mla-removed-caucus-1.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "MLA removed from caucus over conflict of interest finding",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Premier Scott Moe",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Saskatchewan Party news release",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Provincial conflict of interest commissioner",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jordan McPhail",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Saskatchewan Party government",
+       "Saskatchewan NDP"
+      ],
+      "lead_with": "Hilbert expelled from Saskatchewan Party caucus",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 18,
+      "left_out": [
+       "Hilbert said she left over party's urban focus",
+       "Monthly rent was $3,250 to 101031501 Saskatchewan Ltd.",
+       "Arrangement dates to December 2024, after Hilbert elected",
+       "Moe called removal a difficult decision",
+       "Hilbert acknowledged commissioner's advice, moving offices",
+       "Hilbert cited lack of support on office space concerns",
+       "Moe believed children are Hilbert's dependents",
+       "Government MLA count now 33; NDP at 26",
+       "Hilbert statement published by Discover Humboldt",
+       "Hilbert becomes independent alongside Betty Nippi-Albright"
+      ],
+      "tilt": {
+       "Saskatchewan Party of Canada": 0.67,
+       "Racquel Hilbert": -3.33,
+       "Saskatchewan New Democratic Party": 2.84
+      },
+      "tilt_rel": {
+       "Saskatchewan Party of Canada": 2.67,
+       "Racquel Hilbert": -3.67,
+       "Saskatchewan New Democratic Party": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Daniel Reech",
+     "title": "Sask. Party MLA Racquel Hilbert removed from caucus",
+     "link": "https://www.ctvnews.ca/regina/article/sask-party-mla-racquel-hilbert-removed-from-caucus/",
+     "angle": "Notes the removal is effective immediately.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/GWDCLZDFKZDO7HOIW5JAGPZKJI.jpeg?auth=d4a402b7b14b319d73660ecd9878c648e7e0eed7ad4d6d032bf74151c161804a&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "MLA removed from caucus",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Hilbert expelled from Saskatchewan Party caucus",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 21,
+      "left_out": [
+       "Conflict of interest commissioner deemed the office lease inappropriate",
+       "Office leased from numbered company majority-owned by her children",
+       "Moe expects repayment of office rental funds",
+       "Hilbert said she left over party's urban focus",
+       "Monthly rent was $3,250 to 101031501 Saskatchewan Ltd.",
+       "Arrangement dates to December 2024, after Hilbert elected",
+       "Moe became aware late last week, addressed issue over weekend",
+       "Amount involved is several thousand dollars",
+       "Moe called removal a difficult decision",
+       "Moe asked commissioner for opinion on further penalties",
+       "Hilbert acknowledged commissioner's advice, moving offices",
+       "Hilbert cited lack of support on office space concerns",
+       "McPhail accused government of double standard on ethics",
+       "Moe believed children are Hilbert's dependents",
+       "Hilbert previously had duties removed over terrorist remark",
+       "Hilbert apologized for calling Jagmeet Singh a terrorist",
+       "Government MLA count now 33; NDP at 26",
+       "Hilbert did not respond to comment requests",
+       "Hilbert statement published by Discover Humboldt",
+       "Hilbert becomes independent alongside Betty Nippi-Albright"
+      ],
+      "tilt": {
+       "Saskatchewan Party of Canada": -5.33,
+       "Racquel Hilbert": 0.67,
+       "Saskatchewan New Democratic Party": 4.84
+      },
+      "tilt_rel": {
+       "Saskatchewan Party of Canada": -5.33,
+       "Racquel Hilbert": 1.67,
+       "Saskatchewan New Democratic Party": 3.67
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Scott Moe expulse la députée de Humboldt-Watrous de son caucus",
+     "link": "https://ici.radio-canada.ca/article/info/2305536/raquel-hilbert-depart-caucus-saskatchewan",
+     "angle": "French-language coverage of the expulsion.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/raquel-hilbert-deputee-humboldt-watrous.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Premier expelled MLA from caucus",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Premier Scott Moe",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Provincial conflict of interest commissioner",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Saskatchewan NDP",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Racquel Hilbert",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Discover Humboldt",
+        "primary": false,
+        "side": 2
+       },
+       {
+        "name": "Phil Tank",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Hilbert's public interest declaration",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Saskatchewan Party government",
+       "Racquel Hilbert",
+       "Saskatchewan NDP"
+      ],
+      "lead_with": "Hilbert expelled from Saskatchewan Party caucus",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 11,
+      "left_out": [
+       "Hilbert previously had duties removed over terrorist remark",
+       "Hilbert apologized for calling Jagmeet Singh a terrorist",
+       "Hilbert did not respond to comment requests"
+      ],
+      "tilt": {
+       "Saskatchewan Party of Canada": -1.33,
+       "Racquel Hilbert": 0.67,
+       "Saskatchewan New Democratic Party": 0.84
+      },
+      "tilt_rel": {
+       "Saskatchewan Party of Canada": 0.0,
+       "Racquel Hilbert": 1.67,
+       "Saskatchewan New Democratic Party": -1.67
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Hilbert expelled from Saskatchewan Party caucus",
+     "lead_agree": 4,
+     "lead_of": 4,
+     "shared": 21,
+     "left_out": [
+      "Conflict of interest commissioner deemed the office lease inappropriate",
+      "Moe expects repayment of office rental funds",
+      "Hilbert said she left over party's urban focus",
+      "Monthly rent was $3,250 to 101031501 Saskatchewan Ltd.",
+      "Arrangement dates to December 2024, after Hilbert elected",
+      "Moe became aware late last week, addressed issue over weekend",
+      "Amount involved is several thousand dollars",
+      "Moe called removal a difficult decision",
+      "Moe asked commissioner for opinion on further penalties",
+      "Hilbert acknowledged commissioner's advice, moving offices",
+      "Hilbert cited lack of support on office space concerns",
+      "McPhail accused government of double standard on ethics",
+      "Moe believed children are Hilbert's dependents",
+      "Hilbert previously had duties removed over terrorist remark",
+      "Hilbert apologized for calling Jagmeet Singh a terrorist",
+      "Government MLA count now 33; NDP at 26",
+      "Hilbert did not respond to comment requests",
+      "Hilbert statement published by Discover Humboldt",
+      "Hilbert becomes independent alongside Betty Nippi-Albright"
+     ],
+     "tilt": {
+      "Saskatchewan Party of Canada": -4.67,
+      "Racquel Hilbert": 0,
+      "Saskatchewan New Democratic Party": 4.5
+     },
+     "tilt_rel": {
+      "Saskatchewan Party of Canada": -3.34,
+      "Racquel Hilbert": 0.91,
+      "Saskatchewan New Democratic Party": 2.41
+     }
+    },
+    "only": [
+     {
+      "fact": "Moe called potential misuse of public funds a red line",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Moe rejected comparisons to Cheveldayoff subletting case",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Moe dismissed Hilbert's claim about urban focus",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hilbert elected in 2024, former special education teacher",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Former minister Harpauer paid $725/month for office space",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP described allegations as very serious, asked for investigation",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hilbert removed from treasury board after terrorist remark",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Saskatchewan Party government",
+     "Racquel Hilbert",
+     "Saskatchewan NDP"
+    ],
+    "field_tilt": {
+     "Saskatchewan New Democratic Party": 2.13,
+     "Racquel Hilbert": -0.5,
+     "Saskatchewan Party of Canada": -1.33
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Largest cocaine seizure in Saskatchewan history at border",
+   "summary": "Police seized 423 kg of suspected cocaine at the Saskatchewan border, the largest cocaine seizure to date in the province. A 30-year-old Medicine Hat man has been charged with drug trafficking.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Randi LaRocque",
+     "title": "Border investigation nets 423 kg of suspected cocaine in Saskatchewan drug bust",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/huge-cocaine-bust-border-9.7451836?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5254e20d-db2d-405d-b967-ebd81a779852,1796687340080/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C56%2C1181%2C664%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Saskatchewan leads Canada in intimate partner violence rates",
+   "summary": "As Canada commemorates the 14 victims of the Polytechnique Montréal tragedy, Saskatchewan continues to record the highest rates of intimate partner and family violence of any Canadian province. The report examines survivors' journey to reclaiming their lives after years of violence.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Réapprendre à vivre après des années de violences conjugales",
+     "link": "https://ici.radio-canada.ca/videos/1-10829678/reapprendre-a-vivre-apres-annees-violences-conjugales",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeannie-mayer-victime-violences-conjugales.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Sask. expands specialized support classrooms to 50 more schools",
+   "summary": "Education Minister Everett Hindley said the province is expanding specialized support classrooms to 50 more schools, with the model providing short-term intervention and individual support to students who need it.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Randi LaRocque",
+     "title": "Sask. highlights expansion of specialized support classrooms to 50 more schools",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/specialized-support-model-50-more-schools-9.7451432?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/e8458eae-2ecf-42fc-a52c-3ab9916ca0a6,1796673679320/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C393%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Sask. man given two months to live faces $600K bill after U.S. surgery",
+   "summary": "A Saskatchewan man is facing a $600,000 medical bill after being forced to seek treatment in the U.S. for an aggressive cancerous tumour. He has been given two months to live.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Laura Woodward",
+     "title": "Given two months to live, Sask. man faces $600K medical bill after ‘miracle’ surgery in U.S.",
+     "link": "https://www.ctvnews.ca/saskatoon/article/given-two-months-to-live-sask-man-faces-600k-medical-bill-after-miracle-surgery-in-us/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/HKILWPRTDFBY5ALYIGDYDIGPSQ.jpeg?auth=dc69e743c35d25c60efc344c1ee99ded21f58da2a27c0338d3e4a58e2f325dfc&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

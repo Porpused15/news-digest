@@ -1,0 +1,1440 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "ottawa-gatineau",
+ "name": "Ottawa–Gatineau & Eastern Ontario",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Municipal politics",
+   "headline": "Agreement between Gatineau and Société Angus for the Fonderie area",
+   "summary": "Gatineau is setting aside land for the next decade for the redevelopment of the Fonderie area, in agreement with the Société Angus.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Entente entre Gatineau et la Société Angus pour développer le secteur de la Fonderie",
+     "link": "https://ici.radio-canada.ca/article/info/2305613/fonderie-hull-societe-developpement-angus-entente-gatineau",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/edifice-fonderie-gatineau-hull.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Toronto declares mpox outbreak after rise in cases",
+   "summary": "Toronto Public Health has declared an outbreak of mpox in the city following a significant rise in cases. The health agency is urging eligible residents to check their vaccination status and complete the two-dose vaccine series.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Mpox outbreak declared in Toronto due to 'significant' jump in cases: TPH",
+     "link": "https://www.cbc.ca/news/canada/toronto/toronto-public-health-mpox-outbreak-9.7451264?cmp=rss",
+     "angle": "Reports TPH's call for eligible residents to check vaccination status and complete the two-dose series.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/27193507-9a7f-496f-b0ca-f775871eab8b,1732405599975/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2577%2C1449%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mpox outbreak declared due to significant jump in cases",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Toronto Public Health",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dr. Michelle Murti",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Public Health Agency of Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 13,
+      "left_out": [
+       "Confirmed cases have topped 100"
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto public health declares mpox outbreak as 113 cases confirmed since september",
+     "link": "https://www.thestar.com/news/gta/toronto-public-health-declares-mpox-outbreak-as-113-cases-confirmed-since-september/article_99ddf8da-91a8-45e0-8bf9-114969fc67ca.html",
+     "angle": "Reports 113 confirmed cases since September.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "TPH declares outbreak; 113 cases confirmed since September",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Toronto Public Health",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dr. Michelle Murti",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Public Health Ontario",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 16,
+      "left_out": [
+       "Cases have reached volumes not seen since mpox was introduced to Canada in 2022",
+       "Over 2,300 mpox cases in Canada since 2022 with no associated deaths",
+       "No specific treatment exists to prevent mpox; vaccination is the best prevention",
+       "Two strains exist: clade I and clade II; Toronto seeing local transmission of clade I",
+       "Vaccine is free and available to eligible people, including those without an Ontario health card",
+       "Confirmed cases have topped 100"
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Toronto déclare une éclosion de mpox après une hausse marquée des cas",
+     "link": "https://ici.radio-canada.ca/article/info/2305644/eclosion-mpox-toronto-cliniques-vaccination",
+     "angle": "French-language report citing 113 confirmed cases and 6 hospitalizations since September 1.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mpox-cellule-microscope-variole-virus.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Toronto declares mpox outbreak after marked rise in cases",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Santé publique Toronto",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dr. Michelle Murti",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Agence de la santé publique du Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "La Presse canadienne",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [
+       "CBC News",
+       "The Canadian Press"
+      ],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 14,
+      "left_out": [
+       "113 confirmed mpox cases and six hospitalizations in Toronto since Sept. 1",
+       "Two strains exist: clade I and clade II; Toronto seeing local transmission of clade I",
+       "Confirmed cases have topped 100"
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Chris Fox",
+     "title": "Mpox outbreak declared in Toronto",
+     "link": "https://www.ctvnews.ca/toronto/article/mpox-outbreak-declared-in-toronto/",
+     "angle": "Brief account of the outbreak declaration.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/EQFCBMAPWMOPL3KDKUTDXPG52Y.jpg?auth=a3456d4955982792850087e608bc66c86e9f912dd790350941613ab1fcc4ba69&smart=true&width=1400&height=1012",
+     "image_credit": "Graham Hughes",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mpox outbreak declared in Toronto",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 16,
+      "left_out": [
+       "TPH urges eligible residents to check vaccination status and complete two-dose series",
+       "113 confirmed mpox cases and six hospitalizations in Toronto since Sept. 1",
+       "TPH is hosting pop-up vaccination clinics over the next two weeks",
+       "Dr. Michelle Murti is Toronto's medical officer of health",
+       "Cases have reached volumes not seen since mpox was introduced to Canada in 2022",
+       "Gay, bisexual and other men who have sex with men are the most affected group",
+       "Mpox spreads through close contact with skin lesions, body fluids, respiratory secretions, or contaminated items",
+       "Over 2,300 mpox cases in Canada since 2022 with no associated deaths",
+       "Mpox has circulated in Canada since 2022 amid a global outbreak from central and west Africa",
+       "No specific treatment exists to prevent mpox; vaccination is the best prevention",
+       "Two strains exist: clade I and clade II; Toronto seeing local transmission of clade I",
+       "Vaccine is free and available to eligible people, including those without an Ontario health card",
+       "Symptoms include rash, fever, swollen lymph nodes, headache, muscle aches, fatigue",
+       "Confirmed cases have topped 100"
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Mpox outbreak declared in Toronto as number of confirmed cases top 100",
+     "link": "https://www.theglobeandmail.com/canada/toronto/article-toronto-mpox-outbreak/",
+     "angle": "Explains how mpox spreads, through close contact with skin lesions, body fluids or respiratory secretions.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/IS6VSYSJORGM3PMS2WXTGEWC6Q.jpg?auth=74d29ec39d1da445a8a9d00310a3752c4edd456f6a237bea9de86c40f582eff4&smart=true&width=3000&height=2169",
+     "image_credit": "Graham Hughes",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mpox outbreak declared as cases top 100",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Toronto Public Health",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 15,
+      "left_out": [
+       "The declaration followed a rise in mpox cases",
+       "TPH urges eligible residents to check vaccination status and complete two-dose series",
+       "113 confirmed mpox cases and six hospitalizations in Toronto since Sept. 1",
+       "TPH is hosting pop-up vaccination clinics over the next two weeks",
+       "Dr. Michelle Murti is Toronto's medical officer of health",
+       "Cases have reached volumes not seen since mpox was introduced to Canada in 2022",
+       "Gay, bisexual and other men who have sex with men are the most affected group",
+       "Over 2,300 mpox cases in Canada since 2022 with no associated deaths",
+       "Mpox has circulated in Canada since 2022 amid a global outbreak from central and west Africa",
+       "No specific treatment exists to prevent mpox; vaccination is the best prevention",
+       "Two strains exist: clade I and clade II; Toronto seeing local transmission of clade I",
+       "Vaccine is free and available to eligible people, including those without an Ontario health card",
+       "Symptoms include rash, fever, swollen lymph nodes, headache, muscle aches, fatigue"
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Mpox outbreak declared in toronto as number of confirmed cases tops 100",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/mpox-outbreak-declared-in-toronto-as-number-of-confirmed-cases-tops-100/article_b4c4e3fb-f20b-5c35-a2d5-08bd7529b4bc.html",
+     "angle": "Brief report on the outbreak declaration.",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mpox outbreak declared as confirmed cases top 100",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Toronto Public Health",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Public Health Agency of Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [],
+      "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 14,
+      "left_out": [
+       "Dr. Michelle Murti is Toronto's medical officer of health",
+       "Cases have reached volumes not seen since mpox was introduced to Canada in 2022",
+       "Gay, bisexual and other men who have sex with men are the most affected group",
+       "Vaccine is free and available to eligible people, including those without an Ontario health card"
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Toronto Public Health declared an mpox outbreak in Toronto",
+     "lead_agree": 6,
+     "lead_of": 6,
+     "shared": 16,
+     "left_out": [
+      "113 confirmed mpox cases and six hospitalizations in Toronto since Sept. 1",
+      "TPH is hosting pop-up vaccination clinics over the next two weeks",
+      "Dr. Michelle Murti is Toronto's medical officer of health",
+      "Cases have reached volumes not seen since mpox was introduced to Canada in 2022",
+      "Gay, bisexual and other men who have sex with men are the most affected group",
+      "Mpox spreads through close contact with skin lesions, body fluids, respiratory secretions, or contaminated items",
+      "Over 2,300 mpox cases in Canada since 2022 with no associated deaths",
+      "Mpox has circulated in Canada since 2022 amid a global outbreak from central and west Africa",
+      "No specific treatment exists to prevent mpox; vaccination is the best prevention",
+      "Two strains exist: clade I and clade II; Toronto seeing local transmission of clade I",
+      "Vaccine is free and available to eligible people, including those without an Ontario health card",
+      "Symptoms include rash, fever, swollen lymph nodes, headache, muscle aches, fatigue",
+      "Confirmed cases have topped 100"
+     ]
+    },
+    "only": [
+     {
+      "fact": "TPH previously warned of a rise in cases in early October when 14 infections were recorded",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Toronto had 41 confirmed cases in 2026 vs. 118 in the same period in 2025; 158 total in 2025",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Ontario's previous mpox outbreak was declared over in December 2022",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Cases show a sudden and sharp rise; increase among people living downtown",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "toronto",
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Ottawa to pause water fluoridation due to global fluoride shortage",
+   "summary": "The City of Ottawa says a global fluoride shortage will force it to stop adding fluoride to its drinking water supply, with a full interruption expected from December 24 for an indefinite period. City staff say the pause will not affect the safety of the water.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Ottawa's running out of fluoride for its water supply, officials say",
+     "link": "https://www.cbc.ca/news/canada/ottawa/ottawa-water-fluoride-problem-shortage-9.7451303?cmp=rss",
+     "angle": "Reports the city will stop adding fluoride later this month.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.5970049,1796670691322/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C80%2C1070%2C601%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ottawa running out of fluoride, officials say",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Tammy Rose",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Dr. Trevor Arnason",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Ontario Dental Association",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "City of Ottawa",
+       "Ontario Dental Association"
+      ],
+      "lead_with": "Global fluoride shortage will force Ottawa to stop adding fluoride to drinking water.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 7,
+      "left_out": [],
+      "tilt": {
+       "City of Ottawa": 0,
+       "Ontario Dental Association": 0
+      },
+      "tilt_rel": {
+       "City of Ottawa": 0.5,
+       "Ontario Dental Association": -0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Ted Raymond",
+     "title": "City of Ottawa facing supply shortage of fluoride for drinking water",
+     "link": "https://www.ctvnews.ca/ottawa/article/city-of-ottawa-facing-supply-shortage-of-fluoride-for-drinking-water/",
+     "angle": "Notes the shortage will affect the water supply by the end of December.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/GDOYANATGZDSGMX6T3TQLJ2EHY.jpg?auth=15610e53bc700b556e2577ca5b45fa5ef9ccd1b9f33d14b4016bbe44f972b32c&smart=true&width=1020&height=573",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ottawa facing fluoride supply shortage",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "City of Ottawa",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "City of Ottawa"
+      ],
+      "lead_with": "Global fluoride shortage will force Ottawa to stop adding fluoride to drinking water.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 11,
+      "left_out": [
+       "Full interruption expected from December 24 for an indefinite period.",
+       "City staff say the pause will not affect water safety.",
+       "City reached end of current fluoride supply contract.",
+       "Shortage related to supply chain issues in countries facing regional instability.",
+       "Fluoride suspension at Lemieux Island and Britannia plants Dec. 16–24.",
+       "Ontario Dental Association says fluoride protects communities against tooth decay.",
+       "Ontario Dental Association says most vulnerable are most affected when fluoride removed.",
+       "City may use more flexible procurement model to replenish supply.",
+       "Memo issued by Tammy Rose and Dr. Trevor Arnason to council members.",
+       "Temporary interruption not expected to have immediate impact on oral health outcomes."
+      ],
+      "tilt": {
+       "City of Ottawa": -1.0,
+       "Ontario Dental Association": 1.01
+      },
+      "tilt_rel": {
+       "City of Ottawa": -0.83,
+       "Ontario Dental Association": 0.83
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Natasha O'Neill",
+     "title": "Ottawa forced to pause fluoridation of water with global shortage to blame",
+     "link": "https://ottawa.citynews.ca/2026/12/07/ottawa-forced-to-pause-fluorination-of-water-with-global-shortage-to-blame/",
+     "angle": "Includes a memo from Tammy Rose, general manager of infrastructure and water services, saying the pause will not impact water safety.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ottawa forced to pause fluoridation; global shortage to blame",
+      "claims": [
+       "U.S. war in Iran contributes to shortage; Israeli workers called to military service.",
+       "Fluoridation is one of most revolutionary public health achievements of last century."
+      ],
+      "loaded": [
+       "forced",
+       "touted"
+      ],
+      "sources": [
+       {
+        "name": "Tammy Rose",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Association of Metropolitan Water Agencies",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dr. Scott Tomar",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "The Associated Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "Associated Press"
+      ],
+      "sides_named": [
+       "City of Ottawa",
+       "Ontario Dental Association"
+      ],
+      "lead_with": "Global fluoride shortage will force Ottawa to stop adding fluoride to drinking water.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 11,
+      "left_out": [
+       "Ontario Dental Association says fluoride protects communities against tooth decay.",
+       "Ontario Dental Association says most vulnerable are most affected when fluoride removed.",
+       "City may use more flexible procurement model to replenish supply.",
+       "Temporary interruption not expected to have immediate impact on oral health outcomes."
+      ],
+      "tilt": {
+       "City of Ottawa": -0.5,
+       "Ontario Dental Association": 0.51
+      },
+      "tilt_rel": {
+       "City of Ottawa": -0.17,
+       "Ontario Dental Association": 0.17
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une pénurie empêchera la Ville d’Ottawa de fluorer son eau d’ici la fin décembre",
+     "link": "https://ici.radio-canada.ca/article/info/2305716/penurie-fluorure-ottawa-eau-potable",
+     "angle": "French-language report citing a full interruption from December 24 for an indefinite duration.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/robinet-eau-fluor-potable.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Shortage will prevent Ottawa from fluoridating water by end of December",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Tammy Rose",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Dr. Trevor Arnason",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Ontario Dental Association",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "CBC News"
+      ],
+      "sides_named": [
+       "City of Ottawa",
+       "Ontario Dental Association"
+      ],
+      "lead_with": "Global fluoride shortage will force Ottawa to stop adding fluoride to drinking water.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 7,
+      "left_out": [],
+      "tilt": {
+       "City of Ottawa": 0,
+       "Ontario Dental Association": 0
+      },
+      "tilt_rel": {
+       "City of Ottawa": 0.5,
+       "Ontario Dental Association": -0.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Global fluoride shortage will force Ottawa to stop adding fluoride to drinking water.",
+     "lead_agree": 4,
+     "lead_of": 4,
+     "shared": 11,
+     "left_out": [
+      "City reached end of current fluoride supply contract.",
+      "Shortage related to supply chain issues in countries facing regional instability.",
+      "Fluoride suspension at Lemieux Island and Britannia plants Dec. 16–24.",
+      "Ontario Dental Association says fluoride protects communities against tooth decay.",
+      "Ontario Dental Association says most vulnerable are most affected when fluoride removed.",
+      "City may use more flexible procurement model to replenish supply.",
+      "Memo issued by Tammy Rose and Dr. Trevor Arnason to council members.",
+      "Temporary interruption not expected to have immediate impact on oral health outcomes."
+     ],
+     "tilt": {
+      "City of Ottawa": -0.5,
+      "Ontario Dental Association": 0.51
+     },
+     "tilt_rel": {
+      "City of Ottawa": -0.12,
+      "Ontario Dental Association": 0.12
+     }
+    },
+    "only": [
+     {
+      "fact": "Ottawa does not add fluoride to well systems like Carp and Vars.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hamilton, Ont. has been trying since September to find new fluoride source.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "U.S. war in Iran and Israeli plant workers called to military service contribute to shortage.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Association of Metropolitan Water Agencies says shortages will likely persist as Iran war drags on.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Calgary discontinued fluoridation for 20 years before restarting in 2025.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "2016 study found Calgary children had more tooth decay than Edmonton peers after halt.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Dr. Scott Tomar says a few months' drop probably not a concern for most people.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Younger children would be first to experience tooth decay from fluoride removal.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Water fluoridation continues to be debated in Canada.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "City of Ottawa",
+     "Ontario Dental Association"
+    ],
+    "field_tilt": {
+     "City of Ottawa": -0.38,
+     "Ontario Dental Association": 0.38
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Ottawa leaders meet to address city's toxic drug crisis",
+   "summary": "Ottawa's police chief, medical officer of health and other leaders are meeting over two days to discuss how to strengthen the city's response to its toxic drug crisis. Health officials, police and experts from across Canada and around the world are gathering to find long-term solutions amid concerns about growing pressures on frontline services.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Leaders meet to combat city's toxic drug crisis",
+     "link": "https://www.cbc.ca/news/canada/ottawa/toxic-drug-conference-ottawa-coordination-stronger-9.7451011?cmp=rss",
+     "angle": "Reports on the two-day meeting of local leaders to discuss the crisis response.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/98ee178c-64bd-4a04-9cc0-97987e18a21f,1796660569842/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C88%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Joshua Marano",
+     "title": "Ottawa looks to strengthen toxic drug response amid concerns progress could be reversed",
+     "link": "https://www.ctvnews.ca/ottawa/article/ottawa-looks-to-strengthen-toxic-drug-response-amid-concerns-progress-could-be-reversed/",
+     "angle": "Notes that experts from across Canada and around the world are attending and that concerns exist about progress being reversed.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JTD22R3FFJE77FRXF7YIGJGS34.jpg?auth=a8f353f1c268c50cb09291be99ee6ebffc274eb9e2f4ef68dfd9aba28177bf4d&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Ottawa city hall committee chairs and deputy mayors named",
+   "summary": "Ottawa's nominating committee has settled on a list of councillors to fill key committee roles for the next four years and chosen Coun. Cathy Curry, Isabelle Skalski and Tim Tierney to serve as deputy mayors.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Arthur White-Crummey",
+     "title": "Committee leadership undergoes major shakeup at Ottawa city hall",
+     "link": "https://www.cbc.ca/news/canada/ottawa/committee-leadership-undergoes-major-shakeup-at-ottawa-city-hall-9.7451077?cmp=rss",
+     "angle": "Reports on the nominating committee's selections for key council roles.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6677671,1670442786000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3936%2C2214%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Major shakeup in committee leadership.",
+      "claims": [
+       "Nominations give sense of which veteran councillors wield influence."
+      ],
+      "loaded": [
+       "major shakeup",
+       "powerful committees",
+       "newly prominent role"
+      ],
+      "sources": [
+       {
+        "name": "Mayor Mark Sutcliffe",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Coun. Marty Carr",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Ottawa's nominating committee settled on committee chairs for the next four years.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Josh Pringle",
+     "title": "These are the committee chairs, deputy mayors for the City of Ottawa",
+     "link": "https://www.ctvnews.ca/ottawa/article/these-are-the-committee-chairs-deputy-mayors-for-the-city-of-ottawa/",
+     "angle": "Names the three deputy mayors and notes new councillors appointed to chair key committees.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DEQTNSAP6VGNTKBLETIG2GUADY.png?auth=9a82168be378937abf6d9485a7dc4cca344042667ca1a36a2d7891943bd8b8f9&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Committee chairs and deputy mayors named.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Ottawa's nominating committee settled on committee chairs for the next four years.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Ottawa's nominating committee settled on committee chairs for the next four years.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Nominating committee headed by Mayor Mark Sutcliffe.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nominations go to full council Wednesday for final approval.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Only environment, emergency services and agriculture committees keep same leadership.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Former planning and transit chairs are no longer on council.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Women are a slight majority of council but hold only three chairs.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Deputy mayor role no longer rotates; fixed for full four-year term.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "New councillors appointed to chair three of the most important committees.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Tierney is longest-serving member of council; Curry since 2021; Skalski since by-election.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "SIU clears OPP officer in fatal Brockville shooting",
+   "summary": "Ontario's Special Investigations Unit says it found no reasonable grounds to believe an OPP officer committed a criminal offence in the August shooting death of a man in Brockville. The incident occurred on August 6 at a residence in the area of King Street West and Broad Street.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Adam Beauchemin",
+     "title": "SIU clears OPP officer in fatal shooting of man in Brockville",
+     "link": "https://www.ctvnews.ca/ottawa/article/siu-clears-opp-officer-in-fatal-shooting-of-man-in-brockville/",
+     "angle": "Reports the SIU found no reasonable grounds for a criminal offence.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/BLKMZEAXKBC5BFC6OR5VFSUAYQ.jpg?auth=b0e47f0ca04a2fba5d8eb06995b9c98ccbab4e53b195cb04b72ae7555b624b76&smart=true&width=1020&height=574",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "SIU clears OPP officer in fatal shooting.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Special Investigations Unit",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SIU (police watchdog)"
+      ],
+      "lead_with": "SIU found no reasonable grounds to believe OPP officer committed criminal offence.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Special Investigations Unit of Ontario": 0,
+       "Ontario Provincial Police": 0
+      },
+      "tilt_rel": {
+       "Special Investigations Unit of Ontario": -0.5,
+       "Ontario Provincial Police": 0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Ted Raymond",
+     "title": "SIU investigating fatal shooting in Brockville, Ont.",
+     "link": "https://www.ctvnews.ca/ottawa/article/siu-investigating-fatal-shooting-in-brockville-ont/",
+     "angle": "Covers the initial SIU investigation after the Thursday shooting.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/2WBCGLZUKNCOPQWAJUEUKKBVYE.jpg?auth=3400c3aa322475481174d7897e238b861609606835d04e3c338cfe96376b673a&smart=true&width=1020&height=574",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "SIU investigating fatal shooting in Brockville.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Special Investigations Unit",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SIU (police watchdog)"
+      ],
+      "lead_with": "SIU invoked its mandate after officer shot and killed man.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [
+       "SIU found no reasonable grounds to believe OPP officer committed criminal offence.",
+       "Incident occurred on August 6 in Brockville, Ontario."
+      ],
+      "tilt": {
+       "Special Investigations Unit of Ontario": 1.01,
+       "Ontario Provincial Police": -0.99
+      },
+      "tilt_rel": {
+       "Special Investigations Unit of Ontario": 1.0,
+       "Ontario Provincial Police": -1.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Emma Amodio",
+     "title": "OPP officer not criminally responsible for man’s death in Brockville: SIU",
+     "link": "https://ottawa.citynews.ca/2026/12/07/opp-officer-not-criminally-responsible-for-mans-death-in-brockville-siu/",
+     "angle": "Provides details on the location and time of the August 6 incident.",
+     "also_in": [],
+     "image": "https://ottawa.citynews.ca/wp-content/blogs.dir/sites/4/2026/12/07/2026-12-04-18-59-42_image002.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "SIU finds OPP officer not criminally responsible for death.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Special Investigations Unit",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Joseph Martino",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "SIU report",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Body camera footage",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SIU (police watchdog)"
+      ],
+      "lead_with": "SIU found no reasonable grounds to believe OPP officer committed criminal offence.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Special Investigations Unit of Ontario": 0,
+       "Ontario Provincial Police": 0
+      },
+      "tilt_rel": {
+       "Special Investigations Unit of Ontario": -0.5,
+       "Ontario Provincial Police": 0.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "SIU found no reasonable grounds to believe OPP officer committed criminal offence.",
+     "lead_agree": 2,
+     "lead_of": 3,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Special Investigations Unit of Ontario": 0,
+      "Ontario Provincial Police": 0
+     },
+     "tilt_rel": {
+      "Special Investigations Unit of Ontario": -0.33,
+      "Ontario Provincial Police": 0.33
+     }
+    },
+    "only": [
+     {
+      "fact": "Incident occurred at a residence near King Street West and Broad Street.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Man shot and killed by OPP officer was 38 years old.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Man shot and killed by OPP officer was 28 years old.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "SIU invoked its mandate after officer shot and killed man.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Brockville Police Service had a search warrant for the apartment.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "BPS asked OPP Tactics and Rescue Unit for help due to known risk of violence and firearms.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Police forced door with ram; man pointed pistol at OPP officer.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Officer raised C8 rifle at chest height in response.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Man ran backward away from door, seemingly retreating.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Distraction device tossed into room; officer fired four shots.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Man fell to floor; officers entered and handcuffed others inside.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Officer approached and directed man to show hands; man asked if he had been shot.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Police provided CPR; man taken to hospital where he died.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Officer declined interview and notes, exercising his right.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "SIU director Joseph Martino stated officer was defending himself.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Martino said man pointed gun from two to three metres away.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Martino said officer's life was in immediate peril.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Martino said man did not fire any shots.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Entire incident lasted approximately two seconds from door opening.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "SIU invokes mandate when person seriously injured or killed by police in Ontario.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Incident occurred around 7:45 p.m.",
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "SIU (police watchdog)",
+     "OPP officer involved in shooting"
+    ],
+    "field_tilt": {
+     "Special Investigations Unit of Ontario": 0.34,
+     "Ontario Provincial Police": -0.33
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Law programs in high demand at UQO and Université d'Ottawa",
+   "summary": "Amid a shortage of legal talent, Université du Québec en Outaouais and Université d'Ottawa are seeing a marked rise in law school admission applications, prompting them to consider expansion plans. Both institutions also have to adapt to the challenges posed by artificial intelligence.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les études en droit ont la cote à l’UQO et à l’Université d’Ottawa",
+     "link": "https://ici.radio-canada.ca/videos/1-10829766/etudes-en-droit-ont-cote-a-uqo-et-a-universite-ottawa",
+     "angle": "Looks in depth at the expansion plans under consideration and the challenges linked to artificial intelligence.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manitoba-psychologue-relation-patient-condamnation.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des études de droit de plus en plus populaires à Ottawa et Gatineau",
+     "link": "https://ici.radio-canada.ca/article/info/2305210/programme-droit-admission-ottawa-gatineau",
+     "angle": "Overview of the rise in applications on both sides of the river.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/programme-droit-uqo.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Ottawa needs up to $75 million in savings to support 2.5% tax hike",
+   "summary": "City of Ottawa staff will need to identify $50 million to $75 million in savings and efficiencies at City Hall to support a maximum 2.5 per cent property tax hike next year. A snowless start to winter could help the city dig out of a deficit in its snow-clearing budget.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Josh Pringle",
+     "title": "Ottawa needs to find up to $75 million in savings to support 2.5% tax hike in 2027: report",
+     "link": "https://www.ctvnews.ca/ottawa/article/ottawa-needs-to-find-up-to-75-million-in-savings-to-support-25-tax-hike-in-2027-report/",
+     "angle": "Reports the range of savings needed to support the property tax hike.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/YXGFJJRRURFJLCMB73KZO5OYAA.jpeg?auth=1d0805a121553510c4ec013999c0ae54b488e0b9fb4ead7f9de1e4837080db02&smart=true&width=4032&height=2268",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Josh Pringle",
+     "title": "Snowless start to winter could help Ottawa dig out of snow-clearing budget deficit",
+     "link": "https://www.ctvnews.ca/ottawa/article/snowless-start-to-winter-could-help-ottawa-dig-out-of-snow-clearing-budget-deficit/",
+     "angle": "Notes that the snowless November and early December could help close the winter operations budget deficit.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KN45CGUD3NCL3MJYSNUEQDZJQU.jpg?auth=e4adc61f38e2616a64ee2f5239b2ab3662f1b24f0e96f1c8e0de17ace9228df9&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Feds asked Ottawa to stop campaign encouraging public servants downtown",
+   "summary": "The federal government asked the City of Ottawa to stop a planned advertising campaign to encourage public servants to spend more time downtown after work, according to city staff messages. The request came as media reports outlined the campaign in July.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Josh Pringle",
+     "title": "Feds asked City of Ottawa to stop campaign to encourage public servants to stay downtown after work: documents",
+     "link": "https://www.ctvnews.ca/ottawa/article/feds-asked-city-of-ottawa-to-stop-campaign-to-encourage-public-servants-to-stay-downtown-after-work-documents/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/EL7FVDJYZ6YQK3EC4URTFPNTNE.jpg?auth=4ee82af25acf0dbc34240468bbfe8b1629d81194adc38b3345969d56020ea251&smart=true&width=1020&height=574",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "OC Transpo launches an app for rider safety",
+   "summary": "OC Transpo has put in place an app that allows riders to report safety incidents. It is aimed at making it easier to communicate with OC Transpo special constables.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "OC Transpo a maintenant son application pour la sécurité des usagers",
+     "link": "https://ici.radio-canada.ca/article/info/2304109/oc-transpo-securite-application-mobile",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/constable-special.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "25 years after the landmark ruling of Hôpital Montfort",
+   "summary": "On Dec. 7, 2001, Cour d'appel de l'Ontario handed down a ruling guaranteeing the survival of Hôpital Montfort in Ottawa, a turning point in the protection of linguistic rights in the country. Twenty-five years later, Hôpital Montfort remembers that decision, and questions remain about where those rights stand.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "25 ans plus tard, l'Hôpital Montfort se souvient d'un jugement historique",
+     "link": "https://ici.radio-canada.ca/videos/1-10829767/25-ans-plus-tard-hopital-montfort-se-souvient-un-jugement-historique",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/hopital-montfort-ottawa-55250.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "West Ottawa neighbours lose court challenge against battery storage project",
+   "summary": "A group of neighbours in rural west Ottawa has lost an expensive legal challenge after a months-long fight to stop a controversial battery storage project near their homes.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Matthew Kupfer",
+     "title": "They took the city to court over a nearby battery plant and lost",
+     "link": "https://www.cbc.ca/news/canada/ottawa/marchurst-south-march-battery-energy-storage-system-9.7451353?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/882232c5-ebeb-4a2d-abc9-89cd2bdc5b25,1794947955709/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3520%2C1980%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Via Rail travel disrupted by downed utility poles, infrastructure issues",
+   "summary": "Some Via Rail passengers had their travel plans disrupted Monday evening after what the company described as downed utility poles and infrastructure issues.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Travel plans disrupted for some Via Rail passengers due to downed utility poles, infrastructure issues",
+     "link": "https://www.cbc.ca/news/canada/ottawa/ottawa-toronto-travel-plans-via-rail-9.7451985?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.5714929,1599500140000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C310%2C6000%2C3375%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  }
+ ]
+}

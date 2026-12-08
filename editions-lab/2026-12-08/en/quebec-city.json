@@ -1,0 +1,556 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "quebec-city",
+ "name": "Québec City & Chaudière-Appalaches",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Housing",
+   "headline": "Quebec City to invest $42.4 million in social housing in 2027",
+   "summary": "Quebec City will devote $42.4 million to building social housing and purchasing land in 2027, while recording a record 7,800 residential starts. The Marchand administration has doubled its social housing target for the year.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Logement social et abordable : la Ville de Québec investira 42 M$ en 2027",
+     "link": "https://ici.radio-canada.ca/article/info/2305489/abordable-logement-budget-municipal-qubec",
+     "angle": "Overview of the investment and its intended purpose.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marie-pierre-boucher-quebec-forte-fiere-habitation.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec City's $42M social and affordable housing investment",
+      "claims": [
+       "City and senior government efforts insufficient to meet social housing demand"
+      ],
+      "loaded": [
+       "Hausse fulgurante (lightning-fast increase)",
+       "inquiétant (alarming)"
+      ],
+      "sources": [
+       {
+        "name": "Marie-Pierre Boucher (VP, executive committee, housing)",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Stéphane Lachance (chef, Respect citoyens)",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Société d'hypothèques et de logement (SCHL)",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Bruno Marchand (mayor)",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Elsie Lefebvre (Housing Minister)",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [
+       "Marchand administration (Ville de Québec)",
+       "Government of Quebec (CAQ)"
+      ],
+      "lead_with": "Quebec City investing $42.4M in social housing and land purchases in 2027",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Ville de Québec": 0,
+       "Families on subsidized housing waitlists": 0.6,
+       "Government of Quebec": 0.58,
+       "Parti Québécois": 0,
+       "Front populaire en réaménagement urbain": 0
+      },
+      "tilt_rel": {
+       "Ville de Québec": -1.0,
+       "Families on subsidized housing waitlists": 1.0,
+       "Government of Quebec": 1.0,
+       "Parti Québécois": -0.5,
+       "Front populaire en réaménagement urbain": -0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Ville de Québec: 42,4 M$ pour les logements sociaux et abordables",
+     "link": "https://www.journaldequebec.com/2026/12/07/ville-de-quebec-424-m-pour-les-logements-sociaux-et-abordables",
+     "angle": "Detail on the growing waitlist for eligible households.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/c1aa6c70-1e19-11ec-8385-a511b8347a68_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1200&h=800&width=1440",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec City's $42.4M for social housing amid growing waitlists",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Quebec City investing $42.4M in social housing and land purchases in 2027",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [
+       "Marchand administration doubled social housing target to 1,000 for 2027"
+      ],
+      "tilt": {
+       "Ville de Québec": 0,
+       "Families on subsidized housing waitlists": 0,
+       "Government of Quebec": 0,
+       "Parti Québécois": 0,
+       "Front populaire en réaménagement urbain": 0
+      },
+      "tilt_rel": {
+       "Ville de Québec": -0.4,
+       "Families on subsidized housing waitlists": 0.1,
+       "Government of Quebec": 0.1,
+       "Parti Québécois": 0.1,
+       "Front populaire en réaménagement urbain": 0.1
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un record de 7800 mises en chantier résidentielles à Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2305651/logements-quebec-construction-abordables",
+     "angle": "Context on the record number of starts and the doubling of the social housing target.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/photo-radio-canada-ivanoh-demers-chantier-de-construction-images-generique-demploye-de-la-construction-journalier-immeuble-commercial-re-photo-prise-dans-le-centre-ville-de-montreal-quebec-le-1er-dece.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Record 7,800 residential starts in Quebec City",
+      "claims": [
+       "Many new buildings offer condos inaccessible to low-income households",
+       "Record starts considerably increase housing supply",
+       "Mayor wants 20% of apartments off-market via cooperatives/nonprofits"
+      ],
+      "loaded": [
+       "se félicite (congratulates himself)",
+       "inaccessibles (inaccessible)",
+       "imposés (imposed)"
+      ],
+      "sources": [
+       {
+        "name": "Bruno Marchand (mayor)",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Elsie Lefebvre (Housing Minister)",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Véronique Laflamme (FRAPRU spokesperson)",
+        "primary": true,
+        "side": 5
+       },
+       {
+        "name": "Parti Québécois",
+        "primary": true,
+        "side": 4
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 4,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [
+       "Marchand administration (Ville de Québec)",
+       "Government of Quebec (CAQ)",
+       "Parti Québécois",
+       "FRAPRU (housing advocacy)"
+      ],
+      "lead_with": "Quebec City recording record 7,800 residential starts",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [
+       "Quebec City investing $42.4M in social housing and land purchases in 2027",
+       "Over 3,800 households on subsidized housing waitlist, up 53% since 2024"
+      ],
+      "tilt": {
+       "Ville de Québec": 1.2,
+       "Families on subsidized housing waitlists": -0.8,
+       "Government of Quebec": -0.82,
+       "Parti Québécois": 0,
+       "Front populaire en réaménagement urbain": 0
+      },
+      "tilt_rel": {
+       "Ville de Québec": 1.4,
+       "Families on subsidized housing waitlists": -1.1,
+       "Government of Quebec": -1.1,
+       "Parti Québécois": 0.4,
+       "Front populaire en réaménagement urbain": 0.4
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Quebec City investing $42.4M in social housing and land purchases in 2027",
+     "lead_agree": 2,
+     "lead_of": 3,
+     "shared": 3,
+     "left_out": [
+      "Over 3,800 households on subsidized housing waitlist, up 53% since 2024"
+     ],
+     "tilt": {
+      "Ville de Québec": 1.0,
+      "Families on subsidized housing waitlists": -1.0,
+      "Government of Quebec": 0,
+      "Parti Québécois": 0,
+      "Front populaire en réaménagement urbain": 0
+     },
+     "tilt_rel": {
+      "Ville de Québec": 0.73,
+      "Families on subsidized housing waitlists": -0.93,
+      "Government of Quebec": 0.07,
+      "Parti Québécois": 0.07,
+      "Front populaire en réaménagement urbain": 0.07
+     }
+    },
+    "only": [
+     {
+      "fact": "Quebec City recording record 7,800 residential starts",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Over 31,000 Quebec City renting households spend 30%+ income on housing",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "$37.2M allocated to social/affordable construction, $5M for land acquisition",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "OMHQ adding $11.8M contribution for rent supplement and search services",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "560 social/affordable units built in 2026, meeting 500-unit target third year",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Average housing cost rose 6.4% in Quebec region, 24.3% in Limoilou",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Marchand soliciting Quebec government support for 1,000 units in 2027",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Record starts well above administration's 6,000-unit goal",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Many new buildings offer condos inaccessible to low-income households",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Developers offering free months rent or free amenities to attract tenants",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mayor wants 20% of apartments off-market via cooperatives or nonprofits",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "PQ committed to ending intermediate affordable housing funding",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Intermediate housing category created by CAQ allowed rents at 150% median",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Housing Minister Lefebvre committed to 20,000 social/community units in four years",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Lefebvre promised strong measures after Christmas",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "FRAPRU demands halt to intermediate affordable housing construction",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "FRAPRU wants unbuilt intermediate units converted to social housing",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "PQ does not want to delay projects already ready for construction",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Marchand inaugurating Saint-Roch housing project with Housing Minister Lefebvre",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Marchand administration (Ville de Québec)",
+     "Families on subsidized housing waitlists",
+     "Government of Quebec (CAQ)",
+     "Parti Québécois",
+     "FRAPRU (housing advocacy)"
+    ],
+    "field_tilt": {
+     "Government of Quebec": -0.08,
+     "Ville de Québec": 0.4,
+     "Families on subsidized housing waitlists": -0.07
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Black, Arab people stopped by police three times more often in Quebec City",
+   "summary": "Black and Arab residents in Quebec City are stopped by police nearly three times as often as white residents, according to a new study. The police service pushed back on the findings.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Benjamin Shingler",
+     "title": "Black, Arab people 3 times more likely to be stopped by police in Quebec City, study finds",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-city-police-research-9.7451018?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0300b1bb-e340-4604-a608-957b6ec255eb,1789302511943/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6000%2C3375%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Missing video clips from Sainte-Pétronille council meeting",
+   "summary": "Part of the former mayor's remarks at Sainte-Pétronille's October council meeting cannot be found online, drawing reactions.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Sainte-Pétronille : des extraits vidéo manquants du conseil municipal font réagir",
+     "link": "https://ici.radio-canada.ca/article/info/2305514/ile-orleans-maire-seance-transparence",
+     "angle": "Details on the missing clips and the reactions they have sparked.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/village-ste-petronille-ile-orleans-automne.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Quebec City collects $2M in fines for illegal lodging",
+   "summary": "Quebec City has collected two million dollars in fines against offenders offering illegal accommodation, since it beefed up its inspection team two years ago.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La Ville de Québec sanctionne l’hébergement illégal et récupère 2 M$",
+     "link": "https://ici.radio-canada.ca/article/info/2305685/hebergement-touristique-illegal-quebec-inspection",
+     "angle": "Financial tally and the city's inspection approach.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vieux-quebec-rue-saint-louis-touristes-printemps.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "IUCPQ opens new wing after three years of construction",
+   "summary": "The new units at the Quebec Heart and Lung Institute (Institut universitaire de cardiologie et de pneumologie de Québec) were inaugurated after three years of construction.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’IUCPQ inaugure un nouveau pavillon",
+     "link": "https://ici.radio-canada.ca/article/info/2305667/iucpq-nouveau-pavillon-j",
+     "angle": "Details on the new units and the length of the construction work.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/iucpq-pavillon-j-nouveau-institut-universitaire-de-cardiologie-et-de-pneumologie-de-quebec.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Crosswalk costs 20 times more in Stoneham-et-Tewkesbury",
+   "summary": "A crosswalk built on a provincial road in Stoneham-et-Tewkesbury cost nearly 20 times what a crosswalk on a municipal street would. Mayor Sébastien Couture says 'the whole chain needs to be reviewed' with the Ministry of Transport.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Passage piétonnier 20 fois plus cher : « toute la chaîne est à revoir ».",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2549558/quel-devait-etre-prix-un-passage-pieton",
+     "angle": "Cost comparison and the mayor's statement about the relationship with the Ministry of Transport.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sebastien-couture-stoneham.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Labour",
+   "headline": "Université Laval support staff on strike before exams",
+   "summary": "Support staff at Université Laval have gone on strike one week before the start of the exam period.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les auxiliaires de l’Université Laval en grève à l’aube des examens",
+     "link": "https://ici.radio-canada.ca/article/info/2305470/greve-etudiants-enseignement-ul-step",
+     "angle": "Timeline of the strike relative to the exams.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/universite-laval-7866.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Côte-de-Beaupré lacks shelter for domestic violence victims",
+   "summary": "A new organization looking to set up a shelter for women who are victims of domestic violence on the Côte-de-Beaupré is denouncing the lack of public funding for its project.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Violence conjugale : la Côte-de-Beaupré sans maison d’hébergement",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2549182/un-organisme-reclame-une-maison-hebergement-pour-femmes-sur-cote-beaupre",
+     "angle": "The organization denouncing the lack of public funding.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marche-violence-securite-femmes-feminicide-ywca-80203.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "$4M for Lake Saint-Charles protection in 2027 budget",
+   "summary": "Quebec City will devote four million dollars in its 2027 budget to protecting Lake Saint-Charles, the region's main source of drinking water.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Eau potable: 4 M$ pour la protection du lac Saint-Charles",
+     "link": "https://www.journaldequebec.com/2026/12/07/eau-potable-4-m-pour-la-protection-du-lac-saint-charles",
+     "angle": "The amount and its link to the region's drinking water source.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/a006cff0-cd20-11ea-b765-23ebf282cf20_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1200&h=799&width=1440",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  }
+ ]
+}

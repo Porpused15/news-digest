@@ -1,0 +1,1729 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "ab",
+ "name": "Alberta",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "Parks Canada to limit daily visitors to Lake Louise, Moraine Lake by 2029",
+   "summary": "Parks Canada plans to cap daily visitors at Moraine Lake at 6,000 starting in 2029, as part of a long-term plan to reduce congestion and protect wildlife in Banff National Park. The agency is also considering timed parking reservations at the Upper Lake Louise parking lot, with limits expected to follow there.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Michelle McCann",
+     "title": "Parks Canada to limit daily visitors to Lake Louise, Moraine Lake by 2029",
+     "link": "https://www.cbc.ca/news/canada/calgary/lake-louise-moraine-lake-parks-canada-limits-visitors-9.7451162?cmp=rss",
+     "angle": "Details the timed parking reservation plan for Upper Lake Louise.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4680981,1796670915621/full/max/0/default.jpg?im=Crop%2Crect%3D%28582%2C47%2C3644%2C2049%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Parks Canada visitor limits at Lake Louise and Moraine",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "François Masse, Parks Canada Lake Louise field unit superintendent",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Parks Canada visitor management plan",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Parks Canada plans to cap daily visitors at Moraine Lake at 6,000 starting in 2029",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 3,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Melissa Gilligan",
+     "title": "Moraine Lake to see cap on visitors in 2029, Lake Louise soon to follow",
+     "link": "https://www.ctvnews.ca/calgary/article/moraine-lake-to-see-cap-on-visitors-come-2029-lake-louise-soon-to-follow/",
+     "angle": "Explains the conservation rationale behind the visitor limits.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/SGEMIPQ265DWXLSDIRUX646HKM.jpeg?auth=6371591c6ef9a46dd7043882dc4866affb3058d26372124e682b0575c2177042&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Moraine Lake visitor cap in 2029, Lake Louise to follow",
+      "claims": [
+       "Plan aims to reduce congestion and protect wildlife in Banff National Park",
+       "Limits are also coming for Lake Louise"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Parks Canada",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Parks Canada plans to cap daily visitors at Moraine Lake at 6,000 starting in 2029",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 8,
+      "left_out": [
+       "Personal vehicles will not be able to park at Upper Lake Louise lot from 11 p.m. to 5:59 a.m. starting 2029",
+       "Overnight closure intended to give wildlife a quiet period and reduce human-wildlife conflicts",
+       "Moraine Lake has seen as many as 1,100 people arrive in a single hour",
+       "Moraine Lake cap allows up to 40 people/hour before 7 a.m. and ~500/hour during the day",
+       "François Masse is Lake Louise field unit superintendent for Parks Canada"
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Parcs Canada plafonnera le nombre de touristes au lac Moraine",
+     "link": "https://ici.radio-canada.ca/article/info/2305699/gestion-lac-moraine-lac-louise",
+     "angle": "French-language coverage of the same plan.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lac-morraine-banff.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Parks Canada capping Moraine Lake at 6,000 daily visitors",
+      "claims": [
+       "Access restrictions at Lake Louise to protect habitats and improve visitor experience",
+       "Parking reservation system envisaged for Lake Louise May 15 to Thanksgiving"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "François Masse, Parks Canada Lake Louise field unit superintendent",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Parks Canada visitor management plan",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Parks Canada plans to cap daily visitors at Moraine Lake at 6,000 starting in 2029",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 3,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Parks Canada expected to set visitor cap at Moraine Lake, Lake Louise in 2029 (Canada)",
+     "link": "https://www.castanet.net/news/Canada/640388/Parks-Canada-expected-to-set-visitor-cap-at-Moraine-Lake-Lake-Louise-in-2029",
+     "angle": "Notes both lakes sit in Canada's busiest national park.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Parks Canada expected to set visitor caps in 2029",
+      "claims": [
+       "A limit is also expected at Upper Lake Louise"
+      ],
+      "loaded": [
+       "hottest tourist spots"
+      ],
+      "sources": [
+       {
+        "name": "Parks Canada",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Parks Canada plans to cap daily visitors at Moraine Lake at 6,000 starting in 2029",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 8,
+      "left_out": [
+       "The plan aims to reduce congestion and protect wildlife in Banff National Park",
+       "Personal vehicles will not be able to park at Upper Lake Louise lot from 11 p.m. to 5:59 a.m. starting 2029",
+       "Overnight closure intended to give wildlife a quiet period and reduce human-wildlife conflicts",
+       "Moraine Lake has seen as many as 1,100 people arrive in a single hour",
+       "Moraine Lake cap allows up to 40 people/hour before 7 a.m. and ~500/hour during the day",
+       "François Masse is Lake Louise field unit superintendent for Parks Canada"
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Parks canada expected to set visitor cap at moraine lake lake louise in 2029",
+     "link": "https://www.thestar.com/news/canada/alberta/parks-canada-expected-to-set-visitor-cap-at-moraine-lake-lake-louise-in-2029/article_c7f086cd-7e63-524d-931c-cf58f0692e12.html",
+     "angle": "Wire-service coverage of the same announcement.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Parks Canada expected to set visitor caps in 2029",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Parks Canada plans to cap daily visitors at Moraine Lake at 6,000 starting in 2029",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 8,
+      "left_out": [
+       "Parks Canada plans to cap daily visitors at Moraine Lake at 6,000 starting in 2029",
+       "The plan aims to reduce congestion and protect wildlife in Banff National Park",
+       "Parks Canada is considering timed parking reservations at Upper Lake Louise parking lot",
+       "Personal vehicles will not be able to park at Upper Lake Louise lot from 11 p.m. to 5:59 a.m. starting 2029",
+       "Overnight closure intended to give wildlife a quiet period and reduce human-wildlife conflicts",
+       "Moraine Lake has seen as many as 1,100 people arrive in a single hour",
+       "Moraine Lake cap allows up to 40 people/hour before 7 a.m. and ~500/hour during the day",
+       "François Masse is Lake Louise field unit superintendent for Parks Canada"
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Plan aims to reduce congestion and protect wildlife in Banff National Park",
+      "Limits expected to follow at Lake Louise"
+     ],
+     "loaded": [],
+     "lead_with": "Parks Canada plans to cap daily visitors at Moraine Lake at 6,000 starting in 2029",
+     "lead_agree": 5,
+     "lead_of": 5,
+     "shared": 8,
+     "left_out": [
+      "Personal vehicles will not be able to park at Upper Lake Louise lot from 11 p.m. to 5:59 a.m. starting 2029",
+      "Overnight closure intended to give wildlife a quiet period and reduce human-wildlife conflicts",
+      "Moraine Lake has seen as many as 1,100 people arrive in a single hour",
+      "Moraine Lake cap allows up to 40 people/hour before 7 a.m. and ~500/hour during the day",
+      "François Masse is Lake Louise field unit superintendent for Parks Canada"
+     ]
+    },
+    "only": [
+     {
+      "fact": "Parks Canada released a new visitor management plan on Monday",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lake Louise has seen 11,000 visitors a day in recent summers",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Traffic on Lake Louise Drive increased ~70% between 2010 and 2019, reaching 2.1 million vehicles annually",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "In 2027, shuttle and tour companies will need a summer licence to bring passengers to Lake Louise",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "In 2029, Parks Canada plans to limit hourly passengers from shuttle and tour companies at Lake Louise",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Fairview parking lot to close to vehicles from 7 p.m. to 7 a.m., May 15 through Thanksgiving",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Tour bus companies will enter a lottery for a share of Moraine Lake seats in 2029",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Parks Canada plans to redesign parking lots at Lake Louise and Moraine Lake",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Agency will establish a platform for visitors to report non-urgent wildlife incidents and concerns",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Since 2023, Moraine Lake access restricted to shuttle only; average visitors rose from 4,711 to 6,401",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Some days at Moraine Lake reached 9,200 visitors in 2026",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "At least half of Moraine Lake seats to be served by affordable Parks Canada shuttle or Roam Transit",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Shuttle system introduced in 2023 reduced traffic near Lake Louise by 23% vs. 2019 levels",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "66% of surveyed Lake Louise visitors said the site was too crowded",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Most Moraine Lake shuttle seats can still be booked 48 hours in advance",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Alpine Departure shuttles that ran early morning will end in 2027 to protect wildlife",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bookable parking system could be ready as early as 2029",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Reservation system for Lake Louise parking considered for May 15 to Thanksgiving period",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Alberta's new electoral maps face second legal challenge",
+   "summary": "A second legal challenge has been filed against Alberta's redrawn electoral maps. Advocacy organization Public Interest Alberta and 12 co-applicants argue the new maps violate Charter rights guaranteeing fair electoral representation, particularly for urban voters, and give an unfair advantage to the UCP government.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Emma Zhao",
+     "title": "Alberta’s new electoral maps face 2nd legal challenge",
+     "link": "https://www.cbc.ca/news/canada/edmonton/alberta-electoral-maps-court-challenge-9.7451890?cmp=rss",
+     "angle": "Frames the challenge around unfair advantage to the UCP government.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5524950b-bc13-4805-a64e-32ce8849effb,1796689538276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Second legal challenge to Alberta's new electoral maps.",
+      "claims": [],
+      "loaded": [
+       "controversy"
+      ],
+      "sources": [
+       {
+        "name": "Public Interest Alberta",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Bradley Lafortune",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Orlagh O'Kelly",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Duane Bratt",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Alberta justice minister's office",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Chris Spearman",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Public Interest Alberta and co-applicants",
+       "Alberta UCP government"
+      ],
+      "lead_with": "A second legal challenge filed against Alberta's redrawn electoral maps.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Public Interest Alberta": 0,
+       "Government of Alberta": -0.67
+      },
+      "tilt_rel": {
+       "Public Interest Alberta": 0.0,
+       "Government of Alberta": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Second legal challenge filed against Alberta’s redrawn electoral maps",
+     "link": "https://calgary.citynews.ca/2026/12/07/second-legal-challenge-filed-against-albertas-redrawn-electoral-maps/",
+     "angle": "Details the Charter-based arguments about urban voter representation.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Second legal challenge against Alberta's controversial electoral maps.",
+      "claims": [],
+      "loaded": [
+       "controversial"
+      ],
+      "sources": [
+       {
+        "name": "Public Interest Alberta",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Public Interest Alberta and co-applicants"
+      ],
+      "lead_with": "A second legal challenge filed against Alberta's redrawn electoral maps.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Public Interest Alberta": 1.33,
+       "Government of Alberta": -1.67
+      },
+      "tilt_rel": {
+       "Public Interest Alberta": 1.5,
+       "Government of Alberta": -1.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "2nd legal challenge filed against Alberta’s redrawn electoral maps",
+     "link": "https://www.ctvnews.ca/edmonton/alberta-legislature/article/2nd-legal-challenge-filed-against-albertas-redrawn-electoral-maps/",
+     "angle": "Brief wire-service account of the filing.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/3EVBC3BNTNAA7OWRDONPGQ6H6A.png?auth=3457745f61dbc74b166b7b5d4c63671f6b97c8b0326e2f78eb2c90f3a4bb3cc2&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Second legal challenge against Alberta's controversial electoral maps.",
+      "claims": [],
+      "loaded": [
+       "controversial"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "A second legal challenge filed against Alberta's redrawn electoral maps.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 4,
+      "left_out": [
+       "Public Interest Alberta filed the challenge with 12 co-applicants.",
+       "Challenge argues new maps violate Charter rights to fair representation.",
+       "Maps particularly disadvantage urban voters."
+      ],
+      "tilt": {
+       "Public Interest Alberta": -0.67,
+       "Government of Alberta": 0
+      },
+      "tilt_rel": {
+       "Public Interest Alberta": -1.5,
+       "Government of Alberta": 1.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "A second legal challenge filed against Alberta's redrawn electoral maps.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 4,
+     "left_out": [],
+     "tilt": {
+      "Public Interest Alberta": 0.83,
+      "Government of Alberta": -1.17
+     },
+     "tilt_rel": {
+      "Public Interest Alberta": 0.5,
+      "Government of Alberta": -0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Maps give unfair advantage to UCP government.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP filed a similar challenge days earlier.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Boundary legislation received royal assent Dec. 3.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Two new ridings added, bringing total to 91.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lethbridge and Calgary boundary changes met with controversy.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Eight constituencies highlighted in PIA's filing.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Co-applicants range in age from 17 to 76.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lafortune is former chief of staff to NDP minister.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Province confident new boundaries provide effective representation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Boundaries resulted from deliberation including independent commission.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "First hearing scheduled for Friday in Edmonton.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "General election set for Oct. 18, 2027.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Public Interest Alberta and co-applicants",
+     "Alberta UCP government"
+    ],
+    "field_tilt": {
+     "Public Interest Alberta": 0.22,
+     "Government of Alberta": -0.78
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Health",
+   "headline": "Surgery wait times grow across Alberta, report finds",
+   "summary": "A new report estimates more than 122,000 Albertans waited longer than recommended for surgery in 2025-26, putting the province above the national average.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Hannah Lepine, Alesia Fieldberg",
+     "title": "‘Just unbearable’: Albertans waiting in pain as surgery wait times grow",
+     "link": "https://www.ctvnews.ca/calgary/article/reports-find-38-of-alberta-surgeries-exceed-recommended-wait-times/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4D2HZLGNHJGF7A5SBJXEVMKEAE.jpg?auth=e5dc32892b26b53e7e0e57a860d6d1cc16302a52a689d1095b6bffb4e2cc2845&smart=true&width=1636&height=920",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Avian flu outbreak linked to poultry show puts Alberta farmers on alert",
+   "summary": "An avian influenza outbreak tied to a poultry show in Saskatchewan has put producers across Alberta on alert, with 15 farms placed in quarantine. The quarantined farms are not commercial operations.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Nadeer Hashmi",
+     "title": "Alberta poultry farmers on edge after avian flu outbreak linked to national poultry show",
+     "link": "https://www.cbc.ca/news/canada/edmonton/avian-influenza-alberta-9.7449269?cmp=rss",
+     "angle": "Focuses on Alberta producers and the connection to the Saskatchewan poultry show.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/7b5f1745-54fe-4f56-b785-6d3de2bb6353,1796447047376/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C264%2C4994%2C2809%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Alberta poultry farmers on edge after show-linked outbreak.",
+      "claims": [],
+      "loaded": [
+       "on edge"
+      ],
+      "sources": [
+       {
+        "name": "Canadian Food Inspection Agency",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Susan Schafers",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Rob McCulloch",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dr. Hussein Keshwani",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Guillaume Lhermie",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Producers across Alberta are on alert.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Grippe aviaire : 15 fermes mises en quarantaine en Alberta",
+     "link": "https://ici.radio-canada.ca/article/info/2305533/eclosion-virus-volaille-alberta-salon-avicole",
+     "angle": "French-language coverage reporting the 15 quarantined farms.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/poussins-ferme-avicole-parkland-alberta.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "15 Alberta farms quarantined after poultry show outbreak.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Canadian Food Inspection Agency",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Susan Schafers",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Rob McCulloch",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Dr. Hussein Keshwani",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Guillaume Lhermie",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "15 Alberta farms/premises are under quarantine for avian influenza.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "An avian influenza outbreak is linked to a poultry show in Saskatchewan.",
+     "lead_agree": 0,
+     "lead_of": 2,
+     "shared": 14,
+     "left_out": [
+      "The Canadian National Poultry Show was held Nov. 7 in Moose Jaw, Sask.",
+      "About 2,100 birds impacted across Alberta, Saskatchewan and Manitoba.",
+      "CFIA implemented primary control zones in Red Deer, Lacombe, Vulcan, Vermilion River counties.",
+      "Susan Schafers is a Parkland County farmer raising about 70,000 birds.",
+      "Schafers calls losing a herd devastating.",
+      "Cases traced to a poultry show rather than wild birds alone.",
+      "Non-commercial flocks defined as under 300 domestic birds.",
+      "Rob McCulloch, show organizer, said breeders euthanized 500-700 birds; he culled 40.",
+      "Dr. Hussein Keshwani is Alberta's chief provincial veterinarian.",
+      "No avian influenza vaccines licensed for poultry in Canada.",
+      "Guillaume Lhermie is a U Calgary veterinary medicine professor."
+     ]
+    },
+    "only": [
+     {
+      "fact": "Producers across Alberta are on alert.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "21 domestic poultry flocks infected in Alberta this year; 26 last year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Commercial farms in control zones face added permitting/testing burden.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Progressive Tory Party to hold leadership race as Lukaszuk considers run",
+   "summary": "Alberta's Progressive Tory Party says members will choose a new leader in 2027. Former cabinet minister Peter Guthrie, the party's sole legislature member, stepped down as leader over the weekend and announced he won't seek re-election. Thomas Lukaszuk, who rose to prominence through the Forever Canadian campaign, is considering a run.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Alex Boyd",
+     "title": "As Lukaszuk considers Progressive Tory Party, is Alberta ready for a third option?",
+     "link": "https://www.cbc.ca/news/canada/calgary/lukaszuk-considers-progressive-tory-party-is-alberta-third-option-9.7451709?cmp=rss",
+     "angle": "Explores Lukaszuk's political background and the case for a third-party option in Alberta.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d31fd73b-fdf3-4a60-8765-794da9c4fe6c,1796683867026/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C778%2C437%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "Lukaszuk's potential move to lead Progressive Tories",
+      "claims": [
+       "Alberta politics have become increasingly polarized between UCP and NDP",
+       "Any new party would face monumental challenge finding candidates and building associations",
+       "Lukaszuk might have advantage given name recognition from Forever Canadian"
+      ],
+      "loaded": [
+       "upstart",
+       "Lukaszuk-shaped hole",
+       "monumental challenge"
+      ],
+      "sources": [
+       {
+        "name": "Thomas Lukaszuk",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Peter Guthrie",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Jared Wesley",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Alberta Progressive Tory Party",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Progressive Tory Party / Peter Guthrie"
+      ],
+      "lead_with": "Thomas Lukaszuk is considering a run for leader",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 6,
+      "left_out": [
+       "Alberta's Progressive Tory Party says members will choose a new leader in 2027",
+       "Guthrie announced he won't seek re-election",
+       "Thomas Lukaszuk is considering a run for leader",
+       "Next provincial election set for October 18, 2027"
+      ],
+      "tilt": {
+       "Progressive Conservative Party of Alberta": 0,
+       "United Conservative Party": 0.46
+      },
+      "tilt_rel": {
+       "Progressive Conservative Party of Alberta": 1.38,
+       "United Conservative Party": -1.38
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Alberta's Progressive Tories to hold leadership race in 2027, Lukaszuk considers run",
+     "link": "https://www.ctvnews.ca/calgary/article/albertas-progressive-tories-to-hold-leadership-race-in-2027-lukaszuk-considers-run/",
+     "angle": "Reports the timeline for the leadership race.",
+     "also_in": [
+      "CityNews",
+      "Global News"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/45MTOAKPSXWGQD7VOOOLRVRUEI.jpg?auth=6a097b3ad50abd6768bf700b4f91143f4374bd44aca864aae96024e76de58e4a&smart=true&width=1400&height=809",
+     "image_credit": "Adrian Wyld",
+     "coverage": {
+      "kind": "news",
+      "lead": "Leadership race in 2027; Lukaszuk considering run",
+      "claims": [],
+      "loaded": [
+       "upstart"
+      ],
+      "sources": [
+       {
+        "name": "Alberta Progressive Tory Party",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Progressive Tory Party / Peter Guthrie"
+      ],
+      "lead_with": "Alberta's Progressive Tory Party says members will choose a new leader in 2027",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 10,
+      "left_out": [
+       "Guthrie announced he won't seek re-election",
+       "Lukaszuk rose to prominence through the Forever Canadian campaign",
+       "Guthrie was a minister in Premier Danielle Smith's cabinet",
+       "Guthrie was removed from UCP caucus after criticizing government procurement practices",
+       "Guthrie rebranded the Alberta Party as the Progressive Tory Party",
+       "Guthrie said Alberta needs a 'principled conservative movement'",
+       "Lukaszuk said he is taking the holiday break to consider running",
+       "Lukaszuk said vast majority of Alberta voters unhappy with UCP and NDP",
+       "Lukaszuk said there is room for a third alternative and it's good for democracy",
+       "Next provincial election set for October 18, 2027"
+      ],
+      "tilt": {
+       "Progressive Conservative Party of Alberta": -1.92,
+       "United Conservative Party": 1.96
+      },
+      "tilt_rel": {
+       "Progressive Conservative Party of Alberta": -0.5,
+       "United Conservative Party": 0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Peter Guthrie démissionne de la tête du Parti progressiste tory de l’Alberta",
+     "link": "https://ici.radio-canada.ca/article/info/2305467/demission-politique-albertaine-parti-progressiste-tory",
+     "angle": "French-language coverage of Guthrie's resignation as leader.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/peter-guthrie-63691.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Guthrie resigns as Progressive Tory leader",
+      "claims": [],
+      "loaded": [
+       "démission surprise"
+      ],
+      "sources": [
+       {
+        "name": "Peter Guthrie",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Lori Williams",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Naheed Nenshi",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Thomas Lukaszuk",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Progressive Tory Party / Peter Guthrie",
+       "United Conservative Party / Danielle Smith government"
+      ],
+      "lead_with": "Peter Guthrie, party's sole legislature member, stepped down as leader over the weekend",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 10,
+      "left_out": [
+       "Alberta's Progressive Tory Party says members will choose a new leader in 2027",
+       "Thomas Lukaszuk is considering a run for leader",
+       "Lukaszuk rose to prominence through the Forever Canadian campaign",
+       "Guthrie rebranded the Alberta Party as the Progressive Tory Party",
+       "Guthrie said Alberta needs a 'principled conservative movement'",
+       "Lukaszuk said he is taking the holiday break to consider running",
+       "Lukaszuk said vast majority of Alberta voters unhappy with UCP and NDP",
+       "Lukaszuk said there is room for a third alternative and it's good for democracy"
+      ],
+      "tilt": {
+       "Progressive Conservative Party of Alberta": -2.92,
+       "United Conservative Party": 2.96
+      },
+      "tilt_rel": {
+       "Progressive Conservative Party of Alberta": -1.75,
+       "United Conservative Party": 1.75
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Ex-cabinet minister Guthrie resigns as Progressive Tory leader",
+     "link": "https://edmontonjournal.com/news/alberta-politics/mark-guthrie-resigns-progressive-tory-leader/",
+     "angle": "Notes Guthrie will remain an MLA until the end of his term.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/20260217DB015.EJ_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Guthrie resigns as Progressive Tory leader",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Peter Guthrie, party's sole legislature member, stepped down as leader over the weekend",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 12,
+      "left_out": [
+       "Alberta's Progressive Tory Party says members will choose a new leader in 2027",
+       "Guthrie announced he won't seek re-election",
+       "Thomas Lukaszuk is considering a run for leader",
+       "Lukaszuk rose to prominence through the Forever Canadian campaign",
+       "Guthrie was a minister in Premier Danielle Smith's cabinet",
+       "Guthrie was removed from UCP caucus after criticizing government procurement practices",
+       "Guthrie rebranded the Alberta Party as the Progressive Tory Party",
+       "Guthrie said Alberta needs a 'principled conservative movement'",
+       "Lukaszuk said he is taking the holiday break to consider running",
+       "Lukaszuk said vast majority of Alberta voters unhappy with UCP and NDP",
+       "Lukaszuk said there is room for a third alternative and it's good for democracy",
+       "Next provincial election set for October 18, 2027"
+      ],
+      "tilt": {
+       "Progressive Conservative Party of Alberta": -2.92,
+       "United Conservative Party": 2.96
+      },
+      "tilt_rel": {
+       "Progressive Conservative Party of Alberta": -1.75,
+       "United Conservative Party": 1.75
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Alberta's Progressive Tories to hold leadership race in 2027, Lukaszuk considers run (Alberta)",
+     "link": "https://www.castanet.net/news/Alberta/640365/Alberta-s-Progressive-Tories-to-hold-leadership-race-in-2027-Lukaszuk-considers-run",
+     "angle": "Wire-service account combining Guthrie's departure and the leadership race.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Leadership race in 2027; Lukaszuk considering run",
+      "claims": [],
+      "loaded": [
+       "upstart",
+       "high-profile"
+      ],
+      "sources": [
+       {
+        "name": "Alberta Progressive Tory Party",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Peter Guthrie",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Thomas Lukaszuk",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Chris Kish",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Progressive Tory Party / Peter Guthrie"
+      ],
+      "lead_with": "Alberta's Progressive Tory Party says members will choose a new leader in 2027",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Progressive Conservative Party of Alberta": 0.58,
+       "United Conservative Party": -0.54
+      },
+      "tilt_rel": {
+       "Progressive Conservative Party of Alberta": 2.62,
+       "United Conservative Party": -2.62
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Alberta's Progressive Tory Party says members will choose a new leader in 2027",
+     "lead_agree": 2,
+     "lead_of": 5,
+     "shared": 12,
+     "left_out": [
+      "Guthrie was a minister in Premier Danielle Smith's cabinet",
+      "Guthrie was removed from UCP caucus after criticizing government procurement practices",
+      "Guthrie rebranded the Alberta Party as the Progressive Tory Party",
+      "Guthrie said Alberta needs a 'principled conservative movement'",
+      "Lukaszuk said he is taking the holiday break to consider running",
+      "Lukaszuk said vast majority of Alberta voters unhappy with UCP and NDP",
+      "Lukaszuk said there is room for a third alternative and it's good for democracy",
+      "Next provincial election set for October 18, 2027"
+     ],
+     "tilt": {
+      "Progressive Conservative Party of Alberta": -0.92,
+      "United Conservative Party": 0.96
+     },
+     "tilt_rel": {
+      "Progressive Conservative Party of Alberta": 0.6,
+      "United Conservative Party": -0.6
+     }
+    },
+    "only": [
+     {
+      "fact": "Peter Guthrie, party's sole legislature member, stepped down as leader over the weekend",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Party executive members reached out to Lukaszuk before Guthrie stepped down",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Party said new leader will be chosen in the new year",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Alberta PC Party held power for 44 straight years",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Rachel Notley's NDP broke the PC streak in 2015",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Jason Kenney forged the UCP, which moved further right under Smith",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Alberta politics increasingly polarized between UCP and NDP",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Jared Wesley is a political scientist at the University of Alberta",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wesley said UCP-NDP polarization may open room for a third party",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "New party would face challenges finding candidates and building associations",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lukaszuk has name recognition from Forever Canadian campaign",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lukaszuk can be polarizing given his long political history",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lukaszuk cannot legally use Forever Canadian money or data for political venture",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Alberta Party got roughly nine per cent of vote in 2019",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wesley said both UCP and NDP face major challenges",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Smith's party still rattled by separatist debate",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nenshi has struggled to resonate with broader public",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wesley said neither Smith nor Nenshi have glowing popularity numbers",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Guthrie resigned from Smith's cabinet in February 2025",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Guthrie was banned from UCP caucus over health-care contracting positions",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Guthrie said he didn't intend to lead another party when he left cabinet",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Lori Williams is a political scientist at Mount Royal University",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Williams said the resignation surprised many",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Williams speculated Guthrie realized a third path would be difficult",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Williams said Guthrie's departure is a huge loss for the party",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Guthrie said his role as MLA is temporary but his principles are not",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Naheed Nenshi praised Guthrie's integrity and work in the legislature",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Nenshi said Guthrie was the only UCP member to stand up to Smith",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Lukaszuk paid tribute to Guthrie's integrity and leadership",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Guthrie will remain an MLA until end of his term",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Guthrie's move was planned with the board for leadership transition",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Party said it has growing network of constituency associations and momentum",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Guthrie said he still believes Alberta needs principled conservative alternative",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Guthrie said it's time to hand reins to someone for next phase",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Lukaszuk led Forever Canadian campaign against Alberta separatists",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "About 75 per cent of voters chose Alberta to stay in Canada",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Lukaszuk said many Albertans feel politically homeless",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Lukaszuk said both parties try to prove which is more crooked",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Lukaszuk said Guthrie did a phenomenal job building the party",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Tory Party has candidates nominated and associations in about half of ridings",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Lukaszuk said he stood up biggest campaign in province history in 90 days",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Forever Canadian had 18,000 volunteers and nearly 440,000 valid signatures",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Lukaszuk said he'll only run if he can have positive impact",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Tory Party had nominated five candidates as of Monday",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Five nominated candidates thanked Guthrie for his leadership",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Chris Kish is Leduc-Beaumont candidate who wrote tribute to Guthrie",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Candidates didn't respond on whether they'd endorse Lukaszuk",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Guthrie represented Airdrie-Cochrane in Alberta legislature",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Guthrie was former provincial minister of Infrastructure",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Progressive Tory Party / Peter Guthrie",
+     "United Conservative Party / Danielle Smith government"
+    ],
+    "field_tilt": {
+     "United Conservative Party": 1.56,
+     "Progressive Conservative Party of Alberta": -1.44
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Education",
+   "headline": "Alberta education ministry investigates Okotoks private school",
+   "summary": "Provincial education officials are probing operations at a highly-ranked Okotoks private school over several allegations, including that the school used certified teachers' names to issue high school credits without their knowledge or consent.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Joel Dryden",
+     "title": "Alberta’s education ministry launches investigation into Okotoks private school",
+     "link": "https://www.cbc.ca/news/canada/calgary/edison-school-investigation-9.7448383?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5eb5f69e-5d31-439c-b3c0-8e049d4fa2f8,1796418945127/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Alberta's review of third-trimester abortions draws questions from health experts",
+   "summary": "Some health experts say third-trimester abortions are so rare in Alberta that they question why the provincial government wants to look into the practice.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Emma Zhao",
+     "title": "Alberta's look into third-trimester abortions sparks questions from health experts, advocate",
+     "link": "https://www.cbc.ca/news/canada/edmonton/alberta-government-third-trimester-abortions-9.7450276?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/26d36d16-733e-40c7-aae8-1757e264b874,1782882252548/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C25%2C2048%2C1152%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Alberta sets record for electric vehicle sales in September",
+   "summary": "A record number of electric vehicles were sold in Alberta in September, driven by high gas prices, more affordable models and the federal government's decision to maintain EV incentives through 2027.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Ina Sidhu",
+     "title": "Alberta, where pickup trucks dominate, set a record for EV sales in September",
+     "link": "https://www.cbc.ca/news/canada/calgary/sidhu-alberta-seeing-record-electric-vehicle-sales-9.7448639?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/eeabd92f-e871-4ed7-ae39-1df02eef8810,1796676966450/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C298%2C5793%2C3258%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Alberta offers ID cards with health number for children under 14",
+   "summary": "The Alberta government has expanded access to new identification cards for children under 14, allowing parents and guardians to apply for an optional card with an integrated personal health number. Where applicable, a Canadian citizenship marker will also appear on the card.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Alberta families can get ID cards with personal health number for children under 14",
+     "link": "https://calgary.citynews.ca/2026/12/07/alberta-families-can-get-id-cards-with-personal-health-number-for-children-under-14/",
+     "angle": "Explains the full details of the card, including the citizenship marker.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Alberta families can get ID cards with health number.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Government of Alberta",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Alberta government expanded access to new ID cards for children under 14.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Brittany Ekelund",
+     "title": "Alberta offering free IDs for kids",
+     "link": "https://www.ctvnews.ca/edmonton/article/alberta-offering-free-ids-for-kids/",
+     "angle": "Notes the cards are being soft-launched and are free.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LOMH7LVVBSSQTYDX46U57BTSNM.jpg?auth=a94b6d99f2eb38693f40b580d0c1a15217499d8c6efe01f4cb3f07c8e4b3afd1&smart=true&width=1400&height=974",
+     "image_credit": "JASON FRANSON",
+     "coverage": {
+      "kind": "news",
+      "lead": "Alberta offering free IDs for kids.",
+      "claims": [
+       "The province is soft-launching integrated ID cards for kids."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Alberta government expanded access to new ID cards for children under 14.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Alberta government expanded access to new ID cards for children under 14.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Parents and guardians can apply for an optional card with integrated personal health number.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "A Canadian citizenship marker will appear on the card where applicable.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "The province says having all information in one place will make something easier.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "The province is soft-launching the integrated ID cards.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The expansion occurred on Monday.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The ID cards are free.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "NDP leader Nenshi considering two Calgary ridings for 2027 election",
+   "summary": "Alberta NDP leader Naheed Nenshi is considering two Calgary ridings for the 2027 provincial election.",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Alberta NDP leader Naheed Nenshi considering two Calgary ridings for 2027 election",
+     "link": "https://edmontonjournal.com/news/alberta-politics/alberta-ndp-leader-naheed-nenshi-considering-two-calgary-ridings-for-2027-election/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/sb1_2655.ej_.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Alberta's rules for radioactive oil and gas waste under scrutiny",
+   "summary": "Alberta's regulations governing radioactive waste from oil and gas operations are facing criticism.",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Alberta’s rules for radioactive oil and gas waste under fire",
+     "link": "https://edmontonjournal.com/business/alberta-radioactive-oil-gas-waste-normtek-secure/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/alberta-oilsands-1_305652559.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Former Red Deer mayor calls for e-bike, e-scooter legislation after being struck",
+   "summary": "A former Red Deer mayor is calling for more legislation around e-bikes and e-scooters after being struck while walking.",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Former Red Deer mayor calls for more e-bike, e-scooter legislation after being struck while walking",
+     "link": "https://edmontonjournal.com/news/former-red-deer-may-ken-johnston-ebikes-escooters/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/img_0015_306634597.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Advocate says Alberta's new accessibility act isn't helping those who need it most",
+   "summary": "Alberta's NDP has developed an Accessible Alberta Act aimed at giving people with disabilities a stronger voice in shaping accessibility standards. An Alberta advocate says the act isn't providing the support those with disabilities need most.",
+   "articles": [
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "Susan Zielinski",
+     "title": "‘They need real support’: Alberta advocate believes new ADAP isn’t helping those who need it most",
+     "link": "https://reddeeradvocate.com/2026/12/07/they-need-real-support-alberta-advocate-believes-new-adap-isnt-helping-those-who-need-it-most/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

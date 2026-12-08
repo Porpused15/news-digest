@@ -1,0 +1,1083 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "london",
+ "name": "London & Southwestern Ontario",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Two dead in early morning fire at London townhouse complex",
+   "summary": "Two people died in a fire at a townhouse complex on Briarhill Avenue in northeast London that broke out just after 4 a.m. on Sunday, December 6. London police are investigating the cause.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Matthew Trevithick",
+     "title": "2 dead in early morning fire at northeast London townhouse complex",
+     "link": "https://www.cbc.ca/news/canada/london/briarhill-ave-fire-9.7450775?cmp=rss",
+     "angle": "Details the time of the fire and its location on the second floor of a unit at 305 Briarhill Ave.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/627e7ae1-a1bc-437f-a1ea-e6143f343606,1796660661741/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Two dead in early morning townhouse fire.",
+      "claims": [],
+      "loaded": [
+       "tragic fire",
+       "heartbreaking"
+      ],
+      "sources": [
+       {
+        "name": "Lori Hamer",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Will Laurie",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Leah Mulat",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jim Demetrio",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "London Police Service",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Ontario Fire Marshal's Office",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Two people died in a fire at a townhouse complex in northeast London.",
+      "lead_agree": 2,
+      "lead_of": 4,
+      "shared": 1,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Melanie Kentner",
+     "title": "Two London residents die after fire",
+     "link": "https://www.ctvnews.ca/london/article/two-london-residents-die-after-fire/",
+     "angle": "Confirms the London Fire Department identified two deaths.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/AMKWGGOGGVGIZJLKGFQLWGJSVU.jpeg?auth=a6fec79e63557e83cae059280f4b092ce57aea432e8871095b3fdb78ca0eb395&smart=true&width=5712&height=4284",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Two London residents die after fire.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "London Fire Department",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Two people died in a fire at a townhouse complex in northeast London.",
+      "lead_agree": 2,
+      "lead_of": 4,
+      "shared": 3,
+      "left_out": [
+       "The fire broke out just after 4 a.m. on Sunday, December 6.",
+       "The fire was at 305 Briarhill Avenue in northeast London."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Brent Lale",
+     "title": "Two people with life-threatening injuries after fire in northeast London",
+     "link": "https://www.ctvnews.ca/london/article/two-people-with-life-threatening-injuries-after-fire-in-northeast-london/",
+     "angle": "Reports that two people were sent to hospital with life-threatening injuries.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4DKT3KUHMJGOJN23PLVXDOLM2M.jpeg?auth=00075abcee9253d78fadbb3ff60e616946cb42e2b7906fceb69a95e529297274&smart=true&width=4032&height=3024",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Two people hospitalized with life-threatening injuries after fire.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Two people were sent to hospital with life-threatening injuries.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 3,
+      "left_out": [
+       "The fire broke out just after 4 a.m. on Sunday, December 6.",
+       "The fire was at 305 Briarhill Avenue in northeast London."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Aaron D'Andrea",
+     "title": "London, Ont. police investigating after 2 dead in apartment fire",
+     "link": "https://globalnews.ca/news/12182033/briarhill-avenue-london-fire/",
+     "angle": "Notes police are investigating and gives the date of the fire as December 6.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/09/5af1cdad92e681f9eb2977bb9293b50e057063c9bf0a4fc87e7e8737a67f5910.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Police investigating after two dead in apartment fire.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "London Police Service",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Two people died in a fire at a townhouse complex in northeast London.",
+      "lead_agree": 2,
+      "lead_of": 4,
+      "shared": 1,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "Witnesses recall raging townhouse blaze that killed two: ‘It’s tragic’",
+     "link": "https://lfpress.com/news/london-fire-chief-details-blaze-that-killed-two-people-as-probe-continues/",
+     "angle": "Includes witness accounts of the blaze.",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/ldn20261207gr_002.lf_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Witnesses recall raging townhouse blaze that killed two.",
+      "claims": [],
+      "loaded": [
+       "raging"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Witnesses recalled a raging townhouse blaze that killed two.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 3,
+      "left_out": [
+       "The fire broke out just after 4 a.m. on Sunday, December 6.",
+       "The fire was at 305 Briarhill Avenue in northeast London."
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Two people died in a fire at a townhouse complex in northeast London.",
+     "lead_agree": 3,
+     "lead_of": 5,
+     "shared": 3,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "London police are investigating the cause of the fire.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The Ontario Fire Marshal's office is leading the investigation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Firefighters found heavy flames and smoke on the second floor of a unit.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Crews performed life-saving measures; victims were transferred to hospital and later died.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "One victim died shortly after transport; the other died after being transported to Hamilton.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A third person was taken to hospital for smoke inhalation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Roughly 30 firefighters were on scene battling the blaze.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Neighbour Will Laurie was woken by popping sounds around 4 a.m.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Laurie grabbed his wife and dogs and evacuated his home.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Laurie saw flames in the living room before fire spread to the upper floor.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Neighbour Leah Mulat initially mistook the fire for a vehicle break-in.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Mulat's Ring camera showed the unit engulfed by 4:09 a.m.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "London Fire Chief Lori Hamer could not provide a damage estimate or cause.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hamer could not confirm whether smoke detectors were working in the unit.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Investigators remained at the complex late Monday morning.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "London police Major Crime Section is investigating the incident.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hamer urged people to check smoke alarms and have fire escape plans.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "London Fire Department confirmed two people died after the fire.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Two people were sent to hospital with life-threatening injuries.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The building is described as an apartment building by Global News.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Witnesses recalled a raging townhouse blaze that killed two.",
+      "outlets": [
+       "London Free Press"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Strong winds leave thousands across Simcoe County without power",
+   "summary": "High winds on Sunday night and Monday morning downed trees and power lines across Simcoe County, leaving thousands of people without electricity.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Moosa Imran",
+     "title": "Strong winds leave thousands across Simcoe County without power",
+     "link": "https://www.ctvnews.ca/barrie/article/strong-winds-leave-thousands-across-simcoe-county-without-power/",
+     "angle": "Cites Hydro One outage maps showing widespread power loss across the region.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/ZD5LTSBGUVKSATU3IALOSKLMQA.jpg?auth=6c7ca5f20e39f48a6ebae85664b9aeb848dec93db2229b5dd77707a9327c5ff1&smart=true&width=620&height=349",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Scott Miller",
+     "title": "High winds spark power outages across the region",
+     "link": "https://www.ctvnews.ca/london/article/high-winds-spark-power-outages-across-the-region/",
+     "angle": "Notes that downed trees and power lines caused the outages.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/HXFRDDF7HRHFRBHIDVBG4VMBL4.png?auth=9cf215b1624c7b170bde6fc8fe3a2d039cd932e245ce2d9df2eb8276d2d3a18c&smart=true&width=647&height=370",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "barrie",
+    "london"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "New London supportive housing building sits empty awaiting provincial funds",
+   "summary": "A new highly supportive housing building in London, Ont., has been completed and is nearly ready for residents, but the head of Indwell says it will sit empty until the Ontario government provides the necessary operating funds.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jack Sutton",
+     "title": "New supportive housing building to sit empty while Indwell waits on provincial funds",
+     "link": "https://www.cbc.ca/news/canada/london/new-supportive-housing-building-to-sit-empty-while-indwell-waits-on-provincial-funds-9.7451179?cmp=rss",
+     "angle": "Reports Indwell's warning that the building will remain empty without provincial operating funds.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7556442,1749498611000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C327%2C4032%2C2268%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "New supportive housing building to sit empty while Indwell waits.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jeff Neven, Indwell CEO",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Rob Flack, Minister of Municipal Affairs and Housing",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Terrence Kernaghan, NDP MPP for London-North-Centre",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Indwell",
+       "Ontario government"
+      ],
+      "lead_with": "The building will sit empty until the Ontario government provides operating funds.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Indwell": 0.5,
+       "Government of Ontario": -0.49
+      },
+      "tilt_rel": {
+       "Indwell": -1.0,
+       "Government of Ontario": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "Money woes hinder London affordable housing project, supportive housing complex",
+     "link": "https://lfpress.com/news/london-city-hall/money-woes-hinder-london-affordable-housing-project-supportive-housing-complex/",
+     "angle": "Covers broader money woes affecting affordable and supportive housing projects in London.",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/ldn20261204gr_009.lf_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Money woes hinder London affordable housing project.",
+      "claims": [
+       "Money woes are hindering a London affordable housing project and supportive housing complex."
+      ],
+      "loaded": [
+       "woes"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The building will sit empty until the Ontario government provides operating funds.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Indwell": 1.5,
+       "Government of Ontario": -1.49
+      },
+      "tilt_rel": {
+       "Indwell": 1.0,
+       "Government of Ontario": -1.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "The building will sit empty until the Ontario government provides operating funds.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Indwell": 1.0,
+      "Government of Ontario": -0.99
+     },
+     "tilt_rel": {
+      "Indwell": 0.0,
+      "Government of Ontario": 0.0
+     }
+    },
+    "only": [
+     {
+      "fact": "A new highly supportive housing building in London, Ont. is completed and nearly ready.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The building will sit empty until the Ontario government provides operating funds.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Indwell has been raising the need for operating funds since 2023.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The building was created by retrofitting the old War Memorial Children's Hospital.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The funding request made it into the provincial budget in March.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Two London projects, including this one, did not make it into the funding envelope.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Coves Landing building was completed in spring and operating on donated funds expiring year-end.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The two buildings represent nearly 100 supportive housing units.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Londoners contributed $12.5 million toward the buildings.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The largest portion of funding comes from the Ontario Ministry of Health, about $3 million per year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Aligning capital funding with operational funding is a challenge across the sector.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "It takes about four months to hire necessary staff.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP MPP Terrence Kernaghan questioned the government over missing funding on November 30.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Minister Rob Flack said the province is continuing to invest in supportive housing.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Flack said the province did not have advance notice when operating was needed.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Indwell and Flack are having 'good conversations' according to Neven.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Indwell is working to find a solution before December 31.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Indwell",
+     "Ontario government"
+    ],
+    "field_tilt": {
+     "Indwell": 1.0,
+     "Government of Ontario": -0.99
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "London's bus rapid transit could launch with some gaps",
+   "summary": "London's bus rapid transit system is slated to start its first of two routes in less than a year, but it could begin service without some key elements, CBC News reports.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Andrew Lupton",
+     "title": "Bus Rapid Transit integration could start with some gaps",
+     "link": "https://www.cbc.ca/news/canada/london/brt-implementation-9.7446942?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/9a7a5c27-45d6-432c-95a8-8c651510a315,1796409149159/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C524%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "DNA profile used to solve 59-year-old murder cold case, London police say",
+   "summary": "London police say the Jacquelin (Jackie) Dunleavy murder could not have been solved without modern developments in Forensic Investigative Genealogy. A detective detailed how a DNA profile was used to identify the person responsible.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Bryan Bicknell",
+     "title": "‘I’m positive that he was the person responsible’: London Police Detective details how DNA profile was used to solve 59-year-old cold case",
+     "link": "https://www.ctvnews.ca/london/article/im-positive-that-he-was-the-person-responsible-london-police-detective-details-how-dna-profile-was-used-to-solve-59-year-old-cold-case/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/UGB3XMAE25E53G3AWPLPT3NGAA.jpg?auth=3b4f32ea6ed9eaaa8acb3c8baef2ec1b4f3b0753d538b0d552b6700d26555d15&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Committee wants to green light at least 10 more red light cameras in London",
+   "summary": "A report recommending an extension of the contract for operating and maintaining London's network of 25 red light enforcement cameras sparked a call for at least 10 more intersections to be added to the road safety initiative.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Daryl Newcombe",
+     "title": "Committee wants to green light at least 10 more red light cameras in London",
+     "link": "https://www.ctvnews.ca/london/article/committee-wants-to-green-light-at-least-10-more-red-light-cameras-in-london/",
+     "angle": "Details the contract extension report and the specific call for at least 10 more camera intersections.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/WIOOSTYDKNERXCADGTSHGDSNLA.png?auth=fd4b3c321b294b70d89e27a6c7b43eb1c7bb7e71548d5fde3e3295de166e30cc&smart=true&width=1684&height=942",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Committee wants to add at least 10 more red light cameras.",
+      "claims": [
+       "Even more intersections should be added to the road safety initiative."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The report sparked a call for at least 10 more intersections to be added.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "London City Council": 1.0,
+       "Critics of red light camera expansion": -1.0
+      },
+      "tilt_rel": {
+       "London City Council": 0.5,
+       "Critics of red light camera expansion": -0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "City politicians start push for more red light cameras",
+     "link": "https://lfpress.com/news/london-city-hall/city-politicians-start-push-for-more-red-light-cameras/",
+     "angle": "Covers the broader push by city politicians for more red light cameras.",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2023/05/LFP20170905ML03-scaled-e1684359518445.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "City politicians starting a push for more cameras.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "City politicians are starting a push for more red light cameras.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "London City Council": 0.5,
+       "Critics of red light camera expansion": -0.5
+      },
+      "tilt_rel": {
+       "London City Council": -0.5,
+       "Critics of red light camera expansion": 0.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "At least 10 more intersections should be added to the initiative."
+     ],
+     "loaded": [],
+     "lead_with": "The report sparked a call for at least 10 more intersections to be added.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "London City Council": 1.0,
+      "Critics of red light camera expansion": -1.0
+     },
+     "tilt_rel": {
+      "London City Council": 0.25,
+      "Critics of red light camera expansion": -0.25
+     }
+    },
+    "only": [
+     {
+      "fact": "A report recommended extending the contract for operating and maintaining London's red light cameras.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "London's network currently has 25 red light enforcement cameras.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The report sparked a call for at least 10 more intersections to be added.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The cameras are described as a road safety initiative.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "City politicians are starting a push for more red light cameras.",
+      "outlets": [
+       "London Free Press"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "London city committee pushing for more cameras",
+     "Critics of red light camera expansion"
+    ],
+    "field_tilt": {
+     "London City Council": 0.75,
+     "Critics of red light camera expansion": -0.75
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Deputy mayor accuses Kirsten Krose of prematurely launching 2030 mayoral campaign",
+   "summary": "London deputy mayor has accused Kirsten Krose of spamming standing committee agendas to prematurely launch a 2030 mayoral campaign. Krose is defending the intent behind letters she sent to several committees at city hall this month.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Daryl Newcombe",
+     "title": "Deputy mayor accuses Kirsten Krose of spamming committee agendas to prematurely launch 2030 mayoral campaign",
+     "link": "https://www.ctvnews.ca/london/article/deputy-mayor-accuses-kirsten-krose-of-spamming-committee-agendas-to-prematurely-launch-2030-mayoral-campaign/",
+     "angle": "Details the deputy mayor's accusations and Krose's defence of the letters she sent to committees.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/RI3BBGE5AJGIXLVF4HIQYFNQ7U.png?auth=9b474f117bafa94c750e454f3c63a6d58afd9e4d4bd44c3c3f59fd33e7054608&smart=true&width=1661&height=930",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Deputy mayor accuses Krose of spamming committee agendas.",
+      "claims": [
+       "Deputy mayor accused Krose of spamming committee agendas.",
+       "Krose prematurely launched a 2030 mayoral campaign."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "London deputy mayor accused Kirsten Krose of spamming standing committee agendas.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "London Deputy Mayor": 1.5,
+       "Kirsten Krose": -1.5
+      },
+      "tilt_rel": {
+       "London Deputy Mayor": 0.0,
+       "Kirsten Krose": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "Deputy mayor slams letters to council by possible 2030 mayoral hopeful",
+     "link": "https://lfpress.com/news/london-city-hall/deputy-mayor-slams-letters-to-council-by-possible-2030-mayoral-hopeful/",
+     "angle": "Covers the deputy mayor's criticism of the letters from the possible 2030 mayoral hopeful.",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/ldn20261201gr_014.lf_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Deputy mayor slams letters from possible mayoral hopeful.",
+      "claims": [
+       "Deputy mayor slammed letters to council."
+      ],
+      "loaded": [
+       "slams"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "London deputy mayor accused Kirsten Krose of spamming standing committee agendas.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "London Deputy Mayor": 1.5,
+       "Kirsten Krose": -1.5
+      },
+      "tilt_rel": {
+       "London Deputy Mayor": 0.0,
+       "Kirsten Krose": 0.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Deputy mayor accused Krose of spamming standing committee agendas.",
+      "Krose prematurely launched a 2030 mayoral campaign."
+     ],
+     "loaded": [],
+     "lead_with": "London deputy mayor accused Kirsten Krose of spamming standing committee agendas.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "London Deputy Mayor": 1.5,
+      "Kirsten Krose": -1.5
+     },
+     "tilt_rel": {
+      "London Deputy Mayor": 0.0,
+      "Kirsten Krose": 0.0
+     }
+    },
+    "only": [
+     {
+      "fact": "Krose sent letters to several standing committees at city hall this month.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Krose is defending the intent behind the letters she sent.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Krose is described as a possible 2030 mayoral hopeful.",
+      "outlets": [
+       "London Free Press"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Deputy mayor",
+     "Kirsten Krose"
+    ],
+    "field_tilt": {
+     "Kirsten Krose": -1.5,
+     "London Deputy Mayor": 1.5
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Sarnia police warn of door-to-door renovation fraud",
+   "summary": "The Sarnia Police Service is warning the public about door-to-door renovation fraud in the community.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Kate Otterbein",
+     "title": "Sarnia police warning of door-to-door renovation fraud",
+     "link": "https://www.ctvnews.ca/london/article/sarnia-police-warning-of-door-to-door-renovation-fraud/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QPE4ULNDO5G7NKR3BXT6DD7XR4.jpg?auth=2d96758ad53d634559f5c3aeac95fe94494a4bf33ee220cb4a5ae33c0e9108ae&smart=true&width=1080&height=567",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Year-over-year drop in London rents continues, new figures show",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "Year-over-year drop in London rents continues, new figures show",
+     "link": "https://lfpress.com/news/year-over-year-drop-in-london-rents-continues-new-figures-show/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2022/10/rent.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Beware fake London Fire Department calls seeking donations: officials",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "Beware fake London Fire Department phone calls seeking donations: Officials",
+     "link": "https://lfpress.com/news/crime-courts/phony-fire-officials-con-londoners-for-cash/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/08/fire-truck.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Drugs, despair and glimmers of hope on Dundas Street in downtown London",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "Fixing Downtown: Drugs, despair and glimmers of hope on Dundas Street",
+     "link": "https://lfpress.com/news/our-growing-city/fixing-downtown-drugs-despair-and-glimmers-of-hope-on-dundas-street/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/11/ldn20261125gr_018.lf_.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Université Western acquires new property in downtown London",
+   "summary": "Université Western is acquiring a new property five years after buying a building for $7 million in downtown London.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’Université Western pourrait-elle donner un nouveau souffle au centre-ville de London?",
+     "link": "https://ici.radio-canada.ca/article/info/2305565/london-western-terrain-expansion-revitalisation",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/london-universite-western-stationnement-centre-ville.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  }
+ ]
+}

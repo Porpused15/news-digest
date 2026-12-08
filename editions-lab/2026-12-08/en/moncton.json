@@ -1,0 +1,672 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "moncton",
+ "name": "Moncton & Eastern/Northern New Brunswick",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Other public interest",
+   "headline": "Bathurst Volunteer Centre loses charity status amid holiday fundraising push",
+   "summary": "The organization that runs the food bank in Bathurst has lost its registered charity status over unfiled financial reports, meaning it can no longer issue tax receipts for the first time in 41 years. The centre is trying to raise $50,000 for holiday campaigns and plans to prepare more than 600 food boxes for Christmas.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jennifer Sweet",
+     "title": "Bathurst Volunteer Centre loses charity status over unfiled financial reports",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/bathurst-food-bank-charity-status-revoked-9.7448550?cmp=rss",
+     "angle": "Details the charity status loss and the $50,000 fundraising target.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/b038f5f3-8442-4477-ac52-bc7ec55c4916,1796409858602/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C66%2C1111%2C624%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Charity loss over unfiled reports.",
+      "claims": [],
+      "loaded": [
+       "negligent"
+      ],
+      "sources": [
+       {
+        "name": "Michel Godin",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Canada Revenue Agency",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Abby Denike",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "documents filed to the CRA",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Kate Bahen",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Charity Intelligence Canada",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "Information available through the CRA",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Bruce Macfarlane",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Government of New Brunswick",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Bathurst Volunteer Centre",
+       "Canada Revenue Agency",
+       "New Brunswick provincial government"
+      ],
+      "lead_with": "Bathurst Volunteer Centre lost registered charity status.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Bathurst Volunteer Centre": -1.0,
+       "Canada Revenue Agency": 1.0,
+       "Government of New Brunswick": 0
+      },
+      "tilt_rel": {
+       "Bathurst Volunteer Centre": -6.0,
+       "Canada Revenue Agency": 4.0,
+       "Government of New Brunswick": 2.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Sans reçus fiscaux, le Centre de bénévolat de Bathurst craint une baisse des dons",
+     "link": "https://ici.radio-canada.ca/article/info/2305591/centre-benevolat-bathurst-dons-charite",
+     "angle": "Adds the scale of holiday food preparation and concerns about reduced donations.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/michel-godin-gerant-centre-benevolat-bathurst-17873.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "No receipts, feared donation drop.",
+      "claims": [
+       "The issue is an administrative formality.",
+       "The problem is more serious before Christmas food boxes.",
+       "The centre needs community donors to buy food for boxes.",
+       "The suspension was due to administrative delays.",
+       "The centre hopes community generosity will not cool."
+      ],
+      "loaded": [
+       "un détail",
+       "un problème beaucoup plus grave",
+       "fait des pieds et des mains",
+       "a explosé",
+       "déchirés et tirés de tous les sens"
+      ],
+      "sources": [
+       {
+        "name": "Michel Godin",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Canada Revenue Agency",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Bathurst Volunteer Centre",
+       "Canada Revenue Agency"
+      ],
+      "lead_with": "The centre cannot issue tax receipts.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Bathurst Volunteer Centre": 5.0,
+       "Canada Revenue Agency": -3.0,
+       "Government of New Brunswick": -2.0
+      },
+      "tilt_rel": {
+       "Bathurst Volunteer Centre": 6.0,
+       "Canada Revenue Agency": -4.0,
+       "Government of New Brunswick": -2.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Bathurst Volunteer Centre lost registered charity status.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 6,
+     "left_out": [
+      "Michel Godin manages the centre.",
+      "Godin cited challenges behind the filing delays.",
+      "Food bank demand increased sharply.",
+      "An administrative assistant who handled accounting died."
+     ],
+     "tilt": {
+      "Bathurst Volunteer Centre": -2.33,
+      "Canada Revenue Agency": 1.67,
+      "Government of New Brunswick": 0.67
+     },
+     "tilt_rel": {
+      "Bathurst Volunteer Centre": -4.33,
+      "Canada Revenue Agency": 2.67,
+      "Government of New Brunswick": 1.67
+     }
+    },
+    "only": [
+     {
+      "fact": "Status was revoked over unfiled financial reports.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre runs the Bathurst food bank.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre has operated for 41 years.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre is raising $50,000 for holiday campaigns.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre plans to prepare more than 600 food boxes for Christmas.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Holiday donation campaigns are in full swing.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre is trying to catch up on two years of accounting.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Status was revoked July 11.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre was nine months late filing documents for fiscal 2025.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Godin hopes people will continue supporting the centre.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre usually gets about 200 donations a year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "In 2024, the centre issued receipts for about $250,000 in donations.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The food bank serves more than 600 families in the Chaleur region.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre runs a daily soup kitchen serving 50 to 80 people.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre runs Meals on Wheels for 20 people twice daily.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The CRA declined an interview.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Abby Denike is a CRA spokesperson.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A 90-day revocation notice was sent by registered mail in mid-November.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre is still preparing outstanding CRA returns for an accountant.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Re-registration requires outstanding forms, a $500 penalty, and re-application.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CRA screening can take nine months or longer.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Godin said the centre is working daily to fix the situation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Godin said the centre works daily to fight poverty locally.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Kate Bahen is with Charity Intelligence Canada.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A financial analyst said late filings are fairly common.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bahen said late filings are usually rectified quickly.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bahen said compliance should be a higher priority.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bahen said the centre should have been more upfront publicly.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bahen said the centre does not post audited financial statements.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bahen said posting audited statements is a basic donation criterion.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bahen said CRA data suggests returns were not filed properly.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bahen said the last return misclassified some spending.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bahen said employee pay was categorized as management and administration.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bahen said those costs appeared as nearly 90% of expenditures.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bahen said government contracts normally include accounting costs.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre has five staff on King Avenue.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "All five King Avenue staff earn under $40,000 a year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "About 25 off-site employees are paid through contracts.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The contracts are with the Department of Social Development.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Off-site staff supervise visits and provide special-needs outings.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Off-site staff provide daycare, school, and appointment drives.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bruce Macfarlane is senior director of media relations for the New Brunswick government.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Macfarlane said contracts require service delivery and documentation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Macfarlane said an audit occurred in spring 2025.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Macfarlane said the department continues monitoring public funds.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Godin said the employee's death set the organization back a few months.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Godin said restructuring was required.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Godin said finding affordable accounting took time.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The centre's right to issue receipts was suspended in July.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The centre needs donations to buy food for food boxes.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Food box distribution is due in two weeks.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The centre has run a holiday campaign for 33 years.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Godin hopes people will continue supporting the campaign.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Godin is trying to regain receipting rights from the CRA.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Godin fears fewer donations without tax receipts.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The centre needs funds to pay for food for Christmas baskets.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The holiday period is the centre's busiest time.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Soup kitchen and home meal services are still functioning.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Godin said the small team is stretched thin.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Food box demand rose from 400 to more than 600 monthly.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The increase happened in less than a year.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Godin cited newcomers, working people, and larger families.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The centre hopes generosity toward the poor will not cool.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Bathurst Volunteer Centre",
+     "Canada Revenue Agency",
+     "New Brunswick provincial government"
+    ],
+    "field_tilt": {
+     "Bathurst Volunteer Centre": 2.0,
+     "Canada Revenue Agency": -1.0,
+     "Government of New Brunswick": -1.0
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "moncton"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Dieppe parents advocating for new anglophone school say they face online harassment",
+   "summary": "A protest scheduled by concerned parents in Dieppe was cancelled due to weather, but two people advocating for a new anglophone school in the city spoke out about online harassment they say is being directed at them.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Derek Haggett",
+     "title": "‘Uncalled for’: Parents pushing for new N.B. school say they’re being harassed online",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/uncalled-for-parents-pushing-for-new-nb-school-say-theyre-being-harassed-online/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/UHZQD5GA4BHRJHPOZCD7AWFCKQ.jpeg?auth=de8ff039acc64338a5a617ed92f88722e0b402e93a30b8c15b2e3d11c30e7b85&smart=true&width=5712&height=3213",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "moncton"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Owners say old Moncton high school could be ready for students in 18 months",
+   "summary": "The owners of the former Moncton high building, vacant for a decade, say they could accommodate reopening it as a school within 18 months if the New Brunswick government wants to pursue that.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Shane Magee",
+     "title": "Old Moncton high, vacant for a decade, could be ready for students in 18 months, owners say",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/moncton-high-school-building-tour-carpenters-9.7451033?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/52966dbd-83e0-4148-b974-901de892deb7,1796664368960/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C1495%2C840%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "moncton"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Greater Moncton shelters expand bed capacity for winter",
+   "summary": "Greater Moncton shelters are increasing their bed capacity for the winter. The provincial government, for its part, plans to build social housing.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les refuges du Grand Moncton bonifient leur offre de lits pour l’hiver",
+     "link": "https://ici.radio-canada.ca/article/info/2305468/refuges-sans-abri-hiver-moncton",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sans-abri-moncton-automne-hiver.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "moncton"
+   ]
+  }
+ ]
+}

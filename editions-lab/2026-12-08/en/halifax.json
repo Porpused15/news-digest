@@ -1,0 +1,543 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "halifax",
+ "name": "Halifax & Mainland Nova Scotia",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Transit & transportation",
+   "headline": "Halifax Transit fares to rise 25 cents, tap-to-pay launching Dec. 21",
+   "summary": "Most Halifax Transit fares will increase by 25 cents starting Dec. 21, the same day the long-awaited tap-to-pay system goes live. CTV News reports the increase was approved as part of the budget back in March, amid declining ridership.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Halifax Transit to increase fares, launch tap-to-pay service on Dec. 21",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/halifax-transit-fare-increase-tap-to-pay-service-9.7451036?cmp=rss",
+     "angle": "Covers both the fare increase and the launch of the new tap-to-pay payment system.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6996569,1770982980249/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C44%2C1248%2C702%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Fare increase and tap-to-pay launch on same date.",
+      "claims": [],
+      "loaded": [
+       "long-overdue"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Most Halifax Transit fares will increase by 25 cents starting Dec. 21.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Brianne Foley",
+     "title": "Halifax Transit fares set to increase amid declining ridership",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/halifax-transit-fares-set-to-increase-amid-declining-bus-ridership/",
+     "angle": "Adds context on declining ridership and the March budget approval behind the increase.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/EFURV7DZSJD4ZE3VBNTSQUMYIQ.jpg?auth=dd2acfce09a63c2c743758abf2bb4c766fab3ad64f3168ee84ec9b50c27f7b26&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Fare increase linked to declining ridership.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Most Halifax Transit fares will increase by 25 cents starting Dec. 21.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [
+      "long-awaited"
+     ],
+     "lead_with": "Most Halifax Transit fares will increase by 25 cents starting Dec. 21.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "The tap-to-pay system goes live on Dec. 21.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The fare increase was approved as part of the budget in March.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Ridership is declining.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "NDP demands update on Cobequid hospital expansion amid rising wait times",
+   "summary": "Nova Scotia's NDP is calling on the provincial government to unveil its promised expansion plan for Cobequid Community Health Centre as emergency room visits and wait times rise. CTV News reports the Opposition says visits and wait times have spiked since Premier Tim Houston's Progressive Conservatives were first elected.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Skye Bryden-Blom",
+     "title": "NDP calls on province to unveil promised Cobequid hospital expansion plan",
+     "link": "https://globalnews.ca/news/12181955/nova-scotai-ndp-cobequid-capacity/",
+     "angle": "Global News frames the NDP's call around pressure on the Halifax-area emergency room.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2022/11/IMG_0297.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "NDP calls on province to unveil promised expansion plan",
+      "claims": [],
+      "loaded": [
+       "sounding the alarm"
+      ],
+      "sources": [
+       {
+        "name": "FOIPOP documents",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Paul Wozney",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Claudia Chender",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Nova Scotia Department of Health",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Nova Scotia NDP",
+       "Nova Scotia PC government"
+      ],
+      "lead_with": "Nova Scotia NDP calling for expansion plan for Cobequid Community Health Centre.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Nova Scotia New Democratic Party": 1.17,
+       "Progressive Conservative Party of Nova Scotia": -0.92
+      },
+      "tilt_rel": {
+       "Nova Scotia New Democratic Party": 0.0,
+       "Progressive Conservative Party of Nova Scotia": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "NDP calls for update on Cobequid Community Health Centre expansion as ER wait times rise",
+     "link": "https://halifaxherald.com/news/ndp-update-cobequid-community-health-centre-expansion-er-wait-times-rising-freedom-of-information/",
+     "angle": "Chronicle Herald focuses on rising ER wait times at the health centre.",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/img_2560_306682385-e1796664209846.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "NDP calls for update on expansion as wait times rise",
+      "claims": [
+       "ER wait times are rising."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Nova Scotia NDP calling for expansion plan for Cobequid Community Health Centre.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Nova Scotia New Democratic Party": 1.17,
+       "Progressive Conservative Party of Nova Scotia": -0.92
+      },
+      "tilt_rel": {
+       "Nova Scotia New Democratic Party": 0.0,
+       "Progressive Conservative Party of Nova Scotia": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Nova Scotia's NDP calls for fixes to Halifax-area hospital's growing wait times",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/nova-scotias-ndp-calls-for-fixes-to-halifax-area-hospitals-growing-wait-times/",
+     "angle": "CTV News details the NDP's claim that wait times have spiked since the Progressive Conservatives were elected.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/AFE2UJ3MMTZELOIPNDNQKB6QRY.jpg?auth=ba71662ea5f5b6d8dee1a48d5b800d473071fb092705d4574756813e8b92d383&smart=true&width=1400&height=1032",
+     "image_credit": "Devin Stevens",
+     "coverage": {
+      "kind": "news",
+      "lead": "NDP calls for fixes to growing wait times",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Nova Scotia NDP",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Nova Scotia NDP"
+      ],
+      "lead_with": "Nova Scotia NDP calling for expansion plan for Cobequid Community Health Centre.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Nova Scotia New Democratic Party": 1.17,
+       "Progressive Conservative Party of Nova Scotia": -0.92
+      },
+      "tilt_rel": {
+       "Nova Scotia New Democratic Party": 0.0,
+       "Progressive Conservative Party of Nova Scotia": 0.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Nova Scotia NDP calling for expansion plan for Cobequid Community Health Centre.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Nova Scotia New Democratic Party": 0.67,
+      "Progressive Conservative Party of Nova Scotia": 0
+     },
+     "tilt_rel": {
+      "Nova Scotia New Democratic Party": -0.5,
+      "Progressive Conservative Party of Nova Scotia": 0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Expansion was promised by Premier Tim Houston's Progressive Conservatives.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "NDP obtained internal government documents via FOIPOP.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Documents show demand at Cobequid exceeds capacity.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "ER visits increased 21% to 54,128 since 2021-22.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Wait times to see a doctor rose 33%.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Sackville has one remaining walk-in clinic amid family doctor shortage.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Patients told to leave ER when at daily capacity.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "PC government elected on pledge to fix health care over five years ago.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "In 2022 PCs promised to expand Cobequid, including inpatient unit.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Cobequid under review as part of central zone master planning.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Province-wide ER visits dropped 3% in 2025-26.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Median wait province-wide down to 1.8 hours from two hours.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Department of Health cites strong population growth in area.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Government invested over $1.5 billion on health facilities this year.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Master planning report expected complete in early Spring.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Renovations cannot begin until master planning review is complete.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Nova Scotia NDP",
+     "Nova Scotia PC government"
+    ],
+    "field_tilt": {
+     "Nova Scotia New Democratic Party": 1.17,
+     "Progressive Conservative Party of Nova Scotia": -0.92
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Halifax mayor looking to federal funding for financial boost in new year",
+   "summary": "Halifax Mayor Andy Fillmore says the municipality should focus on federal investments for a financial boost in the new year.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Sean Mott",
+     "title": "Halifax mayor hoping to tap into federal funding in new year",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/halifax-mayor-hoping-to-tap-into-federal-funding-in-new-year/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/RG2PEXNXGVCY7HK4SVL3PLSQ6Q.jpeg?auth=db4a16071e20c52ee819e2008d8474ea155aefe631b74ad93e136aa73c946eef&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Halifax seeking proposals for future of old memorial library",
+   "summary": "Halifax is seeking proposals on the future of the empty memorial library building.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Emma Convey",
+     "title": "‘It’s a beautiful building’: Halifax seeking proposals for future of old memorial library",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/its-a-beautiful-building-halifax-seeking-proposals-for-future-of-old-memorial-library/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/TX56TU5ASFER5KWJE5S22MEQBY.jpeg?auth=e4d59dbfb684be955bed260a83a01a7b822c58874b7849515dcf4d115b767677&smart=true&width=4032&height=2268",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Population growth straining Halifax-area infrastructure, capital report says",
+   "summary": "A capital projects report says population growth and increased demand are putting pressure on infrastructure in the Halifax Regional Municipality. The report is on the agenda for the budget committee meeting on Tuesday, Dec. 8.",
+   "articles": [
+    {
+     "outlet": "Halifax Examiner",
+     "author": "Suzanne Rent",
+     "title": "Population growth, increased demand putting pressure on infrastructure in HRM, capital projects report says",
+     "link": "https://www.halifaxexaminer.ca/government/city-hall/population-growth-increased-demand-putting-pressure-on-infrastructure-in-hrm-capital-projects-report-says/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.halifaxexaminer.ca/wp-content/uploads/2026/12/City-Hall-2.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "More work needed before recommendation on Halifax Wanderers stadium pitch",
+   "summary": "Municipal staff say more work needs to be done before they can make a recommendation on the Halifax Wanderers stadium pitch. The report is on Halifax regional council's agenda for Tuesday, Dec. 8.",
+   "articles": [
+    {
+     "outlet": "Halifax Examiner",
+     "author": "Suzanne Rent",
+     "title": "Municipal staff say more work needs to be done before they can make recommendation on Halifax Wanderers stadium pitch",
+     "link": "https://www.halifaxexaminer.ca/government/city-hall/municipal-staff-say-more-work-needs-to-be-done-before-they-can-make-recommendation-on-halifax-wanderers-stadium-pitch/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.halifaxexaminer.ca/wp-content/uploads/2026/12/Wanderers-Stadium.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Halifax shop owner says businesses need notice of construction impacting access",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Halifax shop owner says businesses need notice if construction impacting store access is happening after frustrating business day",
+     "link": "https://halifaxherald.com/news/construction-traffic-boutique-holiday-loss/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/tch-rt-120426-sweetpea3_306634713.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Digby Mayor Mike Bartlett on housing, climate change and local priorities",
+   "summary": "Digby Mayor Mike Bartlett talks about housing, climate change, and plans for the world's biggest scallop shell in an interview with the Halifax Examiner.",
+   "articles": [
+    {
+     "outlet": "Halifax Examiner",
+     "author": "Suzanne Rent",
+     "title": "Digby Mayor Mike Bartlett on getting work done in the scallop capital of the world",
+     "link": "https://www.halifaxexaminer.ca/government/mayors/digby-mayor-mike-bartlett-on-getting-work-done-in-the-scallop-capital-of-the-world/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.halifaxexaminer.ca/wp-content/uploads/2026/10/Mike-Bartlett-1.jpg?fit=1024%2C660&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  }
+ ]
+}

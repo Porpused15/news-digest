@@ -1,0 +1,653 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "vancouver",
+ "name": "Metro Vancouver, Fraser Valley & Sea-to-Sky",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Transit & transportation",
+   "headline": "Metro Vancouver transit system restored after swatting call shuts down network",
+   "summary": "Metro Vancouver Transit Police shut down the SkyTrain, SeaBus and West Coast Express system-wide after receiving a call at 3:15 p.m. on Monday during the afternoon rush hour. Six SkyTrain stations were evacuated, and police say the false report about explosive devices was likely a case of 'swatting.' Service has since resumed across the network.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Amy Judd",
+     "title": "‘Swatting’ call forces system-wide closure of SkyTrain, SeaBus and West Coast Express",
+     "link": "https://globalnews.ca/news/12182850/skytrain-seabus-incident-multiple-stations-evacuation/",
+     "angle": "Reports the initial response, including the time of the call and the full system-wide shutdown.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/transit-shutdown.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Swatting call forces system-wide transit closure.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Metro Vancouver Transit Police",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Police say the false report was likely a case of 'swatting.'",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "The call occurred during the afternoon rush hour.",
+       "Six SkyTrain stations were evacuated.",
+       "The false report involved claims about explosive devices.",
+       "Police say the false report was likely a case of 'swatting.'",
+       "Service has since resumed across the network."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Shaurya Kshatri",
+     "title": "Metro Vancouver transit services resume after bomb threat forced widespread shutdown",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/skytrain-seabus-metro-vancouver-transit-police-incident-9.7451701?cmp=rss",
+     "angle": "Focuses on the scale of the disruption, including six evacuated stations, and the resumption of service.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0b831539-9cff-47d2-be5d-d913b19e7581,1796686311047/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C418%2C5712%2C3213%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Transit services resume after bomb threat shutdown.",
+      "claims": [],
+      "loaded": [
+       "abundance of caution",
+       "sudden shutdown"
+      ],
+      "sources": [
+       {
+        "name": "Metro Vancouver Transit Police",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "TransLink",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Service has since resumed across the network.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 6,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Andrew Weichel, Lisa Steacy",
+     "title": "Unfounded bomb threat caused Metro Vancouver transit shutdown: police",
+     "link": "https://www.ctvnews.ca/vancouver/article/unfounded-bomb-threat-caused-metro-vancouver-transit-shutdown-police/",
+     "angle": "Confirms police called the threat unfounded.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/TGFGOCM6TVDSLBD7542NIR77AM.jpeg?auth=c31685a227a09ccc869df3dd6b840ab7e61be87ace6d474f47cb7884988c85e3&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Unfounded bomb threat caused transit shutdown, police say.",
+      "claims": [],
+      "loaded": [
+       "Unfounded"
+      ],
+      "sources": [
+       {
+        "name": "Metro Vancouver Transit Police",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Police say the false report was likely a case of 'swatting.'",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "The shutdown was triggered by a call received at 3:15 p.m. on Monday.",
+       "The call occurred during the afternoon rush hour.",
+       "Six SkyTrain stations were evacuated.",
+       "The false report involved claims about explosive devices.",
+       "Police say the false report was likely a case of 'swatting.'",
+       "Service has since resumed across the network."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Metro Vancouver transit shutdown likely a case of 'swatting,' police say (Metro Vancouver)",
+     "link": "https://www.castanet.net/news/Metro-Vancouver/640380/Metro-Vancouver-transit-shutdown-likely-a-case-of-swatting-police-say",
+     "angle": "Includes the Transit Police statement issued about an hour after services resumed, naming 'swatting' as the likely cause.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Transit shutdown likely swatting, police say.",
+      "claims": [
+       "A false report about explosive devices was likely behind the shutdown."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Metro Vancouver Transit Police",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "TransLink",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Metro Vancouver Transit Police on X",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Police say the false report was likely a case of 'swatting.'",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 6,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "Metro Vancouver transit shutdown likely a case of 'swatting,' police say",
+     "link": "https://www.guelphtoday.com/national-news/metro-vancouver-transit-shutdown-likely-a-case-of-swatting-police-say-13104520",
+     "angle": "Canadian Press wire report with details on the false explosive-device report.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/5e869491ba80343d876e07ff4290a450d5632bd243eaae904907b4cdf29444cf.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Transit shutdown likely swatting, police say.",
+      "claims": [
+       "A false report about explosive devices was likely behind the shutdown."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Metro Vancouver Transit Police",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Police say the false report was likely a case of 'swatting.'",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "The shutdown was triggered by a call received at 3:15 p.m. on Monday.",
+       "The call occurred during the afternoon rush hour.",
+       "Six SkyTrain stations were evacuated.",
+       "The false report involved claims about explosive devices.",
+       "Service has since resumed across the network."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Victoria News",
+     "author": "Lauren Collins",
+     "title": "No explosives found after threat shuts down Lower Mainland TransLink system",
+     "link": "https://vicnews.com/2026/12/07/police-incident-impacting-translink-systems-across-the-lower-mainland/",
+     "angle": "Confirms no explosives were found and lists which services were restored.",
+     "also_in": [
+      "Nanaimo News Bulletin"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "No explosives found after threat shuts down system.",
+      "claims": [
+       "A suspected swatting call led to multiple SkyTrain stations and trains being shut down."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Metro Vancouver Transit Police",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "TransLink",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Metro Vancouver Transit Police on X",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The false report involved claims about explosive devices.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "The call occurred during the afternoon rush hour."
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Service has since resumed across the network.",
+     "lead_agree": 1,
+     "lead_of": 6,
+     "shared": 7,
+     "left_out": []
+    },
+    "only": [],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Police watchdog finds no wrongdoing in death of Squamish girl on balcony",
+   "summary": "B.C.'s Independent Investigative Office has found no connection between police actions or inactions and the death of an eight-year-old Squamish girl who fell from a balcony in Vancouver last year. RCMP had been called because the girl did not want to go to a court-ordered visit with her father.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Alanna Kelly",
+     "title": "No police wrongdoing in balcony death of 8-year-old Squamish girl: IIO",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/fatal-girl-vancouver-balcony-fall-9.7451167?cmp=rss",
+     "angle": "Frames the finding around both actions and inactions of officers.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d8fe49e1-1351-4ea6-a708-b5b0317b8f2d,1796666873561/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "IIO found no police wrongdoing in balcony death.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Independent Investigations Office of B.C.",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Vancouver Police Department",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Sgt. Steve Addison",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "B.C.'s Independent Investigations Office found no connection between police actions or inactions and the girl's death.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 13,
+      "left_out": [
+       "IIO was notified of the incident on Feb. 24, 2026, more than three months after the fall."
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "No police wrongdoing in B.C. girl's fatal balcony fall: watchdog",
+     "link": "https://www.ctvnews.ca/vancouver/article/no-police-wrongdoing-in-bc-girls-fatal-balcony-fall-watchdog/",
+     "angle": "Adds context that the girl did not want to visit her father.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/S6CXOVC7BNGZJFWCMZXA4LE56U.jpeg?auth=45daca91062df45bb289ceeb344447fad4e6ff85c442c1e35bed53b422d98d87&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "No police wrongdoing found in girl's fatal fall.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Independent Investigations Office of B.C.",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "B.C.'s Independent Investigations Office found no connection between police actions or inactions and the girl's death.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 15,
+      "left_out": [
+       "The girl was eight years old and from Squamish.",
+       "The girl's mother contacted Squamish RCMP four days before the fall.",
+       "The girl was pronounced dead at the scene on Nov. 11, 2025.",
+       "An RCMP officer attended the girl's school and assessed the matter with school staff.",
+       "No information was identified that raised concerns for the girl's safety.",
+       "School told the mother they were required to comply with the court order and released the girl to her father.",
+       "IIO assessed police records, cell phone video, and statements from parents and school staff.",
+       "Vancouver Police Department concluded criminality was not a factor.",
+       "VPD determined the fall was a tragic accident.",
+       "IIO was notified of the incident on Feb. 24, 2026, more than three months after the fall.",
+       "The IIO report was released on Monday, Dec. 7, 2026.",
+       "The IIO extends condolences to the girl's family and loved ones."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Emma Crawford",
+     "title": "No connection between police involvement and death of girl who fell from Vancouver high-rise in 2025: IIO",
+     "link": "https://vancouver.citynews.ca/2026/12/07/no-connection-between-police-involvement-and-death-of-girl-who-fell-from-vancouver-high-rise-in-2025-iio/",
+     "angle": "Specifies the fall occurred in 2025 from a high-rise.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "IIO found no connection between police and girl's death.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Independent Investigations Office of B.C.",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Vancouver Police Department",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "B.C.'s Independent Investigations Office found no connection between police actions or inactions and the girl's death.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 12,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Victoria News",
+     "author": "Lauren Collins",
+     "title": "Watchdog finds no police wrongdoing in girl’s fall from Vancouver balcony",
+     "link": "https://vicnews.com/2026/12/07/watchdog-finds-no-police-wrongdoing-in-girls-fall-from-vancouver-balcony/",
+     "angle": "Confirms RCMP were called over the court-ordered visit dispute.",
+     "also_in": [
+      "Nanaimo News Bulletin"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Watchdog finds no police wrongdoing in girl's fall.",
+      "claims": [],
+      "loaded": [
+       "However"
+      ],
+      "sources": [
+       {
+        "name": "Independent Investigations Office of B.C.",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Vancouver Police Department",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jessica Berglund",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "B.C.'s Independent Investigations Office found no connection between police actions or inactions and the girl's death.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 14,
+      "left_out": [
+       "VPD determined the fall was a tragic accident.",
+       "The IIO extends condolences to the girl's family and loved ones."
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "B.C.'s Independent Investigations Office found no connection between police actions or inactions and the girl's death.",
+     "lead_agree": 4,
+     "lead_of": 4,
+     "shared": 15,
+     "left_out": [
+      "The girl's mother contacted Squamish RCMP four days before the fall.",
+      "The girl was pronounced dead at the scene on Nov. 11, 2025.",
+      "An RCMP officer attended the girl's school and assessed the matter with school staff.",
+      "No information was identified that raised concerns for the girl's safety.",
+      "School told the mother they were required to comply with the court order and released the girl to her father.",
+      "IIO assessed police records, cell phone video, and statements from parents and school staff.",
+      "Vancouver Police Department concluded criminality was not a factor.",
+      "VPD determined the fall was a tragic accident.",
+      "IIO was notified of the incident on Feb. 24, 2026, more than three months after the fall.",
+      "The IIO report was released on Monday, Dec. 7, 2026.",
+      "The IIO extends condolences to the girl's family and loved ones."
+     ]
+    },
+    "only": [
+     {
+      "fact": "Jessica Berglund is the IIO chief civilian director who reviewed the evidence.",
+      "outlets": [
+       "Victoria News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Water main break floods Kitsilano homes in Vancouver",
+   "summary": "A water main break in Vancouver's Kitsilano neighbourhood flooded basements on Friday and forced some residents to temporarily leave their homes.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Kaija Jussinoja",
+     "title": "Water main break floods homes in Vancouver’s Kitsilano neighbourhood",
+     "link": "https://www.ctvnews.ca/vancouver/article/water-main-break-leaves-hole-in-road-in-vancouvers-kitsilano-neighbourhood/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4EFFDDGKVBAC5LLVQO5TB4WDVI.png?auth=17e2a61f39798271e703ab6ca4f73d50c584f5430aeb837efe75b21bfd8b124d&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Vancouver votes to continue protected bike lane construction",
+   "summary": "Vancouver city council has voted in favour of continuing work aimed at creating 100 kilometres of protected bike lanes, including along the busy Broadway corridor. The motion, tabled by Councillor Lucie Maloney, says the previous city council fell behind, with only 20 kilometres of new or renovated bike lanes built in four years.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les défis de construire une piste cyclable sur une grande rue",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/panorama/segments/rattrapage/2549808/defis-construire-une-piste-cyclable-daniel-fuller",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/piste-cyclable-voie-route-rue-velo-circulation-voiture-centre-ville.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Surrey police exploring turnkey lease for helicopter program",
+   "summary": "Surrey, B.C. police say they are exploring the market for a complete-service lease that would include an aircraft, base, pilots and maintenance for a new helicopter program.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Simon Little",
+     "title": "Surrey Police Service exploring 'turnkey' lease to launch helicopter program",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/surrey-police-helicopter-request-for-expressions-of-interest-9.7445702?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.3755287,1796661034036/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C132%2C3264%2C1836%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Man struck by Vancouver police vehicle not seriously injured, watchdog says",
+   "summary": "A man who was struck by a Vancouver police vehicle while lying in an alley earlier this year was not seriously injured, according to a B.C. police watchdog.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Andrew Weichel",
+     "title": "Man struck by Vancouver police vehicle not seriously injured, watchdog says",
+     "link": "https://www.ctvnews.ca/vancouver/article/man-struck-by-vancouver-police-vehicle-not-seriously-injured-watchdog-says/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/EULM577ZE4CJWWN7FDEIBTFZTM.jpg?auth=d2c88c598f5b6b26272ca0ae156cbc7fda4b6cb208dc677b4d9e65291336ab30&smart=true&width=1400&height=922",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Racist group's Vancouver gathering forced to change venue after hotel cancellation",
+   "summary": "A hotel booking for a Vancouver meeting was cancelled at the last minute, forcing a venue change for a racist group's gathering.",
+   "articles": [
+    {
+     "outlet": "The Tyee",
+     "author": "Jen St. Denis",
+     "title": "I Staked Out a Racist Group’s Gathering. Here’s What I Learned",
+     "link": "https://thetyee.ca/Analysis/2026/12/08/I-Staked-Out-Racist-Group-Gathering/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thetyee.ca/Analysis/2026/12/07/DominionSocietyMeetup.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  }
+ ]
+}

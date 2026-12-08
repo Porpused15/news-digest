@@ -1,0 +1,585 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "northern-ontario",
+ "name": "Sudbury, North Bay, Timmins & Sault Ste. Marie",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Fire at Gogama water plant leaves community without water or power",
+   "summary": "The community of Gogama, located between Greater Sudbury and Timmins, is without water and power after a fire destroyed its water treatment plant on Sunday evening. Help is being brought to residents.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Kim Garritty, Jonathan Migneault",
+     "title": "No water, power in Gogama, Ont. after fire at water plant",
+     "link": "https://www.cbc.ca/news/canada/sudbury/water-plant-fire-gogama-9.7450682?cmp=rss",
+     "angle": "Reports the fire occurred Sunday evening and the community is without water or power.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ca2876e6-1bd0-481a-9143-4d12589736dd,1796663700237/full/max/0/default.jpg?im=Crop%2Crect%3D%28120%2C75%2C5170%2C2908%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Fire at water plant leaves community without water or power.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Steve Paszko",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Paul Veronneau",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jennifer Constant",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "France Gélinas",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Hydro One",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Fire destroyed Gogama's water treatment plant on Sunday evening.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Darren MacDonald",
+     "title": "Gogama, Ont., left without power or drinking water",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/gogama-ont-left-without-power-or-drinking-water/",
+     "angle": "Notes the water treatment plant was destroyed and describes the location between Sudbury and Timmins.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LNVNRVZ3YZAI3BUHLVWEF6XXVE.jpg?auth=52eebfd5d7863123b0984e7db2be80dcc98f6fa20e8450cea0c1eb1ae3b59145&smart=true&width=1351&height=760",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Devastating fire destroys water plant, leaves community without essentials.",
+      "claims": [],
+      "loaded": [
+       "devastating"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Fire destroyed Gogama's water treatment plant on Sunday evening.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 12,
+      "left_out": [
+       "Volunteer firefighter Steve Paszko said hydrant water was unavailable.",
+       "Paszko owns the Stardust Motel in Gogama.",
+       "Paul Veronneau is a member of the Gogama local services board.",
+       "IAMGOLD sent water and prepared food to the community.",
+       "Mattagami First Nation delivered 25 cases of water to Gogama.",
+       "Jennifer Constant is chief of Mattagami First Nation.",
+       "France Gélinas is the MPP for Nickel Belt, representing Gogama.",
+       "Gélinas contacted Minister Jill Dunlop about the situation.",
+       "The province dispatched a person to Gogama to assess needs.",
+       "Ontario Clean Water Agency sent a truck to help with water transfer."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’usine de traitement des eaux de Gogama ravagée par les flammes",
+     "link": "https://ici.radio-canada.ca/article/info/2305464/gogama-incendie-usine-traitement-eau-distribution",
+     "angle": "French-language report on the destroyed plant and the aid being brought to residents.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/usine-traiement-eau-gogama-feu-incende.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Fire ravaged Gogama's water treatment plant.",
+      "claims": [],
+      "loaded": [
+       "ravagée par les flammes (ravaged by flames)"
+      ],
+      "sources": [
+       {
+        "name": "Paul Veronneau",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Steve Paszko",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Jennifer Constant",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "France Gélinas",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Rob Stewart",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Fire destroyed Gogama's water treatment plant on Sunday evening.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Fire destroyed Gogama's water treatment plant on Sunday evening.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 12,
+     "left_out": [
+      "Volunteer firefighter Steve Paszko said hydrant water was unavailable.",
+      "Paszko owns the Stardust Motel in Gogama.",
+      "Paul Veronneau is a member of the Gogama local services board.",
+      "IAMGOLD sent water and prepared food to the community.",
+      "Mattagami First Nation delivered 25 cases of water to Gogama.",
+      "Jennifer Constant is chief of Mattagami First Nation.",
+      "France Gélinas is the MPP for Nickel Belt, representing Gogama.",
+      "Gélinas contacted Minister Jill Dunlop about the situation.",
+      "The province dispatched a person to Gogama to assess needs.",
+      "Ontario Clean Water Agency sent a truck to help with water transfer."
+     ]
+    },
+    "only": [
+     {
+      "fact": "Gogama is located between Greater Sudbury and Timmins.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Hydro One reported 317 households without power by midday.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Local services board declared a state of emergency.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The fire destroyed a generator powering the treatment plant and sewer pumps.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Notre-Dame-du-Rosaire Catholic School closed Monday due to the incident.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Rob Stewart of Westree donated 192 cases of bottled water.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Water being supplied is not potable.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Power outages are not uncommon in Gogama.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hydro One crews were still dispatched in the region by late afternoon.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Sudbury-area farmers, landowners raise concerns over proposed 300-km Hydro One line",
+   "summary": "A proposed 300-kilometre Hydro One transmission line between Sudbury and Barrie is drawing pushback from some farmers and landowners, while some local construction companies look to get involved in the project.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Faith Greco",
+     "title": "Sudbury-area farmers, landowners raise concerns over proposed 300-km Hydro One line",
+     "link": "https://www.cbc.ca/news/canada/sudbury/sudbury-barrie-transmission-line-9.7451739?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8c723354-2895-4929-97ae-73eeaa820a4a,1796683442218/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C221%2C6240%2C3510%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Soo Greyhounds score $1.8M from city for arena upgrades",
+   "summary": "The Soo Greyhounds organization in Sault Ste. Marie has received $1.8 million from the city for upgrades to GFL Memorial Gardens. The organization says a major renovation would make the arena an attractive space for the next two decades.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Alex Flood",
+     "title": "Soo Greyhounds score $1.8M from city for arena upgrades at GFL Memorial Gardens",
+     "link": "https://www.cbc.ca/news/canada/sudbury/soo-greyhounds-arena-upgrades-9.7451967?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/6eb25270-9f6a-4fc0-aecb-b9e7f18dfbc6,1796693029066/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C38%2C2048%2C1152%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "OPP renew search for Justin Pollari, missing 25 years",
+   "summary": "The OPP are renewing their appeal for information 25 years after 14-year-old Justin Pollari disappeared from Hilton Beach.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Dan Bertrand",
+     "title": "OPP renew search for Justin Pollari, missing 25 years",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/opp-renew-search-for-justin-pollari-missing-25-years/",
+     "angle": "Details the renewed OPP appeal for information 25 years after the disappearance.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/U3O7U32QLFBJDPXY5P3L3UMY7U.jpg?auth=d68295039d144f420609e683e0ac082b0b67c7a6130ebc27858bccd01fe2b98d&smart=true&width=1280&height=720",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "OPP renewing search for missing boy after 25 years.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "OPP are renewing their appeal for information on Justin Pollari's disappearance.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Disparu il y a 25 ans : le mystère Justin Pollari reste entier pour la police",
+     "link": "https://ici.radio-canada.ca/article/info/2305592/disparition-depuis-25-ans-justin-pollari-mystere",
+     "angle": "French-language coverage of the ongoing mystery surrounding the case.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/justin-jonathon-pollari-disparu-25-ans.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mystery of Justin Pollari remains unsolved 25 years later.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "OPP East Algoma (communiqué)",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "OPP East Algoma are still seeking answers in the disappearance.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "OPP are renewing their appeal for information on Justin Pollari's disappearance.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 4,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "OPP East Algoma are still seeking answers in the disappearance.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "December 7, 2026 marks the 25th anniversary of the disappearance.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Justin was last seen on Friday, December 7, 2001, near Lost Loon Café in Hilton Beach.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Justin wore a black toque, dark baggy pants, dark hoodie, and red running shoes.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Justin carried a dark backpack and a skateboard.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Justin may have had a wooden name tag inscribed 'Woody.'",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Investigators received many tips over the past 25 years and continue to follow up.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Despite significant investigative efforts, Justin's whereabouts remain unknown.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Police believe even the smallest piece of information could help advance the investigation.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Police believe some people may now be ready to share information they previously could not or would not provide.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Justin was described as male, 179 cm, 68 kg, blond hair, blue eyes, slim build.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Police continue search for Jake Corbiere, missing since 2023",
+   "summary": "Sault Ste. Marie police conducted a new search on Peoples Road Monday for Jake Corbiere, missing since March 2023. Garden River First Nation is offering a $25,000 reward for information on his whereabouts.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Dan Bertrand",
+     "title": "Police continue search for Jake Corbiere, missing since 2023",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/police-continue-search-for-jake-corbiere-missing-since-2023/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/B4HVNKOLS5COTN6555YR7AG6E4.jpg?auth=65616993ff4b6dab667a799c6ebc929bba56465ffe43d387a5fa9bffd06b8eee&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Kirkland Lake school closes classrooms built over former mine shaft",
+   "summary": "School officials in Kirkland Lake have closed two classrooms at an elementary school after discovering they were located above a former mine shaft.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Darren MacDonald",
+     "title": "Kirkland Lake classrooms were built on a former mine shaft",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/kirkland-lake-classrooms-were-built-on-a-former-mine-shaft/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/76KLQCTGSZFZPEZ435VTKFVHAQ.jpg?auth=fc03082b8b494ed0a78c7bc5ad41e261145090cbc506ed16b7be13195a90e025&smart=true&width=1351&height=760",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Police use of GTA VI trend highlights social media issues, expert says",
+   "summary": "Some Canadian police services have joined a viral online trend referencing the new Grand Theft Auto VI video game. An expert says the trend highlights broader issues with police forces' use of social media.",
+   "articles": [
+    {
+     "outlet": "Sudbury.com",
+     "author": "Paola Loriggio, The Canadian Press",
+     "title": "Police use of GTA VI trend highlights broader issue with forces' social media: expert",
+     "link": "https://www.sudbury.com/beyond-local/police-use-of-gta-vi-trend-highlights-broader-issue-with-forces-social-media-expert-13100601",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/207d634eb40f940f869c06dcf01eda7261721140957e4ed01257202e71978c76.jpg;w=960",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "$356,000 tech upgrade aims to fix council meeting problems",
+   "summary": "A $356,000 technology upgrade is intended to address problems with city council meetings. One year ago, technical issues turned a council meeting into what Mayor Shoemaker called \"a complete gong show.\"",
+   "articles": [
+    {
+     "outlet": "SooToday",
+     "author": "David Helwig",
+     "title": "$356,000 tech upgrade makes city council less of a gong show",
+     "link": "https://www.sootoday.com/local-news/356000-tech-upgrade-makes-city-council-less-of-a-gong-show-13104496",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sootoday/images/stock-images/gong-show.jpeg;w=960",
+     "image_credit": "NBC Television Network publicity photo"
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Date set for removal of Homer Foster's name from Sault waterfront",
+   "summary": "A date has been set for the removal of Homer Foster's name from a stretch of Sault waterfront. Foster Drive was named after a man who pleaded guilty in 1984 to two charges of sexual assault and one count of indecent assault.",
+   "articles": [
+    {
+     "outlet": "SooToday",
+     "author": "David Helwig",
+     "title": "Date set for removal of Homer Foster's name from Sault's waterfront",
+     "link": "https://www.sootoday.com/local-news/date-set-for-removal-of-homer-fosters-name-from-saults-waterfront-13100130",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sootoday/images/miscellaneous-stock-images/merrifield-family.png;w=960",
+     "image_credit": "Supplied image"
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Labour",
+   "headline": "Ministry investigating workplace incident at Vale",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Sudbury Star",
+     "author": "",
+     "title": "Ministry investigating after workplace incident at Vale",
+     "link": "https://www.thesudburystar.com/news/ministry-investigating-after-workplace-incident-at-vale/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.thesudburystar.com/wp-content/uploads/sites/12/2026/08/20251024jl19102.su_.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2288 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Provincial politics",
+   "headline": "Quebec cuts gas tax by seven cents by mid-January",
+   "summary": "The Quebec government will stick to its plan to cut the gas tax by about seven cents per litre before the holiday season, despite a significant drop in pump prices since the summer. Some environmentalists say the measure will mainly benefit heavy gasoline consumers.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Québec va réduire la taxe sur l’essence, malgré la baisse des prix à la pompe",
+     "link": "https://www.journaldequebec.com/2026/12/07/quebec-va-reduire-la-taxe-sur-lessence-malgre-la-baisse-des-prix-a-la-pompe",
+     "angle": "French-language framing of the decision and its timeline ahead of the holidays.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/685d4400-202b-11ef-8bd9-5f4a994fa8c3_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1200&h=800&width=1440",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec to cut gas tax despite price drop.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Quebec plans to cut gas tax by about seven cents per litre before the holidays.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "The Premier says families are struggling to make ends meet."
+      ],
+      "tilt": {
+       "Government of Quebec": 0,
+       "David Suzuki Foundation": 0
+      },
+      "tilt_rel": {
+       "Government of Quebec": -0.12,
+       "David Suzuki Foundation": 0.12
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec cuts gas prices by seven cents ahead of the holidays despite criticism",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-cuts-gas-prices-by-seven-cents-ahead-of-the-holidays-despite-criticism/",
+     "angle": "Details on the amount of the cut and mention of criticism.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JFY3MKE3GRB4TLOOOE6RD7YTAQ.jpg?auth=8a269fadf653cdbdc070d67a52db56c560534a2f767a7f37c20b3ef926a5bdbf&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec cutting gas prices despite criticism.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Quebec plans to cut gas tax by about seven cents per litre before the holidays.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "The Premier says families are struggling to make ends meet."
+      ],
+      "tilt": {
+       "Government of Quebec": 0,
+       "David Suzuki Foundation": 0
+      },
+      "tilt_rel": {
+       "Government of Quebec": -0.12,
+       "David Suzuki Foundation": 0.12
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Quebec cuts gasoline prices by seven cents ahead of the holidays, despite criticism",
+     "link": "https://montreal.citynews.ca/2026/12/07/gas-price-quebec-cut/",
+     "angle": "Adds the environmentalists' view on the measure's impact on heavy consumers and low-income households.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec cutting gas prices despite criticism.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Andréanne Brazeau, David Suzuki Foundation",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Marco Festa-Bianchet, Université de Sherbrooke",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Patricia Clermont, AQME",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Marc-André Viau, Équiterre",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Paul St-Pierre Plamondon, Premier of Quebec",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Health Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Beyond Oil and Gas Alliance (BOGA)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "La Presse Canadienne",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Quebec government",
+       "Environmental groups and advocates"
+      ],
+      "lead_with": "Quebec plans to cut gas tax by about seven cents per litre before the holidays.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Government of Quebec": 0.48,
+       "David Suzuki Foundation": -0.5
+      },
+      "tilt_rel": {
+       "Government of Quebec": 0.5,
+       "David Suzuki Foundation": -0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Paul St-Pierre Plamondon maintient qu’il réduira la taxe sur l’essence d’ici la mi-janvier",
+     "link": "https://ici.radio-canada.ca/article/info/2305575/taxe-essence-quebec-promesse-pq",
+     "angle": "Paul St-Pierre Plamondon's position on keeping the promise by mid-January.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paul-st-pierre-plamondon-pm-quebec-61608.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Premier maintains plan to cut gas tax by mid-January.",
+      "claims": [
+       "The cut could be announced Thursday in the budget update."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Paul St-Pierre Plamondon, Premier of Quebec",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Parti Québécois",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Quebec government"
+      ],
+      "lead_with": "Quebec plans to cut gas tax by about seven cents per litre before the holidays.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Government of Quebec": 0.98,
+       "David Suzuki Foundation": -1.0
+      },
+      "tilt_rel": {
+       "Government of Quebec": 1.12,
+       "David Suzuki Foundation": -1.12
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Pierre-Yves McSween analyse les annonces économiques du Parti québécois",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2549432/pierre-yves-mcsween-analyse-annonces-pq-point-vue-financier",
+     "angle": "Financial analysis by Pierre-Yves McSween of the Parti québécois government's announcements, including the tax cut and the abolition of the QST on used goods.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/tum-pierre-yves-mcsween-studio-1.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "Financial analysis of PQ economic announcements.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Pierre-Yves McSween",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": null,
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 3,
+      "left_out": [
+       "Quebec plans to cut gas tax by about seven cents per litre before the holidays.",
+       "Gas prices have dropped significantly in recent weeks.",
+       "The Premier says families are struggling to make ends meet."
+      ],
+      "tilt": {
+       "Government of Quebec": -1.02,
+       "David Suzuki Foundation": 1.0
+      },
+      "tilt_rel": {
+       "Government of Quebec": -1.38,
+       "David Suzuki Foundation": 1.38
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Quebec plans to cut gas tax by about seven cents per litre before the holidays.",
+     "lead_agree": 4,
+     "lead_of": 4,
+     "shared": 3,
+     "left_out": [
+      "The Premier says families are struggling to make ends meet."
+     ],
+     "tilt": {
+      "Government of Quebec": -0.52,
+      "David Suzuki Foundation": 0.5
+     },
+     "tilt_rel": {
+      "Government of Quebec": -0.6,
+      "David Suzuki Foundation": 0.6
+     }
+    },
+    "only": [
+     {
+      "fact": "Environmentalists say the measure mainly benefits heavy gasoline consumers.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Regular gas already sells at $1.53 average in Quebec.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Gas was around $1.96 when the tax-cut promise was made three months ago.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The PQ promised to halve QST on gas for at least one year.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The measure is estimated to cost $700M over two fiscal years.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The cut is to be done within the first 100 days, by mid-January.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The Premier acknowledges oil is not sound long-term technology.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Health Canada links poor air quality to ~4,000 premature deaths yearly in Quebec.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Quebec committed at COP31 to publishing a fossil-fuel transition roadmap.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "The PQ is a minority government; PCQ and QS support the measure.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The cut could be announced Thursday in the finance minister's update.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The Premier says the measure protects drivers against future price spikes.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Quebec government",
+     "Environmental groups and advocates"
+    ],
+    "field_tilt": {
+     "David Suzuki Foundation": -0.1,
+     "Government of Quebec": 0.09
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Quebec to reverse grocery tax cut, reinvest $22.5M in food security",
+   "summary": "Quebec Premier Paul St-Pierre Plamondon announced Monday that the government will repeal a Coalition Avenir Québec tax cut on some grocery items and reinvest $22.5 million in organizations combating food insecurity in the province. The amount represents a 31 per cent increase in the budget for food security. Food-aid organizations in the Estrie region welcomed the announcement.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Boshko Maric",
+     "title": "Quebec to reverse grocery tax cut, reinvest $22.5M to combat food insecurity in province",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-premier-funding-food-insecurity-9.7450886?cmp=rss",
+     "angle": "Basic report on the announcement, including the Coalition Avenir Québec tax cut being reversed.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f1a9e043-2bf4-4ff5-a441-e04f168e1903,1796660730868/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C37%2C4000%2C2250%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec repealing grocery tax cut to fund food assistance.",
+      "claims": [
+       "The move follows through on an election campaign promise."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Lorrine Larouche",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Quebec government (Premier Paul St-Pierre Plamondon)",
+       "Food-aid organizations and food banks"
+      ],
+      "lead_with": "Quebec Premier Paul St-Pierre Plamondon announced the government will repeal a grocery tax cut.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "The tax repeal frees up $100 million for food security intervention."
+      ],
+      "tilt": {
+       "Government of Quebec": 0.48,
+       "Food Banks of Quebec": -0.52
+      },
+      "tilt_rel": {
+       "Government of Quebec": 2.5,
+       "Food Banks of Quebec": -2.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec to restore sales tax on some groceries and reinvest money for food security",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-to-restore-sales-tax-on-some-groceries-and-reinvest-money-for-food-security/",
+     "angle": "States the $22.5 million will go to financial support for food aid programs.",
+     "also_in": [
+      "Global News",
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/JG4WWBKX4U2O4MOPCJJ5QMOJSQ.jpg?auth=eabfa9af0d73da0607298257ad5cfa9ed1e89fb6d3a90990156bf47675e31b1e&smart=true&width=1500&height=1071",
+     "image_credit": "PRImageFactory",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec restoring sales tax on groceries for food security.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Quebec Premier Paul St-Pierre Plamondon announced the government will repeal a grocery tax cut.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 11,
+      "left_out": [
+       "The tax cut was enacted by the former Coalition Avenir Québec government.",
+       "The announcement was made Monday at a Montreal food bank.",
+       "The tax cut applied to items like ice cream, doughnuts, cookies, cut fruit, salted nuts, toilet paper.",
+       "Food insecurity rose from one in 10 households in 2019 to one in five by 2025.",
+       "$11 million goes to Meals on Wheels programs across the province.",
+       "$7.5 million goes to Food Banks of Quebec.",
+       "$3 million goes to organizations providing food in schools.",
+       "$1 million goes to Fondation Olo, supporting young families with food insecurity.",
+       "The tax repeal frees up $100 million for food security intervention."
+      ],
+      "tilt": {
+       "Government of Quebec": -2.52,
+       "Food Banks of Quebec": 2.48
+      },
+      "tilt_rel": {
+       "Government of Quebec": -1.5,
+       "Food Banks of Quebec": 1.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Québec ajoute 22,5 millions $ au soutien de l’aide alimentaire",
+     "link": "https://ici.radio-canada.ca/article/info/2305503/quebec-22-millions-aide-alimentaire-supplementaire",
+     "angle": "Explains that the sum represents a 31 per cent increase in the food security budget.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pspp-82953.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec adds $22.5M to food-aid support.",
+      "claims": [],
+      "loaded": [
+       "dont les propos trahissent le dédain",
+       "se est désolé",
+       "a fait valoir"
+      ],
+      "sources": [
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Alexandre Lebel",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "La Presse canadienne",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Quebec government (Premier Paul St-Pierre Plamondon)",
+       "Food-aid organizations and food banks"
+      ],
+      "lead_with": "$22.5 million will be reinvested in organizations combating food insecurity.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Government of Quebec": 0,
+       "Food Banks of Quebec": 0
+      },
+      "tilt_rel": {
+       "Government of Quebec": 1.83,
+       "Food Banks of Quebec": -1.83
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La bonification de l’aide alimentaire par Québec bien accueillie en Estrie",
+     "link": "https://ici.radio-canada.ca/article/info/2305661/aide-alimentaire-bien-accueilli-estrie",
+     "angle": "Covers reactions from food-aid organizations Moisson Estrie and Sercovie in the Estrie region.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/banques-alimentaires-1164.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Estrie food-aid organizations welcome Quebec's funding increase.",
+      "claims": [],
+      "loaded": [
+       "fait des heureux",
+       "voient d'un bon œil",
+       "se réjouit"
+      ],
+      "sources": [
+       {
+        "name": "Christian Bibeau",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Stéphanie-Claude Leclerc",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Food-aid organizations and food banks"
+      ],
+      "lead_with": "Food-aid organizations in the Estrie region welcomed the announcement.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 10,
+      "left_out": [
+       "Quebec Premier Paul St-Pierre Plamondon announced the government will repeal a grocery tax cut.",
+       "The tax cut was enacted by the former Coalition Avenir Québec government.",
+       "$22.5 million will be reinvested in organizations combating food insecurity.",
+       "The announcement was made Monday at a Montreal food bank.",
+       "The tax cut applied to items like ice cream, doughnuts, cookies, cut fruit, salted nuts, toilet paper.",
+       "Food insecurity rose from one in 10 households in 2019 to one in five by 2025.",
+       "$11 million goes to Meals on Wheels programs across the province.",
+       "$7.5 million goes to Food Banks of Quebec.",
+       "$3 million goes to organizations providing food in schools.",
+       "$1 million goes to Fondation Olo, supporting young families with food insecurity."
+      ],
+      "tilt": {
+       "Government of Quebec": -3.52,
+       "Food Banks of Quebec": 3.48
+      },
+      "tilt_rel": {
+       "Government of Quebec": -2.83,
+       "Food Banks of Quebec": 2.83
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "The amount represents a 31 per cent increase in the food security budget."
+     ],
+     "loaded": [],
+     "lead_with": "Quebec Premier Paul St-Pierre Plamondon announced the government will repeal a grocery tax cut.",
+     "lead_agree": 2,
+     "lead_of": 4,
+     "shared": 11,
+     "left_out": [
+      "The tax cut was enacted by the former Coalition Avenir Québec government.",
+      "The announcement was made Monday at a Montreal food bank.",
+      "The tax cut applied to items like ice cream, doughnuts, cookies, cut fruit, salted nuts, toilet paper.",
+      "Food insecurity rose from one in 10 households in 2019 to one in five by 2025.",
+      "$11 million goes to Meals on Wheels programs across the province.",
+      "$7.5 million goes to Food Banks of Quebec.",
+      "$3 million goes to organizations providing food in schools.",
+      "$1 million goes to Fondation Olo, supporting young families with food insecurity.",
+      "The tax repeal frees up $100 million for food security intervention."
+     ],
+     "tilt": {
+      "Government of Quebec": -2.02,
+      "Food Banks of Quebec": 1.98
+     },
+     "tilt_rel": {
+      "Government of Quebec": -0.62,
+      "Food Banks of Quebec": 0.62
+     }
+    },
+    "only": [
+     {
+      "fact": "Food-aid organizations in the Estrie region welcomed the announcement.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "In 2025, average monthly food-assistance requests in Quebec were 3.1 million.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Entraide Agapè director Lorrine Larouche said funding won't ease operational challenges.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Larouche said food-box distribution nearly doubled from three years ago without more funding.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Larouche said staff lack human resources to understand clients' needs.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The announcement was framed as following through on an election campaign promise.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The $22.5 million is recovered from the tax repeal, not new money.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The tax cut was announced in May by predecessor Christine Fréchette.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "367,000 Quebecers daily reduce portions or skip meals for lack of means.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Food Banks of Quebec DG Alexandre Lebel reported 5% increase over last year, 43% over five years.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "3.2 million food-aid requests per month in Quebec, per Lebel.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A quarter of food-bank users have employment as their primary income source.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "One third of food-aid beneficiaries are children.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "St-Pierre Plamondon said the state must address root causes of poverty growth.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Moisson Estrie DG Christian Bibeau said the investment was necessary.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bibeau said the funding would bring fresh food for redistribution in Estrie.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bibeau recognized organizations would benefit from a recurring envelope.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Sercovie DG Stéphanie-Claude Leclerc welcomed the $10 million for Meals on Wheels.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Sercovie reported a 17% increase in meals delivered over two years.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Leclerc said growing needs are making service increasingly difficult for seniors.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The $7.5M for food banks includes $1M for college and university students.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Quebec government (Premier Paul St-Pierre Plamondon)",
+     "Food-aid organizations and food banks"
+    ],
+    "field_tilt": {
+     "Food Banks of Quebec": 1.36,
+     "Government of Quebec": -1.39
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Quebec premier defends province after Kinew calls secularism law 'legislative racism'",
+   "summary": "Manitoba Premier Wab Kinew called Quebec's secularism law barring public servants in positions of authority from wearing religious symbols \"legislative racism\" and refused to apologize or retract the characterization after being pressed to do so by Quebec Premier Paul St-Pierre Plamondon. St-Pierre Plamondon said he would make himself spokesperson for Quebecers he says are fed up of being told they are racist every time they pass legislation confirmed by the Supreme Court.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "«Racisme législatif»: Kinew refuse toujours de s’excuser pour ses propos au sujet de la Loi sur la laïcité",
+     "link": "https://www.journaldequebec.com/2026/12/07/racisme-legislatif---kinew-refuse-de-sexcuser-pour-ses-propos-sur-la-loi-sur-la-laicite",
+     "angle": "Focuses on Kinew's refusal to apologize or withdraw his characterization of the law.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/6273b600-e92b-11ee-9450-316d8e04f751_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1200&h=800&width=1440",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Kinew refuses to apologize for \"legislative racism\" remark.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Wab Kinew",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Manitoba Premier Wab Kinew",
+       "Quebec Premier Paul St-Pierre Plamondon"
+      ],
+      "lead_with": "Kinew refused to apologize or retract the characterization.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 4,
+      "left_out": [
+       "St-Pierre Plamondon said he would be spokesperson for Quebecers fed up of being called racist.",
+       "St-Pierre Plamondon noted the law was confirmed by the Supreme Court.",
+       "First ministers' meeting expected Tuesday in Mississauga."
+      ],
+      "tilt": {
+       "Government of Manitoba": 1.5,
+       "Government of Quebec": -1.52
+      },
+      "tilt_rel": {
+       "Government of Manitoba": 2.5,
+       "Government of Quebec": -2.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Ian Froese",
+     "title": "Quebec premier vows to defend province as Manitoba's Wab Kinew refuses to apologize for calling law 'racist'",
+     "link": "https://www.cbc.ca/news/canada/manitoba/quebec-paul-st-pierre-plamondon-defends-province-bill-21-wab-kinew-9.7451406?cmp=rss",
+     "angle": "Explains what the law bars and frames the exchange between the two premiers.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/67ce63fe-3829-4bea-bb89-df93cdc853f5,1796675640105/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6009%2C3380%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec premier defends province; Kinew refuses to apologize.",
+      "claims": [
+       "St-Pierre Plamondon is standing up for his province."
+      ],
+      "loaded": [
+       "railed against",
+       "flak"
+      ],
+      "sources": [
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Wab Kinew",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Supreme Court of Canada",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Danielle Smith",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "CBC's Power & Politics",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Manitoba Premier Wab Kinew",
+       "Quebec Premier Paul St-Pierre Plamondon"
+      ],
+      "lead_with": "St-Pierre Plamondon said he would be spokesperson for Quebecers fed up of being called racist.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Government of Manitoba": -1.0,
+       "Government of Quebec": 0.98
+      },
+      "tilt_rel": {
+       "Government of Manitoba": -0.83,
+       "Government of Quebec": 0.83
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "St-Pierre Plamondon says he'll stand up for Quebecers accused of racism over secularism law",
+     "link": "https://www.cbc.ca/player/play/9.7451185?cmp=rss",
+     "angle": "Includes St-Pierre Plamondon's full response and mentions an upcoming first ministers' meeting.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/95087228-d49a-4be3-85e6-0f4a20fc33e3,1796666489926/full/max/0/default.jpg?im=Crop%2Crect%3D%28209%2C35%2C1479%2C831%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "St-Pierre Plamondon to stand up for Quebecers accused of racism.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Wab Kinew",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Manitoba Premier Wab Kinew",
+       "Quebec Premier Paul St-Pierre Plamondon"
+      ],
+      "lead_with": "St-Pierre Plamondon said he would be spokesperson for Quebecers fed up of being called racist.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [
+       "Kinew refused to apologize or retract the characterization."
+      ],
+      "tilt": {
+       "Government of Manitoba": -1.0,
+       "Government of Quebec": 0.98
+      },
+      "tilt_rel": {
+       "Government of Manitoba": -0.83,
+       "Government of Quebec": 0.83
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebecers are tired of being called racist for Bill 21 and other laws, premier says",
+     "link": "https://montrealgazette.com/news/provincial-news/provincial-politics/st-pierre-plamondon-wab-kinew-racism-bill-21-council-of-the-federation/",
+     "angle": "Headline framing of St-Pierre Plamondon's position on Quebecers being called racist over Bill 21.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/pspp.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec premier says Quebecers tired of being called racist.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Quebec Premier Paul St-Pierre Plamondon"
+      ],
+      "lead_with": "St-Pierre Plamondon said he would be spokesperson for Quebecers fed up of being called racist.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 5,
+      "left_out": [
+       "Kinew called Quebec's secularism law \"legislative racism\".",
+       "Kinew refused to apologize or retract the characterization.",
+       "St-Pierre Plamondon said he would be spokesperson for Quebecers fed up of being called racist.",
+       "St-Pierre Plamondon noted the law was confirmed by the Supreme Court.",
+       "First ministers' meeting expected Tuesday in Mississauga."
+      ],
+      "tilt": {
+       "Government of Manitoba": -1.0,
+       "Government of Quebec": 0.98
+      },
+      "tilt_rel": {
+       "Government of Manitoba": -0.83,
+       "Government of Quebec": 0.83
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Kinew called Quebec's secularism law \"legislative racism\".",
+     "lead_agree": 0,
+     "lead_of": 4,
+     "shared": 5,
+     "left_out": [
+      "First ministers' meeting expected Tuesday in Mississauga."
+     ],
+     "tilt": {
+      "Government of Manitoba": 0.5,
+      "Government of Quebec": -0.52
+     },
+     "tilt_rel": {
+      "Government of Manitoba": 0.88,
+      "Government of Quebec": -0.88
+     }
+    },
+    "only": [
+     {
+      "fact": "Quebec's law bars public servants in positions of authority from wearing religious symbols.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "St-Pierre Plamondon pressed Kinew to apologize.",
+      "outlets": [
+       "Journal de Québec"
+      ]
+     },
+     {
+      "fact": "Bill 21 was upheld by Canada's top court last month.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Court ruled Quebec could invoke the notwithstanding clause for Bill 21.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Quebec passed Bill 21 in 2019.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Kinew argued the law discriminates against Muslims, Sikhs, other minorities.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Leaders of most Quebec political parties demanded a retraction and apology.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Alberta Premier Danielle Smith criticized Kinew.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Smith said Kinew should focus on his own province's $5B equalization.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Kinew said \"Non, jamais\" (no, never) when asked about apologizing.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Kinew called the matter the \"No. 1 moral issue in Canada\" and called the law sexist.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Kinew criticized other premiers for using the notwithstanding clause against minorities.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Alberta invoked the notwithstanding clause for laws affecting trans people.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Saskatchewan used the notwithstanding clause for laws on names, pronouns, sexual health education.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "PM Carney did not answer whether he believes the law is \"legislative racism.\"",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Carney said he respects the Supreme Court's ruling, calling it \"complex.\"",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "St-Pierre Plamondon said he hopes premiers can work together on other issues.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Quebec legislature blocked a motion denouncing Kinew.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Manitoba Premier Wab Kinew",
+     "Quebec Premier Paul St-Pierre Plamondon"
+    ],
+    "field_tilt": {
+     "Government of Manitoba": -0.38,
+     "Government of Quebec": 0.35
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Former Hydro-Québec researcher acquitted of spying for China",
+   "summary": "A former Hydro-Québec researcher, Yuesheng Wang, has been acquitted of economic espionage for the benefit of China. The judge found that the evidence did not prove Wang obtained or transmitted trade secrets.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Un ex-chercheur d'Hydro-Québec acquitté d'espionnage",
+     "link": "https://www.journaldequebec.com/2026/12/07/un-ex-chercheur-dhydro-quebec-acquitte-despionnage",
+     "angle": "Notes the judge's finding that Wang was not leading a 'double professional life.'",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/001257_196409208d3800-840e-4bf2-9da8-e51ef5688838_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=2924&h=2123&width=1440",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Acquittal of ex-Hydro-Québec researcher on espionage charges.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Yuesheng Wang, former Hydro-Québec researcher, acquitted of economic espionage for China.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 17,
+      "left_out": [
+       "Judge found evidence did not prove Wang obtained or transmitted trade secrets.",
+       "Wang also acquitted of unauthorized computer use, breach of trust, and related charges.",
+       "Judge Marcoux presided; ruling delivered in Longueuil, Que.",
+       "Wang worked at Hydro-Québec's CETEES research institute from 2016 to 2022.",
+       "An academic paper in March 2022 including Wang's name triggered an internal probe.",
+       "Probe was transferred to RCMP; Wang arrested in November 2022.",
+       "Wang testified he spoke neither French nor English when hired in 2016.",
+       "Wang said he lacked proper training on ethics and workplace standards.",
+       "Wang said he felt insecure due to language barrier, manager tension, permit issues.",
+       "Wang said information in applications was open source from his academic career.",
+       "Judge found Wang's story credible; Crown failed to prove criminal intent.",
+       "Judge said shared documents were based on self-promotion and general scientific knowledge.",
+       "Judge said some actions were inappropriate but not criminal.",
+       "Crown prosecutor Claudine Dib said she would study the decision before deciding on appeal.",
+       "Wang's lawyers said he has no legal status in Canada, cannot work or access health care.",
+       "Wang's lawyers suggested grounds for a civil case against Hydro-Québec."
+      ],
+      "tilt": {
+       "Government of Quebec": 2.98,
+       "Yuesheng Wang and defence lawyers": -6.0,
+       "Hydro-Québec": 3.0
+      },
+      "tilt_rel": {
+       "Government of Quebec": 1.5,
+       "Yuesheng Wang and defence lawyers": -3.5,
+       "Hydro-Québec": 2.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Morgan Lowrie",
+     "title": "Former Hydro-Québec employee acquitted of spying for the benefit of China",
+     "link": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-yuesheng-wang-acquitted-of-spying-china-9.7451020?cmp=rss",
+     "angle": "Names the judge, Jean-Philippe Marcoux, and the Longueuil courthouse where the ruling was delivered.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/2aa2f5f9-5f79-423a-89ef-25233b1aae9b,1796662297000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C28%2C4984%2C2803%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Acquittal of first person charged under Security of Information Act.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Judge Jean-Philippe Marcoux",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Crown prosecutor Claudine Dib",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Gary Martin (defence lawyer)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Alexandra Boulanger (defence lawyer)",
+        "primary": true,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Crown prosecution",
+       "Yuesheng Wang and defence lawyers"
+      ],
+      "lead_with": "Yuesheng Wang, former Hydro-Québec researcher, acquitted of economic espionage for China.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Government of Quebec": 0,
+       "Yuesheng Wang and defence lawyers": 1.0,
+       "Hydro-Québec": -1.0
+      },
+      "tilt_rel": {
+       "Government of Quebec": -2.25,
+       "Yuesheng Wang and defence lawyers": 5.25,
+       "Hydro-Québec": -3.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un ex-chercheur d’Hydro-Québec acquitté d’espionnage économique",
+     "link": "https://ici.radio-canada.ca/article/info/2305517/ex-chercheur-hydro-quebec-acquitte-espionnage-wang",
+     "angle": "French-language account of the acquittal and the judge's reasoning on trade secrets.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/yuesheng-wang-proces.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Acquittal of ex-Hydro-Québec researcher on economic espionage charges.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Yuesheng Wang, former Hydro-Québec researcher, acquitted of economic espionage for China.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 17,
+      "left_out": [
+       "Wang also acquitted of unauthorized computer use, breach of trust, and related charges.",
+       "Judge Marcoux presided; ruling delivered in Longueuil, Que.",
+       "Wang worked at Hydro-Québec's CETEES research institute from 2016 to 2022.",
+       "An academic paper in March 2022 including Wang's name triggered an internal probe.",
+       "Probe was transferred to RCMP; Wang arrested in November 2022.",
+       "Wang testified he spoke neither French nor English when hired in 2016.",
+       "Wang said he lacked proper training on ethics and workplace standards.",
+       "Wang said he felt insecure due to language barrier, manager tension, permit issues.",
+       "Wang said information in applications was open source from his academic career.",
+       "Judge found Wang's story credible; Crown failed to prove criminal intent.",
+       "Judge said shared documents were based on self-promotion and general scientific knowledge.",
+       "Judge said some actions were inappropriate but not criminal.",
+       "Crown prosecutor Claudine Dib said she would study the decision before deciding on appeal.",
+       "Wang's lawyers said he has no legal status in Canada, cannot work or access health care.",
+       "Wang's lawyers suggested grounds for a civil case against Hydro-Québec."
+      ],
+      "tilt": {
+       "Government of Quebec": 2.65,
+       "Yuesheng Wang and defence lawyers": -5.33,
+       "Hydro-Québec": 2.67
+      },
+      "tilt_rel": {
+       "Government of Quebec": 1.09,
+       "Yuesheng Wang and defence lawyers": -2.66,
+       "Hydro-Québec": 1.59
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Former Hydro-Québec worker acquitted of spying for the benefit of China",
+     "link": "https://www.ctvnews.ca/montreal/article/former-hydro-quebec-worker-acquitted-of-spying-for-the-benefit-of-china/",
+     "angle": "Brief wire-service summary of the acquittal.",
+     "also_in": [
+      "Global News"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/OUZTAN5RKSHD656UTD53C6VYLA.jpg?auth=717450b43b7cc2680ad5eb5c2e8c1045bcbdb21a2c05e3b63087d19746a07e70&smart=true&width=1400&height=1019",
+     "image_credit": "Christinne Muschi",
+     "coverage": {
+      "kind": "news",
+      "lead": "Acquittal of former Hydro-Québec worker on espionage charges.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Yuesheng Wang, former Hydro-Québec researcher, acquitted of economic espionage for China.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 17,
+      "left_out": [
+       "Judge found evidence did not prove Wang obtained or transmitted trade secrets.",
+       "Wang also acquitted of unauthorized computer use, breach of trust, and related charges.",
+       "Judge Marcoux presided; ruling delivered in Longueuil, Que.",
+       "Wang worked at Hydro-Québec's CETEES research institute from 2016 to 2022.",
+       "An academic paper in March 2022 including Wang's name triggered an internal probe.",
+       "Probe was transferred to RCMP; Wang arrested in November 2022.",
+       "Wang testified he spoke neither French nor English when hired in 2016.",
+       "Wang said he lacked proper training on ethics and workplace standards.",
+       "Wang said he felt insecure due to language barrier, manager tension, permit issues.",
+       "Wang said information in applications was open source from his academic career.",
+       "Judge found Wang's story credible; Crown failed to prove criminal intent.",
+       "Judge said shared documents were based on self-promotion and general scientific knowledge.",
+       "Judge said some actions were inappropriate but not criminal.",
+       "Crown prosecutor Claudine Dib said she would study the decision before deciding on appeal.",
+       "Wang's lawyers said he has no legal status in Canada, cannot work or access health care.",
+       "Wang's lawyers suggested grounds for a civil case against Hydro-Québec."
+      ],
+      "tilt": {
+       "Government of Quebec": 2.98,
+       "Yuesheng Wang and defence lawyers": -6.0,
+       "Hydro-Québec": 3.0
+      },
+      "tilt_rel": {
+       "Government of Quebec": 1.5,
+       "Yuesheng Wang and defence lawyers": -3.5,
+       "Hydro-Québec": 2.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Chinese national accused of spying on Hydro-Québec acquitted on all charges",
+     "link": "https://montrealgazette.com/news/local-crime/hydro-quebec-spy-trial-acquittal-economic-espionage/",
+     "angle": "Notes that Wang was a Chinese national and was acquitted on all charges.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1207-city-spy-9955_306682219.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Chinese national accused of spying on Hydro-Québec acquitted on all charges.",
+      "claims": [
+       "Wang was alleged to have shared confidential research with Chinese entities."
+      ],
+      "loaded": [
+       "breathless but smiling"
+      ],
+      "sources": [
+       {
+        "name": "Judge Jean-Philippe Marcoux",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Gary Martin (defence lawyer)",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Crown prosecutor Claudine Dib",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Hydro-Québec (statement)",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Crown prosecution",
+       "Yuesheng Wang and defence lawyers",
+       "Hydro-Québec"
+      ],
+      "lead_with": "Yuesheng Wang, former Hydro-Québec researcher, acquitted of economic espionage for China.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Government of Quebec": 0,
+       "Yuesheng Wang and defence lawyers": 0,
+       "Hydro-Québec": -0.67
+      },
+      "tilt_rel": {
+       "Government of Quebec": -1.84,
+       "Yuesheng Wang and defence lawyers": 4.41,
+       "Hydro-Québec": -2.59
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Yuesheng Wang, former Hydro-Québec researcher, acquitted of economic espionage for China.",
+     "lead_agree": 5,
+     "lead_of": 5,
+     "shared": 17,
+     "left_out": [
+      "Wang also acquitted of unauthorized computer use, breach of trust, and related charges.",
+      "Judge Marcoux presided; ruling delivered in Longueuil, Que.",
+      "Wang worked at Hydro-Québec's CETEES research institute from 2016 to 2022.",
+      "An academic paper in March 2022 including Wang's name triggered an internal probe.",
+      "Probe was transferred to RCMP; Wang arrested in November 2022.",
+      "Wang testified he spoke neither French nor English when hired in 2016.",
+      "Wang said he lacked proper training on ethics and workplace standards.",
+      "Wang said he felt insecure due to language barrier, manager tension, permit issues.",
+      "Wang said information in applications was open source from his academic career.",
+      "Judge found Wang's story credible; Crown failed to prove criminal intent.",
+      "Judge said shared documents were based on self-promotion and general scientific knowledge.",
+      "Judge said some actions were inappropriate but not criminal.",
+      "Crown prosecutor Claudine Dib said she would study the decision before deciding on appeal.",
+      "Wang's lawyers said he has no legal status in Canada, cannot work or access health care.",
+      "Wang's lawyers suggested grounds for a civil case against Hydro-Québec."
+     ],
+     "tilt": {
+      "Government of Quebec": 2.65,
+      "Yuesheng Wang and defence lawyers": -5.33,
+      "Hydro-Québec": 2.67
+     },
+     "tilt_rel": {
+      "Government of Quebec": 0.87,
+      "Yuesheng Wang and defence lawyers": -2.13,
+      "Hydro-Québec": 1.27
+     }
+    },
+    "only": [
+     {
+      "fact": "Wang was first person charged under Canada's Security of Information Act.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Crown alleged Wang applied to Chinese universities under Thousand Talents program.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Crown alleged Wang committed to assisting Chinese entities commercializing battery technologies.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wang was not leading a 'double professional life,' per the court.",
+      "outlets": [
+       "Journal de Québec"
+      ]
+     },
+     {
+      "fact": "RCMP national security team began investigation after Hydro-Québec complaint.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Judge said evidence does not depict an operation of economic espionage.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Judge described Wang as a researcher dedicated to fundamental science, isolated and precarious.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Hydro-Québec said it stands by its decision to dismiss Wang.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Hydro-Québec said it revoked Wang's access and co-operated with the investigation.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Defence lawyer Martin said Wang's credibility has been affected worldwide.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Wang was born and raised in China, resident of Candiac.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Judge noted Chinese talent programs exert structural pressure on diaspora scientists.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "A woman in the courtroom clapped when the hearing ended.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Crown prosecution",
+     "Yuesheng Wang and defence lawyers",
+     "Hydro-Québec"
+    ],
+    "field_tilt": {
+     "Hydro-Québec": 1.4,
+     "Yuesheng Wang and defence lawyers": -3.27,
+     "Government of Quebec": 1.72
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Data centre sector argues higher Hydro-Québec rates would 'destroy' it",
+   "summary": "Representatives from the data centre sector, including Google, presented their case before Quebec's energy regulator at a tribunal hearing in downtown Montreal, arguing that proposed higher energy rates would destroy the sector.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Higher Hydro-Québec rates would ‘destroy’ data centre sector, tribunal told",
+     "link": "https://www.ctvnews.ca/montreal/article/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/",
+     "angle": "Covers the tribunal hearing and the sector's argument about the impact of higher rates.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/EOSWYT6YD2RRLPVQH4SKFOJSM4.jpg?auth=de6dc6582d02bb4d9462dac25bd6fe5f0efbf116d9589a9704c847ae8fc05e34&smart=true&width=1400&height=989",
+     "image_credit": "Graham Hughes",
+     "coverage": {
+      "kind": "news",
+      "lead": "Higher rates would 'destroy' sector, tribunal told.",
+      "claims": [],
+      "loaded": [
+       "destroy"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Proposed higher energy rates would destroy the data centre sector.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [
+       "Google is among the industry actors involved.",
+       "Hydro-Québec plans to increase energy rates for data centres."
+      ],
+      "tilt": {
+       "Data centre industry": 1.0,
+       "Hydro-Québec": -1.0
+      },
+      "tilt_rel": {
+       "Data centre industry": 0.5,
+       "Hydro-Québec": -0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Google, other industry actors prepare to face Hydro-Québec in data centres hearing",
+     "link": "https://globalnews.ca/news/12181692/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/",
+     "angle": "Names Google and other industry actors expected to take the stand.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/10/8f7bb0c10a8cb5fa0250b442c34479ab3db9d4fcd896fe534e923c8b12e92f82_dee1c2.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Google and industry actors face Hydro-Québec at hearing.",
+      "claims": [],
+      "loaded": [
+       "face"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Hydro-Québec plans to increase energy rates for data centres.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [
+       "The hearing took place in downtown Montreal.",
+       "Proposed higher energy rates would destroy the data centre sector."
+      ],
+      "tilt": {
+       "Data centre industry": -1.0,
+       "Hydro-Québec": 1.0
+      },
+      "tilt_rel": {
+       "Data centre industry": -2.5,
+       "Hydro-Québec": 2.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Google other industry actors prepare to face hydro qu bec in data centres hearing",
+     "link": "https://www.thestar.com/business/google-other-industry-actors-prepare-to-face-hydro-qu-bec-in-data-centres-hearing/article_baec6589-8277-55c0-a683-e52924e483a3.html",
+     "angle": "Wire-service version of the same hearing coverage.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Industry actors prepare to face Hydro-Québec at hearing.",
+      "claims": [
+       "Proposed rate hike would nearly double industrial electricity rates."
+      ],
+      "loaded": [
+       "wreak havoc",
+       "jacking up",
+       "power-hungry",
+       "creaky",
+       "hefty",
+       "drastic",
+       "bitcoin diggers"
+      ],
+      "sources": [
+       {
+        "name": "Gabriel Angeli, First Block",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Brady Yauch, Power Advisory",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Hydro-Québec",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Luke Rossy, Hive Digital Technologies",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Consultants retained by Hydro-Québec",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Quebec's main hotel and restaurant association",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Régie de l'énergie",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Data centre industry",
+       "Hydro-Québec"
+      ],
+      "lead_with": "Hydro-Québec plans to increase energy rates for data centres.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Data centre industry": 2.0,
+       "Hydro-Québec": -2.0
+      },
+      "tilt_rel": {
+       "Data centre industry": 2.0,
+       "Hydro-Québec": -2.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [
+      "destroy"
+     ],
+     "lead_with": "Proposed higher energy rates would destroy the data centre sector.",
+     "lead_agree": 1,
+     "lead_of": 3,
+     "shared": 5,
+     "left_out": [
+      "Hydro-Québec plans to increase energy rates for data centres."
+     ],
+     "tilt": {
+      "Data centre industry": 1.0,
+      "Hydro-Québec": -1.0
+     },
+     "tilt_rel": {
+      "Data centre industry": 0.33,
+      "Hydro-Québec": -0.33
+     }
+    },
+    "only": [
+     {
+      "fact": "Industry actors are set to take the stand at the hearing.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Data centre industry",
+     "Hydro-Québec"
+    ],
+    "field_tilt": {
+     "Data centre industry": 0.67,
+     "Hydro-Québec": -0.67
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   }
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Strong winds and rain cut power to thousands across Quebec",
+   "summary": "A prolonged period of strong winds and persistent rain caused power outages across Quebec, with more than 1,700 Hydro-Québec customers affected as of Monday morning. Hydro-Québec warned some customers in the Estrie region may need to wait longer for power to be restored.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Rachel Lau",
+     "title": "Strong winds cut power to thousands of Quebec homes",
+     "link": "https://www.ctvnews.ca/montreal/weather/article/strong-winds-cut-power-to-thousands-of-quebec-homes/",
+     "angle": "Describes the weather conditions causing outages across the province.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VZRBXBW6YRAZDFPQSTHK623YCA.jpeg?auth=4e062a8a43cdbd64e91f02d88754720b53bc350c0dcf0b8b74d50795f8636895&smart=true&width=4032&height=3024",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Strong winds cutting power to thousands of Quebec homes.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Prolonged strong winds and persistent rain caused power outages across Quebec.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 1,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Update: Tens of thousands of Quebecers without power after windstorms",
+     "link": "https://montrealgazette.com/news/weather/montreal-weather-wind-warnings-gust-across-southern-quebec/",
+     "angle": "Updated count showing tens of thousands of Quebecers without power.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/0129-city-hydro_301007002.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Tens of thousands without power after windstorms.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Tens of thousands of Quebecers without power after windstorms.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 1,
+      "left_out": [
+       "Prolonged strong winds and persistent rain caused power outages across Quebec."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les conditions météorologiques privent d’électricité des milliers de clients en Estrie",
+     "link": "https://ici.radio-canada.ca/article/info/2305462/electricite-vent-interruption-conditions-meteorologiques-estrie",
+     "angle": "Focuses on outages in the Estrie region and Hydro-Québec's warning about longer wait times.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/photo-generique-nuit-camion-pannes-hydro-quebec-10-octobre-logo-hydro-quebec-69316.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Weather conditions cutting power to thousands in Estrie.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Sara-Ève Tremblay, Hydro-Québec spokesperson",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Hydro-Québec website",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Prolonged strong winds and persistent rain caused power outages across Quebec.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 1,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les conditions météorologiques causent des pannes de courant",
+     "link": "https://ici.radio-canada.ca/article/info/2305459/pannes-electricite-abitibi-vent-neige",
+     "angle": "Gives the figure of more than 1,700 Hydro-Québec customers affected Monday morning.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/photo-generique-nuit-camion-pannes-hydro-quebec-10-octobre-logo-hydro-quebec-69316.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Weather conditions causing power outages in Quebec.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Prolonged strong winds and persistent rain caused power outages across Quebec.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 1,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Prolonged strong winds and persistent rain caused power outages across Quebec.",
+     "lead_agree": 3,
+     "lead_of": 4,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "More than 1,700 Hydro-Québec customers affected as of Monday morning.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hydro-Québec warned some Estrie customers may need to wait longer for power.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Winds described as severe in addition to persistent rain.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Tens of thousands of Quebecers without power after windstorms.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Over 9,000 homes affected in Estrie at peak of outage.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hydro-Québec spokesperson Sara-Ève Tremblay explained difficult conditions for the grid.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "MRC de Memphrémagog most affected with over 2,600 customers without power.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "MRC du Haut-Saint-François had about 2,000 subscribers without electricity.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "About 1,000 clients affected in MRC du Granit.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "About 600 homes affected in Centre-du-Québec, mainly MRC d'Arthabaska.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Over 5,500 Estrie homes still without power by late afternoon.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hydro-Québec deployed many teams; branches contacting lines require field interventions.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hydro-Québec website reported nearly 25,000 subscribers affected province-wide.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Over 2,000 Hydro-Sherbrooke subscribers also lost power Monday late afternoon.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Health",
+   "headline": "Quebec pharmacists gain more autonomy starting Wednesday",
+   "summary": "Starting Wednesday, Quebec pharmacists will be able to treat certain common ailments and renew prescriptions for known conditions, after saying they had been 'handcuffed.'",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "« On avait les mains liées » : les pharmaciens auront plus d’autonomie dès mercredi",
+     "link": "https://ici.radio-canada.ca/article/info/2305666/pharmacies-loi-67-ordonnances-infections-services",
+     "angle": "Details of the new powers granted to pharmacists.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/produits-pharmaceutiques.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Pharmacists' hands were 'tied'; more autonomy from Wednesday.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Farel Gilbert, co-owner, Familiprix Farel et Martin Gilbert",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Bill 67",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Simon Roy-Martel (Radio-Canada)",
+        "primary": false,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Pharmacists said they had been 'handcuffed' in their previous role.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebec pharmacists are taking on more medical responsibilities. Will it help people avoid ERs?",
+     "link": "https://montrealgazette.com/news/health/quebec-pharmacists-wider-responsibilities-medical-system/",
+     "angle": "Question of whether this autonomy will help reduce emergency room visits.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1203-city-pharmacist-4432_306617787.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Pharmacists take on more medical responsibilities; questions about ER impact.",
+      "claims": [
+       "Goal is to ease burden on overcrowded ERs and expand primary care access."
+      ],
+      "loaded": [
+       "lauded"
+      ],
+      "sources": [
+       {
+        "name": "Golnasim Riahi, Montreal pharmacist-owner",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Geneviève Charbonneau, president, Association québécoise des pharmaciens propriétaires",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Sadaf Faisal, chief pharmacist officer, Canadian Pharmacists Association",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Bill 67",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Quebec pharmacists gain expanded scope of practice starting Wednesday, Dec. 9.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Quebec pharmacists gain expanded scope of practice starting Wednesday, Dec. 9.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 9,
+     "left_out": [
+      "Changes come under Bill 67, adopted in 2024.",
+      "Bill 67 aims to ease pressure on front-line primary care.",
+      "Pharmacists can diagnose and treat conditions like respiratory infections, otitis, shingles.",
+      "Pharmacists can renew prescriptions or prescribe for already-diagnosed conditions.",
+      "Not all services will be available in every pharmacy immediately.",
+      "Pharmacists underwent training sessions to prepare for expanded roles.",
+      "Patients should expect gradual changes and varying services across pharmacies."
+     ]
+    },
+    "only": [
+     {
+      "fact": "Pharmacists said they had been 'handcuffed' in their previous role.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Goal is to ease burden on overcrowded ERs and expand primary care access.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Canadian Pharmacists Association praised Bill 67 as empowering pharmacists.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Pharmacists are the most accessible health-care professionals.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Changes come during a busy period with vaccination campaigns and holidays.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Cocaine seizures more than double in Quebec, border agency says",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Cocaine seizures more than double in Quebec, border agency says",
+     "link": "https://montrealgazette.com/news/provincial-news/cocaine-seizures-more-than-double-in-quebec-border-agency-says/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/cbsa-windsor-cocaine_97098518.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Paul St-Pierre Plamondon speaks of a united front against Bill C-39",
+   "summary": "Quebec Premier Paul St-Pierre Plamondon will meet with some of his provincial counterparts, speaking of a united front against Bill C-39.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "PSPP évoque un front commun des provinces contre C-39",
+     "link": "https://ici.radio-canada.ca/article/info/2305721/pspp-front-commun-provinces-c-39",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paul-st-pierre-plamondon-pspp-75664.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Opposition parties press Quebec to modernize lobbying law",
+   "summary": "Following the SAAQclic fiasco, opposition parties are pressing the Quebec government to modernize the lobbying law. The lobbying commissioner says he has submitted a ready-made bill for elected officials.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Fiasco SAAQclic : les oppositions pressent Québec de moderniser la loi sur le lobbyisme",
+     "link": "https://ici.radio-canada.ca/article/info/2305603/saaqclic-lobbyisme-sap-loi",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-conseil-des-ministres-sur-la-photo-camille-pellerin-forget-photo-prise-a-lassemblee-nationale-quebec-canada-le-02-decembre-2026_02122026-photo-sylvain-roy-roussel-cbc--87619.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

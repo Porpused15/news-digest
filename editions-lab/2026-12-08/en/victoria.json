@@ -1,0 +1,669 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "victoria",
+ "name": "Victoria & Vancouver Island",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "Inquest begins into death of Indigenous man shot by police five years ago",
+   "summary": "A coroner's inquest into the death of Jared Lowndes, an Indigenous man shot and killed by RCMP in Campbell River on July 8, 2021, began on Dec. 7 in Burnaby. Lowndes' mother, Laura Holland, testified that he had feared police since childhood after being handcuffed and dragged from his home at age five.",
+   "articles": [
+    {
+     "outlet": "Times Colonist",
+     "author": "Roxanne Egan-Elliott",
+     "title": "Man killed by Campbell River RCMP had feared police since childhood: mom",
+     "link": "https://www.timescolonist.com/local-news/man-killed-by-campbell-river-rcmp-had-feared-police-since-childhood-mom-13103586",
+     "angle": "Details Laura Holland's testimony about Lowndes' childhood encounter with police.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/victoriatimescolonist/json/2023/10/jared-lowndes-thumb.png;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mother testifies son feared police since childhood.",
+      "claims": [
+       "Lowndes fled from police before the shooting.",
+       "His vehicle was boxed in by police vehicles and a police dog was lifted into it."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Laura Holland",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Neil Chantler",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Rolf Warburton",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "B.C. Prosecution Service",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "B.C. Coroners Service",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Lowndes family",
+       "RCMP officers",
+       "BC government"
+      ],
+      "lead_with": "Lowndes' mother Laura Holland testified that he feared police since childhood.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 12,
+      "left_out": [],
+      "tilt": {
+       "Laura Holland": 0,
+       "Royal Canadian Mounted Police": 0.96,
+       "Government of British Columbia": -1.0
+      },
+      "tilt_rel": {
+       "Laura Holland": 0.58,
+       "Royal Canadian Mounted Police": 1.33,
+       "Government of British Columbia": -1.92
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Emily Fagan",
+     "title": "Inquest into death of man shot by police in Campbell River begins",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/coroner-inquest-jared-lowndes-9.7451767?cmp=rss",
+     "angle": "Focuses on Holland's wait for answers over five years and her first-day testimony.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6098809,1713922180000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C562%2C316%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Inquest begins; officer who shot Lowndes excused from testifying.",
+      "claims": [
+       "The IIO found reasonable grounds to believe RCMP officers committed offences."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Laura Holland",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Independent Investigation Office of B.C.",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "B.C. Prosecution Service",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "B.C. Coroners Service",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Lowndes family",
+       "RCMP officers",
+       "BC government"
+      ],
+      "lead_with": "Two officers, including the shooter, were excused from testifying due to medical issues.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 14,
+      "left_out": [
+       "A five-person jury will determine facts and make recommendations.",
+       "The inquest is expected to last two weeks.",
+       "Presiding coroner is Larry Marzinzik."
+      ],
+      "tilt": {
+       "Laura Holland": 0,
+       "Royal Canadian Mounted Police": 0,
+       "Government of British Columbia": -0.67
+      },
+      "tilt_rel": {
+       "Laura Holland": 1.0,
+       "Royal Canadian Mounted Police": 0.49,
+       "Government of British Columbia": -1.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Amy Judd",
+     "title": "Coroner’s inquest into death of B.C. man killed by Mounties begins 5 years after death",
+     "link": "https://globalnews.ca/news/12182053/coroners-inquest-death-bc-man-killed-mounties-5-years-death/",
+     "angle": "Identifies Lowndes as a member of the Laksilyu Clan and provides details of the shooting.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2022/12/lowndes.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Coroner's inquest into police-involved death begins five years later.",
+      "claims": [
+       "An RCMP officer was stabbed and injured; a police dog was fatally stabbed.",
+       "The IIO opened the door to possible charges against three RCMP officers.",
+       "UBCIC called for a public inquiry into deaths of Indigenous peoples involving RCMP."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Laura Holland",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Neil Chandler",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "BC Prosecution Service",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Union of British Columbia Indian Chiefs",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Lowndes family",
+       "RCMP officers"
+      ],
+      "lead_with": "A coroner's inquest into Lowndes' death began Dec. 7 in Burnaby.",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 19,
+      "left_out": [
+       "Lowndes' mother Laura Holland testified that he feared police since childhood.",
+       "Lowndes was handcuffed and dragged from his home at age five.",
+       "Lowndes was 37 at the time of his death.",
+       "Lowndes fled from police before the shooting.",
+       "A five-person jury will determine facts and make recommendations.",
+       "Social services workers came to the family home with police when Lowndes was five.",
+       "Two officers, including the shooter, were excused from testifying due to medical issues.",
+       "Const. Colby Hendrickson is believed to have fired the fatal shots.",
+       "Sgt. Terry Deley is retired; Hendrickson is on leave from RCMP.",
+       "The B.C. Coroners Service proposed video testimony accommodations, rejected by medical professionals.",
+       "The family did not agree with the decision to excuse the officers.",
+       "Presiding coroner is Larry Marzinzik."
+      ],
+      "tilt": {
+       "Laura Holland": 0,
+       "Royal Canadian Mounted Police": 0,
+       "Government of British Columbia": 0.67
+      },
+      "tilt_rel": {
+       "Laura Holland": 0.17,
+       "Royal Canadian Mounted Police": -0.33,
+       "Government of British Columbia": 0.17
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Anna McMillan",
+     "title": "Coroner’s inquest begins five years after B.C. man shot and killed by police",
+     "link": "https://www.ctvnews.ca/vancouver/vancouver-island/article/coroners-inquest-begins-five-years-after-bc-man-shot-and-killed-by-police/",
+     "angle": "Contextualizes the inquest within the broader pattern of Indigenous deaths in police custody.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/EVUHR7K55VECRO35YHPDKRORIA.png?auth=b6a6b7ef80ffe4d792d9c627d2077c393396a649f466936ee7213cb07d8d4758&smart=true&width=1271&height=709",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Inquest begins five years after Indigenous man killed by police.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Jared Lowndes, an Indigenous man, was shot and killed by RCMP in Campbell River on July 8, 2021.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 19,
+      "left_out": [
+       "Lowndes' mother Laura Holland testified that he feared police since childhood.",
+       "Lowndes was handcuffed and dragged from his home at age five.",
+       "Lowndes was 37 at the time of his death.",
+       "Lowndes was fatally shot near a Tim Hortons parking lot in Campbell River.",
+       "Lowndes fled from police before the shooting.",
+       "Lowndes stabbed the police dog.",
+       "A five-person jury will determine facts and make recommendations.",
+       "Social services workers came to the family home with police when Lowndes was five.",
+       "Two officers, including the shooter, were excused from testifying due to medical issues.",
+       "Const. Colby Hendrickson is believed to have fired the fatal shots.",
+       "Sgt. Terry Deley is retired; Hendrickson is on leave from RCMP.",
+       "The B.C. Coroners Service proposed video testimony accommodations, rejected by medical professionals.",
+       "The family did not agree with the decision to excuse the officers.",
+       "A coroner's inquest does not assign fault or blame.",
+       "BCPS declined to approve charges, citing inability to prove beyond reasonable doubt.",
+       "The inquest is expected to last two weeks.",
+       "Presiding coroner is Larry Marzinzik."
+      ],
+      "tilt": {
+       "Laura Holland": -1.0,
+       "Royal Canadian Mounted Police": -2.04,
+       "Government of British Columbia": 3.0
+      },
+      "tilt_rel": {
+       "Laura Holland": -0.67,
+       "Royal Canadian Mounted Police": -2.42,
+       "Government of British Columbia": 3.08
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Nanaimo News Bulletin",
+     "author": "Marc Kitteringham",
+     "title": "Coroner’s Inquest into death of Campbell River man begins",
+     "link": "https://nanaimobulletin.com/2026/12/07/coroners-inquest-into-death-of-campbell-river-man-begins/",
+     "angle": "Provides the inquest start date and location, and notes the referral to the BC Coroners Service.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Coroner's inquest into death of Campbell River man begins.",
+      "claims": [
+       "A police dog was killed and the dog's handler was injured.",
+       "The IIO asked Crown counsel to consider charges against three officers.",
+       "Two RCMP members were compelled to attend but will not testify due to medical issues."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "BC Coroners Service",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "BC Prosecution Service",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "Independent Investigations Office",
+        "primary": true,
+        "side": 3
+       },
+       {
+        "name": "Rolf Warburton",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Laura Holland",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Lowndes family",
+       "RCMP officers",
+       "BC government"
+      ],
+      "lead_with": "A coroner's inquest into Lowndes' death began Dec. 7 in Burnaby.",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 17,
+      "left_out": [
+       "Lowndes' mother Laura Holland testified that he feared police since childhood.",
+       "Lowndes was handcuffed and dragged from his home at age five.",
+       "Lowndes fled from police before the shooting.",
+       "Social services workers came to the family home with police when Lowndes was five.",
+       "The B.C. Coroners Service proposed video testimony accommodations, rejected by medical professionals."
+      ],
+      "tilt": {
+       "Laura Holland": -1.33,
+       "Royal Canadian Mounted Police": 0.63,
+       "Government of British Columbia": 0.67
+      },
+      "tilt_rel": {
+       "Laura Holland": -1.08,
+       "Royal Canadian Mounted Police": 0.92,
+       "Government of British Columbia": 0.17
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Man killed by Campbell River RCMP had feared police since childhood: mom (BC)",
+     "link": "https://www.castanet.net/news/BC/640403/Man-killed-by-Campbell-River-RCMP-had-feared-police-since-childhood-mom",
+     "angle": "Wire report summarizing Holland's opening testimony at the inquest.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mother testifies son feared police since childhood.",
+      "claims": [
+       "Lowndes fled from police before the shooting.",
+       "His vehicle was boxed in by police vehicles and a police dog was lifted into it."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Laura Holland",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Neil Chantler",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Rolf Warburton",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "B.C. Prosecution Service",
+        "primary": true,
+        "side": 2
+       },
+       {
+        "name": "B.C. Coroners Service",
+        "primary": true,
+        "side": 3
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Lowndes family",
+       "RCMP officers",
+       "BC government"
+      ],
+      "lead_with": "Lowndes' mother Laura Holland testified that he feared police since childhood.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 12,
+      "left_out": [],
+      "tilt": {
+       "Laura Holland": 0,
+       "Royal Canadian Mounted Police": 0.96,
+       "Government of British Columbia": -1.0
+      },
+      "tilt_rel": {
+       "Laura Holland": 0.58,
+       "Royal Canadian Mounted Police": 1.33,
+       "Government of British Columbia": -1.92
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Jared Lowndes, an Indigenous man, was shot and killed by RCMP in Campbell River on July 8, 2021.",
+     "lead_agree": 1,
+     "lead_of": 5,
+     "shared": 19,
+     "left_out": [
+      "Lowndes was 37 at the time of his death.",
+      "Lowndes was fatally shot near a Tim Hortons parking lot in Campbell River.",
+      "Lowndes fled from police before the shooting.",
+      "Lowndes stabbed the police dog.",
+      "A five-person jury will determine facts and make recommendations.",
+      "Social services workers came to the family home with police when Lowndes was five.",
+      "Two officers, including the shooter, were excused from testifying due to medical issues.",
+      "Const. Colby Hendrickson is believed to have fired the fatal shots.",
+      "Sgt. Terry Deley is retired; Hendrickson is on leave from RCMP.",
+      "The B.C. Coroners Service proposed video testimony accommodations, rejected by medical professionals.",
+      "The family did not agree with the decision to excuse the officers.",
+      "A coroner's inquest does not assign fault or blame.",
+      "BCPS declined to approve charges, citing inability to prove beyond reasonable doubt.",
+      "The inquest is expected to last two weeks.",
+      "Presiding coroner is Larry Marzinzik."
+     ],
+     "tilt": {
+      "Laura Holland": 1.0,
+      "Royal Canadian Mounted Police": -3.04,
+      "Government of British Columbia": 2.0
+     },
+     "tilt_rel": {
+      "Laura Holland": 1.47,
+      "Royal Canadian Mounted Police": -2.93,
+      "Government of British Columbia": 1.47
+     }
+    },
+    "only": [
+     {
+      "fact": "His vehicle was boxed in by police vehicles and a police dog was lifted into it.",
+      "outlets": [
+       "Times Colonist",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Lowndes exited the vehicle holding a knife and yelling 'shoot me, kill me.'",
+      "outlets": [
+       "Times Colonist",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "An officer shot Lowndes twice in the back; he died at the scene.",
+      "outlets": [
+       "Times Colonist",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Lowndes was taken to a group home after the incident.",
+      "outlets": [
+       "Times Colonist",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Lowndes told group home staff he had been kidnapped.",
+      "outlets": [
+       "Times Colonist",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Inquest counsel Rolf Warburton called the excusal 'highly exceptional.'",
+      "outlets": [
+       "Times Colonist",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "The IIO found reasonable grounds to believe RCMP officers committed offences.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lowndes wrote a letter to his lawyer saying 'the RCMP is going to kill me.'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Holland is a founding member of the Aboriginal Women's Action Network.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lowndes allegedly tried to bear-spray officers and stab an officer.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Officers Tasered Lowndes twice before he emerged with a knife.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "An officer rammed Lowndes' car, likely running him over.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The jury will hear from five other police witnesses and four civilian eyewitnesses.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "UBCIC called for a public inquiry into deaths of Indigenous peoples involving RCMP.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Lowndes was a member of the Laksilyu Clan.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "An RCMP officer was stabbed and injured during the altercation.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Holland said she has waited more than five years for answers.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lowndes' family's lawyer said the family hopes for strong recommendations targeting institutions.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The inquest is being livestreamed.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "Lowndes' family's territory in northern B.C. was claimed by the government.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [
+     [
+      "Times Colonist",
+      "Castanet"
+     ]
+    ],
+    "sides": [
+     "Lowndes family",
+     "RCMP officers",
+     "BC government"
+    ],
+    "field_tilt": {
+     "Royal Canadian Mounted Police": -0.09,
+     "Government of British Columbia": 0.53,
+     "Laura Holland": -0.47
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Colony of endangered marmots found on Vancouver Island mountain",
+   "summary": "Conservationists have discovered a colony of endangered marmots on a Vancouver Island mountain where the animals had not been seen in years.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "'Unexpected' colony of endangered marmots on Vancouver Island",
+     "link": "https://www.ctvnews.ca/vancouver/article/unexpected-colony-of-endangered-marmots-on-vancouver-island/",
+     "angle": "",
+     "also_in": [
+      "CityNews",
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/ZY7RIUKDRINTRJ6JGIPKAIF2ZE.jpg?auth=1b2d48b11a2a47c974b817c30b1652cd81be240c1351cda113ee59dbb1e51f63&smart=true&width=1400&height=1050",
+     "image_credit": "HO"
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  }
+ ]
+}

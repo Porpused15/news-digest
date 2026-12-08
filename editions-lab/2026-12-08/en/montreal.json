@@ -1,0 +1,1149 @@
+{
+ "format": 4,
+ "date": "2026-12-08",
+ "edition": "montreal",
+ "name": "Greater Montréal, Montérégie, Laval, Lanaudière & Laurentides",
+ "scanned": 1240,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "SPVM reviews a 2026 marked by scandals and racism",
+   "summary": "The Montreal police force has gone through a year marked by seven officer dismissals, three of them charged criminally, allegations of racism and the death of an officer in the line of duty. Chief Fady Dagher wants to rebuild public trust and change the culture of the police service.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Congédiements sur fond de racisme au SPVM : le bilan de 2026 éclipsé par les scandales",
+     "link": "https://ici.radio-canada.ca/videos/1-10829242/congediements-sur-fond-racisme-au-spvm-bilan-2026-eclipse-par-scandales",
+     "angle": "Detailed review of dismissals and criminal cases, with an interview with Fady Dagher.",
+     "also_in": [],
+     "image": "https://rcavstaticstreaming.akamaized.net/img/b8f8911b-b841-4453-a37f-f96a2867aa9b/HR/2026-1207-1463_01.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Dismissals amid racism overshadow SPVM's 2026 record.",
+      "claims": [
+       "A trying year for the SPVM."
+      ],
+      "loaded": [
+       "éprouvante (trying/gruelling)",
+       "éclipsé (overshadowed)"
+      ],
+      "sources": [
+       {
+        "name": "Fady Dagher",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SPVM / Chief Fady Dagher"
+      ],
+      "lead_with": "Allegations of racism at police station 39.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "Chief Dagher wants to rebuild public trust and change culture."
+      ],
+      "tilt": {
+       "Service de police de la Ville de Montréal": -2.0,
+       "Ligue des droits et libertés": 1.94
+      },
+      "tilt_rel": {
+       "Service de police de la Ville de Montréal": -1.17,
+       "Ligue des droits et libertés": 1.17
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "2026 au SPVM : « Pour le bilan, ça va, pour le lien de confiance, on a du travail »",
+     "link": "https://ici.radio-canada.ca/article/info/2305498/2026-spvm-bilan-dagher-confiance-enquete-racisme",
+     "angle": "Contrast between the drop in gun violence and allegations of racism.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/fady-dagher-tum-spvm.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Dagher: good record, but trust needs work.",
+      "claims": [
+       "Racism allegations at PDQ 39; internal investigation ongoing.",
+       "An officer allegedly disappeared evidence in a DV case.",
+       "An officer allegedly fired for urinating on homeless person's mattress.",
+       "Student protest repression denounced by civil society."
+      ],
+      "loaded": [
+       "dérapages (lapses/run-ins)",
+       "au front (at the front)",
+       "monter les montagnes russes émotionnelles (emotional rollercoaster)"
+      ],
+      "sources": [
+       {
+        "name": "Fady Dagher",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "ICI RDI (Première ligne)",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "ICI Première (Tout un matin)",
+        "primary": false,
+        "side": 0
+       },
+       {
+        "name": "SPVM search warrant (demande de mandat de perquisition)",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Berkshire Hathaway Travel Protection",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Quebec Solidaire",
+        "primary": false,
+        "side": 2
+       },
+       {
+        "name": "Ligue des droits et libertés",
+        "primary": false,
+        "side": 2
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SPVM / Chief Fady Dagher",
+       "Critics demanding systemic racism inquiry"
+      ],
+      "lead_with": "Chief Dagher wants to rebuild public trust and change culture.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Service de police de la Ville de Montréal": -2.0,
+       "Ligue des droits et libertés": 1.94
+      },
+      "tilt_rel": {
+       "Service de police de la Ville de Montréal": -1.17,
+       "Ligue des droits et libertés": 1.17
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une année difficile pour le SPVM? Fady Dagher fait son bilan de l’année",
+     "link": "https://ici.radio-canada.ca/videos/1-10828934/une-annee-difficile-pour-spvm-fady-dagher-fait-son-bilan-annee",
+     "angle": "Look back at specific cases: racism at the 39th division and the death of an officer in Côte-des-Neiges.",
+     "also_in": [],
+     "image": "https://rcavstaticstreaming.akamaized.net/img/6efa4b5a-9d33-4149-82b2-3b294c16d72f/HR/2026-1207-1072_01.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Difficult year for SPVM; Dagher reviews it.",
+      "claims": [
+       "Racism allegations at PDQ 39 in Montreal-Nord."
+      ],
+      "loaded": [
+       "mouvementée (turbulent)"
+      ],
+      "sources": [
+       {
+        "name": "Fady Dagher",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SPVM / Chief Fady Dagher"
+      ],
+      "lead_with": "Allegations of racism at police station 39.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 5,
+      "left_out": [
+       "Seven SPVM officers dismissed in 2026.",
+       "Three officers charged criminally.",
+       "Chief Dagher wants to rebuild public trust and change culture."
+      ],
+      "tilt": {
+       "Service de police de la Ville de Montréal": -1.5,
+       "Ligue des droits et libertés": 1.44
+      },
+      "tilt_rel": {
+       "Service de police de la Ville de Montréal": -0.5,
+       "Ligue des droits et libertés": 0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "CTVNewsMontreal.ca Staff",
+     "title": "Montreal’s police chief on racism, youth crime and trust",
+     "link": "https://www.ctvnews.ca/montreal/article/montreals-police-chief-on-racism-youth-crime-and-trust/",
+     "angle": "Additional angles on youth crime, the exploitation of minors and jewellery thefts.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4LB3ANFKSZBTDMJXFPNSKVEQIE.JPG?auth=d487d4864cdf026c882dfe35d6e5a253cb6ef75f28d822dc0f224af328db9c5c&smart=true&width=7660&height=5161",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Chief on racism, youth crime, and trust.",
+      "claims": [
+       "Year marked by allegations of racism and misconduct."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Fady Dagher",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "SPVM / Chief Fady Dagher"
+      ],
+      "lead_with": "Chief Dagher wants to rebuild public trust and change culture.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 4,
+      "left_out": [
+       "Seven SPVM officers dismissed in 2026.",
+       "Three officers charged criminally.",
+       "Allegations of racism at police station 39.",
+       "An officer killed in the line of duty in June."
+      ],
+      "tilt": {
+       "Service de police de la Ville de Montréal": 1.0,
+       "Ligue des droits et libertés": -1.06
+      },
+      "tilt_rel": {
+       "Service de police de la Ville de Montréal": 2.83,
+       "Ligue des droits et libertés": -2.83
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "Allegations of racism within the force."
+     ],
+     "loaded": [
+      "scandals"
+     ],
+     "lead_with": "Allegations of racism at police station 39.",
+     "lead_agree": 2,
+     "lead_of": 4,
+     "shared": 5,
+     "left_out": [],
+     "tilt": {
+      "Service de police de la Ville de Montréal": -1.5,
+      "Ligue des droits et libertés": 1.44
+     },
+     "tilt_rel": {
+      "Service de police de la Ville de Montréal": -0.38,
+      "Ligue des droits et libertés": 0.38
+     }
+    },
+    "only": [
+     {
+      "fact": "52% drop in gun violence since 2021.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "75 youths arrested for criminal arson in businesses.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Montreal ranked first in safest cities to visit 2027 (Berkshire Hathaway).",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A mass shooting was narrowly prevented in Côte-des-Neiges on June 22.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Two officers suspected of cutting dreadlocks from arrestees and displaying them.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Search warrant quote about dreads visible on locker door.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "An officer allegedly disappeared evidence in a domestic violence case.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "An officer allegedly fired for urinating on a homeless person's mattress.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Student protest repression caused injuries, denounced by civil society.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Dagher declines to take a position on a public inquiry.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Quebec Solidaire and Ligue des droits et libertés demand a public inquiry.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "SPVM will test drones in three stations in 2027.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Internal investigation into PDQ 39 still ongoing.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Colleagues internally reported the racism situation.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Dagher says culture of impunity no longer exists.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "An independent observer has access and will report to government.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Surge in jewelry robberies mentioned.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Dagher spent days on the ground in affected sectors.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Dagher asks public not to tar all of PDQ 39.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "SPVM / Chief Fady Dagher",
+     "Critics demanding systemic racism inquiry"
+    ],
+    "field_tilt": {
+     "Ligue des droits et libertés": 1.06,
+     "Service de police de la Ville de Montréal": -1.12
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Liberals, NDP win three Quebec federal byelections",
+   "summary": "The Liberals and NDP won three federal byelections in Quebec on Monday in Laurier—Sainte-Marie, Rosemont—La Petite-Patrie and Saint-Hyacinthe—Bagot—Acton. The NDP took both Montreal ridings, defeating the Liberals in each, while the Liberals held off the Bloc Québécois in Saint-Hyacinthe—Bagot—Acton.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Liberals, NDP win Quebec byelections",
+     "link": "https://montreal.citynews.ca/2026/12/07/polls-close-for-federal-byelections-in-quebec/",
+     "angle": "Overview of all three Quebec byelection results and notes they won't shift the balance of power.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "CP NewsAlert: NDP upsets Liberals in Montreal byelection in Laurier—Sainte-Marie",
+     "link": "https://www.guelphtoday.com/national-news/cp-newsalert-ndp-upsets-liberals-in-montreal-byelection-in-lauriersainte-marie-13105035",
+     "angle": "Reports the NDP upset in Laurier—Sainte-Marie, the riding of former environment minister Steven Guilbeault.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/8da152f54e99be84bf06de9d4de36b6dd129a1ecc5b802bffd00d595636578f5.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "CP NewsAlert: NDP holds off Liberals to win Rosemont—La Petite-Patrie riding",
+     "link": "https://www.guelphtoday.com/national-news/cp-newsalert-ndp-holds-off-liberals-to-win-rosemontla-petite-patrie-riding-13104957",
+     "angle": "Details the NDP win in Rosemont—La Petite-Patrie, naming candidates Pierre Céré and Jean-Sébastien Vallée.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "CP NewsAlert: Liberals defeat Bloc in Saint-Hyacinthe—Bagot—Acton byelection",
+     "link": "https://www.guelphtoday.com/national-news/cp-newsalert-liberals-defeat-bloc-in-saint-hyacinthebagotacton-byelection-13104956",
+     "angle": "Reports the Liberal win in Saint-Hyacinthe—Bagot—Acton against the Bloc Québécois.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/379d96cbcb5d9d5fcf1a95626e913e77531adf42b89981b6814dcd2cc7ad6e23.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Federal byelections: NDP ‘achieve the impossible,’ win two Montreal ridings",
+     "link": "https://montrealgazette.com/news/canada/canadian-politics/dec-7-2026-federal-byelections-results/",
+     "angle": "Headline framing of the NDP's two Montreal victories.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/KA0A5829.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "« On pensait que ce serait plus facile pour Guy »; les libéraux surpris par leurs défaites",
+     "link": "https://ici.radio-canada.ca/article/info/2305760/parti-liberal-defaite-montreal-elections",
+     "angle": "Covers Liberal disappointment and surprise at their Montreal losses.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/des-partisans-au-rassemblement-du-parti-liberal-du-canada-a-montreal-img_1094.jpg",
+     "image_credit": ""
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "NDP won both Montreal ridings, defeating Liberals in each.",
+     "lead_agree": 0,
+     "lead_of": 0,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Liberal Party of Canada": 0,
+      "New Democratic Party": 0.84,
+      "Bloc Québécois": 0
+     },
+     "tilt_rel": null
+    },
+    "only": [
+     {
+      "fact": "Three federal byelections held in Quebec on Monday.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Ridings: Laurier—Sainte-Marie, Rosemont—La Petite-Patrie, Saint-Hyacinthe—Bagot—Acton.",
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Liberal Party of Canada",
+     "New Democratic Party",
+     "Bloc Québécois"
+    ],
+    "field_tilt": null,
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "montreal",
+    "sherbrooke"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Laval mayor back at work after brain surgery",
+   "summary": "Stéphane Boyer, mayor of Laval, has returned to work after a 15-hour surgery to remove a brain tumour diagnosed in late August. He says he spent three months reflecting on his life.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Stéphane Boyer : sa vision de la vie changée après son opération au cerveau",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/tout-un-matin/segments/rattrapage/2548874/maire-stephane-boyer-retour-au-travail-apres-une-operation-au-cerveau",
+     "angle": "Detailed account of the 15-hour surgery and the mayor's new outlook on life.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/stephane-boyer-tum-laval-maire.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Boyer's vision of life changed after brain surgery.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Stéphane Boyer",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Boyer has returned to work after brain surgery.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le maire de Laval revient au travail après une opération au cerveau",
+     "link": "https://ici.radio-canada.ca/videos/1-10828972/maire-laval-revient-au-travail-apres-une-operation-au-cerveau",
+     "angle": "Announcement of his return to work made on Facebook, with an interview.",
+     "also_in": [],
+     "image": "https://rcavstaticstreaming.akamaized.net/img/6e8ad012-54c4-4e84-a761-d06d3a10c6c7/HR/2026-1207-1099_01.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mayor returns to work after brain surgery.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Stéphane Boyer",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Facebook",
+        "primary": true,
+        "side": 0
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Boyer has returned to work after brain surgery.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Laurence Brisson Dubreuil",
+     "title": "‘Good to be back’: Laval mayor resumes duties after undergoing brain surgery",
+     "link": "https://www.ctvnews.ca/montreal/article/good-to-be-back-laval-mayor-resumes-duties-after-undergoing-brain-surgery/",
+     "angle": "English-language framing on the renewed sense of purpose the mayor describes.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JKKGQKGA5FGPFALUECC2UZ66AU.jpg?auth=4c5a499160653557c5d6404e542eb2f164007f6450bf83143df088522bf051ca&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mayor resumes duties after brain surgery.",
+      "claims": [
+       "Boyer has a renewed sense of purpose."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Boyer has returned to work after brain surgery.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [
+       "The surgery removed a brain tumour."
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "Boyer has returned to work after brain surgery.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 3,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "The surgery lasted 15 hours.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The tumour was diagnosed in late August.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Boyer spent three months reflecting on his life.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Before surgery, Boyer did not know if the tumour was benign or how long he had to live.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Boyer announced his return on Facebook.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Radio-Canada interviewed Boyer.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The surgery was described as complicated.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Boyer returned with a renewed sense of purpose.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Montreal gives AIM Recycling 24 hours to plan scrap removal",
+   "summary": "The City of Montreal has given AIM Recycling 24 hours to submit a plan to reduce the accumulation of materials at its site, warning it will pursue legal action if the company fails to comply.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Montreal gives AIM recycling plant 24 hours to plan removal of accumulated scrap",
+     "link": "https://www.cbc.ca/news/canada/montreal/montreal-aim-scrap-metal-9.7451982?cmp=rss",
+     "angle": "Includes the city's warning about legal action if AIM Recycling does not comply.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4311360,1506611138000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C252%2C4896%2C2754%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "City demands halt to materials, cites fire risks",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "City of Montreal news release",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "Quebec Court of Appeal",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Superior Court",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Montreal fire service",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "City of Montreal"
+      ],
+      "lead_with": "City sent AIM a formal notice demanding immediate halt to receiving and unloading materials.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Montreal": 1.0,
+       "Fer et Métaux américains inc. (AIM Recycling)": -1.0
+      },
+      "tilt_rel": {
+       "City of Montreal": 0.0,
+       "Fer et Métaux américains inc. (AIM Recycling)": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La Ville de Montréal met en demeure l’entreprise de recyclage AIM",
+     "link": "https://ici.radio-canada.ca/article/info/2305725/montreal-aim-centre-tri-incendie-risques",
+     "angle": "French-language account noting the company must present a concrete plan to progressively remove accumulated materials.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aim-recyclage-montreal-est.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "City issues formal notice to AIM Recycling",
+      "claims": [
+       "City cited AIM's refusal to comply with provincial environmental standards."
+      ],
+      "loaded": [
+       "géant de la ferraille (scrap metal giant)"
+      ],
+      "sources": [
+       {
+        "name": "City of Montreal press release",
+        "primary": true,
+        "side": 1
+       },
+       {
+        "name": "La Presse",
+        "primary": false,
+        "side": 2
+       },
+       {
+        "name": "Quebec Court of Appeal",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Superior Court",
+        "primary": true,
+        "side": 0
+       },
+       {
+        "name": "Montreal fire service",
+        "primary": true,
+        "side": 1
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "City of Montreal",
+       "AIM Recycling"
+      ],
+      "lead_with": "City issued formal notice (mise en demeure) to AIM on Monday.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Montreal": 1.0,
+       "Fer et Métaux américains inc. (AIM Recycling)": -1.0
+      },
+      "tilt_rel": {
+       "City of Montreal": 0.0,
+       "Fer et Métaux américains inc. (AIM Recycling)": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "lead_with": "City of Montreal gave AIM Recycling 24 hours to submit a plan to reduce material accumulation.",
+     "lead_agree": 0,
+     "lead_of": 2,
+     "shared": 12,
+     "left_out": [
+      "City sent AIM a formal notice demanding immediate halt to receiving and unloading materials.",
+      "Site is located in Montréal-Est.",
+      "AIM has sites around the world and accepts metals and batteries.",
+      "City demands a concrete plan to gradually remove accumulated materials per applicable laws.",
+      "Months of disputes over accumulation of automotive shredder residue and scrap metal.",
+      "Since June, AIM argued suspension of operations increased fire risks due to material accumulation.",
+      "City's environment department told AIM it was responsible for safe site management and fire risk reduction.",
+      "Quebec Court of Appeal dismissed AIM's proceedings in October; Superior Court dismissed similar application in June.",
+      "City says AIM continued to receive and accumulate materials despite court decisions.",
+      "After fire service inspection, city sent AIM another formal notice on Nov. 16."
+     ],
+     "tilt": {
+      "City of Montreal": -1.5,
+      "Fer et Métaux américains inc. (AIM Recycling)": 1.5
+     },
+     "tilt_rel": {
+      "City of Montreal": -2.5,
+      "Fer et Métaux américains inc. (AIM Recycling)": 2.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Nov. 16 notice required organized storage, fire risk steps, and expert report on spontaneous combustion.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "City says AIM publicly acknowledged continuing to accumulate materials despite measures.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "City reiterated that facility owners are responsible for complying with regulations and managing risks.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CBC News reached out to AIM but did not hear back before publishing.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "City cited fire risks as reason for demanding halt to receiving materials.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "City issued formal notice (mise en demeure) to AIM on Monday.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "La Presse reported Monday that AIM had resumed shredding operations at its site.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "In April, city revoked AIM's permit after a major fire on the Montréal-Est site.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "City cited AIM's refusal to comply with provincial environmental standards for permit revocation.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "City of Montreal",
+     "AIM Recycling"
+    ],
+    "field_tilt": {
+     "Fer et Métaux américains inc. (AIM Recycling)": -1.0,
+     "City of Montreal": 1.0
+    },
+    "decoder": {
+     "measured": "2026-12-08",
+     "floor": 0.43
+    }
+   },
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Two experts weigh in on Montreal tax hike",
+   "summary": "Two experts were consulted to assess whether it is really necessary to raise municipal taxes in Montreal above inflation, in the wake of the controversy surrounding the increase.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Est-il nécessaire de faire bondir les taxes à Montréal?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10829641/est-il-necessaire-faire-bondir-taxes-a-montreal",
+     "angle": "Two experts' analysis of whether a hike above inflation is really necessary.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/soraya-martinez-ferrada-vote-budget.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Former officials want to reduce powers of Montreal boroughs",
+   "summary": "Former ministers and elected officials say it is time to reduce the powers of Montreal's boroughs amid the city's budget crisis.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Crise budgétaire à Montréal : faut-il réduire les pouvoirs des arrondissements?",
+     "link": "https://ici.radio-canada.ca/article/info/2305569/refonte-arrondissements",
+     "angle": "Position of former ministers and elected officials on reducing borough powers.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/quelques-photos-de-lhotel-de-ville-de-montreal-et-alentours-53420.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Traffic officer overtime doubled at SPVM",
+   "summary": "Hours worked by SPVM officers at traffic lights have more than doubled since 2022.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Policiers aux feux de circulation : les heures supplémentaires ont doublé en 5 ans au SPVM",
+     "link": "https://ici.radio-canada.ca/article/info/2305562/temps-supplementaire-spvm-feux-de-circulation-chantiers",
+     "angle": "Data on the growth in overtime over five years.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/policier-spvm-circulation.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "First span of new Île-aux-Tourtes Bridge opens to drivers",
+   "summary": "The first structure of the new Île-aux-Tourtes Bridge has opened to traffic, bringing relief to drivers after years of construction, closures and detours.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Denise Roberts",
+     "title": "First span of the new Île-aux-Tourtes Bridge opens to drivers... at long last",
+     "link": "https://www.ctvnews.ca/montreal/article/first-span-of-the-new-ile-aux-tourtes-bridge-opens-to-drivers-at-long-last/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/6GZT6B6CTVDMNGB7ROADHI7LEE.jpeg?auth=f276c7b0eee89ef1da27ddbce5c6a23941a191d57ba2adf195a6d8f9eb2a67ec&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Montreal métro to stay open later for New Year's Eve on three lines",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "The métro will stay open later for New Year’s Eve — but only on three lines",
+     "link": "https://montrealgazette.com/news/stm-metro-open-late-new-years-eve/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/jm25-1112-bus-metro-1879-copy.mt_299823822.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Montreal Children's Hospital study finds cancer predisposition in 10% of children",
+   "summary": "Researchers at Montreal Children's Hospital found that genomic sequencing can help identify genetic variations that increase a child's risk of developing cancer. In a province-wide study, researchers identified cancer-associated genetic variations in approximately 10 per cent of children diagnosed with the disease.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Montreal Children’s Hospital study finds cancer predisposition in 10% of children",
+     "link": "https://montreal.citynews.ca/2026/12/07/montreal-childrens-hospital-researchers-find-genetic/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Laval homeowners face 4.3-per-cent property tax hike in 2027",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Laval homeowners face another 4.3-per-cent property tax hike in 2027",
+     "link": "https://montrealgazette.com/news/laval-2027-budget-tax-increase/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/pob13-1022-laval0229_96166221.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Medical-aesthetic injections: rules not respected in Montreal",
+   "summary": "Malek received injections of Botox and filler agents at a clinic in Montreal, in a context where certain rules are not being respected when it comes to medical-aesthetic injections.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Injections médico-esthétiques : quand certaines règles ne sont pas respectées",
+     "link": "https://ici.radio-canada.ca/article/info/2305477/injections-medico-esthetiques-regles",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/la-facture-injections-medico-esthetiques-malek.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  }
+ ]
+}
