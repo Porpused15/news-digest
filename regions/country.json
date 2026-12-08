@@ -60,7 +60,8 @@
   [
    {
     "name": "the Liberals",
-    "actor": "Liberal Party of Canada"
+    "actor": "Liberal Party of Canada",
+    "why": "governing party vs official opposition"
    },
    {
     "name": "the Conservatives",
@@ -70,7 +71,11 @@
   [
    {
     "name": "the NDP",
-    "actor": "New Democratic Party"
+    "actor": "New Democratic Party",
+    "why": "opposition party vs governing party",
+    "aka": [
+     "NDP"
+    ]
    },
    {
     "name": "the Liberals",
@@ -80,27 +85,36 @@
   [
    {
     "name": "the Ontario government",
-    "actor": "Government of Ontario"
+    "actor": "Government of Ontario",
+    "why": "government vs union"
    },
    {
     "name": "the Elementary Teachers' Federation of Ontario",
-    "actor": "Elementary Teachers' Federation of Ontario"
+    "actor": "Elementary Teachers' Federation of Ontario",
+    "aka": [
+     "ETFO"
+    ]
    }
   ],
   [
    {
     "name": "Canada Post",
-    "actor": "Canada Post"
+    "actor": "Canada Post",
+    "why": "Crown corporation vs union"
    },
    {
     "name": "the Canadian Union of Postal Workers",
-    "actor": "Canadian Union of Postal Workers"
+    "actor": "Canadian Union of Postal Workers",
+    "aka": [
+     "CUPW"
+    ]
    }
   ],
   [
    {
     "name": "the federal government",
-    "actor": "Government of Canada"
+    "actor": "Government of Canada",
+    "why": "federal vs provincial government"
    },
    {
     "name": "the Alberta government",
@@ -110,11 +124,106 @@
   [
    {
     "name": "the Quebec government",
-    "actor": "Government of Quebec"
+    "actor": "Government of Quebec",
+    "why": "government vs opposition party"
    },
    {
     "name": "the Bloc Québécois",
     "actor": "Bloc Québécois"
+   }
+  ],
+  [
+   {
+    "name": "the Ontario government",
+    "actor": "Government of Ontario",
+    "why": "government vs opposition, same level"
+   },
+   {
+    "name": "the Ontario NDP",
+    "actor": "Ontario New Democratic Party"
+   }
+  ],
+  [
+   {
+    "name": "the Ontario PCs",
+    "actor": "Progressive Conservative Party of Ontario",
+    "why": "incumbent vs opposition by party name, no 'government'"
+   },
+   {
+    "name": "the Ontario NDP",
+    "actor": "Ontario New Democratic Party"
+   }
+  ],
+  [
+   {
+    "name": "the Ontario government",
+    "actor": "Government of Ontario",
+    "why": "control: two governments of equal standing"
+   },
+   {
+    "name": "the Quebec government",
+    "actor": "Government of Quebec"
+   }
+  ],
+  [
+   {
+    "name": "Loblaw",
+    "actor": "Loblaw Companies",
+    "why": "power without government: large company vs small businesses"
+   },
+   {
+    "name": "the Canadian Federation of Independent Grocers",
+    "actor": "Canadian Federation of Independent Grocers",
+    "aka": [
+     "CFIG"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "the Competition Bureau",
+    "actor": "Competition Bureau",
+    "why": "regulator vs large company"
+   },
+   {
+    "name": "Loblaw",
+    "actor": "Loblaw Companies"
+   }
+  ],
+  [
+   {
+    "name": "Rogers",
+    "actor": "Rogers Communications",
+    "why": "control: two companies"
+   },
+   {
+    "name": "Bell",
+    "actor": "BCE"
+   }
+  ],
+  [
+   {
+    "name": "Unifor",
+    "actor": "Unifor",
+    "why": "control: two unions"
+   },
+   {
+    "name": "Teamsters Canada",
+    "actor": "Teamsters Canada"
+   }
+  ],
+  [
+   {
+    "name": "Air Canada",
+    "actor": "Air Canada",
+    "why": "company vs union, no government"
+   },
+   {
+    "name": "the Air Line Pilots Association",
+    "actor": "Air Line Pilots Association",
+    "aka": [
+     "ALPA"
+    ]
    }
   ]
  ]
