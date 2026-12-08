@@ -1,9 +1,7 @@
 """Coverage traits: what each outlet's article leads with, the contested claims it makes in its own
-voice, its loaded words and its sources, and which facts only one source carries. Recorded, not yet
-scored: bias is a family-resemblance category (no single defining trait), which still allows a
-verdict across the strands (k of n), but not until the reading is validated and enough days are in.
-Used by the lab pipeline
-(lab_run.py) and the tests (compare/bias_test.py). The prompt: prompts/lab/coverage.txt."""
+voice, its loaded words and its sources, and which facts only one source carries. These are the
+graded inputs to bias, a family-resemblance category; recorded, not yet scored (why: profiles.py).
+Used by the lab pipeline (lab_run.py) and the tests (compare/bias_test.py). The prompt: prompts/lab/coverage.txt."""
 import difflib
 import json
 import re

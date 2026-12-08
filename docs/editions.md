@@ -164,8 +164,8 @@ the US. It fetches and sorts nothing: it reads the day's run folder again, with 
 3. reads how each of those stories was covered (`coverage.py`, `prompts/lab/coverage.txt`): per
    article its kind, lead, contested claims in its own voice, loaded words and sources; per story
    the facts only one source has, outlets that ran the same text, and our own summary read the
-   same way. Recorded, not yet scored (a verdict across the strands waits for a validated
-   reading and enough days);
+   same way. Recorded, not yet scored: a verdict would be a weighted sum of the traits with a
+   threshold, the weights learned from labelled examples, which we don't have yet (`profiles.py`);
 4. publishes `editions-lab/` and `editions-lab-us/` in the editions' format, plus `coverage`.
 
 The app has two flavors from one codebase: `standard` (Digest Editions) and `lab` (Digest Lab,

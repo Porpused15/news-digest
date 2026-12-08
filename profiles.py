@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """Outlet profiles: each outlet's coverage traits added up over the lab's recent days. Bias belongs
-to the encoder (the outlet), not to one article. Bias is a family-resemblance category: no single
-measure defines it, so a profile is a set of rates side by side. A verdict across them (k of n
-strands above baseline, one rule for every outlet) is possible later, once the reading is validated
-and the profiles have enough days; for now there is none:
+to the encoder (the outlet), not to one article.
+
+Bias is a family-resemblance category (Pinker, Rationality, ch. 3): no trait defines it, but
+overlapping traits run through its members, each present to a degree. Such a category still has a
+verdict: each trait weighted by how diagnostic it is, summed, a member above a threshold, and the
+higher the sum the clearer the case. The weights aren't set by hand; they're learned from labelled
+examples, and traits that interact (a loaded word means one thing in news, another in opinion) need
+more than a plain sum. We have no labelled examples yet and the trait reader isn't validated
+(compare/bias_test.py), so a profile is the traits' rates side by side, with no verdict:
 
 - own-voice contested claims and loaded words per 1,000 words read;
 - sources per article and the share of them that are primary (a document, data, the person or body
