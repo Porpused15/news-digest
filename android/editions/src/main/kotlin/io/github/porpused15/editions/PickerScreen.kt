@@ -17,6 +17,15 @@ import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material3.Checkbox
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.CustomAccessibilityAction
+import androidx.compose.ui.semantics.customActions
+import androidx.compose.ui.semantics.semantics
+import sh.calvin.reorderable.ReorderableItem
+import sh.calvin.reorderable.rememberReorderableLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Button
@@ -49,6 +58,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 
 private val GUTTER = 20.dp
+private const val TAB = "t:"  // list keys of the "Your tabs" rows (the country lists use the bare keys)
 
 /**
  * Choosing the editions to follow, in either country: International, national, provinces or
@@ -67,12 +77,30 @@ fun PickerScreen(
     onDone: (List<Followed>, String) -> Unit,
 ) {
     val start = current ?: Country.default.let { listOf(Followed(it, "international"), Followed(it, it.nationalId)) }
-    // keys ("ca/on"), so the lists survive rotation
+    // the followed editions as keys ("ca/on", so the list survives rotation), in tab order
     var picked by rememberSaveable { mutableStateOf(start.map { it.key }) }
     var open by rememberSaveable { mutableStateOf(start.map { it.country.code }.distinct()) }
     var openProvinces by rememberSaveable { mutableStateOf(listOf<String>()) }
     var language by rememberSaveable { mutableStateOf(currentLanguage) }
-    fun toggle(f: Followed) { picked = if (f.key in picked) picked - f.key else picked + f.key }
+    fun toggle(f: Followed) {
+        picked = if (f.key in picked) picked - f.key
+                  else ordered(picked.mapNotNull { Followed.parse(it) }, picked + f.key, regions).map { it.key }
+    }
+    fun move(from: Int, to: Int) {
+        if (from in picked.indices && to in picked.indices) picked = picked.toMutableList().apply { add(to, removeAt(from)) }
+    }
+    val labels = levelsFor(picked.mapNotNull { Followed.parse(it) }, regions).associate { it.key to it.label }
+    val listState = rememberLazyListState()
+    val haptics = LocalHapticFeedback.current
+    // Only the "Your tabs" rows move, and only among themselves.
+    val reorder = rememberReorderableLazyListState(listState) { from, to ->
+        val a = (from.key as? String)?.removePrefix(TAB)?.takeIf { from.key.toString().startsWith(TAB) }
+        val b = (to.key as? String)?.removePrefix(TAB)?.takeIf { to.key.toString().startsWith(TAB) }
+        if (a != null && b != null) {
+            move(picked.indexOf(a), picked.indexOf(b))
+            haptics.performHapticFeedback(HapticFeedbackType.SegmentFrequentTick)
+        }
+    }
     val anyFrench = picked.any { k -> Followed.parse(k)?.country?.languages.orEmpty().size > 1 }
 
     Scaffold(
@@ -90,7 +118,7 @@ fun PickerScreen(
         bottomBar = {
             Surface(color = MaterialTheme.colorScheme.background) {
                 Button(
-                    onClick = { onDone(ordered(current.orEmpty(), picked, regions), language) },
+                    onClick = { onDone(picked.mapNotNull { Followed.parse(it) }, language) },
                     enabled = picked.isNotEmpty(),
                     modifier = Modifier.fillMaxWidth().navigationBarsPadding()
                         .padding(horizontal = GUTTER, vertical = 12.dp),
@@ -101,14 +129,14 @@ fun PickerScreen(
     ) { pad ->
         LazyColumn(
             Modifier.padding(pad).fillMaxSize(),
+            state = listState,
             contentPadding = PaddingValues(start = GUTTER, end = GUTTER, bottom = 24.dp),
         ) {
             item {
                 Text("Your editions", style = Type.pageTitle)
                 Spacer(Modifier.height(8.dp))
                 Text(
-                    "Follow any editions, in either country. Each one is a tab; long-press a tab to move or " +
-                        "remove it.",
+                    "Follow any editions, in either country. Each one is a tab, in the order below.",
                     style = Type.summary, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 if (anyFrench) {
@@ -117,6 +145,36 @@ fun PickerScreen(
                     Segments(LANGUAGES, language) { language = it }
                     Text("For Canadian editions; U.S. editions are in English.", style = Type.meta,
                         color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp))
+                }
+            }
+            if (picked.isNotEmpty()) item(key = "h:tabs") { Heading("Your tabs") }
+            for ((n, key) in picked.withIndex()) {
+                item(key = TAB + key) {
+                    ReorderableItem(reorder, key = TAB + key) { dragging ->
+                        val label = labels[key] ?: Followed.parse(key)?.id?.uppercase() ?: key
+                        Surface(shadowElevation = if (dragging) 4.dp else 0.dp, color = MaterialTheme.colorScheme.background) {
+                            ListItem(
+                                headlineContent = { Text(label) },
+                                trailingContent = {
+                                    IconButton(
+                                        onClick = {},
+                                        modifier = Modifier.draggableHandle(
+                                            onDragStarted = { haptics.performHapticFeedback(HapticFeedbackType.GestureThresholdActivate) },
+                                            onDragStopped = { haptics.performHapticFeedback(HapticFeedbackType.GestureEnd) },
+                                        ),
+                                    ) { Icon(painterResource(R.drawable.ic_drag_handle), contentDescription = "Drag to reorder $label") }
+                                },
+                                colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.background),
+                                // without dragging (TalkBack, switch access): the same moves as actions
+                                modifier = Modifier.semantics {
+                                    customActions = listOfNotNull(
+                                        CustomAccessibilityAction("Move up") { move(n, n - 1); true }.takeIf { n > 0 },
+                                        CustomAccessibilityAction("Move down") { move(n, n + 1); true }.takeIf { n < picked.lastIndex },
+                                    )
+                                },
+                            )
+                        }
+                    }
                 }
             }
             for (country in Country.entries) {

@@ -22,6 +22,9 @@ import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -194,6 +197,41 @@ class ScreenshotTest {
         PickerScreen(mapOf(Country.CA to regionsFixture, Country.US to usRegionsFixture), null,
             Choice("ON", "ottawa-gatineau").toFollowed() + listOf(Followed(Country.US, "us"), Followed(Country.US, "co")),
             "en", {}, {}) { _, _ -> }
+    }
+
+    private val tabsFixture = listOf(Followed(Country.CA, "international"), Followed(Country.CA, "canada"),
+        Followed(Country.CA, "on"))
+
+    private fun pickerForOrder(done: (List<Followed>) -> Unit) = compose.setContent {
+        EditionsTheme(false) {
+            PickerScreen(mapOf(Country.CA to regionsFixture), null, tabsFixture, "en", {}, {}) { f, _ -> done(f) }
+        }
+    }
+
+    /** Dragging a tab's handle down past the next one moves it. */
+    @Test fun pickerDragReorders() {
+        var result: List<Followed>? = null
+        pickerForOrder { result = it }
+        compose.onNodeWithContentDescription("Drag to reorder International").performTouchInput {
+            down(center)
+            repeat(20) { moveBy(androidx.compose.ui.geometry.Offset(0f, 8f)); advanceEventTime(16) }
+            up()
+        }
+        compose.waitForIdle()
+        compose.onNodeWithText("Done").performClick()
+        assertEquals(listOf("ca/canada", "ca/international", "ca/on"), result!!.map { it.key })
+    }
+
+    /** Without dragging (TalkBack): the row's "Move down" action does the same. */
+    @Test fun pickerMoveDownAction() {
+        var result: List<Followed>? = null
+        pickerForOrder { result = it }
+        val action = compose.onAllNodes(SemanticsMatcher("has Move down") { n ->
+            n.config.getOrElseNullable(SemanticsActions.CustomActions) { null }?.any { it.label == "Move down" } == true
+        })[0].fetchSemanticsNode().config[SemanticsActions.CustomActions].first { it.label == "Move down" }
+        compose.runOnIdle { action.action() }
+        compose.onNodeWithText("Done").performClick()
+        assertEquals(listOf("ca/canada", "ca/international", "ca/on"), result!!.map { it.key })
     }
 
     @Test fun pickerTexas() = shot("picker_us_texas", false) {

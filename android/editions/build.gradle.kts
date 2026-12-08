@@ -16,8 +16,8 @@ android {
         applicationId = "io.github.porpused15.editions"
         minSdk = 26
         targetSdk = 36
-        versionCode = 19
-        versionName = "0.19"
+        versionCode = 20
+        versionName = "0.20"
     }
 
     buildTypes {
@@ -53,6 +53,7 @@ dependencies {
     implementation("androidx.browser:browser:1.10.0")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     implementation("androidx.datastore:datastore:1.3.0")
+    implementation("sh.calvin.reorderable:reorderable:3.1.0")  // drag to reorder in a lazy list (Compose has none built in)
     implementation("com.squareup.okhttp3:okhttp:4.12.0")  // the same one Coil uses for pictures
     implementation("io.coil-kt.coil3:coil-compose:3.6.3")
     implementation("io.coil-kt.coil3:coil-network-okhttp:3.6.3")
