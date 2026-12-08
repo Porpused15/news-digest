@@ -104,6 +104,9 @@ def traits_rows(items, stories, bodies, date, instrument):
                         "sources": len(t["sources"]), "primary": sum(s["primary"] for s in t["sources"]),
                         "only": only.count(outlet), "off_lead": coverage.off_lead(t),
                         "left_out": len(t.get("left_out", [])), "shared": t.get("shared", 0),
+                        "sides_quoted": t.get("sides_quoted", 0), "sides_of": t.get("sides_of", 0),
+                        "headline_off": t.get("headline", "supported") != "supported",
+                        "relies": bool(t.get("relies_on")),
                         "instrument": instrument})
     return out
 

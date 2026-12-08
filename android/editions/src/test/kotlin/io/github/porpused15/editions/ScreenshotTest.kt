@@ -249,6 +249,8 @@ class ScreenshotTest {
                 Article("Global News", "Liberals' housing scheme draws fire", "https://example.com/2", angle = "Critics' response",
                     coverage = ArticleCoverage(leadWith = "Critics say the plan comes too late", leadAgree = 0, leadOf = 2,
                         leftOut = listOf("The plan builds 50,000 homes over five years"),
+                        sidesQuoted = 1, sidesOf = 2, sidesNamed = listOf("Opposition critics"),
+                        headline = "overstated", reliesOn = listOf("National Post"),
                         claims = listOf("The plan comes too late to ease rents"),
                         loaded = listOf("scheme", "slammed"), sources = listOf(CoverageSource("unnamed critics")), read = "body")),
                 Article("National Post", "Housing plan: what it costs", "https://example.com/3",
@@ -259,6 +261,7 @@ class ScreenshotTest {
                 only = listOf(OnlyFact("The plan costs $12 billion over five years", listOf("National Post")),
                     OnlyFact("Two builders have already signed on", listOf("CBC News"))),
                 same = emptyList(),
+                sides = listOf("Federal government", "Opposition critics"),
             ),
         )
         androidx.compose.foundation.layout.Column(androidx.compose.ui.Modifier.padding(horizontal = 20.dp)) {

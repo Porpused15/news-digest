@@ -22,12 +22,14 @@ import kotlinx.serialization.Serializable
 // reader sees each outlet's choices and our own summary's, side by side.
 
 @Serializable
-data class CoverageSource(val name: String, val primary: Boolean = false)
+data class CoverageSource(val name: String, val primary: Boolean = false, val side: Int = 0)
 
 /** One article: its kind, what it leads with, the fact it puts first and how many of the other
  *  sources put the same fact first (framing), the shared facts it leaves out (omission), contested
  *  claims made in its own voice (not attributed to anyone), loaded words in its own voice, its
- *  sources, and whether the reading came from the body or only the feed's lead. */
+ *  sources, how many of the story's sides it quotes, whether its text bears out its headline, the
+ *  other outlets whose reporting it rests on, and whether the reading came from the body or only
+ *  the feed's lead. */
 @Serializable
 data class ArticleCoverage(
     val kind: String = "news",
@@ -36,6 +38,11 @@ data class ArticleCoverage(
     @SerialName("lead_agree") val leadAgree: Int = 0,
     @SerialName("lead_of") val leadOf: Int = 0,
     @SerialName("left_out") val leftOut: List<String> = emptyList(),
+    @SerialName("sides_quoted") val sidesQuoted: Int = 0,
+    @SerialName("sides_of") val sidesOf: Int = 0,
+    val headline: String = "supported",
+    @SerialName("relies_on") val reliesOn: List<String> = emptyList(),
+    @SerialName("sides_named") val sidesNamed: List<String> = emptyList(),
     val claims: List<String> = emptyList(),
     val loaded: List<String> = emptyList(),
     val sources: List<CoverageSource> = emptyList(),
@@ -67,6 +74,7 @@ data class StoryCoverage(
     val digest: DigestCoverage? = null,
     val only: List<OnlyFact> = emptyList(),
     val same: List<List<String>> = emptyList(),
+    val sides: List<String> = emptyList(),
 )
 
 /** Under an article's link: what it did that others may not have. Nothing when there's nothing. */
@@ -77,6 +85,12 @@ internal fun ArticleCoverageLines(c: ArticleCoverage) {
         leadLine(c.leadWith, c.leadAgree, c.leadOf)?.let { add("Leads with: " to it) }
         // A lead read leaves out most facts by length alone: only a body read's omissions mean anything.
         if (c.read == "body" && c.leftOut.isNotEmpty()) add("Left out: " to c.leftOut.joinToString("; "))
+        if (c.read == "body" && c.sidesOf >= 2) {
+            add("Sides quoted: " to "${c.sidesQuoted} of ${c.sidesOf}" +
+                if (c.sidesNamed.isEmpty()) "" else " (${c.sidesNamed.joinToString(", ")})")
+        }
+        if (c.read == "body" && c.headline != "supported") add("Headline: " to "${c.headline} by its own text")
+        if (c.reliesOn.isNotEmpty()) add("Relies on: " to c.reliesOn.joinToString(", "))
         if (c.claims.isNotEmpty()) add("In its own voice: " to c.claims.joinToString("; "))
         if (c.loaded.isNotEmpty()) add("Loaded words: " to c.loaded.joinToString(", "))
         if (c.sources.isNotEmpty()) add("Sources: " to c.sources.joinToString(", ") { s ->
@@ -98,6 +112,7 @@ internal fun StoryCoverageBlock(c: StoryCoverage) {
         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
         Column(Modifier.padding(top = 8.dp)) {
             c.same.forEach { Labelled("Same text: ", it.joinToString(" = ")) }
+            if (c.sides.isNotEmpty()) Labelled("Sides: ", c.sides.joinToString(" / "))
             if (c.only.isNotEmpty()) {
                 Labelled("Only one source has:", "")
                 c.only.forEach { f -> Labelled("", "• ${f.fact} (${f.outlets.joinToString(", ")})") }

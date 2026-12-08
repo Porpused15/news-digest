@@ -18,6 +18,11 @@ more than a plain sum. We have no labelled examples yet and the trait reader isn
   sources leading with the same fact; stories with at least two other sources only);
 - omission: the share of shared facts (carried by at least two other sources) it left out. A lead
   read leaves out most of them by length alone, so only body reads say much here;
+- sides: the share of a story's sides it quotes, in stories where at least two parties disagree (a
+  court ruling or a weather report has nothing to be one-sided about); body reads say most here;
+- headlines its own text doesn't bear out (overstated or contradicted); body reads only, really:
+  a lead read compares the headline with its own first sentence;
+- citation chains: the share of its articles that cite another outlet's reporting as a source;
 
 An outlet is who wrote the words: wire copy (The Canadian Press, AP, Reuters...) counts for the
 wire service wherever it ran, and copies of one text with no wire byline are left out (no one to
@@ -84,6 +89,9 @@ def profile(rs, days):
             "off_consensus_lead": mean([r["off_lead"] for r in g if r.get("off_lead") is not None]),
             "shared_facts_left_out_share": (round(sum(r.get("left_out", 0) for r in g) / shared, 2)
                                             if (shared := sum(r.get("shared", 0) for r in g)) else None),
+            "sides_quoted_share": mean([r["sides_quoted"] / r["sides_of"] for r in g if r.get("sides_of", 0) >= 2]),
+            "headlines_overstated_or_contradicted": mean([float(r.get("headline_off", False)) for r in g]),
+            "resting_on_other_outlets": mean([float(r.get("relies", False)) for r in g]),
         })
     return sorted(result, key=lambda p: (p["read"] != "body", p["kind"] != "news", -p["articles"], p["outlet"]))
 
@@ -107,13 +115,16 @@ def main():
     print(f"Instrument: {latest_instrument(rs)}")
     ps = profile(rs, a.days)
     print(f"{'outlet':28} {'kind':8} {'read':4} {'art':>4} {'claims/1k':>9} {'loaded/1k':>9} "
-          f"{'src/art':>7} {'primary':>7} {'only/art':>8} {'off-lead':>8} {'left out':>8}")
+          f"{'src/art':>7} {'primary':>7} {'only/art':>8} {'off-lead':>8} {'left out':>8} {'sides':>6} "
+          f"{'hl off':>6} {'chain':>6}")
     for p in ps:
         print(f"{p['outlet'][:28]:28} {p['kind']:8} {p['read']:4} {p['articles']:4} "
               f"{p['own_voice_claims_per_1000_words']:9} {p['loaded_words_per_1000_words']:9} "
               f"{p['sources_per_article']:7} {str(p['primary_sources_share']):>7} "
               f"{p['facts_only_it_had_per_article']:8} {str(p['off_consensus_lead']):>8} "
-              f"{str(p['shared_facts_left_out_share']):>8}{'' if p['enough'] else '  (too few)'}")
+              f"{str(p['shared_facts_left_out_share']):>8} {str(p['sides_quoted_share']):>6} "
+              f"{str(p['headlines_overstated_or_contradicted']):>6} {str(p['resting_on_other_outlets']):>6}"
+              f"{'' if p['enough'] else '  (too few)'}")
 
 
 if __name__ == "__main__":

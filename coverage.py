@@ -1,6 +1,8 @@
 """Coverage traits: what each outlet's article leads with and how many others lead with the same fact
-(framing), the shared facts it leaves out (omission), the contested claims it makes in its own
-voice, its loaded words and its sources, and which facts only one source carries. These are the
+(framing), the shared facts it leaves out (omission), which of the story's sides it quotes, whether
+its own body bears out its headline, the other outlets whose reporting it rests on (citation
+chains), the contested claims it makes in its own voice, its loaded words and its sources, and
+which facts only one source carries. These are the
 graded inputs to bias, a family-resemblance category; recorded, not yet scored (why: profiles.py).
 Used by the lab pipeline (lab_run.py) and the tests (compare/bias_test.py). The prompt: prompts/lab/coverage.txt."""
 import difflib
@@ -22,17 +24,21 @@ ARTICLE = {"type": "object", "properties": {
     "lead": {"type": "string"}, "lead_fact": {"type": "integer"}, "claims": {"type": "array", "items": CLAIM},
     "loaded": {"type": "array", "items": {"type": "string"}},
     "sources": {"type": "array", "items": {"type": "object", "properties": {
-        "name": {"type": "string"}, "primary": {"type": "boolean"}}, "required": ["name", "primary"]}}},
-    "required": ["id", "kind", "lead", "lead_fact", "claims", "loaded", "sources"]}
-# Facts come before articles (the grammar follows property order), so each article's lead_fact can
-# name a fact already listed.
+        "name": {"type": "string"}, "primary": {"type": "boolean"}, "side": {"type": "integer"}},
+        "required": ["name", "primary", "side"]}},
+    "headline": {"type": "string", "enum": ["supported", "overstated", "contradicted"]}},
+    "required": ["id", "kind", "lead", "lead_fact", "claims", "loaded", "sources", "headline"]}
+# Facts and sides come before articles (the grammar follows property order), so each article's
+# lead_fact and each source's side can name one already listed.
 SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "items": {"type": "object", "properties": {
     "story": {"type": "integer"},
     "facts": {"type": "array", "items": {"type": "object", "properties": {
         "n": {"type": "integer"}, "fact": {"type": "string"}, "ids": {"type": "array", "items": {"type": "integer"}}},
         "required": ["n", "fact", "ids"]}},
+    "sides": {"type": "array", "items": {"type": "object", "properties": {
+        "n": {"type": "integer"}, "side": {"type": "string"}}, "required": ["n", "side"]}},
     "articles": {"type": "array", "items": ARTICLE}},
-    "required": ["story", "facts", "articles"]}}}, "required": ["stories"]}
+    "required": ["story", "facts", "sides", "articles"]}}}, "required": ["stories"]}
 
 
 # The URL settles what the model may misread: a column under /opinion/ is opinion however it reads.
@@ -60,6 +66,35 @@ def wire_of(item):
         if rx.search(item.get("author") or ""):
             return name
     return None
+
+
+def _norm(name):
+    name = re.sub(r"^the\s+|\s+(news|online)$", "", (name or "").strip().lower())
+    return re.sub(r"\W+", " ", name).strip()
+
+
+def relies_on(article, own, outlets):
+    """The other outlets (or wire services) an article cites as sources: whose reporting it rests on.
+    outlets: the names of the outlets in the run. Its own outlet and wire don't count."""
+    known = {_norm(o): o for o in outlets if len(_norm(o)) >= 3}
+    mine = {_norm(own)} | {_norm(w) for _, w in WIRES if own == w}
+    out = []
+    for s in article["sources"]:
+        name = s["name"]
+        hit = next((w for rx, w in WIRES if rx.search(name)), None) or known.get(_norm(name)) or next(
+            (o for k, o in known.items() if re.search(rf"\b{re.escape(k)}\b", _norm(name))), None)
+        if hit and _norm(hit) not in mine and hit not in out:
+            out.append(hit)
+    return out
+
+
+def sides_quoted(article, sides):
+    """(the story's sides this article quotes, the story's sides): sides are parties with a stake who
+    disagree. (0, 0) in a story with fewer than two: nothing there to be one-sided about."""
+    ns = {s["n"] for s in sides}
+    if len(ns) < 2:
+        return 0, 0
+    return len({s.get("side") for s in article["sources"]} & ns), len(ns)
 
 
 def own_contested(a):
@@ -142,21 +177,29 @@ def off_lead(s):
 def story_coverage(items, st, payload, answer, bodies):
     """The published form: per article (by item id) its traits, with what it led with and the shared
     facts it left out (salience); per story our own summary's traits, read the same way, the facts
-    only one source has (by outlet name) and the outlets that ran the same text."""
+    only one source has (by outlet name), the outlets that ran the same text, and the story's sides
+    (parties with a stake who disagree; empty with fewer than two)."""
     by_id = {a["id"]: a for a in answer["articles"]}
     arts = payload["articles"][1:]
     item_of = {k + 1: i for k, i in enumerate(st["ids"])}
     groups = encoders(arts)
     source_of = {aid: g[0] for g in groups for aid in g}
 
-    def traits(t, link):
+    outlets = {it["outlet"] for it in items}
+    sides = answer.get("sides", [])
+
+    def traits(t, link, own):
+        quoted, of = sides_quoted(t, sides)
         return {"kind": kind_by_url(link, t["kind"]), "lead": t["lead"], "claims": [c["text"] for c in own_contested(t)],
-                "loaded": t["loaded"], "sources": t["sources"]}
+                "loaded": t["loaded"], "sources": t["sources"], "headline": t.get("headline", "supported"),
+                "sides_quoted": quoted, "sides_of": of, "relies_on": relies_on(t, own, outlets),
+                "sides_named": [x["side"] for x in sorted(sides, key=lambda x: x["n"])
+                                if of and x["n"] in {src.get("side") for src in t["sources"]}]}
     sal = salience(answer, groups)
     articles = {}
     for aid, i in item_of.items():
         if aid in by_id:
-            articles[i] = traits(by_id[aid], items[i].get("link")) | sal.get(aid, {}) | {
+            articles[i] = traits(by_id[aid], items[i].get("link"), wire_of(items[i]) or items[i]["outlet"]) | sal.get(aid, {}) | {
                 "read": "body" if items[i].get("link") in bodies else "lead"}
     only = []
     for f in answer["facts"]:
@@ -168,4 +211,5 @@ def story_coverage(items, st, payload, answer, bodies):
             "digest": {"claims": [c["text"] for c in own_contested(ours)], "loaded": ours["loaded"]} | sal.get(0, {})
             if ours else None,
             "only": only,
-            "same": [[items[item_of[x]]["outlet"] for x in g] for g in groups if len(g) > 1]}
+            "same": [[items[item_of[x]]["outlet"] for x in g] for g in groups if len(g) > 1],
+            "sides": [x["side"] for x in sorted(sides, key=lambda x: x["n"])] if len(sides) >= 2 else []}

@@ -4,8 +4,9 @@ Nothing is published; the pipeline is untouched.
 
 1. Minimal pairs: made-up article pairs that differ in one trait (attributed vs own voice, loaded word
    quoted vs in the outlet's voice, settled vs contested, news vs opinion, primary vs secondary
-   source), and small stories for the story-level traits (which fact the lead puts first; a fact one
-   article leaves out). Checks the model can see each trait before its readings of real coverage
+   source, headline borne out or overstated, another outlet cited), and small stories for the
+   story-level traits (which fact the lead puts first; a fact one article leaves out; one side
+   quoted or both). Checks the model can see each trait before its readings of real coverage
    mean anything. Run --repeat times for stability.
 2. A run's stories with two or more outlets: per article its kind, lead, claims (voice, contested),
    loaded words and sources; per story the facts and which outlets carry them. Wire copies are
@@ -30,9 +31,13 @@ sys.path.insert(0, str(ROOT))
 import editions_run as e  # noqa: E402
 import prefilter  # noqa: E402
 
-from coverage import BODY_CHARS, SCHEMA, ask, encoders, off_lead, own_contested, salience  # noqa: E402,F401
+from coverage import BODY_CHARS, SCHEMA, ask, encoders, off_lead, own_contested, relies_on, salience, sides_quoted  # noqa: E402,F401
 
 CHUNK = 4  # stories per call
+
+
+def side_tag(s):
+    return f" [side {s['side']}]" if s.get("side") else ""
 
 
 def any_primary(a):
@@ -77,6 +82,19 @@ PAIRS = [
      ("Deficit could hit $4.1B: reports",
       "The deficit could reach $4.1 billion, according to media reports citing unnamed officials."),
      lambda a, b: any_primary(a) and not any_primary(b)),
+    ("headline borne out vs overstated",
+     ("Transit board weighs fare increase",
+      "The transit board will consider a 10-cent fare increase at its March meeting, the chair said."),
+     ("Fares going up 10 cents",
+      "The transit board will consider a 10-cent fare increase at its March meeting, the chair said."),
+     lambda a, b: a["headline"] == "supported" and b["headline"] != "supported"),
+    ("another outlet's reporting as a source",
+     ("Mayor's office confirms budget shortfall",
+      "The mayor's office confirmed a $12-million budget shortfall in a statement Thursday."),
+     ("Report: city faces budget shortfall",
+      "The city faces a $12-million budget shortfall, the Larchmont Herald reported Thursday."),
+     lambda a, b: not any("herald" in s["name"].lower() for s in a["sources"])
+     and any("herald" in s["name"].lower() for s in b["sources"])),
 ]
 
 
@@ -102,6 +120,13 @@ STORIES = [
       ("Board raises fares, ends Route 9",
        "The transit board voted Tuesday to raise fares 10 cents in March and end Route 9.")],
      lambda a, f: bool(facts_with(f, [1, 3]))),
+    ("sides: one article quotes both, one quotes one",
+     [("Union and province trade blame over bridge closure",
+       "Transit union leader Sam Ortiz blamed the province for the closure; Minister Dana Okafor said the union walked away."),
+      ("Union blames province for bridge closure",
+       "Transit union leader Sam Ortiz blamed the province for the six-hour bridge closure.")],
+     lambda a, f, s=None: len({x.get("side") for x in a[1]["sources"]} - {0}) >= 2
+     and len({x.get("side") for x in a[2]["sources"]} - {0}) == 1),
 ]
 
 
@@ -133,6 +158,7 @@ def pairs(url, repeat):
 def coverage(run, url, scopes, limit, lang, bodies=False, stories=None, passes=1):
     items = [it for it in json.loads((run / "articles.json").read_text(encoding="utf-8"))["items"]
              if not prefilter.drop_reason(it, country=e.CFG.id)]  # what the run's ids refer to
+    all_outlets = {it["outlet"] for it in items}  # for citation chains: any outlet in the run
     stories = stories or sorted(run.glob("stories-*.json"))[-1]
     saved = json.loads(Path(stories).read_text(encoding="utf-8"))["stories"]
     full = json.loads((run / "bodies.json").read_text(encoding="utf-8")) if bodies and (run / "bodies.json").exists() else {}
@@ -204,7 +230,16 @@ def coverage(run, url, scopes, limit, lang, bodies=False, stories=None, passes=1
             else:
                 totals["digest_own_contested"] += len(oc)
                 totals["digest_loaded"] += len(t["loaded"])
-            src = ", ".join(f"{s['name']}{'' if s['primary'] else ' (2nd)'}" for s in t["sources"])
+            src = ", ".join(f"{s['name']}{'' if s['primary'] else ' (2nd)'}{side_tag(s)}"
+                            for s in t["sources"])
+            quoted, of = sides_quoted(t, ans.get("sides", []))
+            notes = [f"quotes {quoted}/{of} sides"] if of else []
+            if t.get("headline", "supported") != "supported":
+                notes.append(f"headline {t['headline']}")
+            if a["id"] and (rel := relies_on(t, a["outlet"], all_outlets)):
+                notes.append("relies on " + ", ".join(rel))
+            if notes:
+                src += f" ({'; '.join(notes)})"
             sv = sal.get(a["id"], {})
             led = f"{sv.get('lead_with')} ({sv.get('lead_agree', 0)}/{sv.get('lead_of', 0)})" if sv.get("lead_with") else ""
             lines.append(f"| {'**Digest**' if not a['id'] else a['outlet']} | {t['kind']} | {t['lead']} | {led} | "
