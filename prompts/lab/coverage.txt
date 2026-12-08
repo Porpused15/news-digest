@@ -2,17 +2,18 @@ You are recording the traits that bias is made of in news coverage. Do not decid
 
 Each story below is several outlets' articles on the same event: each article's headline and its short description (usually the lead). The article with id 0, outlet "Digest", is our own summary of the story; record its traits the same way.
 
-For each article:
+For each story, first:
+- facts: each distinct fact in the story's articles, including the Digest, in under 15 words, numbered from 1 in "n", with the ids of every article that contains it. The same fact worded differently by two articles is one fact with both ids.
+
+Then for each article:
 - kind: "news"; "opinion" for a column, editorial, letter or review, where taking a side is the job; "analysis" for explanation under a byline that weighs causes or consequences.
 - lead: what the headline and first sentence put first, in under 10 words.
+- lead_fact: the n of the fact the headline and first sentence put first.
 - claims: each claim of fact or prediction, in under 15 words.
   - voice: "attributed" when the text says who makes the claim (a person, group, document or study), including with a reporting verb ("X said", "X accused Y of", "X warned", "according to X"); "own" when the outlet states it in its own voice.
   - contested: true when the parties involved or reasonable people dispute it, or it predicts the effect of a policy or decision; false for settled events (something happened, a vote count, a date, a filing).
 - loaded: words or phrases in the outlet's own voice that carry a judgement a neutral word would not ("slammed", "scheme", "radical", "crisis", "finally"). Leave out words inside quotation marks or clearly attributed to someone.
 - sources: each named source the article cites; primary is true for a document, data, an official record, a court filing, or the person or body speaking for themselves; false for other media, "reports" or unnamed sources.
-
-For each story:
-- facts: each distinct fact in the story's articles, including the Digest, in under 15 words, with the ids of every article that contains it.
 
 Write everything in English.
 

@@ -102,7 +102,9 @@ def traits_rows(items, stories, bodies, date, instrument):
                         "words": len(coverage.text_of(items[i], bodies).split()),
                         "claims": len(t["claims"]), "loaded": len(t["loaded"]),
                         "sources": len(t["sources"]), "primary": sum(s["primary"] for s in t["sources"]),
-                        "only": only.count(outlet), "instrument": instrument})
+                        "only": only.count(outlet), "off_lead": coverage.off_lead(t),
+                        "left_out": len(t.get("left_out", [])), "shared": t.get("shared", 0),
+                        "instrument": instrument})
     return out
 
 

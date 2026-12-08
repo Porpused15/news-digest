@@ -162,9 +162,11 @@ the US. It fetches and sorts nothing: it reads the day's run folder again, with 
    our own user agent decides, a publisher's own statement against AI use is a no, and blocks on AI
    companies' crawlers are only listed. Bodies stay in the run folder, never published;
 3. reads how each of those stories was covered (`coverage.py`, `prompts/lab/coverage.txt`): per
-   article its kind, lead, contested claims in its own voice, loaded words and sources; per story
-   the facts only one source has, outlets that ran the same text, and our own summary read the
-   same way. Recorded, not yet scored: a verdict would be a weighted sum of the traits with a
+   article its kind, lead, contested claims in its own voice, loaded words and sources, the fact
+   its lead puts first and how many other sources put the same fact first (framing), and the
+   shared facts (carried by two or more other sources) it leaves out (omission); per story the
+   facts only one source has, outlets that ran the same text, and our own summary read the same
+   way. Recorded, not yet scored: a verdict would be a weighted sum of the traits with a
    threshold, the weights learned from labelled examples, which we don't have yet (`profiles.py`);
 4. publishes `editions-lab/` and `editions-lab-us/` in the editions' format, plus `coverage`.
 

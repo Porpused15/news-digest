@@ -14,6 +14,10 @@ more than a plain sum. We have no labelled examples yet and the trait reader isn
 - sources per article and the share of them that are primary (a document, data, the person or body
   speaking for itself);
 - facts per article that no other source in the story carried (what it adds, or what the others left out);
+- framing as salience: how far its leads are from the field (1 minus the share of the story's other
+  sources leading with the same fact; stories with at least two other sources only);
+- omission: the share of shared facts (carried by at least two other sources) it left out. A lead
+  read leaves out most of them by length alone, so only body reads say much here;
 
 An outlet is who wrote the words: wire copy (The Canadian Press, AP, Reuters...) counts for the
 wire service wherever it ran, and copies of one text with no wire byline are left out (no one to
@@ -54,6 +58,10 @@ def latest_instrument(rs):
     return max(rs, key=lambda r: r["date"]).get("instrument") if rs else None
 
 
+def mean(xs):
+    return round(sum(xs) / len(xs), 2) if xs else None
+
+
 def profile(rs, days):
     inst = latest_instrument(rs)
     groups = defaultdict(list)
@@ -73,6 +81,9 @@ def profile(rs, days):
             "sources_per_article": round(sources / len(g), 2),
             "primary_sources_share": round(sum(r["primary"] for r in g) / sources, 2) if sources else None,
             "facts_only_it_had_per_article": round(sum(r["only"] for r in g) / len(g), 2),
+            "off_consensus_lead": mean([r["off_lead"] for r in g if r.get("off_lead") is not None]),
+            "shared_facts_left_out_share": (round(sum(r.get("left_out", 0) for r in g) / shared, 2)
+                                            if (shared := sum(r.get("shared", 0) for r in g)) else None),
         })
     return sorted(result, key=lambda p: (p["read"] != "body", p["kind"] != "news", -p["articles"], p["outlet"]))
 
@@ -96,12 +107,13 @@ def main():
     print(f"Instrument: {latest_instrument(rs)}")
     ps = profile(rs, a.days)
     print(f"{'outlet':28} {'kind':8} {'read':4} {'art':>4} {'claims/1k':>9} {'loaded/1k':>9} "
-          f"{'src/art':>7} {'primary':>7} {'only/art':>8}")
+          f"{'src/art':>7} {'primary':>7} {'only/art':>8} {'off-lead':>8} {'left out':>8}")
     for p in ps:
         print(f"{p['outlet'][:28]:28} {p['kind']:8} {p['read']:4} {p['articles']:4} "
               f"{p['own_voice_claims_per_1000_words']:9} {p['loaded_words_per_1000_words']:9} "
               f"{p['sources_per_article']:7} {str(p['primary_sources_share']):>7} "
-              f"{p['facts_only_it_had_per_article']:8}{'' if p['enough'] else '  (too few)'}")
+              f"{p['facts_only_it_had_per_article']:8} {str(p['off_consensus_lead']):>8} "
+              f"{str(p['shared_facts_left_out_share']):>8}{'' if p['enough'] else '  (too few)'}")
 
 
 if __name__ == "__main__":

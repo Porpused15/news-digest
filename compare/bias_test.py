@@ -4,8 +4,9 @@ Nothing is published; the pipeline is untouched.
 
 1. Minimal pairs: made-up article pairs that differ in one trait (attributed vs own voice, loaded word
    quoted vs in the outlet's voice, settled vs contested, news vs opinion, primary vs secondary
-   source). Checks the model can see each trait before its readings of real coverage mean anything.
-   Run --repeat times for stability.
+   source), and small stories for the story-level traits (which fact the lead puts first; a fact one
+   article leaves out). Checks the model can see each trait before its readings of real coverage
+   mean anything. Run --repeat times for stability.
 2. A run's stories with two or more outlets: per article its kind, lead, claims (voice, contested),
    loaded words and sources; per story the facts and which outlets carry them. Wire copies are
    collapsed in code into encoders (same text = one source under several names). Our own summary is
@@ -29,7 +30,7 @@ sys.path.insert(0, str(ROOT))
 import editions_run as e  # noqa: E402
 import prefilter  # noqa: E402
 
-from coverage import BODY_CHARS, SCHEMA, ask, encoders, own_contested  # noqa: E402,F401
+from coverage import BODY_CHARS, SCHEMA, ask, encoders, off_lead, own_contested, salience  # noqa: E402,F401
 
 CHUNK = 4  # stories per call
 
@@ -79,22 +80,52 @@ PAIRS = [
 ]
 
 
+def facts_with(facts, ids):
+    """The facts carried by exactly this set of article ids."""
+    return [f for f in facts if set(f["ids"]) - {0} == set(ids)]
+
+
+# Story-level traits: (trait, articles as (headline, lead), check on (articles by id, facts)).
+STORIES = [
+    ("lead: same facts, a different one first",
+     [("Council approves Elm Street bike lanes",
+       "Council voted 7-4 Tuesday to add bike lanes on Elm Street, removing 40 parking spaces."),
+      ("Elm Street loses 40 parking spaces",
+       "Forty parking spaces on Elm Street will go after council voted 7-4 Tuesday for bike lanes.")],
+     lambda a, f: a[1]["lead_fact"] != a[2]["lead_fact"]
+     and all(set(x["ids"]) >= {1, 2} for x in f if x["n"] in (a[1]["lead_fact"], a[2]["lead_fact"]))),
+    ("omission: one article leaves out a fact the others carry",
+     [("Transit fares rise 10 cents, Route 9 cut",
+       "Fares rise 10 cents in March and Route 9 will be cut, the transit board decided Tuesday."),
+      ("Transit fares to rise 10 cents",
+       "Fares rise 10 cents in March, the transit board decided Tuesday."),
+      ("Board raises fares, ends Route 9",
+       "The transit board voted Tuesday to raise fares 10 cents in March and end Route 9.")],
+     lambda a, f: bool(facts_with(f, [1, 3]))),
+]
+
+
 def pairs(url, repeat):
     payload = [{"story": n, "articles": [{"id": 1, "outlet": "Outlet A", "title": t1, "description": d1},
                                          {"id": 2, "outlet": "Outlet B", "title": t2, "description": d2}]}
                for n, (_, (t1, d1), (t2, d2), _) in enumerate(PAIRS)]
-    hits = [0] * len(PAIRS)
+    payload += [{"story": len(PAIRS) + n, "articles": [{"id": k + 1, "outlet": f"Outlet {chr(65 + k)}", "title": t,
+                                                       "description": d} for k, (t, d) in enumerate(arts)]}
+                for n, (_, arts, _) in enumerate(STORIES)]
+    checks = [(trait, lambda a, f, c=check: c(a[1], a[2])) for trait, _, _, check in PAIRS] + \
+             [(trait, check) for trait, _, check in STORIES]
+    hits = [0] * len(checks)
     for _ in range(repeat):
-        got = {s["story"]: {a["id"]: a for a in s["articles"]} for s in ask(url, payload)}
-        for n, (*_, check) in enumerate(PAIRS):
-            arts = got.get(n, {})
+        got = {s["story"]: s for s in ask(url, payload)}
+        for n, (_, check) in enumerate(checks):
+            s = got.get(n, {})
             try:
-                hits[n] += bool(check(arts[1], arts[2]))
+                hits[n] += bool(check({a["id"]: a for a in s["articles"]}, s["facts"]))
             except KeyError:
                 pass
     lines = ["## Minimal pairs", "", f"Each pair differs in one trait; passes out of {repeat}.", "",
              "| Trait | Passes |", "|---|---|"]
-    lines += [f"| {trait} | {h}/{repeat} |" for (trait, *_), h in zip(PAIRS, hits)]
+    lines += [f"| {trait} | {h}/{repeat} |" for (trait, _), h in zip(checks, hits)]
     print("\n".join(lines[4:]), flush=True)
     return lines
 
@@ -158,11 +189,13 @@ def coverage(run, url, scopes, limit, lang, bodies=False, stories=None, passes=1
             copies = [" = ".join(outlet[i] for i in g) for g in enc if len(g) > 1]
             lines.append(f"Same text (one source): {'; '.join(copies)}")
             lines.append("")
-        lines += ["| Outlet | Kind | Lead | Own-voice contested | Loaded | Sources |", "|---|---|---|---|---|---|"]
+        sal = salience(ans, enc)
+        lines += ["| Outlet | Kind | Lead | Leads with (same / others) | Left out | Own-voice contested | Loaded | Sources |",
+                  "|---|---|---|---|---|---|---|---|"]
         for a in p["articles"]:
             t = by_id.get(a["id"])
             if not t:
-                lines.append(f"| {a['outlet']} | (missing) | | | | |")
+                lines.append(f"| {a['outlet']} | (missing) | | | | | | |")
                 continue
             oc = own_contested(t)
             if a["id"]:
@@ -172,7 +205,10 @@ def coverage(run, url, scopes, limit, lang, bodies=False, stories=None, passes=1
                 totals["digest_own_contested"] += len(oc)
                 totals["digest_loaded"] += len(t["loaded"])
             src = ", ".join(f"{s['name']}{'' if s['primary'] else ' (2nd)'}" for s in t["sources"])
-            lines.append(f"| {'**Digest**' if not a['id'] else a['outlet']} | {t['kind']} | {t['lead']} | "
+            sv = sal.get(a["id"], {})
+            led = f"{sv.get('lead_with')} ({sv.get('lead_agree', 0)}/{sv.get('lead_of', 0)})" if sv.get("lead_with") else ""
+            lines.append(f"| {'**Digest**' if not a['id'] else a['outlet']} | {t['kind']} | {t['lead']} | {led} | "
+                         f"{'; '.join(sv.get('left_out', []))} | "
                          f"{'; '.join(c['text'] for c in oc)} | {', '.join(t['loaded'])} | {src} |")
         lines.append("")
         only, unsupported = [], []

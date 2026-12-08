@@ -1,4 +1,5 @@
-"""Coverage traits: what each outlet's article leads with, the contested claims it makes in its own
+"""Coverage traits: what each outlet's article leads with and how many others lead with the same fact
+(framing), the shared facts it leaves out (omission), the contested claims it makes in its own
 voice, its loaded words and its sources, and which facts only one source carries. These are the
 graded inputs to bias, a family-resemblance category; recorded, not yet scored (why: profiles.py).
 Used by the lab pipeline (lab_run.py) and the tests (compare/bias_test.py). The prompt: prompts/lab/coverage.txt."""
@@ -18,17 +19,20 @@ CLAIM = {"type": "object", "properties": {
     "contested": {"type": "boolean"}}, "required": ["text", "voice", "contested"]}
 ARTICLE = {"type": "object", "properties": {
     "id": {"type": "integer"}, "kind": {"type": "string", "enum": ["news", "opinion", "analysis"]},
-    "lead": {"type": "string"}, "claims": {"type": "array", "items": CLAIM},
+    "lead": {"type": "string"}, "lead_fact": {"type": "integer"}, "claims": {"type": "array", "items": CLAIM},
     "loaded": {"type": "array", "items": {"type": "string"}},
     "sources": {"type": "array", "items": {"type": "object", "properties": {
         "name": {"type": "string"}, "primary": {"type": "boolean"}}, "required": ["name", "primary"]}}},
-    "required": ["id", "kind", "lead", "claims", "loaded", "sources"]}
+    "required": ["id", "kind", "lead", "lead_fact", "claims", "loaded", "sources"]}
+# Facts come before articles (the grammar follows property order), so each article's lead_fact can
+# name a fact already listed.
 SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "items": {"type": "object", "properties": {
-    "story": {"type": "integer"}, "articles": {"type": "array", "items": ARTICLE},
+    "story": {"type": "integer"},
     "facts": {"type": "array", "items": {"type": "object", "properties": {
-        "fact": {"type": "string"}, "ids": {"type": "array", "items": {"type": "integer"}}},
-        "required": ["fact", "ids"]}}},
-    "required": ["story", "articles", "facts"]}}}, "required": ["stories"]}
+        "n": {"type": "integer"}, "fact": {"type": "string"}, "ids": {"type": "array", "items": {"type": "integer"}}},
+        "required": ["n", "fact", "ids"]}},
+    "articles": {"type": "array", "items": ARTICLE}},
+    "required": ["story", "facts", "articles"]}}}, "required": ["stories"]}
 
 
 # The URL settles what the model may misread: a column under /opinion/ is opinion however it reads.
@@ -100,9 +104,45 @@ def payload_for(n, items, st, headline, summary, bodies):
               "description": text_of(items[i], bodies)} for k, i in enumerate(st["ids"])]}
 
 
+def salience(answer, groups):
+    """Framing and omission, counted over independent sources (groups: wire copies are one source).
+    Per payload id (0 = our Digest): the fact its headline and first sentence put first, how many of
+    the other sources lead with that fact out of those whose lead is known (framing as salience: what
+    goes first), and the shared facts it leaves out: facts at least two other sources carry."""
+    facts = {f["n"]: f for f in answer["facts"]}
+    by_id = {a["id"]: a for a in answer["articles"]}
+    group_of = {aid: n for n, g in enumerate(groups) for aid in g}
+    carried = {n: {group_of[x] for x in f["ids"] if x in group_of} for n, f in facts.items()}
+
+    def lead_of(aid):
+        lf = (by_id.get(aid) or {}).get("lead_fact")
+        return lf if lf in facts else None
+    group_lead = [next((lead_of(a) for a in g if lead_of(a) is not None), None) for g in groups]
+    out = {}
+    for aid in [0] + list(group_of):
+        if aid not in by_id:
+            continue
+        mine = group_of.get(aid)  # None for the Digest: every source is another source
+        others = [lf for n, lf in enumerate(group_lead) if n != mine and lf is not None]
+        lf = lead_of(aid)
+        has = (lambda n: aid in facts[n]["ids"]) if mine is None else (lambda n: mine in carried[n])
+        out[aid] = {"lead_with": facts[lf]["fact"] if lf else None,
+                    "lead_agree": others.count(lf) if lf else 0, "lead_of": len(others),
+                    "shared": sum(len(c - {mine}) >= 2 for c in carried.values()),
+                    "left_out": [facts[n]["fact"] for n, c in carried.items() if len(c - {mine}) >= 2 and not has(n)]}
+    return out
+
+
+def off_lead(s):
+    """How far a lead is from the field: 1 minus the share of the other sources leading with the same
+    fact. None with fewer than two other sources whose lead is known (agreement would be yes/no)."""
+    return round(1 - s["lead_agree"] / s["lead_of"], 2) if s["lead_with"] and s["lead_of"] >= 2 else None
+
+
 def story_coverage(items, st, payload, answer, bodies):
-    """The published form: per article (by item id) its traits; per story our own summary's traits,
-    the facts only one source has (by outlet name) and the outlets that ran the same text."""
+    """The published form: per article (by item id) its traits, with what it led with and the shared
+    facts it left out (salience); per story our own summary's traits, read the same way, the facts
+    only one source has (by outlet name) and the outlets that ran the same text."""
     by_id = {a["id"]: a for a in answer["articles"]}
     arts = payload["articles"][1:]
     item_of = {k + 1: i for k, i in enumerate(st["ids"])}
@@ -112,10 +152,12 @@ def story_coverage(items, st, payload, answer, bodies):
     def traits(t, link):
         return {"kind": kind_by_url(link, t["kind"]), "lead": t["lead"], "claims": [c["text"] for c in own_contested(t)],
                 "loaded": t["loaded"], "sources": t["sources"]}
+    sal = salience(answer, groups)
     articles = {}
     for aid, i in item_of.items():
         if aid in by_id:
-            articles[i] = traits(by_id[aid], items[i].get("link")) | {"read": "body" if items[i].get("link") in bodies else "lead"}
+            articles[i] = traits(by_id[aid], items[i].get("link")) | sal.get(aid, {}) | {
+                "read": "body" if items[i].get("link") in bodies else "lead"}
     only = []
     for f in answer["facts"]:
         ids = [x for x in f["ids"] if x in item_of]
@@ -123,6 +165,7 @@ def story_coverage(items, st, payload, answer, bodies):
             only.append({"fact": f["fact"], "outlets": list(dict.fromkeys(items[item_of[x]]["outlet"] for x in ids))})
     ours = by_id.get(0)
     return {"articles": articles,
-            "digest": {"claims": [c["text"] for c in own_contested(ours)], "loaded": ours["loaded"]} if ours else None,
+            "digest": {"claims": [c["text"] for c in own_contested(ours)], "loaded": ours["loaded"]} | sal.get(0, {})
+            if ours else None,
             "only": only,
             "same": [[items[item_of[x]]["outlet"] for x in g] for g in groups if len(g) > 1]}
