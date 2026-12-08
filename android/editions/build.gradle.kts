@@ -16,8 +16,24 @@ android {
         applicationId = "io.github.porpused15.editions"
         minSdk = 26
         targetSdk = 36
-        versionCode = 20
-        versionName = "0.20"
+        versionCode = 21
+        versionName = "0.21"
+    }
+
+    // Two apps from one codebase: Digest Editions, and Digest Lab (its own app id, installs beside
+    // it) reading the lab pipeline's editions (lab_run.py), with "How it was covered".
+    flavorDimensions += "app"
+    productFlavors {
+        create("standard") {
+            dimension = "app"
+            buildConfigField("Boolean", "LAB", "false")
+        }
+        create("lab") {
+            dimension = "app"
+            applicationIdSuffix = ".lab"
+            versionNameSuffix = "-lab"
+            buildConfigField("Boolean", "LAB", "true")
+        }
     }
 
     buildTypes {
@@ -30,7 +46,10 @@ android {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-    buildFeatures { compose = true }
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
     testOptions { unitTests { isIncludeAndroidResources = true } }
 }
 

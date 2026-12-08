@@ -1,6 +1,8 @@
 package io.github.porpused15.editions
 
 import androidx.compose.material3.SnackbarHostState
+import androidx.compose.foundation.layout.padding
+import androidx.compose.ui.unit.dp
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalInspectionMode
@@ -232,6 +234,34 @@ class ScreenshotTest {
         compose.runOnIdle { action.action() }
         compose.onNodeWithText("Done").performClick()
         assertEquals(listOf("ca/canada", "ca/international", "ca/on"), result!!.map { it.key })
+    }
+
+    /** Lab editions: an opened story with how each outlet covered it, and our own summary. */
+    @Test fun labCoverage() = shot("lab_coverage", false) {
+        val story = Story(
+            headline = "Ottawa unveils plan to build 50,000 homes",
+            summary = "The federal housing minister said the plan will build 50,000 homes over five years.",
+            articles = listOf(
+                Article("CBC News", "Ottawa unveils housing plan", "https://example.com/1", angle = "The minister's figures",
+                    coverage = ArticleCoverage(sources = listOf(CoverageSource("Housing minister", true),
+                        CoverageSource("Finance Canada", true)), read = "body")),
+                Article("Global News", "Liberals' housing scheme draws fire", "https://example.com/2", angle = "Critics' response",
+                    coverage = ArticleCoverage(claims = listOf("The plan comes too late to ease rents"),
+                        loaded = listOf("scheme", "slammed"), sources = listOf(CoverageSource("unnamed critics")), read = "body")),
+                Article("National Post", "Housing plan: what it costs", "https://example.com/3",
+                    coverage = ArticleCoverage(kind = "analysis", read = "lead")),
+            ),
+            coverage = StoryCoverage(
+                digest = DigestCoverage(),
+                only = listOf(OnlyFact("The plan costs $12 billion over five years", listOf("National Post")),
+                    OnlyFact("Two builders have already signed on", listOf("CBC News"))),
+                same = emptyList(),
+            ),
+        )
+        androidx.compose.foundation.layout.Column(androidx.compose.ui.Modifier.padding(horizontal = 20.dp)) {
+            StoryCard(story, lead = false, onToggle = {})
+            StoryArticles(story) { a -> ArticleLink(a) {} }
+        }
     }
 
     @Test fun pickerTexas() = shot("picker_us_texas", false) {

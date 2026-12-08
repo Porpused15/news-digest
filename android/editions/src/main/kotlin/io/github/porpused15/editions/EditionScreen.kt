@@ -492,6 +492,7 @@ internal fun StoryCard(
 internal fun StoryArticles(story: Story, article: @Composable (Article) -> Unit) {
     Column(Modifier.fillMaxWidth().padding(bottom = 16.dp)) {
         story.articles.forEach { a -> key(a.link) { article(a) } }
+        story.coverage?.let { StoryCoverageBlock(it) }  // Lab editions only
     }
 }
 
@@ -659,6 +660,7 @@ internal fun ArticleLink(a: Article, onOpen: (String) -> Unit) {
                 Text(a.angle, style = Type.meta.copy(fontStyle = FontStyle.Italic),
                     color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
+            a.coverage?.let { ArticleCoverageLines(it) }  // Lab editions only
         }
     }
 }

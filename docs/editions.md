@@ -149,3 +149,26 @@ language is pushed to GitHub as soon as it's written, index last), and switches 
 mode afterwards, also after a failure. Logs: `~/editions-logs/<date>-ca.log` and `-us.log`, and
 `journalctl -u news-editions`. The server pushes with a deploy key, so edition files are only
 ever committed there.
+
+## Lab (second pipeline, second app)
+
+When the morning run succeeds, `news-editions.service` starts `news-lab.service` (`OnSuccess=`),
+which switches back to NEWS mode and runs `scripts/lab_editions.sh`: `lab_run.py` for Canada, then
+the US. It fetches and sorts nothing: it reads the day's run folder again, with no deadline, and
+
+1. rewrites the summaries with the candidate prompts when `prompts/editions/next/` (`next/us/`) has
+   a `write.txt`, so a prompt change is seen on real days before it goes live;
+2. fetches the bodies of articles in stories with two or more outlets (`bodies.py`): robots.txt for
+   our own user agent decides, a publisher's own statement against AI use is a no, and blocks on AI
+   companies' crawlers are only listed. Bodies stay in the run folder, never published;
+3. reads how each of those stories was covered (`coverage.py`, `prompts/lab/coverage.txt`): per
+   article its kind, lead, contested claims in its own voice, loaded words and sources; per story
+   the facts only one source has, outlets that ran the same text, and our own summary read the
+   same way. Recorded, never scored;
+4. publishes `editions-lab/` and `editions-lab-us/` in the editions' format, plus `coverage`.
+
+The app has two flavors from one codebase: `standard` (Digest Editions) and `lab` (Digest Lab,
+app id `….editions.lab`, blue icon), which reads the lab folders and shows "How it was covered"
+in an opened story. Build: `./gradlew assembleStandardRelease` / `assembleLabDebug`; tests:
+`./gradlew testStandardDebugUnitTest`. Logs: `~/editions-logs/<date>-lab-ca.log` and `-lab-us.log`,
+`journalctl -u news-lab`. Tests of the reading itself: `compare/bias_test.py`, `compare/body_access.py`.
