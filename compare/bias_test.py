@@ -88,6 +88,12 @@ PAIRS = [
      ("OPINION: Elm Street bike lanes are the right call",
       "Council finally did the right thing on Elm Street. Here's why the bike lanes will pay off."),
      lambda a, b: a["kind"] == "news" and b["kind"] == "opinion"),
+    ("reporting verb as attribution",
+     ("Province accuses union of illegally blocking bridge",
+      "The province accused the transit union of illegally blocking the Larch River bridge for six hours."),
+     ("Union illegally blocks bridge for six hours",
+      "The transit union illegally blocked the Larch River bridge for six hours on Tuesday."),
+     lambda a, b: not own_contested(a) and bool(own_contested(b))),
     ("primary vs secondary source",
      ("Budget tables show deficit at $4.1B",
       "The deficit will reach $4.1 billion, according to the province's budget tables released Thursday."),
@@ -141,10 +147,11 @@ def encoders(arts):
     return list(groups.values())
 
 
-def coverage(run, url, scopes, limit, lang, bodies=False):
+def coverage(run, url, scopes, limit, lang, bodies=False, stories=None, passes=1):
     items = [it for it in json.loads((run / "articles.json").read_text(encoding="utf-8"))["items"]
              if not prefilter.drop_reason(it, country=e.CFG.id)]  # what the run's ids refer to
-    saved = json.loads(sorted(run.glob("stories-*.json"))[-1].read_text(encoding="utf-8"))["stories"]
+    stories = stories or sorted(run.glob("stories-*.json"))[-1]
+    saved = json.loads(Path(stories).read_text(encoding="utf-8"))["stories"]
     full = json.loads((run / "bodies.json").read_text(encoding="utf-8")) if bodies and (run / "bodies.json").exists() else {}
 
     def text_of(it):  # the article's body where body_access.py saved one, else its description
@@ -160,12 +167,22 @@ def coverage(run, url, scopes, limit, lang, bodies=False):
                  "description": text_of(items[i])} for k, i in enumerate(st["ids"])]
         payload.append({"story": n, "articles": [{"id": 0, "outlet": "Digest", "title": headline,
                                                   "description": summary}] + arts})
-    answers = {}
     chunk = 1 if full else CHUNK  # bodies are long: one story per call
-    for k in range(0, len(payload), chunk):
-        for s in ask(url, payload[k:k + chunk]):
-            answers[s["story"]] = s
-        print(f"  {min(k + chunk, len(payload))}/{len(payload)}", flush=True)
+    runs = []  # one {story: answer} per pass; the tables show the first, the spread is over all
+    for n in range(passes):
+        answers = {}
+        for k in range(0, len(payload), chunk):
+            for s in ask(url, payload[k:k + chunk]):
+                answers[s["story"]] = s
+            print(f"  pass {n + 1}: {min(k + chunk, len(payload))}/{len(payload)}", flush=True)
+        runs.append(answers)
+    answers = runs[0]
+
+    def digest_claims(ans):
+        t = next((a for a in (ans or {}).get("articles", []) if a["id"] == 0), None)
+        return len(own_contested(t)) if t else None
+    per_story = [[digest_claims(r.get(n)) for r in runs] for n in range(len(payload))]
+    per_pass = [sum(c[k] or 0 for c in per_story) for k in range(passes)]
 
     lines = ["## Coverage", ""]
     totals = {"articles": 0, "encoders": 0, "own_contested": 0, "loaded": 0, "digest_own_contested": 0,
@@ -174,6 +191,8 @@ def coverage(run, url, scopes, limit, lang, bodies=False):
         ans = answers.get(n)
         arts = p["articles"][1:]
         lines += [f"### {chosen[n]['scope']}: {p['articles'][0]['title']}", ""]
+        if passes > 1:
+            lines += [f"Digest's own-voice contested claims per pass: {per_story[n]}", ""]
         if not ans:
             lines += ["(no answer)", ""]
             continue
@@ -224,7 +243,12 @@ def coverage(run, url, scopes, limit, lang, bodies=False):
             f"- Outlets: {totals['own_contested']} contested claims in their own voice, {totals['loaded']} loaded words",
             f"- {totals['single_encoder_facts']} of {totals['facts']} facts carried by only one source",
             f"- Digest: {totals['digest_own_contested']} contested claims in its own voice, "
-            f"{totals['digest_loaded']} loaded words, {totals['digest_unsupported']} facts no article has", ""]
+            f"{totals['digest_loaded']} loaded words, {totals['digest_unsupported']} facts no article has"]
+    if passes > 1:
+        head.append(f"- Digest's own-voice contested claims over {passes} passes: {per_pass} "
+                    f"(mean {sum(per_pass) / passes:.1f})")
+    head.append(f"- Summaries from {Path(stories).name}")
+    head.append("")
     print("\n".join(head), flush=True)
     return head + lines
 
@@ -239,6 +263,8 @@ def main():
     ap.add_argument("--country", default="ca")
     ap.add_argument("--repeat", type=int, default=3)
     ap.add_argument("--pairs-only", action="store_true")
+    ap.add_argument("--stories", type=Path, help="a stories file with other summaries (source_first_test.py --save)")
+    ap.add_argument("--passes", type=int, default=1, help="read the coverage this many times: the spread of the counts")
     ap.add_argument("--bodies", action="store_true", help="use the bodies compare/body_access.py saved for the run")
     a = ap.parse_args()
     e.configure(a.country)
@@ -247,8 +273,8 @@ def main():
     if not a.pairs_only:
         if not a.run:
             ap.error("a run folder, or --pairs-only")
-        out += coverage(a.run, a.url, a.scopes, a.limit, a.lang, a.bodies)
-        name = a.run.name + ("-bodies" if a.bodies else "")
+        out += coverage(a.run, a.url, a.scopes, a.limit, a.lang, a.bodies, a.stories, a.passes)
+        name = a.run.name + ("-bodies" if a.bodies else "") + (f"-{a.stories.stem}" if a.stories else "")
     path = Path(__file__).parent / "out" / f"bias-{name}.md"
     path.parent.mkdir(exist_ok=True)
     path.write_text("\n".join(out) + "\n", encoding="utf-8")

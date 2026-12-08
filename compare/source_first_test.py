@@ -27,6 +27,8 @@ def main():
     ap.add_argument("--url", default="http://127.0.0.1:8094")
     ap.add_argument("--tag", default="")
     ap.add_argument("--prompts", type=Path, help="another prompt folder (write.txt, translate-<lang>.txt)")
+    ap.add_argument("--multi-outlet", type=int, metavar="N", help="only the first N stories with two or more outlets")
+    ap.add_argument("--save", type=Path, help="also save the stories with their new text (for compare/bias_test.py --stories)")
     a = ap.parse_args()
     e.configure("ca")
     if a.prompts:
@@ -36,6 +38,8 @@ def main():
              if not prefilter.drop_reason(it, country=e.CFG.id)]
     saved = json.loads(sorted(a.run.glob("stories-*.json"))[-1].read_text(encoding="utf-8"))["stories"]
     chosen = [st for st in saved if not a.scopes or st["scope"] in a.scopes]
+    if a.multi_outlet:  # the stories compare/bias_test.py reads: the first N with two or more outlets
+        chosen = [st for st in chosen if len({items[i]["outlet"] for i in st["ids"]}) >= 2][:a.multi_outlet]
     stories = [{k: v for k, v in st.items() if k != "text"} for st in chosen]
     src = [e.source_lang(items, st, langs) for st in stories]
     print(f"{len(stories)} stories, source languages {dict(Counter(src))}", flush=True)
@@ -77,6 +81,10 @@ def main():
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(md) + "\n", encoding="utf-8")
     print(f"Saved {out}")
+    if a.save:
+        a.save.write_text(json.dumps({"stories": [{**run, "text": st.get("text", {})} for run, st in zip(chosen, stories)]},
+                                     ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"Saved {a.save}")
 
 
 if __name__ == "__main__":
