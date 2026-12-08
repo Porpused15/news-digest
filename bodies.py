@@ -26,29 +26,42 @@ def body(url):
     return text, None
 
 
-def fetch(links, bodies, progress=True):
+def fetch(links, bodies, progress=True, sites=8):
     """Fills bodies (link -> text) for the links it may read; returns (link -> "full" or why not,
-    host -> AI crawlers its robots.txt blocks)."""
+    link -> AI crawlers its site's robots.txt blocks). Sites are fetched side by side, each one's
+    pages one after another (fetching.polite_get spaces requests to the same host)."""
+    from collections import defaultdict
+    from concurrent.futures import ThreadPoolExecutor
+    from urllib.parse import urlsplit
     result, ai_bots = {}, {}
-    for n, link in enumerate(links, 1):
+    by_site = defaultdict(list)
+    for link in links:
+        by_site[urlsplit(link).netloc].append(link)
+    done = [0]
+
+    def one(link):
         if link in bodies and len(bodies[link]) >= FULL:
-            result[link] = "full"
-        elif not check_feeds.allowed(link):
-            result[link] = "robots.txt disallows"
-        else:
-            forbids, blocked = check_feeds.ai_stance(link)
-            ai_bots[link] = blocked
-            if forbids:
-                result[link] = "forbids AI use"
-            else:
-                text, err = body(link)
-                if err:
-                    result[link] = err
-                elif len(text) < FULL:
-                    result[link] = "teaser or paywall"
-                else:
-                    bodies[link] = text
-                    result[link] = "full"
-        if progress and n % 25 == 0:
-            print(f"  bodies {n}/{len(links)}", flush=True)
+            return "full"
+        if not check_feeds.allowed(link):
+            return "robots.txt disallows"
+        forbids, blocked = check_feeds.ai_stance(link)
+        ai_bots[link] = blocked
+        if forbids:
+            return "forbids AI use"
+        text, err = body(link)
+        if err:
+            return err
+        if len(text) < FULL:
+            return "teaser or paywall"
+        bodies[link] = text
+        return "full"
+
+    def site(site_links):
+        for link in site_links:
+            result[link] = one(link)
+            done[0] += 1
+            if progress and done[0] % 50 == 0:
+                print(f"  bodies {done[0]}/{len(links)}", flush=True)
+    with ThreadPoolExecutor(sites) as pool:
+        list(pool.map(site, by_site.values()))
     return result, ai_bots

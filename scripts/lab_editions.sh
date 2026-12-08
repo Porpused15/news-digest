@@ -20,8 +20,12 @@ for _ in $(seq 90); do
 done
 curl -sf "$qwen/health" >/dev/null || { echo "Qwen on $qwen didn't come up: no lab today"; exit 1; }
 
+# Canada and the US side by side: the model's slots take calls from both (the US has no rewrite, so
+# it reads coverage while Canada is still being rewritten).
+python3 lab_run.py --country ca --qwen "$qwen" --push >>"$logs/$day-lab-ca.log" 2>&1 & ca=$!
+python3 lab_run.py --country us --qwen "$qwen" --push >>"$logs/$day-lab-us.log" 2>&1 & us=$!
 status=0
-python3 lab_run.py --country ca --qwen "$qwen" --push >>"$logs/$day-lab-ca.log" 2>&1 || status=1
-python3 lab_run.py --country us --qwen "$qwen" --push >>"$logs/$day-lab-us.log" 2>&1 || status=1
+wait $ca || status=1
+wait $us || status=1
 tail -3 "$logs/$day-lab-ca.log" "$logs/$day-lab-us.log"
 exit $status

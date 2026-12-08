@@ -15,6 +15,7 @@ runs/us-<date>/, written by editions_run.py) and
     python3 lab_run.py --country ca --qwen http://127.0.0.1:8094 --push
 """
 import argparse
+import fcntl
 import json
 import sys
 import time
@@ -105,13 +106,10 @@ def main():
         r["whole_province"] = r.get("whole_province") or (len(r["provinces"]) == 1 and count[r["provinces"][0]] == 1)
     print(f"Lab {e.CFG.id} {date}: {len(stories)} stories from {files[-1].name}", flush=True)
 
-    prompts = None if a.keep_text else candidate_prompts(a.country)
-    if prompts:
-        e.CFG.prompts = prompts
-        print(f"Rewriting with {prompts.relative_to(ROOT)} ...", flush=True)
-        rewrite(items, stories, langs, a.qwen, source_first=len(langs) > 1)
-
+    # The bodies are fetched (network) while the summaries are rewritten (the model); the coverage
+    # reading needs both.
     bodies = {}
+    fetching_bodies = None
     if not a.no_bodies:
         import bodies as fetcher
         path = run_dir / "bodies.json"
@@ -119,9 +117,20 @@ def main():
         links = list(dict.fromkeys(items[i]["link"] for st in stories
                                    if len({items[j]["outlet"] for j in st["ids"]}) >= 2 for i in st["ids"]))
         print(f"Fetching bodies of {len(links)} articles ...", flush=True)
-        result, _ = fetcher.fetch(links, bodies)
+        fetching_bodies = ThreadPoolExecutor(1).submit(fetcher.fetch, links, bodies)
+
+    prompts = None if a.keep_text else candidate_prompts(a.country)
+    if prompts:
+        e.CFG.prompts = prompts
+        print(f"Rewriting with {prompts.relative_to(ROOT)} ...", flush=True)
+        rewrite(items, stories, langs, a.qwen, source_first=len(langs) > 1)
+        print(f"  rewritten ({round(time.monotonic() - t0)} s)", flush=True)
+
+    if fetching_bodies:
+        result, _ = fetching_bodies.result()
         path.write_text(json.dumps(bodies, ensure_ascii=False), encoding="utf-8")
-        print(f"  {sum(v == 'full' for v in result.values())} full texts", flush=True)
+        print(f"  {sum(v == 'full' for v in result.values())} of {len(result)} full texts "
+              f"({round(time.monotonic() - t0)} s)", flush=True)
 
     read_coverage(items, stories, a.qwen, bodies, a.workers)
     (run_dir / "lab-stories.json").write_text(json.dumps({"stories": stories}, ensure_ascii=False, indent=1,
@@ -133,7 +142,9 @@ def main():
         e.publish(date, items, stories, regions, [lang], len(items), note)
         print(f"Published {e.CFG.out.name}/{date}/{lang} ({round(time.monotonic() - t0)} s)", flush=True)
         if a.push:
-            e.git_push(date, lang, "qwen, lab")
+            with open(ROOT / ".git" / "lab-push.lock", "w") as lock:  # Canada and the US run side by side
+                fcntl.flock(lock, fcntl.LOCK_EX)
+                e.git_push(date, lang, "qwen, lab")
     print(f"Qwen: {e.USAGE['local_out']:,} tokens written")
 
 
