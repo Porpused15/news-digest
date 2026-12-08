@@ -79,7 +79,7 @@ object Net {
     }
 
     suspend fun regions(country: Country): RegionList =
-        json.decodeFromString(required("${country.folder}regions.json").text)
+        json.decodeFromString(required("${country.regionsFolder}regions.json").text)
 
     /** null when that level has no file for the day (not published). */
     private suspend fun level(country: Country, date: String, lang: String, id: String): Pair<LevelFile?, Boolean> {

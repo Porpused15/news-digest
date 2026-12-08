@@ -40,6 +40,10 @@ enum class Country(
      *  and editions-lab-us/ (lab_run.py). */
     val folder: String get() = (if (BuildConfig.LAB) dir.replaceFirst("editions", "editions-lab") else dir) + "/"
 
+    /** The provinces, states and regions to choose from: the same for both apps, so the Lab app
+     *  reads the main list (its picker works before the lab has published anything). */
+    val regionsFolder: String get() = "$dir/"
+
     /** The summary language for this country's files: [l] if it publishes in it, else English. */
     fun lang(l: String): String = if (languages.any { it.first == l }) l else "en"
 
