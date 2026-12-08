@@ -23,8 +23,9 @@ For each story, in the order given:
   one sentence, or "" if it could only repeat the headline.
 - notes: for a story with several articles, a phrase for each article (by id) telling the reader
   why to open that one: what it adds that the others don't. A story with one article has none.
-- names: every proper name in what you wrote (people, organizations, programs, laws, places),
-  exactly as you wrote it.
+- names: every proper name of a person, organization, program or law in what you wrote, exactly
+  as you wrote it. Not places: a country, province, state or city has its own common name in each
+  language (Florida, Floride).
 
 Stories (JSON):
 {stories}
