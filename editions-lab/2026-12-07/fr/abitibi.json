@@ -1,0 +1,107 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "abitibi",
+ "name": "Abitibi-Témiscamingue & Nord-du-Québec",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Le personnel infirmier s'impatiente face à la stérilisation des instruments à Val-d'Or",
+   "summary": "Un stérilisateur a été installé et est fonctionnel, mais le matériel qui en sort n'est toujours pas conforme aux normes requises.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Stérilisation des instruments : le personnel infirmier s’impatiente à Val-d’Or",
+     "link": "https://ici.radio-canada.ca/article/info/2305113/sterilisation-chirurgie-hopital-val-dor-infirmiere",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sterilisation-hopital-val-dor-bloc-operatoire.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "L'Abitibi-Témiscamingue vise un statut de modèle mondial en régénération des territoires",
+   "summary": "À Rouyn-Noranda, le Pôle d'innovation régénérative cite la réhabilitation du lac Osisko comme exemple de cette approche.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’Abitibi-Témiscamingue veut devenir un modèle mondial de régénération des territoires",
+     "link": "https://ici.radio-canada.ca/article/info/2305384/pole-innovation-lac-osisko-rouyn",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/so2-rouyn-noranda-fonderie-horne-lac-osisko.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Chauffer une maison coûte plus cher en Abitibi qu'à Montréal",
+   "summary": "Selon le comparateur du site Internet Écodici, il coûte environ 600 $ de plus pour chauffer une maison unifamiliale en Abitibi-Témiscamingue qu'à Montréal.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plus cher de chauffer une maison en Abitibi qu’à Montréal",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10827707/plus-cher-chauffer-une-maison-en-abitibi-qu-a-montreal",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vv-prix-electricite-abitibi-temiscamingue.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Femme opérée au Mexique pour l'endométriose faute de prise en charge rapide",
+   "summary": "Yannina Guache souffrait de douleurs intenses et ses organes étaient « collés ». Faute d'une prise en charge assez rapide, elle a dû se faire opérer au Mexique.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Endométriose : opérée au Mexique faute d’une prise en charge assez rapide",
+     "link": "https://ici.radio-canada.ca/article/info/2305036/endometriose-douleurs-operation-quebec-mexique",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/endometriose-operation-mexique-val-dor-yannina-guache.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  }
+ ]
+}

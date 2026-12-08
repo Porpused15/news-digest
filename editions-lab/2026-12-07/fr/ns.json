@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "ns",
+ "name": "Nova Scotia",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "La Fédération acadienne de la Nouvelle-Écosse alerte sur la disparition des Acadiens",
+   "summary": "La Fédération acadienne de la Nouvelle-Écosse affirme que les Acadiens et les francophones traversent un « moment déterminant » de leur histoire et qu'ils sont « en train de disparaître ». La fédération émet ces avertissements quant à l'avenir de la communauté.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "« On est en train de disparaître », prévient la Fédération acadienne de la Nouvelle-Écosse",
+     "link": "https://ici.radio-canada.ca/article/info/2305312/avenir-population-francophone-langue-francaise",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fane-logo-generique.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Les boissons américaines peinent à se vendre en Nouvelle-Écosse",
+   "summary": "La Société des alcools de la Nouvelle-Écosse détecte encore 1,3 million de dollars de boissons américaines sur ses étagères. Ces produits ne trouvent que difficilement preneur auprès des consommateurs.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les boissons américaines peinent à trouver preneur en Nouvelle-Écosse",
+     "link": "https://ici.radio-canada.ca/article/info/2305362/alcool-americain-stock-societe-alcools-ne",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alcool-americain-bourbon-kentucky-nslc-nouvelle-ecosse.jpeg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

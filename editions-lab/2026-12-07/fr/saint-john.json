@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "saint-john",
+ "name": "Saint John & Southern New Brunswick",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Logement",
+   "headline": "Un projet de logement abordable à St. Stephen suscite la colère des résidents",
+   "summary": "Un organisme sans but lucratif qui exploite un refuge pour sans-abri à St. Stephen prévoit construire des logements abordables, mais la proposition a été accueillie par une vive colère lors d'une assemblée publique.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "St. Stephen low-income housing proposal draws criticism from residents",
+     "link": "https://www.cbc.ca/player/play/9.7450394?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/24948e08-90f1-4f3a-a2c4-8d91842cf86a,1796592875345/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saint-john"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Les habitants de l'île Campobello réclament un lien permanent avec le Canada",
+   "summary": "Les résidents de l'île Campobello, au Nouveau-Brunswick, isolée six mois par année, réclament un lien permanent avec leur pays.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les oubliés de l’île Campobello",
+     "link": "https://ici.radio-canada.ca/article/info/recit/17986/campobello-maine-canada-etats-unis",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/magazine-campobello-entete-photo.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saint-john"
+   ]
+  }
+ ]
+}

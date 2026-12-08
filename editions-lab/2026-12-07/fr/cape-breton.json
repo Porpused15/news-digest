@@ -1,0 +1,47 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "cape-breton",
+ "name": "Cape Breton",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Une fondation du Cap-Breton accorde près de 1 M$ pour la recherche",
+   "summary": "Cinq chercheurs de Nova Scotia Health reçoivent près de 1 million de dollars d'une fondation du Cap-Breton pour des études locales sur le cancer et la survivance, dans une région où les taux de cancer sont élevés et où les diagnostics sont souvent tardifs.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Cape Breton foundation grants nearly $1M for cancer research",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/cape-breton-foundation-grants-nearly-1-million-to-n-s-cancer-research-9.7412591?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a91c0a40-be8d-4098-978e-1a058f1fd621,1796494449636/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C109%2C3111%2C1749%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cape-breton"
+   ]
+  }
+ ]
+}

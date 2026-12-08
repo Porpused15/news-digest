@@ -1,0 +1,362 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "sherbrooke",
+ "name": "Sherbrooke & Eastern Townships",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Autres sujets",
+   "headline": "Montréal marque le 37e anniversaire du massacre de Polytechnique",
+   "summary": "Des cérémonies à Montréal ont marqué les 37 ans du massacre de Polytechnique, au cours duquel 14 femmes ont été assassinées à l'établissement. La présidente de l'établissement, Maud Cohen, a mis en garde contre la montée de la misogynie chez les jeunes. Une cérémonie distincte sur la montagne Royal a présenté 15 faisceaux de lumière — un pour chaque victime et un 15e pour toutes les victimes de féminicide.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "37 ans après la tragédie de Polytechnique, le combat pour les femmes se poursuit",
+     "link": "https://www.journaldequebec.com/2026/12/06/37-ans-apres-la-tragedie-de-polytechnique-le-combat-pour-les-femmes-se-poursuit",
+     "angle": "Couverture en français de la commémoration par l'établissement des 14 femmes tuées le 6 décembre 1989",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/5139460410781a77-4e5b-4887-a199-6d3a62ba6caa_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=4928&h=2768&width=1440",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "37th anniversary of Polytechnique; fight for women continues",
+      "claims": [],
+      "loaded": [
+       "tragédie",
+       "tuerie antiféministe",
+       "le combat pour les femmes se poursuit"
+      ],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Montreal commemorates 37th anniversary of Polytechnique massacre",
+     "link": "https://www.cbc.ca/news/canada/montreal/polytechnique-commemoration-ceremony-2026-9.7450161?cmp=rss",
+     "angle": "Brève couverture commémorative de la CBC",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f97b0794-2a43-4d6f-a42f-6314a05ffba5,1796600002509/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C3311%2C1862%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Montreal commemorates 37th anniversary of Polytechnique massacre",
+      "claims": [],
+      "loaded": [
+       "anti-feminist attack"
+      ],
+      "sources": [
+       {
+        "name": "Jacqueline Wallace",
+        "primary": true
+       },
+       {
+        "name": "Camille Pillot",
+        "primary": true
+       },
+       {
+        "name": "Maude Cohen",
+        "primary": true
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true
+       },
+       {
+        "name": "Soraya Martinez Ferrada",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Ceremonies honour the memory of the 14 victims of the Polytechnique attack, 37 years later",
+     "link": "https://www.ctvnews.ca/montreal/article/ceremonies-honour-the-memory-of-the-14-victims-of-the-polytechnique-attack-37-years-later/",
+     "angle": "Détails sur la cérémonie des roses blanches et la mise en garde de la présidente de l'établissement au sujet de la montée de la misogynie",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/OKKVYQU34JCVXIOPXEVY6Y4YPQ.jpg?auth=68ee237d8cab7863cf0add6ce5deb0c0c40e14001733090095cc7421621bc0c7&smart=true&width=3500&height=2614",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ceremonies honour memory of 14 Polytechnique victims",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Montreal marks 37th anniversary of Polytechnique massacre with Mount Royal light tribute",
+     "link": "https://montreal.citynews.ca/2026/12/06/montreal-honour-polytechnique-victims-light-tribute/",
+     "angle": "Traite la cérémonie distincte des faisceaux de lumière sur la montagne Royal avec 15 faisceaux",
+     "also_in": [],
+     "image": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/CP177398034-1024x759.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Montreal marks 37th anniversary with Mount Royal light tribute",
+      "claims": [],
+      "loaded": [
+       "anti-feminist attack",
+       "driven by hatred of women",
+       "defining moment"
+      ],
+      "sources": [
+       {
+        "name": "Maud Cohen",
+        "primary": true
+       },
+       {
+        "name": "Veronica Galavis",
+        "primary": true
+       },
+       {
+        "name": "Nadine Lalande",
+        "primary": true
+       },
+       {
+        "name": "Viviane Audet",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "14 lights for women murdered at Polytechnique, a 15th for all femicide victims on anniversary of massacre",
+     "link": "https://montrealgazette.com/news/polytechnique-montreal-commemoration-1989-massacre-mount-royal-lights/",
+     "angle": "Explique le symbolisme des 15 lumières, dont une pour toutes les victimes de féminicide",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/ts26-1206-1207-cty-polytech-0453.mt_306678297.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "14 lights for Polytechnique victims, 15th for femicide victims",
+      "claims": [],
+      "loaded": [
+       "misogynistic massacre",
+       "powerful and affecting selections",
+       "dignified and low-key"
+      ],
+      "sources": [
+       {
+        "name": "Jacques Duchesneau",
+        "primary": true
+       },
+       {
+        "name": "Catherine Bergeron",
+        "primary": true
+       },
+       {
+        "name": "Nadine Lalande",
+        "primary": true
+       },
+       {
+        "name": "Viviane Audet",
+        "primary": true
+       },
+       {
+        "name": "Coalition féministe contre la violence envers les femmes",
+        "primary": false
+       },
+       {
+        "name": "Marie-Ève Fecteau",
+        "primary": true
+       },
+       {
+        "name": "Pierre Chadel",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Charlotte Glorieux",
+     "title": "Polytechnique marks 37th anniversary of massacre as concerns mount over rising misogyny",
+     "link": "https://www.theglobeandmail.com/canada/article-polytechnique-marks-37th-anniversary-of-massacre-as-concerns-mount/",
+     "angle": "Se penche sur les préoccupations de la présidente de l'établissement, Maud Cohen, au sujet du sexisme croissant chez les jeunes",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/RIAD23XGTBALRA2QMTIWCN6ABU.JPG?auth=5e08bce40f821efa1b399cc906db7de35c3d5bd377eae7fa5dc4191341fcc355&smart=true&width=3500&height=2402",
+     "image_credit": "Graham Hughes",
+     "coverage": {
+      "kind": "news",
+      "lead": "Polytechnique marks 37th anniversary amid rising misogyny concerns",
+      "claims": [
+       "Sexism is growing among young people"
+      ],
+      "loaded": [
+       "concerns mount"
+      ],
+      "sources": [
+       {
+        "name": "Maud Cohen",
+        "primary": true
+       }
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "The gunman killed himself after the attack",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "13 others were injured in the attack",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Women were 14% of Polytechnique undergrads at the time of the massacre",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Women are now 30% of Polytechnique undergrads",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "22 women in Quebec have been femicide victims in 2026",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Flags were lowered to half-mast at city hall and Mount Royal",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Sunday is Canada's National Day of Remembrance and Action on Violence Against Women",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Carney's absence marks the first time a sitting PM missed the ceremony",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Jacqueline Wallace oversees communications at Polytechnique",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Camille Pillot is a PhD student and Graduate Student Association president",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Beams remained lit until 10 p.m.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Cohen said seeing photos of victims as though they graduated is difficult",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Carney issued a written statement referencing the Protecting Victims Act",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Comité Mémoire organized the ceremony with the City of Montreal",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Jacques Duchesneau served as master of ceremonies",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Veronica Galavis, a Montreal resident, attended and commented on the 15th beam",
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "same": []
+   },
+   "regions": [
+    "montreal",
+    "sherbrooke",
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Le clocher de l'église de Weedon menace de s'effondrer",
+   "summary": "L'église Saint-Janvier à Weedon ne peut plus accueillir de paroissiens jusqu'à nouvel ordre en raison du danger d'effondrement du clocher.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le clocher de l’église de Weedon menace de s’effondrer",
+     "link": "https://ici.radio-canada.ca/article/info/2305422/eglise-weedon-fermee-clocher",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/eglise-saint-janvier-weedon-fermeture-temporaire-img2928.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "sherbrooke"
+   ]
+  }
+ ]
+}

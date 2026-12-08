@@ -1,0 +1,260 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "thunder-bay",
+ "name": "Thunder Bay & Northwestern Ontario",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des projets de centres de données en Ontario suscitent l'inquiétude d'hommes d'affaires et de résidents",
+   "summary": "Des centres de données proposés en Ontario suscitent des inquiétudes du public, le président de BUZZ High Performance Computing, Craig Tavares, disant que les entreprises doivent consacrer du temps à informer les gens. À Barrie, une ancienne résidente qui s'opposait à un centre de données proposé a dit qu'elle avait déménagé à Atikokan en raison de problèmes de santé qu'elle avait en ville, et à Sault Ste. Marie, une ancienne conseillère a demandé si un entente de la ville avec Algoma Steel pourrait contourner un processus de consultation publique convenu.",
+   "articles": [
+    {
+     "outlet": "Toronto Sun",
+     "author": "Gordon Anderson",
+     "title": "Data centres in Ontario: Computing exec addresses public concerns about industry",
+     "link": "https://torontosun.com/news/provincial/data-centres-ontario-addressing-public-concerns",
+     "angle": "Un dirigeant du secteur informatique traite des inquiétudes du public et dit que les entreprises doivent informer les gens.",
+     "also_in": [],
+     "image": "https://smartcdn.gprod.postmedia.digital/torontosun/wp-content/uploads/2026/12/hive.jpg?quality=100&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Industry exec addresses public concerns about data centres",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Craig Tavares, BUZZ High Performance Computing",
+        "primary": true
+       },
+       {
+        "name": "World Resources Institute",
+        "primary": false
+       },
+       {
+        "name": "Ontario government Data Centre Playbook",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "BarrieToday",
+     "author": "Maya Ekman, Local Journalism Initiative Reporter",
+     "title": "Former Barrie woman among opposition to proposed data centre",
+     "link": "https://www.barrietoday.com/local-news/former-barrie-woman-among-opposition-to-proposed-data-centre-13083598",
+     "angle": "L'opposition d'une ancienne résidente de Barrie à un centre de données proposé, et les raisons de santé qui l'ont poussée à déménager.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/environment/20261202truenorthsustainableinfrastructure.jpg;w=960",
+     "image_credit": "Maya Ekman/Local Journalism Initiative",
+     "coverage": {
+      "kind": "news",
+      "lead": "Former Barrie woman opposes proposed data centre",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jacqueline Lovely Perras",
+        "primary": true
+       }
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "SooToday",
+     "author": "David Helwig",
+     "title": "Breakfast Pig owner questions city's agreement with Algoma Steel",
+     "link": "https://www.sootoday.com/local-news/breakfast-pig-owner-questions-citys-agreement-with-algoma-steel-13099434",
+     "angle": "Une ancienne conseillère demande si une entente de la ville avec Algoma Steel pourrait contourner la consultation publique sur les centres de données.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sootoday/images/columns/lets-eat/the-breakfast-pig/20250627-breakfast-pig-angela-caputo-owner-dt.jpg;w=960",
+     "image_credit": "Darren Taylor/SooToday",
+     "coverage": {
+      "kind": "news",
+      "lead": "Breakfast Pig owner questions city's Algoma Steel agreement",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Angela Caputo, former Ward 3 councillor",
+        "primary": true
+       },
+       {
+        "name": "Bylaw 2026-156 / Agenda Item 7.2",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Craig Tavares is president and COO of BUZZ High Performance Computing",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Tavares says the industry needs to spend time educating people about data centres",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "BUZZ purchased 25 acres at 3480 Ninth Line in Oakville for a proposed data centre",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "The proposed Oakville data centre is 320 megawatts",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "The capital investment in the Oakville project is $3.5 billion",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Oakville town council enacted a one-year moratorium on large-scale data centres in August",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "The World Resources Institute says large-scale facilities can consume up to 19 million litres of water every 24 hours",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "BUZZ's proposed Oakville operation would use a no-water closed-loop system",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "The Ontario government published a Data Centre Playbook",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Jacqueline Lovely Perras is a former Barrie resident who moved to Atikokan",
+      "outlets": [
+       "BarrieToday"
+      ]
+     },
+     {
+      "fact": "Perras said she moved due to health issues from living in the city",
+      "outlets": [
+       "BarrieToday"
+      ]
+     },
+     {
+      "fact": "Angela Caputo lost her re-election bid for Ward 3 councillor in Sault Ste. Marie",
+      "outlets": [
+       "SooToday"
+      ]
+     },
+     {
+      "fact": "Caputo owns the Breakfast Pig eatery",
+      "outlets": [
+       "SooToday"
+      ]
+     },
+     {
+      "fact": "Caputo wrote to Mayor Shoemaker and 10 councillors about the Algoma Steel agreement",
+      "outlets": [
+       "SooToday"
+      ]
+     },
+     {
+      "fact": "Caputo expressed concern the agreement might circumvent public consultation on data centres",
+      "outlets": [
+       "SooToday"
+      ]
+     },
+     {
+      "fact": "The Framework Agreement with Algoma Steel is 15-20 years long",
+      "outlets": [
+       "SooToday"
+      ]
+     },
+     {
+      "fact": "The agenda was released Dec. 3 and council was asked to vote Dec. 7",
+      "outlets": [
+       "SooToday"
+      ]
+     },
+     {
+      "fact": "Section 4.3 of the agreement lists data centre development as a qualifying project",
+      "outlets": [
+       "SooToday"
+      ]
+     },
+     {
+      "fact": "Section 4.6 commits the city to grants of 35-70% of new municipal property taxes for 5-10 years",
+      "outlets": [
+       "SooToday"
+      ]
+     },
+     {
+      "fact": "Caputo previously brought forward a motion for an interim control bylaw on data centre applications",
+      "outlets": [
+       "SooToday"
+      ]
+     },
+     {
+      "fact": "Public consultation dates are slated for later this month into January 2027",
+      "outlets": [
+       "SooToday"
+      ]
+     },
+     {
+      "fact": "The agreement is still unsigned",
+      "outlets": [
+       "SooToday"
+      ]
+     }
+    ],
+    "same": []
+   },
+   "regions": [
+    "thunder-bay",
+    "northern-ontario"
+   ]
+  }
+ ]
+}

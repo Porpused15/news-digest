@@ -1,0 +1,438 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "hamilton-niagara",
+ "name": "Hamilton, Niagara & Brant",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique fédérale",
+   "headline": "Brantford–Brant South envoie des électeurs aux urnes pour une élection partielle fédérale",
+   "summary": "Des électeurs de Brantford, en Ontario, se rendront aux urnes lundi pour une élection partielle fédérale qui présente un enjeu important tant pour les conservateurs que pour le gouvernement minoritaire du premier ministre Mark Carney. La CBC dit que la course pourrait avoir des répercussions bien au-delà de la circonscription, tandis que CTV News souligne qu'elle pourrait être déterminante pour le chef conservateur Pierre Poilievre.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jeffery Tram",
+     "title": "Brantford–Brant South voters head to polls in byelection with high stakes for Conservatives",
+     "link": "https://www.cbc.ca/news/canada/hamilton/brantford-brant-south-what-you-need-to-vote-9.7450348?cmp=rss",
+     "angle": "Une mise en contexte de l'élection partielle et de ce qu'il faut savoir sur la course.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/87da7bcf-b74e-4a1f-aee8-6078c0007782,1796166678693/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Brantford byelection underway with high stakes for Conservatives.",
+      "claims": [],
+      "loaded": [
+       "high stakes",
+       "spotlight",
+       "stronghold"
+      ],
+      "sources": [
+       {
+        "name": "Julie Damato (voter)",
+        "primary": true
+       },
+       {
+        "name": "Sagar Rahurkar (voter)",
+        "primary": true
+       },
+       {
+        "name": "Andrea Perrella (Wilfrid Laurier University)",
+        "primary": true
+       },
+       {
+        "name": "338Canada",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Jeremie Charron",
+     "title": "How a wild card candidate in Brantford could make a high-stakes race even tighter",
+     "link": "https://www.ctvnews.ca/politics/article/how-a-wild-card-candidate-in-brantford-could-make-a-high-stakes-race-even-tighter/",
+     "angle": "Se penche sur un candidat imprévisible qui pourrait resserrer la course, ainsi que sur les enjeux pour Carney et Poilievre.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/AM5PHGK4WZDEVLPSOCKWTNCOOY.jpg?auth=30a8123f515a58167e52d485081253b2143b6c1503d1c723187c14a3eb503fcc&smart=true&width=3000&height=1500",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Wild card candidate could tighten high-stakes Brantford race.",
+      "claims": [
+       "Carney looking to strengthen his minority government.",
+       "Brantford race could have significant implications for Poilievre."
+      ],
+      "loaded": [
+       "wild card",
+       "high-stakes",
+       "even tighter"
+      ],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Sun",
+     "author": "Jordan Ercit",
+     "title": "BYELECTION PRIMER: Brantford riding offers intrigue, Scarborough North not so much",
+     "link": "https://torontosun.com/news/local-news/byelection-primer-brantford-riding-offers-intrigue-scarborough-north-not-so-much",
+     "angle": "Compare Brantford à Scarborough North, l'autre circonscription de l'Ontario qui vote lundi.",
+     "also_in": [],
+     "image": "https://smartcdn.gprod.postmedia.digital/torontosun/wp-content/uploads/2026/08/Vote.jpg?quality=100&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Brantford riding offers intrigue, Scarborough North not so much.",
+      "claims": [
+       "Poilievre's handpicked Davis candidate irked some Tories."
+      ],
+      "loaded": [
+       "intrigue",
+       "handpicked",
+       "irked",
+       "drama",
+       "staunchly conservative"
+      ],
+      "sources": [
+       {
+        "name": "Brian Lilley (Toronto Sun)",
+        "primary": false
+       },
+       {
+        "name": "Polling Canada",
+        "primary": false
+       },
+       {
+        "name": "Phil McColeman",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Irem Koca",
+     "title": "Conservative voters in Brantford torn in crucial test for the party",
+     "link": "https://www.guelphtoday.com/the-trillium/conservative-voters-in-brantford-torn-in-crucial-test-for-the-party-13099741",
+     "angle": "Rapporte ce que les électeurs conservateurs de Brantford disent être le plus important pour eux dans l'élection partielle.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TBNewsWatch",
+      "The Trillium",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/trillium/whatsapp-image-2026-12-06-at-42222-pm.jpeg;w=960",
+     "image_credit": "Irem Koca/The Trillium",
+     "coverage": {
+      "kind": "news",
+      "lead": "Conservative voters torn in crucial test for the party.",
+      "claims": [
+       "Another CPC win is not guaranteed."
+      ],
+      "loaded": [
+       "torn",
+       "crucial test",
+       "overkill",
+       "between a rock and a hard place",
+       "his downfall"
+      ],
+      "sources": [
+       {
+        "name": "Luca Sciberras (voter)",
+        "primary": true
+       },
+       {
+        "name": "David Prang (Chamber of Commerce)",
+        "primary": true
+       },
+       {
+        "name": "Michelle Rushton (voter)",
+        "primary": true
+       },
+       {
+        "name": "Phil McColeman (former MP)",
+        "primary": true
+       },
+       {
+        "name": "Phil Gillies (former MPP)",
+        "primary": true
+       },
+       {
+        "name": "Senior Conservative source (unnamed)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "The race has high stakes for Conservatives and Carney's minority government."
+     ],
+     "loaded": [
+      "high stakes"
+     ]
+    },
+    "only": [
+     {
+      "fact": "338Canada has called the race a toss-up.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Polling Canada projects a slim Tory victory.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Brantford–Brant South includes Six Nations of the Grand River and Mississaugas of the Credit First Nation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Poilievre held a meet-and-greet at TD Civic Centre with Scheer and Davis.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "McColeman implored Poilievre not to appoint a candidate.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Carrol told Poilievre's chief of staff he didn't believe Poilievre could win nationally.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Poilievre's office declined requests for comment.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Carney visited the riding last week.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Brad Ward is the NDP candidate; Kathryn Kissinger is the Green candidate.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Nine candidates are running in Brantford–Brant South.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Liberals hold 173 seats in the 343-seat House of Commons.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Tories have 136 seats, Bloc Quebecois 21, NDP five, Greens one.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Shaun Chen resigned as Scarborough North MP in August due to health reasons.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Chen held Scarborough North since its creation in 2015.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "James Li is the Liberal candidate in Scarborough North.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Dameon Halstead is the Conservative candidate in Scarborough North.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Scott Aitchison resigned as Parry Sound–Muskoka MP on Nov. 30.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Byelection date for Parry Sound–Muskoka must be called by May 30, 2027.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Homelessness, addiction, crime, housing, and cost of living are top local issues.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "David Prang is CEO of the Chamber of Commerce of Brantford-Brant.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Phil Gillies is a former PC MPP for Brantford and Ontario Cabinet minister.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Three Quebec ridings and one Saskatchewan riding also hold byelections.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Byelection in Brantford–Brant South is on Dec. 7.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     }
+    ],
+    "same": []
+   },
+   "regions": [
+    "hamilton-niagara",
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Violence conjugale à Gillians Place",
+   "summary": "Peterborough Examiner fait rapport sur la violence conjugale à Gillians Place.",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Initmate partner violence gillians place",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/initmate-partner-violence-gillians-place/article_0fa28667-26b5-5662-be15-f8d828efdff3.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "L'organisme de surveillance policière de l'Ontario enquête sur un accident",
+   "summary": "L'Special Investigations Unit de l'Ontario enquête sur une collision survenue en septembre impliquant une voiture de patrouille de la Ontario Provincial Police sur la Queen Elizabeth Way à Burlington.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jeffery Tram",
+     "title": "Ontario police watchdog investigating September OPP cruiser crash on Burlington QEW",
+     "link": "https://www.cbc.ca/news/canada/hamilton/siu-investigate-opp-cruiser-burlington-qew-september-9.7450109?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4558654,1779821904460/full/max/0/default.jpg?im=Crop%2Crect%3D%2861%2C25%2C460%2C258%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Une scientifique de Hamilton étudie l'érosion à la chute Devil's Punchbowl",
+   "summary": "Une scientifique de Hamilton étudie les eaux souterraines à la chute Devil's Punchbowl et le long du Claremont Access afin de mieux comprendre l'érosion le long de l'Niagara Escarpment. Olive Thomas a également étudié la façon dont les chutes d'eau s'érodent au fil du temps.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Justin Chandler",
+     "title": "Why a Hamilton scientist is studying erosion at one of the city's most iconic waterfalls",
+     "link": "https://www.cbc.ca/news/canada/hamilton/escarpment-erosion-research-9.7434490?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ff959a4d-9512-4076-ae8d-7680db71410a,1795805617591/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "St. Catharines nomme des membres à un groupe de travail sur la résilience",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "St catharines appoints members to flood resilience task force",
+     "link": "https://www.stcatharinesstandard.ca/news/council/st-catharines-appoints-members-to-flood-resilience-task-force/article_2e5058a9-5f4e-5354-a0ba-8d20495f8e3e.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  }
+ ]
+}

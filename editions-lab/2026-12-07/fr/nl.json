@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "nl",
+ "name": "Newfoundland and Labrador",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "À Terre-Neuve, une femme et une avocate veulent changer la loi",
+   "summary": "Une victime de violence conjugale connue dans les documents judiciaires sous le nom de Jane Doe affirm­e que la limite de deux ans pour intenter une action en justice restreint la capacité des victimes de poursuivre leurs ex-conjugs. Le ministre de la Justice de la province dit qu'aucune décision n'a été prise au sujet de modifications à la loi concernant les délais de prescription des recours judiciaires.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Bernice Hillier",
+     "title": "N.L. woman and lawyer want law changed so more victims of IPV can sue former partners",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/intimate-partner-violence-civil-court-coercive-control-limitations-act-9.7448069?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/9ae2bca7-6ffc-4b62-b206-874d73a187ae,1796401686776/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Les résidents invités à remplir un questionnaire avant le budget",
+   "summary": "Les résidents sont invités à remplir un questionnaire avant le budget provincial de 2027.",
+   "articles": [
+    {
+     "outlet": "VOCM",
+     "author": "Beth Fagan",
+     "title": "Residents Invited to Complete Questionnaire Ahead of 2027 Provincial Budget",
+     "link": "https://vocm.com/2026/12/06/319000/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/05/nl-house-of-aseembly-confederation-building-government-nl-hoa-2.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "ab",
+ "name": "Alberta",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Peter Guthrie démissionne comme chef du Progressive Tory Party of Alberta",
+   "summary": "Peter Guthrie, député de Airdrie-Cochrane, quitte la direction du Progressive Tory Party of Alberta seulement un an après sa fondation et ne se représentera pas en 2027, bien qu'il dise demeurer député. Guthrie a démissionné du cabinet de la première ministre Danielle Smith en février 2025, invoquant de graves inquiétudes quant à la direction prise par le UCP, et a par la suite été exclu du caucus après avoir allégué de la corruption.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "John Marchesan",
+     "title": "Alberta MLA who raised corruption concerns stepping down as leader of upstart party",
+     "link": "https://calgary.citynews.ca/2026/12/06/alberta-mla-who-raised-corruption-concerns-stepping-down-as-leader-of-upstart-party/",
+     "angle": "Détails sur le fait que Guthrie demeurera député malgré son départ de la direction.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "MLA who raised corruption concerns stepping down as party leader",
+      "claims": [],
+      "loaded": [
+       "booted",
+       "upstart"
+      ],
+      "sources": [
+       {
+        "name": "Peter Guthrie",
+        "primary": true
+       },
+       {
+        "name": "Premier Danielle Smith",
+        "primary": true
+       }
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Sara Sheydwasser",
+     "title": "Peter Guthrie resigns as Progressive Tory leader, will not seek re-election in 2027",
+     "link": "https://www.cbc.ca/news/canada/edmonton/peter-guthrie-resigns-as-progressive-tory-leader-will-not-seek-re-election-in-2027-9.7450391?cmp=rss",
+     "angle": "Précise qu'il ne se représentera pas en 2027 et raconte son départ du cabinet de Smith.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7512538,1786582866186/full/max/0/default.jpg?im=Crop%2Crect%3D%289%2C213%2C3699%2C2080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Guthrie resigns as Progressive Tory leader, won't seek re-election",
+      "claims": [],
+      "loaded": [
+       "outspoken critic"
+      ],
+      "sources": [
+       {
+        "name": "Peter Guthrie",
+        "primary": true
+       },
+       {
+        "name": "Guthrie's resignation statement on social media",
+        "primary": true
+       },
+       {
+        "name": "Naheed Nenshi",
+        "primary": true
+       },
+       {
+        "name": "Nenshi's social media post",
+        "primary": true
+       },
+       {
+        "name": "Thomas Lukaszuk",
+        "primary": true
+       },
+       {
+        "name": "Lori Williams, political scientist at Mount Royal University",
+        "primary": true
+       },
+       {
+        "name": "Emma Zhao",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Brittany Ekelund",
+     "title": "‘It’s time to step aside’: Peter Guthrie passes Tory Party torch, won’t seek reelection",
+     "link": "https://www.ctvnews.ca/calgary/article/its-time-to-step-aside-peter-guthrie-passes-tory-party-torch-wont-seek-reelection/",
+     "angle": "Cite Guthrie disant qu'il est temps de se retirer.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/OFU3GNHWFVAQBDAOMB2CS267IM.png?auth=cdc64ae2045bacc72456e07663ba7f2fafe6a892beae726ec3104c805e4e4459&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Guthrie steps aside as Tory Party leader, won't seek reelection",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Ex-cabinet minister Guthrie resigns as Progressive Tory leader",
+     "link": "https://edmontonjournal.com/news/alberta-politics/mark-guthrie-resigns-progressive-tory-leader/",
+     "angle": "Le présente par son passage comme ancien ministre du Cabinet.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/20260217DB015.EJ_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ex-cabinet minister Guthrie resigns as Progressive Tory leader",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Alberta MLA who raised corruption concerns stepping down as leader of upstart party (Alberta)",
+     "link": "https://www.castanet.net/news/Alberta/640273/Alberta-MLA-who-raised-corruption-concerns-stepping-down-as-leader-of-upstart-party",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "MLA who raised corruption concerns stepping down as party leader",
+      "claims": [],
+      "loaded": [
+       "booted",
+       "upstart",
+       "particularly eventful"
+      ],
+      "sources": [
+       {
+        "name": "Peter Guthrie",
+        "primary": true
+       },
+       {
+        "name": "Guthrie's three-page letter on social media",
+        "primary": true
+       },
+       {
+        "name": "Naheed Nenshi",
+        "primary": true
+       },
+       {
+        "name": "Nenshi's social media post",
+        "primary": true
+       },
+       {
+        "name": "Tory party website",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Fakiha Baig",
+     "title": "Alberta MLA who raised corruption concerns resigns as Progressive Tory leader",
+     "link": "https://www.theglobeandmail.com/canada/alberta/article-peter-guthrie-resign-progressive-tory-leader/",
+     "angle": "Confirme qu'il a été exclu du caucus de Smith en 2025.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/DRRYQZ653BH35JF4ZBRA33LLYA.jpg?auth=09a6ae989e56c47470bf85fa737cc3c1d534f76419bff7c697b41047ae5fa23f&smart=true&width=5053&height=3390",
+     "image_credit": "JASON FRANSON",
+     "coverage": {
+      "kind": "news",
+      "lead": "MLA who raised corruption concerns resigns as Tory leader",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "The Progressive Tory Party was founded approximately one year ago",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Guthrie criticized the government over a health-care procurement scandal",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "The procurement scandal is subject of an RCMP fraud and money laundering investigation",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Guthrie helped rebrand the Tory Party and began leading it late last year",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Guthrie raised questions about the Oct. 19 referendum on Alberta's future in Canada",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "About 75 per cent of voters cast ballots to keep Alberta in Canada",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Guthrie had no plans to lead another party at the time of his cabinet resignation",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Guthrie became an outspoken critic of the UCP after leaving cabinet",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Guthrie gave a speech in the Legislature about the job of MLA being 'temporary'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Thomas Lukaszuk, Forever Canada founder and former PC MLA, praised Guthrie",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lori Williams is a political scientist at Mount Royal University",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Williams described the announcement as a 'puzzling' surprise",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Williams said the future of the party is unclear without Guthrie",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Williams said Guthrie is 'essentially the party'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Williams said the party could face an 'uphill climb' in the 2027 election",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Williams speculated the election difficulty may have contributed to Guthrie's resignation",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Guthrie was elected to the Alberta legislature in 2019",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Guthrie said he hopes the party continues to grow and succeed",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Guthrie said it's time to allow someone else to lead the party through its next stage",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Guthrie said he has witnessed an increasingly divisive political environment",
+      "outlets": [
+       "Castanet"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Santé",
+   "headline": "Inquiétudes renouvelées au sujet d'une étude d'une société d'État albertaine",
+   "summary": "Des chercheurs de plusieurs provinces soulignent de nouveau l'exactitude et l'intégrité d'une étude publiée par le Canadian Centre of Recovery Excellence. L'étude a servi à justifier la fermeture de sites de consommation supervisée en Alberta et en Ontario.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Bradley van Paridon",
+     "title": "More concerns raised about Alberta Crown corp. study used to justify closing supervised consumption sites",
+     "link": "https://www.cbc.ca/news/canada/calgary/alberta-addictions-safe-consumption-sites-9.7447302?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/9b75d3eb-d644-49ef-87f4-b1bccc79fe43,1775691126641/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C941%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "West Fraser Timber suspend l'exploitation forestière dans le sud de l'Alberta",
+   "summary": "West Fraser Timber a suspendu temporairement ses opérations d'exploitation forestière dans un site du secteur d'Allison Creek à Crowsnest Pass, où elle prévoyait récolter environ 460 hectares de forêt. L'entreprise dit que la récolte suit le programme de réduction du risque d'incendie de forêt du gouvernement provincial, mais le Piikani Nation dit n'avoir pas été consulté adéquatement.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Kylee Pedersen, Amir Said",
+     "title": "West Fraser temporarily pauses logging operations at southern Alberta site",
+     "link": "https://www.cbc.ca/news/canada/calgary/west-fraser-logging-planned-harvest-piikani-nation-allison-creek-9.7450427?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/569ea5bf-539c-4b60-90ff-fb8461654c73,1793935703450/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C104%2C2000%2C1125%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Des activistes tiennent un rassemblement après les propos d'un ministre UCP",
+   "summary": "Des dizaines de manifestants se sont rassemblés dimanche à la législature de l'Alberta pour condamner des propos sur l'avortement tenus par un ministre de la santé du United Conservative Party, propos qui, ont-ils dit, ont suscité de l'inquiétude et de la confusion.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Brittany Ekelund",
+     "title": "Abortion activists hold rally after UCP MLAs comments spark ‘concern and confusion’",
+     "link": "https://www.ctvnews.ca/edmonton/article/abortion-activists-hold-rally-after-ucp-mlas-comments-spark-concern-and-confusion/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/OK5VTL765VA4ZEG2T6QL7ZGECU.jpeg?auth=574c4dba32d2befd4afcb106d1987267afee264991117306c4e2ff82bd28d95e&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La première ministre de l'Alberta défend l'heure d'été",
+   "summary": "La première ministre de l'Alberta dit aimer être à l'heure d'été, défendant la pratique malgré les inquiétudes au sujet des matins sombres.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Stephen Hunt",
+     "title": "Alberta premier defends daylight saving time despite concerns about dark mornings",
+     "link": "https://www.ctvnews.ca/calgary/article/alberta-premier-defends-daylight-savings-time-despite-concerns-about-dark-mornings/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/YGITEPIKXVBOJJO6X7OQ2EZBDY.JPG?auth=5e90344ab7a384f9d12e6281892dda9daa54b5b3d971b459bf95a6abcf5d5cb9&smart=true&width=3349&height=1884",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Smith offre d'aider Calgary à faire pression sur Ottawa au sujet des droits",
+   "summary": "La première ministre Danielle Smith dit que la province peut signaler à Ottawa la question des droits de douane que Calgary affronte au sujet de sa commande de trains de banlieue C-Train auprès d'un fournisseur américain. Smith dit que ce fournisseur était la meilleure option pour la ville.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Stephen Hunt",
+     "title": "Danielle Smith offers to help Calgary lobby Ottawa for tariff relief on new C-Train cars",
+     "link": "https://www.ctvnews.ca/calgary/article/danielle-smith-offers-to-help-calgary-lobby-ottawa-for-tariff-relief-on-new-c-train-cars/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/GLC46UBDFRA53YWQA3D7SY3GOE.jpg?auth=2e3e846d0b75b4be801f7f4f0931cbeed6e4fe53bf247070f2f5bd4105905691&smart=true&width=1020&height=574",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

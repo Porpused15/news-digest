@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "nt",
+ "name": "Northwest Territories",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Le service 911 rétabli dans les T.N.-O.",
+   "summary": "Le service 911 est de nouveau en ligne dans les Territoires du Nord-Ouest après que la RCMP a averti les résidents, dimanche, qu'ils pourraient ne pas être en mesure d'atteindre la ligne.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jessica Davey-Quantick",
+     "title": "911 services restored in the N.W.T.",
+     "link": "https://www.cbc.ca/news/canada/911-services-restored-in-the-n-w-t-9.7450250?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.5091588,1730485913000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5184%2C2916%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Status of Women Council tient un vigil à Yellowknife",
+   "summary": "Le Status of Women Council a tenu un vigil à Yellowknife à 13 h 30, dimanche, pour marquer le National Day of Remembrance and Action on Violence Against Women.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "Status of Women Council holds Sunday vigil in Yellowknife",
+     "link": "https://cabinradio.ca/325162/news/yellowknife/status-of-women-council-holds-sunday-vigil-in-yellowknife/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

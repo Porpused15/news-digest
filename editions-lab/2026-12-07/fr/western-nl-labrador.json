@@ -1,0 +1,127 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "western-nl-labrador",
+ "name": "Corner Brook, Western Newfoundland & Labrador",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Pas d'accusations contre les policiers qui ont coupé les cheveux d'une femme autochtone",
+   "summary": "Le rapport d'enquête conclut qu'il n'y avait pas lieu de poursuivre les policiers concernés. Selon le rapport, il y avait peu d'options en présence d'une personne suicidaire.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Pas d’accusations contre les policiers qui ont coupé les cheveux d’une femme autochtone",
+     "link": "https://ici.radio-canada.ca/article/info/2305405/cheveux-coupes-policiers-grc-accusations",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/grc-labrador-happy-valley-goose-bay-hvgb.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "western-nl-labrador"
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Désaccords entre le gouvernement et un syndicat au sujet du déneigement à La Scie",
+   "summary": "La NAPE accuse le gouvernement d'avoir fait appel à des entreprises de déneigement privées à La Scie, ce qui a soulevé un désaccord entre le gouvernement et le syndicat.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Désaccords entre le gouvernement et un syndicat concernant le déneigement à La Scie",
+     "link": "https://ici.radio-canada.ca/article/info/2305391/deneigement-la-scie-syndicat-gouvernement",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/barry-petten-ministre-tnl-transports-infratructure.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "western-nl-labrador"
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Négociations entre PAL et le syndicat des pilotes après des annulations",
+   "summary": "Les négociations entre PAL et le syndicat des pilotes se poursuivent, mais ce n'est pas avant l'annulation des représentations de la Saint-Valentin au Labrador.",
+   "articles": [
+    {
+     "outlet": "VOCM",
+     "author": "Sara Strickland",
+     "title": "Negotiations Between PAL and Pilots’ Union Continue But Not Before Cancellation of Holiday Shows in Labrador",
+     "link": "https://vocm.com/2026/12/07/negotiations-continue-between-pal-and-pilots-union/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/06/st-johns-international-airport-terminal-travel-vacation-yyt-airline-pal-airlines-provincial-airlines-intraprovincial-travel.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "western-nl-labrador"
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Un grand chef espère qu'un rapport offrira un meilleur avenir",
+   "summary": "Un grand chef espère qu'un rapport apportera un meilleur avenir aux enfants innus.",
+   "articles": [
+    {
+     "outlet": "VOCM",
+     "author": "Beth Fagan",
+     "title": "Grand Chief Hopes Report Will Bring Better Future for Innu Children",
+     "link": "https://vocm.com/2026/12/06/319003/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/11/jodie-ashini.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "western-nl-labrador"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Western Sno-Riders et NLC lancent la campagne Ride Sober",
+   "summary": "Western Sno-Riders et NLC ont lancé la campagne Ride Sober.",
+   "articles": [
+    {
+     "outlet": "VOCM",
+     "author": "Beth Fagan",
+     "title": "Western Sno-Riders, NLC Launch Ride Sober Campaign",
+     "link": "https://vocm.com/2026/12/06/318992/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/ride-sober-via-nlc-facebook.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "western-nl-labrador"
+   ]
+  }
+ ]
+}

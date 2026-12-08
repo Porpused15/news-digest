@@ -1,0 +1,2091 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "international",
+ "name": "International",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Barrick suspend ses opérations après la mort de huit otages au Pakistan",
+   "summary": "La société minière canadienne Barrick a suspendu toutes les activités de son projet Reko Diq de cuivre et d'or dans le sud-ouest du Pakistan après que des militants ont tué huit otages, dont un Australien et deux Sud-Africains. Le Pakistan a accusé le service de renseignement indien d'avoir ourdi l'attaque. Barrick n'a donné aucun calendrier pour la reprise des travaux.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
+     "link": "https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976?cmp=rss",
+     "angle": "Reportage de fond sur la suspension des opérations et la mort des otages.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/e0337d16-bdbe-4f1b-b654-a79d3d843c18,1796546202282/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C362%2C3643%2C2049%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Barrick suspends Pakistan project after deadly attack",
+      "claims": [],
+      "loaded": [
+       "deadly attack",
+       "horrific attack"
+      ],
+      "sources": [
+       {
+        "name": "Balochistan Chief Minister Sarfraz Bugti",
+        "primary": true
+       },
+       {
+        "name": "Interior Minister Mohsin Naqvi",
+        "primary": true
+       },
+       {
+        "name": "Barrick statement",
+        "primary": true
+       },
+       {
+        "name": "Mark Hill, Barrick CEO",
+        "primary": true
+       },
+       {
+        "name": "Pakistan Foreign Ministry",
+        "primary": true
+       },
+       {
+        "name": "South Africa Foreign Ministry / Nelson Kgwete",
+        "primary": true
+       },
+       {
+        "name": "Australia FM Penny Wong",
+        "primary": true
+       },
+       {
+        "name": "U.S. Embassy in Islamabad",
+        "primary": true
+       },
+       {
+        "name": "India Foreign Ministry",
+        "primary": true
+       },
+       {
+        "name": "Afghanistan Foreign Ministry",
+        "primary": true
+       },
+       {
+        "name": "Pakistani PM Shehbaz Sharif",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "Operations suspended at Canadian mine in Pakistan after militant attack",
+     "link": "https://www.ctvnews.ca/world/article/operations-suspended-at-canadian-mine-in-pakistan-after-militant-attack/",
+     "angle": "Version de l'agence AP du même récit de l'attaque et de la suspension.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/7QOKJ6LR3O7AYI5HBIM344TT2U.jpg?auth=4d25d4a4f2077eb020124b82ecce8b2ce12915ec3932083d2d039345a6cfeb6d&smart=true&width=1400&height=933",
+     "image_credit": "Arshad Butt",
+     "coverage": {
+      "kind": "news",
+      "lead": "Operations suspended at Canadian mine in Pakistan",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Canadian miner Barrick suspends Pakistan operations after deadly car bomb attack",
+     "link": "https://www.theglobeandmail.com/world/article-eight-killed-in-attack-on-canadian-operated-mining-project-in-pakistan/",
+     "angle": "Rapporte qu'un groupe séparatiste a revendiqué l'attaque et que celle-ci a impliqué une voiture piégée.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/DMCOKWGEDVDVZPNR43ZN7GFDS4.JPG?auth=97682b4cb38e83b3e7d64f55d2ba986ec9121d6340e0eaadaf4ccd1baa5ebd52&smart=true&width=3643&height=2429",
+     "image_credit": "Arshad Butt",
+     "coverage": {
+      "kind": "news",
+      "lead": "Barrick suspends Pakistan operations after car bomb attack",
+      "claims": [],
+      "loaded": [
+       "deadly car bomb attack"
+      ],
+      "sources": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "No Canadians impacted by attack at Pakistan gold mine: Anand",
+     "link": "https://globalnews.ca/news/12181077/pakistan-accuses-india-spy-agency-gold-mine-attack/",
+     "angle": "Le ministre canadien Anand dit qu'aucun Canadien n'a été touché; mentionne que Barrick n'a fixé aucun calendrier pour la reprise des travaux.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/canada-mine-pakistan.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "No Canadians impacted by Pakistan mine attack",
+      "claims": [],
+      "loaded": [
+       "deadly attack",
+       "horrific attack"
+      ],
+      "sources": [
+       {
+        "name": "Canada FM Anita Anand",
+        "primary": true
+       },
+       {
+        "name": "Interior Minister Mohsin Naqvi",
+        "primary": true
+       },
+       {
+        "name": "Barrick statement",
+        "primary": true
+       },
+       {
+        "name": "Mark Hill, Barrick CEO",
+        "primary": true
+       },
+       {
+        "name": "Pakistan Foreign Ministry",
+        "primary": true
+       },
+       {
+        "name": "South Africa Foreign Ministry / Nelson Kgwete",
+        "primary": true
+       },
+       {
+        "name": "Australia FM Penny Wong",
+        "primary": true
+       },
+       {
+        "name": "Pearl Pandya, ACLED",
+        "primary": true
+       },
+       {
+        "name": "Balochistan CM Sarfraz Bugti",
+        "primary": true
+       },
+       {
+        "name": "Pakistani PM Shehbaz Sharif",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Munir Ahmed And E. Eduardo Castillo, The Associated Press",
+     "title": "Canadian mining company Barrick suspends Pakistan operations after deadly attack",
+     "link": "https://www.guelphtoday.com/national-news/canadian-mining-company-barrick-suspends-pakistan-operations-after-deadly-attack-13099357",
+     "angle": "Le reportage de l'AP détaille l'accusation du Pakistan selon laquelle le service de renseignement indien a ourdi l'attaque.",
+     "also_in": [
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a9dd199c0202c868f04d71231737d43a0d639665f50f9c77849a67ce77b238d1.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Pakistan accuses India of orchestrating mine attack",
+      "claims": [],
+      "loaded": [
+       "deadly attack",
+       "horrific attack"
+      ],
+      "sources": [
+       {
+        "name": "Interior Minister Mohsin Naqvi",
+        "primary": true
+       },
+       {
+        "name": "India Ministry of External Affairs",
+        "primary": true
+       },
+       {
+        "name": "Barrick statement",
+        "primary": true
+       },
+       {
+        "name": "Mark Hill, Barrick CEO",
+        "primary": true
+       },
+       {
+        "name": "Pakistan Foreign Ministry",
+        "primary": true
+       },
+       {
+        "name": "South Africa Foreign Ministry / Nelson Kgwete",
+        "primary": true
+       },
+       {
+        "name": "Australia FM Penny Wong",
+        "primary": true
+       },
+       {
+        "name": "Pearl Pandya, ACLED",
+        "primary": true
+       },
+       {
+        "name": "Balochistan CM Sarfraz Bugti",
+        "primary": true
+       },
+       {
+        "name": "Pakistani PM Shehbaz Sharif",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Canadian mining company Barrick suspends Pakistan operations after deadly attack (World)",
+     "link": "https://www.castanet.net/news/World/640248/Canadian-mining-company-Barrick-suspends-Pakistan-operations-after-deadly-attack",
+     "angle": "Cite le ministre de l'Intérieur Mohsin Naqvi au sujet de l'accusation du Pakistan contre l'Inde.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Barrick suspends Pakistan operations after deadly attack",
+      "claims": [],
+      "loaded": [
+       "deadly attack",
+       "horrific attack"
+      ],
+      "sources": [
+       {
+        "name": "Interior Minister Mohsin Naqvi",
+        "primary": true
+       },
+       {
+        "name": "India Ministry of External Affairs",
+        "primary": true
+       },
+       {
+        "name": "Barrick statement",
+        "primary": true
+       },
+       {
+        "name": "Mark Hill, Barrick CEO",
+        "primary": true
+       },
+       {
+        "name": "Pakistan Foreign Ministry",
+        "primary": true
+       },
+       {
+        "name": "South Africa Foreign Ministry / Nelson Kgwete",
+        "primary": true
+       },
+       {
+        "name": "Australia FM Penny Wong",
+        "primary": true
+       },
+       {
+        "name": "Pearl Pandya, ACLED",
+        "primary": true
+       },
+       {
+        "name": "Balochistan CM Sarfraz Bugti",
+        "primary": true
+       },
+       {
+        "name": "Pakistani PM Shehbaz Sharif",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Militants exploded a car packed with 2,000 kg of explosives near the mine.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "23 mine workers taken hostage; 19 freed by security forces.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Afghanistan rejected claims its territory was used against other countries.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "U.S. Embassy in Islamabad condemned the attack and praised Pakistan's Army.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Canada's FM Anita Anand said no Canadians were impacted.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Three foreigners, four Pakistani civilians, and a soldier were killed.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "At the time of the attack, 347 foreigners and 1,356 Pakistanis were in the camp.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The Globe and Mail headline referenced a car bomb attack.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "same": [
+     [
+      "GuelphToday",
+      "Castanet"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Un F-16 américain abattu près d'Ormuz par tirs amiques, selon l'armée",
+   "summary": "L'armée américaine dit qu'un avion de chasse F-16 s'est écrasé près du détroit d'Ormuz le 4 décembre après qu'un autre avion américain l'a ciblé à tort. Le pilote s'est éjecté et a été secouru par un bateau-drone.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+     "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "angle": "Récit de la BBC confirmant que le pilote a été secouru par un bateau-drone.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "F-16 downed in friendly fire incident, US says",
+      "claims": [],
+      "loaded": [
+       "so-called friendly fire"
+      ],
+      "sources": [
+       {
+        "name": "Central Command (Centcom)",
+        "primary": true
+       },
+       {
+        "name": "Sean Parnell",
+        "primary": true
+       },
+       {
+        "name": "CBS News",
+        "primary": false
+       },
+       {
+        "name": "Esmail Baghaei, Iranian foreign ministry spokesman",
+        "primary": true
+       },
+       {
+        "name": "Donald Trump",
+        "primary": true
+       },
+       {
+        "name": "Fox News",
+        "primary": false
+       },
+       {
+        "name": "Congressional Research Service",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft",
+     "link": "https://montreal.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/",
+     "angle": "Reportage de l'AP situant l'incident dans le contexte plus large du Moyen-Orient.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "F-16 went down after incorrect targeting by US aircraft",
+      "claims": [
+       "The crash shows risks inherent in the large US military presence.",
+       "Trump has played down the need for a deal with Iran."
+      ],
+      "loaded": [
+       "risks inherent in the large U.S. military presence"
+      ],
+      "sources": [
+       {
+        "name": "U.S. Central Command",
+        "primary": true
+       },
+       {
+        "name": "Sean Parnell",
+        "primary": true
+       },
+       {
+        "name": "Donald Trump",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
+     "link": "https://toronto.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/",
+     "angle": "Bref résumé de l'agence de la déclaration militaire.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "F-16 crashed after incorrect targeting by US aircraft",
+      "claims": [
+       "The crash shows risks inherent in the large US military presence.",
+       "Trump has played down the need for a deal with Iran.",
+       "Intermittent military action has raised the stakes for possible escalation.",
+       "The war has destabilized the region and sent energy prices soaring.",
+       "The unpopular war contributed to major losses for Republicans in midterms."
+      ],
+      "loaded": [
+       "risks inherent in the large U.S. military presence",
+       "unpopular war",
+       "punishing economic campaign",
+       "sent energy prices soaring",
+       "destabilized the region"
+      ],
+      "sources": [
+       {
+        "name": "U.S. Central Command",
+        "primary": true
+       },
+       {
+        "name": "Sean Parnell",
+        "primary": true
+       },
+       {
+        "name": "Donald Trump",
+        "primary": true
+       },
+       {
+        "name": "Anonymous US official",
+        "primary": false
+       },
+       {
+        "name": "The Associated Press",
+        "primary": false
+       },
+       {
+        "name": "John Ratcliffe, CIA Director",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Syndicated Content",
+     "title": "US Fighter Jet Likely Downed by Friendly Fire Near Strait of Hormuz",
+     "link": "https://vocm.com/2026/12/07/us-fighter-jet-likely-downed-by-friendly-fire-near-strait-of-hormuz/",
+     "angle": "Précise que la date de l'incident est le 4 décembre.",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/4023/files/2026/12/3913244.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "US fighter jet likely downed by friendly fire",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "US military",
+        "primary": true
+       }
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le F-16 tombé près de l’Iran avait été ciblé par erreur par un autre avion américain",
+     "link": "https://ici.radio-canada.ca/article/info/2305421/f16-iran-cible-avion-americain",
+     "angle": "Souligne que la confirmation semble corroborer le compte rendu donné par Téhéran.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/f-16-americain-moyen-orient-epic-fury-iran.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "F-16 near Iran was incorrectly targeted by US aircraft",
+      "claims": [
+       "This appears to confirm the version given by Tehran.",
+       "Trump minimized the need for a deal with Iran or large-scale military operations."
+      ],
+      "loaded": [
+       "semblant confirmer"
+      ],
+      "sources": [
+       {
+        "name": "CENTCOM",
+        "primary": true
+       },
+       {
+        "name": "Donald Trump",
+        "primary": true
+       },
+       {
+        "name": "Iranian military command (Khatam-al Anbiya)",
+        "primary": true
+       },
+       {
+        "name": "Sean Parnell",
+        "primary": true
+       },
+       {
+        "name": "Pentagon",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Iranian spokesman Esmail Baghaei mocked the incident.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Trump praised the rescue on Fox News.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "A preliminary agreement to end the war was reached in June but fell apart.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "More than 80 US aircraft have been lost or damaged during the conflict.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "A US official confirmed the F-16 crashed after being fired on by American forces.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "The drone boat rescue was the second known instance of such an operation.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "The Trump administration discouraged Israel from attacking Iran last week.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "The war contributed to major Republican losses in the midterm elections.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "CIA Director Ratcliffe said the economic campaign would keep wearing down Iran.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Anonymous defense officials told CBS News they had not ruled out a surface-to-air missile.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "A fifth of the world's oil and LNG transits the Strait of Hormuz.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Washington reported the loss of several aircraft, including four F-15s.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Peace negotiations are at an impasse.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Israël : Eisenkot dit avoir formé un gouvernement pour remplacer Netanyahou",
+   "summary": "Le chef de l'opposition israélienne et ancien chef d'état-major Benjamin Netanyahu a dit dimanche qu'il avait formé un nouveau gouvernement et qu'il seeking l'approbation du parlement, un pas vers le renversement du premier ministre Benjamin Netanyahu, le dirigeant ayant le plus longtemps servi en Israël. Eisenkot a fait l'annonce peu avant l'heure limite de minuit et a dit avoir informé le président Isaac Herzog.",
+   "articles": [
+    {
+     "outlet": "NBC News",
+     "author": "Chantal Da Silva",
+     "title": "Israel’s Gadi Eisenkot says he has formed a government that could oust Netanyahu",
+     "link": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158",
+     "angle": "NBC présente le parcours d'Eisenkot, ancien chef d'état-major, et l'importance de la démarche.",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-eisenkot-rs-9853b2.jpg",
+     "image_credit": "Jack Guez",
+     "coverage": {
+      "kind": "news",
+      "lead": "Eisenkot forms government that could oust Netanyahu",
+      "claims": [
+       "If approved, Eisenkot becomes PM ending Netanyahu's latest term",
+       "Netanyahu's government is the most right-wing in Israel's history",
+       "US-Israel relations have become increasingly fraught",
+       "Bennett tried to torpedo the coalition over Arab-led party involvement",
+       "Likud statement mocked Eisenkot's announcement"
+      ],
+      "loaded": [
+       "fraught",
+       "mounting outrage",
+       "torpedo",
+       "dubbed Israel's 'Houdini'",
+       "in defiance of"
+      ],
+      "sources": [
+       {
+        "name": "Gadi Eisenkot",
+        "primary": true
+       },
+       {
+        "name": "President Isaac Herzog",
+        "primary": true
+       },
+       {
+        "name": "Yousef Jabareen (Join List)",
+        "primary": true
+       },
+       {
+        "name": "Likud party statement",
+        "primary": true
+       },
+       {
+        "name": "Bezalel Smotrich",
+        "primary": true
+       },
+       {
+        "name": "Eisenkot/Yashar party spokesperson",
+        "primary": true
+       },
+       {
+        "name": "Donald Trump",
+        "primary": true
+       },
+       {
+        "name": "Israeli media",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+     "link": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
+     "angle": "CBC note qu'Eisenkot travaillait depuis des semaines à former la coalition.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ecef7cc3-d316-4e57-9c9f-ba1c944f44e4,1796585320726/full/max/0/default.jpg?im=Crop%2Crect%3D%281343%2C1098%2C7103%2C3995%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Eisenkot forms government pending approval to oust Netanyahu",
+      "claims": [
+       "Eisenkot's language suggested reliance on outside support of Arab-led parties",
+       "Eisenkot could go forward with a minority government",
+       "Netanyahu has condemned Arab-led party partnership as betrayal",
+       "If Eisenkot fails, Netanyahu could get next opportunity",
+       "New elections could be held as early as January"
+      ],
+      "loaded": [
+       "politically risky move",
+       "harsh characterization"
+      ],
+      "sources": [
+       {
+        "name": "Gadi Eisenkot",
+        "primary": true
+       },
+       {
+        "name": "President Isaac Herzog",
+        "primary": true
+       },
+       {
+        "name": "Benjamin Netanyahu",
+        "primary": true
+       },
+       {
+        "name": "United Torah Judaism statement",
+        "primary": true
+       },
+       {
+        "name": "Naftali Bennett",
+        "primary": true
+       },
+       {
+        "name": "Likud party statement",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Israel’s Eisenkot says he’s formed government for parliamentary approval",
+     "link": "https://globalnews.ca/news/12181258/israel-eisenkot-government-parliament-approval/",
+     "angle": "Global News rapporte qu'Eisenkot a informé le président Isaac Herzog, mais n'a donné aucun détail sur la coalition.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/eisenkot-dec6.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Eisenkot forms government for parliamentary approval",
+      "claims": [
+       "Eisenkot could go forward with a minority government",
+       "Netanyahu has condemned Arab-led party partnership as betrayal",
+       "New elections could be held as early as January"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Gadi Eisenkot",
+        "primary": true
+       },
+       {
+        "name": "President Isaac Herzog",
+        "primary": true
+       },
+       {
+        "name": "United Torah Judaism statement",
+        "primary": true
+       },
+       {
+        "name": "Naftali Bennett",
+        "primary": true
+       },
+       {
+        "name": "Ofer Kenig (Israel Democracy Institute)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Cara Anna And Josef Federman, The Associated Press",
+     "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
+     "link": "https://www.guelphtoday.com/world-news/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval-13099385",
+     "angle": "Le reportage de l'AP situe l'annonce dans le contexte des efforts de coalition.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CTV News",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "Prince George Citizen",
+      "SooToday",
+      "Sudbury.com",
+      "The Globe and Mail",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/35a49cb32b6475a1fdf72097fdce0a1bb05984a40913ef7d84fd2f3c1c1c2468.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Eisenkot forms new government for parliament approval",
+      "claims": [
+       "Eisenkot's language suggested reliance on Arab-led party support",
+       "If Eisenkot fails, Netanyahu could get next opportunity",
+       "New elections could be held as early as January",
+       "Netanyahu has condemned Arab-led party partnership as betrayal",
+       "Netanyahu pressed for new strikes on Iran"
+      ],
+      "loaded": [
+       "politically risky move",
+       "harsh characterization",
+       "alarmed many Israelis"
+      ],
+      "sources": [
+       {
+        "name": "Gadi Eisenkot",
+        "primary": true
+       },
+       {
+        "name": "President Isaac Herzog",
+        "primary": true
+       },
+       {
+        "name": "Benjamin Netanyahu",
+        "primary": true
+       },
+       {
+        "name": "Likud party statement",
+        "primary": true
+       },
+       {
+        "name": "Naftali Bennett",
+        "primary": true
+       },
+       {
+        "name": "Ofer Kenig (Israel Democracy Institute)",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement",
+     "link": "https://ici.radio-canada.ca/article/info/2305361/israel-eisenkot-netanyahou-elections-gouvernement",
+     "angle": "Sommaire de Radio-Canada sur les semaines d'efforts d'Eisenkot pour écarter Netanyahou.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gadi-eisenkot-israel-parti-yashar.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Eisenkot announces ability to form government",
+      "claims": [
+       "Unified List refuses to call Hamas a terrorist organization",
+       "Netanyahu concentrated attacks on Arab-party dependence to encourage defections",
+       "Eisenkot would be Israel's first Sephardic PM",
+       "Israel's current government is the most right-wing in its history"
+      ],
+      "loaded": [
+       "riches en rebondissements (full of twists and turns)",
+       "point le plus bas (lowest point)",
+       "révolution idéologique (ideological revolution)",
+       "faucon sur les questions sécuritaires (hawk on security issues)"
+      ],
+      "sources": [
+       {
+        "name": "Gadi Eisenkot",
+        "primary": true
+       },
+       {
+        "name": "President Isaac Herzog",
+        "primary": true
+       },
+       {
+        "name": "Youssef Jabareen (Unified List)",
+        "primary": true
+       },
+       {
+        "name": "Likud party",
+        "primary": true
+       },
+       {
+        "name": "Israeli media",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Israeli opposition leader races to meet deadline to replace netanyahu and other mideast news",
+     "link": "https://www.thepeterboroughexaminer.com/news/israeli-opposition-leader-races-to-meet-deadline-to-replace-netanyahu-and-other-mideast-news/article_b633d90a-362c-5159-8d3a-56f19f695bc0.html",
+     "angle": "Peterborough Examiner présente l'histoire comme une course contre la montre pour respecter la date limite.",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Eisenkot races to meet deadline to replace Netanyahu",
+      "claims": [],
+      "loaded": [
+       "races"
+      ],
+      "sources": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [
+      "This is a step toward unseating Netanyahu"
+     ],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Eisenkot's party reached agreements with Israel Our Home, Democrats, and Yesh Atid",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot had ruled out working with Arab-led parties before the election",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot had his first call with Trump last week",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Trump repeatedly endorsed Netanyahu before Israel's October election",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Trump urged against Israeli military action against Iran until coalition formed",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Smotrich said Netanyahu accepted unity government proposals",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Arab-led parties won 19 seats after record Arab voter turnout",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Netanyahu pressed for new strikes on Iran",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Raam (8 seats) said it would vote for confidence in Eisenkot's government",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Unified List (11 seats) expected to abstain per media reports",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Liberman designated as defense minister per Israeli media",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Lapid designated as foreign minister per Israeli media",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "National Security Ministry expected to go to a left-wing party leader",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Eisenkot would be Israel's first Sephardic prime minister",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Eisenkot accused Netanyahu of leading Israel to its lowest point",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Unified List refuses to call Hamas a terrorist organization",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Netanyahu has been dubbed Israel's 'Houdini'",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "US-Israel relations have become increasingly strained",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Washington remains Israel's closest ally and biggest arms supplier",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Eisenkot's statement criticized those aiming to 'inflame tensions'",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Eisenkot said he would not compromise on strengthening the IDF",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Netanyahu's camp has 46 seats",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Proposed framework would freeze arrests of ultra-Orthodox draft evaders",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Proposed framework would grant retroactive exemptions to men aged 26+",
+      "outlets": [
+       "NBC News"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Des frappes russes à Zaporizhzhia blessent au moins 24 personnes",
+   "summary": "Des frappes aériennes russes sur la ville de Zaporizhzhia ont blessé au moins 24 personnes, dont trois enfants, ont dit dimanche les autorités ukrainiennes.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Russian airstrikes in Ukraine’s Zaporizhzhia wound at least 24 people",
+     "link": "https://montreal.citynews.ca/2026/12/06/russian-airstrikes-in-ukraines-zaporizhzhia-wound-at-least-24-people/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le chef d'état-major ukrainien dit que les pertes ont diminué de 25 %",
+   "summary": "Le chef des forces armées ukrainiennes a dit dimanche que le pays a réduit ses pertes sur le champ de bataille et stabilisé certaines portions du front, tout en reconnaissant que la ville orientale de Kostiantynivka demeure le terrain de bataille le plus difficile.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Ukraine army chief says battlefield losses fell 25% after reinforcement changes",
+     "link": "https://toronto.citynews.ca/2026/12/06/russian-airstrikes-in-ukraines-zaporizhzhia-wound-at-least-24-people/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le chef militaire du Hamas à Gaza tué dans une frappe israélienne",
+   "summary": "Le chef militaire du Hamas à Gaza a été tué dans une frappe israélienne. Six personnes, dont deux enfants, ont également perdu la vie dans cette attaque.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le chef militaire du Hamas à Gaza tué dans une frappe israélienne",
+     "link": "https://ici.radio-canada.ca/article/info/2305352/gaza-israel-mort-chef-hamas",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/horizontal-59620.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le chef démocrate du Sénat Chuck Schumer ne se represente pas en 2028",
+   "summary": "Chuck Schumer, qui a été élu pour la première fois en 1974 et qui a récemment été élu chef de la majorité au Sénat pour la prochaine législature, dit qu'il ne se représentera pas en 2028. Les démocrates avaient rejeté une mise en cause du sénateur Chris Van Hollen avant d'élire Schumer comme chef de la majorité.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+     "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+     "angle": "La BBC cite Schumer disant « c'est ici que je passe le relais ».",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Schumer retirement announcement and his final years in Congress",
+      "claims": [
+       "Schumer's departure will spark a contest for his open seat and leadership"
+      ],
+      "loaded": [
+       "fended off"
+      ],
+      "sources": [
+       {
+        "name": "Chuck Schumer",
+        "primary": true
+       },
+       {
+        "name": "Chris Van Hollen",
+        "primary": true
+       },
+       {
+        "name": "Barack Obama",
+        "primary": true
+       },
+       {
+        "name": "Kathy Hochul",
+        "primary": true
+       },
+       {
+        "name": "Hakeem Jeffries",
+        "primary": true
+       },
+       {
+        "name": "Alexandria Ocasio-Cortez",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Chuck Schumer won’t seek reelection in 2028: ‘Time to pass the torch’",
+     "link": "https://globalnews.ca/news/12181086/chuck-schumer-no-reelection-2028/",
+     "angle": "Global News donne le contexte de l'élection du chef de la majorité et de la mise en cause de Van Hollen.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/58a4d179bd1228eb53f585421aa7dacbce8d682c14f40c2ed9b29e094885cd07.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Schumer retirement framed as generational change after leadership contest",
+      "claims": [
+       "Schumer described his career as a dominant force in the party",
+       "The challenge was fueled by calls for change after midterm wins",
+       "His retirement tees up two political contests before 2028",
+       "Critics called for stronger opposition to Israel's war in Gaza",
+       "Schumer will focus on leading Democrats in the majority in 2027"
+      ],
+      "loaded": [
+       "dominant force",
+       "massive wins",
+       "insurgent challenge",
+       "effusive",
+       "fended off",
+       "reign comes to a close",
+       "redeemed himself",
+       "orchestrating sweeping wins",
+       "wrestled the majority away"
+      ],
+      "sources": [
+       {
+        "name": "Chuck Schumer",
+        "primary": true
+       },
+       {
+        "name": "The New York Times",
+        "primary": false
+       },
+       {
+        "name": "The Associated Press",
+        "primary": false
+       },
+       {
+        "name": "Chris Van Hollen",
+        "primary": true
+       },
+       {
+        "name": "Alexandria Ocasio-Cortez",
+        "primary": true
+       },
+       {
+        "name": "Donald Trump",
+        "primary": true
+       },
+       {
+        "name": "Brian Schatz",
+        "primary": true
+       },
+       {
+        "name": "Elizabeth Warren",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Chuck Schumer, le vieux routier démocrate du Sénat américain, annonce sa retraite en 2028",
+     "link": "https://ici.radio-canada.ca/article/info/2305388/chuck-schumer-annonce-retraite-2028",
+     "angle": "Radio-Canada note que le soutien de Schumer à Israël a valu de nombreuses critiques dans le contexte de la guerre à Gaza.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chuck-schumer-93942.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Schumer retirement after nearly half a century in Congress",
+      "claims": [
+       "Schumer is under pressure to make way for a new generation",
+       "Many voices urged Schumer to step aside for younger senators",
+       "Left-wing Democrats considered Schumer too soft on Trump",
+       "Schumer's strong support for Israel drew criticism over Gaza war"
+      ],
+      "loaded": [
+       "vieux routier",
+       "victoire écrasante",
+       "en finir avec le trumpisme",
+       "le plus corrompu dans l'histoire américaine",
+       "parcours brillant",
+       "affrontement acharné",
+       "numéro d'équilibriste",
+       "dynamique",
+       "trop mou"
+      ],
+      "sources": [
+       {
+        "name": "Chuck Schumer",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Schumer first won public office in 1974",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Schumer won the leadership vote by 38 votes to 12",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Schumer said he wants to retire to focus on family",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Schumer said he would wait until Trump was out of office",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Schumer said his new obsession is electing a Democratic president",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Obama, Hochul, Jeffries, and Ocasio-Cortez praised Schumer",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Schumer has served in Congress since 1981",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Schumer was the first New Yorker to lead Senate Democrats since the 1930s",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Schumer told the NYT it is time to pass the torch",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Schumer's office confirmed retirement plans to the AP",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Schumer gave no assurances he would leave office in two years",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Schumer is in his fifth Senate term through Jan. 3, 2029",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Schumer was the first Jewish person to lead the Senate",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Some voters and progressive groups called for Schumer's removal in 2025",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Schumer voted with Republicans to keep the government open",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Democrats won 56 Senate seats and took the majority",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Brian Schatz won election as Schumer's No. 2",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Trump called Schumer to congratulate him after leadership win",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Trump said Schumer did a good job and deserves it",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Schumer was born in 1950 in Brooklyn to a Jewish family",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schumer's father owned a pest control company",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schumer earned a law degree from Harvard",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schumer was elected to the NY state assembly at under 24",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schumer was the youngest in that role since Theodore Roosevelt in 1882",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schumer was elected to Congress in 1980",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schumer served nine consecutive terms in the House",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schumer defeated Republican Alfonse D'Amato in 1998",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schumer held the Senate Democratic leadership role from 2021 to 2025 under Biden",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schumer called the current government the most corrupt in US history",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Left-wing Democrats considered Schumer too soft on Trump",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Un Canadien porté disparu en Lettonie retrouvé mort dans un canal de Riga",
+   "summary": "La police d'État lettonne dit que Benjamin Joseph Kapron, un résident de l'Ontario qui a disparu à Riga la semaine dernière, a été retrouvé mort dans un canal de la ville dimanche. Une page Instagram consacrée à le retrouver a dit qu'il était en Lettonie pour un voyage de travail.",
+   "articles": [
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Canadian man missing for days in Latvia found dead in Riga canal: state police (Canada)",
+     "link": "https://www.castanet.net/news/Canada/640244/Canadian-man-missing-for-days-in-Latvia-found-dead-in-Riga-canal-state-police",
+     "angle": "Castanet précise que le corps a été repêché rue Radio, à Riga.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canadian man found dead in Riga canal",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Latvia's state police",
+        "primary": true
+       }
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Canadian man found dead in Latvia canal after days missing: state police",
+     "link": "https://globalnews.ca/news/12181184/missing-ontario-canada-man-latvia-found-dead/",
+     "angle": "Global News rapporte qu'une page Instagram a dit que Kapron était en Lettonie pour un voyage de travail.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/missing-canada-man.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ontario instructor found dead in Latvia canal",
+      "claims": [],
+      "loaded": [
+       "devastated",
+       "deeply loved"
+      ],
+      "sources": [
+       {
+        "name": "Kapron's family statement",
+        "primary": true
+       },
+       {
+        "name": "Latvia's state police",
+        "primary": true
+       },
+       {
+        "name": "Trent University news release",
+        "primary": true
+       },
+       {
+        "name": "Global Affairs Canada",
+        "primary": true
+       },
+       {
+        "name": "Madara Sersnova, Latvia's state police spokesperson",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Canadian man missing for days in Latvia found dead in Riga canal: state police",
+     "link": "https://montreal.citynews.ca/2026/12/06/canadian-man-missing-for-days-in-latvia-found-dead-in-riga-canal-state-police/",
+     "angle": "Résumé de l'agence CityNews de l'annonce policière.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CTV News",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "OrilliaMatters",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canadian man found dead in Riga canal",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Latvia's state police",
+        "primary": true
+       }
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Ontario man missing for days in Latvia found dead in Riga canal: state police",
+     "link": "https://toronto.citynews.ca/2026/12/06/canadian-man-missing-for-days-in-latvia-found-dead-in-riga-canal-state-police/",
+     "angle": "CityNews identifie Kapron comme résident de l'Ontario.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ontario man found dead in Riga canal",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Latvia's state police",
+        "primary": true
+       }
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Kapron was 36 years old.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kapron was last seen in Old Riga four days before recovery.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kapron was in Latvia on a work trip.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kapron was in Riga to present a paper at a humanities conference at the University of Latvia.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kapron was a sessional instructor at Trent University's school of environment.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kapron's family described him as deeply loved and are devastated.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kapron's family is working with the Canadian Embassy on next steps.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kapron was pursuing post-doctoral research at Western University in London, Ont.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kapron earned his PhD in environmental studies at York University in 2024.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kapron grew up in Peterborough, Ont.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kapron's aunt is a professor emeritus in biology at Trent.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kapron's sister is a Trent alumna.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Police say there are no suspicions a crime was committed.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Police launched criminal proceedings to determine cause of death.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Volunteers used sonar technology to find the body.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Global Affairs Canada is aware and in contact with local authorities.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Latvia's state police spokesperson was Madara Sersnova.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "La Malaisie reprend les recherches de l'avion disparu MH370",
+   "summary": "Le ministère des Transports de la Malaisie dit que le pays reprend les recherches de Malaysia Airlines Flight MH370, qui a disparu il y a plus de dix ans.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "Malaysia resumes search for missing MH370 airliner",
+     "link": "https://www.guelphtoday.com/world-news/malaysia-resumes-search-for-missing-mh370-airliner-13100227",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "Prince George Citizen",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/69fe98a78a176bc0217db22c0a54164c8292547606b9775a9efa580880ad97cb.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Pilote canadien disparu après un écrasement au-dessus de Cuba",
+   "summary": "Un pilote canadien qui a survolé Cuba en larguant des tracts de propagande anti-cubaine ainsi que des colis est porté disparu. Il avait effectué un atterrissage d'urgence en Floride dimanche et les autorités locales n'ont pas pu le retrouver.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le pilote canadien lanceur de tracts au-dessus de Cuba porté disparu après un écrasement",
+     "link": "https://ici.radio-canada.ca/article/info/2305445/pilote-canadien-tracts-cuba-ecrasement",
+     "angle": "Détaille les tracts et colis largués au-dessus de Cuba.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pilote-canadien-cuba.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canadian leaflet-dropping pilot missing after crash",
+      "claims": [],
+      "loaded": [
+       "tracts de propagande anticubaine (anti-Castro propaganda leaflets)"
+      ],
+      "sources": [
+       {
+        "name": "CBS News",
+        "primary": false
+       },
+       {
+        "name": "WPLG",
+        "primary": false
+       },
+       {
+        "name": "Rick Ramsay, Monroe County Sheriff",
+        "primary": true
+       },
+       {
+        "name": "FAA",
+        "primary": true
+       },
+       {
+        "name": "Miami Herald",
+        "primary": false
+       },
+       {
+        "name": "AFP journalists in Havana",
+        "primary": false
+       },
+       {
+        "name": "Cuban armed forces",
+        "primary": true
+       },
+       {
+        "name": "Miguel Díaz-Canel, Cuban President",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Canadian who flew over Cuba, made emergency landing in Florida is missing: police",
+     "link": "https://www.cbc.ca/news/world/canadian-pilot-cuba-florida-missing-9.7450596?cmp=rss",
+     "angle": "Ajoute les précisions des autorités locales sur l'atterrissage d'urgence en Floride.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f31f1042-5acb-4ad6-8d8e-e99297a90b69,1796611559896/full/max/0/default.jpg?im=Crop%2Crect%3D%28143%2C160%2C1847%2C1038%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canadian pilot missing after emergency landing in Florida",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Monroe County Sheriff's Office",
+        "primary": true
+       },
+       {
+        "name": "Reuters",
+        "primary": false
+       },
+       {
+        "name": "U.S. media reports",
+        "primary": false
+       },
+       {
+        "name": "Miguel Díaz-Canel, Cuban President",
+        "primary": true
+       },
+       {
+        "name": "FAA",
+        "primary": true
+       },
+       {
+        "name": "National Park Service",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Packages were also dropped over Cuba.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The packages contained instant mashed potato packets.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mylrea made an emergency landing in Florida on Sunday.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Mylrea flew under radar coverage, complicating search efforts.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mylrea was intercepted by U.S. Customs and Border Protection in Florida.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The Facebook account was named 'Sexi Kurt Rivers.'",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The plane had a heart and 'peace and love' symbol on its wings.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mylrea's dog was in the plane during the first flight.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The plane was a Canadian-registered ultralight aircraft.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Mylrea landed safely in the Florida Keys on Friday.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Díaz-Canel called it a 'clear counter-revolutionary provocation.'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A Cuban military jet appeared to fly low over the area after the overflight.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Cuban armed forces confirmed the plane dropped propaganda and packages.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Monroe County Sheriff Rick Ramsay announced the crash location.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "In the 1990s, anti-Castro organization planes had flown over Havana dropping leaflets.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "In February 1996, Cuban MiGs shot down two civilian planes killing four people.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "CBC News reached out to the FAA and National Park Service but had not heard back.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "La nouvelle gauche entre au Congrès après les élections de mi-mandat",
+   "summary": "Une nouvelle génération d'élus s'installe à Washington après les élections de mi-mandat du 3 novembre dernier. Leur arrivée intervient alors que la participation des moins de 30 ans, la deuxième en 30 ans, a massivement basculé vers les démocrates.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Après Mamdani à New York, la nouvelle gauche entre au Capitole des États-Unis",
+     "link": "https://ici.radio-canada.ca/videos/1-10828762/apres-mamdani-a-new-york-nouvelle-gauche-entre-au-capitole-etats-unis",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/louis-blouin-correspondant-washington-66975.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "La nouvelle force de combat de la Lettonie se prépare au conflit réel",
+   "summary": "Un profil publié depuis Edmonton décrit une nouvelle force militaire en Lettonie qui s'entraîne au combat, présenté autour d'un scénario fictif de 2029 où le Canada est en guerre.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Bill Graveland, The Canadian Press",
+     "title": "'It's not play acting': Real-life scenario has new fighting force defending Latvia",
+     "link": "https://www.guelphtoday.com/national-news/its-not-play-acting-real-life-scenario-has-new-fighting-force-defending-latvia-13100243",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e9dfbc326836c1b4cb1f68454a4e7bfd7ac3b96cd0791c2b34d90b170f602cfc.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

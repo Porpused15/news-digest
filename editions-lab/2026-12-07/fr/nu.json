@@ -1,0 +1,365 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "nu",
+ "name": "Nunavut",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Canadian Armed Forces déployés à Rankin Inlet en raison de pannes d'électricité",
+   "summary": "Les Canadian Armed Forces sont déployés à Rankin Inlet, au Nunavut, pour aider à régler les pannes d'électricité qui se poursuivent et à assurer une puissance électrique fiable durant tout l'hiver. L'électricité a depuis été rétablie à Rankin Inlet, tandis que Chesterfield Inlet a été priée de conserver son électricité en raison de coupures rotatives. La ministre fédérale de la Gestion des urgences Eleanor Olszewski a approuvé la demande de soutien militaire.",
+   "articles": [
+    {
+     "outlet": "Nunatsiaq News",
+     "author": "Corey Larocque",
+     "title": "Military mobilizes ‘urgently’ to help Rankin Inlet",
+     "link": "https://nunatsiaq.com/stories/article/military-mobilizes-urgently-to-help-rankin-inlet/",
+     "angle": "Détaille la mobilisation de l'armée et son objectif d'assurer une puissance électrique fiable tout au long de l'hiver.",
+     "also_in": [],
+     "image": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/11/A-14812.95_sidebar-1.gif?cache-bust=1796638183",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Military mobilizes urgently to help Rankin Inlet power outages",
+      "claims": [],
+      "loaded": [
+       "urgently"
+      ],
+      "sources": [
+       {
+        "name": "Eleanor Olszewski",
+        "primary": true
+       },
+       {
+        "name": "Suzanne Lalande",
+        "primary": true
+       },
+       {
+        "name": "Environment Canada",
+        "primary": true
+       },
+       {
+        "name": "Ryleigh Hubert",
+        "primary": true
+       },
+       {
+        "name": "Ernest Douglas",
+        "primary": true
+       },
+       {
+        "name": "Qulliq Energy Corp.",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Jessica Davey-Quantick",
+     "title": "Canadian Armed Forces heading to Rankin Inlet",
+     "link": "https://www.cbc.ca/news/canada/north/canada-armed-forces-heading-to-rankin-inlet-9.7450117?cmp=rss",
+     "angle": "Rapporte que l'électricité a été rétablie à Rankin Inlet et traite des coupures rotatives à Chesterfield Inlet.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/c5df1707-f524-4ff0-9258-c2b0710c64db,1761240063240/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canadian Armed Forces heading to Rankin Inlet after power outages",
+      "claims": [],
+      "loaded": [
+       "plagued",
+       "power struggles"
+      ],
+      "sources": [
+       {
+        "name": "Eleanor Olszewski",
+        "primary": true
+       },
+       {
+        "name": "Qulliq Energy Corporation",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "Federal minister approves army support for Nunavut power outage response",
+     "link": "https://www.guelphtoday.com/national-news/federal-minister-approves-army-support-for-nunavut-power-outage-response-13099402",
+     "angle": "Compte rendu de la Canadian Press sur le déploiement et la série de pannes qui l'a motivé.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CTV News",
+      "CambridgeToday",
+      "CityNews",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6df8b1084ef3c2e6f08d8b537abce824aef299366a2a3709e8e5c16acb0b8208.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Federal minister approves army support for Nunavut power outage response",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Eleanor Olszewski",
+        "primary": true
+       },
+       {
+        "name": "Ernest Douglas",
+        "primary": true
+       },
+       {
+        "name": "Qulliq Energy Corp.",
+        "primary": true
+       },
+       {
+        "name": "RCMP",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Federal minister approves army support for Nunavut power outage response (Canada)",
+     "link": "https://www.castanet.net/news/Canada/640252/Federal-minister-approves-army-support-for-Nunavut-power-outage-response",
+     "angle": "Cite la ministre fédérale de la Gestion des urgences Eleanor Olszewski au sujet de son approbation du soutien militaire.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Federal minister approves army support for Nunavut power outage response",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Eleanor Olszewski",
+        "primary": true
+       },
+       {
+        "name": "Ernest Douglas",
+        "primary": true
+       },
+       {
+        "name": "Qulliq Energy Corp.",
+        "primary": true
+       },
+       {
+        "name": "RCMP",
+        "primary": true
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "Power has since been restored in Rankin Inlet",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Chesterfield Inlet has been asked to conserve electricity amid rolling brownouts",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Chesterfield Inlet has a population of around 400 people",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Chesterfield Inlet is about 100 km north of Rankin Inlet",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Qulliq Energy Corporation advised brownouts were caused by switching between generators",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "QEC power plant in Rankin Inlet has four diesel generators",
+      "outlets": [
+       "Nunatsiaq News"
+      ]
+     },
+     {
+      "fact": "One operational generator broke down on Nov. 27",
+      "outlets": [
+       "Nunatsiaq News"
+      ]
+     },
+     {
+      "fact": "CBC News says the largest generator failed on November 14",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "G6 was extensively overhauled and put into service this year",
+      "outlets": [
+       "GuelphToday",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "A crew is set to arrive from Europe in about a week to assess G6 damage",
+      "outlets": [
+       "GuelphToday",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Preliminary timeline to have G6 running again is next July",
+      "outlets": [
+       "GuelphToday",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Government of Nunavut declared a territorial state of emergency Thursday",
+      "outlets": [
+       "Nunatsiaq News"
+      ]
+     },
+     {
+      "fact": "Hamlet of Rankin Inlet council declared a local state of emergency Wednesday night",
+      "outlets": [
+       "Nunatsiaq News"
+      ]
+     },
+     {
+      "fact": "Temperature in Rankin Inlet was -21 C on Sunday afternoon",
+      "outlets": [
+       "Nunatsiaq News"
+      ]
+     },
+     {
+      "fact": "Temperatures dipped to -20 C during the outage period",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Public Safety Department staff are deploying to Nunavut Emergency Co-ordination Centre in Iqaluit",
+      "outlets": [
+       "Nunatsiaq News"
+      ]
+     },
+     {
+      "fact": "One school was damaged when a pipe burst, causing flooding",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Some facilities remain closed and impact of week-long power struggles is still unknown",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Rankin Inlet is Nunavut's second largest community",
+      "outlets": [
+       "GuelphToday",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "Mounties in NWT announced a network service interruption affecting 911 service",
+      "outlets": [
+       "GuelphToday",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "RCMP said the telecommunication issue had been resolved (GuelphToday) / RCMP asked residents to call local detachment (Castanet)",
+      "outlets": [
+       "GuelphToday",
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "The Defence Department did not answer questions about team arrival time, size, or origin",
+      "outlets": [
+       "Nunatsiaq News"
+      ]
+     },
+     {
+      "fact": "The report by The Canadian Press was first published Dec. 6, 2026",
+      "outlets": [
+       "GuelphToday"
+      ]
+     }
+    ],
+    "same": [
+     [
+      "GuelphToday",
+      "Castanet"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Inuktut proposé pour les bulletins de vote au Nunavut",
+   "summary": "Le directeur général des élections du Canada propose un projet pilote visant à inscrire Inuktut — Inuktitut et Inuinnaqtun — sur les bulletins de vote du Nunavut lors de la prochaine élection fédérale.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Natalie Pressman",
+     "title": "Pilot project could see Inuktut on Nunavut ballots in next federal election",
+     "link": "https://www.cbc.ca/news/canada/north/pilot-project-could-see-inuktut-on-nunavut-ballots-in-next-federal-election-9.7445268?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7521070,1745890913000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2048%2C1152%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

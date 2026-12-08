@@ -1,0 +1,107 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "kitchener",
+ "name": "Kitchener-Waterloo, Guelph & Midwestern Ontario",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Autres sujets",
+   "headline": "Une grand-mère de l'Ontario qui a la garde de six petits-enfants dépend d'une banque",
+   "summary": "Billie Jo Flannigan, résidente de Cambridge en Ontario, a pris la garde de ses six petits-enfants il y a trois ans, et ses comptes d'épicerie ont fortement augmenté. Elle dit s'être tournée vers la Cambridge Food Bank pour de l'aide et veut que les autres sachent qu'il n'y a aucune honte à demander de l'aide.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "This Ontario woman took custody of her 6 grandkids. She says the food bank helps her feed them",
+     "link": "https://www.cbc.ca/player/play/9.7448481?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/fc61482b-55bc-4704-bdce-81550fd4d9ca,1796408029421/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Cambridge recueille les commentaires de la collectivité sur un nouveau parc",
+   "summary": "La City of Cambridge de Cambridge prévoit aménager un nouveau parc de quartier sur Attwater Drive et a ouvert un sondage permettant aux résidents de faire part de leurs idées sur ce que le parc devrait comprendre.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Zachary Zettel",
+     "title": "Cambridge looks for community feedback in new park design",
+     "link": "https://kitchener.citynews.ca/2026/12/06/cambridge-looks-for-community-feedback-in-new-park-designs/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://kitchener.citynews.ca/wp-content/blogs.dir/sites/3/2026/12/06/Attwater_10_Min_Walk-1024x640.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Wellesley pubille la deuxième ébauche de son budget pour 2027",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Waterloo Region Record",
+     "author": "",
+     "title": "Wellesley second draft 2027 budget",
+     "link": "https://www.therecord.com/news/council/wellesley-second-draft-2027-budget/article_b3461848-bd8e-5c1c-8798-a0e964360027.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les eaux souterraines seules ne pourront pas répondre à la demande d'ici 2051",
+   "summary": "Les employés de la Region of Waterloo disent que les eaux souterraines seules ne pourront pas répondre à la demande en eau de la région d'ici 2051, alors que la population approche le million d'habitants. Un pipeline de 80 kilomètres le long de la Lake Erie ou un réservoir de 600 hectares le long de la Grand River pourraient aider à approvisionner la région en eau au-delà de cette date.",
+   "articles": [
+    {
+     "outlet": "CambridgeToday",
+     "author": "Doug Coxson",
+     "title": "MUST READ: Groundwater alone can't meet Waterloo Region's 2051 demand, staff say",
+     "link": "https://www.cambridgetoday.ca/local-news/must-read-groundwater-alone-cant-meet-waterloo-regions-2051-demand-staff-say-13098952",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/cambridgetoday/images/infrastructure/img_0186.JPG;w=960",
+     "image_credit": "Doug Coxson/CambridgeToday"
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  }
+ ]
+}

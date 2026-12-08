@@ -1,0 +1,294 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "on",
+ "name": "Ontario",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Plusieurs Ontariens ont appris le nucléaire grâce à The Simpsons : sondage",
+   "summary": "Des sondages internes du gouvernement obtenus par CBC News montrent que plusieurs Ontariens ne savent pas grand-chose de la technologie nucléaire, certains disant qu'ils en ont appris grâce à The Simpsons, et qu'ils ne font pas confiance au gouvernement Ford pour leur expliquer. La recherche a été réalisée en 2024, juste avant que l'Ontario ne dépense des milliards pour agrandir et rénover des centrales nucléaires à travers la province.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Shawn Jeffords",
+     "title": "Some Ontarians learned about nuclear plants from The Simpsons: Internal poll",
+     "link": "https://www.cbc.ca/news/canada/toronto/ontario-nuclear-poll-simpsons-9.7447019?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/2ebd0e04-56b7-4352-94e3-19bead0385a4,1796328682869/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Des architectes et urbanistes se joignent aux critiques sur la surpopulation carcérale en Ontario",
+   "summary": "The Architecture Lobby — Toronto se joint à Coalition Against Proposed Prisons pour critiquer le gouvernement de l'Ontario, qui permet le couchage double et triple dans les cellules des prisons provinciales, à la suite de la suppression des exigences minimales en matière de superficie de sommeil. Les groupes ont soulevé ces inquiétudes alors que la province se prépare à ouvrir un nouveau établissement correctionnel de 462 places à Thunder Bay l'an prochain.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sarah Law",
+     "title": "Architects, planners and designers raise concerns about overcrowding in Ontario jails",
+     "link": "https://www.cbc.ca/news/canada/thunder-bay/ontario-jails-overcrowding-concerns-9.7448666?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1df6dc8e-4e11-4ee3-8c0d-853ee186b3db,1796414276005/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C447%2C4240%2C2385%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Des corps policiers utilisent l'imagerie de GTA VI pour leur marketing, un expert met en garde",
+   "summary": "Certains services policiers ont utilisé l'imagerie du jeu vidéo Grand Theft Auto VI pour le recrutement et d'autres activités de marketing, ce qui, selon un expert en médias sociaux, met en évidence un problème plus large pour les corps policiers sur les réseaux sociaux.",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Police use of gta vi trend highlights broader issue with forces social media expert",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/police-use-of-gta-vi-trend-highlights-broader-issue-with-forces-social-media-expert/article_7fe822fd-3547-5e06-8f4a-7f3ebb40f7b1.html",
+     "angle": "Présente la tendance comme un problème plus large pour l'utilisation des médias sociaux par les corps policiers, en citant un expert.",
+     "also_in": [
+      "CityNews",
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Police GTA VI trend highlights broader social media issue",
+      "claims": [
+       "Police use of GTA VI trend highlights a broader issue with forces' social media."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "social media expert",
+        "primary": false
+       }
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des corps policiers se servent de GTA VI pour leur marketing, ce qui inquiète un expert",
+     "link": "https://ici.radio-canada.ca/article/info/2305385/police-gta-vi-medias-sociaux-recrutement-expert",
+     "angle": "Rapporte que les corps policiers ont utilisé l'imagerie du jeu pour le recrutement et le marketing, et l'inquiétude de l'expert.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gta-waterloo.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canadian police use GTA VI marketing, expert concerned",
+      "claims": [],
+      "loaded": [
+       "inquiète"
+      ],
+      "sources": [
+       {
+        "name": "Tandeep Sidhu, assistant professor of sociology and criminology, University of Manitoba",
+        "primary": true
+       },
+       {
+        "name": "Toronto Police recruitment section",
+        "primary": true
+       },
+       {
+        "name": "Regina Police",
+        "primary": true
+       },
+       {
+        "name": "Waterloo Regional Police",
+        "primary": true
+       },
+       {
+        "name": "York Regional Police spokesperson",
+        "primary": true
+       },
+       {
+        "name": "commenters on Toronto Police post",
+        "primary": false
+       }
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "digest": {
+     "claims": [],
+     "loaded": []
+    },
+    "only": [
+     {
+      "fact": "GTA VI was released on November 19.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Multiple Ontario police services posted GTA VI-themed content.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Toronto Police recruitment video referenced the 13-year gap between GTA V and VI.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Regina Police used a GTA-style filter on a recruitment collage.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Waterloo Regional Police shared a patrol image in GTA style.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "York Regional Police posted aerial images with game font saying 'busted.'",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "GTA VI is by Rockstar Games, set in fictional versions of US cities.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Tandeep Sidhu is assistant professor at University of Manitoba.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Toronto police did not respond to comment requests.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Three other services said they use pop culture to reach wider audiences.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": []
+   }
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Les règles Buy Ontario du gouvernement Ford déclenchent un poursuite de 3 M$ à Toronto",
+   "summary": "Les règles Buy Ontario du premier ministre Doug Ford ont fait grimper les coûts et déclenché une poursuite de 3 millions de dollars à Toronto, selon Toronto Star.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "How doug ford s buy ontario rules have driven up costs and sparked a 3m toronto lawsuit",
+     "link": "https://www.thestar.com/news/gta/how-doug-ford-s-buy-ontario-rules-have-driven-up-costs-and-sparked-a-3m-toronto-lawsuit/article_4310757e-2afe-4e8a-ae29-3ea5595ac89a.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un juge réprimande l'Ontario pour le manque de traitement en santé mentale pour un garçon",
+   "summary": "Un juge a prononcé une réprimande sévère, affirmant que l'Ontario a fait faillite envers un garçon qui n'a nulle part où aller pour recevoir un traitement en santé mentale, selon Toronto Star.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Ontario has failed boy with nowhere to go for mental health treatment judge says in stern rebuke",
+     "link": "https://www.thestar.com/news/investigations/ontario-has-failed-boy-with-nowhere-to-go-for-mental-health-treatment-judge-says-in-stern-rebuke/article_bbeaf2ef-01c2-47ea-bea2-963388e1914e.html",
+     "angle": "",
+     "also_in": [
+      "St. Catharines Standard"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Les coupes de Ford government mettent fin à un programme soutenant les administrateurs étudiants",
+   "summary": "Les coupes de Ford government ont mené à la disparition d'un programme qui soutenait les administrateurs étudiants, selon Toronto Star.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Ford government s cuts lead to demise of program that supported student trustees",
+     "link": "https://www.thestar.com/politics/provincial/ford-government-s-cuts-lead-to-demise-of-program-that-supported-student-trustees/article_93361cf3-1d5c-4f20-9d2f-e675869afce2.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Des allégations dans un collège professionnel de la C.-B. reflètent des inquiétudes",
+   "summary": "Des étudiants incapables de nommer leur programme, des adresses IP accédant à plusieurs comptes d'étudiants et des quiz terminés en quelques minutes — des allégations visant un collège professionnel en Colombie-Britannique reflètent celles visant une école sous scrutiny en Ontario.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Allison Jones, The Canadian Press",
+     "title": "Allegations against one B.C. career college mirror concerns about Ontario schools",
+     "link": "https://www.guelphtoday.com/ontario-news/allegations-against-one-bc-career-college-mirror-concerns-about-ontario-schools-13100248",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/74f980f28cb8ce59245940762d7fbcfd45f5bbce9412e1aba5f3f91359b73f11.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

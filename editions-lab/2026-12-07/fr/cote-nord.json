@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "cote-nord",
+ "name": "Côte-Nord",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Autres sujets",
+   "headline": "Des élèvesSecondaire de Sept-Îles lancent une collecte de nourriture",
+   "summary": "Des élèves de Queen Elizabeth High School à Sept-Îles, Qué., ont appris l'existence de l'insécurité alimentaire dans leur région et ont décidé de lancer leur propre collecte de nourriture.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sonali Karnick",
+     "title": "Sept-Îles, Que., high school students take tackling food insecurity into their own hands",
+     "link": "https://www.cbc.ca/player/play/9.7449496?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6338582,1791132704928/full/max/0/default.jpg?im=Crop%2Crect%3D%2810%2C92%2C963%2C541%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Jour de vote pour la préfecture de Minganie",
+   "summary": "Les citoyens du territoire de la Minganie peuvent voter ce dimanche jusqu'à 20 h.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Jour de vote pour la préfecture de Minganie",
+     "link": "https://ici.radio-canada.ca/article/info/2305367/vote-prefecture-minganie",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mrc-minganie-havre-saint-pierre.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  }
+ ]
+}

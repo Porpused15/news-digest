@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-07",
+ "edition": "peterborough",
+ "name": "Peterborough, Kawarthas & Northumberland",
+ "scanned": 579,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Peterborough : un comité examinera un quatrième immeuble d'appartements dans l'Est",
+   "summary": "Le comité de dérogation de Peterborough examinera le 8 décembre la demande de Ashburnham Realty pour un quatrième immeuble d'appartements dans l'Est de la ville, avec l'appui du personnel municipal. Un propriétaire voisin a soulevé des inquiétudes au sujet du stationnement, de l'aménagement paysager et de la consultation publique.",
+   "articles": [
+    {
+     "outlet": "kawarthaNOW",
+     "author": "Bruce Head",
+     "title": "City staff support fourth East City apartment building as former Peterborough planner calls for rezoning",
+     "link": "https://kawarthanow.com/2026/12/06/city-staff-support-fourth-east-city-apartment-building-as-former-peterborough-planner-calls-for-rezoning/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "peterborough"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Peterborough : décès de Trent Latvia",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Peterborough trent latvia death",
+     "link": "https://www.thepeterboroughexaminer.com/news/peterborough-trent-latvia-death/article_5cd83198-3c55-5b1d-ac1c-e3ffa412cabe.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "peterborough"
+   ]
+  }
+ ]
+}
