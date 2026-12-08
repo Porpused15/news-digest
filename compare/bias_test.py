@@ -33,6 +33,7 @@ import prefilter  # noqa: E402
 
 PROMPT = Path(__file__).parent / "prompts" / "bias.txt"
 CHUNK = 4  # stories per call
+BODY_CHARS = 5000  # of a saved body: the lead and most of the reporting, without crowding the context
 SAME_TEXT = 0.85  # description similarity above which two articles are one encoder (wire copy)
 
 CLAIM = {"type": "object", "properties": {
@@ -140,10 +141,15 @@ def encoders(arts):
     return list(groups.values())
 
 
-def coverage(run, url, scopes, limit, lang):
+def coverage(run, url, scopes, limit, lang, bodies=False):
     items = [it for it in json.loads((run / "articles.json").read_text(encoding="utf-8"))["items"]
              if not prefilter.drop_reason(it, country=e.CFG.id)]  # what the run's ids refer to
     saved = json.loads(sorted(run.glob("stories-*.json"))[-1].read_text(encoding="utf-8"))["stories"]
+    full = json.loads((run / "bodies.json").read_text(encoding="utf-8")) if bodies and (run / "bodies.json").exists() else {}
+
+    def text_of(it):  # the article's body where body_access.py saved one, else its description
+        body = full.get(it.get("link"))
+        return body[:BODY_CHARS] if body else (it.get("description") or "")
     chosen = [st for st in saved if (not scopes or st["scope"] in scopes)
               and len({items[i]["outlet"] for i in st["ids"]}) >= 2 and lang in st.get("text", {})][:limit]
     print(f"{len(chosen)} stories with two or more outlets", flush=True)
@@ -151,14 +157,15 @@ def coverage(run, url, scopes, limit, lang):
     for n, st in enumerate(chosen):
         headline, summary, _ = st["text"][lang]
         arts = [{"id": k + 1, "outlet": items[i]["outlet"], "title": items[i]["title"],
-                 "description": items[i].get("description") or ""} for k, i in enumerate(st["ids"])]
+                 "description": text_of(items[i])} for k, i in enumerate(st["ids"])]
         payload.append({"story": n, "articles": [{"id": 0, "outlet": "Digest", "title": headline,
                                                   "description": summary}] + arts})
     answers = {}
-    for k in range(0, len(payload), CHUNK):
-        for s in ask(url, payload[k:k + CHUNK]):
+    chunk = 1 if full else CHUNK  # bodies are long: one story per call
+    for k in range(0, len(payload), chunk):
+        for s in ask(url, payload[k:k + chunk]):
             answers[s["story"]] = s
-        print(f"  {min(k + CHUNK, len(payload))}/{len(payload)}", flush=True)
+        print(f"  {min(k + chunk, len(payload))}/{len(payload)}", flush=True)
 
     lines = ["## Coverage", ""]
     totals = {"articles": 0, "encoders": 0, "own_contested": 0, "loaded": 0, "digest_own_contested": 0,
@@ -232,6 +239,7 @@ def main():
     ap.add_argument("--country", default="ca")
     ap.add_argument("--repeat", type=int, default=3)
     ap.add_argument("--pairs-only", action="store_true")
+    ap.add_argument("--bodies", action="store_true", help="use the bodies compare/body_access.py saved for the run")
     a = ap.parse_args()
     e.configure(a.country)
     out = ["# Bias traits", ""] + pairs(a.url, a.repeat) + [""]
@@ -239,8 +247,8 @@ def main():
     if not a.pairs_only:
         if not a.run:
             ap.error("a run folder, or --pairs-only")
-        out += coverage(a.run, a.url, a.scopes, a.limit, a.lang)
-        name = a.run.name + ("-us" if a.country == "us" else "")
+        out += coverage(a.run, a.url, a.scopes, a.limit, a.lang, a.bodies)
+        name = a.run.name + ("-bodies" if a.bodies else "")
     path = Path(__file__).parent / "out" / f"bias-{name}.md"
     path.parent.mkdir(exist_ok=True)
     path.write_text("\n".join(out) + "\n", encoding="utf-8")
