@@ -25,6 +25,7 @@ from pathlib import Path
 
 import editions_run as e
 import prefilter
+import profiles
 
 ROOT = Path(__file__).resolve().parent
 OUT = {"ca": "editions-lab", "us": "editions-lab-us"}
@@ -74,6 +75,28 @@ def read_coverage(items, stories, url, bodies, workers):
     print(f"  {done} of {len(multi)} read ({round(time.monotonic() - t)} s)", flush=True)
 
 
+def traits_rows(items, stories, bodies, date):
+    """One row per article read today, for the outlet profiles (profiles.py): counts, not texts."""
+    import coverage
+    out = []
+    for n, st in enumerate(stories):
+        cov = st.get("coverage")
+        if not cov:
+            continue
+        only = [o for f in cov["only"] for o in f["outlets"]]
+        for i in st["ids"]:
+            t = cov["articles"].get(i)
+            if not t:
+                continue
+            out.append({"date": date, "scope": st["scope"], "story": n, "outlet": items[i]["outlet"],
+                        "kind": t["kind"], "read": t["read"],
+                        "words": len(coverage.text_of(items[i], bodies).split()),
+                        "claims": len(t["claims"]), "loaded": len(t["loaded"]),
+                        "sources": len(t["sources"]), "primary": sum(s["primary"] for s in t["sources"]),
+                        "only": only.count(items[i]["outlet"])})
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--country", choices=["ca", "us"], default="ca")
@@ -85,6 +108,7 @@ def main():
     ap.add_argument("--push", action="store_true")
     a = ap.parse_args()
     e.configure(a.country)
+    e.require_qwen(a.url if hasattr(a, "url") else a.qwen)
     date = a.date or datetime.now(e.CFG.tz).strftime("%Y-%m-%d")
     run_dir = ROOT / "runs" / (date if e.CFG.id == "canada" else f"{e.CFG.id}-{date}")
     files = sorted(run_dir.glob("stories-*.json"))
@@ -133,9 +157,12 @@ def main():
               f"({round(time.monotonic() - t0)} s)", flush=True)
 
     read_coverage(items, stories, a.qwen, bodies, a.workers)
+    (run_dir / "lab-traits.json").write_text(json.dumps(
+        {"articles": traits_rows(items, stories, bodies, date)}, ensure_ascii=False), encoding="utf-8")
     (run_dir / "lab-stories.json").write_text(json.dumps({"stories": stories}, ensure_ascii=False, indent=1,
                                                          default=list), encoding="utf-8")
     e.CFG.out = ROOT / OUT[a.country]
+    profiles.write(a.country, e.CFG.out)  # the outlets over the last 28 days, with today's rows
     note = ("Lab: " + (f"summaries from {prompts.relative_to(ROOT)}, " if prompts else "") +
             ("coverage read from article bodies where outlets allow it" if bodies else "coverage read from leads"))
     for lang in langs:

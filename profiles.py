@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Outlet profiles: each outlet's coverage traits added up over the lab's recent days. Bias belongs
+to the encoder (the outlet), not to one article, and a family-resemblance concept has no single
+measure, so a profile is a set of rates side by side, never a score:
+
+- own-voice contested claims and loaded words per 1,000 words read;
+- sources per article and the share of them that are primary (a document, data, the person or body
+  speaking for itself);
+- facts per article that no other source in the story carried (what it adds, or what the others left out);
+
+News, opinion and analysis are kept apart (taking a side is an opinion piece's job), and so are
+articles read from full bodies and from feed leads only: a lead is a few dozen words chosen to
+hook, so its rates per 1,000 words aren't comparable with a whole article's. The rows come
+from lab_run.py (runs/<date>/lab-traits.json, one per article it read).
+
+    python3 profiles.py --country ca [--days 28]
+"""
+import argparse
+import json
+from collections import defaultdict
+from datetime import date, timedelta
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+MIN_ARTICLES = 10  # fewer: listed, but marked as too few to compare
+
+
+def rows(country, days, today=None):
+    today = today or date.today()
+    first = (today - timedelta(days=days)).isoformat()
+    prefix = "us-" if country == "us" else ""
+    out = []
+    for f in sorted((ROOT / "runs").glob(f"{prefix}20*/lab-traits.json")):
+        day = f.parent.name.removeprefix("us-")
+        if (country == "us") != f.parent.name.startswith("us-") or day < first:
+            continue
+        out += json.loads(f.read_text(encoding="utf-8"))["articles"]
+    return out
+
+
+def profile(rs, days):
+    groups = defaultdict(list)
+    for r in rs:
+        groups[(r["outlet"], r["kind"], r["read"])].append(r)
+    result = []
+    for (outlet, kind, read), g in groups.items():
+        words = sum(r["words"] for r in g) or 1
+        sources = sum(r["sources"] for r in g)
+        result.append({
+            "outlet": outlet, "kind": kind, "read": read, "articles": len(g), "enough": len(g) >= MIN_ARTICLES,
+            "days": len({r["date"] for r in g}),
+            "own_voice_claims_per_1000_words": round(1000 * sum(r["claims"] for r in g) / words, 2),
+            "loaded_words_per_1000_words": round(1000 * sum(r["loaded"] for r in g) / words, 2),
+            "sources_per_article": round(sources / len(g), 2),
+            "primary_sources_share": round(sum(r["primary"] for r in g) / sources, 2) if sources else None,
+            "facts_only_it_had_per_article": round(sum(r["only"] for r in g) / len(g), 2),
+        })
+    return sorted(result, key=lambda p: (p["read"] != "body", p["kind"] != "news", -p["articles"], p["outlet"]))
+
+
+def write(country, out_dir, days=28, today=None):
+    rs = rows(country, days, today)
+    doc = {"days": days, "through": (today or date.today()).isoformat(), "articles": len(rs),
+           "outlets": profile(rs, days)}
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "outlets.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+    return doc
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--country", choices=["ca", "us"], default="ca")
+    ap.add_argument("--days", type=int, default=28)
+    a = ap.parse_args()
+    ps = profile(rows(a.country, a.days), a.days)
+    print(f"{'outlet':28} {'kind':8} {'read':4} {'art':>4} {'claims/1k':>9} {'loaded/1k':>9} "
+          f"{'src/art':>7} {'primary':>7} {'only/art':>8}")
+    for p in ps:
+        print(f"{p['outlet'][:28]:28} {p['kind']:8} {p['read']:4} {p['articles']:4} "
+              f"{p['own_voice_claims_per_1000_words']:9} {p['loaded_words_per_1000_words']:9} "
+              f"{p['sources_per_article']:7} {str(p['primary_sources_share']):>7} "
+              f"{p['facts_only_it_had_per_article']:8}{'' if p['enough'] else '  (too few)'}")
+
+
+if __name__ == "__main__":
+    main()

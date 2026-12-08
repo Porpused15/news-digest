@@ -220,6 +220,7 @@ def main():
     ap.add_argument("--bodies", action="store_true", help="use the bodies compare/body_access.py saved for the run")
     a = ap.parse_args()
     e.configure(a.country)
+    e.require_qwen(a.url if hasattr(a, "url") else a.qwen)
     out = ["# Bias traits", ""] + pairs(a.url, a.repeat) + [""]
     name = "pairs"
     if not a.pairs_only:

@@ -192,6 +192,16 @@ def qwen(url: str, prompt: str, schema: dict = WRITE_SCHEMA, temperature: float 
     return []
 
 
+def require_qwen(url: str):
+    """Stop at once when the local server isn't answering (e.g. still in voice mode), rather than
+    letting every call fail and writing empty results."""
+    try:
+        with urllib.request.urlopen(url.rstrip("/") + "/health", timeout=10):
+            return
+    except OSError as err:
+        sys.exit(f"Qwen isn't answering on {url} ({err}): is the server in news mode (mode-news)?")
+
+
 MODELS = {"sort": "deepseek", "group": "deepseek"}  # set in main (--sorter, --grouper)
 QWEN_URL = {"url": None}  # the local server (--qwen): writing, and sorting/grouping when chosen
 GROUP_FAILURES = []  # scopes left ungrouped (one story per article) after every attempt

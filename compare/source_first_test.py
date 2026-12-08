@@ -31,6 +31,7 @@ def main():
     ap.add_argument("--save", type=Path, help="also save the stories with their new text (for compare/bias_test.py --stories)")
     a = ap.parse_args()
     e.configure("ca")
+    e.require_qwen(a.url if hasattr(a, "url") else a.qwen)
     if a.prompts:
         e.CFG.prompts = a.prompts.resolve()
     langs = list(e.CFG.languages)
