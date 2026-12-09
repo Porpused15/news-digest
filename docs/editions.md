@@ -180,6 +180,13 @@ the US. It fetches and sorts nothing: it reads the day's run folder again, with 
 
 The app has two flavors from one codebase: `standard` (Digest Editions) and `lab` (Digest Lab,
 app id `….editions.lab`, blue icon), which reads the lab folders and shows "How it was covered"
-in an opened story. Build: `./gradlew assembleStandardRelease` / `assembleLabDebug`; tests:
+in an opened story. What a reader sees is chosen for what they need to weigh the story, not every
+trait recorded (`coverage.for_readers`): the voices quoted, each with their role and stake (a party
+to the outcome, an official, an independent expert, someone affected) and which outlets quoted
+them; the story's sides no outlet heard from; what each outlet led with, only when they differ;
+at most three shared facts a fully read article left out; and our own summary's contested claims,
+named as whose position they are. Under each article only its kind, a headline its own text doesn't
+bear out, whose reporting it rests on, and its lean. The rest (claims, loaded words, single-source
+facts) feeds the outlet profiles. Build: `./gradlew assembleStandardRelease` / `assembleLabDebug`; tests:
 `./gradlew testStandardDebugUnitTest`. Logs: `~/editions-logs/<date>-lab-ca.log` and `-lab-us.log`,
 `journalctl -u news-lab`. Tests of the reading itself: `compare/bias_test.py`, `compare/body_access.py`.

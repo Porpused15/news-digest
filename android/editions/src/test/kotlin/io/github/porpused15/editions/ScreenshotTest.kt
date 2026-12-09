@@ -239,31 +239,28 @@ class ScreenshotTest {
     /** Lab editions: an opened story with how each outlet covered it, and our own summary. */
     @Test fun labCoverage() = shot("lab_coverage", false) {
         val story = Story(
-            headline = "Ottawa unveils plan to build 50,000 homes",
-            summary = "The federal housing minister said the plan will build 50,000 homes over five years.",
+            headline = "Dealers want guardrails before Chinese EV brands arrive",
+            summary = "The Canadian Automobile Dealers Association wrote to Prime Minister Mark Carney asking for " +
+                "conditions on Chinese brands entering Canada.",
             articles = listOf(
-                Article("CBC News", "Ottawa unveils housing plan", "https://example.com/1", angle = "The minister's figures",
-                    coverage = ArticleCoverage(leadWith = "Plan to build 50,000 homes over five years", leadAgree = 1, leadOf = 2,
-                        sources = listOf(CoverageSource("Housing minister", true),
-                        CoverageSource("Finance Canada", true)), read = "body")),
-                Article("Global News", "Liberals' housing scheme draws fire", "https://example.com/2", angle = "Critics' response",
-                    coverage = ArticleCoverage(leadWith = "Critics say the plan comes too late", leadAgree = 0, leadOf = 2,
-                        leftOut = listOf("The plan builds 50,000 homes over five years"),
-                        sidesQuoted = 1, sidesOf = 2, sidesNamed = listOf("Opposition critics"),
-                        headline = "overstated", reliesOn = listOf("National Post"),
-                        tiltRel = mapOf("Opposition critics" to 1.5, "Government of Canada" to -1.5),
-                        claims = listOf("The plan comes too late to ease rents"),
-                        loaded = listOf("scheme", "slammed"), sources = listOf(CoverageSource("unnamed critics")), read = "body")),
-                Article("National Post", "Housing plan: what it costs", "https://example.com/3",
-                    coverage = ArticleCoverage(kind = "analysis", read = "lead")),
+                Article("Global News", "Dealers want guardrails on Chinese car brands", "https://example.com/1",
+                    coverage = ArticleCoverage(read = "body")),
+                Article("CBC News", "Car dealers push Ottawa on Chinese brands", "https://example.com/2",
+                    coverage = ArticleCoverage(read = "body", headline = "overstated")),
+                Article("CTV News", "Chinese EVs on sale in Canada next year", "https://example.com/3",
+                    coverage = ArticleCoverage(read = "lead")),
             ),
             coverage = StoryCoverage(
-                digest = DigestCoverage(leadWith = "Plan to build 50,000 homes over five years", leadAgree = 2, leadOf = 3),
-                only = listOf(OnlyFact("The plan costs $12 billion over five years", listOf("National Post")),
-                    OnlyFact("Two builders have already signed on", listOf("CBC News"))),
-                same = emptyList(),
-                sides = listOf("Federal government", "Opposition critics"),
-                decoder = DecoderNote("2026-12-08", 0.5),
+                voices = listOf(Voice("Tim Reuss", "CADA president", "party", listOf("Global News", "CBC News")),
+                    Voice("Transport Canada", "federal regulator", "authority", listOf("CTV News"))),
+                unheard = listOf("Chinese automakers"),
+                leads = listOf(LeadGroup("CADA asked Carney for urgent action", listOf("Global News", "CBC News")),
+                    LeadGroup("Chinese brands certified for sale in Canada", listOf("CTV News"))),
+                missing = listOf(MissingFact("Chinese brands already have federal safety certification", "Global News",
+                    listOf("CBC News", "CTV News"))),
+                digest = DigestCoverage(ours = listOf(OwnClaim(
+                    "Guardrails would ensure Chinese vehicles follow common industry practices", "CADA"))),
+                read = ReadCount(2, 3),
             ),
         )
         androidx.compose.foundation.layout.Column(androidx.compose.ui.Modifier.padding(horizontal = 20.dp)) {

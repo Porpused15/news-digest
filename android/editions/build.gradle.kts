@@ -16,8 +16,8 @@ android {
         applicationId = "io.github.porpused15.editions"
         minSdk = 26
         targetSdk = 36
-        versionCode = 22
-        versionName = "0.22"
+        versionCode = 23
+        versionName = "0.23"
     }
 
     // Two apps from one codebase: Digest Editions, and Digest Lab (its own app id, installs beside

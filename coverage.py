@@ -18,16 +18,18 @@ SAME_TEXT = 0.85  # text similarity above which two articles are one source (a w
 
 CLAIM = {"type": "object", "properties": {
     "text": {"type": "string"}, "voice": {"type": "string", "enum": ["attributed", "own"]},
-    "contested": {"type": "boolean"}, "favours": {"type": "integer"}},
-    "required": ["text", "voice", "contested", "favours"]}
+    "contested": {"type": "boolean"}, "favours": {"type": "integer"}, "holder": {"type": "string"}},
+    "required": ["text", "voice", "contested", "favours", "holder"]}
+STAKES = ["party", "authority", "expert", "affected", "other"]
 ARTICLE = {"type": "object", "properties": {
     "id": {"type": "integer"}, "kind": {"type": "string", "enum": ["news", "opinion", "analysis"]},
     "lead": {"type": "string"}, "lead_fact": {"type": "integer"}, "claims": {"type": "array", "items": CLAIM},
     "loaded": {"type": "array", "items": {"type": "object", "properties": {
         "text": {"type": "string"}, "against": {"type": "integer"}}, "required": ["text", "against"]}},
     "sources": {"type": "array", "items": {"type": "object", "properties": {
-        "name": {"type": "string"}, "primary": {"type": "boolean"}, "side": {"type": "integer"}},
-        "required": ["name", "primary", "side"]}},
+        "name": {"type": "string"}, "primary": {"type": "boolean"}, "side": {"type": "integer"},
+        "role": {"type": "string"}, "stake": {"type": "string", "enum": STAKES}},
+        "required": ["name", "primary", "side", "role", "stake"]}},
     "headline": {"type": "string", "enum": ["supported", "overstated", "contradicted"]}},
     "required": ["id", "kind", "lead", "lead_fact", "claims", "loaded", "sources", "headline"]}
 # Sides, then facts, then articles (the grammar follows property order), so a fact's favours, an
@@ -266,6 +268,61 @@ def field_tilt(lean, groups):
     return {k: v for k, v in out.items() if v} or None
 
 
+MAX_VOICES = 6
+MAX_MISSING = 3
+
+
+def for_readers(answer, groups, outlet_of, full, outlets):
+    """What a reader is shown, across the story's independent sources (groups: wire copies are one):
+    - voices: who is quoted, with their role and stake, and which outlets quote them;
+    - unheard: the story's sides no outlet quotes;
+    - leads: what each outlet put first, only when they don't all put the same fact first;
+    - missing: up to three facts that a fully read article left out though two or more other
+      sources carried them, those that some source led with first (a lead read leaves out most
+      facts by length alone, so only full reads count);
+    - read: how many of the sources were read in full."""
+    by_id = {a["id"]: a for a in answer["articles"]}
+    facts = {f["n"]: f for f in answer["facts"]}
+    reps = [g[0] for g in groups]
+    group_of = {aid: n for n, g in enumerate(groups) for aid in g}
+    known_outlets = {_norm(o) for o in outlets} | {_norm(w) for _, w in WIRES}
+    voices = {}
+    for aid in group_of:  # every article, copies included: each outlet that carried a voice is listed
+        for src in (by_id.get(aid) or {}).get("sources", []):
+            key = _norm(src["name"])
+            if not key or key in known_outlets:  # another outlet cited is a citation chain, not a voice
+                continue
+            v = voices.setdefault(key, {"name": src["name"], "role": src.get("role", ""),
+                                        "stake": src.get("stake", "other"), "side": src.get("side", 0), "outlets": []})
+            if outlet_of[aid] not in v["outlets"]:
+                v["outlets"].append(outlet_of[aid])
+    sides = {x["n"]: x.get("actor") or x["side"] for x in answer.get("sides", [])}
+    heard = {v["side"] for v in voices.values()}
+    unheard = [name for n, name in sorted(sides.items()) if n not in heard] if len(sides) >= 2 else []
+    lead_groups = {}
+    for g, aid in enumerate(reps):
+        lf = (by_id.get(aid) or {}).get("lead_fact")
+        if lf in facts:
+            lead_groups.setdefault(facts[lf]["fact"], []).extend(outlet_of[x] for x in groups[g])
+    led = {facts[a["lead_fact"]]["fact"] for a in answer["articles"] if a.get("lead_fact") in facts}
+    carried = {n: {group_of[x] for x in f["ids"] if x in group_of} for n, f in facts.items()}
+    missing = []
+    for g, aid in enumerate(reps):
+        if not any(x in full for x in groups[g]):
+            continue
+        for n, c in carried.items():
+            if g not in c and len(c) >= 2:
+                missing.append({"fact": facts[n]["fact"], "lacking": " = ".join(outlet_of[x] for x in groups[g]),
+                                "carried_by": [outlet_of[reps[x]] for x in sorted(c)],
+                                "led": facts[n]["fact"] in led})
+    missing.sort(key=lambda m: (not m["led"], -len(m["carried_by"])))
+    return {"voices": sorted(voices.values(), key=lambda v: -len(v["outlets"]))[:MAX_VOICES],
+            "unheard": unheard,
+            "leads": [{"lead": k, "outlets": v} for k, v in lead_groups.items()] if len(lead_groups) >= 2 else [],
+            "missing": [{k: m[k] for k in ("fact", "lacking", "carried_by")} for m in missing[:MAX_MISSING]],
+            "read": {"full": sum(any(x in full for x in g) for g in groups), "of": len(groups)}}
+
+
 def story_coverage(items, st, payload, answer, bodies, decoder=None):
     """The published form: per article (by item id) its traits, with what it led with and the shared
     facts it left out (salience); per story our own summary's traits, read the same way, the facts
@@ -307,8 +364,12 @@ def story_coverage(items, st, payload, answer, bodies, decoder=None):
         if len({source_of[x] for x in ids}) == 1 and len(groups) > 1:
             only.append({"fact": f["fact"], "outlets": list(dict.fromkeys(items[item_of[x]]["outlet"] for x in ids))})
     ours = by_id.get(0)
+    full = {aid for aid, i in item_of.items() if items[i].get("link") in bodies}
     return {"articles": articles,
-            "digest": {"claims": [c["text"] for c in own_contested(ours)], "loaded": ours["loaded"]} | sal.get(0, {}) | lean.get(0, {})
+            **for_readers(answer, groups, {aid: items[i]["outlet"] for aid, i in item_of.items()}, full, outlets),
+            "digest": {"claims": [c["text"] for c in own_contested(ours)], "loaded": ours["loaded"],
+                       "ours": [{"text": c["text"], "holder": c.get("holder", "")} for c in own_contested(ours)]}
+                      | sal.get(0, {}) | lean.get(0, {})
             if ours else None,
             "only": only,
             "same": [[items[item_of[x]]["outlet"] for x in g] for g in groups if len(g) > 1],

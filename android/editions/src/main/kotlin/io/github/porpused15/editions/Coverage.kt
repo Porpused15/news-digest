@@ -54,9 +54,37 @@ data class ArticleCoverage(
 @Serializable
 data class OnlyFact(val fact: String, val outlets: List<String> = emptyList())
 
+/** Someone quoted in the story: who they are, their stake in how it turns out, and who quoted them. */
+@Serializable
+data class Voice(
+    val name: String,
+    val role: String = "",
+    val stake: String = "other",
+    val outlets: List<String> = emptyList(),
+)
+
+@Serializable
+data class LeadGroup(val lead: String, val outlets: List<String> = emptyList())
+
+/** A fact a fully read article left out though two or more other sources carried it. */
+@Serializable
+data class MissingFact(
+    val fact: String,
+    val lacking: String,
+    @SerialName("carried_by") val carriedBy: List<String> = emptyList(),
+)
+
+/** A contested claim our summary made in its own voice, and whose position it is in the articles. */
+@Serializable
+data class OwnClaim(val text: String, val holder: String = "")
+
+@Serializable
+data class ReadCount(val full: Int = 0, val of: Int = 0)
+
 @Serializable
 data class DigestCoverage(
     val claims: List<String> = emptyList(),
+    val ours: List<OwnClaim> = emptyList(),
     val loaded: List<String> = emptyList(),
     @SerialName("lead_with") val leadWith: String? = null,
     @SerialName("lead_agree") val leadAgree: Int = 0,
@@ -98,28 +126,33 @@ data class StoryCoverage(
     val decoder: DecoderNote? = null,
     /** How the coverage as a whole leans, with the reading model's own lean taken off. */
     @SerialName("field_tilt") val fieldTilt: Map<String, Double>? = null,
+    val voices: List<Voice> = emptyList(),
+    /** The story's sides that no outlet quoted. */
+    val unheard: List<String> = emptyList(),
+    /** What each outlet put first; empty when they all put the same fact first. */
+    val leads: List<LeadGroup> = emptyList(),
+    val missing: List<MissingFact> = emptyList(),
+    val read: ReadCount? = null,
 )
 
-/** Under an article's link: what it did that others may not have. Nothing when there's nothing. */
+private fun stakeWord(stake: String) = when (stake) {
+    "party" -> "has a stake"
+    "authority" -> "official"
+    "expert" -> "independent expert"
+    "affected" -> "affected"
+    else -> null
+}
+
+/** Under an article's link: only what sets this article apart at a glance (its kind, a headline its
+ *  own text doesn't bear out, whose reporting it rests on, its lean next to the others). What goes
+ *  across the story (voices, leads, omissions) is in the block after the articles. */
 @Composable
 internal fun ArticleCoverageLines(c: ArticleCoverage) {
     val lines = buildList {
         if (c.kind != "news") add("" to c.kind.replaceFirstChar { it.uppercase() })
-        leadLine(c.leadWith, c.leadAgree, c.leadOf)?.let { add("Leads with: " to it) }
-        // A lead read leaves out most facts by length alone: only a body read's omissions mean anything.
-        if (c.read == "body" && c.leftOut.isNotEmpty()) add("Left out: " to c.leftOut.joinToString("; "))
-        if (c.read == "body" && c.sidesOf >= 2) {
-            add("Sides quoted: " to "${c.sidesQuoted} of ${c.sidesOf}" +
-                if (c.sidesNamed.isEmpty()) "" else " (${c.sidesNamed.joinToString(", ")})")
-        }
         if (c.read == "body" && c.headline != "supported") add("Headline: " to "${c.headline} by its own text")
         if (c.reliesOn.isNotEmpty()) add("Relies on: " to c.reliesOn.joinToString(", "))
         tiltLine(c.tiltRel)?.let { add("Leans, next to the other outlets: " to it) }
-        if (c.claims.isNotEmpty()) add("In its own voice: " to c.claims.joinToString("; "))
-        if (c.loaded.isNotEmpty()) add("Loaded words: " to c.loaded.joinToString(", "))
-        if (c.sources.isNotEmpty()) add("Sources: " to c.sources.joinToString(", ") { s ->
-            s.name + if (s.primary) "" else " (second-hand)" })
-        if (c.read != "body") add("" to "Read from the lead only")
     }
     if (lines.isEmpty()) return
     Column(Modifier.padding(top = 4.dp)) {
@@ -135,22 +168,37 @@ internal fun StoryCoverageBlock(c: StoryCoverage) {
             modifier = Modifier.padding(bottom = 4.dp))
         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
         Column(Modifier.padding(top = 8.dp)) {
-            c.same.forEach { Labelled("Same text: ", it.joinToString(" = ")) }
-            if (c.sides.isNotEmpty()) Labelled("Sides: ", c.sides.joinToString(" / "))
-            tiltLine(c.fieldTilt)?.let { Labelled("The coverage as a whole leans: ", it) }
-            if (c.only.isNotEmpty()) {
-                Labelled("Only one source has:", "")
-                c.only.forEach { f -> Labelled("", "• ${f.fact} (${f.outlets.joinToString(", ")})") }
-            }
-            c.digest?.let { d ->
-                val ours = buildList {
-                    if (d.claims.isNotEmpty()) add("in its own voice: " + d.claims.joinToString("; "))
-                    if (d.loaded.isNotEmpty()) add("loaded words: " + d.loaded.joinToString(", "))
+            // Who speaks, and who doesn't: the stake of each voice is what a reader needs to weigh it.
+            if (c.voices.isNotEmpty()) {
+                Labelled("Voices:", "")
+                c.voices.forEach { v ->
+                    val who = listOfNotNull(v.role.takeIf { it.isNotBlank() }, stakeWord(v.stake)).joinToString(", ")
+                    Labelled("", "• ${v.name}" + (if (who.isEmpty()) "" else " ($who)") + ": " + v.outlets.joinToString(", "))
                 }
-                Labelled("Our summary: ", if (ours.isEmpty()) "no unattributed views or loaded words found" else ours.joinToString("; "))
-                leadLine(d.leadWith, d.leadAgree, d.leadOf)?.let { Labelled("Our summary leads with: ", it) }
-                if (d.leftOut.isNotEmpty()) Labelled("Our summary left out: ", d.leftOut.joinToString("; "))
+            }
+            if (c.unheard.isNotEmpty()) Labelled("Not heard from: ", c.unheard.joinToString(", "))
+            if (c.leads.isNotEmpty()) {
+                Labelled("Led with:", "")
+                c.leads.forEach { g -> Labelled("", "• ${g.lead} (${g.outlets.joinToString(", ")})") }
+            }
+            if (c.missing.isNotEmpty()) {
+                Labelled("Left out:", "")
+                c.missing.forEach { m -> Labelled("", "• ${m.lacking} left out: ${m.fact} (carried by ${m.carriedBy.joinToString(", ")})") }
+            }
+            c.same.forEach { Labelled("Same text: ", it.joinToString(" = ")) }
+            tiltLine(c.fieldTilt)?.let { Labelled("The coverage as a whole leans: ", it) }
+            c.digest?.let { d ->
+                val stated = d.ours.ifEmpty { d.claims.map { OwnClaim(it) } }
+                if (stated.isNotEmpty()) {
+                    Labelled("Our summary stated as fact:", "")
+                    stated.forEach { o -> Labelled("", "• ${o.text}" + if (o.holder.isNotBlank()) " (${o.holder}'s position)" else "") }
+                }
+                if (d.loaded.isNotEmpty()) Labelled("Our summary's loaded words: ", d.loaded.joinToString(", "))
                 tiltLine(d.tiltRel)?.let { Labelled("Our summary leans, next to the outlets: ", it) }
+            }
+            c.read?.takeIf { it.of > 0 }?.let {
+                Text("Read in full: ${it.full} of ${it.of} sources; the rest from their feed's lead only.",
+                    style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 6.dp))
             }
             c.decoder?.let {
                 Text("Leans are counted from each outlet's choices (what it leads with, leaves out, quotes and " +
