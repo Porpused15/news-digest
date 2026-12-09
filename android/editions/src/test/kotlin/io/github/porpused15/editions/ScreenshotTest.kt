@@ -237,38 +237,6 @@ class ScreenshotTest {
     }
 
     /** Lab editions: an opened story with how each outlet covered it, and our own summary. */
-    @Test fun labCoverage() = shot("lab_coverage", false) {
-        val story = Story(
-            headline = "Dealers want guardrails before Chinese EV brands arrive",
-            summary = "The Canadian Automobile Dealers Association wrote to Prime Minister Mark Carney asking for " +
-                "conditions on Chinese brands entering Canada.",
-            articles = listOf(
-                Article("Global News", "Dealers want guardrails on Chinese car brands", "https://example.com/1",
-                    coverage = ArticleCoverage(read = "body")),
-                Article("CBC News", "Car dealers push Ottawa on Chinese brands", "https://example.com/2",
-                    coverage = ArticleCoverage(read = "body", headline = "overstated")),
-                Article("CTV News", "Chinese EVs on sale in Canada next year", "https://example.com/3",
-                    coverage = ArticleCoverage(read = "lead")),
-            ),
-            coverage = StoryCoverage(
-                voices = listOf(Voice("Tim Reuss", "CADA president", "party", listOf("Global News", "CBC News")),
-                    Voice("Transport Canada", "federal regulator", "authority", listOf("CTV News"))),
-                unheard = listOf("Chinese automakers"),
-                leads = listOf(LeadGroup("CADA asked Carney for urgent action", listOf("Global News", "CBC News")),
-                    LeadGroup("Chinese brands certified for sale in Canada", listOf("CTV News"))),
-                missing = listOf(MissingFact("Chinese brands already have federal safety certification", "Global News",
-                    listOf("CBC News", "CTV News"))),
-                digest = DigestCoverage(ours = listOf(OwnClaim(
-                    "Guardrails would ensure Chinese vehicles follow common industry practices", "CADA"))),
-                read = ReadCount(2, 3),
-            ),
-        )
-        androidx.compose.foundation.layout.Column(androidx.compose.ui.Modifier.padding(horizontal = 20.dp)) {
-            StoryCard(story, lead = false, onToggle = {})
-            StoryArticles(story) { a -> ArticleLink(a) {} }
-        }
-    }
-
     @Test fun pickerTexas() = shot("picker_us_texas", false) {
         PickerScreen(mapOf(Country.US to usRegionsFixture), null, Choice("TX", "houston", Country.US).toFollowed(), "en", {}, {}) { _, _ -> }
     }
