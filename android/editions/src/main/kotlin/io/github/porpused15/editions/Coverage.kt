@@ -79,6 +79,11 @@ data class DigestCoverage(
     @SerialName("tilt_rel") val tiltRel: Map<String, Double>? = null,
 )
 
+/** When the reader's own lean was measured (the mirror test) and the lean below which a tilt
+ *  can't be told from the reader. */
+@Serializable
+data class DecoderNote(val measured: String = "", val floor: Double = 0.0)
+
 /** Across the story: our own summary read the same way, facts only one source has, and outlets
  *  that ran the same text (one source under several names). */
 @Serializable
