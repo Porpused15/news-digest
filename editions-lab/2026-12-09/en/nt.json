@@ -1,0 +1,557 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "nt",
+ "name": "Northwest Territories",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Indigenous affairs",
+   "headline": "N.W.T. Supreme Court dismisses Gwich'in challenge over Inuvik airport contract",
+   "summary": "An N.W.T. Supreme Court judge dismissed the Gwich'in Tribal Council's challenge, allowing open public bidding to proceed on Inuvik's $42-million airport terminal replacement project. The judge ruled the council's 1992 land claim does not guarantee a negotiated contract on public airport land.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Samanntha Lee",
+     "title": "N.W.T. Supreme Court dismisses challenge over Inuvik airport terminal contract",
+     "link": "https://www.cbc.ca/news/canada/north/n-w-t-supreme-court-dismisses-challenge-over-inuvik-airport-terminal-contract-9.7453672?cmp=rss",
+     "angle": "Details the judge's ruling on the 1992 land claim and the project's cost.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/7161b133-d329-4a4a-9435-fe6e3c8546b7,1796781634158/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Court dismissed Gwich'in challenge; open bidding proceeds.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Justice Sheila MacPherson",
+        "primary": true,
+        "side": 0,
+        "role": "N.W.T. Supreme Court justice",
+        "stake": "authority"
+       },
+       {
+        "name": "Gwich'in Tribal Council",
+        "primary": true,
+        "side": 2,
+        "role": "Indigenous governing body",
+        "stake": "party"
+       },
+       {
+        "name": "Government of Northwest Territories",
+        "primary": true,
+        "side": 1,
+        "role": "territorial government",
+        "stake": "party"
+       },
+       {
+        "name": "Vince McKay",
+        "primary": true,
+        "side": 1,
+        "role": "N.W.T. Infrastructure Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Inuvialuit Development Corporation",
+        "primary": true,
+        "side": 0,
+        "role": "Indigenous business corporation",
+        "stake": "other"
+       },
+       {
+        "name": "Gwich'in Development Corporation",
+        "primary": true,
+        "side": 2,
+        "role": "Gwich'in business arm",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Northwest Territories",
+       "Gwich'in Tribal Council"
+      ],
+      "lead_with": "N.W.T. Supreme Court dismissed the Gwich'in Tribal Council's legal challenge.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Northwest Territories": 0.5,
+       "Gwich'in Tribal Council": -0.5
+      },
+      "tilt_rel": {
+       "Government of Northwest Territories": 0.5,
+       "Gwich'in Tribal Council": -0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "Gwich’in lose court challenge over Inuvik airport terminal tender",
+     "link": "https://cabinradio.ca/325968/news/beaufort-delta/inuvik/gwichin-lose-court-challenge-over-inuvik-airport-terminal-tender/",
+     "angle": "Focuses on the territorial government's decision to proceed with a public tender rather than contracting a Gwich'in firm directly.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Gwich'in lose court challenge over airport tender.",
+      "claims": [
+       "GTC argued the government's refusal to negotiate directly breached its modern treaty."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Justice Sheila MacPherson",
+        "primary": true,
+        "side": 0,
+        "role": "NWT Supreme Court justice",
+        "stake": "authority"
+       },
+       {
+        "name": "Gwich'in Tribal Council",
+        "primary": true,
+        "side": 2,
+        "role": "Indigenous governing body",
+        "stake": "party"
+       },
+       {
+        "name": "Government of Northwest Territories",
+        "primary": true,
+        "side": 1,
+        "role": "territorial government",
+        "stake": "party"
+       },
+       {
+        "name": "Gwich'in Development Corporation",
+        "primary": true,
+        "side": 2,
+        "role": "Gwich'in business arm",
+        "stake": "party"
+       },
+       {
+        "name": "Inuvialuit Development Corporation",
+        "primary": true,
+        "side": 0,
+        "role": "Indigenous business corporation",
+        "stake": "other"
+       },
+       {
+        "name": "Frederick Blake Jr.",
+        "primary": true,
+        "side": 2,
+        "role": "Gwich'in Grand Chief",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Northwest Territories",
+       "Gwich'in Tribal Council"
+      ],
+      "lead_with": "N.W.T. Supreme Court dismissed the Gwich'in Tribal Council's legal challenge.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Northwest Territories": 0,
+       "Gwich'in Tribal Council": 0
+      },
+      "tilt_rel": {
+       "Government of Northwest Territories": -0.5,
+       "Gwich'in Tribal Council": 0.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Justice Sheila MacPherson",
+      "role": "N.W.T. Supreme Court justice",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Cabin Radio"
+      ]
+     },
+     {
+      "name": "Gwich'in Tribal Council",
+      "role": "Indigenous governing body",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "Cabin Radio"
+      ]
+     },
+     {
+      "name": "Government of Northwest Territories",
+      "role": "territorial government",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Cabin Radio"
+      ]
+     },
+     {
+      "name": "Inuvialuit Development Corporation",
+      "role": "Indigenous business corporation",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Cabin Radio"
+      ]
+     },
+     {
+      "name": "Gwich'in Development Corporation",
+      "role": "Gwich'in business arm",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "Cabin Radio"
+      ]
+     },
+     {
+      "name": "Vince McKay",
+      "role": "N.W.T. Infrastructure Minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "N.W.T. Supreme Court dismissed the Gwich'in Tribal Council's legal challenge.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 18,
+     "left_out": [
+      "Justice Sheila MacPherson issued the written decision on Tuesday.",
+      "GTC argued the government should negotiate directly with Gwich'in Development Corporation.",
+      "GTC acknowledged the airport sits on territorial land, not Gwich'in settlement land.",
+      "GTC argued the territory still had to weigh the proposal against treaty goals and consult.",
+      "Land claim gives Gwich'in businesses first chance to negotiate on Gwich'in-owned land only.",
+      "Government was applying existing rules, not changing policies, so no consultation required.",
+      "In 2018, GDC and Inuvialuit Development Corporation formed Delta North Alliance.",
+      "2023 bid came in over budget; talks stalled and Gwich'in leadership pulled out.",
+      "In March 2024, GDC submitted a new proposal for a direct contract with Clark Builders.",
+      "Internal records showed the 2024 proposal was significantly higher than the allowable budget.",
+      "Inuvialuit Development Corporation told government it wanted to compete in public bidding.",
+      "MacPherson cited budget overrun, interest from another Indigenous organization, and seven years of delays.",
+      "Judge criticized Department of Infrastructure for leaving GDC's proposal unanswered for over a year.",
+      "Judge said clearer communication would have been more consistent with the treaty relationship.",
+      "Communication lapses did not invalidate the minister's decision."
+     ],
+     "tilt": {
+      "Government of Northwest Territories": -1.0,
+      "Gwich'in Tribal Council": 1.0
+     },
+     "tilt_rel": {
+      "Government of Northwest Territories": -1.25,
+      "Gwich'in Tribal Council": 1.25
+     }
+    },
+    "only": [
+     {
+      "fact": "MacPherson upheld Infrastructure Minister Vince McKay's July 2025 open-bidding decision.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Court granted a temporary hold on bidding in September 2025.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "1992 land claim agreement committed government to supporting Gwich'in economic self-sufficiency.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "On public land, territory follows standard northern hiring and business rules.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Honourable treatment duty does not supply obligations the parties chose not to include.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Inuvik's 1958 airport terminal flagged as outdated in 2017.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Delta North Alliance completed demolition work in 2020.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Judge rejected government's position that a disputed GTC election made communication difficult.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Project backed by $42 million in joint federal and territorial funding announced in 2021.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Project expected to take three years to build once a contract is awarded.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Gwich'in Grand Chief Frederick Blake Jr. was notified of public tender in July 2025.",
+      "outlets": [
+       "Cabin Radio"
+      ]
+     },
+     {
+      "fact": "Department of Infrastructure told GTC a number of parties were interested.",
+      "outlets": [
+       "Cabin Radio"
+      ]
+     },
+     {
+      "fact": "GTC took the issue to court a month after the July 2025 decision.",
+      "outlets": [
+       "Cabin Radio"
+      ]
+     },
+     {
+      "fact": "Airport is on commissioner's land, not Gwich'in settlement land.",
+      "outlets": [
+       "Cabin Radio"
+      ]
+     },
+     {
+      "fact": "Reading broader treaty objectives into the provision would undermine the certainty it was designed to provide.",
+      "outlets": [
+       "Cabin Radio"
+      ]
+     },
+     {
+      "fact": "Public tender is the default under territorial law.",
+      "outlets": [
+       "Cabin Radio"
+      ]
+     },
+     {
+      "fact": "Gwich'in election in August 2024 was itself contested in court.",
+      "outlets": [
+       "Cabin Radio"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government of Northwest Territories",
+     "Gwich'in Tribal Council"
+    ],
+    "field_tilt": {
+     "Gwich'in Tribal Council": -0.25,
+     "Government of Northwest Territories": 0.25
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Yellowknife advocates and labour leaders urge Senate to halt major projects bill",
+   "summary": "Advocates and Northern labour leaders in Yellowknife are urging the Senate to stop Ottawa's major projects bill, warning it threatens democratic oversight, environmental protections, Indigenous consultation and worker strike rights.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Samanntha Lee",
+     "title": "N.W.T. advocates, labour leaders push back against Ottawa's major projects bill",
+     "link": "https://www.cbc.ca/news/canada/north/n-w-t-advocates-labour-leaders-push-back-against-ottawa-s-major-projects-bill-9.7451951?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7437698,1796733810908/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C4240%2C2385%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "N.W.T. health minister sets nine-month deadline on health authority's future",
+   "summary": "Health Minister Denny Rodgers says he will decide within nine months how the N.W.T.'s health authority is run. For now, he says, placing it under his deputy minister \"makes sense.\"",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "Minister sets deadline to decide health authority’s future",
+     "link": "https://cabinradio.ca/325420/news/health/minister-sets-deadline-to-decide-health-authoritys-future/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "N.W.T. government hears community input on Mackenzie Valley Highway",
+   "summary": "Mike Auge, the N.W.T.'s director of strategic infrastructure, said community input on the Mackenzie Valley Highway project is critical so concerns can be addressed before they become major issues.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Niles Niemuth",
+     "title": "N.W.T. gov't hears from communities about Mackenzie Valley Highway project",
+     "link": "https://www.cbc.ca/news/canada/north/n-w-t-gov-t-hears-from-communities-about-mackenzie-valley-highway-project-9.7451426?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/b23cbe66-a103-4f3e-8b3d-bb54520537ce,1796673644640/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Ottawa publishes Northern Defence Infrastructure Roadmap with NWT spending timelines",
+   "summary": "Ottawa published a Northern Defence Infrastructure Roadmap that sets out its approach to NWT military spending and provides additional timeline detail.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "Northern defence ‘roadmap’ adds some timeline detail to NWT spending",
+     "link": "https://cabinradio.ca/325689/news/defence/northern-defence-roadmap-adds-some-timeline-detail-to-nwt-spending/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Yellowknife lowers proposed property tax hike ahead of budget vote",
+   "summary": "The City of Yellowknife has lowered its proposed property tax increase. Budget deliberations are scheduled to run until Thursday, with a final vote expected next week.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sarah St-Pierre",
+     "title": "City of Yellowknife lowers proposed property tax hike ahead of budget vote",
+     "link": "https://www.cbc.ca/news/canada/north/city-of-yellowknife-lowers-proposed-property-tax-hike-ahead-of-budget-vote-9.7452222?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f6953e2b-cb39-486f-9f56-8fdd3101ea25,1796734773639/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C300%2C5760%2C3240%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Indigenous affairs",
+   "headline": "Yellowknives Dene First Nation seeks AFN support for Bathurst caribou protected area",
+   "summary": "The Yellowknives Dene First Nation is asking the Assembly of First Nations to back its plan for a protected area related to Bathurst caribou.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Natasha Bulowski",
+     "title": "YKDFN asks AFN for support over Bathurst caribou protected area",
+     "link": "https://cabinradio.ca/325370/news/environment/wildlife/ykdfn-asks-afn-for-support-over-bathurst-caribou-protected-area/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Indigenous affairs",
+   "headline": "133-year-old caribou skin lodge returns to Behchokǫ̀ after more than a century",
+   "summary": "An original Tłı̨chǫ caribou skin lodge returned to Behchokǫ̀ for a one-day visit during the Tłı̨chǫ Research Expo last week. Elders, youth and descendants of the lodge's original owner gathered at the Kǫ̀ Gocho Sportsplex to welcome the artifact home.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Kaila Jefferd-Moore",
+     "title": "‘Living testament of survival:' 133-year-old caribou skin lodge returns to Behchokǫ̀, N.W.T.",
+     "link": "https://www.cbc.ca/news/canada/north/living-testament-of-survival-133-year-old-caribou-skin-lodge-returns-to-behchoko-n-w-t-9.7453123?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d08b7ef6-95de-4fdd-a2ed-833b2a2b732a,1796762235926/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "N.W.T. RCMP warn of scam calls spoofing non-emergency numbers",
+   "summary": "Police in the N.W.T. say \"concerned citizens across Canada\" are receiving scam calls from people spoofing the territory's RCMP non-emergency phone numbers.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "NWT RCMP say scammers are spoofing their phone numbers",
+     "link": "https://cabinradio.ca/325911/news/justice/crime/nwt-rcmp-say-scammers-are-spoofing-their-phone-numbers/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

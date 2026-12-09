@@ -1,0 +1,1831 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "montreal",
+ "name": "Greater Montréal, Montérégie, Laval, Lanaudière & Laurentides",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "Former Montreal police officers request jury trial in racism case",
+   "summary": "Zachary Belzil and Vincent Routhier, two former Montreal police officers fired last month and criminally charged in connection with allegations of racism and misconduct at the 39th division, have formally appeared in court and requested a trial by judge and jury. Belzil faces assault and breach of trust charges, plus an additional charge of criminal harassment. No trial date has been set.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Erika Morris",
+     "title": "Former Montreal police officers ask for trial by jury following racism allegations, assault charges",
+     "link": "https://www.cbc.ca/news/canada/montreal/station-39-montreal-police-officers-racism-9.7452187?cmp=rss",
+     "angle": "Details the specific charges against each officer, including the additional harassment charge against Belzil.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/54884a17-af7a-4d57-8630-4580d698f388,1793374084968/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C238%2C4566%2C2568%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Officers request jury trial after racism allegations",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Charles Levasseur",
+        "primary": true,
+        "side": 1,
+        "role": "defence lawyer for Belzil",
+        "stake": "party"
+       },
+       {
+        "name": "William Roy",
+        "primary": true,
+        "side": 1,
+        "role": "defence lawyer for Routhier",
+        "stake": "party"
+       },
+       {
+        "name": "Patrick Cardinal",
+        "primary": true,
+        "side": 3,
+        "role": "Crown prosecutor",
+        "stake": "party"
+       },
+       {
+        "name": "Fady Dagher",
+        "primary": true,
+        "side": 2,
+        "role": "Montreal police chief",
+        "stake": "party"
+       },
+       {
+        "name": "affidavits",
+        "primary": true,
+        "side": 2,
+        "role": "police search-warrant affidavits",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Belzil and Routhier (defence)",
+       "Montreal police service",
+       "Quebec Crown prosecution"
+      ],
+      "lead_with": "Both formally appeared in court and requested a trial by judge and jury.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [],
+      "tilt": {
+       "Zachary Belzil and Vincent Routhier": 0,
+       "Service de police de la Ville de Montréal": 0,
+       "Directeur des poursuites criminelles et pénales du Québec": 0
+      },
+      "tilt_rel": {
+       "Zachary Belzil and Vincent Routhier": 0.0,
+       "Service de police de la Ville de Montréal": 0.0,
+       "Directeur des poursuites criminelles et pénales du Québec": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "PDQ 39 : les deux ex-policiers du SPVM demandent un procès devant jury",
+     "link": "https://ici.radio-canada.ca/article/info/2305803/spvm-pdq39-comparution-policiers",
+     "angle": "French-language coverage noting both officers were fired following professional misconduct allegations.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/poste-quartier-39-spvm-montreal-nord.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Two ex-officers request jury trial",
+      "claims": [
+       "Quebec solidaire wants a public inquiry into police racism."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Charles Levasseur",
+        "primary": true,
+        "side": 1,
+        "role": "defence lawyer",
+        "stake": "party"
+       },
+       {
+        "name": "Patrick Cardinal",
+        "primary": true,
+        "side": 3,
+        "role": "Crown prosecutor",
+        "stake": "party"
+       },
+       {
+        "name": "Quebec solidaire",
+        "primary": true,
+        "side": 0,
+        "role": "opposition party",
+        "stake": "party"
+       },
+       {
+        "name": "Roxane Milot",
+        "primary": true,
+        "side": 0,
+        "role": "Quebec solidaire MP",
+        "stake": "party"
+       },
+       {
+        "name": "Alix Adrien",
+        "primary": true,
+        "side": 0,
+        "role": "Sommet Jeunes Afro vice-president",
+        "stake": "other"
+       },
+       {
+        "name": "Guy Lapointe",
+        "primary": true,
+        "side": 0,
+        "role": "interior security minister",
+        "stake": "party"
+       },
+       {
+        "name": "Éric Duhaime",
+        "primary": true,
+        "side": 0,
+        "role": "Conservative Party leader",
+        "stake": "party"
+       },
+       {
+        "name": "SPVQ inquiry report",
+        "primary": true,
+        "side": 0,
+        "role": "independent inquiry report",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Belzil and Routhier (defence)",
+       "Quebec Crown prosecution"
+      ],
+      "lead_with": "Both formally appeared in court and requested a trial by judge and jury.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 5,
+      "left_out": [
+       "No trial date has been set."
+      ],
+      "tilt": {
+       "Zachary Belzil and Vincent Routhier": 0,
+       "Service de police de la Ville de Montréal": -0.67,
+       "Directeur des poursuites criminelles et pénales du Québec": 0
+      },
+      "tilt_rel": {
+       "Zachary Belzil and Vincent Routhier": 0.4,
+       "Service de police de la Ville de Montréal": -0.8,
+       "Directeur des poursuites criminelles et pénales du Québec": 0.4
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Les policiers du poste 39 accusés demandent un procès devant jury",
+     "link": "https://www.journaldequebec.com/2026/12/08/les-policiers-du-poste-39-accuses-demandent-un-proces-devant-jury",
+     "angle": "Reports the allegations of an 'arrest competition' in which citizens had hair ripped out.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/478214_26606944ce3ca6-9b36-46bc-b608-6214f9dde1f4_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=4032&h=3024&width=1440",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Officers accused of hair-pulling request jury trial",
+      "claims": [
+       "Officers are accused of pulling citizens' hair in an 'arrest competition'."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Both formally appeared in court and requested a trial by judge and jury.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 5,
+      "left_out": [
+       "Belzil and Routhier are former Montreal police officers fired last month.",
+       "Both were criminally charged over alleged racism and misconduct at the 39th division.",
+       "Belzil faces assault, breach of trust and criminal harassment charges.",
+       "No trial date has been set."
+      ],
+      "tilt": {
+       "Zachary Belzil and Vincent Routhier": 0,
+       "Service de police de la Ville de Montréal": 0.67,
+       "Directeur des poursuites criminelles et pénales du Québec": 0
+      },
+      "tilt_rel": {
+       "Zachary Belzil and Vincent Routhier": -0.4,
+       "Service de police de la Ville de Montréal": 0.8,
+       "Directeur des poursuites criminelles et pénales du Québec": -0.4
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Former Montreal police officers facing criminal charges ask for jury trial",
+     "link": "https://www.ctvnews.ca/montreal/on-patrol/article/former-montreal-police-officers-to-appear-in-court-after-allegations-of-racism/",
+     "angle": "Context on how the allegations have rocked the Montreal police force more broadly.",
+     "also_in": [
+      "Global News"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/FEVYDZMVF6XXQ2HO4IMSQOEVPY.jpg?auth=461f9ae6162de4530c4953e1f3a10e18600b5c5b8d5468845d0c325c65867509&smart=true&width=1034&height=1400",
+     "image_credit": "HO",
+     "coverage": {
+      "kind": "news",
+      "lead": "Officers facing charges ask for jury trial",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Both formally appeared in court and requested a trial by judge and jury.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 5,
+      "left_out": [
+       "Belzil and Routhier are former Montreal police officers fired last month.",
+       "Belzil faces assault, breach of trust and criminal harassment charges.",
+       "No trial date has been set."
+      ],
+      "tilt": {
+       "Zachary Belzil and Vincent Routhier": 0,
+       "Service de police de la Ville de Montréal": 0,
+       "Directeur des poursuites criminelles et pénales du Québec": 0
+      },
+      "tilt_rel": {
+       "Zachary Belzil and Vincent Routhier": 0.0,
+       "Service de police de la Ville de Montréal": 0.0,
+       "Directeur des poursuites criminelles et pénales du Québec": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Erika Morris",
+     "title": "Former Montreal police officers ask for jury trial over allegations of racism and misconduct",
+     "link": "https://www.theglobeandmail.com/canada/article-former-montreal-police-officers-racism-misconduct/",
+     "angle": "Provides the officers' ages and confirms both were fired and charged last month.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/OHPXTEDGWNDBLMSY2L2Q4HYLX4.JPG?auth=1c12821afdbaad7d85189f2e3dae3b6e51d5c07c5e4d8395ace40fc3e645da46&smart=true&width=2808&height=1872",
+     "image_credit": "Christopher Katsarov",
+     "coverage": {
+      "kind": "news",
+      "lead": "Officers ask for jury trial over racism allegations",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Both formally appeared in court and requested a trial by judge and jury.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 5,
+      "left_out": [
+       "Belzil faces assault, breach of trust and criminal harassment charges.",
+       "No trial date has been set."
+      ],
+      "tilt": {
+       "Zachary Belzil and Vincent Routhier": 0,
+       "Service de police de la Ville de Montréal": 0,
+       "Directeur des poursuites criminelles et pénales du Québec": 0
+      },
+      "tilt_rel": {
+       "Zachary Belzil and Vincent Routhier": 0.0,
+       "Service de police de la Ville de Montréal": 0.0,
+       "Directeur des poursuites criminelles et pénales du Québec": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Former montreal police officers to appear in court after allegations of racism",
+     "link": "https://www.thestar.com/news/canada/quebec/former-montreal-police-officers-to-appear-in-court-after-allegations-of-racism/article_26d30783-400b-5537-a878-36e44e62c5c2.html",
+     "angle": "Brief summary of the court appearance.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Officers to appear in court after racism allegations",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Charles Levasseur",
+        "primary": true,
+        "side": 1,
+        "role": "defence lawyer for Belzil",
+        "stake": "party"
+       },
+       {
+        "name": "William Roy",
+        "primary": true,
+        "side": 1,
+        "role": "defence lawyer for Routhier",
+        "stake": "party"
+       },
+       {
+        "name": "Patrick Cardinal",
+        "primary": true,
+        "side": 3,
+        "role": "Crown prosecutor",
+        "stake": "party"
+       },
+       {
+        "name": "Fady Dagher",
+        "primary": true,
+        "side": 2,
+        "role": "Montreal police chief",
+        "stake": "party"
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0,
+        "role": "wire service",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Belzil and Routhier (defence)",
+       "Montreal police service",
+       "Quebec Crown prosecution"
+      ],
+      "lead_with": "Both formally appeared in court and requested a trial by judge and jury.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [],
+      "tilt": {
+       "Zachary Belzil and Vincent Routhier": 0,
+       "Service de police de la Ville de Montréal": 0,
+       "Directeur des poursuites criminelles et pénales du Québec": 0
+      },
+      "tilt_rel": {
+       "Zachary Belzil and Vincent Routhier": 0.0,
+       "Service de police de la Ville de Montréal": 0.0,
+       "Directeur des poursuites criminelles et pénales du Québec": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Charles Levasseur",
+      "role": "defence lawyer for Belzil",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Patrick Cardinal",
+      "role": "Crown prosecutor",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "William Roy",
+      "role": "defence lawyer for Routhier",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Fady Dagher",
+      "role": "Montreal police chief",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "affidavits",
+      "role": "police search-warrant affidavits",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Quebec solidaire",
+      "role": "opposition party",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [
+     {
+      "fact": "No trial date has been set.",
+      "lacking": "Radio-Canada",
+      "carried_by": [
+       "CBC News",
+       "Toronto Star"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Both formally appeared in court and requested a trial by judge and jury.",
+     "lead_agree": 6,
+     "lead_of": 6,
+     "shared": 5,
+     "left_out": [],
+     "tilt": {
+      "Zachary Belzil and Vincent Routhier": 0,
+      "Service de police de la Ville de Montréal": 0,
+      "Directeur des poursuites criminelles et pénales du Québec": 0
+     },
+     "tilt_rel": {
+      "Zachary Belzil and Vincent Routhier": 0.0,
+      "Service de police de la Ville de Montréal": 0.0,
+      "Directeur des poursuites criminelles et pénales du Québec": 0.0
+     }
+    },
+    "only": [],
+    "same": [],
+    "sides": [
+     "Belzil and Routhier (defence)",
+     "Montreal police service",
+     "Quebec Crown prosecution"
+    ],
+    "field_tilt": null,
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Laval keeps property taxes at 4.3 per cent for 2027",
+   "summary": "The City of Laval is keeping its property taxes steady at 4.3 per cent in its 2027 budget, the same rate as the previous year.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Rachel Lau",
+     "title": "Laval keeps property taxes at 4.3 per cent for 2027",
+     "link": "https://www.ctvnews.ca/montreal/article/laval-keeps-property-taxes-at-43-per-cent-for-2027/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/C77JSWEVPBHT3PUNXJJTSSQL5A.JPG?auth=e6268a7bf4dd9f63440397816e2843763085398c779928579946b3e861021d27&smart=true&width=8566&height=5631",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "NDP sweeps Montreal byelections with two new MPs",
+   "summary": "The NDP won both Montreal byelections, electing Nimâ Machouf in Laurier—Sainte-Marie and Pierre Céré in a second riding. Machouf, who defeated Liberal Guy Cormier, says her priorities include the environment and homelessness.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Explainer: How the NDP pulled off a double victory in Montreal byelections",
+     "link": "https://montrealgazette.com/news/canada/canadian-politics/explainer-how-the-ndp-pulled-off-a-double-victory-in-montreal-byelections/",
+     "angle": "Explainer on how the NDP managed to win both Montreal byelections.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1208-city-byelections-6740_306692109-1.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "NDP double victory defied expectations",
+      "claims": [
+       "NDP was written off by many as a declining force in Quebec",
+       "Two byelection victories breathed new life into the NDP"
+      ],
+      "loaded": [
+       "stunned",
+       "major upset",
+       "breathed new life",
+       "fortress"
+      ],
+      "sources": [
+       {
+        "name": "Nimâ Machouf",
+        "primary": true,
+        "side": 1,
+        "role": "newly elected NDP MP",
+        "stake": "party"
+       },
+       {
+        "name": "Guy Cormier",
+        "primary": true,
+        "side": 2,
+        "role": "Liberal candidate, ex-Desjardins CEO",
+        "stake": "party"
+       },
+       {
+        "name": "David MacFarquhar",
+        "primary": true,
+        "side": 1,
+        "role": "NDP campaign volunteer",
+        "stake": "other"
+       },
+       {
+        "name": "Avi Lewis",
+        "primary": true,
+        "side": 1,
+        "role": "NDP leader",
+        "stake": "party"
+       },
+       {
+        "name": "Fidel Fuentes",
+        "primary": true,
+        "side": 0,
+        "role": "Montreal resident and voter",
+        "stake": "affected"
+       },
+       {
+        "name": "Théo Certain",
+        "primary": true,
+        "side": 0,
+        "role": "Montreal resident",
+        "stake": "affected"
+       },
+       {
+        "name": "Justine Lepage-Roy",
+        "primary": true,
+        "side": 0,
+        "role": "Montreal resident",
+        "stake": "affected"
+       },
+       {
+        "name": "Jean-Marc Léger",
+        "primary": true,
+        "side": 0,
+        "role": "pollster",
+        "stake": "expert"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "New Democratic Party",
+       "Liberal Party"
+      ],
+      "lead_with": "NDP won both Montreal byelections",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "New Democratic Party of Canada": 3.0,
+       "Liberal Party of Canada": -2.0,
+       "Government of Canada": -0.86
+      },
+      "tilt_rel": {
+       "New Democratic Party of Canada": 2.67,
+       "Liberal Party of Canada": -1.83,
+       "Government of Canada": -0.83
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Who are Nimâ Machouf and Pierre Céré, the MPs behind the NDP’s Montreal sweep?",
+     "link": "https://montrealgazette.com/news/meet-the-two-new-montreal-ndp-mps-you-might-not-have-heard-of/",
+     "angle": "Profiles the two new MPs, Nimâ Machouf and Pierre Céré.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1208-city-byelections-6889_306692103.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Profiles of the two new NDP MPs",
+      "claims": [
+       "Montreal voters still prepared to cast ballots well left of centre",
+       "Liberal government described as immensely popular",
+       "Decade-long drift to the right in Quebec politics",
+       "Boulerice's jump to QS raised questions about federalism"
+      ],
+      "loaded": [
+       "upended conventional wisdom",
+       "immensely popular",
+       "fourth time lucky"
+      ],
+      "sources": [
+       {
+        "name": "Nimâ Machouf",
+        "primary": true,
+        "side": 1,
+        "role": "newly elected NDP MP",
+        "stake": "party"
+       },
+       {
+        "name": "Pierre Céré",
+        "primary": true,
+        "side": 1,
+        "role": "newly elected NDP MP",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "New Democratic Party"
+      ],
+      "lead_with": "NDP won both Montreal byelections",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "New Democratic Party of Canada": 2.0,
+       "Liberal Party of Canada": -1.0,
+       "Government of Canada": -0.86
+      },
+      "tilt_rel": {
+       "New Democratic Party of Canada": 1.17,
+       "Liberal Party of Canada": -0.33,
+       "Government of Canada": -0.83
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "De l'environnement à l'itinérance : les priorités de Nimâ Machouf, du NPD",
+     "link": "https://ici.radio-canada.ca/videos/1-10830806/environnement-a-itinerance-priorites-nima-machouf-npd",
+     "angle": "Machouf discusses her victory over Liberal Guy Cormier and outlines her policy priorities.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nima-machouf-pierre-cere-npd-victoire.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Machouf's priorities after byelection victory",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Nimâ Machouf",
+        "primary": true,
+        "side": 1,
+        "role": "newly elected NDP MP",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "New Democratic Party"
+      ],
+      "lead_with": "Machouf's priorities include environment and homelessness",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 8,
+      "left_out": [
+       "NDP won both Montreal byelections",
+       "Pierre Céré elected in Rosemont—La Petite-Patrie",
+       "NDP held Rosemont—La Petite-Patrie",
+       "Machouf ran fourth campaign in the riding",
+       "Cormier was ex-Desjardins CEO",
+       "Rosemont byelection opened after Boulerice ran provincially for QS"
+      ],
+      "tilt": {
+       "New Democratic Party of Canada": -1.33,
+       "Liberal Party of Canada": 0.67,
+       "Government of Canada": 0.81
+      },
+      "tilt_rel": {
+       "New Democratic Party of Canada": -3.83,
+       "Liberal Party of Canada": 2.17,
+       "Government of Canada": 1.67
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Nimâ Machouf",
+      "role": "newly elected NDP MP",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Montreal Gazette",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Guy Cormier",
+      "role": "Liberal candidate, ex-Desjardins CEO",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "name": "David MacFarquhar",
+      "role": "NDP campaign volunteer",
+      "stake": "other",
+      "side": 1,
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "name": "Avi Lewis",
+      "role": "NDP leader",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "name": "Fidel Fuentes",
+      "role": "Montreal resident and voter",
+      "stake": "affected",
+      "side": 0,
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "name": "Théo Certain",
+      "role": "Montreal resident",
+      "stake": "affected",
+      "side": 0,
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     }
+    ],
+    "unheard": [
+     "Government of Canada"
+    ],
+    "leads": [
+     {
+      "lead": "NDP won both Montreal byelections",
+      "outlets": [
+       "Montreal Gazette",
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "lead": "Machouf's priorities include environment and homelessness",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 3
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "NDP won both Montreal byelections",
+     "lead_agree": 2,
+     "lead_of": 3,
+     "shared": 8,
+     "left_out": [
+      "NDP held Rosemont—La Petite-Patrie",
+      "Machouf ran fourth campaign in the riding",
+      "Cormier was ex-Desjardins CEO",
+      "Rosemont byelection opened after Boulerice ran provincially for QS"
+     ],
+     "tilt": {
+      "New Democratic Party of Canada": 0,
+      "Liberal Party of Canada": 0,
+      "Government of Canada": 0
+     },
+     "tilt_rel": {
+      "New Democratic Party of Canada": -1.22,
+      "Liberal Party of Canada": 0.78,
+      "Government of Canada": 0.44
+     }
+    },
+    "only": [
+     {
+      "fact": "Machouf's priorities include environment and homelessness",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "NDP seen by many as a declining force in Quebec",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "NDP scored upset over Liberals in Laurier—Sainte-Marie",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Liberal insiders and polling experts expected easy Liberal win in Laurier",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "NDP insiders said the result wasn't a shock",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Byelection triggered by Steven Guilbeault's resignation over climate policy disagreements",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Guilbeault was environment minister under Trudeau",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "NDP built campaign on Guilbeault's resignation",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Liberals plan pipeline, axe emission caps, override environmental regulations",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Cormier said climate change no longer primary driver for voters",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "NDP vote share in Laurier surged from 18.8% to 42.6%",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Liberal support in Laurier dropped from 52.1% to 36.1%",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Avi Lewis elected NDP leader in March",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Lewis devoted significant energy to both Montreal races",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "NDP competing in six byelections across Canada",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "NDP chose to focus limited resources on Montreal ridings",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Bill C-39 gives cabinet ability to overrule environmental regulations",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Bill C-39 allows cabinet to intervene in some labour disputes",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Machouf beat Cormier by margin of 1,800 votes",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Machouf is a 61-year-old epidemiologist",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Machouf sought the riding in 2019, 2021, and 2025 general elections",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Machouf born in France, of Iranian origin, fled to Montreal in 1983",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Machouf teaches at Université de Montréal School of Public Health",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Machouf spent eight years on board of Médecins du Monde",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Machouf joined Gaza flotilla in October 2025, deported by Israel",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Céré is a 67-year-old longtime activist for rights of the unemployed",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Céré ran unsuccessfully as PQ candidate in 2014, bid for PQ leadership in 2015",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "NDP held Rosemont since 2011",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Decade-long drift to the right in Quebec politics",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Liberal government described as immensely popular in Ottawa",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Pollster Léger called NDP victory 'a big surprise'",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Léger said Guilbeault's departure was under-evaluated by analysts",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "NDP victories overlap with QS Montreal footprint",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "NDP benefitted from QS's existing electoral machine",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Léger called results 'a warning to Mark Carney'",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "fact": "Machouf's spouse is QS co-founder Amir Khadir",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "New Democratic Party",
+     "Liberal Party",
+     "Government of Canada"
+    ],
+    "field_tilt": {
+     "Liberal Party of Canada": -0.78,
+     "New Democratic Party of Canada": 1.22,
+     "Government of Canada": -0.3
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Luc Brodeur-Jourdain loses by-election in Montérégie",
+   "summary": "Luc Brodeur-Jourdain, a former Alouettes player, has lost a by-election in the Saint-Hyacinthe-Bagot-Acton riding. He finished third in the vote in his political debut.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Élections partielles en Montérégie : Luc Brodeur-Jourdain perd à ses débuts en politique",
+     "link": "https://www.journaldequebec.com/2026/12/08/elections-partielles-en-monteregie--luc-brodeur-jourdain-perd-a-ses-debuts-en-politique",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/ce155250-d187-11f1-9fa4-6f723fde6884_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=0&h=0&width=1440",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Minister extends hand to Crabtree on yellow water",
+   "summary": "Residents are drinking yellow water, but the city does not have the means to solve their problem before 2034. Radio-Canada says the Municipal Affairs minister is extending a hand to Crabtree.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Eau jaune : le ministre des Affaires municipales tend la main à Crabtree",
+     "link": "https://ici.radio-canada.ca/article/info/2305986/crabtree-eau-jaune-infrastructures-nicolas-girard",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nicolas-girard-95050.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Hampstead mayor defends Israeli flag at city hall",
+   "summary": "The mayor of Hampstead is defending the presence of the Israeli flag at city hall, after residents had already voted against it in November.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le maire d’Hampstead justifie la présence du drapeau israélien à la mairie",
+     "link": "https://ici.radio-canada.ca/article/info/2306037/maire-hampstead-drapeau-israel",
+     "angle": "French-language report on reactions from residents of Hampstead.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeremy-levi.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mayor justifies Israeli flag presence at town hall",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jeremy Levi",
+        "primary": true,
+        "side": 1,
+        "role": "Hampstead mayor",
+        "stake": "party"
+       },
+       {
+        "name": "Hampstead resident",
+        "primary": true,
+        "side": 2,
+        "role": "town resident",
+        "stake": "party"
+       },
+       {
+        "name": "Statistics Canada",
+        "primary": true,
+        "side": 0,
+        "role": "federal statistics agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Federal census 2021",
+        "primary": true,
+        "side": 0,
+        "role": "census data",
+        "stake": "authority"
+       },
+       {
+        "name": "Ordre des comptables professionnels agréés du Québec",
+        "primary": true,
+        "side": 3,
+        "role": "professional disciplinary body",
+        "stake": "party"
+       },
+       {
+        "name": "Gaza Health Ministry",
+        "primary": true,
+        "side": 0,
+        "role": "Hamas-run government ministry",
+        "stake": "other"
+       },
+       {
+        "name": "United Nations",
+        "primary": false,
+        "side": 0,
+        "role": "international body",
+        "stake": "other"
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0,
+        "role": "news agency",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Hampstead Mayor Jeremy Levi",
+       "Hampstead residents opposing the flag",
+       "Quebec Order of Professional Accountants"
+      ],
+      "lead_with": "Hampstead mayor Jeremy Levi defends Israeli flag at city hall.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Jeremy Levi": 0.67,
+       "Hampstead residents": 0,
+       "Ordre des comptables professionnels agréés du Québec": 0
+      },
+      "tilt_rel": {
+       "Jeremy Levi": 0.0,
+       "Hampstead residents": 0.0,
+       "Ordre des comptables professionnels agréés du Québec": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Montreal area mayor explains why city is flying an israeli flag outside town hall",
+     "link": "https://www.thestar.com/news/canada/montreal-area-mayor-explains-why-city-is-flying-an-israeli-flag-outside-town-hall/article_b1486743-154e-5689-8d61-fda0f0c120a5.html",
+     "angle": "Toronto Star angle on the mayor's explanations.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mayor explains why city flies Israeli flag",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jeremy Levi",
+        "primary": true,
+        "side": 1,
+        "role": "Hampstead mayor",
+        "stake": "party"
+       },
+       {
+        "name": "Hampstead resident",
+        "primary": true,
+        "side": 2,
+        "role": "town resident",
+        "stake": "party"
+       },
+       {
+        "name": "Statistics Canada",
+        "primary": true,
+        "side": 0,
+        "role": "federal statistics agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Federal census 2021",
+        "primary": true,
+        "side": 0,
+        "role": "census data",
+        "stake": "authority"
+       },
+       {
+        "name": "Ordre des comptables professionnels agréés du Québec",
+        "primary": true,
+        "side": 3,
+        "role": "professional disciplinary body",
+        "stake": "party"
+       },
+       {
+        "name": "Gaza Health Ministry",
+        "primary": true,
+        "side": 0,
+        "role": "Hamas-run government ministry",
+        "stake": "other"
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0,
+        "role": "news agency",
+        "stake": "other"
+       },
+       {
+        "name": "Recording of Nov. 2 council meeting",
+        "primary": true,
+        "side": 0,
+        "role": "meeting recording",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Hampstead Mayor Jeremy Levi",
+       "Hampstead residents opposing the flag",
+       "Quebec Order of Professional Accountants"
+      ],
+      "lead_with": "Hampstead mayor Jeremy Levi defends Israeli flag at city hall.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Jeremy Levi": 0.67,
+       "Hampstead residents": 0,
+       "Ordre des comptables professionnels agréés du Québec": 0
+      },
+      "tilt_rel": {
+       "Jeremy Levi": 0.0,
+       "Hampstead residents": 0.0,
+       "Ordre des comptables professionnels agréés du Québec": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Jeremy Levi",
+      "role": "Hampstead mayor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Hampstead resident",
+      "role": "town resident",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Statistics Canada",
+      "role": "federal statistics agency",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Federal census 2021",
+      "role": "census data",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Ordre des comptables professionnels agréés du Québec",
+      "role": "professional disciplinary body",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "Radio-Canada",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Gaza Health Ministry",
+      "role": "Hamas-run government ministry",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada",
+       "Toronto Star"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Hampstead mayor Jeremy Levi defends Israeli flag at city hall.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 24,
+     "left_out": [
+      "Levi said the flag was to reassure local residents.",
+      "A resident opposed the flag, saying it did not promote unity.",
+      "Levi was fined by his professional order for anti-Palestine comments.",
+      "Levi said he wants to support the local community's wishes.",
+      "Levi described residents hiding Jewish symbols out of fear.",
+      "Hampstead has over 7,000 residents, more than half Jewish.",
+      "Hate crimes against Jews were 71% of religious hate crimes in 2025.",
+      "Hate crimes against Jews rose 82% in 2023.",
+      "Jewish people are about 1% of Canada's population.",
+      "The Israeli flag was set on fire in late August 2025.",
+      "A man was charged with inciting hate and hate-motivated vandalism.",
+      "Levi said the flag supports the Jewish community, not Israel's government.",
+      "Levi's remarks drew applause from residents at the meeting.",
+      "Levi declined a Canadian Press interview request.",
+      "Hamas-led militants killed ~1,200 and took 251 hostages on Oct. 7, 2023.",
+      "Gaza war has killed over 74,800 per Gaza Health Ministry.",
+      "Levi fined $30,000 by accountants' disciplinary council on Nov. 3.",
+      "Complaint cited 25 social media posts by Levi about Palestine.",
+      "Levi called Palestine supporters 'terrorist sympathizers' or 'pro-Hamas mob.'",
+      "Levi wrote Israel must 'strike first and strike hard' in Aug. 2024.",
+      "Levi encouraged Israel to launch pre-emptive strikes on Iran.",
+      "Council said Levi called for extermination of civilians in Palestine and Iran."
+     ],
+     "tilt": {
+      "Jeremy Levi": -3.33,
+      "Hampstead residents": 4.67,
+      "Ordre des comptables professionnels agréés du Québec": -1.33
+     },
+     "tilt_rel": {
+      "Jeremy Levi": -4.0,
+      "Hampstead residents": 5.0,
+      "Ordre des comptables professionnels agréés du Québec": -1.0
+     }
+    },
+    "only": [
+     {
+      "fact": "Levi expressed regret but said comments were part of public office duties.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Municipal government agreed to pay Levi's legal fees.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Hampstead Mayor Jeremy Levi",
+     "Hampstead residents opposing the flag",
+     "Quebec Order of Professional Accountants"
+    ],
+    "field_tilt": {
+     "Jeremy Levi": 0.67
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Street sections revived near former Radio-Canada tower",
+   "summary": "The Quartier des lumières project is bringing back to life streets demolished in the 1960s near the former Radio-Canada tower.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des tronçons de rue disparus renaissent près de l’ancienne tour de Radio-Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2305993/rues-quartier-lumieres-radio-canada-tour-gauchetiere",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/radio-canada-rues-gauchetiere-montreal-quartier-lumieres.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Charm offensive to expand contested landfill in Saint-Thomas",
+   "summary": "The company EBI is seeking social acceptance for the expansion of its landfill site in Saint-Thomas, in Lanaudière.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Opération charme pour agrandir un dépotoir contesté dans Lanaudière",
+     "link": "https://ici.radio-canada.ca/article/info/2305104/ebi-saint-thomas-rive-nord-enfouissement-depotoir",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/rencontre-citoyenne-a-saint-thomas-pour-presenter-le-projet-damenagement-dune-nouvelle-cellule-denfouissement-technique-au-depot-rive-nord-par-lentreprise-ebi---notes-image-image-img_0869jpeg-im-47077.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "REM banking on new anti-icing vehicle for winter",
+   "summary": "To avoid icing problems this winter, the REM is counting on a vehicle designed in Brossard to spread anti-freeze on its catenary wires.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ferez-vous confiance au REM cet hiver?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10830402/ferez-vous-confiance-au-rem-cet-hiver",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rem-panne-verglas-pulsar-transport-hiver.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Young violent schizophrenic man released early attacked elderly woman in Montreal",
+   "summary": "Peter Niviaxie, 25, attacked an elderly woman in Montreal shortly after his release from prison, despite a history of violence. Criminal law lawyer Cynthia Chénier analyses the gaps in the correctional system.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un jeune schizophrène violent venait tout juste de sortir de prison quand il a attaqué une dame âgée à Montréal",
+     "link": "https://ici.radio-canada.ca/videos/1-10830269/un-jeune-schizophrene-violent-venait-tout-juste-sortir-prison-quand-il-a-attaque-une-dame-agee-a-montreal",
+     "angle": "",
+     "also_in": [],
+     "image": "https://rcavstaticstreaming.akamaized.net/img/f03e2c94-191f-4400-9e1d-19adc2b91f70/HR/2026-1208-1556_01.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Montreal gives recycling yard 24 hours to clean up after fire",
+   "summary": "The City of Montreal has given American Iron & Metal 24 hours to clean up its recycling plant on Henri-Bourassa Boulevard following a fire last spring.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Rachel Lau",
+     "title": "After a fire last spring, metal recycling yard given 24 hours to clean up - or else",
+     "link": "https://www.ctvnews.ca/montreal/article/after-a-fire-last-spring-metal-recycling-yard-given-24-hours-to-clean-up-or-else/",
+     "angle": "Specifies the 24-hour deadline and the location on Henri-Bourassa Boulevard.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/Z2R3KDVZ6NAMJGFJWCIV5TXLFA.jpeg?auth=42f497cc08e7ab9c6bde93c76bde9739db07582c976305756cdbe2a3780adb8a&smart=true&width=1954&height=1512",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Recycling yard given 24 hours or else.",
+      "claims": [],
+      "loaded": [
+       "or else"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "City of Montreal gave American Iron & Metal 24 hours to clean up.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Montreal": 1.0,
+       "American Iron & Metal": -1.0
+      },
+      "tilt_rel": {
+       "City of Montreal": 0.0,
+       "American Iron & Metal": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Montreal gives east-end recycling plant ultimatum over fire fears",
+     "link": "https://montrealgazette.com/news/aim-recycling-plant-risk-of-fire-montreal-says/",
+     "angle": "Frames the ultimatum in the context of ongoing fire fears at the east-end facility.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1209-city-aim-0406_306701177.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Montreal issues ultimatum over fire fears.",
+      "claims": [],
+      "loaded": [
+       "ultimatum"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "City of Montreal gave American Iron & Metal 24 hours to clean up.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Montreal": 1.0,
+       "American Iron & Metal": -1.0
+      },
+      "tilt_rel": {
+       "City of Montreal": 0.0,
+       "American Iron & Metal": 0.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [],
+    "unheard": [
+     "City of Montreal",
+     "American Iron & Metal"
+    ],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "City of Montreal gave American Iron & Metal 24 hours to clean up.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "City of Montreal": 0.5,
+      "American Iron & Metal": -0.5
+     },
+     "tilt_rel": {
+      "City of Montreal": -0.5,
+      "American Iron & Metal": 0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "The recycling plant is on Henri-Bourassa Boulevard.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The city's concern relates to fire fears.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "City of Montreal",
+     "American Iron & Metal"
+    ],
+    "field_tilt": {
+     "American Iron & Metal": -1.0,
+     "City of Montreal": 1.0
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Beaconsfield mayor warns expanded Batshaw site may be uninhabitable",
+   "summary": "The mayor of Beaconsfield warns that the expanded Batshaw site in that municipality may be uninhabitable.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Expanded Batshaw site in Beaconsfield may be uninhabitable, mayor warns",
+     "link": "https://montrealgazette.com/news/beaconsfield-martin-st-jean-batshaw-expansion/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/0805-city-batshaw_304584455.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Unsold airport food donated to Montreal homeless shelter",
+   "summary": "Food that goes unsold at Montreal-Trudeau airport is being donated to a homeless shelter in the West Island instead of ending up in the garbage.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Swidda Rassy",
+     "title": "Airport’s unsold food finds a second life at Montreal shelter",
+     "link": "https://www.ctvnews.ca/montreal/article/airport-food-waste-finds-a-second-life-at-montreal-shelter/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/OX4HEXX3TNAWRGXFAUFSGW23HU.jpg?auth=37de318d1d928e785a5fd4b341e336d9d54a8937904e9af046564a5b3d174f8b&smart=true&width=4032&height=3024",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Over 30 million litres of free drinking water for an ice castle",
+   "summary": "Parc Jean-Drapeau will host an ice castle requiring more than 30 million litres of drinking water, but the company responsible did not have to pay the City of Montreal for its water use.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plus de 30M de litres d’eau potable gratuits pour un château de glace",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10830565/plus-30m-litres-eau-potable-gratuits-pour-un-chateau-glace",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chateau-glace-eau-potable-montreal-3414.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Moisson Laurentides adapts to growing food insecurity in Laurentians",
+   "summary": "Food insecurity is becoming increasingly common in the Laurentians, and Moisson Laurentides is finding new ways to serve growing needs. The organization distributes thousands of meals and food baskets every year, relying on volunteers alongside the food itself.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Andie Bennett",
+     "title": "Moisson Laurentides finds new ways to serve growing needs in Laurentians",
+     "link": "https://www.cbc.ca/news/canada/montreal/moisson-laurentides-food-insecurity-laurentians-9.7451059?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/47b9a3d1-e76e-497a-b75d-f482afaa7ea3,1796767916776/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C594%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1050 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "vancouver",
+ "name": "Metro Vancouver, Fraser Valley & Sea-to-Sky",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Municipal politics",
+   "headline": "Surrey moves to fast-track rezoning for proposed third hospital",
+   "summary": "Surrey city council has approved rezoning 7.2 acres of land in Newton that the city hopes the province will use to build a third hospital. Mayor Linda Savage is calling on the province to \"get going\" on the project.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Simon Little",
+     "title": "Surrey mayor tells province to 'get going' as city moves to fast-track hospital land",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/surrey-hospital-fast-track-rezoming-9.7452985?cmp=rss",
+     "angle": "Focuses on the mayor's call for the province to act on a promised third hospital.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/b87c6f8a-f1a7-46be-a02f-a2264455e304,1796774445686/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C96%2C1024%2C576%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mayor tells province to get going on hospital land.",
+      "claims": [],
+      "loaded": [
+       "didn't mince words"
+      ],
+      "sources": [
+       {
+        "name": "Mayor Doug McCallum",
+        "primary": true,
+        "side": 1,
+        "role": "Surrey mayor",
+        "stake": "party"
+       },
+       {
+        "name": "Coun. Allison Patton",
+        "primary": true,
+        "side": 1,
+        "role": "Surrey councillor",
+        "stake": "party"
+       },
+       {
+        "name": "Health Minister Ryan Peterson",
+        "primary": true,
+        "side": 2,
+        "role": "B.C. health minister",
+        "stake": "party"
+       },
+       {
+        "name": "Ministry spokesperson",
+        "primary": true,
+        "side": 2,
+        "role": "ministry spokesperson",
+        "stake": "party"
+       },
+       {
+        "name": "Coun. Harry Bains",
+        "primary": true,
+        "side": 1,
+        "role": "Surrey councillor",
+        "stake": "party"
+       },
+       {
+        "name": "City staff",
+        "primary": true,
+        "side": 1,
+        "role": "city staff",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "City of Surrey",
+       "B.C. provincial government"
+      ],
+      "lead_with": "The mayor is calling on the province to \"get going\" on the project.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Surrey": 0.5,
+       "Government of British Columbia": -0.5
+      },
+      "tilt_rel": {
+       "City of Surrey": -0.5,
+       "Government of British Columbia": 0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Kaija Jussinoja",
+     "title": "Surrey council moves to rezone land hoped to house new hospital",
+     "link": "https://www.ctvnews.ca/vancouver/article/surrey-council-moves-to-rezone-land-hoped-to-house-new-hospital/",
+     "angle": "Details the council's rezoning approval of the 7.2-acre Newton site.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/CL2GEKLPUMBYWCJN5GN5P5MXMM.jpg?auth=4946aae79b32a913b9af1e4d43239d558639344cbb5f169e7a118b7784864318&smart=true&width=1020&height=573",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Surrey council moves to rezone land for new hospital.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Surrey city councillors",
+        "primary": true,
+        "side": 1,
+        "role": "Surrey city council",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "City of Surrey"
+      ],
+      "lead_with": "Surrey city council approved rezoning of 7.2 acres in Newton.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Surrey": 1.0,
+       "Government of British Columbia": -1.0
+      },
+      "tilt_rel": {
+       "City of Surrey": 0.5,
+       "Government of British Columbia": -0.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Mayor Doug McCallum",
+      "role": "Surrey mayor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Coun. Allison Patton",
+      "role": "Surrey councillor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Health Minister Ryan Peterson",
+      "role": "B.C. health minister",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Ministry spokesperson",
+      "role": "ministry spokesperson",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Coun. Harry Bains",
+      "role": "Surrey councillor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "City staff",
+      "role": "city staff",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "The mayor is calling on the province to \"get going\" on the project.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "lead": "Surrey city council approved rezoning of 7.2 acres in Newton.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "The rezoning is described as a fast-track process.",
+     "lead_agree": 0,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "City of Surrey": 0.5,
+      "Government of British Columbia": -0.5
+     },
+     "tilt_rel": {
+      "City of Surrey": -0.25,
+      "Government of British Columbia": 0.25
+     }
+    },
+    "only": [
+     {
+      "fact": "The mayor is calling on the province to \"get going\" on the project.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The rezoning is described as a fast-track process.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The mayor is Doug McCallum.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Six hospitals exist within the City of Vancouver.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Surrey has a comparable population to Vancouver but only one hospital.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The Newton hospital was one of McCallum's key election promises.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The B.C. Conservative government pledged a women's and children's hospital for Surrey.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The hospital was not included in Health Minister Peterson's mandate letter.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Peterson told CBC News the project remains a priority.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Peterson said the government intends to begin planning next year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The land is at King George Boulevard and 70 Avenue in Newton.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Councillors approved a corporate report setting up official community plan changes.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The rezoning will go to a public hearing on Dec. 21.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A $2.88-billion hospital in Cloverdale is under construction, opening 2030.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "City staff were still working to set up meetings with the province.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Transportation Minister Halford was not made available for an interview.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Councillors described the rezoning as a step closer to a new hospital.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "City of Surrey",
+     "B.C. provincial government"
+    ],
+    "field_tilt": {
+     "City of Surrey": 0.75,
+     "Government of British Columbia": -0.75
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Woman and 8 dogs killed in fire at B.C. dog sanctuary",
+   "summary": "Deborah Fortescue-Merrin, founder of The Missy Foundation on Bowen Island, was killed in a fire Monday along with eight dogs at the sanctuary for elderly rescue dogs. Fortescue-Merrin lived in the home that doubled as the shelter.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Alanna Kelly",
+     "title": "Woman and 8 dogs dead in fire at B.C. dog sanctuary",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/missy-foundation-missy-manor-fire-bowen-island-9.7452798?cmp=rss",
+     "angle": "Reports the death toll and identifies the sanctuary as a longtime home for elderly dogs.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/aa21db76-4ef5-41fa-9dd2-7b8e28d6aef8,1796756813227/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Woman and eight dogs dead in sanctuary fire.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "James (JT) Thirsk",
+        "primary": true,
+        "side": 0,
+        "role": "volunteer at the foundation",
+        "stake": "other"
+       },
+       {
+        "name": "RCMP Insp. Robert Dykstra",
+        "primary": true,
+        "side": 0,
+        "role": "RCMP inspector",
+        "stake": "authority"
+       },
+       {
+        "name": "The Missy Foundation",
+        "primary": true,
+        "side": 0,
+        "role": "dog sanctuary",
+        "stake": "affected"
+       },
+       {
+        "name": "Kristen Helssen",
+        "primary": true,
+        "side": 0,
+        "role": "Bowen Island resident",
+        "stake": "affected"
+       },
+       {
+        "name": "Isaac Knowles-Gruft",
+        "primary": true,
+        "side": 0,
+        "role": "owner of Bowen Cider House",
+        "stake": "affected"
+       },
+       {
+        "name": "B.C. Coroners Service",
+        "primary": true,
+        "side": 0,
+        "role": "coroner investigating the fire",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Deborah Fortescue-Merrin was killed in a fire on Bowen Island.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 4,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Ian Holliday",
+     "title": "Sanctuary founder, 8 dogs killed in Bowen Island fire",
+     "link": "https://www.ctvnews.ca/vancouver/article/sanctuary-founder-8-dogs-killed-in-bowen-island-fire/",
+     "angle": "Identifies the victim as the sanctuary's founder.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/CLDVQJGCH5GSLCB7GD3ON5O6RQ.jpeg?auth=6fbeadd96973b983c4c5fc7372ef9724d3caaf91b06fa3639f4968c420c19608&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Sanctuary founder and eight dogs killed in fire.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Deborah Fortescue-Merrin was killed in a fire on Bowen Island.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 5,
+      "left_out": [
+       "Fortescue-Merrin lived in the home that doubled as the shelter."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Amy Judd",
+     "title": "Animal rescue founder and 8 dogs die in Bowen Island fire",
+     "link": "https://globalnews.ca/news/12184836/animal-rescue-founder-8-dogs-die-bowen-island-fire/",
+     "angle": "Names Deborah Fortescue-Merrin and The Missy Foundation.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/Deborah-Fortescue-Merrin.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Animal rescue founder and eight dogs die in fire.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Deborah Fortescue-Merrin was killed in a fire on Bowen Island.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 4,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "James (JT) Thirsk",
+      "role": "volunteer at the foundation",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "RCMP Insp. Robert Dykstra",
+      "role": "RCMP inspector",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "The Missy Foundation",
+      "role": "dog sanctuary",
+      "stake": "affected",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Kristen Helssen",
+      "role": "Bowen Island resident",
+      "stake": "affected",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Isaac Knowles-Gruft",
+      "role": "owner of Bowen Cider House",
+      "stake": "affected",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "B.C. Coroners Service",
+      "role": "coroner investigating the fire",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 3
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Deborah Fortescue-Merrin was killed in a fire on Bowen Island.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 5,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "The fire occurred on Monday.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The Missy Foundation opened in 1992.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The sanctuary took in homeless, abused, or elderly dogs.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Residents heard a loud bang around 7 a.m. PT.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Some other dogs survived the fire.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "One dog was left in critical condition.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Fortescue-Merrin's brother Richard and another man named Peder were injured.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Fortescue-Merrin took in hundreds of dogs over the years.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The property was a 10-acre lot called Missy Manor.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Fortescue-Merrin rescued dogs from all over North America.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The B.C. Coroners Service is investigating the fire.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The cause of the fire remains under investigation.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Man charged in explosion at former B.C. minister's office",
+   "summary": "Brian Sandberg of North Vancouver has been charged with use of an explosive substance and mischief after a device damaged the constituency office of former B.C. infrastructure minister Bowinn Ma in June 2025. He remains in custody pending a court appearance.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Man charged after explosive device damaged former B.C. cabinet minister's office",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/man-charged-explosive-substance-bowinn-ma-9.7453339?cmp=rss",
+     "angle": "Reports the charges and identifies Ma as former infrastructure minister.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7573089,1796773555185/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C515%2C4354%2C2449%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Man charged after explosive device damaged minister's office.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "RCMP",
+        "primary": true,
+        "side": 0,
+        "role": "police force",
+        "stake": "authority"
+       },
+       {
+        "name": "Const. Paul Reece",
+        "primary": true,
+        "side": 0,
+        "role": "RCMP spokesperson",
+        "stake": "authority"
+       },
+       {
+        "name": "Bowinn Ma",
+        "primary": true,
+        "side": 0,
+        "role": "former B.C. infrastructure minister",
+        "stake": "affected"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Brian Sandberg of North Vancouver charged with use of an explosive substance.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Lisa Steacy",
+     "title": "Man charged in 2025 explosion at B.C. MLA’s office",
+     "link": "https://www.ctvnews.ca/vancouver/article/man-charged-in-2025-explosion-at-bc-mlas-office/",
+     "angle": "Focuses on the charges laid in connection with the 2025 explosion.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JUJ4YMTEP5BZNHZBF5EZEWBQFI.JPG?auth=48f6a1dc9ce2141edcd9122927f392f59ab58589fa1b43e8feafcc5a65e18d14&smart=true&width=7310&height=4873",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Man charged in 2025 explosion at MLA's office.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Brian Sandberg of North Vancouver charged with use of an explosive substance.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 7,
+      "left_out": [
+       "Brian Sandberg of North Vancouver charged with use of an explosive substance.",
+       "Sandberg also charged with mischief (over $5,000).",
+       "Sandberg remains in custody pending a court appearance.",
+       "Ma is a former B.C. infrastructure minister."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Emma Crawford",
+     "title": "Charges laid in connection with 2025 explosion at North Vancouver MLA’s office",
+     "link": "https://vancouver.citynews.ca/2026/12/08/north-vancouver-mla-office-explosion-man-charged/",
+     "angle": "Brief summary of the charges from Mounties.",
+     "also_in": [],
+     "image": "https://vancouver.citynews.ca/wp-content/blogs.dir/sites/9/2025/06/27/Bowinn-Ma-North-Vancouver-Explosive-Incident-21-1024x576.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Charges laid in connection with 2025 explosion.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "RCMP",
+        "primary": true,
+        "side": 0,
+        "role": "police force",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Brian Sandberg of North Vancouver charged with use of an explosive substance.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 7,
+      "left_out": [
+       "Brian Sandberg of North Vancouver charged with use of an explosive substance.",
+       "Sandberg also charged with mischief (over $5,000).",
+       "Sandberg remains in custody pending a court appearance.",
+       "Ma is a former B.C. infrastructure minister."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Man charged with using explosives, mischief over blast at B.C. legislator's office (Metro Vancouver)",
+     "link": "https://www.castanet.net/news/Metro-Vancouver/640481/Man-charged-with-using-explosives-mischief-over-blast-at-B-C-legislator-s-office",
+     "angle": "Names the accused as Brian Sandberg and reports he remains in custody.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Man charged with using explosives and mischief.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "RCMP",
+        "primary": true,
+        "side": 0,
+        "role": "police force",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Brian Sandberg of North Vancouver charged with use of an explosive substance.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "Ma is the MLA for North Vancouver-Lonsdale."
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "RCMP",
+      "role": "police force",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "CityNews",
+       "Castanet"
+      ]
+     },
+     {
+      "name": "Const. Paul Reece",
+      "role": "RCMP spokesperson",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Bowinn Ma",
+      "role": "former B.C. infrastructure minister",
+      "stake": "affected",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 4
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Brian Sandberg of North Vancouver charged with use of an explosive substance.",
+     "lead_agree": 4,
+     "lead_of": 4,
+     "shared": 7,
+     "left_out": [
+      "Ma is the MLA for North Vancouver-Lonsdale."
+     ]
+    },
+    "only": [
+     {
+      "fact": "RCMP received reports of a loud bang around 4:15 a.m. on June 27, 2025.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Damage was to the front door of an office building in Lower Lonsdale.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Two overnight calls were received about a block apart.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nobody was injured in the explosions.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Const. Paul Reece thanked the public for providing information to investigators.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ma called the explosion 'very frightening' for the community.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ma said she, her staff, and her family are okay.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Sandberg was arrested on a Monday.",
+      "outlets": [
+       "Castanet"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Metro Vancouver rents hold steady despite high vacancy rates",
+   "summary": "Metro Vancouver's vacancy rate this year remained at a level not seen in generations, but average rents did not decline, keeping the region the most expensive in Canada for renters.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Justin McElroy",
+     "title": "Average Metro Vancouver rents not going down despite historically high vacancy rates",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/metro-vancouver-average-rents-vacancy-rates-data-2026-9.7453649?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6300359,1708656832000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C670%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Delta's Burns Bog conservancy area to expand by 136 hectares",
+   "summary": "The protected region of Burns Bog in Delta, B.C., will expand by 136 hectares — an area equivalent to over 190 soccer pitches. Some environmentalists say the expansion comes with a cost.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Steven Chua",
+     "title": "Delta's Burns Bog conservancy area to grow by 136 hectares",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/burns-bog-conservancy-area-expansion-9.7453470?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d1372eec-8d9f-4e26-9643-bcd5e4164808,1796771710547/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C146%2C1588%2C893%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "New HOV lanes open on Highway 1 through Langley",
+   "summary": "New high-occupancy vehicle lanes have opened on the Trans-Canada Highway between 216 Street and 264 Street in Langley, B.C.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Baneet Braich",
+     "title": "New HOV lanes open through Langley, B.C., stretch of Highway 1",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/langley-new-hov-lanes-9.7453377?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/40f3815e-ec99-4a14-a061-d119ca73e550,1796775499025/full/max/0/default.jpg?im=Crop%2Crect%3D%28483%2C599%2C2109%2C1186%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Surrey greenlights hiring of experts for forensic audits",
+   "summary": "Surrey city council has taken the next step towards launching forensic audits of six land deals and decisions made under former mayor Brenda Locke, approving the hiring of outside experts.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Simon Little",
+     "title": "Surrey greenlights hiring of outside experts for slew of forensic audits",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/surrey-forensic-audits-outside-experts-brenda-locke-9.7451668?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/b6ce817b-b58e-4fdd-8c6d-794184fcbdf1,1796703415277/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Police investigate fire that destroyed condemned hotel in Hope, B.C.",
+   "summary": "Mounties in Hope, B.C., are appealing for witnesses and information as they investigate a fire that destroyed a boarded-up hotel last week.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Lisa Steacy",
+     "title": "Police investigating fire that destroyed condemned hotel in Hope, B.C.",
+     "link": "https://www.ctvnews.ca/vancouver/article/police-investigating-fire-that-destroyed-condemned-hotel-in-hope-bc/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/YM5UGBP43VBY7MGFOLXTN7QAFE.jpeg?auth=214d2e348ffae4b80b98aad134ceb996f606afe93f321a93525f49befb8bf3cb&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  }
+ ]
+}

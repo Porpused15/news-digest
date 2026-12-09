@@ -1,0 +1,501 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "cape-breton",
+ "name": "Cape Breton",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Cape Breton Regional Municipality hit by ransomware attack",
+   "summary": "The Cape Breton Regional Municipality suffered a ransomware attack that forced it to temporarily suspend some services. A confidential council briefing obtained by CBC News reveals the attack occurred while the municipality was without cyber insurance. Officials are still trying to determine whether any data was accessed.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Tom Ayers",
+     "title": "CBRM hit by ransomware attack without insurance: confidential report",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/cbrm-ransomware-attack-without-insurance-confidential-report-9.7453318?cmp=rss",
+     "angle": "Reveals the municipality lacked cyber insurance at the time of the attack, based on a confidential briefing.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6173769,1757610091000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C144%2C2958%2C1663%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "CBRM hit by ransomware without insurance",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Confidential council briefing",
+        "primary": true,
+        "side": 1,
+        "role": "municipal briefing document",
+        "stake": "party"
+       },
+       {
+        "name": "Christina Lamey",
+        "primary": true,
+        "side": 1,
+        "role": "CBRM communications manager",
+        "stake": "party"
+       },
+       {
+        "name": "Christa Dicks",
+        "primary": true,
+        "side": 1,
+        "role": "CBRM clerk and IT director",
+        "stake": "party"
+       },
+       {
+        "name": "Councillors",
+        "primary": true,
+        "side": 1,
+        "role": "CBRM councillors",
+        "stake": "party"
+       },
+       {
+        "name": "EMO",
+        "primary": true,
+        "side": 0,
+        "role": "provincial emergency management office",
+        "stake": "authority"
+       },
+       {
+        "name": "Department of Municipal Affairs",
+        "primary": true,
+        "side": 0,
+        "role": "provincial department",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Cape Breton Regional Municipality"
+      ],
+      "lead_with": "CBRM was without cyber insurance at the time of the attack.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [
+       "Some CBRM services were temporarily suspended or unavailable."
+      ],
+      "tilt": {
+       "Cape Breton Regional Municipality": 0.5,
+       "CBC News": -0.5
+      },
+      "tilt_rel": {
+       "Cape Breton Regional Municipality": 0.33,
+       "CBC News": -0.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Sean Mott",
+     "title": "Some Cape Breton Regional Municipality services unavailable due to cybersecurity incident",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/some-cape-breton-regional-municipality-services-unavailable-due-to-cybersecurity-incident/",
+     "angle": "Details which services were affected by the outage.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/BPD4SMOXMVEQ3IBM3PQHBBGM4Y.jpeg?auth=58275f0137b2b62631518cdfec2850132ba3fcbfa78ce1c9e8b5296497de55c2&smart=true&width=4032&height=2268",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Some CBRM services unavailable due to incident",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Cape Breton Regional Municipality",
+        "primary": true,
+        "side": 1,
+        "role": "municipal government",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Cape Breton Regional Municipality"
+      ],
+      "lead_with": "Some CBRM services were temporarily suspended or unavailable.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 1,
+      "left_out": [
+       "CBRM suffered a ransomware attack."
+      ],
+      "tilt": {
+       "Cape Breton Regional Municipality": 0.5,
+       "CBC News": -0.5
+      },
+      "tilt_rel": {
+       "Cape Breton Regional Municipality": 0.33,
+       "CBC News": -0.33
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Rebecca Lau",
+     "title": "CBRM suspends some services after cybersecurity incident, unclear if data was accessed",
+     "link": "https://globalnews.ca/news/12184048/cape-breton-cybersecurity-breach/",
+     "angle": "Reports on whether data may have been accessed and the status of suspended services.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/10/c72a5e9db21e24d29c8e12179be0370a02626180dbca44fba090dc9197469e22_45c28a.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "CBRM suspends services; data access unclear",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Some CBRM services were temporarily suspended or unavailable.",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Cape Breton Regional Municipality": 0,
+       "CBC News": 0
+      },
+      "tilt_rel": {
+       "Cape Breton Regional Municipality": -0.33,
+       "CBC News": 0.33
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Cape Breton Post",
+     "author": "",
+     "title": "Cape Breton Regional Municipality targeted in cyberattack incident",
+     "link": "https://capebretonpost.com/news/cape-breton-regional-municipality-targeted-in-cyberattack-incident/",
+     "angle": "Local coverage of the cyberattack incident.",
+     "also_in": [],
+     "image": "https://capebretonpost.com/wp-content/uploads/sites/2/2026/12/1208-cb-cbrm-city-hall_306698989.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "CBRM targeted in cyberattack",
+      "claims": [],
+      "loaded": [
+       "targeted"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "CBRM suffered a ransomware attack.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [
+       "Some CBRM services were temporarily suspended or unavailable."
+      ],
+      "tilt": {
+       "Cape Breton Regional Municipality": 0,
+       "CBC News": 0
+      },
+      "tilt_rel": {
+       "Cape Breton Regional Municipality": -0.33,
+       "CBC News": 0.33
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Confidential council briefing",
+      "role": "municipal briefing document",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Christina Lamey",
+      "role": "CBRM communications manager",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Christa Dicks",
+      "role": "CBRM clerk and IT director",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Councillors",
+      "role": "CBRM councillors",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "EMO",
+      "role": "provincial emergency management office",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Department of Municipal Affairs",
+      "role": "provincial department",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [
+     "CBC News"
+    ],
+    "leads": [
+     {
+      "lead": "CBRM was without cyber insurance at the time of the attack.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "lead": "Some CBRM services were temporarily suspended or unavailable.",
+      "outlets": [
+       "CTV News",
+       "Global News"
+      ]
+     },
+     {
+      "lead": "CBRM suffered a ransomware attack.",
+      "outlets": [
+       "Cape Breton Post"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Some CBRM services were temporarily suspended or unavailable.",
+      "lacking": "CBC News",
+      "carried_by": [
+       "CTV News",
+       "Global News"
+      ]
+     }
+    ],
+    "read": {
+     "full": 1,
+     "of": 4
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "CBRM suffered a ransomware attack.",
+     "lead_agree": 1,
+     "lead_of": 4,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Cape Breton Regional Municipality": 0,
+      "CBC News": 0
+     },
+     "tilt_rel": {
+      "Cape Breton Regional Municipality": -0.25,
+      "CBC News": 0.25
+     }
+    },
+    "only": [
+     {
+      "fact": "CBRM was without cyber insurance at the time of the attack.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A confidential council briefing was obtained by CBC News.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Officials are still determining whether data was accessed.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "A 2025 cybersecurity assessment rated CBRM's risk as high.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Cyber insurance application was declined due to lack of training and MFA.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CBRM clerk Christa Dicks presented the briefing to council in camera.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CBRM said it does not believe sensitive data was accessed.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Compromised user credentials were involved in the attack.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "IT environment had outdated software, weak passwords, and lack of system separation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The breach was contained and impact was limited.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CBRM has strengthened passwords and added multi-factor authentication.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CBRM hired Bell and MNP for investigation and recovery.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Future system strengthening costs estimated at $100,000 to over $750,000.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Provincial emergency management office recently warned CBRM about possible cyberattack.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "EMO and Department of Municipal Affairs were notified on Monday.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CBC requested interviews with mayor and councillors; they declined or did not respond.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CBRM communications manager said CBRM will comment after investigation is done.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The briefing suggests reorganizing IT services under one department.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Cape Breton Regional Municipality",
+     "CBC News"
+    ],
+    "field_tilt": {
+     "Cape Breton Regional Municipality": 0.25,
+     "CBC News": -0.25
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "cape-breton"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Health minister visits Cape Breton as health hub project stays on hold",
+   "summary": "Nova Scotia's health minister visited a Cape Breton community while the area's health hub project remains on hold.",
+   "articles": [
+    {
+     "outlet": "Cape Breton Post",
+     "author": "",
+     "title": "Nova Scotia health minister visits Cape Breton community as health hub project remains on hold",
+     "link": "https://capebretonpost.com/news/nova-scotia-health-ministers-visit-to-cape-breton-community-after-health-hub-pause/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://capebretonpost.com/wp-content/uploads/sites/2/2026/12/1207-cb-minister-visit-thompson_306682641.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cape-breton"
+   ]
+  }
+ ]
+}

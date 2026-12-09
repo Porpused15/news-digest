@@ -1,0 +1,994 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "sk",
+ "name": "Saskatchewan",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "Saskatchewan launches centralized intake hotline for addiction treatment",
+   "summary": "The provincial government is launching a streamlined central intake system to help connect people with addictions to available inpatient treatment. The move comes as calls for action on the Lumsden treatment centre grow.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Caitlin Brezinski, Ardenn Lloyd",
+     "title": "Province looks to improve navigation of addiction services as calls for action on Lumsden treatment centre grows",
+     "link": "https://www.ctvnews.ca/regina/article/province-looks-to-improve-navigation-of-addiction-services-as-calls-for-action-on-lumsden-treatment-centre-grows/",
+     "angle": "Focuses on how the new service aims to improve navigation of addiction services and the growing calls around the Lumsden treatment centre.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/3DUQHPXMMHIWBO45THPMTY4QQY.jpg?auth=2de9d859e24e68f6f5e551ccfe6c68157fcdd996d2188282b9443052d991a61c&smart=true&width=1400&height=924",
+     "image_credit": "Heywood Yu",
+     "coverage": {
+      "kind": "news",
+      "lead": "Province looks to improve addiction service navigation.",
+      "claims": [
+       "Calls for action on the Lumsden treatment centre are growing."
+      ],
+      "loaded": [
+       "patient-friendly"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Saskatchewan is launching a centralized intake system for addiction treatment.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Saskatchewan": 0,
+       "Lumsden treatment centre advocates": 0
+      },
+      "tilt_rel": {
+       "Government of Saskatchewan": -1.0,
+       "Lumsden treatment centre advocates": 1.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Tavi Dhillon",
+     "title": "Saskatchewan launches centralized intake hotline for addiction support",
+     "link": "https://globalnews.ca/news/12184061/centralized-addictions-hotline-saskatcheawn/",
+     "angle": "Details the centralized intake system for connecting people with addictions to inpatient treatment.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/saskatchewan-centralized-addictions-hotline.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Saskatchewan launches centralized addiction intake hotline.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Zoe Teed McKay",
+        "primary": true,
+        "side": 1,
+        "role": "SHA executive director of mental health",
+        "stake": "party"
+       },
+       {
+        "name": "Lori Carr",
+        "primary": true,
+        "side": 1,
+        "role": "Mental Health and Addictions Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Andrew Love",
+        "primary": true,
+        "side": 0,
+        "role": "Pine Lodge Addiction Recovery executive director",
+        "stake": "other"
+       },
+       {
+        "name": "Saskatchewan provincial government",
+        "primary": true,
+        "side": 1,
+        "role": "provincial government news release",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Saskatchewan provincial government"
+      ],
+      "lead_with": "Saskatchewan is launching a centralized intake system for addiction treatment.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Saskatchewan": 1.0,
+       "Lumsden treatment centre advocates": -1.0
+      },
+      "tilt_rel": {
+       "Government of Saskatchewan": 1.0,
+       "Lumsden treatment centre advocates": -1.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Zoe Teed McKay",
+      "role": "SHA executive director of mental health",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "Lori Carr",
+      "role": "Mental Health and Addictions Minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "Andrew Love",
+      "role": "Pine Lodge Addiction Recovery executive director",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "Saskatchewan provincial government",
+      "role": "provincial government news release",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "unheard": [
+     "Lumsden treatment centre advocates"
+    ],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [
+      "Calls for action on the Lumsden treatment centre are growing."
+     ],
+     "loaded": [],
+     "ours": [
+      {
+       "text": "Calls for action on the Lumsden treatment centre are growing.",
+       "holder": "Lumsden treatment centre advocates"
+      }
+     ],
+     "lead_with": "Saskatchewan is launching a centralized intake system for addiction treatment.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Government of Saskatchewan": 0,
+      "Lumsden treatment centre advocates": 0
+     },
+     "tilt_rel": {
+      "Government of Saskatchewan": -0.5,
+      "Lumsden treatment centre advocates": 0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Calls for action on the Lumsden treatment centre are growing.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The system includes a phone hotline for emergencies.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "An online request-for-service form is available on the SHA website.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Callers are connected with a navigator to match them with treatment.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The online form allows self-referral for non-urgent concerns.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Health professional referrals can also be managed online.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The phone line will expand to manage non-urgent issues.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Pine Lodge Addiction Recovery offers 42-day inpatient recovery.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The service line number is 1-844-440-4494.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Saskatchewan provincial government",
+     "Lumsden treatment centre advocates"
+    ],
+    "field_tilt": {
+     "Lumsden treatment centre advocates": -0.5,
+     "Government of Saskatchewan": 0.5
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Provincial auditor finds accounting problems and financial errors at Global Transportation Hub",
+   "summary": "The provincial auditor's annual examination of government agencies found most were in compliance, but flagged concerns with the Global Transportation Hub, including $7 million in financial errors and insufficient support for its financial statements for the year ending March 31, 2026. The audit also raised issues around poor oversight of the province's online gambling platform and workplace harassment.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jeremy Warren",
+     "title": "Sask. auditor finds accounting problems at GTH, poor oversight of online gambling and workplace harassment",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/sask-auditor-finds-accounting-problems-at-gth-poor-oversight-of-online-gambling-and-workplace-harassment-9.7453430?cmp=rss",
+     "angle": "Broader audit overview covering multiple agencies, including online gambling oversight and workplace harassment concerns.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/2acd72d4-a292-4f3e-95d8-0ea5f61becca,1796772175247/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C352%2C4032%2C2268%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Auditor finds accounting problems at GTH, poor oversight of gambling and harassment.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Tara Clemett",
+        "primary": true,
+        "side": 0,
+        "role": "Saskatchewan provincial auditor",
+        "stake": "authority"
+       },
+       {
+        "name": "Trent Wotherspoon",
+        "primary": true,
+        "side": 2,
+        "role": "Opposition NDP finance critic",
+        "stake": "party"
+       },
+       {
+        "name": "2026 Report Volume 2",
+        "primary": true,
+        "side": 0,
+        "role": "provincial auditor's report",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Saskatchewan New Democratic Party"
+      ],
+      "lead_with": "GTH had over 25 errors totaling just over $7 million in financial statements.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Saskatchewan": -1.0,
+       "Saskatchewan New Democratic Party": 1.0
+      },
+      "tilt_rel": {
+       "Government of Saskatchewan": -1.0,
+       "Saskatchewan New Democratic Party": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "SaskToday",
+     "author": "John Cairns",
+     "title": "Provincial auditor finds $7 mil in financial errors at GTH",
+     "link": "https://www.sasktoday.ca/provincial-news/provincial-auditor-finds-7-mil-in-financial-errors-at-gth-13109353",
+     "angle": "Details the $7 million in financial errors and accounting deficiencies found specifically at the Global Transportation Hub.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/politics-provincial/provincialauditor2026reportgth.jpeg;w=960",
+     "image_credit": "John Cairns",
+     "coverage": {
+      "kind": "news",
+      "lead": "Provincial auditor finds $7 million in financial errors at GTH.",
+      "claims": [],
+      "loaded": [
+       "beside himself"
+      ],
+      "sources": [
+       {
+        "name": "Tara Clemett",
+        "primary": true,
+        "side": 0,
+        "role": "Saskatchewan provincial auditor",
+        "stake": "authority"
+       },
+       {
+        "name": "Trent Wotherspoon",
+        "primary": true,
+        "side": 2,
+        "role": "Opposition finance critic",
+        "stake": "party"
+       },
+       {
+        "name": "Sean Wilson",
+        "primary": true,
+        "side": 1,
+        "role": "Minister for the GTH Authority",
+        "stake": "party"
+       },
+       {
+        "name": "2026 Report Volume 2",
+        "primary": true,
+        "side": 0,
+        "role": "provincial auditor's report",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Saskatchewan",
+       "Saskatchewan New Democratic Party"
+      ],
+      "lead_with": "GTH had over 25 errors totaling just over $7 million in financial statements.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Saskatchewan": 0,
+       "Saskatchewan New Democratic Party": 0
+      },
+      "tilt_rel": {
+       "Government of Saskatchewan": 1.0,
+       "Saskatchewan New Democratic Party": -1.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Tara Clemett",
+      "role": "Saskatchewan provincial auditor",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "SaskToday"
+      ]
+     },
+     {
+      "name": "Trent Wotherspoon",
+      "role": "Opposition NDP finance critic",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "SaskToday"
+      ]
+     },
+     {
+      "name": "2026 Report Volume 2",
+      "role": "provincial auditor's report",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "SaskToday"
+      ]
+     },
+     {
+      "name": "Sean Wilson",
+      "role": "Minister for the GTH Authority",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "SaskToday"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "GTH had over 25 errors totaling just over $7 million in financial statements.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 7,
+     "left_out": [
+      "Auditor made five recommendations to strengthen GTH's financial controls.",
+      "Auditor Tara Clemett released the report in Regina.",
+      "GTH is responsible for the government's industrial park outside Regina.",
+      "Opposition NDP MLA Trent Wotherspoon criticized the government over the findings.",
+      "Wotherspoon said lax accountability has characterized GTH since inception."
+     ],
+     "tilt": {
+      "Government of Saskatchewan": 0.5,
+      "Saskatchewan New Democratic Party": -0.5
+     },
+     "tilt_rel": {
+      "Government of Saskatchewan": 1.0,
+      "Saskatchewan New Democratic Party": -1.0
+     }
+    },
+    "only": [
+     {
+      "fact": "Audit found most agencies had effective financial-related controls and complied with regulations.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Audit found deficiencies at five government agencies.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "GTH did not have sufficient support for its financial statements for year ending March 31, 2026.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Audit raised issues around poor oversight of online gambling platform.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Audit raised issues around workplace harassment handling.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Audit examined finances and operations of 149 government agencies.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Some errors related to unsupported changes to financial records and wrong fiscal year recording.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "SLGA launched PlayNow online gambling platform in 2022.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "SLGA did not do proper assessment of cybersecurity and risk before PlayNow launch.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "SLGA did not require BCLC to provide information about suspicious betting or cybersecurity controls.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Around 59,000 users accessed PlayNow in 2025-26, up 31% from prior year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "PlayNow made $12 million in profits in 2025-26.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Average time for harassment investigation to start increased to 73 days from 27 days.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Public Service Commission does not track complaints made to individual ministries.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "GTH hired a Chief Financial Officer on October 1.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Clemett said the extent of errors was higher than normal.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Clemett said this was one of the first times with this much difficulty in financial statements.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Minister Sean Wilson said there was nothing fraudulent or misappropriation of funds.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Wilson said errors were accounting practices since corrected.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Wilson said they were taking auditor's concerns seriously and implementing recommendations.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Wilson did not have an answer for why no CFO was in place before.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Clemett said the audit took more effort and time than expected.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Clemett said GTH had been choosing to use an accounting service provider.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Clemett said the new CFO is a professional accountant.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Clemett hoped concerns would not continue into the next year.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "Wotherspoon referenced past corruption, land scandal, and waste of public dollars.",
+      "outlets": [
+       "SaskToday"
+      ]
+     },
+     {
+      "fact": "PlayNow Saskatchewan uses platform created by British Columbia Lottery Corporation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Clemett called for better oversight of the gambling platform.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Clemett noted research shows more people seeking ER care for gambling disorders.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Volume 1 of the report was released in June.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government of Saskatchewan",
+     "Saskatchewan New Democratic Party"
+    ],
+    "field_tilt": {
+     "Saskatchewan New Democratic Party": 0.5,
+     "Government of Saskatchewan": -0.5
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Saskatchewan wants to widen the gap between electoral districts",
+   "summary": "The Saskatchewan government wants to modernize the provincial election process by widening the population gap between electoral districts from 5 per cent to 20 per cent. A bill would make permanent electoral measures applied during the 2024 elections.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La Saskatchewan veut porter de 5 à 20 % l’écart de population entre circonscriptions",
+     "link": "https://ici.radio-canada.ca/article/info/2306025/elections-saskatchewan-modification-loi",
+     "angle": "Details the bill and the 2024 electoral measures it would make permanent.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/saskatchewan-legislative-building-assemblee-legeslatif-government-regina-wascana-park-winter-43066.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Saskatchewan wants to raise district population gap from 5% to 20%.",
+      "claims": [
+       "Government hopes permanent changes would address problems with overly long ballots."
+      ],
+      "loaded": [
+       "dénoncé par l'opposition (denounced by the opposition)",
+       "règles du jeu (rules of the game)"
+      ],
+      "sources": [
+       {
+        "name": "Tim McLeod",
+        "primary": true,
+        "side": 1,
+        "role": "Saskatchewan Justice Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Carla Beck",
+        "primary": true,
+        "side": 2,
+        "role": "NDP opposition leader",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Saskatchewan",
+       "Saskatchewan New Democratic Party"
+      ],
+      "lead_with": "Saskatchewan government wants to widen electoral district population gap from 5% to 20%.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Saskatchewan": 0.5,
+       "Saskatchewan New Democratic Party": -0.5
+      },
+      "tilt_rel": {
+       "Government of Saskatchewan": 0.0,
+       "Saskatchewan New Democratic Party": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Daniel Reech",
+     "title": "Saskatchewan seeks to modernize Elections Amendment Act",
+     "link": "https://www.ctvnews.ca/regina/article/saskatchewan-seeks-to-modernize-elections-amendment-act/",
+     "angle": "Presents the effort to modernize the provincial election process through an amendment to the elections law.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/D7WOE2R6KILTWUZDCNZXIZFXBE.jpg?auth=776777e46cfd6be4d6f1fe438e6b5f6331a078d8aad82a436214ac385f0eb758&smart=true&width=1020&height=574",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Saskatchewan seeks to modernize Elections Amendment Act.",
+      "claims": [
+       "Government of Saskatchewan is looking to update the provincial election process."
+      ],
+      "loaded": [
+       "modernize"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The bill is called the Elections Amendment Act, introduced in 2026.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Saskatchewan": 0.5,
+       "Saskatchewan New Democratic Party": -0.5
+      },
+      "tilt_rel": {
+       "Government of Saskatchewan": 0.0,
+       "Saskatchewan New Democratic Party": 0.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Tim McLeod",
+      "role": "Saskatchewan Justice Minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Carla Beck",
+      "role": "NDP opposition leader",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Saskatchewan government wants to widen electoral district population gap from 5% to 20%.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "lead": "The bill is called the Elections Amendment Act, introduced in 2026.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [
+      "Saskatchewan government wants to modernize the provincial election process."
+     ],
+     "loaded": [
+      "wants to widen the gap"
+     ],
+     "ours": [
+      {
+       "text": "Saskatchewan government wants to modernize the provincial election process.",
+       "holder": ""
+      }
+     ],
+     "lead_with": "Saskatchewan government wants to widen electoral district population gap from 5% to 20%.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": [
+      "The bill is called the Elections Amendment Act, introduced in 2026."
+     ],
+     "tilt": {
+      "Government of Saskatchewan": 1.0,
+      "Saskatchewan New Democratic Party": -1.0
+     },
+     "tilt_rel": {
+      "Government of Saskatchewan": 0.5,
+      "Saskatchewan New Democratic Party": -0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "A bill would make permanent electoral measures applied during the 2024 elections.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Current law limits district population deviation to 5% from the average.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bill would ban candidates from running in more than one district.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bill would raise required signatures from 4 to 25.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bill would limit voters to supporting only one candidate.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bill would give the chief electoral officer power to counter misleading electoral information.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Justice Minister Tim McLeod says 2024 elections allowed modernized voting procedures.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "McLeod says changes aim to modernize legislation for demographic growth and transparency.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Opposition leader Carla Beck calls changes an abuse of power.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Beck says changes would alter rules in the party's favour.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Beck says proposal does not guarantee fair representation.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Beck compares the situation to voter concerns in the United States.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Government says permanent changes would address problems with overly long ballots.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government of Saskatchewan",
+     "Saskatchewan New Democratic Party"
+    ],
+    "field_tilt": {
+     "Saskatchewan New Democratic Party": -0.5,
+     "Government of Saskatchewan": 0.5
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Couple stuck in insurance limbo over home destroyed by neighbouring fire",
+   "summary": "Sabrina Porter and Steve Beaudet lost their home in a fire that started at the house next door, and they have been in a dispute with Saskatchewan Government Insurance over whether their property will be partially or fully rebuilt. More than a year has passed since the fire. SGI says it won't comment on individual claims due to privacy rules.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sarah Onyango",
+     "title": "​Sask. couple says they're in insurance limbo more than a year after fire next door destroyed their home",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/sask-couple-insurance-claim-limbo-house-fire-next-door-9.7412426?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a33a122c-d07d-4414-9ac3-41d97d4f1351,1794000971173/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C44%2C949%2C533%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Rural crime concerns bring RMs and province together in Shellbrook",
+   "summary": "Representatives from 11 rural municipalities and government officials, including Premier Scott Moe, met in Shellbrook to address rural crime concerns.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Ryan Young",
+     "title": "Rural crime concerns bring RMs, province together in Shellbrook",
+     "link": "https://www.sasktoday.ca/agriculture/rural-crime-concerns-bring-rms-province-together-in-shellbrook-13109054",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/police/rcmp-see-also-tag-sasktoday-rcmp-stock/rcmp-police-car-2-e.jpg;w=960",
+     "image_credit": "Photo courtesy Saskatchewan RCMP"
+    }
+   ]
+  }
+ ]
+}

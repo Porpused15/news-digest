@@ -1,0 +1,1496 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "toronto",
+ "name": "Greater Toronto Area",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Municipal politics",
+   "headline": "Toronto faces $1.12-billion budget shortfall, top bureaucrat warns",
+   "summary": "Toronto's interim city manager laid out a gloomy financial outlook Tuesday, warning that tough decisions could lie ahead for city services as councillors prepare to consider new taxes to close a $1.12-billion shortfall.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Joshua Freeman",
+     "title": "‘Tough decisions’ could lie ahead amid $1.12B Toronto budget shortfall",
+     "link": "https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/tough-decisions-could-lie-ahead-amid-112b-toronto-budget-shortfall/",
+     "angle": "CTV's report on the bureaucrat's warning and the scale of the shortfall.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/MNFCSSMYKNH5PGU2B2BMH3B6GU.jpg?auth=084eeab758388c7d835dc52a894a5201f4bd6d0cbcfffd140f53cc17fa1f1697&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Tough decisions amid budget shortfall",
+      "claims": [],
+      "loaded": [
+       "gloomy"
+      ],
+      "sources": [
+       {
+        "name": "Toronto's top bureaucrat",
+        "primary": true,
+        "side": 1,
+        "role": "interim city manager",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "City of Toronto (interim city manager)"
+      ],
+      "lead_with": "The interim city manager warned that tough decisions could lie ahead for city services.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Toronto": 0.5,
+       "Toronto City Council": -0.5
+      },
+      "tilt_rel": {
+       "City of Toronto": -0.5,
+       "Toronto City Council": 0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Tough budget choices ahead without new toronto ontario deal interim city manager",
+     "link": "https://www.thestar.com/news/ontario/tough-budget-choices-ahead-without-new-toronto-ontario-deal-interim-city-manager/article_f8e247c3-d1bb-57a6-802e-d91efc469632.html",
+     "angle": "Toronto Star frames the shortfall in terms of tough budget choices ahead.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Tough budget choices without new deal",
+      "claims": [
+       "Tough budget choices lie ahead without a new Toronto-Ontario deal."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Interim city manager",
+        "primary": true,
+        "side": 1,
+        "role": "interim city manager",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "City of Toronto (interim city manager)"
+      ],
+      "lead_with": "The interim city manager warned that tough decisions could lie ahead for city services.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Toronto": 1.0,
+       "Toronto City Council": -1.0
+      },
+      "tilt_rel": {
+       "City of Toronto": 0.5,
+       "Toronto City Council": -0.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Toronto's top bureaucrat",
+      "role": "interim city manager",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "name": "Interim city manager",
+      "role": "interim city manager",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Toronto Star"
+      ]
+     }
+    ],
+    "unheard": [
+     "Toronto City Council"
+    ],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [
+      "gloomy"
+     ],
+     "ours": [],
+     "lead_with": "Toronto faces a $1.12-billion budget shortfall.",
+     "lead_agree": 0,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "City of Toronto": 0.5,
+      "Toronto City Council": -0.5
+     },
+     "tilt_rel": {
+      "City of Toronto": -0.25,
+      "Toronto City Council": 0.25
+     }
+    },
+    "only": [
+     {
+      "fact": "Toronto faces a $1.12-billion budget shortfall.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Toronto's interim city manager laid out a gloomy financial outlook Tuesday.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Councillors are preparing to consider new taxes to close the shortfall.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The interim city manager warned that tough decisions could lie ahead for city services.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "City of Toronto (interim city manager)",
+     "Toronto City Council"
+    ],
+    "field_tilt": {
+     "City of Toronto": 0.75,
+     "Toronto City Council": -0.75
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Toronto rent prices rise, bucking national downward trend",
+   "summary": "A new report released Tuesday finds rents are rising in Toronto even as they fall in cities across Canada. The average rent in Toronto was $2,577 in November, up 2.2 per cent from the same date the previous year.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Toronto rent prices are on the rise, bucking national trend, new report says",
+     "link": "https://www.cbc.ca/news/canada/toronto/rents-toronto-rising-9.7453301?cmp=rss",
+     "angle": "CBC's overview of the report and the contrast with the national trend.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f78c6aa2-7799-43c2-8ab3-f45abe821c73,1796765572111/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C135%2C2500%2C1406%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Toronto rents rising against national downward trend.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Rentals.ca",
+        "primary": true,
+        "side": 0,
+        "role": "online rental website",
+        "stake": "other"
+       },
+       {
+        "name": "Urbanation",
+        "primary": true,
+        "side": 0,
+        "role": "Toronto-based research firm",
+        "stake": "other"
+       },
+       {
+        "name": "Giacomo Ladas",
+        "primary": true,
+        "side": 0,
+        "role": "communications director, Rentals.ca",
+        "stake": "other"
+       },
+       {
+        "name": "Ravi Singh",
+        "primary": true,
+        "side": 0,
+        "role": "realtor, RE/MAX Hallmark Realty",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Toronto rents rose 2.4% to $2,568 in November.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Toronto à contre-courant : les loyers y grimpent, malgré une tendance à la baisse",
+     "link": "https://ici.radio-canada.ca/article/info/2305806/loyer-toronto-appartement-cout",
+     "angle": "French-language report with the specific average rent figure and year-over-year increase.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logements-condos-toronto-location-immobilier.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Toronto rents rising against national downward trend.",
+      "claims": [
+       "The rental market is still good for tenants."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Rentals.ca",
+        "primary": true,
+        "side": 0,
+        "role": "online rental website",
+        "stake": "other"
+       },
+       {
+        "name": "Giacomo Ladas",
+        "primary": true,
+        "side": 0,
+        "role": "deputy communications director, Rentals.ca",
+        "stake": "other"
+       },
+       {
+        "name": "CMHC",
+        "primary": true,
+        "side": 0,
+        "role": "federal housing agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Thomas Delespierre",
+        "primary": true,
+        "side": 0,
+        "role": "real estate agent",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Average Toronto rent was $2,577 in November, up 2.2% year-over-year.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Rentals.ca",
+      "role": "online rental website",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Giacomo Ladas",
+      "role": "communications director, Rentals.ca",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Urbanation",
+      "role": "Toronto-based research firm",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Ravi Singh",
+      "role": "realtor, RE/MAX Hallmark Realty",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "CMHC",
+      "role": "federal housing agency",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Thomas Delespierre",
+      "role": "real estate agent",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Toronto rents rose 2.4% to $2,568 in November.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "lead": "Average Toronto rent was $2,577 in November, up 2.2% year-over-year.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Average Toronto rent was $2,577 in November, up 2.2% year-over-year.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 4,
+     "left_out": [
+      "The report is from Rentals.ca and Urbanation.",
+      "Giacomo Ladas is communications director at Rentals.ca.",
+      "Ladas said tariffs led to shelved rental projects in Toronto."
+     ]
+    },
+    "only": [
+     {
+      "fact": "Average Toronto rent was $2,577 in November, up 2.2% year-over-year.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A new report on rent prices was released Tuesday.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Average asking rent in Canada fell 2.3% to $2,027 in November.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "National rent decline is the 26th consecutive month of annual decreases.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Toronto rents rose 2.4% to $2,568 in November.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Toronto posted a second consecutive month of annual rent increase.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The report examined asking rents, not signed lease rents.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ladas said Toronto may have hit a floor in asking rents.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Two- and three-bedroom units fetch the highest rents in Toronto.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Rents are flat or down for studios and one-bedroom units.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Toronto was the only one of six largest markets with a sizeable annual gain.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Two-bedroom rents rose 3.5% to $2,930 in Toronto.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Three-bedroom rents rose 2.8% to $3,597 in Toronto.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ladas said a flood of bachelor and one-bedroom condos entered the rental market.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ladas said two- and three-bedroom units are under supplied in Toronto.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Rents declined in Hamilton, Scarborough, Mississauga, Oshawa and Oakville.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Montreal rents rose 0.2%, its first annual increase since July 2024.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Vancouver rents were down 0.3% to $2,685.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Calgary had the largest annual decline at 2.8% to $1,792.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ladas tied lower rents to economic uncertainty and higher unemployment.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ladas said Toronto rents are still about $500 below two years ago.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ravi Singh is a realtor with RE/MAX Hallmark Realty.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Singh said the rental market is more competitive than last year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Singh said tenants are submitting multiple offers and offering more deposit.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Vancouver rents rose 0.1% year-over-year.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Montreal rents rose 0.3% year-over-year.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "CMHC reported reduced international migration improved affordability in Greater Toronto.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Ontario university markets saw the largest rent reductions, including Kingston (-11.2%).",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Rentals.ca tracks Scarborough, North York, East York and Etobicoke separately.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Ladas attributed the rise partly to low prices attracting tenant interest.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Thomas Delespierre is a real estate agent.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Delespierre said little new construction has occurred in downtown Toronto.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Delespierre noted more companies requiring employees to return to office.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "September average rent was $2,554, the lowest for a September since 2021.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Many Torontonians still seek financial help to pay housing costs.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Overall mpox risk still low despite Toronto outbreak, federal agency says",
+   "summary": "The Public Health Agency of Canada says the overall risk mpox poses to Canadians remains low despite a recently declared outbreak in Toronto. The agency says transmission is limited to household members and people with close sexual contact, with minor impact on the general population.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Overall mpox risk still low despite Toronto outbreak: Public Health Agency of Canada",
+     "link": "https://globalnews.ca/news/12184323/overall-mpox-risk-still-low-despite-toronto-outbreak-public-health-agency-of-canada/",
+     "angle": "Global News quotes the agency's assessment of transmission and general-population impact.",
+     "also_in": [
+      "CTV News",
+      "Toronto Star"
+     ],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP173659487.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Kathryn Mannie",
+     "title": "Overall mpox risk still low despite Toronto outbreak, Public Health Agency of Canada says",
+     "link": "https://www.cbc.ca/news/canada/toronto/ont-toronto-mpox-9.7453188?cmp=rss",
+     "angle": "CBC's framing of the risk level in the context of the declared outbreak.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/27193507-9a7f-496f-b0ca-f775871eab8b,1732405599975/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2577%2C1449%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Toronto's FIFA World Cup costs estimated nearly $10 million under budget",
+   "summary": "A newly released city staff report estimates the final cost of hosting the 2026 FIFA World Cup in Toronto will come in below the projected $380 million, coming in nearly $9.9 million under budget.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Bryann Aguilar",
+     "title": "FIFA World Cup in Toronto estimated to come in nearly $10 million under budget: staff report",
+     "link": "https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/fifa-world-cup-in-toronto-estimated-to-come-in-nearly-10-million-under-budget-staff-report/",
+     "angle": "CTV's report with the projected budget figure and the estimated underspend.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LLPSQB42INH3NADWSEOYF2ISXY.JPG?auth=3ae2a60ffdbb92e04d3d60f1070204ae5a0010b7dd42bfbfe5e65e5f1977c036&smart=true&width=7136&height=4760",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "World Cup estimated to come in nearly $10 million under budget.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "City staff report",
+        "primary": true,
+        "side": 1,
+        "role": "city staff report",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "City of Toronto"
+      ],
+      "lead_with": "The report estimates the cost nearly $9.9 million under budget.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Toronto": 1.0,
+       "Toronto City Council": -1.0
+      },
+      "tilt_rel": {
+       "City of Toronto": 3.0,
+       "Toronto City Council": -3.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto s world cup came in 9 9 million under budget but with a catch",
+     "link": "https://www.thestar.com/news/gta/toronto-s-world-cup-came-in-9-9-million-under-budget-but-with-a-catch/article_300e6486-4d31-4be3-ae1f-0cfc90ab6e38.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "World Cup came in under budget but with a catch.",
+      "claims": [
+       "Total expenditures exceeded the council-approved spending plan.",
+       "The $380 million was described as total event costs when approved by council.",
+       "Budget figures don't account for Gardiner upgrades, police command centre, TTC reallocation."
+      ],
+      "loaded": [
+       "but with a catch"
+      ],
+      "sources": [
+       {
+        "name": "City staff report",
+        "primary": true,
+        "side": 1,
+        "role": "city staff report",
+        "stake": "party"
+       },
+       {
+        "name": "Toronto Police Service",
+        "primary": true,
+        "side": 0,
+        "role": "police service",
+        "stake": "authority"
+       },
+       {
+        "name": "City spokesperson",
+        "primary": true,
+        "side": 1,
+        "role": "city spokesperson",
+        "stake": "party"
+       },
+       {
+        "name": "Tourism Economics",
+        "primary": true,
+        "side": 0,
+        "role": "economic assessment firm",
+        "stake": "expert"
+       },
+       {
+        "name": "Pedro Antunes",
+        "primary": true,
+        "side": 0,
+        "role": "chief economist, Signal 49 Research",
+        "stake": "expert"
+       },
+       {
+        "name": "Hotel association",
+        "primary": true,
+        "side": 0,
+        "role": "hotel association",
+        "stake": "other"
+       },
+       {
+        "name": "Destination Toronto",
+        "primary": true,
+        "side": 0,
+        "role": "tourism organization",
+        "stake": "other"
+       },
+       {
+        "name": "Andrew Weir",
+        "primary": true,
+        "side": 0,
+        "role": "president, Destination Toronto",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "City of Toronto"
+      ],
+      "lead_with": "Over $30 million in ancillary costs were outside the approved $380 million budget.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Toronto": -2.0,
+       "Toronto City Council": 2.0
+      },
+      "tilt_rel": {
+       "City of Toronto": -3.0,
+       "Toronto City Council": 3.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "City staff report",
+      "role": "city staff report",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CTV News",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Toronto Police Service",
+      "role": "police service",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "City spokesperson",
+      "role": "city spokesperson",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Tourism Economics",
+      "role": "economic assessment firm",
+      "stake": "expert",
+      "side": 0,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Pedro Antunes",
+      "role": "chief economist, Signal 49 Research",
+      "stake": "expert",
+      "side": 0,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Hotel association",
+      "role": "hotel association",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Toronto Star"
+      ]
+     }
+    ],
+    "unheard": [
+     "Toronto City Council"
+    ],
+    "leads": [
+     {
+      "lead": "The report estimates the cost nearly $9.9 million under budget.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "lead": "Over $30 million in ancillary costs were outside the approved $380 million budget.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "The report estimates the cost nearly $9.9 million under budget.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 5,
+     "left_out": [],
+     "tilt": {
+      "City of Toronto": 1.0,
+      "Toronto City Council": -1.0
+     },
+     "tilt_rel": {
+      "City of Toronto": 1.5,
+      "Toronto City Council": -1.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Toronto hosted six World Cup games between June 11 and July 19.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Almost 250,000 fans attended the six Toronto games.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "330,000 people took part in the official Fan Festival.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "It was the largest sporting event in the city's history.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "The report will be debated at Wednesday's city council meeting.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Virtually all Toronto police staffing used callbacks at premium rates.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Final hosting costs estimated at about $370 million.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Spending was shared with federal and provincial governments.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "City's portion projected at about $164 million, nearly $15 million below target.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Federal government contributed about $136 million, $32 million more than planned.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Ontario committed $97 million but only about $70 million came in cash.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Over $30 million in ancillary costs were outside the approved $380 million budget.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "$9 million for Fan Festival expansion funded by FIFA, premium tickets, contingency.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "$13 million for enhanced safety paid for by Public Safety Canada.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "$8.4 million in donations raised for soccer mini-pitches.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "City spokesperson said ancillary expenses were fully funded with no new net costs.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "The $380 million budget was described as total event costs when approved.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Budget figures don't account for Gardiner Expressway upgrades or police command centre.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Tournament generated $1 billion in local economic output per assessment.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Pedro Antunes called the $1 billion figure an overestimation.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Assessment estimated over $500 million boost for local GDP.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Antunes said returns were pretty good and tourism legacy would be long-lasting.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Toronto-area hotels reported lower occupancy rates in June than last year.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Hotel association said all World Cup host cities had similar occupancy experience.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Assessment recorded $413 million in spending from about 238,000 visitors.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Visitors stayed nearly five days and spent just over $1,700 each.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "About 181,300 unique attendees went to Fan Fest.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "About 33,400 premium tickets sold; 56% of 75,900 went unsold.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "International visits rose 31% in June excluding U.S. visitors.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Visitor spending up 56% throughout the World Cup.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Destination Toronto's president said Toronto had its best August ever.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Over $40 million went to Indigenous, Black and diverse suppliers, exceeding $20 million goal.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Five months before the tournament, only $685,000 had been spent on diverse suppliers.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "City of Toronto",
+     "Toronto city council"
+    ],
+    "field_tilt": {
+     "City of Toronto": -0.5,
+     "Toronto City Council": 0.5
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Map lets Torontonians look up ambulance wait times by neighbourhood",
+   "summary": "The Toronto Star has published an interactive map allowing residents to check ambulance wait times for their neighbourhood.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Use our map to look up ambulance wait times in your toronto neighbourhood",
+     "link": "https://www.thestar.com/news/investigations/use-our-map-to-look-up-ambulance-wait-times-in-your-toronto-neighbourhood/article_413e9f34-2ef4-4efa-b998-23703938fa43.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Forced real estate sales spiking across Toronto region as lenders sell",
+   "summary": "Forced real estate sales are spiking across the Toronto region as lenders must sell properties at any price.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Forced real estate sales are spiking across the toronto region as lenders must sell at any price",
+     "link": "https://www.thestar.com/real-estate/forced-real-estate-sales-are-spiking-across-the-toronto-region-as-lenders-must-sell-at-any-price/article_cc98e127-3d1f-4628-8706-a0721f18c320.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Toronto councillor says he has lost confidence in TTC CEO",
+   "summary": "A longtime Toronto city councillor says he has lost confidence in TTC CEO Mandeep Lali amid reports that Lali awarded millions of dollars in sole-source contracts to a firm run by a former colleague.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Joshua Freeman",
+     "title": "Toronto councillor says he has lost confidence in TTC CEO",
+     "link": "https://www.ctvnews.ca/toronto/article/toronto-councillor-says-he-has-lost-confidence-in-ttc-ceo/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/E3FT7RGWXFBYJGMWHLZI6W7Q5U.png?auth=311370de507a771c65d6f718db01f20174d38dea0c43cf1d53ba5ccb33f9b190&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Toronto council may act to stop data centres competing for electricity",
+   "summary": "Toronto city council may take steps this week to prevent data centres from competing with housing and transit for the city's electricity supply.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Data centres are competing with housing and transit for toronto s electricity this week council may put a stop to that",
+     "link": "https://www.thestar.com/business/data-centres-are-competing-with-housing-and-transit-for-toronto-s-electricity-this-week-council-may-put-a-stop-to-that/article_a27ca526-7e64-4fe5-b876-4d63622e625f.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Toronto councillor wants to require restaurants to carry epipens",
+   "summary": "A Toronto councillor wants to require restaurants to carry epipens.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Why a toronto councillor wants to require restaurants to carry epipens",
+     "link": "https://www.thestar.com/news/gta/why-a-toronto-councillor-wants-to-require-restaurants-to-carry-epipens/article_c6de32b8-058e-4e62-a689-d73f1abfbb2f.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Liberals retain Scarborough North in federal byelection",
+   "summary": "The Liberals have won the Toronto riding of Scarborough North, one of six byelections held Monday.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Liberals keep hold on Scarborough North in federal byelection",
+     "link": "https://www.cbc.ca/news/canada/toronto/liberals-scarborough-north-byelection-9.7452207?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/05ac4e38-f72d-4a89-b2af-0c221f2ed173,1796736140579/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Parents seek answers over Mississauga school principal's transfer",
+   "summary": "Several parents at a Mississauga Catholic school are frustrated that a beloved principal was transferred with little warning and no clear explanation.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jayden Dill",
+     "title": "Why was a beloved Mississauga school principal transferred? Parents call for answers",
+     "link": "https://www.cbc.ca/news/canada/toronto/frustrated-parents-st-charles-garnier-principal-transfer-9.7453434?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3b91f261-1eb1-4b3d-af47-d7d730ba3025,1796769048663/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Frontline workers sound the alarm at Queen and Bathurst",
+   "summary": "A supervised consumption site located at the intersection of Queen and Bathurst closed in March 2025. Frontline workers in this area are now sounding the alarm.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Queen et Bathurst : des travailleurs de première ligne tirent la sonnette d’alarme",
+     "link": "https://ici.radio-canada.ca/article/info/2305783/queen-bathurst-drogues-toronto",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/queen-bathurst-toronto-itinerance.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Operating Hazel McCallion LRT could cost up to $90M annually",
+   "summary": "Latest estimates suggest operating the Hazel McCallion LRT in Mississauga could cost up to $90 million annually. Ontario Transportation Minister Prabmeet Sarkaria says the government will meet with City of Mississauga officials to discuss ways to mitigate costs.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Nick Westoll",
+     "title": "Latest estimates suggest operating Hazel McCallion LRT in Mississauga could cost up to $90M annually",
+     "link": "https://toronto.citynews.ca/2026/12/08/hazel-mccallion-lrt-mississauga-operating-costs-estimate-construction-update/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Oakville food bank facing rising demand",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Oakville food bank demand",
+     "link": "https://www.thespec.com/news/oakville-food-bank-demand/article_af212ac7-0a30-5bc5-a122-182a34426acc.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Woman battled cancer while homeless for five years",
+   "summary": "Pam Knox was diagnosed with Stage 3 breast cancer in June 2025 while homeless, unsure how she would get through treatment. She had been living in a shelter for five years.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Nicole Ireland, The Canadian Press",
+     "title": "This woman was homeless for 5 years. She battled cancer while living in a shelter",
+     "link": "https://www.guelphtoday.com/national-news/this-woman-was-homeless-for-5-years-she-battled-cancer-while-living-in-a-shelter-13110008",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/b06c305a3e6df5c67dd76859f2d375f105cec5653a54fd6e1e2d7393829a5cdc.jpg;w=960",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Free GO Transit and UP Express service on New Year's Eve",
+   "summary": "Metrolinx will offer complimentary service on GO Transit and UP Express on New Year's Eve. The last outbound train on the Barrie Line will depart Union Station in downtown Toronto at 2:54 a.m.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Cheryl Browne",
+     "title": "Free GO Transit and UP Express service on New Year’s Eve",
+     "link": "https://www.ctvnews.ca/barrie/article/free-go-transit-and-up-express-service-on-new-years-eve/",
+     "angle": "Covers the overall offering including UP Express.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JA4ZSUSKKFZXMIVQYA2INLGB3E.jpg?auth=8d809ed8848bac0d6b8b3c2a45a1314f8fee0c41ababc23d839e274fe5742c7a&smart=true&width=1400&height=933",
+     "image_credit": "Paige Taylor White",
+     "coverage": {
+      "kind": "news",
+      "lead": "Free GO Transit and UP Express on New Year's Eve",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Metrolinx will offer complimentary service on GO Transit and UP Express on New Year's Eve.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "BarrieToday",
+     "author": "BarrieToday Staff",
+     "title": "GO Transit offering free rides on New Year's Eve",
+     "link": "https://www.barrietoday.com/local-entertainment/go-transit-offering-free-rides-on-new-years-eve-13106456",
+     "angle": "Adds Barrie Line schedule details.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/municipal-election-2018/2018-09-20-go-train-5-rb.JPG;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "GO Transit offering free rides on New Year's Eve",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Metrolinx will offer complimentary service on GO Transit and UP Express on New Year's Eve.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Metrolinx will offer complimentary service on GO Transit and UP Express on New Year's Eve.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Metrolinx will offer complimentary service on GO Transit and UP Express on New Year's Eve.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The last outbound train on the Barrie Line will depart Union Station at 2:54 a.m.",
+      "outlets": [
+       "BarrieToday"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "toronto",
+    "barrie"
+   ]
+  }
+ ]
+}

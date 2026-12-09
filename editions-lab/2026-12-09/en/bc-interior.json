@@ -1,0 +1,340 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "bc-interior",
+ "name": "Okanagan, Kamloops & Kootenays",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Housing",
+   "headline": "Kelowna councillor pushing for more co-op housing",
+   "summary": "The City of Kelowna is exploring how to encourage more co-op housing in an effort by councillor Brady Rogers to make rent more affordable.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Dale Boyd",
+     "title": "Kelowna councillor pushing for more co-op housing",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/kelowna-councillor-pushing-for-more-coop-housing-9.7452800?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6347563,1644543868000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Suspicious fire destroys multiple RVs at West Kelowna storage yard",
+   "summary": "A suspicious fire at a storage yard in West Kelowna destroyed multiple RVs, according to the RCMP.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Lisa Steacy",
+     "title": "Suspicious fire at West Kelowna storage yard destroys multiple RVs: RCMP",
+     "link": "https://www.ctvnews.ca/vancouver/article/suspicious-fire-at-west-kelowna-storage-yard-destroys-multiple-rvs-rcmp/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/HNUQZ5FXUVE7NNCXNVFX75GE6U.jpeg?auth=bcc57daa78ce3a0ec0e87b1d0c865ff5464929679f682d6d0d58d0ab8a238a07&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "New Kelowna centre combines addiction care with farm-based recovery",
+   "summary": "A youth recovery campus in Kelowna is taking a different approach to addiction, combining live-in care with agricultural programming and plans to work with rescued animals.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Cohan Sassaman",
+     "title": "New Kelowna centre combines addiction care with farm-based recovery",
+     "link": "https://globalnews.ca/news/12183048/new-kelowna-centre-combines-addiction-care-with-farm-based-recovery/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/Screenshot-2026-12-07-181354.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Avian flu kills flock of 75 birds at ranch west of Kamloops",
+   "summary": "A rancher from Savona, a community just west of Kamloops, B.C., has lost her flock of roughly 75 birds to the avian flu.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Tara Copeland",
+     "title": "Beloved birds killed as avian flu hits ranch west of Kamloops",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/avian-flu-hits-ranch-west-of-kamloops-9.7451698?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5313199b-5fd4-47b1-b31c-b44a8f87e8ca,1796685142099/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C102%2C1079%2C606%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "$10 shuttle pilot between Vernon and SilverStar Mountain Resort launches",
+   "summary": "A $10 round-trip shuttle pilot connecting the City of Vernon and SilverStar Mountain Resort officially launched Monday, Dec. 7. Destination SilverStar spearheaded the project with funding from the City of Vernon, Tourism Vernon and the Downtown Vernon Association.",
+   "articles": [
+    {
+     "outlet": "Nanaimo News Bulletin",
+     "author": "none",
+     "title": "Ribbon cut on shuttle service connecting SilverStar Mountain to City of Vernon",
+     "link": "https://nanaimobulletin.com/2026/12/08/ribbon-cut-on-shuttle-service-connecting-silverstar-mountain-to-city-of-vernon/",
+     "angle": "Covers the ribbon-cutting ceremony for the new shuttle service.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ribbon-cutting ceremony for new shuttle service.",
+      "claims": [
+       "The shuttle allows Vernon residents to get to the mountain without driving or parking."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Michael Benedek",
+        "primary": true,
+        "side": 0,
+        "role": "executive director, Destination Silver Star",
+        "stake": "other"
+       },
+       {
+        "name": "Jillian Haller",
+        "primary": true,
+        "side": 0,
+        "role": "co-owner, Signature Connections",
+        "stake": "other"
+       },
+       {
+        "name": "Jared Ens-Rempel",
+        "primary": true,
+        "side": 0,
+        "role": "senior manager, City of Vernon",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "A ribbon-cutting ceremony was held Tuesday, Dec. 8, at the Active Living Centre.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Inaugural $10 shuttle pilot between Vernon and SilverStar Mountain Resort officially opens (Vernon)",
+     "link": "https://www.castanet.net/news/Vernon/640488/Inaugural-10-shuttle-pilot-between-Vernon-and-SilverStar-Mountain-Resort-officially-opens",
+     "angle": "Names the organizations behind the pilot and notes the resort isn't yet open for alpine skiing.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Inaugural shuttle pilot officially opens between Vernon and SilverStar.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Michael Benedek",
+        "primary": true,
+        "side": 0,
+        "role": "executive director, Destination SilverStar",
+        "stake": "other"
+       },
+       {
+        "name": "Kari Gares",
+        "primary": true,
+        "side": 0,
+        "role": "Vernon Mayor",
+        "stake": "other"
+       },
+       {
+        "name": "Jillian Haller",
+        "primary": true,
+        "side": 0,
+        "role": "co-owner, Signature Connections",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "A $10 round-trip shuttle pilot connects the City of Vernon and SilverStar Mountain Resort.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Michael Benedek",
+      "role": "executive director, Destination Silver Star",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Nanaimo News Bulletin",
+       "Castanet"
+      ]
+     },
+     {
+      "name": "Jillian Haller",
+      "role": "co-owner, Signature Connections",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Nanaimo News Bulletin",
+       "Castanet"
+      ]
+     },
+     {
+      "name": "Jared Ens-Rempel",
+      "role": "senior manager, City of Vernon",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "name": "Kari Gares",
+      "role": "Vernon Mayor",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Castanet"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "A ribbon-cutting ceremony was held Tuesday, Dec. 8, at the Active Living Centre.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "lead": "A $10 round-trip shuttle pilot connects the City of Vernon and SilverStar Mountain Resort.",
+      "outlets": [
+       "Castanet"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "A $10 round-trip shuttle pilot connects the City of Vernon and SilverStar Mountain Resort.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 9,
+     "left_out": [
+      "A ribbon-cutting ceremony was held Tuesday, Dec. 8, at the Active Living Centre.",
+      "Signature Connections operates the shuttle until the end of the ski season on April 4, 2027.",
+      "Each shuttle carries up to 10 passengers with room for skis, snowboards, and luggage.",
+      "All seats are booked ahead of time through Signature Connections' online booking system.",
+      "The shuttle has four stops: SilverStar Mountain Resort, 31st Avenue and 33rd Street, the Active Living Centre, and the Prestige Hotel.",
+      "The Regional District of North Okanagan also contributed funding."
+     ]
+    },
+    "only": [
+     {
+      "fact": "The shuttle pilot officially launched Monday, Dec. 7.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "The shuttle provides connection to Kelowna International Airport.",
+      "outlets": [
+       "Nanaimo News Bulletin"
+      ]
+     },
+     {
+      "fact": "Vernon city council endorsed the three-year pilot at its Nov. 24 meeting.",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "The program's first-year cost is estimated at $49,000, split among five partners.",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "The City of Vernon's $12,000 contribution comes from its existing economic development budget, requiring no overall budget increase.",
+      "outlets": [
+       "Castanet"
+      ]
+     },
+     {
+      "fact": "SilverStar Mountain Resort is not yet open for alpine skiing.",
+      "outlets": [
+       "Castanet"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "bc-interior"
+   ]
+  }
+ ]
+}

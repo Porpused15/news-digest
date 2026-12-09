@@ -1,0 +1,881 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "barrie",
+ "name": "Barrie, Simcoe, Muskoka & Georgian Bay",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Boil water advisory issued for Township of Ramara",
+   "summary": "A boil water advisory is in effect for the Township of Ramara. Township staff say the advisory will remain until further notice.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Cheryl Browne",
+     "title": "Boil Water Advisory for the Township of Ramara",
+     "link": "https://www.ctvnews.ca/barrie/article/boil-water-advisory-for-the-township-of-ramara/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/XHBC7FPVIVGKLLRGMTDK3P63Q4.jpg?auth=4f513a4bda8824f83232a547b4b1f7d1cdf711bebaee12172b823893004f6cf8&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Free GO Transit and UP Express service on New Year's Eve",
+   "summary": "Metrolinx will offer complimentary service on GO Transit and UP Express on New Year's Eve. The last outbound train on the Barrie Line will depart Union Station in downtown Toronto at 2:54 a.m.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Cheryl Browne",
+     "title": "Free GO Transit and UP Express service on New Year’s Eve",
+     "link": "https://www.ctvnews.ca/barrie/article/free-go-transit-and-up-express-service-on-new-years-eve/",
+     "angle": "Covers the overall offering including UP Express.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JA4ZSUSKKFZXMIVQYA2INLGB3E.jpg?auth=8d809ed8848bac0d6b8b3c2a45a1314f8fee0c41ababc23d839e274fe5742c7a&smart=true&width=1400&height=933",
+     "image_credit": "Paige Taylor White",
+     "coverage": {
+      "kind": "news",
+      "lead": "Free GO Transit and UP Express on New Year's Eve",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Metrolinx will offer complimentary service on GO Transit and UP Express on New Year's Eve.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "BarrieToday",
+     "author": "BarrieToday Staff",
+     "title": "GO Transit offering free rides on New Year's Eve",
+     "link": "https://www.barrietoday.com/local-entertainment/go-transit-offering-free-rides-on-new-years-eve-13106456",
+     "angle": "Adds Barrie Line schedule details.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/municipal-election-2018/2018-09-20-go-train-5-rb.JPG;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "GO Transit offering free rides on New Year's Eve",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Metrolinx will offer complimentary service on GO Transit and UP Express on New Year's Eve.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Metrolinx will offer complimentary service on GO Transit and UP Express on New Year's Eve.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Metrolinx will offer complimentary service on GO Transit and UP Express on New Year's Eve.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The last outbound train on the Barrie Line will depart Union Station at 2:54 a.m.",
+      "outlets": [
+       "BarrieToday"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "toronto",
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Thousands still without power days after wind storm",
+   "summary": "Thousands of residents across the region were left without power after strong winds, and many remain without electricity days later.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Moosa Imran",
+     "title": "Many still without power, days after wind storm",
+     "link": "https://www.ctvnews.ca/barrie/article/many-still-without-power-days-after-wind-storm/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VJX267EIZZFPNIFZHKZBVQ37GM.jpg?auth=1b22f8e841b574098b1155563dd9e8c3a270f3d96d34386592d049616758ff6f&smart=true&width=7360&height=4912",
+     "image_credit": "pedrosala"
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Front doors close at Stevenson Memorial Hospital in Alliston",
+   "summary": "Stevenson Memorial Hospital is warning residents that its front entrance appears closed.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Moosa Imran",
+     "title": "Front doors to close at Stevenson Memorial Hospital in Alliston",
+     "link": "https://www.ctvnews.ca/barrie/article/front-doors-to-close-at-stevenson-memorial-hospital-in-alliston/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LHVJUUBN4FBQ3CUJAVQP42B5HI.jpg?auth=cdcf70021a49d597cf0c7415fb4d6485eb65a1a139d1168729ad6d8c8cb44001&smart=true&width=720&height=540",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "New Simcoe County chair says he'll bring 'consensus first' approach to council",
+   "summary": "Newly appointed Simcoe County chair Don McIsaac says he will not impose decisions from the top, despite holding strong chair powers. \"I'm not going to slam the table and say this is the way it's going to be,\" he said.",
+   "articles": [
+    {
+     "outlet": "OrilliaMatters",
+     "author": "Nikki Cole",
+     "title": "McIsaac aims to bring 'consensus first' approach to county council",
+     "link": "https://www.orilliamatters.com/local-news/mcisaac-aims-to-bring-consensus-first-approach-to-county-council-13108534",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/county-of-simcoe/12082026ncdonmcisaac.JPG;w=960",
+     "image_credit": "Nikki Cole/BarrieToday"
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Residents raise concerns at open house on Sudbury-to-Barrie transmission line",
+   "summary": "About 100 residents attended an open house in the Greater Sudbury community of Hanmer to learn about a planned transmission line to Barrie. The preferred route will be chosen in 2027, with construction starting in 2029.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ligne d’électricité Barrie-Sudbury : des citoyens déçus de la séance d’Hydro One",
+     "link": "https://ici.radio-canada.ca/article/info/2305723/hydro-one-ligne-sudbury-barrie-ontario-electrique",
+     "angle": "French-language report on citizen disappointment with Hydro One's session and the 2027–2029 timeline.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hydro-one-ligne-electrique-sudbury-barrie-carte-traces-nicole-steve-pankow-hanmer.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Citizens disappointed by Hydro One open house",
+      "claims": [
+       "Residents were disappointed by the Hydro One open house."
+      ],
+      "loaded": [
+       "déçus",
+       "déploré",
+       "bouleversé"
+      ],
+      "sources": [
+       {
+        "name": "Patrick McCaffrey",
+        "primary": true,
+        "side": 2,
+        "role": "Hanmer farmer",
+        "stake": "affected"
+       },
+       {
+        "name": "Allan Chamberlain",
+        "primary": true,
+        "side": 2,
+        "role": "Hanmer farmer",
+        "stake": "affected"
+       },
+       {
+        "name": "Steve Pankow",
+        "primary": true,
+        "side": 2,
+        "role": "Hanmer homeowner",
+        "stake": "affected"
+       },
+       {
+        "name": "Nicole Rhéaume",
+        "primary": true,
+        "side": 2,
+        "role": "cottage owner",
+        "stake": "affected"
+       },
+       {
+        "name": "Mary Anne Caron",
+        "primary": true,
+        "side": 0,
+        "role": "open-house attendee",
+        "stake": "other"
+       },
+       {
+        "name": "Glen Bateman",
+        "primary": true,
+        "side": 1,
+        "role": "Cast Construction Resources",
+        "stake": "party"
+       },
+       {
+        "name": "Hydro One",
+        "primary": true,
+        "side": 1,
+        "role": "transmission utility",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Hydro One",
+       "Hanmer-area residents and landowners"
+      ],
+      "lead_with": "Participants said no engineers, municipal officials, or official representatives were present.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Hydro One Inc.": -2.5,
+       "Hanmer-area residents and landowners": 2.5
+      },
+      "tilt_rel": {
+       "Hydro One Inc.": -2.0,
+       "Hanmer-area residents and landowners": 2.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Angela Gemmill",
+     "title": "Open house hears concerns about Sudbury-to-Barrie transmission line",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/open-house-hears-concerns-about-sudbury-to-barrie-transmission-line/",
+     "angle": "Details the open house turnout in Hanmer and concerns raised about the line.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JJQXE3G2VVCPFPBH6KCDJCWNDM.jpg?auth=f50afed6dd4a10bae8187de1a845399a0d0d6d5c54029231320f35f2cd34ef8c&smart=true&width=1351&height=760",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Open house hears concerns about line",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "About 100 residents attended an open house in Hanmer, Greater Sudbury.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Hydro One Inc.": 0,
+       "Hanmer-area residents and landowners": 0
+      },
+      "tilt_rel": {
+       "Hydro One Inc.": 1.75,
+       "Hanmer-area residents and landowners": -1.75
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Sudbury Star",
+     "author": "",
+     "title": "New hydro line will impact many Sudbury landowners",
+     "link": "https://www.thesudburystar.com/news/new-hydro-line-will-impact-many-sudbury-landowners/",
+     "angle": "Focuses on the impact the new line will have on Sudbury landowners.",
+     "also_in": [],
+     "image": "https://www.thesudburystar.com/wp-content/uploads/sites/12/2026/12/20261207jl1793.su_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "New hydro line will impact landowners",
+      "claims": [
+       "The fourth route crosses the lake where there are fewer homes but more wildlife."
+      ],
+      "loaded": [
+       "destroy it all",
+       "great deal of stress"
+      ],
+      "sources": [
+       {
+        "name": "Gerry Viau",
+        "primary": true,
+        "side": 2,
+        "role": "Nepewassi Lake homeowner",
+        "stake": "affected"
+       },
+       {
+        "name": "Stephanie Hodsoll",
+        "primary": true,
+        "side": 1,
+        "role": "Hydro One community relations",
+        "stake": "party"
+       },
+       {
+        "name": "Matt Peredery",
+        "primary": true,
+        "side": 2,
+        "role": "Hanmer farmer",
+        "stake": "affected"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Hydro One",
+       "Hanmer-area residents and landowners"
+      ],
+      "lead_with": "Three of four proposed routes cross Viau's 2.5-acre property.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [
+       "About 100 residents attended an open house in Hanmer, Greater Sudbury.",
+       "The open house concerned a planned transmission line from Sudbury to Barrie."
+      ],
+      "tilt": {
+       "Hydro One Inc.": -1.0,
+       "Hanmer-area residents and landowners": 1.0
+      },
+      "tilt_rel": {
+       "Hydro One Inc.": 0.25,
+       "Hanmer-area residents and landowners": -0.25
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Patrick McCaffrey",
+      "role": "Hanmer farmer",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Allan Chamberlain",
+      "role": "Hanmer farmer",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Steve Pankow",
+      "role": "Hanmer homeowner",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Nicole Rhéaume",
+      "role": "cottage owner",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Mary Anne Caron",
+      "role": "open-house attendee",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Glen Bateman",
+      "role": "Cast Construction Resources",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Participants said no engineers, municipal officials, or official representatives were present.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "lead": "About 100 residents attended an open house in Hanmer, Greater Sudbury.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "lead": "Three of four proposed routes cross Viau's 2.5-acre property.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "About 100 residents attended an open house in Hanmer, Greater Sudbury.",
+      "lacking": "Sudbury Star",
+      "carried_by": [
+       "Radio-Canada",
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The open house concerned a planned transmission line from Sudbury to Barrie.",
+      "lacking": "Sudbury Star",
+      "carried_by": [
+       "Radio-Canada",
+       "CTV News"
+      ]
+     }
+    ],
+    "read": {
+     "full": 2,
+     "of": 3
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "About 100 residents attended an open house in Hanmer, Greater Sudbury.",
+     "lead_agree": 1,
+     "lead_of": 3,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Hydro One Inc.": 0,
+      "Hanmer-area residents and landowners": 0
+     },
+     "tilt_rel": {
+      "Hydro One Inc.": 1.17,
+      "Hanmer-area residents and landowners": -1.17
+     }
+    },
+    "only": [
+     {
+      "fact": "Construction is slated to start in 2029.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hydro One ran the open house at Centennial Arena in Hanmer.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "An Hydro One sign welcomed \"respectful conversations\" at the arena entrance.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Attendees included owners on proposed routes, supportive neighbours, and curious citizens.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hydro One staff were present to inform visitors.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Participants said no engineers, municipal officials, or official representatives were present.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Comments could be submitted via sticky notes, an interactive map, or a paper form.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hydro One's brochure said it wanted to listen, answer questions, and gather comments.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Patrick McCaffrey farms on Radar Road with a cattle herd.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "McCaffrey fears effects of a 500-kV line on his crops and livestock.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "McCaffrey reports ~50% calf loss near an existing high-tension line.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "McCaffrey says losses dropped after moving cattle away from the existing line.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "McCaffrey asks Hydro One to move the corridor north toward Lake Garson.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Allan Chamberlain farms in Hanmer and has done so for 52 years.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The proposed route crosses one of Chamberlain's best fields.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Chamberlain asks the line to bypass farms via the mountain.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Steve Pankow renovated his home to view the mountain.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Pankow fears a pylon on his property.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Nicole Rhéaume owns a seasonal cottage at Lake Nipissing, Astorville.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "All three proposed routes cross Rhéaume's area.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Rhéaume fears losing the cottage she hoped to leave her children.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mary Anne Caron feared pylons would cross a sacred Indigenous site.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Caron learned the ceremonial and healing site is spared by the project.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Caron supports adding electricity to Northern Ontario.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Caron questions why power would come from Barrie, not northern dams.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Glen Bateman of Cast Construction Resources sees economic benefits and jobs.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bateman cites the Sault Ste. Marie segment as a similar project.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bateman says the company works with First Nations on these projects.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Gerry Viau and his spouse bought a home on Nepewassi Lake 18 months ago.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Three of four proposed routes cross Viau's 2.5-acre property.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "The fourth route crosses the lake where there are fewer homes but more wildlife.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "The corridor spans roughly 300 km between Hanmer and Barrie.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hydro One says the project meets growing power demand and enables growth.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll: the line will energize up to 40 new mines by 2033.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll: the project will create more than 9,000 jobs.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll: capacity of 1,500 MW north and 1,000 MW south.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll: northern energy demand expected to rise 81% by 2050.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "The Monday open house drew a steady stream of concerned landowners.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Close to 200 people joined the Tuesday virtual session.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Viau says hundreds of houses could be affected, per an Hydro One rep.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Viau says he was promised market value plus 25% if expropriated.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Viau has spent about $100,000 improving the property himself.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll says Hydro One prefers routes avoiding land acquisition or displacement.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "The anticipated right of way is 150 metres wide.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll says Hydro One seeks voluntary easements unless homes are in the right of way.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Easement signers are provided financial compensation.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Matt Peredery farms on Radar Road at Willow Lane Farm.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery says offered money could not outweigh the hit to her livelihood.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery says cable radiation disorients animals and harms embryonic development.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery cites a farmer with ~50 stillbirths from pasturing under a power line.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery moved to her property to escape EMF effects at Wahnapitae.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery says crop yields were lower and livestock had short lifespans there.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery raises rare heritage breeds she calls critically endangered.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "A proposed route would cut behind Peredery's house and livestock barn.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Hydro One",
+     "Hanmer-area residents and landowners"
+    ],
+    "field_tilt": {
+     "Hanmer-area residents and landowners": 1.17,
+     "Hydro One Inc.": -1.17
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "barrie",
+    "northern-ontario"
+   ]
+  }
+ ]
+}

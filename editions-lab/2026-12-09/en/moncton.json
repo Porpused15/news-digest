@@ -1,0 +1,97 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "moncton",
+ "name": "Moncton & Eastern/Northern New Brunswick",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Education",
+   "headline": "Former Moncton High school could reopen in September 2028",
+   "summary": "The owners of the former Moncton High school are considering a reopening in September 2028. Structural problems with the historic building, including asbestos, have been dealt with.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’ancienne école Moncton High pourrait rouvrir en septembre 2028, selon les propriétaires",
+     "link": "https://ici.radio-canada.ca/article/info/2305848/moncton-high-reouverture-ecole-anglophone",
+     "angle": "Details the condition of the building and the reopening timeline.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ancienne-ecole-moncton-high-school.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Est-ce que l’ancienne école Moncton High pourrait réouvrir?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10830496/est-ce-que-ancienne-ecole-moncton-high-pourrait-reouvrir",
+     "angle": "Explores the possibility that the school could serve as an alternative to a new English-language school in Dieppe, according to developer Heritage Developments.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vv-vignette-ecole-moncton-high-jules.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "moncton"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Inkerman warming centre: less tension, but still questions",
+   "summary": "The mayor of Shippagan notes that social acceptance of the Inkerman warming centre is quietly gaining ground, even though questions remain.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Centre de réchauffement d’Inkerman : encore des questions, mais moins de tension",
+     "link": "https://ici.radio-canada.ca/article/info/2305724/centre-de-rechauffement-sans-abri-inkerman",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/reunion-municipale-shippagan.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "moncton"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Moncton anti-crime group says council did not ask questions",
+   "summary": "A spokesperson for a Moncton-based anti-crime coalition says she was stunned after her presentation to council ended Monday night without questions.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Derek Haggett",
+     "title": "Moncton anti-crime group says council did not ask questions on survey",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/moncton-anti-crime-group-says-council-did-not-ask-questions-on-survey/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QLXNLXPK3RHOHAKTOMUPTIXLBQ.jpeg?auth=c245fd6418b4ca60efd5dd1a18cf8ffd768758d4436f52460272b6d088dd1bce&smart=true&width=3520&height=1980",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "moncton"
+   ]
+  }
+ ]
+}

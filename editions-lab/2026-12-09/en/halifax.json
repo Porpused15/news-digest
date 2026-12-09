@@ -1,0 +1,504 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "halifax",
+ "name": "Halifax & Mainland Nova Scotia",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Housing",
+   "headline": "Halifax rental vacancy rate remains tight in 2026, CMHC report finds",
+   "summary": "Halifax's overall rental vacancy rate was statistically unchanged in 2026 and lower than expected, according to the Canada Mortgage and Housing Corporation's annual Rental Market Report. Affordable and family-sized units remain difficult to find.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Andrew Lam",
+     "title": "Affordable and family-sized rentals remain difficult to find in Halifax: CMHC",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/cmhc-2026-rental-market-report-9.7452432?cmp=rss",
+     "angle": "Full CMHC report details on vacancy rates and affordability challenges.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7599966,1754078510000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Affordable and family-sized rentals remain difficult to find.",
+      "claims": [],
+      "loaded": [
+       "very concerning"
+      ],
+      "sources": [
+       {
+        "name": "Canada Mortgage and Housing Corporation",
+        "primary": true,
+        "side": 1,
+        "role": "federal housing agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Kelvin Ndoro",
+        "primary": true,
+        "side": 1,
+        "role": "CMHC lead economist, Atlantic region",
+        "stake": "authority"
+       },
+       {
+        "name": "Catherine Leviten-Reid",
+        "primary": true,
+        "side": 3,
+        "role": "affordable housing researcher, Cape Breton University",
+        "stake": "expert"
+       },
+       {
+        "name": "Nova Scotia Department of Housing",
+        "primary": true,
+        "side": 2,
+        "role": "provincial housing department",
+        "stake": "party"
+       },
+       {
+        "name": "Department of Service Nova Scotia",
+        "primary": true,
+        "side": 2,
+        "role": "provincial service department",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Canada Mortgage and Housing Corporation",
+       "Nova Scotia provincial government",
+       "Affordable housing advocates and researchers"
+      ],
+      "lead_with": "Affordable and family-sized units remain difficult to find in Halifax.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Canada Mortgage and Housing Corporation": 0,
+       "Government of Nova Scotia": -1.0,
+       "Affordable housing advocates and researchers": 1.0
+      },
+      "tilt_rel": {
+       "Canada Mortgage and Housing Corporation": 0.0,
+       "Government of Nova Scotia": -1.0,
+       "Affordable housing advocates and researchers": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Halifax rental vacancy rate stagnant in 2026",
+     "link": "https://halifaxherald.com/news/halifax-rental-vacancy-rate-stagnant-in-2026/",
+     "angle": "Local coverage of the stagnant vacancy rate findings.",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/tch-rt-092326-richmondyards1_305370005.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Halifax rental vacancy rate stagnant in 2026.",
+      "claims": [],
+      "loaded": [
+       "stagnant"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Halifax overall rental vacancy rate was 2.5% in 2026, statistically unchanged from 2026.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Canada Mortgage and Housing Corporation": 0,
+       "Government of Nova Scotia": 0,
+       "Affordable housing advocates and researchers": 0
+      },
+      "tilt_rel": {
+       "Canada Mortgage and Housing Corporation": 0.0,
+       "Government of Nova Scotia": 1.0,
+       "Affordable housing advocates and researchers": -1.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Canada Mortgage and Housing Corporation",
+      "role": "federal housing agency",
+      "stake": "authority",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Kelvin Ndoro",
+      "role": "CMHC lead economist, Atlantic region",
+      "stake": "authority",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Catherine Leviten-Reid",
+      "role": "affordable housing researcher, Cape Breton University",
+      "stake": "expert",
+      "side": 3,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Nova Scotia Department of Housing",
+      "role": "provincial housing department",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Department of Service Nova Scotia",
+      "role": "provincial service department",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Affordable and family-sized units remain difficult to find in Halifax.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "lead": "Halifax overall rental vacancy rate was 2.5% in 2026, statistically unchanged from 2026.",
+      "outlets": [
+       "Chronicle Herald"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Halifax rental market described as tight in 2026.",
+     "lead_agree": 0,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": [],
+     "tilt": {
+      "Canada Mortgage and Housing Corporation": 0.67,
+      "Government of Nova Scotia": 0,
+      "Affordable housing advocates and researchers": 0
+     },
+     "tilt_rel": {
+      "Canada Mortgage and Housing Corporation": 0.67,
+      "Government of Nova Scotia": 0.17,
+      "Affordable housing advocates and researchers": -0.83
+     }
+    },
+    "only": [
+     {
+      "fact": "Halifax overall rental vacancy rate was 2.5% in 2026, statistically unchanged from 2026.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Vacancy rate was lower than CMHC had expected given units under construction.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Rental completions dropped about 37% this year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Recent rental developments are larger projects that take time to complete.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Vacancy rate for bottom 25% of prices is 0.7%, about 100 vacant units.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "About 600 vacant units in the highest price quartile.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Average rent in Halifax increased about 4% this year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "High home prices kept some households aged 25-44 renting longer than planned.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CMHC report cites unaffordability of homeownership as factor keeping rental market tight.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nova Scotia created an executive panel on housing to cut red tape and speed approvals.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nova Scotia rent cap set to expire end of 2027, currently at 5%.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Province investing over $340 million to build/preserve 3,980 affordable homes.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Province making record investments in rent supplements for 12,000+ households.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Province says it is looking at options balancing tenants and landlords on rent cap.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CMHC noted slower rent increases and higher tenant mobility as positives.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Affordable and family-sized units remain difficult to find in Halifax.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Population growth in Halifax was slower than in prior years.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Canada Mortgage and Housing Corporation",
+     "Nova Scotia provincial government",
+     "Affordable housing advocates and researchers"
+    ],
+    "field_tilt": {
+     "Affordable housing advocates and researchers": 0.5,
+     "Government of Nova Scotia": -0.5
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Halifax council discusses Wanderers Grounds redevelopment and stadium",
+   "summary": "Halifax Council discussed a proposal for a permanent 10,500-seat stadium at the Wanderers Grounds at its Tuesday meeting.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Emma Convey",
+     "title": "Halifax council discusses Wanderers Grounds redevelopment, stadium",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/halifax-council-discusses-wanderers-grounds-redevelopment-stadium/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/G7E7NODM3BERXCDQDA7KYXOF7A.jpeg?auth=3f69dac0c68e731fbce1d5324d11887180d7fc7d24d24ddfa4cebcee46322f54&smart=true&width=4032&height=2268",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Roadwork hurting holiday sales for Dartmouth-area small businesses",
+   "summary": "Dartmouth-area business owners say ongoing roadwork in front of their shops has deterred customers from coming in to do their Christmas shopping during what is supposed to be their busiest time of year.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Celina Aalders",
+     "title": "Roadwork putting a damper on holiday season sales for these HRM small businesses",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotia-small-businesses-hrm-holiday-shopping-construction-9.7452820?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f75bf8a1-70b0-44ad-bb40-d00adb1d8a39,1796751763894/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Most Halifax construction projects delayed, including Bedford ferries",
+   "summary": "Most construction projects in the Halifax area are running behind schedule, including a further two-year delay for Bedford ferries.",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Most Halifax construction projects are delayed, including another 2-year delay for Bedford ferries",
+     "link": "https://halifaxherald.com/news/most-halifax-construction-projects-delayed-2-year-delay-bedford-ferries-forum-police-headquarters/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/1208-cr-capital-update.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Woodville residents weigh options after pit assessment approved",
+   "summary": "Residents of Woodville are considering their options after a pit environmental assessment was approved.",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Woodville residents weigh options as pit environmental assessment approved",
+     "link": "https://halifaxherald.com/annapolis-valley/woodville-residents-weigh-options-as-pit-environmental-assessment-approved/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/1217-av-woodville-pit1.jpeg_306695949.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Sobey Foundation gives $1.5 million to New Glasgow library project",
+   "summary": "The Sobey Foundation has contributed $1.5 million to the New Glasgow Library Revitalization Project.",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "The Sobey Foundation contributes $1.5 million to New Glasgow Library Revitalization Project",
+     "link": "https://halifaxherald.com/new-glasgow/the-sobey-foundation-contributes-1-5-million-to-new-glasgow-library-revitalization-project/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/0716-nn-library-revitalized_304194323.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "$2.3 million in federal funds announced for Yarmouth golf and curling centre",
+   "summary": "The federal government has announced $2.3 million in funds for upgrades to the Yarmouth Golf and Curling Centre.",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "$2.3 million in federal funds announced for upgrades to the Yarmouth Golf and Curling Centre",
+     "link": "https://halifaxherald.com/tri-county/2-3-million-in-federal-funds-announced-for-upgrades-to-the-yarmouth-golf-and-curling-centre/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/1217-tc-curling-funding-1-group_306685211.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Dartmouth homeless encampment residents prepare for winter outdoors",
+   "summary": "Residents at a homeless encampment in Dartmouth are preparing for another winter living outdoors.",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Residents at Dartmouth’s homeless encampment preparing for another winter living outdoors",
+     "link": "https://halifaxherald.com/news/dartmouth-homeless-encampment-preparing-winter-living-outdoors-halifax-regional-municipality/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/tch-tk120426greedrd1_306635359_4f8856-e1796672362861.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  }
+ ]
+}

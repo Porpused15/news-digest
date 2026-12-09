@@ -1,0 +1,107 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "saguenay",
+ "name": "Saguenay–Lac-Saint-Jean",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Housing",
+   "headline": "Sharp rise in vacancy rate in Saguenay",
+   "summary": "The vacancy rate has risen sharply in Saguenay. According to the SCHL, the year was a record one for the construction of rental housing.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Forte hausse du taux d’inoccupation à Saguenay",
+     "link": "https://ici.radio-canada.ca/article/info/2305862/taux-logements-loyer-schl-inoccupation",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logement-louer-location-saguenay.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "One year after dome explosion at Port of Saguenay, Granule 777 nearing normal operations",
+   "summary": "One year after the explosion of one of its two domes at the Port of Saguenay, operations at the Granule 777 company are close to a return to normal. Annie-Claude Brisson looks back at the events.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un an après l’explosion d’un dôme au port de Saguenay",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10830581/un-an-apres-explosion-un-dome-au-port-saguenay",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/domes-explosion-granules-port-saguenay-94179.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Saguenay firefighters step up prevention efforts at homeless encampments",
+   "summary": "The Service de sécurité d'incendie de Saguenay has joined the city's homelessness committee to carry out prevention work at encampments.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Itinérance à Saguenay : les pompiers font de la prévention pour les campements",
+     "link": "https://ici.radio-canada.ca/article/info/2305884/campement-feu-itinerance-pompier-securite",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/campement-itinerance-saguenay-3430.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "City of Alma promotes Francophone music",
+   "summary": "The City of Alma is promoting Francophone music, excluding performances, dance classes and karaoke nights from the decision.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La musique francophone mise de l’avant par la Ville d’Alma",
+     "link": "https://ici.radio-canada.ca/article/info/2305779/francophone-conseil-municipal-francais",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/conseil-alma-ville-decision.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,827 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "nl",
+ "name": "Newfoundland and Labrador",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "Churchill Falls review committee questions new power deal",
+   "summary": "Three former members of Premier Tony Wakeham's Independent Review Committee sent an unprompted letter Monday night saying the new Churchill River power deal with Quebec doesn't make Newfoundland and Labrador the primary beneficiary. Wakeham has since directed his negotiating team to look into the concerns. Quebec Premier Paul St. Pierre Plamondon spoke positively to reporters following a meeting with Wakeham in Toronto.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Independent committee questions Churchill Falls deal in surprise letter",
+     "link": "https://www.cbc.ca/player/play/9.7452643?cmp=rss",
+     "angle": "CBC video explains the committee's unprompted letter and its new concerns",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0797f7da-3e5e-42c5-841c-b6722854eb6f,1796749523466/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Independent committee questions Wakeham's own deal",
+      "claims": [],
+      "loaded": [
+       "questioning Wakeham's own"
+      ],
+      "sources": [
+       {
+        "name": "Former IRC members",
+        "primary": true,
+        "side": 2,
+        "role": "former independent review committee members",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Former Independent Review Committee members (Huskilson, Holburn, Wilson)"
+      ],
+      "lead_with": "The letter says the new Churchill River power deal doesn't make N.L. the primary beneficiary.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 13,
+      "left_out": [
+       "Wakeham directed his negotiating team to look into the concerns.",
+       "Quebec Premier St-Pierre Plamondon spoke positively to reporters after meeting Wakeham in Toronto.",
+       "The IRC previously found the 2024 Churchill River power deal wasn't in the public interest.",
+       "The IRC is no longer an official entity; members are private citizens.",
+       "The IRC was led by former Emera president Chris Huskilson, with Guy Holburn and Michael Wilson.",
+       "Wakeham said he respects the members' professional competence.",
+       "The new analysis identified eight major weaknesses in the DCIA.",
+       "The deal has a 51-year fixed term with no renegotiation possibility.",
+       "The deal involves hydroelectric assets on the Churchill River and new energy development in Labrador.",
+       "The IRC said several of its prior recommendations were not followed in the renegotiation."
+      ],
+      "tilt": {
+       "Government of Newfoundland and Labrador": -2.25,
+       "Newfoundland and Labrador Independent Review Committee": 0,
+       "Government of Quebec": 0.77,
+       "Liberal Party of Newfoundland and Labrador": 1.75
+      },
+      "tilt_rel": {
+       "Government of Newfoundland and Labrador": -1.6,
+       "Newfoundland and Labrador Independent Review Committee": 1.2,
+       "Government of Quebec": -0.2,
+       "Liberal Party of Newfoundland and Labrador": 0.6
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Elizabeth Whitten",
+     "title": "Wakeham directs negotiating team to look into new concerns over Churchill power deal",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/wakeham-churchill-power-9.7452288?cmp=rss",
+     "angle": "Details Wakeham's response directing his negotiating team to investigate",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/41cbeab2-732b-4449-8d54-bb6fb0ddd46a,1792000483112/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C138%2C1616%2C909%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Wakeham directs team to review deal concerns",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Tony Wakeham",
+        "primary": true,
+        "side": 1,
+        "role": "N.L. premier",
+        "stake": "party"
+       },
+       {
+        "name": "Former IRC members (Huskilson, Holburn, Wilson)",
+        "primary": true,
+        "side": 2,
+        "role": "former independent review committee members",
+        "stake": "other"
+       },
+       {
+        "name": "John Hogan",
+        "primary": true,
+        "side": 4,
+        "role": "Liberal Leader",
+        "stake": "party"
+       },
+       {
+        "name": "Jim Dinn",
+        "primary": true,
+        "side": 4,
+        "role": "NDP Leader",
+        "stake": "party"
+       },
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 3,
+        "role": "Quebec premier",
+        "stake": "party"
+       },
+       {
+        "name": "CBC Radio's The St. John's Morning Show",
+        "primary": false,
+        "side": 0,
+        "role": "radio program",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 4,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Newfoundland and Labrador government under Premier Tony Wakeham",
+       "Former Independent Review Committee members (Huskilson, Holburn, Wilson)",
+       "Quebec government under Premier Paul St-Pierre Plamondon",
+       "Newfoundland and Labrador opposition parties (Liberals, NDP)"
+      ],
+      "lead_with": "Wakeham directed his negotiating team to look into the concerns.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 5,
+      "left_out": [
+       "Quebec Premier St-Pierre Plamondon spoke positively to reporters after meeting Wakeham in Toronto."
+      ],
+      "tilt": {
+       "Government of Newfoundland and Labrador": 1.0,
+       "Newfoundland and Labrador Independent Review Committee": 0,
+       "Government of Quebec": -0.98,
+       "Liberal Party of Newfoundland and Labrador": 0
+      },
+      "tilt_rel": {
+       "Government of Newfoundland and Labrador": 2.3,
+       "Newfoundland and Labrador Independent Review Committee": 1.5,
+       "Government of Quebec": -2.3,
+       "Liberal Party of Newfoundland and Labrador": -1.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "NL government’s former Churchill Falls independent review committee says deal doesn’t ‘guarantee’ province as beneficiary",
+     "link": "https://thetelegram.com/news/newfoundland-labrador-news/newfoundland-labrador-politics/nl-governments-former-churchill-falls-review-committee-says-deal-doesnt-guarantee-province-as-beneficiary/",
+     "angle": "The Telegram's coverage of the committee's finding that the deal doesn't guarantee the province as beneficiary",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2026/06/MOU-review.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Former review committee says deal doesn't guarantee beneficiary status",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Former NL government's independent review committee",
+        "primary": true,
+        "side": 2,
+        "role": "former independent review committee",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Former Independent Review Committee members (Huskilson, Holburn, Wilson)"
+      ],
+      "lead_with": "The letter says the new Churchill River power deal doesn't make N.L. the primary beneficiary.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 13,
+      "left_out": [
+       "Three former IRC members sent an unprompted letter Monday night.",
+       "Wakeham directed his negotiating team to look into the concerns.",
+       "Quebec Premier St-Pierre Plamondon spoke positively to reporters after meeting Wakeham in Toronto.",
+       "The IRC previously found the 2024 Churchill River power deal wasn't in the public interest.",
+       "The IRC is no longer an official entity; members are private citizens.",
+       "The IRC was led by former Emera president Chris Huskilson, with Guy Holburn and Michael Wilson.",
+       "Wakeham said he respects the members' professional competence.",
+       "The new analysis identified eight major weaknesses in the DCIA.",
+       "The deal has a 51-year fixed term with no renegotiation possibility.",
+       "The deal involves hydroelectric assets on the Churchill River and new energy development in Labrador.",
+       "The letter was sent to all 40 MHAs in the province.",
+       "The IRC said several of its prior recommendations were not followed in the renegotiation."
+      ],
+      "tilt": {
+       "Government of Newfoundland and Labrador": -1.0,
+       "Newfoundland and Labrador Independent Review Committee": -1.98,
+       "Government of Quebec": 1.02,
+       "Liberal Party of Newfoundland and Labrador": 2.0
+      },
+      "tilt_rel": {
+       "Government of Newfoundland and Labrador": -0.1,
+       "Newfoundland and Labrador Independent Review Committee": -0.9,
+       "Government of Quebec": 0.1,
+       "Liberal Party of Newfoundland and Labrador": 0.9
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "In Newfoundland and Labrador, criticism of a new hydro deal with Quebec is mounting",
+     "link": "https://www.ctvnews.ca/canada/newfoundland-and-labrador/article/in-newfoundland-and-labrador-criticism-of-a-new-hydro-deal-with-quebec-is-mounting/",
+     "angle": "Canadian Press reports on mounting criticism of the tentative multibillion-dollar deal",
+     "also_in": [
+      "Hamilton Spectator",
+      "Peterborough Examiner",
+      "St. Catharines Standard",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/TFY4JN2AMUF65TEVBXSFY3PUI4.jpg?auth=5825be0dd90e3f2e6a5200c60fca503a570149ac39f02c34c33a8563a9d362f2&smart=true&width=1400&height=817",
+     "image_credit": "Paul Daly",
+     "coverage": {
+      "kind": "news",
+      "lead": "Criticism of new hydro deal with Quebec mounting",
+      "claims": [],
+      "loaded": [
+       "criticism ... is mounting"
+      ],
+      "sources": [
+       {
+        "name": "Former panel members",
+        "primary": true,
+        "side": 2,
+        "role": "former review panel members",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Former Independent Review Committee members (Huskilson, Holburn, Wilson)"
+      ],
+      "lead_with": "The letter says the new Churchill River power deal doesn't make N.L. the primary beneficiary.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 13,
+      "left_out": [
+       "Three former IRC members sent an unprompted letter Monday night.",
+       "Wakeham directed his negotiating team to look into the concerns.",
+       "Quebec Premier St-Pierre Plamondon spoke positively to reporters after meeting Wakeham in Toronto.",
+       "The IRC previously found the 2024 Churchill River power deal wasn't in the public interest.",
+       "The IRC is no longer an official entity; members are private citizens.",
+       "The IRC was led by former Emera president Chris Huskilson, with Guy Holburn and Michael Wilson.",
+       "Wakeham said he respects the members' professional competence.",
+       "The new analysis identified eight major weaknesses in the DCIA.",
+       "The deal has a 51-year fixed term with no renegotiation possibility.",
+       "The letter was sent to all 40 MHAs in the province.",
+       "The IRC said several of its prior recommendations were not followed in the renegotiation."
+      ],
+      "tilt": {
+       "Government of Newfoundland and Labrador": -1.75,
+       "Newfoundland and Labrador Independent Review Committee": -1.73,
+       "Government of Quebec": 1.27,
+       "Liberal Party of Newfoundland and Labrador": 2.25
+      },
+      "tilt_rel": {
+       "Government of Newfoundland and Labrador": -1.0,
+       "Newfoundland and Labrador Independent Review Committee": -0.6,
+       "Government of Quebec": 0.4,
+       "Liberal Party of Newfoundland and Labrador": 1.2
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Churchill Falls : le nouvel accord ne servirait toujours pas les intérêts de T.-N.-L.",
+     "link": "https://ici.radio-canada.ca/article/info/2305778/nouvelle-enetente-churchill-falls-rapport-experts-insatisfaits",
+     "angle": "Radio-Canada reports in French on the committee's assessment",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lignes-transport-churchill-falls-smith.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "New deal still doesn't serve N.L. interests",
+      "claims": [
+       "The deal could represent tens of billions of dollars for the provincial treasury."
+      ],
+      "loaded": [
+       "ne servirait toujours pas les intérêts",
+       "Un prix dérisoire",
+       "L'opposition s'indigne"
+      ],
+      "sources": [
+       {
+        "name": "IRC (Huskilson, Holburn, Wilson)",
+        "primary": true,
+        "side": 2,
+        "role": "former independent review committee",
+        "stake": "other"
+       },
+       {
+        "name": "Tony Wakeham",
+        "primary": true,
+        "side": 1,
+        "role": "N.L. premier",
+        "stake": "party"
+       },
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 3,
+        "role": "Quebec premier",
+        "stake": "party"
+       },
+       {
+        "name": "CBC",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet that obtained documents",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 4,
+      "relies_on": [
+       "CBC News"
+      ],
+      "sides_named": [
+       "Newfoundland and Labrador government under Premier Tony Wakeham",
+       "Former Independent Review Committee members (Huskilson, Holburn, Wilson)",
+       "Quebec government under Premier Paul St-Pierre Plamondon"
+      ],
+      "lead_with": "The letter says the new Churchill River power deal doesn't make N.L. the primary beneficiary.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [],
+      "tilt": {
+       "Government of Newfoundland and Labrador": -0.5,
+       "Newfoundland and Labrador Independent Review Committee": 1.52,
+       "Government of Quebec": -0.48,
+       "Liberal Party of Newfoundland and Labrador": -0.5
+      },
+      "tilt_rel": {
+       "Government of Newfoundland and Labrador": 0.5,
+       "Newfoundland and Labrador Independent Review Committee": 3.3,
+       "Government of Quebec": -1.7,
+       "Liberal Party of Newfoundland and Labrador": -2.1
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Sara Strickland",
+     "title": "Quebec Premier Positive Following Meeting with Wakeham",
+     "link": "https://vocm.com/2026/12/09/quebec-premier-positive-following-meeting-with-wakeham/",
+     "angle": "Quebec Premier's reaction following his meeting with Wakeham in Toronto",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/pspp.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec Premier positive after meeting with Wakeham",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 3,
+        "role": "Quebec premier",
+        "stake": "party"
+       },
+       {
+        "name": "CPAC",
+        "primary": false,
+        "side": 0,
+        "role": "broadcast media",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Quebec government under Premier Paul St-Pierre Plamondon"
+      ],
+      "lead_with": "Quebec Premier St-Pierre Plamondon spoke positively to reporters after meeting Wakeham in Toronto.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 12,
+      "left_out": [
+       "Three former IRC members sent an unprompted letter Monday night.",
+       "The letter says the new Churchill River power deal doesn't make N.L. the primary beneficiary.",
+       "Wakeham directed his negotiating team to look into the concerns.",
+       "The IRC previously found the 2024 Churchill River power deal wasn't in the public interest.",
+       "The IRC is no longer an official entity; members are private citizens.",
+       "The IRC was led by former Emera president Chris Huskilson, with Guy Holburn and Michael Wilson.",
+       "Wakeham said he respects the members' professional competence.",
+       "The new analysis identified eight major weaknesses in the DCIA.",
+       "The deal has a 51-year fixed term with no renegotiation possibility.",
+       "The deal involves hydroelectric assets on the Churchill River and new energy development in Labrador.",
+       "The letter was sent to all 40 MHAs in the province.",
+       "The IRC said several of its prior recommendations were not followed in the renegotiation."
+      ],
+      "tilt": {
+       "Government of Newfoundland and Labrador": -1.0,
+       "Newfoundland and Labrador Independent Review Committee": -4.98,
+       "Government of Quebec": 4.02,
+       "Liberal Party of Newfoundland and Labrador": 2.0
+      },
+      "tilt_rel": {
+       "Government of Newfoundland and Labrador": -0.1,
+       "Newfoundland and Labrador Independent Review Committee": -4.5,
+       "Government of Quebec": 3.7,
+       "Liberal Party of Newfoundland and Labrador": 0.9
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Paul St-Pierre Plamondon",
+      "role": "Quebec premier",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada",
+       "VOCM"
+      ]
+     },
+     {
+      "name": "Tony Wakeham",
+      "role": "N.L. premier",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Former IRC members",
+      "role": "former independent review committee members",
+      "stake": "other",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Former IRC members (Huskilson, Holburn, Wilson)",
+      "role": "former independent review committee members",
+      "stake": "other",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "John Hogan",
+      "role": "Liberal Leader",
+      "stake": "party",
+      "side": 4,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Jim Dinn",
+      "role": "NDP Leader",
+      "stake": "party",
+      "side": 4,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "The letter says the new Churchill River power deal doesn't make N.L. the primary beneficiary.",
+      "outlets": [
+       "CBC News",
+       "The Telegram",
+       "CTV News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "lead": "Wakeham directed his negotiating team to look into the concerns.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "lead": "Quebec Premier St-Pierre Plamondon spoke positively to reporters after meeting Wakeham in Toronto.",
+      "outlets": [
+       "VOCM"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Quebec Premier St-Pierre Plamondon spoke positively to reporters after meeting Wakeham in Toronto.",
+      "lacking": "CBC News",
+      "carried_by": [
+       "Radio-Canada",
+       "VOCM"
+      ]
+     }
+    ],
+    "read": {
+     "full": 2,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "The letter says the new Churchill River power deal doesn't make N.L. the primary beneficiary.",
+     "lead_agree": 4,
+     "lead_of": 6,
+     "shared": 13,
+     "left_out": [
+      "The IRC previously found the 2024 Churchill River power deal wasn't in the public interest.",
+      "The IRC is no longer an official entity; members are private citizens.",
+      "The IRC was led by former Emera president Chris Huskilson, with Guy Holburn and Michael Wilson.",
+      "Wakeham said he respects the members' professional competence.",
+      "The new analysis identified eight major weaknesses in the DCIA.",
+      "The deal has a 51-year fixed term with no renegotiation possibility.",
+      "The deal involves hydroelectric assets on the Churchill River and new energy development in Labrador.",
+      "The letter was sent to all 40 MHAs in the province.",
+      "The IRC said several of its prior recommendations were not followed in the renegotiation."
+     ],
+     "tilt": {
+      "Government of Newfoundland and Labrador": 0,
+      "Newfoundland and Labrador Independent Review Committee": -2.23,
+      "Government of Quebec": 1.77,
+      "Liberal Party of Newfoundland and Labrador": 0.75
+     },
+     "tilt_rel": {
+      "Government of Newfoundland and Labrador": 0.67,
+      "Newfoundland and Labrador Independent Review Committee": -1.0,
+      "Government of Quebec": 0.83,
+      "Liberal Party of Newfoundland and Labrador": -0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Wakeham said the province is on 'cusp of a historic opportunity.'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Quebec Premier had announced an internal audit of the deal last month.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wakeham said 'a deal is a deal' and the province is not open to changes.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Liberal Leader Hogan called for the deal to be brought to the House of Assembly.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hogan said the IRC members were 'handpicked' by Wakeham.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hogan said 'Newfoundlanders don't want this deal.'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP Leader Dinn wished the members had raised concerns months earlier.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Dinn said there has been no transparency around the deal.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The provincial NDP called for a pause to the deal.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wakeham was absent from a news conference of Canada's premiers in Toronto.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The deal is described as multibillion-dollar and tentative.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The IRC recommended a referendum on the definitive agreements.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The existing 1969 Churchill Falls contract lets Hydro-Québec buy power at 0.2 cents/kWh until 2041.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The IRC said N.L. could continue to lack electricity for economic development.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The deal gives Quebec the last word on Gull Island construction.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The IRC acknowledged some improvements were made, including Gull Island debt repayment.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Wakeham said the experts played no role in negotiations with Quebec.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Both opposition parties voted against the framework agreement in September.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Dinn said the deal has become a 'political football' and both PCs and Liberals 'fumbled that ball.'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hogan questioned whether Wakeham would now renegotiate after saying it was impossible.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The absence of market-based pricing for N.L. energy was raised.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Dinn wants an independent review of the DCIA.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The IRC said N.L. is finalizing agreements without knowing the full cost and feasibility of all projects.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Newfoundland and Labrador government under Premier Tony Wakeham",
+     "Former Independent Review Committee members (Huskilson, Holburn, Wilson)",
+     "Quebec government under Premier Paul St-Pierre Plamondon",
+     "Newfoundland and Labrador opposition parties (Liberals, NDP)"
+    ],
+    "field_tilt": {
+     "Liberal Party of Newfoundland and Labrador": 1.25,
+     "Government of Newfoundland and Labrador": -0.92,
+     "Government of Quebec": 0.94,
+     "Newfoundland and Labrador Independent Review Committee": -1.2
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Questions remain over how much relief gas tax cut will bring NL drivers",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "How much relief will NL drivers get from the PC government’s gas tax cut?",
+     "link": "https://thetelegram.com/news/newfoundland-labrador-news/newfoundland-labrador-politics/gas-tax-relief/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2026/12/1207-tg-gas-prices-kg6620.tg_306682747.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Labour",
+   "headline": "Province appoints five-person committee to review minimum wage process",
+   "summary": "The province has appointed a new five-person committee to review the process for setting the minimum wage. The committee includes a chair and two workers.",
+   "articles": [
+    {
+     "outlet": "VOCM",
+     "author": "Sara Strickland",
+     "title": "Committee Appointed to Review Minimum Wage",
+     "link": "https://vocm.com/2026/12/09/committee-appointed-to-review-minimum-wage/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2020/09/Piggy-Bank-Money.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "No details yet on PC government's promised tuition rebate, students say",
+   "summary": "Despite a campaign promise and millions earmarked for a tuition rebate, the PC government has yet to release details of its plan. Canadian Federation of Students representative Nicolas Keough says the uncertainty is hurting students.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Elizabeth Whitten",
+     "title": "Tuition rebate was a PC campaign promise, but there are still no details, says Canadian Federation of Students",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-tuition-rebate-9.7452176?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/76075129-3c9f-47fc-be39-8181f469fa5f,1788296704921/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "N.L. road-digging ban frustrates family's land sale plans",
+   "summary": "Elaine Bickford's plan to sell an undeveloped plot of land in Conception Bay South to finance her retirement has been derailed by a new government policy that forbids cutting newly paved government-owned roads for two years, says her son.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Terry Roberts",
+     "title": "N.L.'s ban on digging up newly paved roads causes frustration for one family",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/roads-cutting-mortorium-9.7452302?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ca878418-5e12-495b-bf8d-a31bd8fe2d3f,1796737915279/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C351%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,627 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "abitibi",
+ "name": "Abitibi-Témiscamingue & Nord-du-Québec",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "Glencore pledges $400M to cut pollution at Horne smelter",
+   "summary": "Glencore says it will invest $400 million to install powerful filtration systems at the Horne copper smelter in Rouyn-Noranda, Que., which has drawn scrutiny over its emissions. The company says the upgrades will bring the facility in line with the arsenic emissions target imposed by the Quebec government by September 2029. The Globe and Mail reports the commitment signals Glencore's intent to keep the facility open despite years-long controversy over health effects.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Fonderie Horne : 400 M$ pour capter les polluants s’échappant des bâtiments",
+     "link": "https://ici.radio-canada.ca/article/info/2305831/fonderie-horne-investissements-gaz-rouyn-arsenic",
+     "angle": "French-language coverage framing the investment as the long-awaited follow-through after years of waiting.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fonderie-horne-rouyn-noranda-decembre-2026.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Horne smelter investment concretized after years of waiting",
+      "claims": [
+       "Public health still considers emission levels concerning."
+      ],
+      "loaded": [
+       "Après des années d'attente (After years of waiting)",
+       "sursis (reprieve)"
+      ],
+      "sources": [
+       {
+        "name": "Donald Piché",
+        "primary": true,
+        "side": 1,
+        "role": "Horne smelter general manager",
+        "stake": "party"
+       },
+       {
+        "name": "Vincent Plante",
+        "primary": true,
+        "side": 1,
+        "role": "Glencore copper executive",
+        "stake": "party"
+       },
+       {
+        "name": "Shawn Smith",
+        "primary": true,
+        "side": 3,
+        "role": "union president",
+        "stake": "party"
+       },
+       {
+        "name": "Assemblée nationale",
+        "primary": true,
+        "side": 2,
+        "role": "Quebec legislature",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Glencore",
+       "Quebec government",
+       "Horne smelter workers' union"
+      ],
+      "lead_with": "Glencore will invest $400 million at the Horne copper smelter in Rouyn-Noranda, Que.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 4,
+      "left_out": [
+       "Glencore is a Swiss multinational company."
+      ],
+      "tilt": {
+       "Glencore": 1.0,
+       "Government of Quebec": 0,
+       "Syndicat des travailleurs de la mine Noranda-CSN": 0,
+       "City of Rouyn-Noranda": -1.0
+      },
+      "tilt_rel": {
+       "Glencore": 1.44,
+       "Government of Quebec": 1.19,
+       "Syndicat des travailleurs de la mine Noranda-CSN": -0.81,
+       "City of Rouyn-Noranda": -1.81
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Julia Page",
+     "title": "$400M investment to reduce pollutants at Rouyn-Noranda, Que., smelter confirmed",
+     "link": "https://www.cbc.ca/news/canada/quebec/glencore-investment-horne-smelter-confirmed-9.7453326?cmp=rss",
+     "angle": "Details on the filtration systems and the September 2029 arsenic emissions target set by the Quebec government.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0901bd79-c8aa-4749-9a9d-46f7a0f8a69c,1796768872603/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "$400M investment confirmed; Glencore on track for 2029 target",
+      "claims": [
+       "The investment ensures continued operations at the Horne smelter.",
+       "A new system will capture up to 99% of arsenic from the converter area."
+      ],
+      "loaded": [
+       "intense scrutiny",
+       "hinting at a potential closure",
+       "shook residents"
+      ],
+      "sources": [
+       {
+        "name": "Vincent Plante",
+        "primary": true,
+        "side": 1,
+        "role": "Glencore copper executive",
+        "stake": "party"
+       },
+       {
+        "name": "Shawn Smith",
+        "primary": true,
+        "side": 3,
+        "role": "union president",
+        "stake": "party"
+       },
+       {
+        "name": "Gilles Chapadeau",
+        "primary": true,
+        "side": 4,
+        "role": "mayor of Rouyn-Noranda",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Glencore",
+       "Horne smelter workers' union",
+       "Rouyn-Noranda residents"
+      ],
+      "lead_with": "Glencore will invest $400 million at the Horne copper smelter in Rouyn-Noranda, Que.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "Glencore": 1.0,
+       "Government of Quebec": -0.98,
+       "Syndicat des travailleurs de la mine Noranda-CSN": 0,
+       "City of Rouyn-Noranda": 0
+      },
+      "tilt_rel": {
+       "Glencore": 1.44,
+       "Government of Quebec": -0.06,
+       "Syndicat des travailleurs de la mine Noranda-CSN": -0.81,
+       "City of Rouyn-Noranda": -0.56
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Glencore pledges $400M to reduce emissions at Horne Smelter in Quebec",
+     "link": "https://globalnews.ca/news/12184192/glencore-pledges-400m-to-reduce-emissions-at-horne-smelter-in-quebec/",
+     "angle": "Focuses on Glencore's stated plan to improve the smelter's environmental performance.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/57f2f591dcc160a95606d67124c4b4216e266256fb62ea713def20919e2760b6.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Glencore pledges $400M to reduce smelter emissions",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Glencore Canada",
+        "primary": true,
+        "side": 1,
+        "role": "smelter operator",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Glencore"
+      ],
+      "lead_with": "Glencore will invest $400 million at the Horne copper smelter in Rouyn-Noranda, Que.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 10,
+      "left_out": [
+       "Quebec imposed an arsenic emissions target of 15 ng/m³ by September 2029.",
+       "Quebec's Bill 11 extended the compliance deadline by about two years.",
+       "Glencore had threatened to suspend investment and close the smelter last winter.",
+       "A new filtration system will capture up to 99% of arsenic in the converter area.",
+       "About 60 workers left during the uncertainty; positions have since been refilled.",
+       "The union president says workers feel a great sense of relief.",
+       "Glencore is a Swiss multinational company."
+      ],
+      "tilt": {
+       "Glencore": -1.0,
+       "Government of Quebec": -0.98,
+       "Syndicat des travailleurs de la mine Noranda-CSN": 1.0,
+       "City of Rouyn-Noranda": 1.0
+      },
+      "tilt_rel": {
+       "Glencore": -1.06,
+       "Government of Quebec": -0.06,
+       "Syndicat des travailleurs de la mine Noranda-CSN": 0.44,
+       "City of Rouyn-Noranda": 0.69
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Nicolas Van Praet",
+     "title": "Glencore to spend $400-million to cut pollution at Quebec copper smelter",
+     "link": "https://www.theglobeandmail.com/business/article-glencore-spending-cut-pollution-quebec-horne-copper-smelter/",
+     "angle": "Reports the investment as a signal that Glencore intends to keep the facility open despite ongoing controversy.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/JNVYOSG6ZZMJHORJ6LNSZAHAJI.jpg?auth=e9f08bbe7f0d51fde431496f01d5baccbbba5e605fe9574b543f8f5736dbc601&smart=true&width=4032&height=3024",
+     "image_credit": "Stephane Blais",
+     "coverage": {
+      "kind": "news",
+      "lead": "Glencore signals commitment to keeping smelter open",
+      "claims": [
+       "The commitment signals intent to keep the facility open."
+      ],
+      "loaded": [
+       "signals commitment"
+      ],
+      "sources": [
+       {
+        "name": "Glencore",
+        "primary": true,
+        "side": 1,
+        "role": "smelter operator",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Glencore"
+      ],
+      "lead_with": "Glencore will invest $400 million at the Horne copper smelter in Rouyn-Noranda, Que.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 9,
+      "left_out": [
+       "Quebec imposed an arsenic emissions target of 15 ng/m³ by September 2029.",
+       "Quebec's Bill 11 extended the compliance deadline by about two years.",
+       "Glencore had threatened to suspend investment and close the smelter last winter.",
+       "A new filtration system will capture up to 99% of arsenic in the converter area.",
+       "About 60 workers left during the uncertainty; positions have since been refilled.",
+       "The union president says workers feel a great sense of relief."
+      ],
+      "tilt": {
+       "Glencore": 0,
+       "Government of Quebec": -1.23,
+       "Syndicat des travailleurs de la mine Noranda-CSN": 0.75,
+       "City of Rouyn-Noranda": 0.75
+      },
+      "tilt_rel": {
+       "Glencore": -0.12,
+       "Government of Quebec": -0.38,
+       "Syndicat des travailleurs de la mine Noranda-CSN": 0.12,
+       "City of Rouyn-Noranda": 0.38
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Glencore pledges 400 million to reduce emissions at horne smelter in quebec",
+     "link": "https://www.thestar.com/news/canada/quebec/glencore-pledges-400-million-to-reduce-emissions-at-horne-smelter-in-quebec/article_06246022-0f2c-52f4-ada2-73befe363032.html",
+     "angle": "Brief summary of the pledge.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Glencore pledges 400 million to reduce emissions",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Glencore will invest $400 million at the Horne copper smelter in Rouyn-Noranda, Que.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 10,
+      "left_out": [
+       "The Horne smelter has drawn scrutiny over its emissions and health effects.",
+       "Quebec imposed an arsenic emissions target of 15 ng/m³ by September 2029.",
+       "Quebec's Bill 11 extended the compliance deadline by about two years.",
+       "Glencore had threatened to suspend investment and close the smelter last winter.",
+       "A new filtration system will capture up to 99% of arsenic in the converter area.",
+       "About 60 workers left during the uncertainty; positions have since been refilled.",
+       "The union president says workers feel a great sense of relief.",
+       "Glencore is a Swiss multinational company."
+      ],
+      "tilt": {
+       "Glencore": -1.5,
+       "Government of Quebec": -1.48,
+       "Syndicat des travailleurs de la mine Noranda-CSN": 1.5,
+       "City of Rouyn-Noranda": 1.5
+      },
+      "tilt_rel": {
+       "Glencore": -1.69,
+       "Government of Quebec": -0.69,
+       "Syndicat des travailleurs de la mine Noranda-CSN": 1.06,
+       "City of Rouyn-Noranda": 1.31
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Vincent Plante",
+      "role": "Glencore copper executive",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada",
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Shawn Smith",
+      "role": "union president",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "Radio-Canada",
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Donald Piché",
+      "role": "Horne smelter general manager",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Assemblée nationale",
+      "role": "Quebec legislature",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Gilles Chapadeau",
+      "role": "mayor of Rouyn-Noranda",
+      "stake": "party",
+      "side": 4,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Glencore Canada",
+      "role": "smelter operator",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [
+     {
+      "fact": "Glencore is a Swiss multinational company.",
+      "lacking": "Radio-Canada",
+      "carried_by": [
+       "CBC News",
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "read": {
+     "full": 2,
+     "of": 5
+    },
+    "digest": {
+     "claims": [
+      "The commitment signals Glencore's intent to keep the facility open."
+     ],
+     "loaded": [
+      "powerful"
+     ],
+     "ours": [
+      {
+       "text": "The commitment signals Glencore's intent to keep the facility open.",
+       "holder": ""
+      }
+     ],
+     "lead_with": "Glencore will invest $400 million at the Horne copper smelter in Rouyn-Noranda, Que.",
+     "lead_agree": 5,
+     "lead_of": 5,
+     "shared": 10,
+     "left_out": [
+      "Quebec's Bill 11 extended the compliance deadline by about two years.",
+      "Glencore had threatened to suspend investment and close the smelter last winter.",
+      "A new filtration system will capture up to 99% of arsenic in the converter area.",
+      "About 60 workers left during the uncertainty; positions have since been refilled.",
+      "The union president says workers feel a great sense of relief.",
+      "Glencore is a Swiss multinational company."
+     ],
+     "tilt": {
+      "Glencore": -0.5,
+      "Government of Quebec": -0.48,
+      "Syndicat des travailleurs de la mine Noranda-CSN": 0.5,
+      "City of Rouyn-Noranda": 0.5
+     },
+     "tilt_rel": {
+      "Glencore": -0.35,
+      "Government of Quebec": 0.45,
+      "Syndicat des travailleurs de la mine Noranda-CSN": -0.15,
+      "City of Rouyn-Noranda": 0.05
+     }
+    },
+    "only": [
+     {
+      "fact": "The smelter processes 700,000 metric tonnes of copper per year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Glencore's copper operations support over 3,275 direct and indirect jobs.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A buffer zone will require relocating 200 residents near the smelter.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "57 of 82 properties in the buffer zone have been acquired by Glencore.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Mayor says less than half of $88.3M promised by the province reached Rouyn-Noranda.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Average arsenic concentration in the air slightly increased in 2025.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Public health still considers the emission levels concerning.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Quebec's provincial standard for arsenic is 3 ng/m³; the plant has never met it.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The smelter site was first built in 1927.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The mayor calls the investment a great day for the community.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The mayor wants to organize a public assembly in early 2027.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Only 90 of 200 promised social housing units have been built.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The smelter is located a few blocks from downtown residential neighbourhoods.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "About $60 million of the investment has already been spent.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Three major projects will be completed by the September 2029 deadline.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The smelter has 400 unionized employees.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Glencore",
+     "Quebec government",
+     "Horne smelter workers' union",
+     "Rouyn-Noranda residents"
+    ],
+    "field_tilt": {
+     "Syndicat des travailleurs de la mine Noranda-CSN": 0.65,
+     "Government of Quebec": -0.93,
+     "City of Rouyn-Noranda": 0.45,
+     "Glencore": -0.1
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "150 seniors seek rent reduction at Jardins du Patrimoine",
+   "summary": "150 seniors are seeking a rent reduction in court at the Jardins du Patrimoine. Their file before the Tribunal administratif du logement already exceeds 11,000 pages.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "150 aînés réclament en cour une baisse de loyer aux Jardins du Patrimoine",
+     "link": "https://ici.radio-canada.ca/article/info/2305537/rpa-loyer-aines-bail-contestation-justice",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gerald-levesque-monique-blain-jardins-patrimoine-justice.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Ministry to review coroner's requests on Highway 117 safety in Malartic",
+   "summary": "The ministry must review the requests of coroner Éric Lépine, who looked into the death of a pedestrian that occurred on Aug. 16 on Highway 117 in Malartic.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Sécurité de la 117 à Malartic : le ministère va analyser les demandes du coroner",
+     "link": "https://ici.radio-canada.ca/article/info/2305910/route-117-securite-coroner-accident-malartic",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-villemalartic-route-117.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  }
+ ]
+}

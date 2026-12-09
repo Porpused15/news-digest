@@ -1,0 +1,1162 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "ab",
+ "name": "Alberta",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Provincial politics",
+   "headline": "Alberta UCP president Rob Smith resigns, citing party divisions",
+   "summary": "United Conservative Party president Rob Smith has resigned, saying the party faces \"significant divisions\" and that unity cannot \"simply be declared.\" His resignation follows board elections at the party's November annual general meeting in which all eight open seats were won by candidates aligned with Premier Danielle Smith.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Alberta United Conservative Party president Rob Smith resigns",
+     "link": "https://calgary.citynews.ca/2026/12/08/alberta-united-conservative-party-president-rob-smith-resigns/",
+     "angle": "Notes that Rob Smith is not related to Premier Danielle Smith and has served as president since 2023",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "UCP president Rob Smith resigns",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "UCP party spokesperson",
+        "primary": true,
+        "side": 2,
+        "role": "party spokesperson",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Premier Danielle Smith and UCP loyalists"
+      ],
+      "lead_with": "UCP president Rob Smith has resigned from the party.",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 22,
+      "left_out": [
+       "Smith cited \"significant divisions\" and that unity cannot \"simply be declared.\"",
+       "Smith cited \"hypocrisy, mendacity, false narratives and gaslighting\" in the party.",
+       "Premier Smith declared the party united after the convention.",
+       "Albertans voted 75% in favour of staying in Canada in October.",
+       "520,233 Albertans voted for a second referendum on separation.",
+       "Premier Smith said party officials must abide by referendum results.",
+       "The AGM gathering took place in Calgary 10 days ago.",
+       "Premier's office declined to comment, deferring to party statement.",
+       "Irma Roberts was the second director to resign since the board elections.",
+       "Sonya Sharp was appointed to fill the board vacancy.",
+       "Smith said he has no desire to undermine the party.",
+       "Smith described the board meeting as \"game-changing.\"",
+       "Smith said he felt hopeless about his role on the board.",
+       "Smith's resignation letter was sent to the premier and board members.",
+       "Smith said pro-independence voters are donors, volunteers, and campaign workers."
+      ],
+      "tilt": {
+       "Rob Smith": -2.5,
+       "Government of Alberta": 2.36
+      },
+      "tilt_rel": {
+       "Rob Smith": -2.5,
+       "Government of Alberta": 2.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Cassidy McMackon",
+     "title": "Alberta UCP president Rob Smith resigns from party",
+     "link": "https://www.ctvnews.ca/calgary/article/alberta-ucp-president-rob-smith-resigns-from-party/",
+     "angle": "Short summary emphasizing his frustration with a lack of unity among members",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/B4E76OZ2RNEZNHYTKZDAQ3YD2Y.jpeg?auth=facdb499cdcea1b8647bdc35f0fe0dbc146c15d2fd852504e21412a40e429018&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Smith resigns frustrated with board election results",
+      "claims": [
+       "Smith is frustrated with the result of recent board elections.",
+       "Smith cites a lack of unity among members."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "UCP president Rob Smith has resigned from the party.",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 22,
+      "left_out": [
+       "Rob Smith is not related to Premier Danielle Smith.",
+       "Rob Smith has been UCP president since 2023.",
+       "All eight open UCP board seats were won by premier loyalists.",
+       "Board elections took place at the UCP annual general meeting in November.",
+       "Smith cited \"significant divisions\" and that unity cannot \"simply be declared.\"",
+       "Smith cited \"hypocrisy, mendacity, false narratives and gaslighting\" in the party.",
+       "Party spokesperson said Smith expressed unhappiness with direction members chose.",
+       "Premier Smith declared the party united after the convention.",
+       "Albertans voted 75% in favour of staying in Canada in October.",
+       "520,233 Albertans voted for a second referendum on separation.",
+       "Premier Smith said party officials must abide by referendum results.",
+       "The AGM gathering took place in Calgary 10 days ago.",
+       "Premier's office declined to comment, deferring to party statement.",
+       "Irma Roberts was the second director to resign since the board elections.",
+       "Sonya Sharp was appointed to fill the board vacancy.",
+       "Smith said he has no desire to undermine the party.",
+       "Smith described the board meeting as \"game-changing.\"",
+       "Smith said he felt hopeless about his role on the board.",
+       "The UCP is Alberta's governing party.",
+       "Smith's resignation letter was sent to the premier and board members.",
+       "Smith said pro-independence voters are donors, volunteers, and campaign workers."
+      ],
+      "tilt": {
+       "Rob Smith": 0,
+       "Government of Alberta": 0
+      },
+      "tilt_rel": {
+       "Rob Smith": 0.5,
+       "Government of Alberta": -0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "‘Hypocrisy’: UCP president Rob Smith resigns following AGM board election",
+     "link": "https://globalnews.ca/news/12184541/united-conservative-party-president-rob-smith-resigns-cites-agm-board-election-results/",
+     "angle": "Quotes the party spokesperson and describes the AGM election results",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2023/11/rob-smith.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Smith resigns, calling out hypocrisy in UCP",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "UCP party spokesperson",
+        "primary": true,
+        "side": 2,
+        "role": "party spokesperson",
+        "stake": "party"
+       },
+       {
+        "name": "Rob Smith resignation letter",
+        "primary": true,
+        "side": 1,
+        "role": "outgoing UCP president",
+        "stake": "party"
+       },
+       {
+        "name": "Dustin Vanvugt",
+        "primary": true,
+        "side": 2,
+        "role": "UCP executive director",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Rob Smith and UCP board members critical of premier",
+       "Premier Danielle Smith and UCP loyalists"
+      ],
+      "lead_with": "Smith cited \"hypocrisy, mendacity, false narratives and gaslighting\" in the party.",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 20,
+      "left_out": [
+       "Smith cited \"significant divisions\" and that unity cannot \"simply be declared.\"",
+       "Albertans voted 75% in favour of staying in Canada in October.",
+       "Premier Smith said party officials must abide by referendum results.",
+       "Premier's office declined to comment, deferring to party statement.",
+       "Irma Roberts was the second director to resign since the board elections.",
+       "Sonya Sharp was appointed to fill the board vacancy.",
+       "Smith said pro-independence voters are donors, volunteers, and campaign workers."
+      ],
+      "tilt": {
+       "Rob Smith": 0.5,
+       "Government of Alberta": -0.64
+      },
+      "tilt_rel": {
+       "Rob Smith": 1.1,
+       "Government of Alberta": -1.1
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Jason Markusoff",
+     "title": "UCP president quits in protest after Danielle Smith declares 'unity' at party convention",
+     "link": "https://www.cbc.ca/news/canada/calgary/rob-smith-ucp-president-resigns-9.7453247?cmp=rss",
+     "angle": "Details the \"Team Unity\" slate Smith criticized at the November AGM",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/96c0fb75-0559-4393-8adc-13d57ad85018,1796763910186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C141%2C6000%2C3375%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Smith quits in protest after Smith declares unity",
+      "claims": [
+       "The board passed resolutions making leadership review harder to trigger."
+      ],
+      "loaded": [
+       "abruptly quit"
+      ],
+      "sources": [
+       {
+        "name": "Rob Smith resignation letter",
+        "primary": true,
+        "side": 1,
+        "role": "outgoing UCP president",
+        "stake": "party"
+       },
+       {
+        "name": "Dave Prisco",
+        "primary": true,
+        "side": 2,
+        "role": "UCP spokesman",
+        "stake": "party"
+       },
+       {
+        "name": "Premier Danielle Smith",
+        "primary": true,
+        "side": 2,
+        "role": "Alberta premier",
+        "stake": "party"
+       },
+       {
+        "name": "Sonya Sharp",
+        "primary": true,
+        "side": 2,
+        "role": "newly appointed board director",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Rob Smith and UCP board members critical of premier",
+       "Premier Danielle Smith and UCP loyalists"
+      ],
+      "lead_with": "Smith cited \"significant divisions\" and that unity cannot \"simply be declared.\"",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 13,
+      "left_out": [
+       "The UCP is Alberta's governing party."
+      ],
+      "tilt": {
+       "Rob Smith": 0,
+       "Government of Alberta": 0
+      },
+      "tilt_rel": {
+       "Rob Smith": 0.5,
+       "Government of Alberta": -0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Lisa Johnson, The Canadian Press",
+     "title": "'Hypocrisy, mendacity': President of Alberta's governing UCP resigns",
+     "link": "https://www.guelphtoday.com/national-news/hypocrisy-mendacity-president-of-albertas-governing-ucp-resigns-13108357",
+     "angle": "Includes Smith's full statement on hypocrisy and mendacity in the party",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "SooToday",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/7088701968593b38955c777d721c6e159d033bd2d90588380f5942582c97ff1e.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Smith resigns citing hypocrisy and mendacity",
+      "claims": [],
+      "loaded": [
+       "abrupt departure"
+      ],
+      "sources": [
+       {
+        "name": "Rob Smith resignation letter",
+        "primary": true,
+        "side": 1,
+        "role": "outgoing UCP president",
+        "stake": "party"
+       },
+       {
+        "name": "Jason Nixon",
+        "primary": true,
+        "side": 2,
+        "role": "Alberta finance minister",
+        "stake": "party"
+       },
+       {
+        "name": "Dave Prisco",
+        "primary": true,
+        "side": 2,
+        "role": "UCP spokesperson",
+        "stake": "party"
+       },
+       {
+        "name": "Premier Danielle Smith",
+        "primary": true,
+        "side": 2,
+        "role": "Alberta premier",
+        "stake": "party"
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0,
+        "role": "news wire service",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Rob Smith and UCP board members critical of premier",
+       "Premier Danielle Smith and UCP loyalists"
+      ],
+      "lead_with": "Smith cited \"hypocrisy, mendacity, false narratives and gaslighting\" in the party.",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 15,
+      "left_out": [
+       "Smith described the board meeting as \"game-changing.\"",
+       "Smith said he felt hopeless about his role on the board."
+      ],
+      "tilt": {
+       "Rob Smith": -0.5,
+       "Government of Alberta": 0
+      },
+      "tilt_rel": {
+       "Rob Smith": -0.1,
+       "Government of Alberta": 0.1
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Lisa Johnson",
+     "title": "Alberta UCP president Rob Smith resigns, cites ‘significant divisions’ in party",
+     "link": "https://www.theglobeandmail.com/canada/alberta/article-alberta-ucp-president-rob-smith-resigns/",
+     "angle": "Quotes Smith's specific grievances about false narratives and gaslighting",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/MSDL6KUFW5BHDFZV6TFYJXC66M.JPG?auth=94ddf5ecd9beb07d24e688930242e2828147dff7bbf67eccf547769b039e9824&smart=true&width=6000&height=3555",
+     "image_credit": "Jeff McIntosh",
+     "coverage": {
+      "kind": "news",
+      "lead": "Smith resigns, cites significant divisions",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Smith cited \"significant divisions\" and that unity cannot \"simply be declared.\"",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 22,
+      "left_out": [
+       "Rob Smith is not related to Premier Danielle Smith.",
+       "Rob Smith has been UCP president since 2023.",
+       "All eight open UCP board seats were won by premier loyalists.",
+       "Board elections took place at the UCP annual general meeting in November.",
+       "Smith cited \"significant divisions\" and that unity cannot \"simply be declared.\"",
+       "Party spokesperson said Smith expressed unhappiness with direction members chose.",
+       "Premier Smith declared the party united after the convention.",
+       "Albertans voted 75% in favour of staying in Canada in October.",
+       "520,233 Albertans voted for a second referendum on separation.",
+       "Premier Smith said party officials must abide by referendum results.",
+       "The AGM gathering took place in Calgary 10 days ago.",
+       "Premier's office declined to comment, deferring to party statement.",
+       "Irma Roberts was the second director to resign since the board elections.",
+       "Sonya Sharp was appointed to fill the board vacancy.",
+       "Smith said he has no desire to undermine the party.",
+       "Smith described the board meeting as \"game-changing.\"",
+       "Smith said he felt hopeless about his role on the board.",
+       "Smith's resignation letter was sent to the premier and board members.",
+       "Smith said pro-independence voters are donors, volunteers, and campaign workers."
+      ],
+      "tilt": {
+       "Rob Smith": 0,
+       "Government of Alberta": 0
+      },
+      "tilt_rel": {
+       "Rob Smith": 0.5,
+       "Government of Alberta": -0.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Rob Smith resignation letter",
+      "role": "outgoing UCP president",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News",
+       "CBC News",
+       "GuelphToday"
+      ]
+     },
+     {
+      "name": "UCP party spokesperson",
+      "role": "party spokesperson",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CityNews",
+       "Global News"
+      ]
+     },
+     {
+      "name": "Dave Prisco",
+      "role": "UCP spokesman",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "GuelphToday"
+      ]
+     },
+     {
+      "name": "Premier Danielle Smith",
+      "role": "Alberta premier",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "GuelphToday"
+      ]
+     },
+     {
+      "name": "Dustin Vanvugt",
+      "role": "UCP executive director",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "Sonya Sharp",
+      "role": "newly appointed board director",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "UCP president Rob Smith has resigned from the party.",
+      "outlets": [
+       "CityNews",
+       "CTV News"
+      ]
+     },
+     {
+      "lead": "Smith cited \"hypocrisy, mendacity, false narratives and gaslighting\" in the party.",
+      "outlets": [
+       "Global News",
+       "GuelphToday"
+      ]
+     },
+     {
+      "lead": "Smith cited \"significant divisions\" and that unity cannot \"simply be declared.\"",
+      "outlets": [
+       "CBC News",
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Smith cited \"significant divisions\" and that unity cannot \"simply be declared.\"",
+      "lacking": "Global News",
+      "carried_by": [
+       "CBC News",
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "The UCP is Alberta's governing party.",
+      "lacking": "CBC News",
+      "carried_by": [
+       "CityNews",
+       "Global News",
+       "GuelphToday",
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "Albertans voted 75% in favour of staying in Canada in October.",
+      "lacking": "Global News",
+      "carried_by": [
+       "CBC News",
+       "GuelphToday"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Smith cited \"significant divisions\" and that unity cannot \"simply be declared.\"",
+     "lead_agree": 2,
+     "lead_of": 6,
+     "shared": 22,
+     "left_out": [
+      "Rob Smith is not related to Premier Danielle Smith.",
+      "Rob Smith has been UCP president since 2023.",
+      "Smith cited \"hypocrisy, mendacity, false narratives and gaslighting\" in the party.",
+      "Party spokesperson said Smith expressed unhappiness with direction members chose.",
+      "Premier Smith declared the party united after the convention.",
+      "Albertans voted 75% in favour of staying in Canada in October.",
+      "520,233 Albertans voted for a second referendum on separation.",
+      "Premier Smith said party officials must abide by referendum results.",
+      "The AGM gathering took place in Calgary 10 days ago.",
+      "Premier's office declined to comment, deferring to party statement.",
+      "Irma Roberts was the second director to resign since the board elections.",
+      "Sonya Sharp was appointed to fill the board vacancy.",
+      "Smith said he has no desire to undermine the party.",
+      "Smith described the board meeting as \"game-changing.\"",
+      "Smith said he felt hopeless about his role on the board.",
+      "The UCP is Alberta's governing party.",
+      "Smith's resignation letter was sent to the premier and board members.",
+      "Smith said pro-independence voters are donors, volunteers, and campaign workers."
+     ],
+     "tilt": {
+      "Rob Smith": -0.5,
+      "Government of Alberta": 0
+     },
+     "tilt_rel": {
+      "Rob Smith": -0.08,
+      "Government of Alberta": 0.08
+     }
+    },
+    "only": [
+     {
+      "fact": "The board passed resolutions making leadership review harder to trigger.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The winning slate was called \"Team Unity\" and included premier loyalists.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Smith's cabinet ministers and MLAs campaigned for the winning candidates.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Finance Minister Jason Nixon said results put to rest questions about unity.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "The AGM was the first since Alberta's October separation referendum.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Premier Smith warned separation talk could split the party and hand power to NDP.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Dozens of members attended the AGM with signs opposing the premier's position.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "15 UCP constituency presidents refused to sign a new code of conduct.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The party expelled separatist leader Jeff Rath over code of conduct issues.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Smith had criticized the \"Team Unity\" slate before the board elections.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The winning candidates gave premier loyalists a two-thirds board majority.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Smith was re-elected to a two-year term last fall.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Smith aimed to stay neutral during the independence referendum.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The AGM vote was billed as a battle against independence-supporter candidates.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The next UCP president has not yet been chosen.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Premier Smith insisted unity is critical ahead of the 2027 election.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Smith worked overseas in Kazakhstan for five years.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The Take Back Alberta slate swept the 2022 provincial board elections.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Smith was not the premier's preferred candidate for president.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Smith received an unexpected endorsement the evening before the AGM.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Smith said values were \"violated beyond repair\" at the board meeting.",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Smith is a cattle rancher and marriage commissioner from central Alberta.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The party removed the code of conduct requirement after constituency pushback.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Rob Smith and UCP board members critical of premier",
+     "Premier Danielle Smith and UCP loyalists"
+    ],
+    "field_tilt": {
+     "Government of Alberta": 0.29,
+     "Rob Smith": -0.42
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Review calls for overhaul of how Alberta police misconduct is investigated",
+   "summary": "An independent review initiated by the Alberta government has found the province's approach to investigating police misconduct is neither timely nor transparent and calls for sweeping changes.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Wallis Snowdon",
+     "title": "Review calls for sweeping overhaul of how Alberta police are prosecuted",
+     "link": "https://www.cbc.ca/news/canada/edmonton/alta-police-asirt-martin-review-9.7453179?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6503104,1780762888968/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C256%2C3651%2C2053%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Alberta invests $50 million in social prescribing and non-medical home support",
+   "summary": "Alberta is investing $50 million over three years into social prescribing and non-medical home support work, according to the province's assisted living and social services minister, who said what seniors want has been made clear.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Damien Wood",
+     "title": "Alberta invests $50M into social prescribing, non-medical home support work",
+     "link": "https://www.ctvnews.ca/calgary/article/alberta-invests-50m-into-social-prescribing-non-medical-home-support-work/",
+     "angle": "Includes the minister's comments on seniors' priorities",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/XMRI4IYOQFFETIQS34RLVFCKHY.png?auth=5e5d86b74276204f670782d3448fd12af0e54b2d185482dddd86ab6e69004cb8&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Alberta's $50 million investment in social prescribing and home support.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Alberta's assisted living and social services minister",
+        "primary": true,
+        "side": 0,
+        "role": "Alberta minister",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Alberta is investing $50 million over three years.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Social supports for senior citizens getting $50 million funding over three years",
+     "link": "https://calgaryherald.com/news/alberta-announcing-50-million-for-social-supports-to-senior-citizens/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/senior-grocery-shopping.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Social supports for seniors getting $50 million over three years.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Alberta is investing $50 million over three years.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Alberta's assisted living and social services minister",
+      "role": "Alberta minister",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Alberta is investing $50 million over three years.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Alberta's assisted living and social services minister made the announcement.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The minister said what seniors want has been made clear.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Parcs Canada wants to cap visitors at Lake Louise by 2029",
+   "summary": "Parcs Canada has introduced a plan to limit the number of visitors to Lake Louise and Moraine Lake by 2029.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Parcs Canada veut limiter les visiteurs au Lac Louise d’ici 2029",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18138/lac-louise-moraine-parcs-canada-tourisme",
+     "angle": "This article explains in detail Parcs Canada's plan to limit visitors to the two lakes.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lac-louise-banff.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Parks Canada plan to limit Lake Louise visitors by 2029.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Parks Canada",
+        "primary": true,
+        "side": 1,
+        "role": "federal park agency",
+        "stake": "party"
+       },
+       {
+        "name": "François Massé",
+        "primary": true,
+        "side": 1,
+        "role": "Parks Canada superintendent",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Parks Canada introduced a plan to limit visitors to Lake Louise and Moraine Lake by 2029.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Parks Canada to cap visitor numbers at Lake Louise, Moraine Lake",
+     "link": "https://calgaryherald.com/news/parks-canada-to-cap-visitor-numbers-at-lake-louise-moraine-lake/",
+     "angle": "The Calgary Herald confirms the capping of visitor numbers at Lake Louise and Moraine Lake.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/jan-destinations_75819084.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Parks Canada to cap visitor numbers at two lakes.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Parks Canada introduced a plan to limit visitors to Lake Louise and Moraine Lake by 2029.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Parks Canada",
+      "role": "federal park agency",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "François Massé",
+      "role": "Parks Canada superintendent",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Parks Canada introduced a plan to limit visitors to Lake Louise and Moraine Lake by 2029.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "2.1 million vehicles approach Lake Louise each year, according to Parks Canada.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The plan aims to improve visitor experience and better protect wildlife.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Parks Canada will evaluate visitor data next year to determine long-term measures.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A summer permit will be required for shuttle and tourism companies.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A limit on shuttle passengers arriving per hour will be introduced.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A reservation system for private cars will be introduced.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Private car parking will be banned between 11 p.m. and 5:59 a.m.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Moraine Lake will have a cap of 6,000 visitors per day by 2029.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Since 2023, visitors can access Moraine Lake only by shuttle.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Parks Canada says the shuttle-only rule has not discouraged visitors; peaks of 1,100 visitors per hour.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Parks Canada plans to evaluate redesigning parking lots at both lakes for shuttles and buses.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Labour",
+   "headline": "Alberta NDP aim to close union-busting loophole in construction",
+   "summary": "Alberta's NDP and labour groups want the province to eliminate a loophole that allows construction businesses to shift work to a non-unionized arm of their company.",
+   "articles": [
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "Susan Zielinski",
+     "title": "Alberta’s NDP aim to close union-busting loophole in construction",
+     "link": "https://reddeeradvocate.com/2026/12/08/albertas-ndp-aim-to-close-union-busting-loophole-in-construction/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Progressive Tory Party leader Peter Guthrie to step down, backs Lukaszuk",
+   "summary": "Airdrie-Cochrane MLA Peter Guthrie will not seek re-election and is stepping down as leader of the Progressive Tory Party, a role he took on a year ago. Guthrie says Thomas Lukaszuk would be a \"perfect fit\" to lead the party next.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Alberta Primetime",
+     "title": "Guthrie sees Lukaszuk as ‘perfect fit’ to lead Alberta’s Progressive Tory Party",
+     "link": "https://www.ctvnews.ca/edmonton/alberta-primetime/article/guthrie-sees-lukaszuk-as-perfect-fit-to-lead-albertas-progressive-tory-party/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/WW7PGRHGTJHIXC6ZVQDYY2PI4I.jpg?auth=3a91a32bb888702e24e26180bae108caf0d643cec744cafffd00104227ba90a0&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Alberta premier says steps underway to require proof of citizenship at polls",
+   "summary": "Alberta Premier Danielle Smith says next steps are being taken to require voters to show ID proving they are Canadian ahead of the next general election. Some critics warn the policy could keep eligible voters from the polls.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Hannah Kavanagh",
+     "title": "Next steps to require proof of citizenship at the polls are underway, Alberta premier says",
+     "link": "https://www.ctvnews.ca/edmonton/article/next-steps-to-require-proof-of-citizenship-at-the-polls-are-underway-alberta-govt-says/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DQYABSRAURAMRIG66TQRAI3UAY.jpeg?auth=d378a9d8978c2046cde92547d009f97387967ef1bfa2239f57f6c57f9af1ba85&smart=true&width=4032&height=3024",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Alberta RCMP charge 56 motorists with impaired driving in one day",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Alberta RCMP nab 56 motorists for impaired driving on Saturday",
+     "link": "https://edmontonjournal.com/news/alberta-rcmp-impaired-driving/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/11/1104-na-bear_305605423-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Alberta information and privacy commissioner issues decision on breach",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "23 and everybody: Information and privacy commissioner issues decision on breach",
+     "link": "https://edmontonjournal.com/news/health/23-and-me-information-and-privacy-commissioner-breach/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/11/commissioner-mcleod-1_298240413_601493.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,594 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "hamilton-niagara",
+ "name": "Hamilton, Niagara & Brant",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Indigenous affairs",
+   "headline": "Six Nations trial over Haldimand Tract hears testimony",
+   "summary": "The trial over the Haldimand Tract at Six Nations is hearing testimony. Some community members are concerned the trial minimizes the voices of the traditional Haudenosaunee Confederacy Chiefs who originally entered into agreements such as the Haldimand Proclamation.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Candace Maracle",
+     "title": "Six Nations trial over Haldimand Tract hears testimony",
+     "link": "https://www.cbc.ca/news/indigenous/six-nations-crown-haldimand-tract-trial-9.7388228?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.5994320,1699744087000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C473%2C1080%2C607%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Hamilton police urge 911 callers to stay on line amid Bell outage",
+   "summary": "Hamilton police told residents calling 911 to stay on the line as Bell began restoring cell service after disruptions affecting customers in Ontario and Manitoba. Bell expects services to be fully restored Tuesday. Earlier, Hamilton police said they were experiencing issues with Bell and Telus phone lines.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Justin Chandler",
+     "title": "Hamilton police tell residents calling 911 to stay on the line, as Bell begins restoring service",
+     "link": "https://www.cbc.ca/news/canada/hamilton/phone-service-issues-9.7452799?cmp=rss",
+     "angle": "Covers the Bell and Telus outage broadly, including restoration timeline and issues in Manitoba.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/bb4a15db-e67c-432c-ab9b-7d4678806a23,1796754582825/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C341%2C5472%2C3078%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Hamilton police 911 advice during Bell outage",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Hamilton Police Service",
+        "primary": true,
+        "side": 2,
+        "role": "police service",
+        "stake": "affected"
+       },
+       {
+        "name": "Bell Canada",
+        "primary": true,
+        "side": 1,
+        "role": "telecom company",
+        "stake": "party"
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       },
+       {
+        "name": "Wendy Stewart",
+        "primary": true,
+        "side": 0,
+        "role": "Hamilton Health Sciences spokesperson",
+        "stake": "affected"
+       },
+       {
+        "name": "Telus",
+        "primary": true,
+        "side": 3,
+        "role": "telecom company",
+        "stake": "party"
+       },
+       {
+        "name": "Down Detector",
+        "primary": true,
+        "side": 0,
+        "role": "outage tracking website",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Bell Canada",
+       "Hamilton Police Service",
+       "Telus"
+      ],
+      "lead_with": "Hamilton police told 911 callers to stay on the line.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Bell Canada": 0,
+       "Hamilton Police Service": 0.67,
+       "Telus": 0
+      },
+      "tilt_rel": {
+       "Bell Canada": 0.0,
+       "Hamilton Police Service": 0.0,
+       "Telus": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "911 calls in hamilton affected by bell outage",
+     "link": "https://www.thespec.com/news/hamilton-region/911-calls-in-hamilton-affected-by-bell-outage/article_da9a2363-db9c-5a9a-8766-e41407fbf9f3.html",
+     "angle": "Focuses specifically on the impact of the Bell outage on 911 calls in Hamilton.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "911 calls affected by Bell outage",
+      "claims": [
+       "911 calls in Hamilton were affected by the Bell outage."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Hamilton police told 911 callers to stay on the line.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Bell Canada": 0,
+       "Hamilton Police Service": 0.67,
+       "Telus": 0
+      },
+      "tilt_rel": {
+       "Bell Canada": 0.0,
+       "Hamilton Police Service": 0.0,
+       "Telus": 0.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Hamilton Police Service",
+      "role": "police service",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Bell Canada",
+      "role": "telecom company",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Wendy Stewart",
+      "role": "Hamilton Health Sciences spokesperson",
+      "stake": "affected",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Telus",
+      "role": "telecom company",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Down Detector",
+      "role": "outage tracking website",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Hamilton police told 911 callers to stay on the line.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": [],
+     "tilt": {
+      "Bell Canada": 0,
+      "Hamilton Police Service": 1.0,
+      "Telus": -1.0
+     },
+     "tilt_rel": {
+      "Bell Canada": 0.33,
+      "Hamilton Police Service": 0.33,
+      "Telus": -0.67
+     }
+    },
+    "only": [
+     {
+      "fact": "Bell began restoring cell service after an outage.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The outage affected customers in Ontario and Manitoba.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hamilton police experienced issues with Bell and Telus phone lines.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bell alerted customers to the outage early Tuesday afternoon.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "By 5 p.m. Bell told CBC News service had been restored.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hamilton police posted on X: 'Do not hang up and redial.'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hamilton Health Sciences spokesperson said patients should attend appointments as scheduled.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hamilton Health Sciences said no significant disruptions to patient care.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Telus said a Bell network outage affected some Telus, Koodo, and Public Mobile customers.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Telus said Bell attributed the cause to a power issue at its Toronto data centre.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Telus confirmed customers can still reach 911.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Telus apologized for the disruption.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Down Detector showed a spike in telecom reports around noon.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Bell Canada",
+     "Hamilton Police Service",
+     "Telus"
+    ],
+    "field_tilt": {
+     "Hamilton Police Service": 0.67
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Hamilton survey asks residents to weigh in on School Resource Officer program",
+   "summary": "Hamilton residents are being asked to participate in a survey to help police and the city's four school boards develop a new School Resource Officer program. Hamilton Police Service says feedback will help partners identify priorities for officers' work in schools, educational activities and training needs.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Kayla McLean",
+     "title": "Hamilton police, school board survey asks residents to weigh in on School Resource Officer program",
+     "link": "https://www.cbc.ca/news/canada/hamilton/hamilton-school-resource-officer-program-police-survey-9.7451566?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/74791967-0fb3-4676-81a3-fcc3f678439f,1796751950128/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C166%2C2000%2C1125%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Fire burns at Hamilton church being demolished for affordable housing",
+   "summary": "A fire early Tuesday morning burned parts of the old Wentworth Baptist Church at Cannon and Wentworth streets in Hamilton. The church was being partially demolished to become Indwell's Stonehouse Apartments housing development. Director of projects Graham Cubitt is hopeful the part of the church Indwell intended to save was protected.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Justin Chandler",
+     "title": "Fire burns at Hamilton church being partially demolished to make way for affordable housing",
+     "link": "https://www.cbc.ca/news/canada/hamilton/stonehouse-apartments-fire-9.7452303?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/efeb5ae6-e4b3-4286-9626-d1163f60d370,1796737701790/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C16%2C2048%2C1152%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Hamilton hospital cuts addiction workers as overdoses soar",
+   "summary": "A Hamilton hospital is cutting addiction workers even as overdoses continue to rise.",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Hamilton hospital cuts addiction workers as overdoses soar",
+     "link": "https://www.thespec.com/news/hamilton-region/hamilton-hospital-cuts-addiction-workers-as-overdoses-soar/article_272704b4-8aaf-5013-a07c-b628c93fc493.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Hamilton recreation audit finds millions in unpaid facility booking fees",
+   "summary": "An audit of Hamilton's recreation services has found millions of dollars in unpaid facility booking fees.",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Hamilton recreation audit finds millions in unpaid facility booking fees",
+     "link": "https://www.thespec.com/news/hamilton-region/hamilton-recreation-audit-finds-millions-in-unpaid-facility-booking-fees/article_474a4766-e1fd-5267-b2b9-5dda3919b4ed.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "St. Catharines council wary of new conservation authority",
+   "summary": "St. Catharines council is expressing wariness about a new conservation authority.",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "St catharines council wary of new conservation authority",
+     "link": "https://www.thespec.com/news/ontario/st-catharines-council-wary-of-new-conservation-authority/article_68b73590-e76f-5a50-8cb6-07aee17aa371.html",
+     "angle": "",
+     "also_in": [
+      "St. Catharines Standard"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Groups push Hamilton council to vote no on next High Speed Rail pause",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Hsr next pause groups push hamilton council to vote no",
+     "link": "https://www.thespec.com/news/hamilton-region/hsr-next-pause-groups-push-hamilton-council-to-vote-no/article_121b0ebc-54f6-5008-8621-ae2078478831.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Town hall planned after Upper Stoney Creek home invasions",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Town hall planned after upper stoney creek home invasions",
+     "link": "https://www.thespec.com/news/hamilton-region/town-hall-planned-after-upper-stoney-creek-home-invasions/article_7b65b822-4bee-548f-82a7-a44ccd849d2b.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Hamilton council may halt Stoney Creek parking lot housing project",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Hamilton council may stop stoney creek parking lot housing",
+     "link": "https://www.thespec.com/news/hamilton-region/hamilton-council-may-stop-stoney-creek-parking-lot-housing/article_0a8af088-8ed7-5185-83c3-b7f9904776b0.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Fort Erie affordable housing capital plan under review",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Fort erie affordable husing cip under review",
+     "link": "https://www.stcatharinesstandard.ca/news/council/fort-erie-affordable-husing-cip-under-review/article_b1b0c45e-e848-59df-bdcd-a383b94d0d1c.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Welland planning director to part ways with city",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Welland planning director part ways",
+     "link": "https://www.stcatharinesstandard.ca/news/niagara-region/welland-planning-director-part-ways/article_536da0f2-74a3-51c0-9c08-a44d3a99c6b8.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Ombudsman says Niagara region council emails constituted illegal meeting",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Niagara region council emails constitued illegal meeting ombudsman says",
+     "link": "https://www.stcatharinesstandard.ca/news/council/niagara-region-council-emails-constitued-illegal-meeting-ombudsman-says/article_c3ebf0f7-90c9-523b-b008-244233d7687e.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Smart salt trucks deployed in Guelph and Niagara Region",
+   "summary": "Two municipalities in southern Ontario are using smart technology to help guide how their fleet of maintenance vehicles operates this winter.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Krista Sharpe-Kilpatrick",
+     "title": "‘Smart’ salt trucks deployed in Guelph and Niagara Region",
+     "link": "https://www.ctvnews.ca/kitchener/guelph/article/smart-salt-trucks-deployed-in-guelph-and-niagara-region/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/BOFYTVTJR5CR7LBMCA27FCK52U.png?auth=979e120fb39406a05cb874db2c2d2cb303ddb968605f17616ac12c0466f8f6d2&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener",
+    "hamilton-niagara"
+   ]
+  }
+ ]
+}

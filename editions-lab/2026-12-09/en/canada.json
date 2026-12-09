@@ -1,0 +1,5610 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "canada",
+ "name": "Canada",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Federal politics",
+   "headline": "Liberals flip Ontario seat and NDP gain in Quebec in byelection upsets",
+   "summary": "Federal byelections delivered mixed results, with the Liberals flipping Brantford-Brant South in Ontario and taking Scarborough-Nord, while the NDP won Laurier-Sainte-Marie and held Rosemont-La Petite-Patrie in Quebec. The Liberals also took Saint-Hyacinthe-Bagot-Acton, and the Conservatives held Yorkton-Melville in Saskatchewan. Prime Minister Mark Carney said he accepted the loss of a Montreal seat to the NDP with \"humility,\" while NDP Leader Avi Lewis said a comeback is underway.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "CTVNews.ca Staff",
+     "title": "Liberals flip Ontario seat, NDP take Quebec riding in byelection upsets",
+     "link": "https://www.ctvnews.ca/canada/article/liberals-projected-to-flip-seats-from-conservatives-bloc-ndp-retain-lone-seat-in-quebec-live-updates-here/",
+     "angle": "Focuses on the Liberals' flip of Brantford-Brant South, a Conservative seat for nearly 20 years.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/MEMLHK3TNZCGJIBT43B3IZLQNM.jpg?auth=de731caf468f9239a4b3c9226370055d1e3cb1828304ca2f3b1cdf2d06776aee&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Liberals flip Ontario seat, NDP take Quebec riding",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "CTV News",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet projecting results",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Liberals flipped Brantford-Brant South in Ontario byelection.",
+      "lead_agree": 2,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "Liberals took Scarborough-Nord in byelections.",
+       "NDP won Laurier-Sainte-Marie in Quebec byelection.",
+       "NDP held Rosemont-La Petite-Patrie in Quebec byelection.",
+       "Liberals took Saint-Hyacinthe-Bagot-Acton in byelection.",
+       "Conservatives held Yorkton-Melville in Saskatchewan byelection.",
+       "NDP Leader Avi Lewis said a comeback is underway.",
+       "Six federal byelections held on Monday, December 7."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 0.67,
+       "Conservative Party of Canada": 0.67,
+       "New Democratic Party": -1.33
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 1.2,
+       "Conservative Party of Canada": 0.0,
+       "New Democratic Party": -1.2
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Loss for tories ndp gain mixed bag for liberals 5 things about byelection results",
+     "link": "https://www.thestar.com/politics/federal/loss-for-tories-ndp-gain-mixed-bag-for-liberals-5-things-about-byelection-results/article_b4dad9dd-1dff-5073-a639-32e3bf128790.html",
+     "angle": "Breaks down the byelection results into five key takeaways.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Conservative loss, NDP gain, mixed results for Liberals",
+      "claims": [
+       "Results were a mixed bag for Liberals."
+      ],
+      "loaded": [
+       "mixed bag"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Liberals flipped Brantford-Brant South in Ontario byelection.",
+      "lead_agree": 2,
+      "lead_of": 5,
+      "shared": 9,
+      "left_out": [
+       "Liberals flipped Brantford-Brant South in Ontario byelection.",
+       "Liberals took Scarborough-Nord in byelections.",
+       "NDP won Laurier-Sainte-Marie in Quebec byelection.",
+       "NDP held Rosemont-La Petite-Patrie in Quebec byelection.",
+       "Liberals took Saint-Hyacinthe-Bagot-Acton in byelection.",
+       "Conservatives held Yorkton-Melville in Saskatchewan byelection.",
+       "NDP Leader Avi Lewis said a comeback is underway.",
+       "Brantford-Brant South held by Conservatives for nearly 20 years.",
+       "Six federal byelections held on Monday, December 7."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -0.67,
+       "Conservative Party of Canada": 1.33,
+       "New Democratic Party": -0.67
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -0.41,
+       "Conservative Party of Canada": 0.79,
+       "New Democratic Party": -0.41
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CambridgeToday",
+     "author": "Palak Mangat and Irem Koca",
+     "title": "Eating their humble pie? Federal leaders react after suite of byelections",
+     "link": "https://www.cambridgetoday.ca/local-news/eating-their-humble-pie-federal-leaders-react-after-suite-of-byelections-13108911",
+     "angle": "Carries reactions from federal party leaders, including Pierre Poilievre and Avi Lewis.",
+     "also_in": [
+      "SooToday",
+      "The Trillium"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/trillium/cp177409077.JPG;w=960",
+     "image_credit": "Adrian Wyld/The Canadian Press",
+     "coverage": {
+      "kind": "news",
+      "lead": "Federal leaders react to byelection results",
+      "claims": [],
+      "loaded": [
+       "Eating their humble pie?",
+       "Eating their humble pie?"
+      ],
+      "sources": [
+       {
+        "name": "Pierre Poilievre",
+        "primary": true,
+        "side": 2,
+        "role": "Conservative Leader",
+        "stake": "party"
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1,
+        "role": "Prime Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Avi Lewis",
+        "primary": true,
+        "side": 3,
+        "role": "NDP Leader",
+        "stake": "party"
+       }
+      ],
+      "headline": "overstated",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "Conservative Party of Canada",
+       "New Democratic Party"
+      ],
+      "lead_with": "Carney said he accepted the Montreal loss with \"humility.\"",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 8,
+      "left_out": [
+       "Liberals flipped Brantford-Brant South in Ontario byelection.",
+       "Liberals took Scarborough-Nord in byelections.",
+       "NDP won Laurier-Sainte-Marie in Quebec byelection.",
+       "NDP held Rosemont-La Petite-Patrie in Quebec byelection.",
+       "Liberals took Saint-Hyacinthe-Bagot-Acton in byelection.",
+       "Conservatives held Yorkton-Melville in Saskatchewan byelection.",
+       "Brantford-Brant South held by Conservatives for nearly 20 years.",
+       "Six federal byelections held on Monday, December 7."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -2.0,
+       "Conservative Party of Canada": 1.0,
+       "New Democratic Party": 1.0
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -2.0,
+       "Conservative Party of Canada": 0.4,
+       "New Democratic Party": 1.6
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
+     "link": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
+     "angle": "Details Carney's response to losing a Montreal seat and frames the results as a warning sign.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f7f/live/c69c4770-f32b-11f1-be71-e7f20e05de79.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "Conservatives suffer loss, Carney faces warning signs",
+      "claims": [
+       "Questions about how long Poilievre can survive as leader.",
+       "NDP win suggests fractures in Carney's support.",
+       "Latest in a string of blows for Conservatives.",
+       "Loss suggests Carney may be losing left-leaning voters.",
+       "Carney elected in 2025 partly due to rhetoric about Trump.",
+       "Trump's tariffs and \"51st state\" remarks unpopular with Canadians.",
+       "Carney promised to reduce Canada's reliance on the US.",
+       "Polls suggest most Canadians still approve of Carney.",
+       "Carney faced criticism over reversing climate policies.",
+       "Carney supports fossil fuel projects like a new oil pipeline."
+      ],
+      "loaded": [
+       "bruising loss",
+       "string of blows",
+       "surprise win",
+       "fractures may be emerging",
+       "warning signs",
+       "glimmer of hope",
+       "dogged and hardworking"
+      ],
+      "sources": [
+       {
+        "name": "David Coletto",
+        "primary": true,
+        "side": 0,
+        "role": "pollster, CEO of Abacus Data",
+        "stake": "expert"
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1,
+        "role": "Prime Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Cole Hogan",
+        "primary": true,
+        "side": 2,
+        "role": "Conservative political commentator",
+        "stake": "party"
+       },
+       {
+        "name": "Pierre Poilievre",
+        "primary": true,
+        "side": 2,
+        "role": "Conservative Leader",
+        "stake": "party"
+       },
+       {
+        "name": "Steven Guilbeault",
+        "primary": false,
+        "side": 1,
+        "role": "former Liberal minister",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Liberal Party of Canada",
+       "Conservative Party of Canada"
+      ],
+      "lead_with": "Liberals flipped Brantford-Brant South in Ontario byelection.",
+      "lead_agree": 2,
+      "lead_of": 5,
+      "shared": 2,
+      "left_out": [
+       "Liberals took Saint-Hyacinthe-Bagot-Acton in byelection."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 2.67,
+       "Conservative Party of Canada": 0,
+       "New Democratic Party": -2.33
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 3.6,
+       "Conservative Party of Canada": -1.2,
+       "New Democratic Party": -2.4
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec’s federal byelection results are still coming in. Here’s what we know so far",
+     "link": "https://www.cbc.ca/player/play/9.7452061?cmp=rss",
+     "angle": "Provides riding-by-riding results from the Quebec byelections, including seat-flip details.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/79665c0e-b8b2-4a7a-bf7d-5072122f7e3b,1796704987441/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec byelection results still coming in",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet issuing correction",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "NDP's Nimâ Machouf currently leading in Laurier-Sainte-Marie.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 8,
+      "left_out": [
+       "Liberals flipped Brantford-Brant South in Ontario byelection.",
+       "Liberals took Scarborough-Nord in byelections.",
+       "NDP won Laurier-Sainte-Marie in Quebec byelection.",
+       "Conservatives held Yorkton-Melville in Saskatchewan byelection.",
+       "NDP Leader Avi Lewis said a comeback is underway.",
+       "Brantford-Brant South held by Conservatives for nearly 20 years.",
+       "Six federal byelections held on Monday, December 7."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -1.33,
+       "Conservative Party of Canada": 0.67,
+       "New Democratic Party": 0.67
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -1.2,
+       "Conservative Party of Canada": 0.0,
+       "New Democratic Party": 1.2
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Élections partielles fédérales : victoires néo-démocrates à Montréal",
+     "link": "https://ici.radio-canada.ca/videos/1-10829888/elections-partielles-federales-victoires-neo-democrates-a-montreal",
+     "angle": "Summarizes results across all ridings in Quebec and beyond, with details on each race.",
+     "also_in": [],
+     "image": "https://rcavstaticstreaming.akamaized.net/img/1f7ad960-3025-4c5c-998b-1872b5626e7f/HR/2026-1208-1081_01.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "NDP wins in Montreal byelections",
+      "claims": [],
+      "loaded": [
+       "causé la surprise"
+      ],
+      "sources": [
+       {
+        "name": "Charlotte Dumoulin",
+        "primary": false,
+        "side": 0,
+        "role": "Radio-Canada reporter",
+        "stake": "other"
+       },
+       {
+        "name": "Claudine Richard",
+        "primary": false,
+        "side": 0,
+        "role": "Radio-Canada reporter",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "NDP won Laurier-Sainte-Marie in Quebec byelection.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [
+       "Liberals flipped Brantford-Brant South in Ontario byelection.",
+       "NDP Leader Avi Lewis said a comeback is underway.",
+       "Brantford-Brant South held by Conservatives for nearly 20 years."
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -1.33,
+       "Conservative Party of Canada": 0.67,
+       "New Democratic Party": 0.67
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -1.2,
+       "Conservative Party of Canada": 0.0,
+       "New Democratic Party": 1.2
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Pierre Poilievre",
+      "role": "Conservative Leader",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CambridgeToday",
+       "BBC"
+      ]
+     },
+     {
+      "name": "Mark Carney",
+      "role": "Prime Minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CambridgeToday",
+       "BBC"
+      ]
+     },
+     {
+      "name": "Avi Lewis",
+      "role": "NDP Leader",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "CambridgeToday"
+      ]
+     },
+     {
+      "name": "David Coletto",
+      "role": "pollster, CEO of Abacus Data",
+      "stake": "expert",
+      "side": 0,
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "name": "Cole Hogan",
+      "role": "Conservative political commentator",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "name": "Steven Guilbeault",
+      "role": "former Liberal minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "BBC"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Liberals flipped Brantford-Brant South in Ontario byelection.",
+      "outlets": [
+       "CTV News",
+       "Toronto Star",
+       "BBC"
+      ]
+     },
+     {
+      "lead": "Carney said he accepted the Montreal loss with \"humility.\"",
+      "outlets": [
+       "CambridgeToday"
+      ]
+     },
+     {
+      "lead": "NDP's Nimâ Machouf currently leading in Laurier-Sainte-Marie.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "lead": "NDP won Laurier-Sainte-Marie in Quebec byelection.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Liberals took Saint-Hyacinthe-Bagot-Acton in byelection.",
+      "lacking": "BBC",
+      "carried_by": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "read": {
+     "full": 1,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Liberals flipped Brantford-Brant South in Ontario byelection.",
+     "lead_agree": 3,
+     "lead_of": 6,
+     "shared": 9,
+     "left_out": [
+      "Brantford-Brant South held by Conservatives for nearly 20 years.",
+      "Six federal byelections held on Monday, December 7."
+     ],
+     "tilt": {
+      "Liberal Party of Canada": 0,
+      "Conservative Party of Canada": -0.67,
+      "New Democratic Party": 0
+     },
+     "tilt_rel": {
+      "Liberal Party of Canada": 0.66,
+      "Conservative Party of Canada": -1.34,
+      "New Democratic Party": 0.66
+     }
+    },
+    "only": [
+     {
+      "fact": "Carney said he accepted the Montreal loss with \"humility.\"",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Conservatives lost another byelection in August.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Four MPs defected to Liberals since Carney took office.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Montreal seat previously held by Steven Guilbeault, who resigned.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Guilbeault resigned in protest over Carney's climate policies.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Carney announced abandonment of Canada's 2030 climate targets.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Carney called climate targets \"well-intentioned\" but unsuitable.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Carney elected in 2025 partly due to rhetoric about Trump.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Trump's tariffs and \"51st state\" remarks unpopular with Canadians.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Carney promised to reduce Canada's reliance on the US.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Polls suggest most Canadians still approve of Carney.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Liberals emerged with slightly larger share of seats in Parliament.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Carney faced criticism over reversing some climate policies.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Carney supports fossil fuel projects like a new oil pipeline.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Conservative candidate in Brantford-Brant South hand-picked by Poilievre.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Independent candidate split Conservative vote, helping Liberals win.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Conservative vote share in Saskatchewan dropped from last election.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Poilievre said he takes responsibility for hand-picking candidate.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Poilievre vowed to stay on as leader through next election.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Liberal Chantal Soucy won Saint-Hyacinthe-Bagot-Acton, first time since 1984.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP's Pierre Céré won Rosemont-La Petite-Patrie, holding the seat.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP's Nimâ Machouf currently leading in Laurier-Sainte-Marie.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "CBC issued correction about Rosemont-La Petite-Patrie candidate info.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Carney said there were lessons for his government.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Poilievre said there was \"a negative reaction\" to hand-picking.",
+      "outlets": [
+       "BBC"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Liberal Party of Canada",
+     "Conservative Party of Canada",
+     "New Democratic Party"
+    ],
+    "field_tilt": {
+     "Liberal Party of Canada": -0.33,
+     "New Democratic Party": -0.33,
+     "Conservative Party of Canada": 0.72
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Indigenous affairs",
+   "headline": "Protesters rally across Canada against major projects bill C-39",
+   "summary": "Protesters gathered in communities across Canada against Bill C-39, the Building Canada Strong Act, with hundreds of First Nations youths, chiefs and community members rallying on Parliament Hill and calling on Prime Minister Mark Carney to abandon the legislation. In Winnipeg, protesters blocked traffic at Portage and Main. Assembly of First Nations chiefs suspended part of their proceedings to join the demonstration in Ottawa.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Mitchell Bailey",
+     "title": "Protesters urge Senate to reject Bill C-39 at rallies across Canada",
+     "link": "https://globalnews.ca/news/12183703/bill-c-39-protests/",
+     "angle": "Covers the nationwide scope of the day of action against Bill C-39.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/bill-c-39.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Protesters urge Senate to reject Bill C-39",
+      "claims": [
+       "Bill C-39 would allow major projects to be pre-approved if listed in Regions of National Interest",
+       "Bill allows federal labour minister to order employees back to work if strike goes against national interest"
+      ],
+      "loaded": [
+       "controversial"
+      ],
+      "sources": [
+       {
+        "name": "Leah Walter",
+        "primary": true,
+        "side": 2,
+        "role": "protester",
+        "stake": "affected"
+       },
+       {
+        "name": "Tom Urbaniak",
+        "primary": true,
+        "side": 0,
+        "role": "political science professor",
+        "stake": "expert"
+       },
+       {
+        "name": "Shannon Medeima",
+        "primary": true,
+        "side": 1,
+        "role": "Liberal MP for Halifax",
+        "stake": "party"
+       },
+       {
+        "name": "Steven MacKinnon",
+        "primary": true,
+        "side": 1,
+        "role": "Minister of Transport",
+        "stake": "party"
+       },
+       {
+        "name": "Chris Gusen",
+        "primary": true,
+        "side": 2,
+        "role": "Kingston Climate Justice Coalition member",
+        "stake": "other"
+       },
+       {
+        "name": "Julie Dabrusin",
+        "primary": true,
+        "side": 1,
+        "role": "Environment Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Elijah Ward",
+        "primary": true,
+        "side": 2,
+        "role": "Amisk Kingston member",
+        "stake": "affected"
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1,
+        "role": "Prime Minister",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada / Liberal Party",
+       "Protesters, Indigenous groups, climate and labour advocates"
+      ],
+      "lead_with": "Protesters called for senators to reject the legislation",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 13,
+      "left_out": [
+       "Hundreds of First Nations youths, chiefs and community members rallied on Parliament Hill",
+       "Protesters called on PM Mark Carney to abandon the legislation",
+       "Protesters joined by opposition MPs including Conservative Billy Morin, Green Mike Morrice, NDP Avi Lewis",
+       "BC Regional Chief Terry Teegee said 'We didn't elect a government that was going to become a dictatorship'",
+       "AFN meeting is a three-day gathering in Ottawa, Dec. 8-10",
+       "AFN National Chief Woodhouse Nepinak said trade war is no justification for sidestepping Indigenous rights",
+       "Ontario Regional Chief Benedict said Carney's government ignores outside voices"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 3.0,
+       "Assembly of First Nations": -3.0
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 2.25,
+       "Assembly of First Nations": -2.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Ozten Shebahkeget",
+     "title": "'There's still time to stop Bill C-39,' organizer says, as protest shuts down Portage and Main",
+     "link": "https://www.cbc.ca/news/canada/manitoba/bill-c39-protest-winnipeg-9.7453666?cmp=rss",
+     "angle": "Details the Winnipeg protest that shut down the Portage and Main intersection.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/fe7c21e7-9285-44a3-8286-f2e7eccf65b7,1796784392026/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1113%2C4284%2C2409%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Protest shuts down Portage and Main against Bill C-39",
+      "claims": [
+       "Bill is a key piece of Carney's promise to build energy and infrastructure projects",
+       "Bill is tied to the trade dispute with the United States",
+       "Section 107 has been used repeatedly since 2024 to end strikes or lockouts"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Alexander Swaan",
+        "primary": true,
+        "side": 2,
+        "role": "labour organizer",
+        "stake": "other"
+       },
+       {
+        "name": "Kenzie Forbes",
+        "primary": true,
+        "side": 2,
+        "role": "protester",
+        "stake": "affected"
+       },
+       {
+        "name": "Kakeka Thundersky",
+        "primary": true,
+        "side": 2,
+        "role": "Climate Action Team Manitoba co-ordinator",
+        "stake": "other"
+       },
+       {
+        "name": "Jackson Unger",
+        "primary": true,
+        "side": 2,
+        "role": "labour advocate",
+        "stake": "other"
+       },
+       {
+        "name": "Cinnamin Moar",
+        "primary": true,
+        "side": 2,
+        "role": "protester",
+        "stake": "affected"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Protesters, Indigenous groups, climate and labour advocates"
+      ],
+      "lead_with": "Protesters blocked traffic at Portage and Main in Winnipeg",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 13,
+      "left_out": [
+       "Hundreds of First Nations youths, chiefs and community members rallied on Parliament Hill",
+       "Protesters called on PM Mark Carney to abandon the legislation",
+       "Protesters joined by opposition MPs including Conservative Billy Morin, Green Mike Morrice, NDP Avi Lewis",
+       "BC Regional Chief Terry Teegee said 'We didn't elect a government that was going to become a dictatorship'",
+       "AFN meeting is a three-day gathering in Ottawa, Dec. 8-10",
+       "AFN National Chief Woodhouse Nepinak said trade war is no justification for sidestepping Indigenous rights",
+       "Ontario Regional Chief Benedict said Carney's government ignores outside voices"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 3.5,
+       "Assembly of First Nations": -3.5
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": 2.88,
+       "Assembly of First Nations": -2.88
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Alessia Passafiume, The Canadian Press",
+     "title": "First Nations chiefs say Carney is taking autocratic approach to major projects push",
+     "link": "https://www.guelphtoday.com/national-news/first-nations-chiefs-say-carney-is-taking-autocratic-approach-to-major-projects-push-13105087",
+     "angle": "Reports First Nations chiefs' criticism of Carney's approach to major projects.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CTV News",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/5d0115aa5db1cd95bd90415d0eb89abe845f157b1a38eb5f1834aa25fbcb2d97.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "First Nations chiefs criticize Carney's approach to major projects",
+      "claims": [
+       "Bill allows creation of special zones for faster approvals of major industrial projects",
+       "Bill changes Canada Labour Code rules on government intervention in labour disputes",
+       "Other First Nations warn the bill will limit their influence over territorial decisions"
+      ],
+      "loaded": [
+       "autocratic",
+       "controversial"
+      ],
+      "sources": [
+       {
+        "name": "Terry Teegee",
+        "primary": true,
+        "side": 2,
+        "role": "BC Regional Chief, AFN",
+        "stake": "party"
+       },
+       {
+        "name": "Cindy Woodhouse Nepinak",
+        "primary": true,
+        "side": 2,
+        "role": "AFN National Chief",
+        "stake": "party"
+       },
+       {
+        "name": "Abram Benedict",
+        "primary": true,
+        "side": 2,
+        "role": "Ontario Regional Chief, AFN",
+        "stake": "party"
+       },
+       {
+        "name": "Billy Morin",
+        "primary": true,
+        "side": 0,
+        "role": "Conservative MP, former chief of Enoch Cree Nation",
+        "stake": "party"
+       },
+       {
+        "name": "Avi Lewis",
+        "primary": true,
+        "side": 0,
+        "role": "NDP Leader",
+        "stake": "party"
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0,
+        "role": "news agency",
+        "stake": "other"
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1,
+        "role": "Prime Minister",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada / Liberal Party",
+       "Protesters, Indigenous groups, climate and labour advocates"
+      ],
+      "lead_with": "BC Regional Chief Terry Teegee said 'We didn't elect a government that was going to become a dictatorship'",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 9,
+      "left_out": [
+       "Bill allows federal labour minister to order employees back to work if strike goes against national interest",
+       "Protesters called for senators to reject the legislation"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -1.0,
+       "Assembly of First Nations": 1.0
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -2.75,
+       "Assembly of First Nations": 2.75
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "First Nations protesters rally against major projects bill",
+     "link": "https://www.theglobeandmail.com/canada/video-first-nations-protesters-rally-against-major-projects-bill/",
+     "angle": "Describes the Parliament Hill gathering, including opposition MPs who joined.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-09-2026%2Ft_9911c718a5914cbea858ead21b10b2a4_name_8b818ed59e27a6ab5296780929b09075e6308269ffb1d375bbbab3c69a3609bb.jpg?auth=480c3bf79de75eb1f887607e488a2f74d3ecbbe758ca88a0ea9112597d06b94a&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "First Nations protesters rally against major projects bill",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Hundreds of First Nations youths, chiefs and community members rallied on Parliament Hill",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 13,
+      "left_out": [
+       "Bill C-39 would allow major projects to be pre-approved in designated zones",
+       "Bill C-39 passed its final vote in the House of Commons last week",
+       "Bill C-39 is currently before the Senate",
+       "Environmental, labour and Indigenous groups have voiced concerns about the bill",
+       "Critics say fast-tracking projects will bypass environmental regulations and infringe Indigenous sovereignty",
+       "Bill allows federal labour minister to order employees back to work if strike goes against national interest",
+       "Protesters called for senators to reject the legislation",
+       "BC Regional Chief Terry Teegee said 'We didn't elect a government that was going to become a dictatorship'",
+       "AFN meeting is a three-day gathering in Ottawa, Dec. 8-10",
+       "AFN National Chief Woodhouse Nepinak said trade war is no justification for sidestepping Indigenous rights",
+       "Ontario Regional Chief Benedict said Carney's government ignores outside voices"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": 1.0,
+       "Assembly of First Nations": -1.0
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -0.25,
+       "Assembly of First Nations": 0.25
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Chiefs set to gather in ottawa as youth lead protest against major projects bill",
+     "link": "https://www.thestar.com/news/canada/chiefs-set-to-gather-in-ottawa-as-youth-lead-protest-against-major-projects-bill/article_285934bd-bda3-549e-83eb-f2915714c840.html",
+     "angle": "Preview of the chiefs' gathering, highlighting youth leadership in the protest.",
+     "also_in": [
+      "iPolitics"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Chiefs gather in Ottawa as youth protest major projects bill",
+      "claims": [
+       "Bill allows creation of special zones for faster approvals of major industrial projects",
+       "Bill changes Canada Labour Code rules on government intervention in labour disputes",
+       "Other First Nations warn the bill will limit their influence over territorial decisions"
+      ],
+      "loaded": [
+       "controversial"
+      ],
+      "sources": [
+       {
+        "name": "Terry Teegee",
+        "primary": true,
+        "side": 2,
+        "role": "BC Regional Chief, AFN",
+        "stake": "party"
+       },
+       {
+        "name": "Cindy Woodhouse Nepinak",
+        "primary": true,
+        "side": 2,
+        "role": "AFN National Chief",
+        "stake": "party"
+       },
+       {
+        "name": "Abram Benedict",
+        "primary": true,
+        "side": 2,
+        "role": "Ontario Regional Chief, AFN",
+        "stake": "party"
+       },
+       {
+        "name": "Billy Morin",
+        "primary": true,
+        "side": 0,
+        "role": "Conservative MP, former chief of Enoch Cree Nation",
+        "stake": "party"
+       },
+       {
+        "name": "Avi Lewis",
+        "primary": true,
+        "side": 0,
+        "role": "NDP Leader",
+        "stake": "party"
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0,
+        "role": "news agency",
+        "stake": "other"
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 1,
+        "role": "Prime Minister",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Government of Canada / Liberal Party",
+       "Protesters, Indigenous groups, climate and labour advocates"
+      ],
+      "lead_with": "Hundreds of First Nations youths, chiefs and community members rallied on Parliament Hill",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 9,
+      "left_out": [
+       "Bill allows federal labour minister to order employees back to work if strike goes against national interest",
+       "Protesters called for senators to reject the legislation"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -0.5,
+       "Assembly of First Nations": 0.5
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -2.25,
+       "Assembly of First Nations": 2.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des milliers de personnes manifestent contre C-39 en marge du sommet de l’APN à Ottawa",
+     "link": "https://ici.radio-canada.ca/article/autochtones/2305637/manifestation-sommet-chefs-premieres-nations-c-39",
+     "angle": "Covers the Assembly of First Nations leaders pausing their summit to join the protest.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manif-autochtone-c-39.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Thousands protest against C-39 at AFN summit in Ottawa",
+      "claims": [
+       "Indigenous stakeholders have denounced lack of protection for territories and short approval timelines"
+      ],
+      "loaded": [
+       "controversé"
+      ],
+      "sources": [
+       {
+        "name": "Jason Henry",
+        "primary": true,
+        "side": 2,
+        "role": "Kettle and Stony Point First Nation councillor",
+        "stake": "affected"
+       },
+       {
+        "name": "Aurora Williams",
+        "primary": true,
+        "side": 2,
+        "role": "protester from Curve Lake",
+        "stake": "affected"
+       },
+       {
+        "name": "Cindy Woodhouse Nepinak",
+        "primary": true,
+        "side": 2,
+        "role": "AFN National Chief",
+        "stake": "party"
+       },
+       {
+        "name": "Terry Teegee",
+        "primary": true,
+        "side": 2,
+        "role": "BC Regional Chief, AFN",
+        "stake": "party"
+       },
+       {
+        "name": "Abram Benedict",
+        "primary": true,
+        "side": 2,
+        "role": "Ontario Regional Chief, AFN",
+        "stake": "party"
+       },
+       {
+        "name": "Billy Morin",
+        "primary": true,
+        "side": 0,
+        "role": "Conservative MP",
+        "stake": "party"
+       },
+       {
+        "name": "Ramon Kataquapit",
+        "primary": true,
+        "side": 2,
+        "role": "co-organizer of the mobilization",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Protesters, Indigenous groups, climate and labour advocates"
+      ],
+      "lead_with": "Thousands of protesters marched in Ottawa",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 11,
+      "left_out": [
+       "Protesters called on PM Mark Carney to abandon the legislation",
+       "Bill C-39 would allow major projects to be pre-approved in designated zones",
+       "Bill C-39 is currently before the Senate",
+       "Environmental, labour and Indigenous groups have voiced concerns about the bill",
+       "Critics say fast-tracking projects will bypass environmental regulations and infringe Indigenous sovereignty",
+       "Bill allows federal labour minister to order employees back to work if strike goes against national interest",
+       "Protesters called for senators to reject the legislation",
+       "Protesters joined by opposition MPs including Conservative Billy Morin, Green Mike Morrice, NDP Avi Lewis"
+      ],
+      "tilt": {
+       "Liberal Party of Canada": -0.5,
+       "Assembly of First Nations": 0.5
+      },
+      "tilt_rel": {
+       "Liberal Party of Canada": -2.12,
+       "Assembly of First Nations": 2.12
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Mark Carney",
+      "role": "Prime Minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News",
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Terry Teegee",
+      "role": "BC Regional Chief, AFN",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Cindy Woodhouse Nepinak",
+      "role": "AFN National Chief",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Abram Benedict",
+      "role": "Ontario Regional Chief, AFN",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Billy Morin",
+      "role": "Conservative MP, former chief of Enoch Cree Nation",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Avi Lewis",
+      "role": "NDP Leader",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Protesters called for senators to reject the legislation",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "lead": "Protesters blocked traffic at Portage and Main in Winnipeg",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "lead": "BC Regional Chief Terry Teegee said 'We didn't elect a government that was going to become a dictatorship'",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "lead": "Hundreds of First Nations youths, chiefs and community members rallied on Parliament Hill",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "lead": "Thousands of protesters marched in Ottawa",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Hundreds of First Nations youths, chiefs and community members rallied on Parliament Hill",
+      "lacking": "Global News",
+      "carried_by": [
+       "GuelphToday",
+       "The Globe and Mail",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hundreds of First Nations youths, chiefs and community members rallied on Parliament Hill",
+      "lacking": "CBC News",
+      "carried_by": [
+       "GuelphToday",
+       "The Globe and Mail",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "BC Regional Chief Terry Teegee said 'We didn't elect a government that was going to become a dictatorship'",
+      "lacking": "Global News",
+      "carried_by": [
+       "GuelphToday",
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "read": {
+     "full": 4,
+     "of": 5
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Protesters gathered across Canada against Bill C-39",
+     "lead_agree": 0,
+     "lead_of": 5,
+     "shared": 15,
+     "left_out": [
+      "Bill C-39 would allow major projects to be pre-approved in designated zones",
+      "Bill C-39 passed its final vote in the House of Commons last week",
+      "Bill C-39 is currently before the Senate",
+      "Environmental, labour and Indigenous groups have voiced concerns about the bill",
+      "Critics say fast-tracking projects will bypass environmental regulations and infringe Indigenous sovereignty",
+      "Bill allows federal labour minister to order employees back to work if strike goes against national interest",
+      "Protesters called for senators to reject the legislation",
+      "Protesters joined by opposition MPs including Conservative Billy Morin, Green Mike Morrice, NDP Avi Lewis",
+      "BC Regional Chief Terry Teegee said 'We didn't elect a government that was going to become a dictatorship'",
+      "AFN meeting is a three-day gathering in Ottawa, Dec. 8-10",
+      "AFN National Chief Woodhouse Nepinak said trade war is no justification for sidestepping Indigenous rights",
+      "Ontario Regional Chief Benedict said Carney's government ignores outside voices"
+     ],
+     "tilt": {
+      "Liberal Party of Canada": 1.5,
+      "Assembly of First Nations": -1.5
+     },
+     "tilt_rel": {
+      "Liberal Party of Canada": 0.3,
+      "Assembly of First Nations": -0.3
+     }
+    },
+    "only": [
+     {
+      "fact": "Bill C-39 is the Building Canada Strong Act",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Protesters blocked traffic at Portage and Main in Winnipeg",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "AFN chiefs suspended part of proceedings to join the Ottawa demonstration",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "PM Carney called the bill among the most consequential economic legislation in a generation",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Protesters gathered outside Liberal MP Shannon Medeima's office in Halifax",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Medeima's office said she shared residents' concerns with responsible ministers",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Transport Minister MacKinnon's office said the act will bring speed and certainty to project reviews",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Dozens of protesters gathered outside Kingston city hall",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Environment Minister Dabrusin said allowing work before formal approval does not guarantee final approval",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Protests were held in about three dozen communities nationwide",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "C-39 is supported by some First Nations including communities with modern treaties",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Other First Nations warn the bill will limit their influence over territorial decisions",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Morin said Carney moves fast on his legislation while letting First Nations bills languish",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Lewis said pushback against C-39 was part of NDP winning two byelection seats",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Carney has said Indigenous communities are key to building a stronger Canada",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Woodhouse Nepinak said First Nations are watching their rights being attacked",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Over 330 chiefs or representatives and 1,900 delegates registered for the AFN event",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Carney is not expected to attend the AFN gathering",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "AFN advocates on behalf of roughly 630 chiefs",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "This year's draft AFN package contains 38 resolutions",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Bill C-39 is a key piece of Carney's promise to build energy and infrastructure projects",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bill C-39 is tied to the trade dispute with the United States",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Labour Code Section 107 has been used repeatedly since 2024 to end strikes",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Protesters marched from Ottawa's human rights monument to Parliament Hill",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Thousands of protesters marched in Ottawa",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Protests planned in about twenty cities and communities across Canada",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Organizers included Okiniwak, Nepenek, Algonquin Youth Collective, and Here We Stand",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Several federal ministers expected to attend AFN gathering",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Chiefs have passed resolutions supporting criminalizing residential school denialism; calls not taken up by federal government",
+      "outlets": [
+       "GuelphToday",
+       "Toronto Star"
+      ]
+     }
+    ],
+    "same": [
+     [
+      "GuelphToday",
+      "Toronto Star"
+     ]
+    ],
+    "sides": [
+     "Government of Canada / Liberal Party",
+     "Protesters, Indigenous groups, climate and labour advocates"
+    ],
+    "field_tilt": {
+     "Liberal Party of Canada": 1.2,
+     "Assembly of First Nations": -1.2
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Manitoba and Quebec premiers set aside constitutional differences",
+   "summary": "Premiers Wab Kinew of Manitoba and Paul St-Pierre Plamondon of Quebec agreed to set aside recent tensions over Quebec's bill on secularism and focus on common goals at the Council of the Federation meeting in Toronto. The two shook hands in front of cameras, with premiers also discussing interprovincial trade, federal health-care transfers and the trade war with the United States.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Manitoba and Quebec premiers agree to move on from spat over constitutional issues",
+     "link": "https://montreal.citynews.ca/2026/12/08/manitoba-and-quebec-premiers-agree-to-move-on-from-spat-over-constitutional-issues/",
+     "angle": "Covers the broader meeting agenda, including trade, health-care transfers and the US trade war.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Premiers agree to move on from constitutional spat.",
+      "claims": [],
+      "loaded": [
+       "traded barbs",
+       "spat"
+      ],
+      "sources": [
+       {
+        "name": "Wab Kinew",
+        "primary": true,
+        "side": 1,
+        "role": "Manitoba premier",
+        "stake": "party"
+       },
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 2,
+        "role": "Quebec premier",
+        "stake": "party"
+       },
+       {
+        "name": "Supreme Court of Canada",
+        "primary": true,
+        "side": 0,
+        "role": "court",
+        "stake": "authority"
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0,
+        "role": "wire service",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Manitoba Premier Wab Kinew",
+       "Quebec Premier Paul St-Pierre Plamondon"
+      ],
+      "lead_with": "Premiers Kinew and St-Pierre Plamondon agreed to set aside constitutional differences.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 13,
+      "left_out": [],
+      "tilt": {
+       "Government of Manitoba": 0,
+       "Government of Quebec": 0
+      },
+      "tilt_rel": {
+       "Government of Manitoba": -0.5,
+       "Government of Quebec": 0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Liam Casey",
+     "title": "Manitoba, Quebec premiers agree to set aside differences, focus on helping Canadians",
+     "link": "https://www.theglobeandmail.com/canada/toronto/article-premiers-meet-to-discuss-dismantling-interprovincial-trade-barriers/",
+     "angle": "Contextualizes the recent barbs between Kinew and Plamondon over Quebec's secularism bill.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/IUKDIMR4SBEBVL62UC2YIFKWNM.jpg?auth=7eede7930099329a1542c1295ec6132720b311eed64687d8fe63eff28de9f8c6&smart=true&width=6412&height=4277",
+     "image_credit": "COLE BURSTON",
+     "coverage": {
+      "kind": "news",
+      "lead": "Premiers set aside differences to focus on helping Canadians.",
+      "claims": [],
+      "loaded": [
+       "traded barbs"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "They agreed to focus on common goals that can help the country.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "The meeting was the Council of the Federation in Toronto.",
+       "The two premiers shook hands in front of cameras.",
+       "Premiers discussed interprovincial trade, health-care transfers and the US trade war.",
+       "The Supreme Court largely upheld Quebec's bill on secularism.",
+       "Kinew called the law 'legislative racism'.",
+       "St-Pierre Plamondon demanded a retraction and apology; Kinew refused.",
+       "It was the first time the two premiers met.",
+       "The law bans public servants in authority from wearing religious symbols.",
+       "St-Pierre Plamondon's Parti Quebecois won a minority government in October.",
+       "Plamondon said he won't hold a separation referendum until after Trump.",
+       "Plamondon called Kinew 'intelligent and friendly' and said talks were respectful.",
+       "Kinew spoke in French, addressing Quebecers and the French language.",
+       "Kinew said the Church attacked Indigenous languages.",
+       "Plamondon said he had concerns before the meeting over the comments."
+      ],
+      "tilt": {
+       "Government of Manitoba": 0.5,
+       "Government of Quebec": -0.48
+      },
+      "tilt_rel": {
+       "Government of Manitoba": 0.1,
+       "Government of Quebec": -0.1
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Liam Casey",
+     "title": "Manitoba and Quebec premiers keep it cordial, shake hands despite dispute over constitutional issues",
+     "link": "https://www.cbc.ca/news/canada/manitoba/premiers-manitoba-quebec-kinew-st-pierre-plamondon-9.7453322?cmp=rss",
+     "angle": "Describes the cordial tone and handshake between the two premiers.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/6b73896a-d1a2-43da-92e9-ebcdaed8ee4f,1796767691295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C147%2C4576%2C2574%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Premiers stay cordial, shake hands despite dispute.",
+      "claims": [],
+      "loaded": [
+       "traded barbs"
+      ],
+      "sources": [
+       {
+        "name": "Wab Kinew",
+        "primary": true,
+        "side": 1,
+        "role": "Manitoba premier",
+        "stake": "party"
+       },
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 2,
+        "role": "Quebec premier",
+        "stake": "party"
+       },
+       {
+        "name": "Supreme Court of Canada",
+        "primary": true,
+        "side": 0,
+        "role": "court",
+        "stake": "authority"
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0,
+        "role": "outlet",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Manitoba Premier Wab Kinew",
+       "Quebec Premier Paul St-Pierre Plamondon"
+      ],
+      "lead_with": "The two premiers shook hands in front of cameras.",
+      "lead_agree": 2,
+      "lead_of": 5,
+      "shared": 13,
+      "left_out": [],
+      "tilt": {
+       "Government of Manitoba": 0,
+       "Government of Quebec": 0
+      },
+      "tilt_rel": {
+       "Government of Manitoba": -0.5,
+       "Government of Quebec": 0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Paul St-Pierre Plamondon and Wab Kinew make peace after disagreement",
+     "link": "https://www.ctvnews.ca/montreal/article/paul-st-pierre-plamondon-and-wab-kinew-make-peace-after-disagreement/",
+     "angle": "Details the peace-making moment at the Council of the Federation meeting.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/J7A3BTFA4CJS2VVE3LEPBC4SRE.jpg?auth=1efb71af35594782dbc3027a3967a8ab781b7a90040e07e2464a918880cb90de&smart=true&width=1400&height=933",
+     "image_credit": "Chris Young",
+     "coverage": {
+      "kind": "news",
+      "lead": "Premiers make peace after secularism disagreement.",
+      "claims": [],
+      "loaded": [
+       "make peace",
+       "at loggerheads",
+       "finally"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The two premiers shook hands in front of cameras.",
+      "lead_agree": 2,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "They agreed to focus on common goals that can help the country.",
+       "Premiers discussed interprovincial trade, health-care transfers and the US trade war.",
+       "The Supreme Court largely upheld Quebec's bill on secularism.",
+       "Kinew called the law 'legislative racism'.",
+       "St-Pierre Plamondon demanded a retraction and apology; Kinew refused.",
+       "It was the first time the two premiers met.",
+       "The law bans public servants in authority from wearing religious symbols.",
+       "St-Pierre Plamondon's Parti Quebecois won a minority government in October.",
+       "Plamondon said he won't hold a separation referendum until after Trump.",
+       "Plamondon called Kinew 'intelligent and friendly' and said talks were respectful.",
+       "Kinew spoke in French, addressing Quebecers and the French language.",
+       "Kinew said the Church attacked Indigenous languages.",
+       "Plamondon said he had concerns before the meeting over the comments."
+      ],
+      "tilt": {
+       "Government of Manitoba": 0.5,
+       "Government of Quebec": -0.48
+      },
+      "tilt_rel": {
+       "Government of Manitoba": 0.1,
+       "Government of Quebec": -0.1
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Olivia Bowden",
+     "title": "Premiers shake hands to ease Bill 21 tensions, urge Ottawa for health funding",
+     "link": "https://globalnews.ca/news/12184687/premiers-shake-hands-to-ease-bill-21-tensions-urge-ottawa-for-health-funding/",
+     "angle": "Highlights the handshake over Bill 21 tensions and the push for federal health funding.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177411573.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Premiers shake hands to ease Bill 21 tensions.",
+      "claims": [
+       "Smith and St-Pierre Plamondon derided Kinew and demanded retraction.",
+       "Smith used the notwithstanding clause over a teachers strike and trans care."
+      ],
+      "loaded": [
+       "squash tensions",
+       "derided",
+       "fuelled controversy"
+      ],
+      "sources": [
+       {
+        "name": "Wab Kinew",
+        "primary": true,
+        "side": 1,
+        "role": "Manitoba premier",
+        "stake": "party"
+       },
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 2,
+        "role": "Quebec premier",
+        "stake": "party"
+       },
+       {
+        "name": "Danielle Smith",
+        "primary": true,
+        "side": 0,
+        "role": "Alberta premier",
+        "stake": "party"
+       },
+       {
+        "name": "R. J. Simpson",
+        "primary": true,
+        "side": 0,
+        "role": "NWT premier",
+        "stake": "party"
+       },
+       {
+        "name": "Supreme Court of Canada",
+        "primary": true,
+        "side": 0,
+        "role": "court",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Manitoba Premier Wab Kinew",
+       "Quebec Premier Paul St-Pierre Plamondon"
+      ],
+      "lead_with": "The two premiers shook hands in front of cameras.",
+      "lead_agree": 2,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "It was the first time the two premiers met.",
+       "St-Pierre Plamondon's Parti Quebecois won a minority government in October.",
+       "Plamondon said he won't hold a separation referendum until after Trump.",
+       "Kinew said the Church attacked Indigenous languages."
+      ],
+      "tilt": {
+       "Government of Manitoba": 1.0,
+       "Government of Quebec": -0.98
+      },
+      "tilt_rel": {
+       "Government of Manitoba": 0.7,
+       "Government of Quebec": -0.7
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "‘The premier of Manitoba and I agree on many things,’ PSPP says after meeting",
+     "link": "https://montrealgazette.com/news/pspp-wab-kinew-meeting-council-federation-premiers/",
+     "angle": "Carries Plamondon's own comments about shared ground with Kinew.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/2308362364_306701175.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "PSPP: Manitoba premier and I agree on many things.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 2,
+        "role": "Quebec premier",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Quebec Premier Paul St-Pierre Plamondon"
+      ],
+      "lead_with": "Plamondon called Kinew 'intelligent and friendly' and said talks were respectful.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "Premiers Kinew and St-Pierre Plamondon agreed to set aside constitutional differences.",
+       "They agreed to focus on common goals that can help the country.",
+       "The meeting was the Council of the Federation in Toronto.",
+       "The two premiers shook hands in front of cameras.",
+       "Premiers discussed interprovincial trade, health-care transfers and the US trade war.",
+       "They recently traded barbs over Quebec's bill on secularism.",
+       "The Supreme Court largely upheld Quebec's bill on secularism.",
+       "Kinew called the law 'legislative racism'.",
+       "St-Pierre Plamondon demanded a retraction and apology; Kinew refused.",
+       "It was the first time the two premiers met.",
+       "The law bans public servants in authority from wearing religious symbols.",
+       "St-Pierre Plamondon's Parti Quebecois won a minority government in October.",
+       "Plamondon said he won't hold a separation referendum until after Trump.",
+       "Plamondon called Kinew 'intelligent and friendly' and said talks were respectful.",
+       "Kinew spoke in French, addressing Quebecers and the French language.",
+       "Kinew said the Church attacked Indigenous languages.",
+       "Plamondon said he had concerns before the meeting over the comments."
+      ],
+      "tilt": {
+       "Government of Manitoba": 0.5,
+       "Government of Quebec": -0.48
+      },
+      "tilt_rel": {
+       "Government of Manitoba": 0.1,
+       "Government of Quebec": -0.1
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Paul St-Pierre Plamondon",
+      "role": "Quebec premier",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CityNews",
+       "CBC News",
+       "Global News",
+       "Montreal Gazette"
+      ]
+     },
+     {
+      "name": "Wab Kinew",
+      "role": "Manitoba premier",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CityNews",
+       "CBC News",
+       "Global News"
+      ]
+     },
+     {
+      "name": "Supreme Court of Canada",
+      "role": "court",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CityNews",
+       "CBC News",
+       "Global News"
+      ]
+     },
+     {
+      "name": "Danielle Smith",
+      "role": "Alberta premier",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "R. J. Simpson",
+      "role": "NWT premier",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Premiers Kinew and St-Pierre Plamondon agreed to set aside constitutional differences.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "lead": "They agreed to focus on common goals that can help the country.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "lead": "The two premiers shook hands in front of cameras.",
+      "outlets": [
+       "CBC News",
+       "CTV News",
+       "Global News"
+      ]
+     },
+     {
+      "lead": "Plamondon called Kinew 'intelligent and friendly' and said talks were respectful.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "It was the first time the two premiers met.",
+      "lacking": "Global News",
+      "carried_by": [
+       "CityNews",
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "St-Pierre Plamondon's Parti Quebecois won a minority government in October.",
+      "lacking": "Global News",
+      "carried_by": [
+       "CityNews",
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Plamondon said he won't hold a separation referendum until after Trump.",
+      "lacking": "Global News",
+      "carried_by": [
+       "CityNews",
+       "CBC News"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Premiers Kinew and St-Pierre Plamondon agreed to set aside constitutional differences.",
+     "lead_agree": 1,
+     "lead_of": 6,
+     "shared": 17,
+     "left_out": [
+      "The Supreme Court largely upheld Quebec's bill on secularism.",
+      "Kinew called the law 'legislative racism'.",
+      "St-Pierre Plamondon demanded a retraction and apology; Kinew refused.",
+      "It was the first time the two premiers met.",
+      "The law bans public servants in authority from wearing religious symbols.",
+      "St-Pierre Plamondon's Parti Quebecois won a minority government in October.",
+      "Plamondon said he won't hold a separation referendum until after Trump.",
+      "Plamondon called Kinew 'intelligent and friendly' and said talks were respectful.",
+      "Kinew spoke in French, addressing Quebecers and the French language.",
+      "Kinew said the Church attacked Indigenous languages.",
+      "Plamondon said he had concerns before the meeting over the comments."
+     ],
+     "tilt": {
+      "Government of Manitoba": 0.5,
+      "Government of Quebec": -0.48
+     },
+     "tilt_rel": {
+      "Government of Manitoba": 0.08,
+      "Government of Quebec": -0.08
+     }
+    },
+    "only": [
+     {
+      "fact": "Alberta Premier Danielle Smith also pushed back on Kinew's comments.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Quebec used the notwithstanding clause to pass Bill 21.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Premiers invited PM Carney to meet Feb. 3, 2027 on health funding.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Premiers urged a 50/50 cost share and 5% annual health transfer growth.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Kinew offered Plamondon a Métis sash in Franco-Manitoban flag colours.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Smith used the notwithstanding clause over a teachers strike and trans care.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Manitoba Premier Wab Kinew",
+     "Quebec Premier Paul St-Pierre Plamondon"
+    ],
+    "field_tilt": {
+     "Government of Manitoba": 0.42,
+     "Government of Quebec": -0.4
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Housing",
+   "headline": "Canada's rental vacancy rate hits highest since 1997, CMHC reports",
+   "summary": "Canada's national rental vacancy rate reached 4.2 per cent in 2026, the highest level since 1997, according to the Canada Mortgage and Housing Corporation. Average rent for a two-bedroom purpose-built apartment grew 2.8 per cent to $1,596, a slower pace than before, though CMHC's deputy chief economist says affordability has yet to improve for many low-income renters.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jeff Lagerquist",
+     "title": "Rent increases slow as apartment vacancies hit highest mark since 1997, CMHC says",
+     "link": "https://www.cbc.ca/news/business/cmhc-rental-report-2026-9.7452602?cmp=rss",
+     "angle": "Notes that low-cost apartments remain hard to find despite overall higher vacancies.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5a5faaf4-848d-44ed-8685-473424a2a92b,1796735322932/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Rent growth slows in 2026 as national vacancy rate hits 4.2%: CMHC",
+     "link": "https://ottawa.citynews.ca/2026/12/08/rent-growth-slows-in-2026-as-national-vacancy-rate-hits-4-2-cmhc/",
+     "angle": "Provides specific rent figures and the vacancy rate percentage.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Sammy Hudes",
+     "title": "Canada’s rental vacancy rate hits highest since 1997, CMHC reports",
+     "link": "https://www.theglobeandmail.com/business/article-canadas-rental-vacancy-rate-hits-highest-since-1997-cmhc-reports/",
+     "angle": "Straight summary of the CMHC report findings.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/NHHQI256BZBNFG2JZZTYQKOAEI.jpg?auth=0ddd3b8afe1dfbb26d80808fde01074160f88b69c47204a311240d4e084beeda&smart=true&width=6587&height=4178",
+     "image_credit": "Christinne Muschi"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Carolyn Ireland",
+     "title": "Canada’s rental vacancy rate reaches 1990s levels, CMHC report shows",
+     "link": "https://www.theglobeandmail.com/investing/personal-finance/article-canadas-rental-vacancy-rate-reaches-1990s-levels-cmhc-report-shows/",
+     "angle": "Includes CMHC economist's warning that affordability hasn't improved for low-income renters.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/7A6CXWDCMRHDVEBGVIZT2CFPTY.JPG?auth=b1c5107ca7e43cc38301d63df218cffcee5e8b6786d091b179c57ac6e76c7421&smart=true&width=5472&height=3648",
+     "image_credit": "Cole Burston"
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Rent growth slows in 2026 as national vacancy rate hits 4 2 per cent cmhc",
+     "link": "https://www.thestar.com/business/rent-growth-slows-in-2026-as-national-vacancy-rate-hits-4-2-per-cent-cmhc/article_4f93f0e1-bc74-55b3-b289-caab890cf367.html",
+     "angle": "Brief report on the same CMHC findings.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "Sean Previl",
+     "title": "Canada’s housing market may hit ‘turning point’ in 2027, Royal LePage says",
+     "link": "https://globalnews.ca/news/12183922/canada-housing-market-2027-royal-lepage-forecast/",
+     "angle": "Royal LePage forecast that the housing market may reach a turning point in 2027.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/11/Mortgage-delinquencies-2026.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ],
+   "coverage": {
+    "voices": [],
+    "unheard": [],
+    "leads": [],
+    "missing": [
+     {
+      "fact": "Vacancy rate is highest since 1997",
+      "lacking": "Global News",
+      "carried_by": [
+       "CBC News",
+       "CityNews",
+       "The Globe and Mail",
+       "The Globe and Mail",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "National rental vacancy rate reached 4.2% in 2026",
+      "lacking": "Global News",
+      "carried_by": [
+       "CBC News",
+       "CityNews",
+       "The Globe and Mail",
+       "The Globe and Mail",
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Rent growth slowed from previous pace",
+      "lacking": "Global News",
+      "carried_by": [
+       "CBC News",
+       "CityNews",
+       "The Globe and Mail",
+       "Toronto Star"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Vacancy rate is highest since 1997",
+     "lead_agree": 0,
+     "lead_of": 0,
+     "shared": 4,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Affordability has yet to improve for many low-income renters",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Bank of Canada expected to raise interest rate to 2.75 per cent Wednesday",
+   "summary": "The Bank of Canada is set to announce its final interest rate decision of the year Wednesday, with expectations it will raise the key rate to 2.75 per cent to keep inflation within its target range. Experts described the Bank's options as \"bad and worse,\" warning that letting inflationary forces build up would be the worst outcome.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Bank of canada expected to raise key interest rate to 2 75 per cent wednesday",
+     "link": "https://www.thestar.com/business/bank-of-canada-expected-to-raise-key-interest-rate-to-2-75-per-cent-wednesday/article_dec8c0d3-7bbb-41bb-94b9-1414976a68ff.html",
+     "angle": "Reports the expected rate hike to 2.75 per cent.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Expected rate hike to 2.75 per cent",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Bank of Canada expected to raise key rate to 2.75 per cent Wednesday",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [
+       "Canada's annual inflation rate at 3.1% for second straight month",
+       "October hike was first in three years"
+      ],
+      "tilt": {
+       "Bank of Canada": 0,
+       "Economists and rate watchers": 0
+      },
+      "tilt_rel": {
+       "Bank of Canada": -0.33,
+       "Economists and rate watchers": 0.33
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Bank of canada likely to push interest rates higher wednesday to keep inflation within target range",
+     "link": "https://www.thestar.com/business/bank-of-canada-likely-to-push-interest-rates-higher-wednesday-to-keep-inflation-within-target-range/article_79207e7b-356a-4204-b559-3e29dbeafbf8.html",
+     "angle": "Frames the decision in terms of keeping inflation within the target range.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bank likely to push rates higher to control inflation",
+      "claims": [
+       "Bank will hint at yet another increase"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Robert Kavcic",
+        "primary": true,
+        "side": 2,
+        "role": "BMO senior economist",
+        "stake": "expert"
+       },
+       {
+        "name": "Claire Fan and Annie Zheng",
+        "primary": true,
+        "side": 2,
+        "role": "RBC economists",
+        "stake": "expert"
+       },
+       {
+        "name": "Avery Shenfeld",
+        "primary": true,
+        "side": 2,
+        "role": "CIBC chief economist",
+        "stake": "expert"
+       },
+       {
+        "name": "Taylor Schleich and Ethan Currie",
+        "primary": true,
+        "side": 2,
+        "role": "National Bank economists",
+        "stake": "expert"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Economists and rate watchers"
+      ],
+      "lead_with": "Bank of Canada expected to raise key rate to 2.75 per cent Wednesday",
+      "lead_agree": 1,
+      "lead_of": 3,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Bank of Canada": -0.5,
+       "Economists and rate watchers": 0.5
+      },
+      "tilt_rel": {
+       "Bank of Canada": -1.0,
+       "Economists and rate watchers": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Craig Lord, The Canadian Press",
+     "title": "Bank of Canada set for final interest rate decision of the year",
+     "link": "https://www.guelphtoday.com/national-news/bank-of-canada-set-for-final-interest-rate-decision-of-the-year-13110009",
+     "angle": "Notes this is the Bank's final rate decision of the year.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/61149830a348260e26281afc41ce542e1f9ac01b3904791199d9e4ca5be4f203.jpg;w=960",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bank of Canada's final rate decision of year",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Final interest rate decision of the year",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "Bank of Canada expected to raise key rate to 2.75 per cent Wednesday",
+       "Canada's annual inflation rate at 3.1% for second straight month",
+       "October hike was first in three years"
+      ],
+      "tilt": {
+       "Bank of Canada": 0,
+       "Economists and rate watchers": 0
+      },
+      "tilt_rel": {
+       "Bank of Canada": -0.33,
+       "Economists and rate watchers": 0.33
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Ari Rabinovitch",
+     "title": "Bank of Canada has ‘bad and worse’ options on interest rates, experts say",
+     "link": "https://globalnews.ca/news/12184115/bank-of-canada-inflation/",
+     "angle": "Carries expert commentary on the difficult choices facing the Bank.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177165020-e1796759031263.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "Bank's \"bad and worse\" options on rates",
+      "claims": [
+       "Bank looking to get ahead of rising inflation before it harms economy",
+       "Central bank signalled inflation likely to rise from Iran war"
+      ],
+      "loaded": [
+       "delicate balancing act",
+       "get ahead of the curve"
+      ],
+      "sources": [
+       {
+        "name": "Angelo Melino",
+        "primary": true,
+        "side": 2,
+        "role": "economics professor, University of Toronto",
+        "stake": "expert"
+       },
+       {
+        "name": "Tiff Macklem",
+        "primary": true,
+        "side": 1,
+        "role": "Bank of Canada governor",
+        "stake": "party"
+       },
+       {
+        "name": "Porter",
+        "primary": true,
+        "side": 2,
+        "role": "unnamed expert",
+        "stake": "expert"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Bank of Canada",
+       "Economists and rate watchers"
+      ],
+      "lead_with": "Experts described Bank's options as \"bad and worse\"",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 1,
+      "left_out": [
+       "Bank of Canada expected to raise key rate to 2.75 per cent Wednesday"
+      ],
+      "tilt": {
+       "Bank of Canada": 1.5,
+       "Economists and rate watchers": -1.5
+      },
+      "tilt_rel": {
+       "Bank of Canada": 1.67,
+       "Economists and rate watchers": -1.67
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Robert Kavcic",
+      "role": "BMO senior economist",
+      "stake": "expert",
+      "side": 2,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Claire Fan and Annie Zheng",
+      "role": "RBC economists",
+      "stake": "expert",
+      "side": 2,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Avery Shenfeld",
+      "role": "CIBC chief economist",
+      "stake": "expert",
+      "side": 2,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Taylor Schleich and Ethan Currie",
+      "role": "National Bank economists",
+      "stake": "expert",
+      "side": 2,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Angelo Melino",
+      "role": "economics professor, University of Toronto",
+      "stake": "expert",
+      "side": 2,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "Tiff Macklem",
+      "role": "Bank of Canada governor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Bank of Canada expected to raise key rate to 2.75 per cent Wednesday",
+      "outlets": [
+       "Toronto Star",
+       "Toronto Star"
+      ]
+     },
+     {
+      "lead": "Final interest rate decision of the year",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "lead": "Experts described Bank's options as \"bad and worse\"",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Bank of Canada expected to raise key rate to 2.75 per cent Wednesday",
+      "lacking": "Global News",
+      "carried_by": [
+       "Toronto Star",
+       "Toronto Star"
+      ]
+     }
+    ],
+    "read": {
+     "full": 2,
+     "of": 4
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Bank of Canada expected to raise key rate to 2.75 per cent Wednesday",
+     "lead_agree": 2,
+     "lead_of": 4,
+     "shared": 3,
+     "left_out": [
+      "Canada's annual inflation rate at 3.1% for second straight month",
+      "October hike was first in three years"
+     ],
+     "tilt": {
+      "Bank of Canada": -0.5,
+      "Economists and rate watchers": 0.5
+     },
+     "tilt_rel": {
+      "Bank of Canada": -0.75,
+      "Economists and rate watchers": 0.75
+     }
+    },
+    "only": [
+     {
+      "fact": "Final interest rate decision of the year",
+      "outlets": [
+       "GuelphToday"
+      ]
+     },
+     {
+      "fact": "Goal is to keep inflation within target range",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Experts described Bank's options as \"bad and worse\"",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Warning that letting inflationary forces build up would be worst outcome",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Second straight meeting of rate hikes expected",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "OIS market priced in 95% chance of quarter-point hike",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "OIS market priced in 90% odds of hikes in January and March",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Oil prices fallen more than $22 US a barrel since October",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Core inflation excluding energy at 2%",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Bank raised rate from 2.25% to 2.5% in October",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Bank's target range for inflation is 1-3%",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Bank signalled inflation likely to rise from Iran war",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Bank will take hawkish tone in statement",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "At 2.75% rate would be midpoint of neutral rate estimate",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Decision released 9:45 a.m., Macklem speech at 10:30 a.m.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Seven straight meetings of holding rates before October hike",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Variable-rate mortgage holders saw costs go up after October hike",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Bank of Canada",
+     "Economists and rate watchers"
+    ],
+    "field_tilt": {
+     "Bank of Canada": 0.25,
+     "Economists and rate watchers": -0.25
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Federal government offers Parks Canada $40M after warning of staff cuts",
+   "summary": "Environment Minister Julie Dabrusin announced the federal government will provide an extra $40 million annually to Parks Canada after the agency sent a memo last month warning it could cut up to 750 staff as part of cost-cutting efforts.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Environment minister walking back planned Parks Canada cuts, offers new $40M funding",
+     "link": "https://ottawa.citynews.ca/2026/12/08/environment-minister-walking-back-planned-parks-canada-cuts-offers-new-40m-funding/",
+     "angle": "Frames the announcement as Dabrusin walking back planned cuts.",
+     "also_in": [
+      "CTV News",
+      "Toronto Star",
+      "iPolitics"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Environment minister walking back planned Parks Canada cuts.",
+      "claims": [],
+      "loaded": [
+       "walking back"
+      ],
+      "sources": [
+       {
+        "name": "Julie Dabrusin",
+        "primary": true,
+        "side": 1,
+        "role": "Environment Minister",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada"
+      ],
+      "lead_with": "Federal government will provide an extra $40 million annually to Parks Canada.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 5,
+      "left_out": [
+       "The memo warned the agency could cut up to 750 staff.",
+       "The cuts were part of cost-cutting efforts."
+      ],
+      "tilt": {
+       "Government of Canada": 0.64,
+       "Parks Canada": -0.5
+      },
+      "tilt_rel": {
+       "Government of Canada": 0.17,
+       "Parks Canada": -0.17
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Ottawa offers Parks Canada new $40-million funding after agency warned of job cuts",
+     "link": "https://www.theglobeandmail.com/canada/article-federal-government-parks-canada-funding/",
+     "angle": "Details the memo warning of up to 750 job cuts.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/KKU6AQROJRALLJ4R62YZRYPZGM.JPG?auth=6b7e5d4f9cb8785ac8af28f8bf59b5bf55e3ff3b05494ecf42e11c4e719bb22d&smart=true&width=4463&height=3020",
+     "image_credit": "Todd Korol",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ottawa offers Parks Canada new funding after cuts warning.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Parks Canada memo",
+        "primary": true,
+        "side": 2,
+        "role": "agency internal memo",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Parks Canada"
+      ],
+      "lead_with": "Federal government will provide an extra $40 million annually to Parks Canada.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "Environment Minister Julie Dabrusin announced the funding."
+      ],
+      "tilt": {
+       "Government of Canada": 0,
+       "Parks Canada": 0
+      },
+      "tilt_rel": {
+       "Government of Canada": -0.5,
+       "Parks Canada": 0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Ottawa announces new $40-million funding for Parks Canada",
+     "link": "https://www.theglobeandmail.com/canada/video-ottawa-announces-new-40-million-funding-for-parks-canada/",
+     "angle": "Brief report on the new funding announcement.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-08-2026%2Ft_2c8587f1d59045e9af287a800237772b_name_d28e0cd72e8f371fad15a1436f010c57383b4c5261264d7bba5c8652b2f2ecbc.jpg?auth=a83bf0261719245ce162808bdde7a433475a3078a96338d609289f3f1e9c22d2&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ottawa announces new $40-million funding for Parks Canada.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Julie Dabrusin",
+        "primary": true,
+        "side": 1,
+        "role": "Environment Minister",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada"
+      ],
+      "lead_with": "Federal government will provide an extra $40 million annually to Parks Canada.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 5,
+      "left_out": [
+       "The memo warned the agency could cut up to 750 staff.",
+       "The cuts were part of cost-cutting efforts."
+      ],
+      "tilt": {
+       "Government of Canada": 1.14,
+       "Parks Canada": -1.0
+      },
+      "tilt_rel": {
+       "Government of Canada": 0.83,
+       "Parks Canada": -0.83
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Environment minister walking back planned Parks Canada cuts, offers new $40M funding (Canada)",
+     "link": "https://www.castanet.net/news/Canada/640480/Environment-minister-walking-back-planned-Parks-Canada-cuts-offers-new-40M-funding",
+     "angle": "Same core reporting with additional detail on the cost-cutting memo.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Environment minister walking back planned Parks Canada cuts.",
+      "claims": [],
+      "loaded": [
+       "walking back"
+      ],
+      "sources": [
+       {
+        "name": "Julie Dabrusin",
+        "primary": true,
+        "side": 1,
+        "role": "Environment Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Parks Canada memo",
+        "primary": true,
+        "side": 2,
+        "role": "agency internal memo",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada",
+       "Parks Canada"
+      ],
+      "lead_with": "Federal government will provide an extra $40 million annually to Parks Canada.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "Government of Canada": 0,
+       "Parks Canada": 0
+      },
+      "tilt_rel": {
+       "Government of Canada": -0.5,
+       "Parks Canada": 0.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Julie Dabrusin",
+      "role": "Environment Minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CityNews",
+       "The Globe and Mail",
+       "Castanet"
+      ]
+     },
+     {
+      "name": "Parks Canada memo",
+      "role": "agency internal memo",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "The Globe and Mail",
+       "Castanet"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 4
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Federal government will provide an extra $40 million annually to Parks Canada.",
+     "lead_agree": 4,
+     "lead_of": 4,
+     "shared": 5,
+     "left_out": [],
+     "tilt": {
+      "Government of Canada": 0.64,
+      "Parks Canada": -0.5
+     },
+     "tilt_rel": {
+      "Government of Canada": 0.12,
+      "Parks Canada": -0.12
+     }
+    },
+    "only": [],
+    "same": [],
+    "sides": [
+     "Government of Canada",
+     "Parks Canada"
+    ],
+    "field_tilt": {
+     "Parks Canada": -0.38,
+     "Government of Canada": 0.44
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Bell wireless service restored after outage in Ontario and Manitoba",
+   "summary": "Bell says wireless service has been fully restored after a Tuesday afternoon outage that left customers in Ontario and Manitoba without service, also affecting Telus users through a network-sharing agreement. Bell attributed the outage to a power issue at its Toronto data centre, while internet and landline service was unaffected.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Abby Hughes",
+     "title": "Bell says wireless service fully restored after customers in Ontario, Manitoba hit by outage",
+     "link": "https://www.cbc.ca/news/business/bell-cell-service-outage-9.7452761?cmp=rss",
+     "angle": "Confirms full restoration of Bell service.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/bb4a15db-e67c-432c-ab9b-7d4678806a23,1796754582825/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C341%2C5472%2C3078%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bell says wireless service fully restored after outage.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Bell",
+        "primary": true,
+        "side": 1,
+        "role": "telecom company",
+        "stake": "party"
+       },
+       {
+        "name": "Down Detector",
+        "primary": true,
+        "side": 0,
+        "role": "outage tracking service",
+        "stake": "other"
+       },
+       {
+        "name": "Telus",
+        "primary": true,
+        "side": 2,
+        "role": "telecom company",
+        "stake": "party"
+       },
+       {
+        "name": "Emily Piccinin",
+        "primary": true,
+        "side": 2,
+        "role": "Telus spokesperson",
+        "stake": "party"
+       },
+       {
+        "name": "Rogers",
+        "primary": true,
+        "side": 0,
+        "role": "telecom company",
+        "stake": "other"
+       },
+       {
+        "name": "Reddit",
+        "primary": false,
+        "side": 3,
+        "role": "social media platform",
+        "stake": "other"
+       },
+       {
+        "name": "Hamilton police",
+        "primary": true,
+        "side": 0,
+        "role": "police service",
+        "stake": "authority"
+       },
+       {
+        "name": "Toronto Police Services",
+        "primary": true,
+        "side": 0,
+        "role": "police service",
+        "stake": "authority"
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0,
+        "role": "news wire service",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Bell Canada",
+       "Telus",
+       "Affected customers"
+      ],
+      "lead_with": "Bell says wireless service has been fully restored.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "Bell Canada": 0.67,
+       "Telus": 0,
+       "Bell and Telus customers": 0
+      },
+      "tilt_rel": {
+       "Bell Canada": 1.54,
+       "Telus": -0.86,
+       "Bell and Telus customers": -0.66
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Saba Aziz",
+     "title": "Bell, Telus services restored after outage affects some customers",
+     "link": "https://globalnews.ca/news/12184096/bell-outage-december-2026/",
+     "angle": "Explains the impact on Telus users through the network-sharing agreement.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2024/10/20241008141036-20241008111016-975f37a9f225d2ab559456dbb074b532e7b559e96bf5b3240bc16cab5e8d116e_8a1116.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bell and Telus services restored after outage.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Bell says wireless service has been fully restored.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 8,
+      "left_out": [
+       "Outage occurred Tuesday afternoon in Ontario and Manitoba.",
+       "Bell attributed outage to power issue at Toronto data centre.",
+       "Internet and landline service was unaffected by the outage.",
+       "Reddit users reported outages in Winnipeg, Barrie, Hamilton, Toronto area.",
+       "Hamilton police had issues with Bell and Telus phone lines.",
+       "Toronto Police aware of mobile service interruptions, advised landline for 911."
+      ],
+      "tilt": {
+       "Bell Canada": -0.67,
+       "Telus": 0,
+       "Bell and Telus customers": 0
+      },
+      "tilt_rel": {
+       "Bell Canada": -0.07,
+       "Telus": -0.07,
+       "Bell and Telus customers": 0.13
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Bell, Telus service being restored after cellular outage in Ontario and Manitoba",
+     "link": "https://www.theglobeandmail.com/business/article-bell-cell-service-telus-december-8/",
+     "angle": "Reports the cause as a power issue at Bell's Toronto data centre.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/V5MI7EOY4VFFVGNKNV4QDCGJPI.jpg?auth=7f156f2d15df58b08e42cbab3ac5e9dcaa8f750db8df27de3cc0b6cde3e03ae2&smart=true&width=4752&height=3168",
+     "image_credit": "Paul Chiasson",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bell, Telus service being restored after cellular outage.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Telus",
+        "primary": true,
+        "side": 2,
+        "role": "telecom company",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Telus"
+      ],
+      "lead_with": "Bell says wireless service has been fully restored.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "Internet and landline service was unaffected by the outage.",
+       "Reddit users reported outages in Winnipeg, Barrie, Hamilton, Toronto area.",
+       "Hamilton police had issues with Bell and Telus phone lines.",
+       "Toronto Police aware of mobile service interruptions, advised landline for 911."
+      ],
+      "tilt": {
+       "Bell Canada": 0,
+       "Telus": 0.67,
+       "Bell and Telus customers": 0
+      },
+      "tilt_rel": {
+       "Bell Canada": 0.34,
+       "Telus": 0.34,
+       "Bell and Telus customers": -0.66
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Bell customers experiencing cellphone outage in ontario and manitoba",
+     "link": "https://www.thestar.com/business/bell-customers-experiencing-cellphone-outage-in-ontario-and-manitoba/article_7f211d03-8f0b-5df8-9c2a-9a1100da5815.html",
+     "angle": "Initial coverage of the outage as it unfolded.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Bell customers experiencing cellphone outage.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Outage occurred Tuesday afternoon in Ontario and Manitoba.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 8,
+      "left_out": [
+       "Bell says wireless service has been fully restored.",
+       "Outage also affected Telus users through network-sharing agreement.",
+       "Bell attributed outage to power issue at Toronto data centre.",
+       "Internet and landline service was unaffected by the outage.",
+       "Reddit users reported outages in Winnipeg, Barrie, Hamilton, Toronto area.",
+       "Hamilton police had issues with Bell and Telus phone lines.",
+       "Toronto Police aware of mobile service interruptions, advised landline for 911."
+      ],
+      "tilt": {
+       "Bell Canada": -2.0,
+       "Telus": 1.0,
+       "Bell and Telus customers": 1.0
+      },
+      "tilt_rel": {
+       "Bell Canada": -1.67,
+       "Telus": 0.73,
+       "Bell and Telus customers": 0.93
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Is bell down thousands of canadians reporting cell service outages",
+     "link": "https://www.thestar.com/news/canada/is-bell-down-thousands-of-canadians-reporting-cell-service-outages/article_472bf423-1fe5-4267-95ec-51c19cbe0ca8.html",
+     "angle": "Reports on the scale of the outage, with thousands of Canadians affected.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Thousands of Canadians reporting cell service outages.",
+      "claims": [
+       "Bell may be down."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Over 8,000 outage reports on Down Detector by noon.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 8,
+      "left_out": [
+       "Bell says wireless service has been fully restored.",
+       "Outage also affected Telus users through network-sharing agreement.",
+       "Bell attributed outage to power issue at Toronto data centre.",
+       "Internet and landline service was unaffected by the outage.",
+       "Reddit users reported outages in Winnipeg, Barrie, Hamilton, Toronto area.",
+       "Hamilton police had issues with Bell and Telus phone lines.",
+       "Toronto Police aware of mobile service interruptions, advised landline for 911."
+      ],
+      "tilt": {
+       "Bell Canada": -2.0,
+       "Telus": 1.0,
+       "Bell and Telus customers": 1.0
+      },
+      "tilt_rel": {
+       "Bell Canada": -1.67,
+       "Telus": 0.73,
+       "Bell and Telus customers": 0.93
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Sun",
+     "author": "Spiro Papuckoski",
+     "title": "Cellphone service restored after Bell outage in Ontario and Manitoba",
+     "link": "https://torontosun.com/news/provincial/service-down-bell-customers-ontario-manitoba",
+     "angle": "Notes that internet and landline service were not impacted.",
+     "also_in": [],
+     "image": "https://smartcdn.gprod.postmedia.digital/torontosun/wp-content/uploads/2026/12/Bell-logo-files-Dec8.jpg?quality=100&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Cellphone service restored after Bell outage.",
+      "claims": [],
+      "loaded": [
+       "finally"
+      ],
+      "sources": [
+       {
+        "name": "Down Detector",
+        "primary": true,
+        "side": 0,
+        "role": "outage tracking service",
+        "stake": "other"
+       },
+       {
+        "name": "Bell",
+        "primary": true,
+        "side": 1,
+        "role": "telecom company",
+        "stake": "party"
+       },
+       {
+        "name": "Amandeep Uppal",
+        "primary": true,
+        "side": 3,
+        "role": "Bell customer",
+        "stake": "affected"
+       },
+       {
+        "name": "Reddit",
+        "primary": false,
+        "side": 3,
+        "role": "social media platform",
+        "stake": "other"
+       },
+       {
+        "name": "Toronto Police",
+        "primary": true,
+        "side": 0,
+        "role": "police service",
+        "stake": "authority"
+       },
+       {
+        "name": "Hamilton Police",
+        "primary": true,
+        "side": 0,
+        "role": "police service",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Bell Canada",
+       "Affected customers"
+      ],
+      "lead_with": "Bell says wireless service has been fully restored.",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [
+       "Bell attributed outage to power issue at Toronto data centre."
+      ],
+      "tilt": {
+       "Bell Canada": 0.67,
+       "Telus": 0,
+       "Bell and Telus customers": 0
+      },
+      "tilt_rel": {
+       "Bell Canada": 1.54,
+       "Telus": -0.86,
+       "Bell and Telus customers": -0.66
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Bell",
+      "role": "telecom company",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Toronto Sun"
+      ]
+     },
+     {
+      "name": "Down Detector",
+      "role": "outage tracking service",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Toronto Sun"
+      ]
+     },
+     {
+      "name": "Telus",
+      "role": "telecom company",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "name": "Reddit",
+      "role": "social media platform",
+      "stake": "other",
+      "side": 3,
+      "outlets": [
+       "CBC News",
+       "Toronto Sun"
+      ]
+     },
+     {
+      "name": "Hamilton police",
+      "role": "police service",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Toronto Sun"
+      ]
+     },
+     {
+      "name": "Emily Piccinin",
+      "role": "Telus spokesperson",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Bell says wireless service has been fully restored.",
+      "outlets": [
+       "CBC News",
+       "Global News",
+       "The Globe and Mail",
+       "Toronto Sun"
+      ]
+     },
+     {
+      "lead": "Outage occurred Tuesday afternoon in Ontario and Manitoba.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "lead": "Over 8,000 outage reports on Down Detector by noon.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Bell attributed outage to power issue at Toronto data centre.",
+      "lacking": "Toronto Sun",
+      "carried_by": [
+       "CBC News",
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "read": {
+     "full": 2,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Bell says wireless service has been fully restored.",
+     "lead_agree": 4,
+     "lead_of": 6,
+     "shared": 8,
+     "left_out": [
+      "Reddit users reported outages in Winnipeg, Barrie, Hamilton, Toronto area.",
+      "Hamilton police had issues with Bell and Telus phone lines.",
+      "Toronto Police aware of mobile service interruptions, advised landline for 911."
+     ],
+     "tilt": {
+      "Bell Canada": 1.33,
+      "Telus": -0.67,
+      "Bell and Telus customers": -0.67
+     },
+     "tilt_rel": {
+      "Bell Canada": 1.94,
+      "Telus": -1.06,
+      "Bell and Telus customers": -0.89
+     }
+    },
+    "only": [
+     {
+      "fact": "Down Detector showed outage reports spiking around 11:30 a.m. ET.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Over 8,000 outage reports on Down Detector by noon.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Telus spokesperson Emily Piccinin confirmed Bell caused the network outage.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Telus apologized for disruption and thanked customers for patience.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Rogers did not experience any service outages.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bell did not respond to questions about number of customers impacted.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Bell posted service restoration update on Community Forum at 7:30 p.m.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Many customers reported phones in SOS mode during outage.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Bell customer Amandeep Uppal shared frustration on social media.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Customers reported issues logging into email and changing passwords.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Bell is the country's largest telecommunications company.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Bell said it expected services to be fully restored later that day.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     },
+     {
+      "fact": "Toronto Police said city's 911 system remains fully operational.",
+      "outlets": [
+       "Toronto Sun"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Bell Canada",
+     "Telus",
+     "Affected customers"
+    ],
+    "field_tilt": {
+     "Telus": 0.45,
+     "Bell and Telus customers": 0.33,
+     "Bell Canada": -0.56
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Public safety",
+   "headline": "ChatGPT generated violent stories for Tumbler Ridge shooter, documents show",
+   "summary": "Court documents filed in lawsuits against OpenAI reveal that ChatGPT provided Tumbler Ridge, B.C., shooter Jesse Van Rootselaar with stories depicting acts of gun violence in the months before February's attack that killed eight people.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "ChatGPT wrote violent stories for Tumbler Ridge, B.C., shooter",
+     "link": "https://ottawa.citynews.ca/2026/12/08/tumbler-ridge-bc-chatgpt-wrote-violent-stories-for-shooter/",
+     "angle": "Details the specific violent content ChatGPT produced for the shooter.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Here’s what to know about revelations in latest Tumbler Ridge court documents",
+     "link": "https://montreal.citynews.ca/2026/12/08/tumbler-ridge-court-documents-heres-what-to-know/",
+     "angle": "Provides broader context on the lawsuits against OpenAI and the court filings.",
+     "also_in": [
+      "BayToday",
+      "CTV News",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
+   "summary": "An analysis by the Investigative Journalism Foundation and CBC News suggests MPs of almost every political affiliation have been using AI as part of their speechwriting process for years.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Zak Vescera, Catharine Tunney, Max Hartshorn",
+     "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
+     "link": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5c8f4afe-a8b6-4b97-a242-779058844bfd,1796781269105/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C6000%2C3375%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "RCMP launches campaign to protect Canadian youth from online extremism",
+   "summary": "The RCMP has launched a campaign called 'In Our Hands' to educate parents, children and communities about the dangers of online grooming, sextortion and violent extremism, as extremists increasingly target Canadian youth through online gaming and social media.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Karen Bartko",
+     "title": "Extremists targeting more Canadian youth via online gaming, social media: RCMP",
+     "link": "https://globalnews.ca/news/12184693/rcmp-in-our-hands-campaign-online-extremism-children/",
+     "angle": "Details the RCMP's findings on how extremists target youth online.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/06/GettyImages-2253306547.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Extremists targeting Canadian youth via online platforms, RCMP says",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Supt. Matt Johnson",
+        "primary": true,
+        "side": 1,
+        "role": "RCMP Integrated National Security Enforcement Team officer in charge",
+        "stake": "party"
+       },
+       {
+        "name": "RCMP",
+        "primary": true,
+        "side": 1,
+        "role": "police force",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "RCMP"
+      ],
+      "lead_with": "Extremists increasingly target Canadian youth through online gaming and social media.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Royal Canadian Mounted Police": 0.94,
+       "764 network": -1.0
+      },
+      "tilt_rel": {
+       "Royal Canadian Mounted Police": 0.75,
+       "764 network": -0.75
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "StarPhoenix",
+     "author": "",
+     "title": "RCMP launches federal campaign to protect kids from online extremism",
+     "link": "https://thestarphoenix.com/news/saskatchewan-news/rcmp-launches-federal-campaign-to-protect-kids-from-online-extremism/",
+     "angle": "Covers the launch of the federal campaign.",
+     "also_in": [],
+     "image": "https://thestarphoenix.com/wp-content/uploads/sites/3/2021/01/nipawin-46685-rcmp-2-4-1-2.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "RCMP launches federal campaign to protect kids from online extremism",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "RCMP launched a campaign called 'In Our Hands' to educate about online dangers.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Royal Canadian Mounted Police": 0.44,
+       "764 network": -0.5
+      },
+      "tilt_rel": {
+       "Royal Canadian Mounted Police": 0.0,
+       "764 network": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "RCMP expands program to protect youths from online hate",
+     "link": "https://edmontonjournal.com/news/rcmp-expands-program-to-protect-youths-from-online-hate/",
+     "angle": "Notes the expansion of the program to address online hate.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/rcmp-imve-weapon-8.5x11-alberta-english-crops_306697525.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "RCMP expands program to protect youths from online hate",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "RCMP launched a campaign called 'In Our Hands' to educate about online dangers.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [
+       "RCMP launched a campaign called 'In Our Hands' to educate about online dangers."
+      ],
+      "tilt": {
+       "Royal Canadian Mounted Police": 0,
+       "764 network": 0
+      },
+      "tilt_rel": {
+       "Royal Canadian Mounted Police": -0.75,
+       "764 network": 0.75
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Supt. Matt Johnson",
+      "role": "RCMP Integrated National Security Enforcement Team officer in charge",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "RCMP",
+      "role": "police force",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "unheard": [
+     "764 network"
+    ],
+    "leads": [
+     {
+      "lead": "Extremists increasingly target Canadian youth through online gaming and social media.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "lead": "RCMP launched a campaign called 'In Our Hands' to educate about online dangers.",
+      "outlets": [
+       "StarPhoenix",
+       "Edmonton Journal"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 3
+    },
+    "digest": {
+     "claims": [
+      "Extremists increasingly target Canadian youth through online gaming and social media."
+     ],
+     "loaded": [],
+     "ours": [
+      {
+       "text": "Extremists increasingly target Canadian youth through online gaming and social media.",
+       "holder": "RCMP"
+      }
+     ],
+     "lead_with": "RCMP launched a campaign called 'In Our Hands' to educate about online dangers.",
+     "lead_agree": 2,
+     "lead_of": 3,
+     "shared": 1,
+     "left_out": [],
+     "tilt": {
+      "Royal Canadian Mounted Police": 0.94,
+      "764 network": -1.0
+     },
+     "tilt_rel": {
+      "Royal Canadian Mounted Police": 0.5,
+      "764 network": -0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Campaign educates parents, children and communities about online grooming, sextortion and violent extremism.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Extremists increasingly target Canadian youth through online gaming and social media.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Campaign launched by RCMP Federal Policing Northwest Region on Tuesday.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Social agency partners across Alberta, Manitoba, NWT, Nunavut, and Saskatchewan involved.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Campaign builds on RCMP work already being done in B.C.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Supt. Matt Johnson leads RCMP federal policing northwest region's Integrated National Security Enforcement Team.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "764 network listed as terrorist entity in Canada in December 2025.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "764 network described as transnational online ecosystem of violent predators with shared ideology.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Predators target children via TikTok, Instagram, Snapchat, Discord, Twitch, Telegram, Roblox, Steam, Minecraft.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Offenders groom victims into sharing sexualized images used to blackmail and control them.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Victims coerced into harming animals, hurting other children, or taking their own lives.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Recruiters are often youth or young adults who were themselves first victimized.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Campaign uses provocative imagery to illustrate how far offenders push victims.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Predators seek out children who are socially isolated or experiencing personal challenges.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Neurodivergent youth and those spending excessive unsupervised time online are particularly susceptible.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Edmonton Journal describes the campaign as protecting youths from online hate.",
+      "outlets": [
+       "Edmonton Journal"
+      ]
+     },
+     {
+      "fact": "StarPhoenix describes the campaign as a federal campaign.",
+      "outlets": [
+       "StarPhoenix"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "RCMP",
+     "Online extremists and predators targeting youth"
+    ],
+    "field_tilt": {
+     "Royal Canadian Mounted Police": 0.46,
+     "764 network": -0.5
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Canada's trade surplus narrows as exports to US fall in October",
+   "summary": "Canada recorded a $4.5-billion merchandise trade surplus in October, according to Statistics Canada, as exports to the United States fell 5.4 per cent and gold and aircraft shipments declined. High energy prices and strong gold exports helped sustain the surplus.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Promit Mukherjee",
+     "title": "Canada’s trade surplus narrows as U.S. gold and aircraft exports fall",
+     "link": "https://www.theglobeandmail.com/business/economy/article-canadas-trade-surplus-us-exports-october-2026/",
+     "angle": "Breaks down the factors behind the surplus, including energy and gold.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/NK5WXXMCGVFODKQNBPMSLDPS74.jpg?auth=d6d011930c36ca96d8003a067002aa6968078a34961f4b81d3c17746062a786d&smart=true&width=6500&height=4653",
+     "image_credit": "DARRYL DYCK",
+     "coverage": {
+      "kind": "news",
+      "lead": "Trade surplus narrows as gold and aircraft exports fall",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Statistics Canada",
+        "primary": true,
+        "side": 0,
+        "role": "national statistics agency",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Canada recorded a $4.5-billion merchandise trade surplus in October",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 23,
+      "left_out": [
+       "Exports to the United States fell 5.4 per cent in October",
+       "Surplus narrowed from $5.7 billion in September",
+       "Total exports fell 1.6 per cent to $77.4 billion",
+       "Imports fell 0.2 per cent to $72.8 billion",
+       "Aircraft exports dropped 64.6 per cent",
+       "Aircraft and transportation equipment fell 23.2 per cent",
+       "Precious metals category fell 7.1 per cent",
+       "Exports to non-U.S. markets rose 7.3 per cent",
+       "Non-U.S. share of exports was 32.5 per cent in October",
+       "Non-U.S. share was 29.8 per cent in September",
+       "Non-U.S. share averaged 24.3 per cent in 2024",
+       "Non-U.S. share averaged 28.5 per cent in 2025",
+       "Non-U.S. share averaged 31.7 per cent through 2026 to date",
+       "Canada's surplus with the U.S. was $10.3 billion in October",
+       "Canada's surplus with the U.S. was $12.8 billion in September",
+       "Trade deficit with non-U.S. countries was $5.8 billion in October",
+       "Trade deficit with non-U.S. countries was $7.1 billion in September",
+       "Services trade surplus was $4.0 billion in October",
+       "Services exports fell 1.7 per cent",
+       "September's total exports hit a record high",
+       "Third consecutive monthly decline in imports"
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Hub",
+     "author": "The Hub Staff",
+     "title": "Exports to U.S. fall 5.4% in October as Canada’s trade surplus narrows",
+     "link": "https://thehub.ca/2026/12/08/exports-to-u-s-fall-5-4-in-october-as-canadas-trade-surplus-narrows/",
+     "angle": "Focuses on the decline in exports to the United States.",
+     "also_in": [],
+     "image": "https://thehub.ca/wp-content/uploads/2026/12/discover_499_202612081409.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "Exports to U.S. fell 5.4% as surplus narrows",
+      "claims": [
+       "Prime Minister Carney has pledged to double non-American exports within a decade",
+       "President Trump said he will not renew the CUSMA trade pact",
+       "October's narrower surplus could reflect one-off swings rather than a broad retreat in demand"
+      ],
+      "loaded": [
+       "plunged",
+       "slump",
+       "sank"
+      ],
+      "sources": [
+       {
+        "name": "Statistics Canada",
+        "primary": true,
+        "side": 0,
+        "role": "national statistics agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Fraser Institute",
+        "primary": false,
+        "side": 0,
+        "role": "free-market think tank",
+        "stake": "other"
+       },
+       {
+        "name": "Jock Finlayson",
+        "primary": true,
+        "side": 0,
+        "role": "Fraser Institute economist",
+        "stake": "other"
+       },
+       {
+        "name": "Steven Globerman",
+        "primary": true,
+        "side": 0,
+        "role": "Fraser Institute economist",
+        "stake": "other"
+       },
+       {
+        "name": "Mark Carney",
+        "primary": true,
+        "side": 0,
+        "role": "Prime Minister of Canada",
+        "stake": "party"
+       },
+       {
+        "name": "Donald Trump",
+        "primary": true,
+        "side": 0,
+        "role": "U.S. President",
+        "stake": "party"
+       },
+       {
+        "name": "Heather Exner-Pirot",
+        "primary": true,
+        "side": 0,
+        "role": "Macdonald-Laurier Institute director",
+        "stake": "other"
+       },
+       {
+        "name": "JP Morgan",
+        "primary": false,
+        "side": 0,
+        "role": "bank",
+        "stake": "other"
+       },
+       {
+        "name": "UN Trade and Development",
+        "primary": true,
+        "side": 0,
+        "role": "UN agency",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Exports to the United States fell 5.4 per cent in October",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Statistics canada reports 4 5b merchandise trade surplus for october",
+     "link": "https://www.thestar.com/business/statistics-canada-reports-4-5b-merchandise-trade-surplus-for-october/article_1df24343-af91-5388-966c-e2f7831c53e4.html",
+     "angle": "Brief report on the overall trade surplus figure.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Statistics Canada reports $4.5B trade surplus for October",
+      "claims": [
+       "U.S. imposed new restrictions on Canadian imports in September",
+       "Prime Minister Carney has been working to grow trade with non-U.S. countries as a way of dealing with U.S. tariffs"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Statistics Canada",
+        "primary": true,
+        "side": 0,
+        "role": "national statistics agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Marc Ercolao",
+        "primary": true,
+        "side": 0,
+        "role": "TD Bank economist",
+        "stake": "other"
+       },
+       {
+        "name": "TD Bank",
+        "primary": false,
+        "side": 0,
+        "role": "bank",
+        "stake": "other"
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0,
+        "role": "news wire service",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [],
+      "lead_with": "Canada recorded a $4.5-billion merchandise trade surplus in October",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [
+       "Gold and aircraft shipments declined"
+      ],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Statistics Canada",
+      "role": "national statistics agency",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "The Globe and Mail",
+       "The Hub",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Fraser Institute",
+      "role": "free-market think tank",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "name": "Jock Finlayson",
+      "role": "Fraser Institute economist",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "name": "Steven Globerman",
+      "role": "Fraser Institute economist",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "name": "Mark Carney",
+      "role": "Prime Minister of Canada",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "name": "Donald Trump",
+      "role": "U.S. President",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "The Hub"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Canada recorded a $4.5-billion merchandise trade surplus in October",
+      "outlets": [
+       "The Globe and Mail",
+       "Toronto Star"
+      ]
+     },
+     {
+      "lead": "Exports to the United States fell 5.4 per cent in October",
+      "outlets": [
+       "The Hub"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Gold and aircraft shipments declined",
+      "lacking": "Toronto Star",
+      "carried_by": [
+       "The Globe and Mail",
+       "The Hub"
+      ]
+     }
+    ],
+    "read": {
+     "full": 2,
+     "of": 3
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Canada recorded a $4.5-billion merchandise trade surplus in October",
+     "lead_agree": 2,
+     "lead_of": 3,
+     "shared": 24,
+     "left_out": [
+      "Surplus narrowed from $5.7 billion in September",
+      "Total exports fell 1.6 per cent to $77.4 billion",
+      "Imports fell 0.2 per cent to $72.8 billion",
+      "Aircraft exports dropped 64.6 per cent",
+      "Aircraft and transportation equipment fell 23.2 per cent",
+      "Precious metals category fell 7.1 per cent",
+      "Exports to non-U.S. markets rose 7.3 per cent",
+      "Non-U.S. share of exports was 32.5 per cent in October",
+      "Non-U.S. share was 29.8 per cent in September",
+      "Non-U.S. share averaged 24.3 per cent in 2024",
+      "Non-U.S. share averaged 28.5 per cent in 2025",
+      "Non-U.S. share averaged 31.7 per cent through 2026 to date",
+      "Canada's surplus with the U.S. was $10.3 billion in October",
+      "Canada's surplus with the U.S. was $12.8 billion in September",
+      "Trade deficit with non-U.S. countries was $5.8 billion in October",
+      "Trade deficit with non-U.S. countries was $7.1 billion in September",
+      "Services trade surplus was $4.0 billion in October",
+      "Services exports fell 1.7 per cent",
+      "September's total exports hit a record high",
+      "Third consecutive monthly decline in imports"
+     ]
+    },
+    "only": [
+     {
+      "fact": "High energy prices helped sustain the surplus",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "Strong gold exports helped sustain the surplus",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "Iron ore exports sank 32.1 per cent",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Prime Minister Mark Carney pledged to double non-American exports within a decade",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "President Trump said he will not renew the CUSMA trade pact",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Fraser Institute economists found no partner matches the U.S. market",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Canadian dollar averaged 0.9 U.S. cents lower in October",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Heather Exner-Pirot sees AI infrastructure as a growth opportunity",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "JP Morgan projects AI capital spending of US$900 billion in 2026",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "U.S. imposed new restrictions on Canadian imports in September",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "TD Bank economist said the report landed on the softer side",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Carney working to grow trade with non-U.S. countries as a way of dealing with U.S. tariffs",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Total trade surplus with the world was $4 billion in October",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Total trade surplus with the world was $5.2 billion in September",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Services trade deficit was $600 million in October",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Six of 11 product categories lost ground",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Volume terms: exports were 2.0 per cent lower",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Statistics Canada said aircraft exports typically dip in the opening month of a quarter",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "October's aircraft fall was larger than normal",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Gold bound for the UK and Hong Kong helped non-U.S. sales",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Non-U.S. share climbed from 24.3 per cent in 2024 to 31.7 per cent in 2026",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Canada still buys more from non-U.S. countries than it sells them",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Priced in American currency, export declines were steeper at 2.8 per cent",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Imported computers and peripherals dropped 16.6 per cent in the month",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Computer imports year-to-date sit 53.6 per cent above 2025 level",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Municipalities including Calgary and Mississauga have proposed or enacted data centre moratoriums",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "UN Trade and Development assesses data centres made up more than one-fifth of global greenfield investment in 2025",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "From January through October, aircraft exports were 0.4 per cent above year-earlier level",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Total imports edged up 0.3 per cent in volume terms",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Imports of electronic and electrical equipment decreased 6.1 per cent",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Metal and non-metallic mineral product exports fell 4.4 per cent",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Service imports declined 1.4 per cent",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Imports from non-U.S. countries rose 1.3 per cent",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Imports to the U.S. declined 1.2 per cent",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Fraser Institute economists applied the gravity model of trade",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Exner-Pirot notes cool climate, abundant land, and affordable electricity as advantages",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Exner-Pirot describes AI data centre investment wave as one of the largest in modern economic history",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Services sold abroad were worth $20.5 billion in October",
+      "outlets": [
+       "The Hub"
+      ]
+     },
+     {
+      "fact": "Services surplus was $5.2 billion in September",
+      "outlets": [
+       "The Hub"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Competition Bureau probes major banks over investment fund sales practices",
+   "summary": "The Competition Bureau is investigating Canada's largest banks after receiving several complaints about their decisions to stop selling third-party investment funds to branch customers.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Clare O’Hara",
+     "title": "Competition Bureau probes Canada’s largest banks over investment fund sales practices",
+     "link": "https://www.theglobeandmail.com/business/article-competition-bureau-probes-banks-over-investment-fund-sales-practices/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/7LVA2VTQCROFDMSV5TUGVVGZIY.jpg?auth=0753efa65b29fe61d84d9eaa4c9c06de5d65370ab309b79811e86419c9f5aadb&smart=true&width=6016&height=4016",
+     "image_credit": "Tijana Martin"
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Competition Bureau appeals Rogers penalty over 'Infinite' mobile plans",
+   "summary": "The Competition Bureau has appealed a $15-million penalty and corrective notice order against Rogers related to its 'Infinite' plans, following an October ruling by the Competition Tribunal.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Sammy Hudes",
+     "title": "Competition Bureau appeals Rogers penalty in ruling around ‘Infinite’ plans",
+     "link": "https://www.theglobeandmail.com/business/article-competition-bureau-appeals-rogers-penalty-in-ruling-around-infinite/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/P3AQC3BQFNBYJOOHYADM6DRQMQ.jpg?auth=4682dfde1fc087637595cad4dff3910b4780196004ac49745439f3e309088b37&smart=true&width=3000&height=2038",
+     "image_credit": "Darren Calabrese"
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Canadian cities face fluoride shortage, raising dental health concerns",
+   "summary": "A global fluoride shortage is forcing cities across Canada to pause water fluoridation, and experts warn of long-term effects on people's dental health.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Philip Drost",
+     "title": "Canadian cities are facing a fluoride shortage. What does that mean for our teeth?",
+     "link": "https://www.cbc.ca/news/health/fluoride-shortage-concerns-9.7452935?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/2b75960e-acec-4683-87db-fead2cf9932d,1796755445686/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C197%2C3000%2C1687%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Experts question viability of Carney government's net-zero climate plan",
+   "summary": "The Carney government's new climate plan, unveiled last week, relies on emissions reductions from unproven and expensive technologies, prompting experts to question how viable the approach really is.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jonathan Montpetit",
+     "title": "Why Carney's plan to get to net zero is like betting on 'wild cards'",
+     "link": "https://www.cbc.ca/news/carney-climate-change-9.7453284?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/2f53dc3a-f1c3-43b6-98d2-bda7808bb5e3,1796760626312/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C661%2C7043%2C3961%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Carney government set to release foreign policy focused on economic resilience",
+   "summary": "The Liberal government plans to unveil a foreign policy blueprint Wednesday that focuses heavily on strengthening Canada's economic resilience.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Jim Bronskill, The Canadian Press",
+     "title": "Carney government set to release new foreign policy focused on economy",
+     "link": "https://www.guelphtoday.com/national-news/carney-government-set-to-release-new-foreign-policy-focused-on-economy-13110007",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0239ba4c05fb5d3a6f3fa30aa0e15841bd8a7706387e2684280a33f8e2f32ba5.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Arctic temperatures swung to extremes in 2026, report finds",
+   "summary": "The annual Arctic Report Card found that Arctic temperatures swung to extremes in 2026. The report was produced after Washington pulled its support for the publication and scientists rallied to save it.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Jenn Thornhill Verma",
+     "title": "Arctic temperatures swung to extremes in 2026, report finds",
+     "link": "https://www.theglobeandmail.com/canada/science/article-arctic-temperatures-swung-to-extremes-in-2026-report-finds/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/RK52PSKJZNC63IZXVAFSOK7JUQ.JPG?auth=2d2a95e9c0ff1de965adc7aa861f331e7df94439fa17ae6adbe8a1782f3fbb35&smart=true&width=6000&height=4000",
+     "image_credit": "PAT KANE"
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Changes to northern food subsidy program welcomed, with some reservations",
+   "summary": "The federal government announced changes to Nutrition North to recalibrate subsidy rates so remote communities would see food prices more comparable to those in larger centres like Iqaluit. Some northerners welcome the changes but wonder whether they will make a real difference.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Mah Noor Mubarik",
+     "title": "Changes to food subsidy program welcomed — though some northerners wonder if they'll make a difference",
+     "link": "https://www.cbc.ca/news/canada/north/nutrition-north-grocery-prices-9.7450628?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4898002,1541713194000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C105%2C1000%2C562%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Indigenous affairs",
+   "headline": "Inuit Child First Initiative denials more than doubled last year",
+   "summary": "Denials under the Inuit Child First Initiative more than doubled last year as the approval rate dropped sharply under more restrictive guidelines.",
+   "articles": [
+    {
+     "outlet": "NNSL",
+     "author": "none",
+     "title": "Inuit Child First Initiative denials more than doubled last year",
+     "link": "https://yellowknifer.com/2026/12/08/inuit-child-first-initiative-denials-more-than-doubled-last-year/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Ottawa outlines roadmap for $40B northern defence infrastructure",
+   "summary": "A federal government document lays out a plan to build $40 billion worth of infrastructure to bolster Arctic defence, with Indigenous engagement — including with Inuit — identified as a key part of the effort.",
+   "articles": [
+    {
+     "outlet": "Nunatsiaq News",
+     "author": "Daron Letts - Local Journalism Initiative Reporter",
+     "title": "Ottawa draws ‘roadmap’ for northern defence infrastructure plans",
+     "link": "https://nunatsiaq.com/stories/article/ottawa-draws-roadmap-for-northern-defence-infrastructure-plans/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/12/A-14800.95_sidebar.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Officials simulated catastrophic cyberattack in Cold War bunker exercise",
+   "summary": "Military, government and industry experts gathered in a decommissioned Cold War bunker to simulate responding to a major cyberattack on Canada. Participants told CBC News the exercise was realistic and warned it's time for Canadians to start preparing.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Ashley Burke",
+     "title": "Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare?",
+     "link": "https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/60927c50-2616-4899-9ff8-f5372560f7c6,1796777974097/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C746%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Canadian counterintelligence official to face court martial over alleged info leak",
+   "summary": "A Canadian counterintelligence official will face a court martial for allegedly passing information to a foreign entity.",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Canadian counterintelligence official to face court martial for allegedly passing on information to a ‘foreign entity’",
+     "link": "https://nationalpost.com/news/crime-justice/canadian-counterintelligence-official-court-martial-alleged-info-to-foreign-entity/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/military-teaser_302582631.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Vice chief of defence staff says Canada needs ability to retaliate against cyberattacks",
+   "summary": "Canada's vice chief of defence staff says it is very important for Canada to be able to retaliate against cyberattacks.",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "‘Very important’ for Canada to be able to retaliate against cyber attacks, says vice chief of defence staff",
+     "link": "https://nationalpost.com/news/canadian-politics/very-important-for-canada-to-be-able-to-retaliate-against-cyber-attacks-says-vice-chief-of-defence-staff/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/hcp_politics03052026_020_301845716.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "CRA initiated 610 audits following Panama, Paradise and Pandora Papers leaks",
+   "summary": "The Canada Revenue Agency launched 610 audits after the Panama, Paradise and Pandora Papers leaks, according to a report by the Parliamentary Budget Officer. The high-profile leaks sparked scrutiny of how individuals and companies use offshore entities to conceal assets and income.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Bill Curry",
+     "title": "Panama, Paradise and Pandora Papers led CRA to initiate 610 audits, PBO says",
+     "link": "https://www.theglobeandmail.com/politics/article-canada-revenue-agency-panama-papers-audits-pbo/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/CZ2M5MZ7G5FVVETF7E3PR32HHY.JPG?auth=8c58ca1993354b533667437c3d4c96e3139e6a2c0ea3f40b06d89a97caedd4b4&smart=true&width=7969&height=5522",
+     "image_credit": "Sean Kilpatrick"
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Telus Health to close virtual care service in B.C. and Alberta",
+   "summary": "Telus Health will shut down its virtual care service in British Columbia and Alberta and move patients to Well Health, as the telecom company continues to sell or close pieces of its health unit to focus on its core business.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Chris Hannay",
+     "title": "Telus Health to shut down virtual care service in B.C. and Alberta, move patients to Well Health",
+     "link": "https://www.theglobeandmail.com/business/article-telus-well-health-virtual-care-service-alberta-bc/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/JD4PP55F3BA67BQ3XJYUQGIIBA.JPG?auth=95b87a0a9d5615bd1d00b20c540b5bb9e8bf406a93c20d21de869ec8145a6090&smart=true&width=5789&height=3725",
+     "image_credit": "Justin Tang"
+    }
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Bell and Telus to shut down 3G networks in 2027",
+   "summary": "Bell and Telus will shut down their 3G networks in 2027, meaning some customers may need to upgrade their devices or service plans.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Bell telus to shut down 3g networks in 2027 some customers may need to upgrade",
+     "link": "https://www.thestar.com/business/bell-telus-to-shut-down-3g-networks-in-2027-some-customers-may-need-to-upgrade/article_ae99d777-75b8-5359-aebf-a695272a30bd.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Ottawa's new canned vegetable tariff leaves importers scrambling",
+   "summary": "Ottawa's new tariff on canned vegetables is causing difficulties for importers.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Ottawa s new canned veggie tariff leaves importers scrambling",
+     "link": "https://www.thestar.com/business/ottawa-s-new-canned-veggie-tariff-leaves-importers-scrambling/article_4bb0ee01-e8bc-4527-9282-a278893c3324.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Auto dealers group presses Ottawa for guardrails on Chinese vehicles",
+   "summary": "The Canadian Automobile Dealers Association is urging the federal government to adopt guardrails ensuring Chinese vehicles entering Canada adhere to common industry practices.",
+   "articles": [
+    {
+     "outlet": "Sudbury.com",
+     "author": "Sammy Hudes, The Canadian Press",
+     "title": "Automobile dealers group presses Ottawa to enact 'guardrails' for Chinese vehicles",
+     "link": "https://www.sudbury.com/beyond-local/automobile-dealers-group-presses-ottawa-to-enact-guardrails-for-chinese-vehicles-13105397",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/71c83122a57678b2437d10146d2ff7e4b67630d8951caff5817a3b8709ba9133.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Senate report urges strategic development of Newfoundland and Labrador offshore",
+   "summary": "A Senate report is calling for the strategic development of offshore resources off Newfoundland and Labrador.",
+   "articles": [
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "Senate report implores strategic development of Newfoundland and Labrador offshore",
+     "link": "https://thetelegram.com/business/energy/senate-report-nl-offshore/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2020/03/letter-provincial-equity-in-the-nl-offshore-why-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Oceana Canada defends its position on northern cod recovery",
+   "summary": "Oceana Canada is defending its stance on the recovery of northern cod.",
+   "articles": [
+    {
+     "outlet": "VOCM",
+     "author": "Beth Fagan",
+     "title": "Oceana Canada Defends Stand on Northern Cod Recovery",
+     "link": "https://vocm.com/2026/12/08/319263/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2021/05/ccfi-cod.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Medical transport service says veterans' benefits still not back to normal",
+   "summary": "An organization that helps veterans get to medical appointments says services aren't back on track despite Veterans Affairs Canada saying it was reversing changes made to health-related travel benefits.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lucas McInnis",
+     "title": "Not everything back to normal following Veterans Affairs reversal, medical transport service says",
+     "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-vac-wheels-for-the-wise-reversal-changes-9.7451459?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f55a7911-07f1-49f1-a529-eb0b3af567b3,1796426703269/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Border officers release data on seizures across Atlantic Canada",
+   "summary": "The national border agency is releasing data on what its officers seized throughout the year at land borders, coastal ports and international airports in Atlantic Canada.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Lauren Roulston",
+     "title": "Here’s what officers seized at Atlantic Canadian borders this year",
+     "link": "https://www.ctvnews.ca/atlantic/article/drugs-stolen-vehicles-cash-what-officers-seized-at-atlantic-canadian-borders-in-2026/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/NXUDJ4OIZ5C6JHBN6PAVVVRGQY.jpg?auth=0838e97c1a0b20744a1afbbc107671acba00dce79415126d49d57042fefcad73&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Health campaign urges women to think critically about online health tips",
+   "summary": "A new social media campaign is encouraging women to think critically about where they are getting their health tips and who might be benefiting.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Rebecca Lau",
+     "title": "Health campaign urges women to think critically about online information",
+     "link": "https://globalnews.ca/news/12184660/womens-health-information-campaign/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/health.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Police use of 'GTA 6' trend raises concerns, expert says",
+   "summary": "Some Canadian police services have jumped on a viral online trend referencing the new Grand Theft Auto VI video game, a move one expert says trivializes the real-world consequences of militarized policing and violence on various communities.",
+   "articles": [
+    {
+     "outlet": "BayToday",
+     "author": "Paola Loriggio, The Canadian Press",
+     "title": "Police use of 'GTA 6' trend highlights broader issue with forces' social media: expert",
+     "link": "https://www.baytoday.ca/city-police-beat/police-use-of-gta-6-trend-highlights-broader-issue-with-forces-social-media-expert-13106919",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/207d634eb40f940f869c06dcf01eda7261721140957e4ed01257202e71978c76.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "RCMP watchdog says protest response group kept insufficient records",
+   "summary": "The civilian watchdog that oversees the RCMP says a systemic investigation into a British Columbia policing unit set up to deal with anti-logging and pipeline protests was stymied by insufficient records and delays in receiving materials.",
+   "articles": [
+    {
+     "outlet": "TimminsToday",
+     "author": "Darryl Greer, The Canadian Press",
+     "title": "RCMP watchdog says protest response group kept 'overwhelmingly insufficient' records",
+     "link": "https://www.timminstoday.com/national-news/rcmp-watchdog-says-protest-response-group-kept-overwhelmingly-insufficient-records-13105084",
+     "angle": "",
+     "also_in": [
+      "CTV News"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0f846a16621b5232021b9df3dc36d8364dfeadbd1c914797ae4dab620e0ee4fd.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Major Projects Office won't explain $2M sole-source contract to Scotiabank",
+   "summary": "The Major Projects Office will not detail why it awarded a $2M sole-source contract to Scotiabank. A Conservative MP says the contract raises conflict-of-interest questions, noting the office also hired a seconded staffer from Scotiabank.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "FX Plante",
+     "title": "Major Projects Office won't detail why it awarded $2M sole-source contract to Scotiabank",
+     "link": "https://www.tbnewswatch.com/the-trillium/major-projects-office-wont-detail-why-it-awarded-2m-sole-source-contract-to-scotiabank-13106809",
+     "angle": "",
+     "also_in": [
+      "The Trillium"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/trillium/cp177160318.JPG;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Tens of thousands of Canadians complain about blinding headlights",
+   "summary": "A Transports Canada survey is reigniting the debate over vehicle headlight quality, with tens of thousands of Canadians saying they are blinded by the headlights of many models. According to George Iny, president of the Association pour la protection des automobilistes, the federal government could set limits without fearing threats from manufacturers or from its American neighbour.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Sondage sur les phares de véhicule aveuglants",
+     "link": "https://ici.radio-canada.ca/videos/1-10829989/sondage-sur-phares-vehicule-aveuglants",
+     "angle": "The details of the Transports Canada survey and George Iny's view on possible limits.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/phares-aveuglants-voitures-pietons.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Transport Canada survey on blinding headlights.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Transport Canada",
+        "primary": true,
+        "side": 3,
+        "role": "federal transport department",
+        "stake": "party"
+       },
+       {
+        "name": "George Iny",
+        "primary": true,
+        "side": 1,
+        "role": "president, Association pour la protection des automobilistes",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Canadian drivers troubled by headlight glare",
+       "Government of Canada"
+      ],
+      "lead_with": "A Transports Canada survey is reigniting the debate over vehicle headlight quality.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Association pour la protection des automobilistes": 0,
+       "Vehicle manufacturers": -0.67,
+       "Government of Canada": 0.47
+      },
+      "tilt_rel": {
+       "Association pour la protection des automobilistes": -1.0,
+       "Vehicle manufacturers": 0.0,
+       "Government of Canada": 1.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Jeff Keele",
+     "title": "‘I can’t see anything’: Headlight glare the top night-driving worry for Canadians",
+     "link": "https://www.ctvnews.ca/winnipeg/article/i-cant-see-anything-headlight-glare-the-top-night-driving-worry-for-canadians/",
+     "angle": "Testimonies from Manitoba drivers and others across the country about their concerns behind the wheel at night.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/CS6OKCRNY5HMJOKLMMSATBRIGM.jpeg?auth=6b14a2dbae15c3cfda4baaf69773faf61ada2aa6d0433b3fa5c7f0e9a92a547b&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Headlight glare as top night-driving worry.",
+      "claims": [
+       "Headlight glare is the top night-driving worry for Canadians."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Headlight glare is the top night-driving worry for Canadians.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Association pour la protection des automobilistes": 1.33,
+       "Vehicle manufacturers": -0.67,
+       "Government of Canada": -0.53
+      },
+      "tilt_rel": {
+       "Association pour la protection des automobilistes": 1.0,
+       "Vehicle manufacturers": 0.0,
+       "Government of Canada": -1.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Transport Canada",
+      "role": "federal transport department",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "George Iny",
+      "role": "president, Association pour la protection des automobilistes",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [
+     "Vehicle manufacturers"
+    ],
+    "leads": [
+     {
+      "lead": "A Transports Canada survey is reigniting the debate over vehicle headlight quality.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "lead": "Headlight glare is the top night-driving worry for Canadians.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "A Transports Canada survey is reigniting the debate over vehicle headlight quality.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Association pour la protection des automobilistes": 0,
+      "Vehicle manufacturers": -0.67,
+      "Government of Canada": 0.47
+     },
+     "tilt_rel": {
+      "Association pour la protection des automobilistes": -0.5,
+      "Vehicle manufacturers": 0.0,
+      "Government of Canada": 0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "A Transports Canada survey is reigniting the debate over vehicle headlight quality.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Tens of thousands of Canadians say they are blinded by headlights of many models.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "George Iny is president of the Association pour la protection des automobilistes.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Iny says the federal government could set limits without fearing threats from manufacturers or the US.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The online consultation dates from spring.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Some people are avoiding night driving because of the glare.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Manitoba drivers and others across the country report headlight glare as a concern.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Headlight glare is the top night-driving worry for Canadians.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Canadian drivers troubled by headlight glare",
+     "Vehicle manufacturers",
+     "Government of Canada"
+    ],
+    "field_tilt": {
+     "Vehicle manufacturers": -0.67,
+     "Association pour la protection des automobilistes": 0.67,
+     "Government of Canada": -0.03
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Winnipeg woman's push for silver alerts gains momentum on Parliament Hill",
+   "summary": "A bill honouring Earl Moberg, a Winnipeg man who went missing in 2023, has been introduced in Ottawa, as his daughter's push for silver alerts continues to gain support on Parliament Hill.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Tavi Dhillon",
+     "title": "Winnipeg woman’s push for silver alerts gains momentum on Parliament Hill",
+     "link": "https://globalnews.ca/news/12184203/winnipeg-womans-push-for-silver-alerts-gains-momentum-on-parliament-hill/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2023/12/earl-2.bmp",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Labour",
+   "headline": "Porter Airlines pilots' union 'cautiously optimistic' deal will be reached",
+   "summary": "The pilots' union at Porter Airlines says it is cautiously optimistic a deal will get done before a possible strike, with pilots legally able to walk off the job as soon as next week. If it happens, it would be the third major airline strike in the last year and a half.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Porter Airlines pilots’ union ‘cautiously optimistic’ deal will get done ahead of possible strike",
+     "link": "https://winnipeg.citynews.ca/2026/12/08/another-airline-preparing-to-go-on-strike-if-an-agreement-cant-be-reached/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "A third of Canadian teens have a gambling problem",
+   "summary": "A study by the Alberta Gambling Research Institute finds that a third of Canadian teens aged 13 to 17 engage in some form of gambling, including online betting, lotteries and board games. Youssef Allami, an assistant psychology professor at the Université Laval and co-author of the study, discusses it.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un tiers des ados canadiens ont un problème de jeux d’argent",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/panorama/segments/rattrapage/2550931/problemes-jeux-argent-chez-adolescents-canadiens-youssef-allami",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/casino-en-ligne-poker-adolescent-jeune-garcon.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "French decline in Canadian Armed Forces decried by veterans",
+   "summary": "This summer, the ministère de la Défense nationale removed the bilingual linguistic designation from dozens of units, creating hundreds of de facto English-only units. Three veterans of the Forces armées canadiennes published an opinion letter in the newspaper La Presse to protest this policy, are leading a petition calling for its withdrawal, and published a new opinion letter last Friday.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le recul du français dans l’armée canadienne dénoncé",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/panorama/segments/rattrapage/2550929/recul-francais-dans-armee-nouveau-denonce-helene-lescelleur",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/armee-canada-soldats-cours-recrues.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Years-long delay continues in extradition over $35M fraud allegations",
+   "summary": "A years-long delay continues in an extradition case tied to $35M in fraud allegations. The federal justice critic says Canadians deserve answers.",
+   "articles": [
+    {
+     "outlet": "Nanaimo News Bulletin",
+     "author": "Matthew Claxton",
+     "title": "Years-long delay continues in extradition for $35M fraud allegations",
+     "link": "https://nanaimobulletin.com/2026/12/08/years-long-delay-continues-in-extradition-for-35m-fraud-allegations/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Indigenous affairs",
+   "headline": "AFN to honour former prime minister Justin Trudeau on Thursday",
+   "summary": "First Nations chiefs will honour former prime minister Justin Trudeau in Ottawa on Thursday, the national chief of the Assembly of First Nations told The Canadian Press.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Alessia Passafiume, The Canadian Press",
+     "title": "AFN to honour former prime minister Justin Trudeau on Thursday",
+     "link": "https://www.guelphtoday.com/national-news/afn-to-honour-former-prime-minister-justin-trudeau-on-thursday-13110006",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ac5f6a543a7e4fb59b68e3aac508dfd63b39d8ec2e33c36770f062e6958c5be0.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Canadian Blood Services releases details of Grifols contract",
+   "summary": "Canadian Blood Services has released details of its contract with Grifols, confirming provisions related to Grifols operating CBS sites and exporting albumin, following a Globe report.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Chris Hannay",
+     "title": "Canadian Blood Services releases details of Grifols contract after Globe report",
+     "link": "https://www.theglobeandmail.com/canada/article-canadian-blood-services-grifols-contract-globe-report/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/DNIGRJQYL5FBPNB2YW5XPEXPQI.jpg?auth=d08a8a820727ded29ff2cc7342092e07b020dacab43be4768a2b44be9e2d6f0c&smart=true&width=4000&height=2667",
+     "image_credit": "Jeff McIntosh"
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Refugee health coverage costs down a third, Diab says",
+   "summary": "Immigration Minister Lena Diab says the Interim Federal Health Program will cost $869.2 million this year, down a third from what it would have cost without her changes.",
+   "articles": [
+    {
+     "outlet": "iPolitics",
+     "author": "Sydney Ko",
+     "title": "Refugee health coverage costs down a third, Diab says",
+     "link": "https://ipolitics.ca/2026/12/08/refugee-health-coverage-costs-down-a-third-diab-says/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ipolitics.ca/wp-content/uploads/2026/09/CP176356793.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Canada recalls swinging toys sold on Shein and Amazon",
+   "summary": "Canada has recalled swinging toys sold on Shein and Amazon.",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Canada toy swing recall shein amazon",
+     "link": "https://www.thepeterboroughexaminer.com/news/canada-toy-swing-recall-shein-amazon/article_452f3c26-fac9-5f14-8a31-0827fb639ba2.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "New food recall alerts issued in Ontario",
+   "summary": "New food recall alerts have been issued in Ontario.",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Ontario food recalls new alerts",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario-food-recalls-new-alerts/article_fc5ddd24-f0a1-556d-a2a1-0061ddaaebfd.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "First Nations chief says nuclear regulator 'has never said no' to a project",
+   "summary": "A First Nations chief told a committee that the nuclear regulator has never said no to a project.",
+   "articles": [
+    {
+     "outlet": "The Hub",
+     "author": "The Hub Staff",
+     "title": "First Nations chief tells committee nuclear regulator ‘has never said no’ to a project",
+     "link": "https://thehub.ca/2026/12/08/first-nations-chief-tells-committee-nuclear-regulator-has-never-said-no-to-a-project/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

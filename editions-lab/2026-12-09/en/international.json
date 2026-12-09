@@ -1,0 +1,5874 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "international",
+ "name": "International",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "McGuinty dismisses reports Pentagon plans to sideline Canadian military",
+   "summary": "Defence Minister David McGuinty told reporters on Parliament Hill that military relations with the United States remain \"business as usual\" despite reports the Pentagon plans to exclude Canada from some joint exercises. He said Americans have not warned him of any forthcoming restrictions.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Murray Brewster",
+     "title": "McGuinty downplays reported Pentagon move to sideline Canadian military",
+     "link": "https://www.cbc.ca/news/politics/canada-us-pentagon-military-restrictions-exercises-9.7452686?cmp=rss",
+     "angle": "Notes the Pentagon report centres on exclusion from joint exercises specifically.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/87d4f224-1a1c-45ee-88f7-819334f89e1b,1796752161872/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C8640%2C4860%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "McGuinty downplays reported Pentagon move to sideline Canada",
+      "claims": [
+       "Decision appears part of escalating pressure on Canada to spend more on defence"
+      ],
+      "loaded": [
+       "downplays",
+       "hardline",
+       "sharp exchange"
+      ],
+      "sources": [
+       {
+        "name": "New York Times",
+        "primary": false,
+        "side": 0,
+        "role": "newspaper that published report",
+        "stake": "other"
+       },
+       {
+        "name": "David McGuinty",
+        "primary": true,
+        "side": 1,
+        "role": "Defence Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Sean Parnell",
+        "primary": true,
+        "side": 2,
+        "role": "chief Pentagon spokesperson",
+        "stake": "party"
+       },
+       {
+        "name": "Elbridge Colby",
+        "primary": true,
+        "side": 2,
+        "role": "senior Pentagon official",
+        "stake": "party"
+       },
+       {
+        "name": "Stephen Harper",
+        "primary": true,
+        "side": 0,
+        "role": "former prime minister",
+        "stake": "other"
+       },
+       {
+        "name": "International Democracy Union",
+        "primary": false,
+        "side": 0,
+        "role": "centre-right political party forum",
+        "stake": "other"
+       },
+       {
+        "name": "background source at IDU meeting",
+        "primary": false,
+        "side": 0,
+        "role": "source who attended IDU meeting",
+        "stake": "other"
+       },
+       {
+        "name": "Washington Post",
+        "primary": false,
+        "side": 0,
+        "role": "newspaper that reported earlier restrictions",
+        "stake": "other"
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0,
+        "role": "outlet that briefed reporters",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada",
+       "U.S. Department of War"
+      ],
+      "lead_with": "Reports say Pentagon plans to exclude Canada from some joint exercises",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "Government of Canada": -0.86,
+       "United States Department of War": 1.0
+      },
+      "tilt_rel": {
+       "Government of Canada": -2.5,
+       "United States Department of War": 2.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Defence minister shrugs off report that Pentagon curbing work with Canadian military",
+     "link": "https://www.ctvnews.ca/politics/article/defence-minister-shrugs-off-report-that-pentagon-curbing-work-with-canadian-military/",
+     "angle": "Includes McGuinty's statement that no warning has come from the U.S.",
+     "also_in": [
+      "iPolitics"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/ZX6J2A5GFNGA7PMXJZ576IKHDI.png?auth=74466acc52a0c126de2ca03058ddaebb98387fdaca31cf34585f5c36277a62cc&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Defence minister shrugs off Pentagon curbing report",
+      "claims": [],
+      "loaded": [
+       "shrugs off"
+      ],
+      "sources": [
+       {
+        "name": "David McGuinty",
+        "primary": true,
+        "side": 1,
+        "role": "Defence Minister",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada"
+      ],
+      "lead_with": "Reports say Pentagon plans to exclude Canada from some joint exercises",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 10,
+      "left_out": [
+       "New York Times published the report about Pentagon plans",
+       "Pentagon spokesperson Sean Parnell confirmed restrictions in a statement",
+       "Pentagon said guidance does not impact NORAD or NATO cooperation",
+       "Decision linked to pressure on Canada to spend more on defence",
+       "Canada plans over $450 billion in defence spending to 2035",
+       "Washington Post previously reported Pentagon ordered restrictions on U.S. military personnel",
+       "Senior U.S. defence officials warned of further measures if Canada didn't pay attention"
+      ],
+      "tilt": {
+       "Government of Canada": 1.14,
+       "United States Department of War": -1.0
+      },
+      "tilt_rel": {
+       "Government of Canada": -0.1,
+       "United States Department of War": 0.1
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "‘Business as usual’ with U.S. military, says Defence minister McGuinty",
+     "link": "https://www.theglobeandmail.com/canada/video-business-as-usual-with-us-military-says-defence-minister-mcguinty/",
+     "angle": "Brief summary of the minister's response.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-08-2026%2Ft_d1e9d6fbf8ba4bedb4b3c5491d3a9bc2_name_7e9360347ccbf6c11a19962d1e63438fd9e455544c5442333a9936c38c85c2d7.jpg?auth=e685e797444767b1715664ee28b47f3e4ce9141da7428c186d7c92a20a0687e6&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "McGuinty says \"business as usual\" with U.S. military",
+      "claims": [
+       "McGuinty is shrugging off reports Pentagon aims to limit co-operation"
+      ],
+      "loaded": [
+       "shrugging off"
+      ],
+      "sources": [
+       {
+        "name": "David McGuinty",
+        "primary": true,
+        "side": 1,
+        "role": "Defence Minister",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada"
+      ],
+      "lead_with": "McGuinty told reporters military relations with U.S. are \"business as usual\"",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 10,
+      "left_out": [
+       "McGuinty said Americans have not warned him of forthcoming restrictions",
+       "New York Times published the report about Pentagon plans",
+       "Pentagon spokesperson Sean Parnell confirmed restrictions in a statement",
+       "Pentagon said guidance does not impact NORAD or NATO cooperation",
+       "Decision linked to pressure on Canada to spend more on defence",
+       "Canada plans over $450 billion in defence spending to 2035",
+       "Washington Post previously reported Pentagon ordered restrictions on U.S. military personnel",
+       "Senior U.S. defence officials warned of further measures if Canada didn't pay attention"
+      ],
+      "tilt": {
+       "Government of Canada": 2.14,
+       "United States Department of War": -2.0
+      },
+      "tilt_rel": {
+       "Government of Canada": 1.1,
+       "United States Department of War": -1.1
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Uday Rana",
+     "title": "‘Business as usual’ amid Canada military exercise exclusion report: minister",
+     "link": "https://globalnews.ca/news/12183629/canada-us-military-cooperation-continues-amid-icing-out-report/",
+     "angle": "Identifies the New York Times as the source of the original report.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/Canada-U.S-war-games.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Minister says \"business as usual\" amid exercise exclusion report",
+      "claims": [
+       "U.S. administration has been at loggerheads with Canada over military spending"
+      ],
+      "loaded": [
+       "at loggerheads"
+      ],
+      "sources": [
+       {
+        "name": "David McGuinty",
+        "primary": true,
+        "side": 1,
+        "role": "Defence Minister",
+        "stake": "party"
+       },
+       {
+        "name": "New York Times",
+        "primary": false,
+        "side": 0,
+        "role": "newspaper that reported Pentagon plans",
+        "stake": "other"
+       },
+       {
+        "name": "Sean Parnell",
+        "primary": true,
+        "side": 2,
+        "role": "chief Pentagon spokesperson",
+        "stake": "party"
+       },
+       {
+        "name": "Pentagon",
+        "primary": true,
+        "side": 2,
+        "role": "U.S. defence department",
+        "stake": "party"
+       },
+       {
+        "name": "Washington Post",
+        "primary": false,
+        "side": 0,
+        "role": "newspaper that reported Hegseth memo",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada",
+       "U.S. Department of War"
+      ],
+      "lead_with": "McGuinty told reporters military relations with U.S. are \"business as usual\"",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "Government of Canada": 0.64,
+       "United States Department of War": -0.5
+      },
+      "tilt_rel": {
+       "Government of Canada": -0.7,
+       "United States Department of War": 0.7
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Despite reports Pentagon plans to sideline Canada, military sees no changes: McGuinty",
+     "link": "https://ottawa.citynews.ca/2026/12/08/despite-reports-pentagon-plans-to-sideline-canada-military-sees-no-changes-mcguinty/",
+     "angle": "Confirms the Canadian Armed Forces themselves have seen no changes.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Military sees no changes despite Pentagon sideline reports",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "David McGuinty",
+        "primary": true,
+        "side": 1,
+        "role": "Defence Minister",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada"
+      ],
+      "lead_with": "McGuinty told reporters military relations with U.S. are \"business as usual\"",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 10,
+      "left_out": [
+       "McGuinty said Americans have not warned him of forthcoming restrictions",
+       "New York Times published the report about Pentagon plans",
+       "Pentagon spokesperson Sean Parnell confirmed restrictions in a statement",
+       "Pentagon said guidance does not impact NORAD or NATO cooperation",
+       "Decision linked to pressure on Canada to spend more on defence",
+       "Canada plans over $450 billion in defence spending to 2035",
+       "Washington Post previously reported Pentagon ordered restrictions on U.S. military personnel",
+       "Senior U.S. defence officials warned of further measures if Canada didn't pay attention"
+      ],
+      "tilt": {
+       "Government of Canada": 2.14,
+       "United States Department of War": -2.0
+      },
+      "tilt_rel": {
+       "Government of Canada": 1.1,
+       "United States Department of War": -1.1
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "McGuinty says ‘business as usual’ after reports that U.S. will freeze Canada out of war games",
+     "link": "https://nationalpost.com/news/canadian-politics/mcguinty-says-business-as-usual-after-reports-that-u-s-will-freeze-canada-out-of-war-games/",
+     "angle": "No additional detail beyond the headline.",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/politics3527.ph_306697133.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "McGuinty says \"business as usual\" after freeze reports",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "David McGuinty",
+        "primary": true,
+        "side": 1,
+        "role": "Defence Minister",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Canada"
+      ],
+      "lead_with": "McGuinty told reporters military relations with U.S. are \"business as usual\"",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 10,
+      "left_out": [
+       "McGuinty said Americans have not warned him of forthcoming restrictions",
+       "New York Times published the report about Pentagon plans",
+       "Pentagon spokesperson Sean Parnell confirmed restrictions in a statement",
+       "Pentagon said guidance does not impact NORAD or NATO cooperation",
+       "Decision linked to pressure on Canada to spend more on defence",
+       "Canada plans over $450 billion in defence spending to 2035",
+       "Washington Post previously reported Pentagon ordered restrictions on U.S. military personnel",
+       "Senior U.S. defence officials warned of further measures if Canada didn't pay attention"
+      ],
+      "tilt": {
+       "Government of Canada": 2.14,
+       "United States Department of War": -2.0
+      },
+      "tilt_rel": {
+       "Government of Canada": 1.1,
+       "United States Department of War": -1.1
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "David McGuinty",
+      "role": "Defence Minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "CTV News",
+       "The Globe and Mail",
+       "Global News",
+       "CityNews",
+       "National Post"
+      ]
+     },
+     {
+      "name": "New York Times",
+      "role": "newspaper that published report",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Global News"
+      ]
+     },
+     {
+      "name": "Sean Parnell",
+      "role": "chief Pentagon spokesperson",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "Global News"
+      ]
+     },
+     {
+      "name": "Washington Post",
+      "role": "newspaper that reported earlier restrictions",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Global News"
+      ]
+     },
+     {
+      "name": "Elbridge Colby",
+      "role": "senior Pentagon official",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Stephen Harper",
+      "role": "former prime minister",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Reports say Pentagon plans to exclude Canada from some joint exercises",
+      "outlets": [
+       "CBC News",
+       "CTV News"
+      ]
+     },
+     {
+      "lead": "McGuinty told reporters military relations with U.S. are \"business as usual\"",
+      "outlets": [
+       "The Globe and Mail",
+       "Global News",
+       "CityNews",
+       "National Post"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Reports say Pentagon plans to exclude Canada from some joint exercises",
+     "lead_agree": 2,
+     "lead_of": 6,
+     "shared": 10,
+     "left_out": [
+      "New York Times published the report about Pentagon plans",
+      "Pentagon spokesperson Sean Parnell confirmed restrictions in a statement",
+      "Pentagon said guidance does not impact NORAD or NATO cooperation",
+      "Decision linked to pressure on Canada to spend more on defence",
+      "Canada plans over $450 billion in defence spending to 2035",
+      "Washington Post previously reported Pentagon ordered restrictions on U.S. military personnel",
+      "Senior U.S. defence officials warned of further measures if Canada didn't pay attention"
+     ],
+     "tilt": {
+      "Government of Canada": 1.64,
+      "United States Department of War": -1.5
+     },
+     "tilt_rel": {
+      "Government of Canada": 0.42,
+      "United States Department of War": -0.42
+     }
+    },
+    "only": [
+     {
+      "fact": "Canada has reached NATO's old 2% GDP defence spending target",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Elbridge Colby and Stephen Harper had sharp exchange at IDU meeting",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Colby said alliances require partners to assume greater responsibility",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Harper questioned how U.S. can punish Canada while naming China adversary",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Harper acknowledged Canadian defence spending was lower than it should have been",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Next NATO target is 3.5% GDP by 2035",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "McGuinty and Carney signalled future spending depends on 2029 NATO review",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "U.S. wants Canada to hit 3.5% target by end of decade",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "U.S. wants Ottawa to complete purchase of 88 F-35s",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "McGuinty said he last texted Hegseth several months ago",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Hegseth memo prohibited U.S. defence officials from Canada-hosted social events",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "McGuinty said U.S. lost control of both houses of Congress in midterms",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "McGuinty called $450B largest defence investment since Second World War",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "McGuinty said he and Hegseth have not been in direct touch recently",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "McGuinty said he understands U.S. concerns about defence spending",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Cooperation on NORAD and NATO matters continues between both governments",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government of Canada",
+     "U.S. Department of War"
+    ],
+    "field_tilt": {
+     "United States Department of War": -1.08,
+     "Government of Canada": 1.22
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Pentagon drafts order to halt Ukraine aid and withdraw troops if US shuts down",
+   "summary": "U.S. Defence Secretary Pete Hegseth has prepared a draft memo that would suspend all support to Ukraine and withdraw American troops from Europe if Congress fails to reach a spending deal by the 11 December deadline. President Donald Trump has also threatened to end aid and pull troops from multiple regions if a shutdown occurs. Ukrainian President Volodymyr Zelensky urged pressure on Russia in response.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
+     "link": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
+     "angle": "Details the draft memo and Reuters' access to the document.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/864d100a-0eac-414a-82a1-448232828194,1796728586183/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C61%2C2144%2C1206%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Trump administration ready to halt Ukraine support",
+      "claims": [],
+      "loaded": [
+       "painful",
+       "spectre",
+       "hastily arranged",
+       "pummeling"
+      ],
+      "sources": [
+       {
+        "name": "Reuters",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet with document",
+        "stake": "other"
+       },
+       {
+        "name": "Wall Street Journal",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet first reporting plan",
+        "stake": "other"
+       },
+       {
+        "name": "Pentagon official",
+        "primary": true,
+        "side": 1,
+        "role": "source who provided memo",
+        "stake": "party"
+       },
+       {
+        "name": "Trump",
+        "primary": true,
+        "side": 1,
+        "role": "US President",
+        "stake": "party"
+       },
+       {
+        "name": "Zelensky",
+        "primary": true,
+        "side": 2,
+        "role": "Ukrainian President",
+        "stake": "party"
+       },
+       {
+        "name": "Petteri Orpo",
+        "primary": true,
+        "side": 0,
+        "role": "Finland Prime Minister",
+        "stake": "other"
+       },
+       {
+        "name": "Mark Rutte",
+        "primary": true,
+        "side": 0,
+        "role": "NATO chief",
+        "stake": "other"
+       },
+       {
+        "name": "Brian Fitzpatrick",
+        "primary": true,
+        "side": 5,
+        "role": "Republican Representative",
+        "stake": "party"
+       },
+       {
+        "name": "Truth Social",
+        "primary": true,
+        "side": 1,
+        "role": "Trump's social media platform",
+        "stake": "party"
+       },
+       {
+        "name": "government audits",
+        "primary": true,
+        "side": 0,
+        "role": "official records",
+        "stake": "authority"
+       },
+       {
+        "name": "congressional testimony",
+        "primary": true,
+        "side": 0,
+        "role": "official records",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 5,
+      "relies_on": [
+       "Reuters"
+      ],
+      "sides_named": [
+       "Trump administration",
+       "Ukraine",
+       "US Congress Republicans"
+      ],
+      "lead_with": "Hegseth prepared draft memo to halt Ukraine support and withdraw troops from Europe",
+      "lead_agree": 2,
+      "lead_of": 5,
+      "shared": 6,
+      "left_out": [
+       "Zelensky urged pressure on Russia in response"
+      ],
+      "tilt": {
+       "Trump administration": 0,
+       "Ukraine": -1.0,
+       "Russia": 0,
+       "Democratic Party": 0,
+       "Republican Party": 1.0
+      },
+      "tilt_rel": {
+       "Trump administration": 0.24,
+       "Ukraine": -0.96,
+       "Russia": -0.16,
+       "Democratic Party": -0.16,
+       "Republican Party": 1.04
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "CNN Staff",
+     "title": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down",
+     "link": "https://www.ctvnews.ca/world/article/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/",
+     "angle": "Frames the memo as a public signal tied to Trump's threat.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VV4PQOJI4VFRLK2R4G7SN7YTXY.jpg?auth=15ad71827fa558f4d71775523671897b8b62e3a8f1a80813e10cdf9672ef4b08&smart=true&width=5616&height=3744",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Draft Pentagon order threatens to cut off Ukraine",
+      "claims": [
+       "Attempt to signal publicly it is prepared to make good on Trump's threat"
+      ],
+      "loaded": [
+       "threatens",
+       "drastic"
+      ],
+      "sources": [
+       {
+        "name": "Pentagon",
+        "primary": true,
+        "side": 1,
+        "role": "defense department",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [
+       "Trump administration"
+      ],
+      "lead_with": "Hegseth prepared draft memo to halt Ukraine support and withdraw troops from Europe",
+      "lead_agree": 2,
+      "lead_of": 5,
+      "shared": 13,
+      "left_out": [
+       "Trump threatened to end aid and pull troops from multiple regions if shutdown occurs",
+       "Zelensky urged pressure on Russia in response",
+       "Trump requested $1.5 trillion for Defense Department in 2027",
+       "Congress approved $901 billion for Defense Department for 2026",
+       "Government funding runs out after midnight Friday",
+       "Memo says moves needed due to insufficient funding for Joint Force",
+       "WSJ first reported the contingency plan",
+       "US has around 80,000 military personnel in Europe",
+       "Democrats will take control of both chambers of Congress in January",
+       "Zelensky said pressure does not work, Russia is aggressor, Ukraine is victim",
+       "Trump referred to Putin as 'my friend' at APEC summit"
+      ],
+      "tilt": {
+       "Trump administration": -1.2,
+       "Ukraine": -1.2,
+       "Russia": 0.8,
+       "Democratic Party": 0.8,
+       "Republican Party": 0.8
+      },
+      "tilt_rel": {
+       "Trump administration": -1.2,
+       "Ukraine": -1.2,
+       "Russia": 0.8,
+       "Democratic Party": 0.8,
+       "Republican Party": 0.8
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+     "angle": "Notes the 11 December deadline and intent to pressure Congress.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Pentagon prepares to pull troops and halt Ukraine aid",
+      "claims": [
+       "Move intended to pressure Democrats and Republicans to reach funding agreement",
+       "Deal before deadline still most likely outcome",
+       "Trump applying pressure on members who want to maintain Ukraine aid",
+       "Unclear whether redeployment could violate agreements with other countries"
+      ],
+      "loaded": [
+       "headaches",
+       "wafer thin"
+      ],
+      "sources": [
+       {
+        "name": "Reuters",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet with document",
+        "stake": "other"
+       },
+       {
+        "name": "Wall Street Journal",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet first reporting plan",
+        "stake": "other"
+       },
+       {
+        "name": "Trump",
+        "primary": true,
+        "side": 1,
+        "role": "US President",
+        "stake": "party"
+       },
+       {
+        "name": "Zelensky",
+        "primary": true,
+        "side": 2,
+        "role": "Ukrainian President",
+        "stake": "party"
+       },
+       {
+        "name": "Truth Social",
+        "primary": true,
+        "side": 1,
+        "role": "Trump's social media platform",
+        "stake": "party"
+       },
+       {
+        "name": "Pentagon",
+        "primary": true,
+        "side": 1,
+        "role": "defense department",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 5,
+      "relies_on": [
+       "Reuters"
+      ],
+      "sides_named": [
+       "Trump administration",
+       "Ukraine"
+      ],
+      "lead_with": "Hegseth prepared draft memo to halt Ukraine support and withdraw troops from Europe",
+      "lead_agree": 2,
+      "lead_of": 5,
+      "shared": 10,
+      "left_out": [
+       "Trump requested $1.5 trillion for Defense Department in 2027",
+       "Congress approved $901 billion for Defense Department for 2026",
+       "Zelensky said pressure does not work, Russia is aggressor, Ukraine is victim",
+       "Trump referred to Putin as 'my friend' at APEC summit"
+      ],
+      "tilt": {
+       "Trump administration": 1.0,
+       "Ukraine": 0,
+       "Russia": 0,
+       "Democratic Party": 0,
+       "Republican Party": -1.0
+      },
+      "tilt_rel": {
+       "Trump administration": 1.44,
+       "Ukraine": 0.24,
+       "Russia": -0.16,
+       "Democratic Party": -0.16,
+       "Republican Party": -1.36
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "NBC News",
+     "author": "Chantal Da Silva",
+     "title": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown",
+     "link": "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445",
+     "angle": "Covers Trump's broader threat to withdraw troops from Asia, Africa and Europe.",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261208-ukraine-mb-0859-15645a.jpg",
+     "image_credit": "Roman Pilipey",
+     "coverage": {
+      "kind": "news",
+      "lead": "Trump threatens to pull troops and Ukraine aid",
+      "claims": [
+       "Russian campaign in Ukraine intensifying, Kyiv running low on air defenses",
+       "Trump administration has used draft memos as pressure tactic before",
+       "Kremlin pummeling Ukrainian infrastructure including bridges and energy targets",
+       "Trump's envoys Witkoff and Kushner repeatedly praised Putin",
+       "Trump's threats provoked deep frustration among Ukrainians"
+      ],
+      "loaded": [
+       "intensifying",
+       "pummeling",
+       "deep frustration",
+       "ratcheting up"
+      ],
+      "sources": [
+       {
+        "name": "Trump",
+        "primary": true,
+        "side": 1,
+        "role": "US President",
+        "stake": "party"
+       },
+       {
+        "name": "Truth Social",
+        "primary": true,
+        "side": 1,
+        "role": "Trump's social media platform",
+        "stake": "party"
+       },
+       {
+        "name": "Zelensky",
+        "primary": true,
+        "side": 2,
+        "role": "Ukrainian President",
+        "stake": "party"
+       },
+       {
+        "name": "Wall Street Journal",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet reporting memo",
+        "stake": "other"
+       },
+       {
+        "name": "Pentagon official",
+        "primary": true,
+        "side": 1,
+        "role": "source who provided document",
+        "stake": "party"
+       },
+       {
+        "name": "NBC News",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       },
+       {
+        "name": "U.S. Special Inspector General for Operation Atlantic Resolve",
+        "primary": true,
+        "side": 0,
+        "role": "inspector general",
+        "stake": "authority"
+       },
+       {
+        "name": "Council on Foreign Relations",
+        "primary": true,
+        "side": 0,
+        "role": "foreign policy think tank",
+        "stake": "expert"
+       },
+       {
+        "name": "Defense Department",
+        "primary": true,
+        "side": 1,
+        "role": "US military department",
+        "stake": "party"
+       },
+       {
+        "name": "Tetiana Kirichenko",
+        "primary": true,
+        "side": 2,
+        "role": "Ukrainian retail department head",
+        "stake": "affected"
+       },
+       {
+        "name": "Yevhen Yaremenko",
+        "primary": true,
+        "side": 2,
+        "role": "Ukrainian logistics manager",
+        "stake": "affected"
+       },
+       {
+        "name": "The Telegraph",
+        "primary": false,
+        "side": 0,
+        "role": "British newspaper",
+        "stake": "other"
+       },
+       {
+        "name": "Steve Witkoff",
+        "primary": true,
+        "side": 1,
+        "role": "Trump peace envoy",
+        "stake": "party"
+       },
+       {
+        "name": "Jared Kushner",
+        "primary": true,
+        "side": 1,
+        "role": "Trump envoy",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [
+       "Trump administration",
+       "Ukraine"
+      ],
+      "lead_with": "Trump threatened to end aid and pull troops from multiple regions if shutdown occurs",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 9,
+      "left_out": [
+       "Memo says moves needed due to insufficient funding for Joint Force",
+       "US has around 80,000 military personnel in Europe",
+       "Democrats will take control of both chambers of Congress in January"
+      ],
+      "tilt": {
+       "Trump administration": -1.2,
+       "Ukraine": 1.8,
+       "Russia": 0,
+       "Democratic Party": 0,
+       "Republican Party": 0
+      },
+      "tilt_rel": {
+       "Trump administration": -1.2,
+       "Ukraine": 2.4,
+       "Russia": -0.4,
+       "Democratic Party": -0.4,
+       "Republican Party": -0.4
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Yana Bzot, Justin Spike and Konstantin Toropin",
+     "title": "Zelensky urges pressure on Russia after Trump threatens to cut aid to Ukraine",
+     "link": "https://www.theglobeandmail.com/world/article-zelensky-russia-trump-aid-ukraine/",
+     "angle": "Focuses on Zelensky's response to the threat.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/OIT32FR3PVADRMYZ47XUB3TV3Y.jpg?auth=675c8cef5b982f7982f3ec6c0398a900b5e49caf9da2826a2b861bcd56028e06&smart=true&width=6144&height=4096",
+     "image_credit": "Roni Rekomaa",
+     "coverage": {
+      "kind": "news",
+      "lead": "Zelensky urges pressure on Russia after Trump threatens",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Trump",
+        "primary": true,
+        "side": 1,
+        "role": "US President",
+        "stake": "party"
+       },
+       {
+        "name": "Zelensky",
+        "primary": true,
+        "side": 2,
+        "role": "Ukrainian President",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [
+       "Trump administration",
+       "Ukraine"
+      ],
+      "lead_with": "Zelensky urged pressure on Russia in response",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 13,
+      "left_out": [
+       "Hegseth prepared draft memo to halt Ukraine support and withdraw troops from Europe",
+       "Memo would take effect if Congress fails to reach spending deal by 11 December",
+       "Trump requested $1.5 trillion for Defense Department in 2027",
+       "Congress approved $901 billion for Defense Department for 2026",
+       "Government funding runs out after midnight Friday",
+       "Memo says moves needed due to insufficient funding for Joint Force",
+       "WSJ first reported the contingency plan",
+       "US has around 80,000 military personnel in Europe",
+       "Democrats will take control of both chambers of Congress in January",
+       "Zelensky said pressure does not work, Russia is aggressor, Ukraine is victim",
+       "Trump referred to Putin as 'my friend' at APEC summit"
+      ],
+      "tilt": {
+       "Trump administration": 0,
+       "Ukraine": 0.8,
+       "Russia": 0,
+       "Democratic Party": 0,
+       "Republican Party": 0
+      },
+      "tilt_rel": {
+       "Trump administration": -0.0,
+       "Ukraine": 1.2,
+       "Russia": -0.4,
+       "Democratic Party": -0.4,
+       "Republican Party": -0.4
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Syndicated Content",
+     "title": "Trump Threatens to Halt Ukraine Aid and Withdraw US Troops Over Shutdown",
+     "link": "https://vocm.com/2026/12/09/trump-threatens-to-halt-ukraine-aid-and-withdraw-us-troops-over-shutdown/",
+     "angle": "Brief syndicated summary of Trump's warning.",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/4023/files/2026/12/153622288.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Trump threatens to halt Ukraine aid and withdraw troops",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Trump",
+        "primary": true,
+        "side": 1,
+        "role": "US President",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [
+       "Trump administration"
+      ],
+      "lead_with": "Trump threatened to end aid and pull troops from multiple regions if shutdown occurs",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 13,
+      "left_out": [
+       "Hegseth prepared draft memo to halt Ukraine support and withdraw troops from Europe",
+       "Memo would take effect if Congress fails to reach spending deal by 11 December",
+       "Zelensky urged pressure on Russia in response",
+       "Trump requested $1.5 trillion for Defense Department in 2027",
+       "Congress approved $901 billion for Defense Department for 2026",
+       "Government funding runs out after midnight Friday",
+       "Memo says moves needed due to insufficient funding for Joint Force",
+       "WSJ first reported the contingency plan",
+       "US has around 80,000 military personnel in Europe",
+       "Democrats will take control of both chambers of Congress in January",
+       "Zelensky said pressure does not work, Russia is aggressor, Ukraine is victim",
+       "Trump referred to Putin as 'my friend' at APEC summit"
+      ],
+      "tilt": {
+       "Trump administration": 0,
+       "Ukraine": -1.6,
+       "Russia": 0,
+       "Democratic Party": 0,
+       "Republican Party": 0
+      },
+      "tilt_rel": {
+       "Trump administration": 0.72,
+       "Ukraine": -1.68,
+       "Russia": 0.32,
+       "Democratic Party": 0.32,
+       "Republican Party": 0.32
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Trump",
+      "role": "US President",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "BBC",
+       "NBC News",
+       "The Globe and Mail",
+       "VOCM"
+      ]
+     },
+     {
+      "name": "Zelensky",
+      "role": "Ukrainian President",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "BBC",
+       "NBC News",
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "name": "Wall Street Journal",
+      "role": "news outlet first reporting plan",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "BBC",
+       "NBC News"
+      ]
+     },
+     {
+      "name": "Truth Social",
+      "role": "Trump's social media platform",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "BBC",
+       "NBC News"
+      ]
+     },
+     {
+      "name": "Pentagon official",
+      "role": "source who provided memo",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "NBC News"
+      ]
+     },
+     {
+      "name": "Pentagon",
+      "role": "defense department",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CTV News",
+       "BBC"
+      ]
+     }
+    ],
+    "unheard": [
+     "Russia",
+     "Democratic Party"
+    ],
+    "leads": [
+     {
+      "lead": "Hegseth prepared draft memo to halt Ukraine support and withdraw troops from Europe",
+      "outlets": [
+       "CBC News",
+       "CTV News",
+       "BBC"
+      ]
+     },
+     {
+      "lead": "Trump threatened to end aid and pull troops from multiple regions if shutdown occurs",
+      "outlets": [
+       "NBC News",
+       "VOCM"
+      ]
+     },
+     {
+      "lead": "Zelensky urged pressure on Russia in response",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Zelensky urged pressure on Russia in response",
+      "lacking": "CBC News",
+      "carried_by": [
+       "BBC",
+       "NBC News",
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "Trump requested $1.5 trillion for Defense Department in 2027",
+      "lacking": "BBC",
+      "carried_by": [
+       "CBC News",
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Congress approved $901 billion for Defense Department for 2026",
+      "lacking": "BBC",
+      "carried_by": [
+       "CBC News",
+       "NBC News"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Hegseth prepared draft memo to halt Ukraine support and withdraw troops from Europe",
+     "lead_agree": 3,
+     "lead_of": 6,
+     "shared": 13,
+     "left_out": [
+      "Trump requested $1.5 trillion for Defense Department in 2027",
+      "Congress approved $901 billion for Defense Department for 2026",
+      "Government funding runs out after midnight Friday",
+      "Memo says moves needed due to insufficient funding for Joint Force",
+      "WSJ first reported the contingency plan",
+      "US has around 80,000 military personnel in Europe",
+      "Democrats will take control of both chambers of Congress in January",
+      "Zelensky said pressure does not work, Russia is aggressor, Ukraine is victim",
+      "Trump referred to Putin as 'my friend' at APEC summit"
+     ],
+     "tilt": {
+      "Trump administration": -0.6,
+      "Ukraine": -0.6,
+      "Russia": 0,
+      "Democratic Party": 0,
+      "Republican Party": 0
+     },
+     "tilt_rel": {
+      "Trump administration": -0.4,
+      "Ukraine": -0.4,
+      "Russia": 0.27,
+      "Democratic Party": 0.27,
+      "Republican Party": 0.27
+     }
+    },
+    "only": [
+     {
+      "fact": "Plan would halt intelligence sharing and logistics/munitions support to Ukraine",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Trump has not signed new Ukraine aid legislation since returning to presidency",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ukraine relies on Biden-era funding allocations",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Trump administration arrangement has NATO allies buy US weapons for Ukraine",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Shutdown would be fourth since Trump returned, sixth across both terms",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Previous shutdowns ran about 160 days, longest under any US president",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Republican Rep. Brian Fitzpatrick condemned the threats from Trump administration",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hegseth faced hastily arranged impeachment attempt last month",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "US government plane travelled to Russia twice in three days",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NATO chief Rutte expressed trust in American administration",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Democrats want to restrict future funding on Iran war",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Trump applying pressure on members who want to maintain Ukraine aid",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Trump led country through three longest government shutdowns in US history",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "US has not acknowledged having troops in Ukraine, only advisers",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Trump administration working to draw down troops in Europe region",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "NBC News has not seen the document and could not independently verify it",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Trump administration has used draft memos as pressure tactic before",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Congress made $196 billion available for Ukraine-related military spending since Feb 2022",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "$164 billion from five pieces of legislation, last passed April 2024",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "NATO and Ukrainian officials declined to comment on Trump's threats",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "More than 170,000 US troops deployed overseas as of October",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Ukrainian citizens expressed frustration at Trump's statements",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Zelensky thanked UK, Netherlands, Norway for support to Ukraine",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Zelensky said he does not consider Trump a friend",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Trump's envoys Witkoff and Kushner have repeatedly praised Putin",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "UK announced significant package of Storm Shadow missiles for Ukraine",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Netherlands contributed 350 million euros to Ukraine weapons program",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Norway allocated more than $8.5 billion in assistance to Ukraine",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Russian campaign in Ukraine intensifying, Kyiv running low on air defenses",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Kremlin pummeling Ukrainian infrastructure including bridges and energy targets",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Trump blamed Democrats for potential shutdown",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Senate bill needs 60 votes, Republican majority is wafer thin",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "US Defense Department seeking roughly $48 billion in supplemental funding",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Memo directed US European Command to begin redeployment of some troops",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Trump has power as president to direct withdrawal of US troops",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Unclear whether redeployment could violate agreements with other countries",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Zelensky said US troops in Europe are signal Russia can't occupy territory",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Pentagon leaders outlined 'NATO 3.0' vision earlier this year",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Trump threatened to cut aid to people who entered country illegally",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Zelensky suggested Trump team fell for Putin's 'bad acting'",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Trump met with Putin in China last month",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "US-registered aircraft travelled to Russia around a dozen times since 2022",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "VOCM reported Trump warned military support for Ukraine could be suspended",
+      "outlets": [
+       "VOCM"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Trump administration",
+     "Ukraine",
+     "Russia",
+     "US Congress Democrats",
+     "US Congress Republicans"
+    ],
+    "field_tilt": {
+     "Trump administration": -0.23,
+     "Democratic Party": 0.13,
+     "Russia": 0.13,
+     "Ukraine": -0.2,
+     "Republican Party": 0.13
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Far-right AfD wins German state election for first time since WWII",
+   "summary": "Ulrich Siegmund of the Alternative for Germany party was elected premier of Saxony-Anhalt, marking the first time since World War II that a far-right candidate will lead a German state. The AfD, designated a right-wing extremist organization by Germany's intelligence services, broke the traditional firewall isolating the party from power.",
+   "articles": [
+    {
+     "outlet": "NBC News",
+     "author": "",
+     "title": "German state elects far-right candidate for first time since WWII",
+     "link": "https://www.nbcnews.com/video/german-state-elects-far-right-candidate-for-first-time-since-wwii-274905157759",
+     "angle": "Outlines the firewall policy and how it was breached.",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796774184548_now_hallie_germany_far_right_261208_S3_1920x1080-ixv7zd.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "German state elects far-right candidate",
+      "claims": [],
+      "loaded": [
+       "far-right"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "First time since WWII a far-right candidate leads a German state",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "AfD designated right-wing extremist by Germany's intelligence services",
+       "AfD broke the traditional firewall isolating it from power",
+       "Siegmund, 36, led AfD to strongest showing in 13-year history",
+       "AfD won 39 seats in 83-member Saxony-Anhalt parliament",
+       "Siegmund lost first ballot by one vote, won second with 44",
+       "Five lawmakers from other parties defected to vote for Siegmund",
+       "Vote was by secret ballot",
+       "Win is a blow to Chancellor Merz and his unpopular government",
+       "AfD is anti-immigration party",
+       "Governor controls policing, schools, deportation enforcement priorities",
+       "AfD strongest in formerly communist, less prosperous east",
+       "AfD branches in several eastern states designated 'proven right-wing extremist'",
+       "AfD objects to extremist designations and rejects Nazi association",
+       "AfD came second in last federal election, biggest opposition party",
+       "Over 2,000 people protested outside state parliament in Magdeburg"
+      ],
+      "tilt": {
+       "Alternative for Germany": -5.25,
+       "Christian Democratic Union": 0,
+       "Federal Office for the Protection of the Constitution": 2.89,
+       "Government of Germany": 2.75
+      },
+      "tilt_rel": {
+       "Alternative for Germany": -4.45,
+       "Christian Democratic Union": 0.55,
+       "Federal Office for the Protection of the Constitution": 1.35,
+       "Government of Germany": 2.55
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "NBC News",
+     "author": "The Associated Press",
+     "title": "What to know about the Alternative for Germany and how it broke the firewall against the far right",
+     "link": "https://www.nbcnews.com/world/europe/what-alternative-germany-broke-firewall-far-right-rcna613471",
+     "angle": "Background on the AfD party and its history.",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261208-urlich-siegmund-germany-mn-0745-eebccd.jpg",
+     "image_credit": "Markus Schreiber",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "AfD broke firewall, first far-right state government",
+      "claims": [
+       "Firewall broke after more than 80 years",
+       "Merkel's 2015 migrant decision supercharged AfD",
+       "AfD harnesses discontent on migration, fossil fuels, pandemic, Ukraine",
+       "Merz brought nonbinding motion approved with AfD votes",
+       "Win deals another blow to Merz and his unpopular government"
+      ],
+      "loaded": [
+       "unpopular national government",
+       "became more radical",
+       "supercharged",
+       "crumbling"
+      ],
+      "sources": [
+       {
+        "name": "Germany's domestic intelligence agency",
+        "primary": true,
+        "side": 3,
+        "role": "domestic intelligence agency",
+        "stake": "authority"
+       },
+       {
+        "name": "AfD",
+        "primary": true,
+        "side": 1,
+        "role": "political party",
+        "stake": "party"
+       },
+       {
+        "name": "Friedrich Merz",
+        "primary": true,
+        "side": 4,
+        "role": "German chancellor",
+        "stake": "party"
+       },
+       {
+        "name": "Elon Musk",
+        "primary": true,
+        "side": 1,
+        "role": "tech billionaire",
+        "stake": "other"
+       },
+       {
+        "name": "JD Vance",
+        "primary": true,
+        "side": 1,
+        "role": "U.S. vice president",
+        "stake": "other"
+       },
+       {
+        "name": "Viktor Orbán",
+        "primary": true,
+        "side": 1,
+        "role": "former Hungarian PM",
+        "stake": "other"
+       },
+       {
+        "name": "Angela Merkel",
+        "primary": true,
+        "side": 2,
+        "role": "former German chancellor",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 4,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Alternative for Germany (AfD)",
+       "German mainstream parties / firewall coalition",
+       "German intelligence services",
+       "Chancellor Merz's national government"
+      ],
+      "lead_with": "AfD broke the traditional firewall isolating it from power",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "Over 2,000 people protested outside state parliament in Magdeburg"
+      ],
+      "tilt": {
+       "Alternative for Germany": 4.5,
+       "Christian Democratic Union": -2.5,
+       "Federal Office for the Protection of the Constitution": 0,
+       "Government of Germany": -1.5
+      },
+      "tilt_rel": {
+       "Alternative for Germany": 7.25,
+       "Christian Democratic Union": -2.15,
+       "Federal Office for the Protection of the Constitution": -2.55,
+       "Government of Germany": -2.55
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "NBC News",
+     "author": "",
+     "title": "‘We need to talk to one another’: Far-right leader reacts to German state win",
+     "link": "https://www.nbcnews.com/video/far-right-leader-elected-in-a-german-state-for-first-time-since-world-war-ii-274892357548",
+     "angle": "Siegmund's reaction after being sworn in.",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/f_tov_lon_germanyafd_261208.Still001-azbj7k.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Far-right leader reacts to German state win",
+      "claims": [],
+      "loaded": [
+       "far-right"
+      ],
+      "sources": [
+       {
+        "name": "Far-right leader (unnamed)",
+        "primary": true,
+        "side": 1,
+        "role": "far-right leader",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Alternative for Germany (AfD)"
+      ],
+      "lead_with": "Far-right leader said 'We need to talk to one another'",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "First time since WWII a far-right candidate leads a German state",
+       "AfD designated right-wing extremist by Germany's intelligence services",
+       "AfD broke the traditional firewall isolating it from power",
+       "Siegmund, 36, led AfD to strongest showing in 13-year history",
+       "AfD won 39 seats in 83-member Saxony-Anhalt parliament",
+       "Siegmund lost first ballot by one vote, won second with 44",
+       "Five lawmakers from other parties defected to vote for Siegmund",
+       "Vote was by secret ballot",
+       "Win is a blow to Chancellor Merz and his unpopular government",
+       "AfD is anti-immigration party",
+       "Governor controls policing, schools, deportation enforcement priorities",
+       "AfD strongest in formerly communist, less prosperous east",
+       "AfD branches in several eastern states designated 'proven right-wing extremist'",
+       "AfD objects to extremist designations and rejects Nazi association",
+       "AfD came second in last federal election, biggest opposition party",
+       "Over 2,000 people protested outside state parliament in Magdeburg"
+      ],
+      "tilt": {
+       "Alternative for Germany": -5.25,
+       "Christian Democratic Union": 0,
+       "Federal Office for the Protection of the Constitution": 2.89,
+       "Government of Germany": 2.75
+      },
+      "tilt_rel": {
+       "Alternative for Germany": -4.45,
+       "Christian Democratic Union": 0.55,
+       "Federal Office for the Protection of the Constitution": 1.35,
+       "Government of Germany": 2.55
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Germany’s far-right party AfD wins state election – a first since WWII",
+     "link": "https://globalnews.ca/news/12183494/germany-far-right-afd-election/",
+     "angle": "Straight reporting on the regional vote results.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/germany-afd-election.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "AfD wins German state election, first since WWII",
+      "claims": [
+       "Win is latest defeat for Merz and his unpopular government",
+       "Merz's governing coalition appears weakened after state defeats",
+       "Voters left with impression of persistent, unproductive squabbling",
+       "Government faces sluggish economy, pension and healthcare reform challenges"
+      ],
+      "loaded": [
+       "unpopular national government",
+       "vehemently rejects",
+       "creaking pension system",
+       "left reeling",
+       "chronically sluggish",
+       "potentially painful overhauls"
+      ],
+      "sources": [
+       {
+        "name": "German domestic intelligence agency",
+        "primary": true,
+        "side": 3,
+        "role": "domestic intelligence agency",
+        "stake": "authority"
+       },
+       {
+        "name": "AfD",
+        "primary": true,
+        "side": 1,
+        "role": "political party",
+        "stake": "party"
+       },
+       {
+        "name": "Ulrich Siegmund",
+        "primary": true,
+        "side": 1,
+        "role": "AfD state leader",
+        "stake": "party"
+       },
+       {
+        "name": "Friedrich Merz",
+        "primary": true,
+        "side": 4,
+        "role": "German chancellor",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Alternative for Germany (AfD)",
+       "German intelligence services",
+       "Chancellor Merz's national government"
+      ],
+      "lead_with": "First time since WWII a far-right candidate leads a German state",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 6,
+      "left_out": [],
+      "tilt": {
+       "Alternative for Germany": 4.5,
+       "Christian Democratic Union": -0.5,
+       "Federal Office for the Protection of the Constitution": 0.64,
+       "Government of Germany": -4.5
+      },
+      "tilt_rel": {
+       "Alternative for Germany": 7.25,
+       "Christian Democratic Union": 0.25,
+       "Federal Office for the Protection of the Constitution": -1.35,
+       "Government of Germany": -6.15
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "A far-right party will lead a German state for the first time since the Nazi era",
+     "link": "https://www.ctvnews.ca/world/article/a-far-right-party-will-lead-a-german-state-for-first-time-since-nazi-era-after-afd-candidate-wins-vote-for-governor/",
+     "angle": "Brief Associated Press summary of the result.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JL352CJDSJBFJN6YL5FHAI5V5Y.jpg?auth=7845bed9364c00b9cb50f4e691c8a8b75e85de5570fe5f823a9759d3adebeb46&smart=true&width=6732&height=4488",
+     "image_credit": "Markus Schreiber",
+     "coverage": {
+      "kind": "news",
+      "lead": "Far-right party to lead German state first time since Nazi era",
+      "claims": [],
+      "loaded": [
+       "far-right"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "First time since WWII a far-right candidate leads a German state",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "AfD designated right-wing extremist by Germany's intelligence services",
+       "AfD broke the traditional firewall isolating it from power",
+       "Siegmund, 36, led AfD to strongest showing in 13-year history",
+       "AfD won 39 seats in 83-member Saxony-Anhalt parliament",
+       "Siegmund lost first ballot by one vote, won second with 44",
+       "Five lawmakers from other parties defected to vote for Siegmund",
+       "Vote was by secret ballot",
+       "Win is a blow to Chancellor Merz and his unpopular government",
+       "AfD is anti-immigration party",
+       "Governor controls policing, schools, deportation enforcement priorities",
+       "AfD strongest in formerly communist, less prosperous east",
+       "AfD branches in several eastern states designated 'proven right-wing extremist'",
+       "AfD objects to extremist designations and rejects Nazi association",
+       "AfD came second in last federal election, biggest opposition party",
+       "Over 2,000 people protested outside state parliament in Magdeburg"
+      ],
+      "tilt": {
+       "Alternative for Germany": -5.25,
+       "Christian Democratic Union": 0,
+       "Federal Office for the Protection of the Constitution": 2.89,
+       "Government of Germany": 2.75
+      },
+      "tilt_rel": {
+       "Alternative for Germany": -4.45,
+       "Christian Democratic Union": 0.55,
+       "Federal Office for the Protection of the Constitution": 1.35,
+       "Government of Germany": 2.55
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "En Allemagne, l’extrême droite à la tête d’une région",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18137/allemagne-elections-land-extreme-droite",
+     "angle": "French-language coverage of the election.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ulrich-siegmund-saxe-anhalt.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Far-right leads German region for first time",
+      "claims": [],
+      "loaded": [
+       "extrême droite",
+       "Victoire historique"
+      ],
+      "sources": [
+       {
+        "name": "Alice Weidel",
+        "primary": true,
+        "side": 1,
+        "role": "AfD national leader",
+        "stake": "party"
+       },
+       {
+        "name": "Ulrich Siegmund",
+        "primary": true,
+        "side": 1,
+        "role": "AfD state leader",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Alternative for Germany (AfD)"
+      ],
+      "lead_with": "First time since WWII a far-right candidate leads a German state",
+      "lead_agree": 3,
+      "lead_of": 5,
+      "shared": 16,
+      "left_out": [
+       "AfD designated right-wing extremist by Germany's intelligence services",
+       "AfD broke the traditional firewall isolating it from power",
+       "Siegmund, 36, led AfD to strongest showing in 13-year history",
+       "Win is a blow to Chancellor Merz and his unpopular government",
+       "AfD is anti-immigration party",
+       "Governor controls policing, schools, deportation enforcement priorities",
+       "AfD strongest in formerly communist, less prosperous east",
+       "AfD branches in several eastern states designated 'proven right-wing extremist'",
+       "AfD objects to extremist designations and rejects Nazi association",
+       "AfD came second in last federal election, biggest opposition party"
+      ],
+      "tilt": {
+       "Alternative for Germany": -2.5,
+       "Christian Democratic Union": -0.5,
+       "Federal Office for the Protection of the Constitution": 1.64,
+       "Government of Germany": 1.5
+      },
+      "tilt_rel": {
+       "Alternative for Germany": -1.15,
+       "Christian Democratic Union": 0.25,
+       "Federal Office for the Protection of the Constitution": -0.15,
+       "Government of Germany": 1.05
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "AfD",
+      "role": "political party",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "NBC News",
+       "Global News"
+      ]
+     },
+     {
+      "name": "Friedrich Merz",
+      "role": "German chancellor",
+      "stake": "party",
+      "side": 4,
+      "outlets": [
+       "NBC News",
+       "Global News"
+      ]
+     },
+     {
+      "name": "Ulrich Siegmund",
+      "role": "AfD state leader",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Germany's domestic intelligence agency",
+      "role": "domestic intelligence agency",
+      "stake": "authority",
+      "side": 3,
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "name": "Elon Musk",
+      "role": "tech billionaire",
+      "stake": "other",
+      "side": 1,
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "name": "JD Vance",
+      "role": "U.S. vice president",
+      "stake": "other",
+      "side": 1,
+      "outlets": [
+       "NBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "First time since WWII a far-right candidate leads a German state",
+      "outlets": [
+       "NBC News",
+       "Global News",
+       "CTV News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "lead": "AfD broke the traditional firewall isolating it from power",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "lead": "Far-right leader said 'We need to talk to one another'",
+      "outlets": [
+       "NBC News"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "First time since WWII a far-right candidate leads a German state",
+      "lacking": "NBC News",
+      "carried_by": [
+       "NBC News",
+       "NBC News",
+       "Global News",
+       "CTV News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "AfD broke the traditional firewall isolating it from power",
+      "lacking": "NBC News",
+      "carried_by": [
+       "NBC News",
+       "Global News"
+      ]
+     },
+     {
+      "fact": "AfD broke the traditional firewall isolating it from power",
+      "lacking": "NBC News",
+      "carried_by": [
+       "NBC News",
+       "Global News"
+      ]
+     }
+    ],
+    "read": {
+     "full": 5,
+     "of": 6
+    },
+    "digest": {
+     "claims": [
+      "AfD broke the traditional firewall isolating the party from power"
+     ],
+     "loaded": [
+      "far-right",
+      "broke the traditional firewall"
+     ],
+     "ours": [
+      {
+       "text": "AfD broke the traditional firewall isolating the party from power",
+       "holder": ""
+      }
+     ],
+     "lead_with": "First time since WWII a far-right candidate leads a German state",
+     "lead_agree": 4,
+     "lead_of": 6,
+     "shared": 17,
+     "left_out": [
+      "Siegmund, 36, led AfD to strongest showing in 13-year history",
+      "AfD won 39 seats in 83-member Saxony-Anhalt parliament",
+      "Siegmund lost first ballot by one vote, won second with 44",
+      "Five lawmakers from other parties defected to vote for Siegmund",
+      "Vote was by secret ballot",
+      "Win is a blow to Chancellor Merz and his unpopular government",
+      "AfD is anti-immigration party",
+      "Governor controls policing, schools, deportation enforcement priorities",
+      "AfD strongest in formerly communist, less prosperous east",
+      "AfD branches in several eastern states designated 'proven right-wing extremist'",
+      "AfD objects to extremist designations and rejects Nazi association",
+      "AfD came second in last federal election, biggest opposition party",
+      "Over 2,000 people protested outside state parliament in Magdeburg"
+     ],
+     "tilt": {
+      "Alternative for Germany": -4.25,
+      "Christian Democratic Union": 0,
+      "Federal Office for the Protection of the Constitution": 2.89,
+      "Government of Germany": 1.75
+     },
+     "tilt_rel": {
+      "Alternative for Germany": -2.71,
+      "Christian Democratic Union": 0.46,
+      "Federal Office for the Protection of the Constitution": 1.12,
+      "Government of Germany": 1.12
+     }
+    },
+    "only": [
+     {
+      "fact": "AfD founded in 2013, initially opposed eurozone bailouts",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Merkel's 2015 migrant decision supercharged AfD",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Elon Musk, JD Vance, Viktor Orbán have expressed support for AfD",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "AfD won 12.6% in 2017 national election, first parliament seats",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Merz brought nonbinding motion approved with AfD votes in 2025",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Merz insists he won't work with or govern with AfD",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Sizable protests followed parliamentary events involving AfD votes",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "Multiple lawmakers turned their backs to Siegmund at swearing-in",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Merz's coalition appears weakened after string of state election defeats",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "CDU led Saxony-Anhalt state for 24 years before AfD win",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Siegmund studied business management, formerly sold air fresheners",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Siegmund was briefly a CDU member before joining AfD",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Siegmund has been state lawmaker for 10 years, AfD group co-leader since 2022",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Siegmund built social media following as pandemic-restriction critic",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Siegmund listed 'deportation offensive' among top priorities",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Siegmund wants to withdraw Saxony-Anhalt from public broadcaster",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "AfD wants to legalize home schooling, ban rainbow flags in schools",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "AfD opposes taxpayer money to Ukraine, wants to lift Russia sanctions",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Siegmund said voters want 'the old, safe Germany back'",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "AfD previously won Thuringia state election but didn't govern",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Siegmund campaign motto was 'everything is possible'",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Far-right leader said 'We need to talk to one another'",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "fact": "AfD leads national polls at about 28%",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "AfD wants to close borders, increase deportations, end Ukraine military aid",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "AfD wants to reclaim powers from EU and rapprochement with Russia",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Alice Weidel called it 'historic day for Saxony-Anhalt and the republic'",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Siegmund wants citizen patrols alongside police, reduce Nazi past in history classes",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Siegmund wants refugee children in separate classes",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Green and Left lawmakers left room during swearing-in",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Dozens of AfD supporters also gathered at protests",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Merz's government faces sluggish economy and pension/healthcare reform challenges",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Alternative for Germany (AfD)",
+     "German mainstream parties / firewall coalition",
+     "German intelligence services",
+     "Chancellor Merz's national government"
+    ],
+    "field_tilt": {
+     "Alternative for Germany": -1.54,
+     "Christian Democratic Union": -0.58,
+     "Government of Germany": 0.62,
+     "Federal Office for the Protection of the Constitution": 1.83
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Governor-General calls allegations of Israeli war crimes 'very credible'",
+   "summary": "Governor-General Louise Arbour described allegations that Israel committed war crimes in Gaza as \"very credible\" during a conference in Jordan. The statement was noted as unusually pointed given her role as the King's representative.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Steven Chase",
+     "title": "Allegations that Israel committed war crimes ‘very credible,’ Governor-General says",
+     "link": "https://www.theglobeandmail.com/politics/article-governor-general-louise-arbour-allegations-war-crimes-israel/",
+     "angle": "Notes the significance of the Governor-General's role in making such a statement.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/WLHOIX4KSRGC3CECXUN2TZ6T6E.jpg?auth=edd3c8ff0cd725bbbd940ef15cfdcbd3cb6474d9619f27d04fc8dab09cf880a3&smart=true&width=3638&height=2425",
+     "image_credit": "EYAD BABA",
+     "coverage": {
+      "kind": "news",
+      "lead": "Arbour calls Israeli war crimes allegations credible.",
+      "claims": [
+       "Arbour's statement was unusually pointed given her role."
+      ],
+      "loaded": [
+       "unusually pointed"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Arbour called allegations of Israeli war crimes in Gaza \"very credible\".",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 8,
+      "left_out": [
+       "Arbour is a former UN war crimes prosecutor.",
+       "Arbour spoke to CBC reporter Sasa Petricic.",
+       "Arbour referenced UN reports on Gaza and Lebanon.",
+       "Arbour referenced allegations of genocide in Gaza.",
+       "Arbour said allegations need full investigation by credible sources."
+      ],
+      "tilt": {
+       "Government of Israel": 0.5,
+       "Office of the Governor General of Canada": -2.5,
+       "Philippe Lagassé": 1.5,
+       "Government of Canada": 0.64
+      },
+      "tilt_rel": {
+       "Government of Israel": 0.62,
+       "Office of the Governor General of Canada": -3.38,
+       "Philippe Lagassé": 1.62,
+       "Government of Canada": 1.12
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Canada s governor general calls allegations of war crimes in gaza credible",
+     "link": "https://www.thestar.com/politics/federal/canada-s-governor-general-calls-allegations-of-war-crimes-in-gaza-credible/article_e675f453-0509-4464-832a-a2ea6027d70b.html",
+     "angle": "Brief headline-only summary.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Arbour calls war crimes allegations credible; expert criticizes her.",
+      "claims": [],
+      "loaded": [
+       "waded into controversy",
+       "mushy middle",
+       "doubly out of line"
+      ],
+      "sources": [
+       {
+        "name": "Louise Arbour",
+        "primary": true,
+        "side": 2,
+        "role": "Governor-General of Canada",
+        "stake": "party"
+       },
+       {
+        "name": "Philippe Lagassé",
+        "primary": true,
+        "side": 3,
+        "role": "Carleton University professor",
+        "stake": "other"
+       },
+       {
+        "name": "CBC",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet that interviewed Arbour",
+        "stake": "other"
+       },
+       {
+        "name": "UN commission",
+        "primary": true,
+        "side": 0,
+        "role": "UN investigative body",
+        "stake": "authority"
+       },
+       {
+        "name": "International Court of Justice",
+        "primary": true,
+        "side": 0,
+        "role": "international court",
+        "stake": "authority"
+       },
+       {
+        "name": "Mary Simon",
+        "primary": true,
+        "side": 0,
+        "role": "former Governor-General",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 4,
+      "relies_on": [
+       "CBC News"
+      ],
+      "sides_named": [
+       "Governor-General Louise Arbour",
+       "Critics of Arbour's comments"
+      ],
+      "lead_with": "Arbour called allegations of Israeli war crimes in Gaza \"very credible\".",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "Government of Israel": 0,
+       "Office of the Governor General of Canada": 0,
+       "Philippe Lagassé": 1.0,
+       "Government of Canada": -0.86
+      },
+      "tilt_rel": {
+       "Government of Israel": -0.12,
+       "Office of the Governor General of Canada": 0.38,
+       "Philippe Lagassé": 0.88,
+       "Government of Canada": -1.12
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les allégations de crimes de guerre à Gaza sont « très plausibles », selon Louise Arbour",
+     "link": "https://ici.radio-canada.ca/article/info/2306040/crimes-guerre-gaza-louise-arbour",
+     "angle": "French-language coverage from the conference in Jordan.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/canadas-gov-gen-louise-arbour.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Arbour calls war crimes allegations very plausible.",
+      "claims": [],
+      "loaded": [
+       "interminable conflict",
+       "flagrant contempt"
+      ],
+      "sources": [
+       {
+        "name": "Louise Arbour",
+        "primary": true,
+        "side": 2,
+        "role": "Governor-General of Canada",
+        "stake": "party"
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet that interviewed Arbour",
+        "stake": "other"
+       },
+       {
+        "name": "UN commission",
+        "primary": true,
+        "side": 0,
+        "role": "UN investigative body",
+        "stake": "authority"
+       },
+       {
+        "name": "Gaza Ministry of Health",
+        "primary": true,
+        "side": 2,
+        "role": "Gaza health authority",
+        "stake": "affected"
+       },
+       {
+        "name": "International Committee of the Red Cross",
+        "primary": true,
+        "side": 0,
+        "role": "humanitarian organization",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [
+       "CBC News"
+      ],
+      "sides_named": [
+       "Governor-General Louise Arbour"
+      ],
+      "lead_with": "Arbour called allegations of Israeli war crimes in Gaza \"very credible\".",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 4,
+      "left_out": [
+       "Statement was unusually pointed given her role."
+      ],
+      "tilt": {
+       "Government of Israel": 0,
+       "Office of the Governor General of Canada": 1.75,
+       "Philippe Lagassé": -1.25,
+       "Government of Canada": 0
+      },
+      "tilt_rel": {
+       "Government of Israel": -0.5,
+       "Office of the Governor General of Canada": 3.0,
+       "Philippe Lagassé": -2.5,
+       "Government of Canada": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Louise Arbour",
+      "role": "Governor-General of Canada",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Toronto Star",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "UN commission",
+      "role": "UN investigative body",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Toronto Star",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Philippe Lagassé",
+      "role": "Carleton University professor",
+      "stake": "other",
+      "side": 3,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "International Court of Justice",
+      "role": "international court",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Mary Simon",
+      "role": "former Governor-General",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Gaza Ministry of Health",
+      "role": "Gaza health authority",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [
+     "Government of Israel",
+     "Government of Canada"
+    ],
+    "leads": [],
+    "missing": [
+     {
+      "fact": "Statement was unusually pointed given her role.",
+      "lacking": "Radio-Canada",
+      "carried_by": [
+       "The Globe and Mail",
+       "Toronto Star"
+      ]
+     }
+    ],
+    "read": {
+     "full": 2,
+     "of": 3
+    },
+    "digest": {
+     "claims": [
+      "Statement was unusually pointed given her role as King's representative."
+     ],
+     "loaded": [
+      "unusually pointed"
+     ],
+     "ours": [
+      {
+       "text": "Statement was unusually pointed given her role as King's representative.",
+       "holder": ""
+      }
+     ],
+     "lead_with": "Arbour called allegations of Israeli war crimes in Gaza \"very credible\".",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 9,
+     "left_out": [
+      "Arbour is a former UN war crimes prosecutor.",
+      "Arbour spoke to CBC reporter Sasa Petricic.",
+      "Arbour referenced UN reports on Gaza and Lebanon.",
+      "Arbour referenced allegations of genocide in Gaza.",
+      "Arbour said allegations need full investigation by credible sources."
+     ],
+     "tilt": {
+      "Government of Israel": 0.5,
+      "Office of the Governor General of Canada": -2.5,
+      "Philippe Lagassé": 1.5,
+      "Government of Canada": 0.64
+     },
+     "tilt_rel": {
+      "Government of Israel": 0.42,
+      "Office of the Governor General of Canada": -2.25,
+      "Philippe Lagassé": 1.08,
+      "Government of Canada": 0.75
+     }
+    },
+    "only": [
+     {
+      "fact": "Lagassé criticized Arbour in a Substack post.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Lagassé said Arbour overstepped bounds of her office.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Lagassé said governor general acts on PM's advice.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Lagassé said Arbour is sowing confusion about government position.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Carney and Trudeau criticized Israel but stopped short of calling allegations credible.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "NDP insists Israel's acts were genocidal; Conservatives reject genocide accusation.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Israel categorically denies war crimes allegations, calls response self-defence.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "About 1,200 killed in Israel on Oct. 7, 2023; 251 taken hostage.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "About 74,800 Palestinians killed in Gaza per Gaza health ministry.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Arbour decried contempt for international humanitarian law.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Conference had representatives from 130+ countries and ICRC.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Israel, the US, and Russia were absent from the conference.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Arbour previously served as UN High Commissioner for Human Rights and Supreme Court judge.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Israel",
+     "Governor-General Louise Arbour",
+     "Critics of Arbour's comments",
+     "Government of Canada"
+    ],
+    "field_tilt": {
+     "Government of Israel": 0.17,
+     "Office of the Governor General of Canada": -0.25,
+     "Government of Canada": -0.07,
+     "Philippe Lagassé": 0.42
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "India seeks $100-billion Canada investment pledge in trade deal, envoy says",
+   "summary": "India wants Canada to commit to a long-term investment package potentially worth more than $100 billion in exchange for greater access to its agriculture market under a trade deal the two countries aim to conclude this week, India's high commissioner to Canada told Reuters. India's high commissioner also expressed hope that Prime Minister Mark Carney would attend a Toronto rally for Narendra Modi.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Reuters Staff",
+     "title": "India seeks Canada investment pledge in return for market access in trade deal, envoy says: Reuters exclusive",
+     "link": "https://www.ctvnews.ca/politics/article/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says-reuters-exclusive/",
+     "angle": "Details the investment demand and trade deal timeline.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/RVZQTG4IHBSQS6BMUSLCJWN3E4.jpg?auth=f2922c9a5054cb30eb8280f0d4fdf9a96eab65649b1b40d6ede9495b07af0e98&smart=true&width=1400&height=930",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "India's investment demand in trade negotiations",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "India's high commissioner to Canada",
+        "primary": true,
+        "side": 1,
+        "role": "India's high commissioner to Canada",
+        "stake": "party"
+       },
+       {
+        "name": "Reuters",
+        "primary": false,
+        "side": 0,
+        "role": "news agency",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Government of India"
+      ],
+      "lead_with": "India wants Canada to commit to a long-term investment package potentially worth more than $100 billion.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of India": 1.33,
+       "Government of Canada": -0.53,
+       "Coalition of Sikh, Muslim, and human rights advocacy groups": -0.67
+      },
+      "tilt_rel": {
+       "Government of India": 1.33,
+       "Government of Canada": -1.67,
+       "Coalition of Sikh, Muslim, and human rights advocacy groups": 0.33
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Will mark carney attend a toronto rally for narendra modi india s high commissioner hopes so",
+     "link": "https://www.thestar.com/politics/federal/will-mark-carney-attend-a-toronto-rally-for-narendra-modi-india-s-high-commissioner-hopes-so/article_053de8b1-cbb9-406c-aa51-a87936f8fa04.html",
+     "angle": "Covers the high commissioner's comments on a Toronto rally for Modi.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "India's high commissioner hopes Carney attends Modi rally",
+      "claims": [
+       "Critics argue the PM should stay away while concerns remain about India's links to violent crime.",
+       "Trudeau announced in 2023 that security officials found 'credible' ties between Indian agents and Nijjar's killing."
+      ],
+      "loaded": [
+       "gunned down",
+       "rapprochement"
+      ],
+      "sources": [
+       {
+        "name": "Dinesh Patnaik",
+        "primary": true,
+        "side": 1,
+        "role": "India's high commissioner to Canada",
+        "stake": "party"
+       },
+       {
+        "name": "Government of Canada",
+        "primary": true,
+        "side": 2,
+        "role": "federal government",
+        "stake": "party"
+       },
+       {
+        "name": "RCMP",
+        "primary": true,
+        "side": 2,
+        "role": "police service",
+        "stake": "authority"
+       },
+       {
+        "name": "CSIS",
+        "primary": true,
+        "side": 2,
+        "role": "intelligence service",
+        "stake": "authority"
+       },
+       {
+        "name": "U.S. Federal Bureau of Investigation",
+        "primary": true,
+        "side": 0,
+        "role": "U.S. law enforcement agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Prime Minister's Office",
+        "primary": true,
+        "side": 2,
+        "role": "PM's office",
+        "stake": "party"
+       },
+       {
+        "name": "A government official",
+        "primary": false,
+        "side": 2,
+        "role": "government official",
+        "stake": "party"
+       },
+       {
+        "name": "60 organizations (Sikh, Muslim, human rights groups)",
+        "primary": true,
+        "side": 3,
+        "role": "advocacy coalition",
+        "stake": "party"
+       },
+       {
+        "name": "Justin Trudeau",
+        "primary": true,
+        "side": 2,
+        "role": "former prime minister",
+        "stake": "party"
+       },
+       {
+        "name": "Amneet Singh",
+        "primary": true,
+        "side": 3,
+        "role": "former NDP leader's adviser",
+        "stake": "party"
+       },
+       {
+        "name": "Jagmeet Singh",
+        "primary": true,
+        "side": 3,
+        "role": "former NDP leader",
+        "stake": "party"
+       },
+       {
+        "name": "Statistics Canada (2021 census)",
+        "primary": true,
+        "side": 0,
+        "role": "statistics agency",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Government of India",
+       "Government of Canada",
+       "Sikh and human rights advocacy groups"
+      ],
+      "lead_with": "Patnaik hopes Carney attends Friday's rally as a 'signal of support.'",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of India": 0,
+       "Government of Canada": 1.14,
+       "Coalition of Sikh, Muslim, and human rights advocacy groups": -1.0
+      },
+      "tilt_rel": {
+       "Government of India": -1.33,
+       "Government of Canada": 1.67,
+       "Coalition of Sikh, Muslim, and human rights advocacy groups": -0.33
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "India's high commissioner to Canada",
+      "role": "India's high commissioner to Canada",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "name": "Dinesh Patnaik",
+      "role": "India's high commissioner to Canada",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Government of Canada",
+      "role": "federal government",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "RCMP",
+      "role": "police service",
+      "stake": "authority",
+      "side": 2,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "CSIS",
+      "role": "intelligence service",
+      "stake": "authority",
+      "side": 2,
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "U.S. Federal Bureau of Investigation",
+      "role": "U.S. law enforcement agency",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Toronto Star"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "India wants Canada to commit to a long-term investment package potentially worth more than $100 billion.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "lead": "Patnaik hopes Carney attends Friday's rally as a 'signal of support.'",
+      "outlets": [
+       "Toronto Star"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "India wants Canada to commit to a long-term investment package potentially worth more than $100 billion.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Government of India": 1.33,
+      "Government of Canada": -0.53,
+      "Coalition of Sikh, Muslim, and human rights advocacy groups": -0.67
+     },
+     "tilt_rel": {
+      "Government of India": 0.67,
+      "Government of Canada": -0.83,
+      "Coalition of Sikh, Muslim, and human rights advocacy groups": 0.16
+     }
+    },
+    "only": [
+     {
+      "fact": "India wants Canada to commit to a long-term investment package potentially worth more than $100 billion.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "India offers greater access to its agriculture market in exchange for the investment commitment.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The two countries aim to conclude a trade deal this week.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "India's high commissioner to Canada made the disclosure.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Reuters obtained the information as an exclusive.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "India's high commissioner is Dinesh Patnaik.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Patnaik hopes Carney attends Friday's rally as a 'signal of support.'",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Patnaik rejected allegations from the federal government, RCMP, and CSIS.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Allegations include India linked to murder, extortion, transnational repression, and foreign interference in Canada.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Patnaik called the allegations a 'mistake' and said Ottawa is moving beyond them.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Modi's two-day visit is expected to include a trade deal, military collaboration, and security co-operation announcements.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Neither the high commission nor the PM's Office confirmed details of Modi's visit.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Modi is slated to host a rally with more than 30,000 people at Rogers Centre in Toronto on Friday.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Modi will travel to Ottawa to meet Carney and government officials on Saturday.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Carney and his office declined to say whether he will attend the rally.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "A government official said Foreign Affairs Minister Anita Anand is not expected to attend.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Almost 900,000 Canadian immigrants were born in India as of the 2021 census.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Modi's visit is expected to draw protests from Sikh leaders and other activists.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "60 organizations released a joint letter to Carney demanding a public inquiry into Indian government activities in Canada.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Trudeau announced in 2023 that security officials found 'credible' ties between Indian agents and Nijjar's killing.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Nijjar, a Khalistan-separatist Sikh activist, was gunned down outside a gurdwara in Surrey, B.C.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Four Indian nationals have been accused of murder and conspiracy in Nijjar's killing.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "The FBI said one accused, Satinderjeet Singh (Goldy Brar), was linked to the Bishnoi Gang.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Canada listed the Bishnoi Gang as a terrorist group in 2025.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "RCMP alleged in 2024 that the government of India was linked to 'serious criminal activity' including murder and extortion.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "CSIS named India as one of the 'main perpetrators' of foreign political interference in Canada.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Amneet Singh, former adviser to NDP leader Jagmeet Singh, recalled Singh was placed under armed security.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Jagmeet Singh told reporters the RCMP didn't identify who was behind the death threat but 'the implication was a foreign government.'",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Amneet Singh called Carney attending a Modi rally a 'humiliation ritual' and 'the ultimate betrayal.'",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Patnaik said Carney's presence would underscore a relationship 'unimaginable' a short time ago.",
+      "outlets": [
+       "Toronto Star"
+      ]
+     },
+     {
+      "fact": "Patnaik said attending a community function 'shows democracy at its best.'",
+      "outlets": [
+       "Toronto Star"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government of India",
+     "Government of Canada",
+     "Sikh and human rights advocacy groups"
+    ],
+    "field_tilt": {
+     "Coalition of Sikh, Muslim, and human rights advocacy groups": -0.83,
+     "Government of India": 0.67,
+     "Government of Canada": 0.3
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Canadian suspected of spying for NATO to remain in jail in Belgium",
+   "summary": "Biwei Zhang, a 33-year-old computer scientist accused of spying on NATO military headquarters, will remain in prison pending trial after a Belgian court ruled on a prosecutor's appeal. A different court had two weeks earlier decided she could be released under electronic monitoring.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Canadian suspect in Belgian spy case to remain behind bars after prosecutor's appeal",
+     "link": "https://www.ctvnews.ca/canada/article/canadian-suspect-in-belgian-spy-case-to-remain-behind-bars-after-prosecutors-appeal/",
+     "angle": "Brief summary of the appeal ruling.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/P2O4FYYAOJTNVK6VJVFUZG5X7M.jpg?auth=2fd43839d2ec4fe427d544dfa25dd676345def5d85e55d153002cacf19f93d35&smart=true&width=1400&height=1014",
+     "image_credit": "Adrian Wyld",
+     "coverage": {
+      "kind": "news",
+      "lead": "Canadian suspect to remain behind bars after appeal",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Zhang will remain in prison pending trial after Belgian court ruled on appeal",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 4,
+      "left_out": [
+       "Zhang interned at NATO's SHAPE headquarters in Mons, Belgium",
+       "Zhang previously worked for Statistics Canada and Canadian Space Agency"
+      ],
+      "tilt": {
+       "Belgian Federal Prosecutor's Office": 0.81,
+       "Biwei Zhang": 0,
+       "Government of China": 0
+      },
+      "tilt_rel": {
+       "Belgian Federal Prosecutor's Office": -0.16,
+       "Biwei Zhang": 0.34,
+       "Government of China": -0.17
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Aloysius Wong",
+     "title": "NATO spy suspect to remain behind bars pending trial after Belgian prosecutor appeal",
+     "link": "https://www.cbc.ca/news/canada/canadian-nato-intern-spy-suspect-remaining-in-custody-9.7452888?cmp=rss",
+     "angle": "Provides Zhang's background and details of the earlier release decision.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ea6d493d-fb81-4962-a53a-9668ac5792c2,1787068622460/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "NATO spy suspect to remain behind bars pending trial",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Belgian federal prosecutor's office",
+        "primary": true,
+        "side": 1,
+        "role": "federal prosecutor's office",
+        "stake": "party"
+       },
+       {
+        "name": "CBC News sources",
+        "primary": false,
+        "side": 0,
+        "role": "unnamed sources",
+        "stake": "other"
+       },
+       {
+        "name": "Chinese embassy in Canada",
+        "primary": true,
+        "side": 3,
+        "role": "Chinese diplomatic mission",
+        "stake": "party"
+       },
+       {
+        "name": "Frank Verbruggen",
+        "primary": true,
+        "side": 0,
+        "role": "Belgian criminal law professor",
+        "stake": "expert"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Belgian federal prosecutor's office",
+       "China (suspected third country)"
+      ],
+      "lead_with": "Zhang will remain in prison pending trial after Belgian court ruled on appeal",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Belgian Federal Prosecutor's Office": 1.14,
+       "Biwei Zhang": -1.0,
+       "Government of China": 0
+      },
+      "tilt_rel": {
+       "Belgian Federal Prosecutor's Office": 0.33,
+       "Biwei Zhang": -0.67,
+       "Government of China": 0.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Jim Bronskill",
+     "title": "Alleged NATO spy to remain in prison after appeal",
+     "link": "https://www.theglobeandmail.com/canada/article-canadian-alleged-nato-spy-case-remain-in-jail/",
+     "angle": "Notes Zhang's prior work as a NATO intern and for Canadian agencies.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/A56G5YGB4ZBTBHXYD4O5ICRJGU.jpg?auth=8fc07348b28cf9272f5ff42adfb22afbe8ecb936752461e2752d9e4b19c46ab2&smart=true&width=6945&height=5032",
+     "image_credit": "Adrian Wyld",
+     "coverage": {
+      "kind": "news",
+      "lead": "Alleged NATO spy to remain in prison after appeal",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Zhang will remain in prison pending trial after Belgian court ruled on appeal",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Belgian Federal Prosecutor's Office": 0.81,
+       "Biwei Zhang": 0,
+       "Government of China": 0
+      },
+      "tilt_rel": {
+       "Belgian Federal Prosecutor's Office": -0.16,
+       "Biwei Zhang": 0.34,
+       "Government of China": -0.17
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Belgian federal prosecutor's office",
+      "role": "federal prosecutor's office",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "CBC News sources",
+      "role": "unnamed sources",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Chinese embassy in Canada",
+      "role": "Chinese diplomatic mission",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Frank Verbruggen",
+      "role": "Belgian criminal law professor",
+      "stake": "expert",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [
+     "Biwei Zhang"
+    ],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 3
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Zhang will remain in prison pending trial after Belgian court ruled on appeal",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 4,
+     "left_out": [
+      "Zhang interned at NATO's SHAPE headquarters in Mons, Belgium",
+      "Zhang previously worked for Statistics Canada and Canadian Space Agency"
+     ],
+     "tilt": {
+      "Belgian Federal Prosecutor's Office": 0.81,
+      "Biwei Zhang": 0,
+      "Government of China": 0
+     },
+     "tilt_rel": {
+      "Belgian Federal Prosecutor's Office": -0.11,
+      "Biwei Zhang": 0.22,
+      "Government of China": -0.11
+     }
+    },
+    "only": [
+     {
+      "fact": "A different court had two weeks earlier decided she could be released under electronic monitoring",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Zhang was arrested in July",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Zhang charged with spying on behalf of a third country and criminal organization membership",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Sources say suspected third country is China",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Chinese embassy dismissed China connection as \"baseless speculations\"",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Zhang has background in computer science and economics",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Belgian prosecutor's office successfully appealed the earlier release ruling",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Professor Frank Verbruggen said release before trial is \"rather unlikely\"",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Zhang must appear before a judge every two months for detention review",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Allegations against Zhang have not been tested in court",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Neither Zhang nor her lawyer responded to CBC News requests for comment",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Zhang is also known as Claire and Catina",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Belgian federal prosecutor's office",
+     "Biwei Zhang, accused spy suspect",
+     "China (suspected third country)"
+    ],
+    "field_tilt": {
+     "Belgian Federal Prosecutor's Office": 0.92,
+     "Biwei Zhang": -0.33
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "U.K. to ban social media for under-16s starting in May",
+   "summary": "The U.K. government announced it will ban children under 16 from holding accounts on social media platforms including Instagram, Snapchat and TikTok starting in May. The rules will target all services featuring harmful content and addictive features.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "U.K. to ban social media for under 16s from May",
+     "link": "https://www.ctvnews.ca/world/article/britain-will-ban-children-under-16-from-social-media-platforms-from-may/",
+     "angle": "Lists the platforms covered by the ban.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/Y3JU7KVPQ6MNJFPX7Q22BUKEAA.jpg?auth=db880d8dfc77249dc80ec643ebaad7c1dfff0e64d673b8402ca04ab649fc2b32&smart=true&width=1400&height=933",
+     "image_credit": "Kin Cheung",
+     "coverage": {
+      "kind": "news",
+      "lead": "U.K. ban on social media for under-16s from May",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "U.K. government",
+        "primary": true,
+        "side": 1,
+        "role": "government announcing policy",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "U.K. government"
+      ],
+      "lead_with": "U.K. will ban under-16s from social media accounts starting in May.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of the United Kingdom": 1.33,
+       "Molly Rose Foundation": -0.67,
+       "Meta Platforms": -0.67
+      },
+      "tilt_rel": {
+       "Government of the United Kingdom": 0.66,
+       "Molly Rose Foundation": -1.34,
+       "Meta Platforms": 0.66
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "U.K. ban on youth under 16 from social media to start in May",
+     "link": "https://globalnews.ca/news/12183823/uk-social-media-ban-2027/",
+     "angle": "Details the scope of services targeted and parliamentary announcement.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/1d0703479b63ebd2364c50cacadd6acf10b782d5082b656fa704955e387f9d92.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "U.K. ban on youth under 16 from social media",
+      "claims": [
+       "Lawmakers expected to debate and vote before measures take effect.",
+       "Many parents and campaigners support the plan.",
+       "Critics question whether blanket bans work.",
+       "Critics question whether platforms can reliably estimate users' ages."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Lisa Nandy",
+        "primary": true,
+        "side": 1,
+        "role": "Culture Secretary",
+        "stake": "party"
+       },
+       {
+        "name": "BBC",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet quoting Nandy",
+        "stake": "other"
+       },
+       {
+        "name": "Andy Burnham",
+        "primary": true,
+        "side": 1,
+        "role": "Prime Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Ian Murray",
+        "primary": true,
+        "side": 1,
+        "role": "minister for online safety",
+        "stake": "party"
+       },
+       {
+        "name": "Ellen Roome",
+        "primary": true,
+        "side": 2,
+        "role": "children's online safety campaigner",
+        "stake": "party"
+       },
+       {
+        "name": "Molly Rose Foundation",
+        "primary": true,
+        "side": 2,
+        "role": "online safety organization",
+        "stake": "party"
+       },
+       {
+        "name": "Katie Hayman-Joyce",
+        "primary": true,
+        "side": 2,
+        "role": "Molly Rose Foundation policy manager",
+        "stake": "party"
+       },
+       {
+        "name": "YouTube",
+        "primary": true,
+        "side": 3,
+        "role": "tech company",
+        "stake": "party"
+       },
+       {
+        "name": "Meta",
+        "primary": true,
+        "side": 3,
+        "role": "tech company parent of Facebook/Instagram",
+        "stake": "party"
+       },
+       {
+        "name": "Ofcom",
+        "primary": true,
+        "side": 1,
+        "role": "media regulator",
+        "stake": "authority"
+       },
+       {
+        "name": "U.K. government",
+        "primary": true,
+        "side": 1,
+        "role": "government announcing policy",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "BBC"
+      ],
+      "sides_named": [
+       "U.K. government",
+       "Critics of the ban",
+       "Tech companies"
+      ],
+      "lead_with": "U.K. will ban under-16s from social media accounts starting in May.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of the United Kingdom": 0.67,
+       "Molly Rose Foundation": 0.67,
+       "Meta Platforms": -1.33
+      },
+      "tilt_rel": {
+       "Government of the United Kingdom": -0.66,
+       "Molly Rose Foundation": 1.34,
+       "Meta Platforms": -0.66
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "U.K. government",
+      "role": "government announcing policy",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CTV News",
+       "Global News"
+      ]
+     },
+     {
+      "name": "Lisa Nandy",
+      "role": "Culture Secretary",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "Andy Burnham",
+      "role": "Prime Minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "Ian Murray",
+      "role": "minister for online safety",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "Ellen Roome",
+      "role": "children's online safety campaigner",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "Molly Rose Foundation",
+      "role": "online safety organization",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "U.K. will ban under-16s from social media accounts starting in May.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 3,
+     "left_out": [
+      "Government announced the ban on Tuesday."
+     ],
+     "tilt": {
+      "Government of the United Kingdom": 0.67,
+      "Molly Rose Foundation": 0,
+      "Meta Platforms": 0
+     },
+     "tilt_rel": {
+      "Government of the United Kingdom": -0.33,
+      "Molly Rose Foundation": -0.33,
+      "Meta Platforms": 0.67
+     }
+    },
+    "only": [
+     {
+      "fact": "Rules target services with harmful content and addictive features.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Rules apply to YouTube, X, Facebook, Pinterest, Reddit, Twitch.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Tech companies must implement age checks for users.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Companies must close or pause accounts for under-16s from May.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Lawmakers expected to debate and vote before measures take effect.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Government allocated £20 million to Ofcom for enforcement.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Ofcom can fine firms up to £18 million or 10% of revenue.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Government plans overnight curfews and further rules in coming months.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Many parents and campaigners support the plan.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Critics question whether blanket bans work and age checks are reliable.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Australia passed world's first under-16 social media ban in 2024.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Experts say Australian findings show difficulty enforcing age checks.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Many under-16s in Australia still hold accounts despite the ban.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Molly Rose Foundation says ban is wrong focus, not viable long-term.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "YouTube and Meta warn blanket ban could push children to unregulated services.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Children can still use educational, music, and messaging apps.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Platforms can qualify for exemption by removing harmful features by May.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Brazil introduced law requiring under-16 accounts to link to guardian.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Canada and Denmark have introduced similar legislation.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Ian Murray acknowledged children could bypass rules using parent's passport.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Murray hoped policy would bring about a 'cultural shift.'",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Campaigner urged officials to address safety issues on gaming platforms.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Molly Rose Foundation named after 14-year-old who died after online exposure.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "U.K. government",
+     "Critics of the ban",
+     "Tech companies"
+    ],
+    "field_tilt": {
+     "Government of the United Kingdom": 1.0,
+     "Meta Platforms": -1.0
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Pakistan strikes militant site in Afghanistan; Afghan officials report officer deaths",
+   "summary": "Pakistan said it carried out an overnight airstrike in Afghanistan's Nimroz province, killing more than three dozen militants at a compound linked to an attack on the Reko Diq mining project. An Afghan police official said the strike instead hit a security post, killing three officers.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
+     "link": "https://www.ctvnews.ca/world/article/pakistan-says-strike-on-militant-site-killed-3-dozen-militants-afghan-official-says-3-officers-died/",
+     "angle": "Presents both Pakistan's and Afghanistan's conflicting accounts.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/7ZSHNDSPOGBIR37A4PCP4ZDGPE.jpg?auth=9aa5cedd8e75cc63e18a27974910093c9704fb57fd2052e375a481cb62091101&smart=true&width=1400&height=924",
+     "image_credit": "Uncredited",
+     "coverage": {
+      "kind": "news",
+      "lead": "Pakistan's strike claim; Afghan official counters with officer deaths.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Government of Pakistan",
+        "primary": true,
+        "side": 1,
+        "role": "government conducting the strike",
+        "stake": "party"
+       },
+       {
+        "name": "Afghan police official",
+        "primary": true,
+        "side": 2,
+        "role": "police official",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Pakistan",
+       "Afghan officials"
+      ],
+      "lead_with": "Pakistan carried out an overnight airstrike in Afghanistan's Nimroz province.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Pakistan": 0.5,
+       "Government of Afghanistan": -0.5
+      },
+      "tilt_rel": {
+       "Government of Pakistan": 0.0,
+       "Government of Afghanistan": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Mohammad Yunus Yawar and Asif Shahzad",
+     "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack",
+     "link": "https://www.theglobeandmail.com/business/article-pakistan-says-more-than-three-dozen-terrorists-killed-after-barrick/",
+     "angle": "Links the strike to the Barrick mine attack.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/RTQIGDHY6NAQNJWYFKFK3DBR4Y.JPG?auth=32cb3066c3d5349cb69586774d64d7b09d0d3d6fb1b1a0284dd7955d24f31581&smart=true&width=3431&height=2287",
+     "image_credit": "Akhtar Soomro",
+     "coverage": {
+      "kind": "news",
+      "lead": "Pakistan says it killed dozens after mine attack.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Government of Pakistan",
+        "primary": true,
+        "side": 1,
+        "role": "government conducting the strike",
+        "stake": "party"
+       },
+       {
+        "name": "Kabul",
+        "primary": true,
+        "side": 2,
+        "role": "Afghan government",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government of Pakistan",
+       "Afghan officials"
+      ],
+      "lead_with": "Pakistan said the strike killed more than three dozen militants.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Pakistan": 0.5,
+       "Government of Afghanistan": -0.5
+      },
+      "tilt_rel": {
+       "Government of Pakistan": 0.0,
+       "Government of Afghanistan": 0.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Government of Pakistan",
+      "role": "government conducting the strike",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CTV News",
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "name": "Afghan police official",
+      "role": "police official",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "name": "Kabul",
+      "role": "Afghan government",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Pakistan carried out an overnight airstrike in Afghanistan's Nimroz province.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "lead": "Pakistan said the strike killed more than three dozen militants.",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Pakistan carried out an overnight airstrike in Afghanistan's Nimroz province.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 4,
+     "left_out": [],
+     "tilt": {
+      "Government of Pakistan": 0.5,
+      "Government of Afghanistan": -0.5
+     },
+     "tilt_rel": {
+      "Government of Pakistan": 0.0,
+      "Government of Afghanistan": 0.0
+     }
+    },
+    "only": [
+     {
+      "fact": "An Afghan police official said the strike hit a security post.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "An Afghan police official said four others were wounded.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government of Pakistan",
+     "Afghan officials"
+    ],
+    "field_tilt": {
+     "Government of Afghanistan": -0.5,
+     "Government of Pakistan": 0.5
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Nobel laureates urge AI lab employees to set 'red lines'; Microsoft calls for legal limits",
+   "summary": "Nobel laureates signed an open letter asking AI researchers and engineers to speak out or leave their companies if ethical limits are crossed. Microsoft President Brad Smith separately called for legal limits on AI's most dangerous capabilities, saying the technology is progressing too quickly.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Nobel laureates urge AI lab employees to define ‘red lines’ for development",
+     "link": "https://www.theglobeandmail.com/business/article-nobel-laureates-dmitry-muratov-ai-lab-employees-red-lines/",
+     "angle": "Details the open letter and its demands of AI lab workers.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/GYNHAD7VNVA33EDBGWHZEOYJ3M.jpg?auth=d31262d423c1b071d20fede7646f5c7fc008349df314330f76614e76f4795baf&smart=true&width=6229&height=4153",
+     "image_credit": "IGOR IVANKO"
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Microsoft head joins call for AI safety guardrails urging ‘legal limits’",
+     "link": "https://globalnews.ca/news/12183958/microsoft-ai-safety/",
+     "angle": "Covers Brad Smith's call for formal legal guardrails.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP173258029-e1796750776890.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "US House panel finds CIA meddled in Havana syndrome inquiry",
+   "summary": "A U.S. House Intelligence Committee report found the CIA conspired with health officials to conceal information about the Havana syndrome illness and mocked victims. American and Canadian diplomats had reported unexplained ailments after hearing unusual high-pitched noises at their homes in Havana.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
+     "link": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss",
+     "angle": "Focuses on the CIA's role in concealing information.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ab/live/ef0e37e0-f36c-11f1-9949-d59a7dda5399.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "CIA meddled in inquiry and mocked victims",
+      "claims": [
+       "U.S. officials had determined condition was very unlikely linked to adversary attack",
+       "Former DNI rescinded the intelligence assessments"
+      ],
+      "loaded": [
+       "mysterious",
+       "highly questionable"
+      ],
+      "sources": [
+       {
+        "name": "U.S. House Intelligence Committee",
+        "primary": true,
+        "side": 2,
+        "role": "congressional committee",
+        "stake": "party"
+       },
+       {
+        "name": "CIA",
+        "primary": true,
+        "side": 1,
+        "role": "intelligence agency",
+        "stake": "party"
+       },
+       {
+        "name": "NIH Director Jay Bhattacharya",
+        "primary": true,
+        "side": 0,
+        "role": "NIH director",
+        "stake": "other"
+       },
+       {
+        "name": "Marc Polymeropoulos",
+        "primary": true,
+        "side": 3,
+        "role": "ex-CIA officer",
+        "stake": "affected"
+       },
+       {
+        "name": "CBS",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "CIA",
+       "U.S. House Intelligence Committee",
+       "Havana syndrome victims"
+      ],
+      "lead_with": "Report found CIA mocked victims of Havana syndrome",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Central Intelligence Agency": 0,
+       "U.S. House of Representatives Intelligence Committee": 1.0,
+       "Havana syndrome victims": -1.0
+      },
+      "tilt_rel": {
+       "Central Intelligence Agency": 0.67,
+       "U.S. House of Representatives Intelligence Committee": -0.33,
+       "Havana syndrome victims": -0.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Robert Fife",
+     "title": "CIA played down health effects of Havana Syndrome, U.S. House Intelligence Committee says",
+     "link": "https://www.theglobeandmail.com/politics/article-cia-downplayed-health-effects-havana-syndrome-us-committee-says/",
+     "angle": "Describes the symptoms and context of the diplomats' reports.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/JLMXJEPNPVM3RPAN3EPGSJ6IGQ.jpg?auth=71d626d222e8f1f88b64d450b8a64bd8432fc629ebde110f1c2ef87b4e8aadba&smart=true&width=5538&height=3495",
+     "image_credit": "Desmond Boylan",
+     "coverage": {
+      "kind": "news",
+      "lead": "CIA played down Havana Syndrome health effects",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "U.S. House Intelligence Committee",
+        "primary": true,
+        "side": 2,
+        "role": "congressional committee",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "U.S. House Intelligence Committee"
+      ],
+      "lead_with": "CIA pressured researchers to downplay the danger of Havana syndrome",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Central Intelligence Agency": -0.67,
+       "U.S. House of Representatives Intelligence Committee": 1.33,
+       "Havana syndrome victims": -0.67
+      },
+      "tilt_rel": {
+       "Central Intelligence Agency": -0.67,
+       "U.S. House of Representatives Intelligence Committee": 0.33,
+       "Havana syndrome victims": 0.33
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "U.S. House Intelligence Committee",
+      "role": "congressional committee",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "BBC",
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "name": "CIA",
+      "role": "intelligence agency",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "name": "NIH Director Jay Bhattacharya",
+      "role": "NIH director",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "name": "Marc Polymeropoulos",
+      "role": "ex-CIA officer",
+      "stake": "affected",
+      "side": 3,
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "name": "CBS",
+      "role": "news outlet",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "BBC"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Report found CIA mocked victims of Havana syndrome",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "lead": "CIA pressured researchers to downplay the danger of Havana syndrome",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Report found CIA conspired with health officials to conceal information about Havana syndrome",
+     "lead_agree": 0,
+     "lead_of": 2,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Central Intelligence Agency": -0.67,
+      "U.S. House of Representatives Intelligence Committee": 1.33,
+      "Havana syndrome victims": -0.67
+     },
+     "tilt_rel": {
+      "Central Intelligence Agency": -0.34,
+      "U.S. House of Representatives Intelligence Committee": 0.17,
+      "Havana syndrome victims": 0.16
+     }
+    },
+    "only": [
+     {
+      "fact": "Report found CIA conspired with health officials to conceal information about Havana syndrome",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Report found CIA mocked victims of Havana syndrome",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Diplomats heard unusual high-pitched noises at their homes in Havana",
+      "outlets": [
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "fact": "CIA pressured researchers to downplay the danger of Havana syndrome",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "More than 1,400 American staff have reported anomalous health incidents",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Report was released after a four-year investigation",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "CIA told officer they needed to join NIH study to receive medical treatment",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "CIA chiefs blamed incidents on mass hysteria, likened them to Salem witch trials",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "A 'happy hour' was planned where participants would pretend to have the illness",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "University of Miami researchers told to stop using term 'brain injury'",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "CIA pressured University of Pennsylvania to delay its report in 2018",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "CIA statement says it provided extraordinary access to information for the review",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "CIA statement says nothing is more important than officers' health and wellbeing",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "NIH Director Bhattacharya said findings call into question integrity of NIH research",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "NIH is prohibiting staff from conducting classified research in official capacities",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "U.S. officials had determined condition was very unlikely linked to adversary attack",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Former DNI rescinded the intelligence assessments on the condition",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Ex-CIA officer Polymeropoulos reported symptoms in Moscow hotel room in 2017",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Polymeropoulos said his medical care was delayed almost a year",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Report describes CIA and NIH collaborators' behaviors as highly questionable",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "CIA statement says it proactively declassified information for transparency",
+      "outlets": [
+       "BBC"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "CIA",
+     "U.S. House Intelligence Committee",
+     "Havana syndrome victims"
+    ],
+    "field_tilt": {
+     "U.S. House of Representatives Intelligence Committee": 1.17,
+     "Central Intelligence Agency": -0.34,
+     "Havana syndrome victims": -0.83
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Cuba demands Canada address incident of pilot dropping leaflets over Havana",
+   "summary": "Cuba's foreign ministry called on the Canadian government to address an incident in which a Canadian pilot reportedly flew over Havana dropping leaflets last Friday. Global Affairs Canada says officials are closely monitoring as the U.S. Department of Homeland Security continues its probe.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Cuba demands federal government address incident where Canadian pilot flew over Havana",
+     "link": "https://www.cbc.ca/news/world/canadian-pilot-havana-cuba-government-responds-9.7452939?cmp=rss",
+     "angle": "Covers Cuba's diplomatic demand.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/4747d924-8109-402f-a5a3-83feceb0f17b,1796755896423/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C457%2C1178%2C662%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Cuba's demand that Canada address the incident.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Cuba's Foreign Affairs Ministry",
+        "primary": true,
+        "side": 1,
+        "role": "Cuban foreign ministry",
+        "stake": "party"
+       },
+       {
+        "name": "Reuters",
+        "primary": false,
+        "side": 0,
+        "role": "news agency",
+        "stake": "other"
+       },
+       {
+        "name": "Monroe County Sheriff's Office",
+        "primary": true,
+        "side": 0,
+        "role": "U.S. law enforcement",
+        "stake": "authority"
+       },
+       {
+        "name": "Global Affairs Canada",
+        "primary": true,
+        "side": 2,
+        "role": "Canadian foreign ministry",
+        "stake": "party"
+       },
+       {
+        "name": "CBC News",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [
+       "Reuters",
+       "Global News"
+      ],
+      "sides_named": [
+       "Government of Cuba",
+       "Government of Canada"
+      ],
+      "lead_with": "Cuba's foreign ministry called on Canada to address the incident.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Cuba": 1.0,
+       "Government of Canada": 0,
+       "Steven Edwin Mylrea": -1.0
+      },
+      "tilt_rel": {
+       "Government of Cuba": 1.0,
+       "Government of Canada": -1.0,
+       "Steven Edwin Mylrea": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Global News",
+     "author": "Saba Aziz",
+     "title": "Global Affairs Canada says officials are ‘monitoring’ Cuba plane incident",
+     "link": "https://globalnews.ca/news/12182380/cuba-plane-incident-florida/",
+     "angle": "Details Canada's response and the U.S. investigation.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/cuba-leaflets.jpg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Global Affairs Canada monitoring the Cuba plane incident.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Global Affairs Canada",
+        "primary": true,
+        "side": 2,
+        "role": "Canadian foreign ministry",
+        "stake": "party"
+       },
+       {
+        "name": "Aditee Kissoon",
+        "primary": true,
+        "side": 2,
+        "role": "GAC spokesperson",
+        "stake": "party"
+       },
+       {
+        "name": "Associated Press",
+        "primary": false,
+        "side": 0,
+        "role": "news agency",
+        "stake": "other"
+       },
+       {
+        "name": "Monroe County Sheriff's Office",
+        "primary": true,
+        "side": 0,
+        "role": "U.S. law enforcement",
+        "stake": "authority"
+       },
+       {
+        "name": "U.S. Customs and Border Protection",
+        "primary": true,
+        "side": 0,
+        "role": "U.S. border agency",
+        "stake": "authority"
+       },
+       {
+        "name": "U.S. Department of Homeland Security",
+        "primary": true,
+        "side": 0,
+        "role": "U.S. investigative agency",
+        "stake": "authority"
+       },
+       {
+        "name": "U.S. official",
+        "primary": false,
+        "side": 0,
+        "role": "U.S. government official",
+        "stake": "authority"
+       },
+       {
+        "name": "National Park Service",
+        "primary": true,
+        "side": 0,
+        "role": "U.S. park agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Miguel Díaz-Canel",
+        "primary": true,
+        "side": 1,
+        "role": "Cuban president",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [
+       "Associated Press"
+      ],
+      "sides_named": [
+       "Government of Cuba",
+       "Government of Canada"
+      ],
+      "lead_with": "Global Affairs Canada says officials are monitoring the situation.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Cuba": 0,
+       "Government of Canada": 1.14,
+       "Steven Edwin Mylrea": -1.0
+      },
+      "tilt_rel": {
+       "Government of Cuba": -1.0,
+       "Government of Canada": 1.0,
+       "Steven Edwin Mylrea": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Monroe County Sheriff's Office",
+      "role": "U.S. law enforcement",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Global News"
+      ]
+     },
+     {
+      "name": "Global Affairs Canada",
+      "role": "Canadian foreign ministry",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "Global News"
+      ]
+     },
+     {
+      "name": "Cuba's Foreign Affairs Ministry",
+      "role": "Cuban foreign ministry",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Aditee Kissoon",
+      "role": "GAC spokesperson",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "U.S. Customs and Border Protection",
+      "role": "U.S. border agency",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "name": "U.S. Department of Homeland Security",
+      "role": "U.S. investigative agency",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "unheard": [
+     "Steven Edwin Mylrea"
+    ],
+    "leads": [
+     {
+      "lead": "Cuba's foreign ministry called on Canada to address the incident.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "lead": "Global Affairs Canada says officials are monitoring the situation.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Cuba's foreign ministry called on Canada to address the incident.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 7,
+     "left_out": [
+      "The pilot is Steven Edwin Mylrea, 37, with a Canadian passport.",
+      "Leaflets called for independence of the Cuban people.",
+      "Cuba called the act a deliberate provocation and disrespect.",
+      "Mylrea flew a Canadian-registered ultralight aircraft."
+     ],
+     "tilt": {
+      "Government of Cuba": 0.67,
+      "Government of Canada": 0.81,
+      "Steven Edwin Mylrea": -1.33
+     },
+     "tilt_rel": {
+      "Government of Cuba": 0.17,
+      "Government of Canada": 0.17,
+      "Steven Edwin Mylrea": -0.33
+     }
+    },
+    "only": [
+     {
+      "fact": "Cuba's foreign ministry called on Canada to address the incident.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Cuba said the act threatened civil aviation security and citizens' safety.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Cuba asked Canada to make an alert about the incident.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Cuba communicated with the U.S. government about the incident.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Mylrea went missing after an emergency landing in the Florida Everglades.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Mylrea landed in the Florida Keys with his dog.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "GAC said Canadian aircraft operators abroad must comply with local laws.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "CBP received a report about an aircraft incident in the Florida Keys.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "No injuries were reported.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Cuban President Díaz-Canel denounced the incident as a counterrevolutionary provocation.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Leaflets demanded freedom of expression, religion, journalism, and assembly.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The plane also dropped packages with cellphones, clothes, and other items.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "The leaflets fell during a pilgrimage honoring Fidel Castro in Santiago.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Witnesses saw a peace symbol on the plane.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Cuban police took flyers from people's hands.",
+      "outlets": [
+       "Global News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government of Cuba",
+     "Government of Canada",
+     "Steven Edwin Mylrea"
+    ],
+    "field_tilt": {
+     "Government of Cuba": 0.5,
+     "Government of Canada": 0.57,
+     "Steven Edwin Mylrea": -1.0
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "EU names critical mineral projects for funding, including eight in Canada",
+   "summary": "The European Union identified strategic critical mineral projects slated for funding as part of its effort to reduce dependence on China, including eight in Canada. Canadian firms E3 Lithium and Focus Graphite are among the earmarked projects.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "EU names strategic critical mineral projects slated for funding, including eight in Canada",
+     "link": "https://www.theglobeandmail.com/business/article-eu-names-strategic-critical-mineral-projects-slated-for-funding/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/RXTJ6IBWGFOHDB77VN372RSLIE.jpg?auth=166ab802739f6c1984ca47a2c690a3376eb81edeed935d385cf791d0474027af&smart=true&width=5584&height=3786",
+     "image_credit": "Jeff McIntosh"
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "U.K. says Iranian state actors likely behind July cyberattack",
+   "summary": "The U.K. government said Iran likely carried out an international cyberattack in July that disrupted a British company.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "UK says Iranian state actors likely carried out July cyberattack that disrupted a British company",
+     "link": "https://www.guelphtoday.com/world-news/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company-13110045",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "Prince George Citizen",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Winnipeg Free Press",
+      "rdnewsNOW"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Ukrainian city of Zaporizhzhia fortifies itself against Russian strikes",
+   "summary": "Residents in Zaporizhzhia say increased Russian missile, drone and bomb attacks are making daily life increasingly difficult as the city works to fortify itself against evolving Russian tactics.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "How Zaporizhzhia is racing to fortify itself against Russian strikes",
+     "link": "https://www.cbc.ca/player/play/9.7452962?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/27c4bf05-9180-47b3-9295-e40b4e50dfee,1796757214508/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C402%2C5910%2C3324%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "COP31 a been a failure for the oceans",
+   "summary": "Climate negotiations failed at the COP31, in Turkey. Meanwhile, off the coast of British Columbia, two killer whales have been keeping a whole team of rescuers on the edge of their seats. Lyne Morissette reports on what's happening at sea these days.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La COP31, un échec pour les mers",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/phare-ouest/segments/rattrapage/2550295/cop31un-echec-pour-mer-lyne-morissette",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/saint-laurent-mammiferes-marins-rorquals-99798.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Arctic ambassador Virginia Mearns reflects on first year in role",
+   "summary": "Canada's Arctic ambassador Virginia Mearns discussed her first 12 months in the position in a Q&A interview.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Emily Blake",
+     "title": "Q&A: Virginia Mearns on her first year as Canada’s Arctic ambassador",
+     "link": "https://cabinradio.ca/325295/news/politics/federal-politics/qa-virginia-mearns-on-her-first-year-as-canadas-arctic-ambassador/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Israeli ambassador says Ottawa knows more needed on antisemitism",
+   "summary": "Israel's ambassador said Ottawa recognizes that more needs to be done to address what he called an antisemitism crisis.",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Israeli ambassador says Ottawa knows more needs to be done to combat antisemitism ‘crisis’",
+     "link": "https://nationalpost.com/news/canadian-politics/israeli-ambassador-says-ottawa-knows-more-needs-to-be-done-to-combat-antisemitism-crisis/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/pjt-iddo-moed-10_288513286.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Australia says strong-arming social media firms on youth ban is working",
+   "summary": "Tougher penalties have forced Meta and Google to comply with Australia's law barring people under 16 from social media, a minister said.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Peter Hobson and Byron Kaye",
+     "title": "Strong-arming social media firms is working, Australia says",
+     "link": "https://www.theglobeandmail.com/world/article-social-media-ban-meta-google-australia/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/7TDXF2O6WNGUBH43LHE7IQHCMM.JPG?auth=a92b611ba442d9eb7a9e6978a6207578615d81cf09850755559bc443114a61c4&smart=true&width=8640&height=5760",
+     "image_credit": "Rick Rycroft"
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Nancy Pelosi says farewell to the U.S. Congress",
+   "summary": "Democratic lawmaker Nancy Pelosi has said farewell to the U.S. Congress. Her departure comes in the wake of the Democrats' big win in the midterm elections.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’emblématique élue démocrate Nancy Pelosi fait ses adieux au Congrès américain",
+     "link": "https://ici.radio-canada.ca/article/info/2306050/nancy-pelosi-congres-americain",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nancy-pelosi-48585.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Nétanyahou calls for protests against Eisenkot in Israel",
+   "summary": "Israeli Prime Minister Nétanyahou has called for protests against Eisenkot, who insists on forming a minority government despite division within his camp.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Israël : Nétanyahou appelle à manifester contre Eisenkot",
+     "link": "https://ici.radio-canada.ca/article/info/2305909/israel-eisenkot-gouvernement-netanyahou",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/benyamin-netanyahou-87875.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "French government risks censure over social security budget",
+   "summary": "The French government risks a no-confidence vote over the social security budget. Marine Le Pen has hinted that the RN would not vote to bring down the government.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "France : le gouvernement risque la censure pour le budget de la Sécurité sociale",
+     "link": "https://ici.radio-canada.ca/article/info/2305998/france-gouvernement-risque-censure-budget-securite-sociale",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/france-61506.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Fed set to raise its benchmark rates",
+   "summary": "The U.S. Federal Reserve is set to raise its benchmark rates in the face of inflation. Financial markets expect a quarter-of-a-percentage-point increase.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Inflation américaine : la Fed en passe de relever ses taux directeurs",
+     "link": "https://ici.radio-canada.ca/article/info/2306002/inflation-etats-unis-fed-reserve",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/kevin-warsh-80716.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Budget paralysis looms again for the United States",
+   "summary": "With less than four days to the deadline, senators and representatives from both camps are struggling to reach an agreement, and budget paralysis looms again for the United States.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La paralysie budgétaire guette à nouveau les États-Unis",
+     "link": "https://ici.radio-canada.ca/article/info/2305936/paralysie-shutdown-gouvernement-etats-unis",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Houthis strike iconic Riyadh skyscraper, 13 injured",
+   "summary": "The Houthis struck the Kingdom Center, a 99-storey skyscraper in Riyadh, injuring 13 people.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les Houthis frappent un gratte-ciel emblématique à Riyad, 13 blessés",
+     "link": "https://ici.radio-canada.ca/article/info/2306036/houthis-kingdom-center-riyad",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/riyad-arabie-saoudite.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Hezbollah distances itself from call for general strike in Lebanon",
+   "summary": "The Hezbollah has distanced itself from a call for a general strike in Lebanon. Supporters of the movement have been demonstrating daily since Dec. 1.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Liban : le Hezbollah se distancie d’un appel à la grève générale",
+     "link": "https://ici.radio-canada.ca/article/info/2305962/liban-hezbollah-appel-greve-manifestations-partisans",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/beyrouth-hezbollah-96404.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "New left enters the Capitol after midterm elections",
+   "summary": "A new generation of elected officials is settling in at Washington after the Nov. 3 midterm elections. The voter turnout among young people under 30 is the second highest in 30 years, and their vote swung massively toward the Democrats. A video by Louis Blouin.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Après Mamdani à New York, la nouvelle gauche entre au Capitole des États-Unis",
+     "link": "https://ici.radio-canada.ca/videos/1-10828762/apres-mamdani-a-new-york-nouvelle-gauche-entre-au-capitole-etats-unis",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/louis-blouin-correspondant-washington-66975.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "AOC announces 2028 Senate run, shelving White House ambitions",
+   "summary": "Democratic congresswoman Alexandria Ocasio-Cortez announced a 2028 Senate campaign, ending speculation she might run for president. The decision puts her left-wing political base on a safer bet in a Senate race rather than a presidential bid.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
+     "link": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
+     "angle": "Explores the political calculations behind choosing Senate over president.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7de4/live/08963dc0-f33b-11f1-bf02-8d4190b3cf30.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "AOC chose a safer Senate bet over presidency.",
+      "claims": [
+       "Ocasio-Cortez played it safe by choosing the Senate.",
+       "The Senate race sets in motion a high-profile contest.",
+       "The decision instantly reshapes the 2028 Democratic primary field.",
+       "Ocasio-Cortez is transforming from outsider to establishment figure.",
+       "The Senate race looked like the surer thing.",
+       "She can bide her time in the Senate waiting to run for president.",
+       "Time would seem to be on her side.",
+       "She could serve a full term and run for president in 2036 at 47.",
+       "The biggest challenge is sitting out the 2028 presidential cycle.",
+       "She won't be a Washington newcomer when she eventually runs for president.",
+       "In the Senate she would have more power to shape the Democratic Party.",
+       "No telling if she will have a better chance later than now.",
+       "She effectively signalled her intentions to clear the primary field.",
+       "Many Democrats who may have considered running will think twice.",
+       "Most Democrats believe the race is hers to lose.",
+       "She will still have to earn the victory.",
+       "She will need to win over upstate voters outside New York City.",
+       "Her Buffalo campaign may have presaged a statewide run."
+      ],
+      "loaded": [
+       "played it safe",
+       "path of least resistance",
+       "rolling the dice",
+       "jumped in"
+      ],
+      "sources": [
+       {
+        "name": "New York Times",
+        "primary": false,
+        "side": 0,
+        "role": "newspaper that interviewed Ocasio-Cortez",
+        "stake": "other"
+       },
+       {
+        "name": "Senior aide to a House Democrat",
+        "primary": true,
+        "side": 0,
+        "role": "House Democrat aide",
+        "stake": "other"
+       },
+       {
+        "name": "Barack Obama",
+        "primary": false,
+        "side": 0,
+        "role": "former president",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Ocasio-Cortez announced a 2028 Senate campaign.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Alexandria Ocasio-Cortez": 8.67,
+       "Democratic Party": -8.66
+      },
+      "tilt_rel": {
+       "Alexandria Ocasio-Cortez": 8.33,
+       "Democratic Party": -8.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "What AOC's Senate run could mean for her political future",
+     "link": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+     "angle": "Analyzes what the Senate run means for her political future.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b452/live/18659d60-f34d-11f1-a094-5fdc692f3e33.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "What AOC's Senate run means for her future.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Ocasio-Cortez announced a 2028 Senate campaign.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [
+       "Ocasio-Cortez was the youngest woman elected to Congress in 2018."
+      ],
+      "tilt": {
+       "Alexandria Ocasio-Cortez": 0,
+       "Democratic Party": 0
+      },
+      "tilt_rel": {
+       "Alexandria Ocasio-Cortez": -4.67,
+       "Democratic Party": 4.66
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La figure de la gauche américaine Alexandria Ocasio-Cortez candidate au Sénat en 2028",
+     "link": "https://ici.radio-canada.ca/article/info/2305801/alexandria-ocasio-cortez-aoc-candidate-senat-2028",
+     "angle": "French-language coverage with background on her 2018 election.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandria-ocasio-cortez-18406.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Left-wing figure AOC running for Senate in 2028.",
+      "claims": [
+       "Ocasio-Cortez is a figure of the American left."
+      ],
+      "loaded": [
+       "figure of the American left"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Ocasio-Cortez announced a 2028 Senate campaign.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [
+       "The Senate run ends speculation about a presidential bid."
+      ],
+      "tilt": {
+       "Alexandria Ocasio-Cortez": 0.67,
+       "Democratic Party": -0.66
+      },
+      "tilt_rel": {
+       "Alexandria Ocasio-Cortez": -3.67,
+       "Democratic Party": 3.67
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "New York Times",
+      "role": "newspaper that interviewed Ocasio-Cortez",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "name": "Senior aide to a House Democrat",
+      "role": "House Democrat aide",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "name": "Barack Obama",
+      "role": "former president",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "BBC"
+      ]
+     }
+    ],
+    "unheard": [
+     "Alexandria Ocasio-Cortez",
+     "Democratic Party",
+     "Democratic Party"
+    ],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 3
+    },
+    "digest": {
+     "claims": [
+      "The Senate race is a safer bet than a presidential bid.",
+      "The decision puts her left-wing base on a safer bet."
+     ],
+     "loaded": [
+      "safer bet",
+      "shelving"
+     ],
+     "ours": [
+      {
+       "text": "The Senate race is a safer bet than a presidential bid.",
+       "holder": ""
+      },
+      {
+       "text": "The decision puts her left-wing base on a safer bet.",
+       "holder": ""
+      }
+     ],
+     "lead_with": "Ocasio-Cortez announced a 2028 Senate campaign.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 4,
+     "left_out": [
+      "Ocasio-Cortez was the youngest woman elected to Congress in 2018."
+     ],
+     "tilt": {
+      "Alexandria Ocasio-Cortez": 1.33,
+      "Democratic Party": -1.34
+     },
+     "tilt_rel": {
+      "Alexandria Ocasio-Cortez": -1.78,
+      "Democratic Party": 1.77
+     }
+    },
+    "only": [
+     {
+      "fact": "Ocasio-Cortez has a left-wing political base.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "The Senate race is to replace Chuck Schumer.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Schumer is retiring and not seeking re-election in 2028.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "The decision reshapes the 2028 Democratic primary field.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Ocasio-Cortez was widely considered the frontrunner to replace Schumer.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Ocasio-Cortez told the New York Times she would face race and gender obstacles.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Ocasio-Cortez would need to win over upstate New York voters.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "Ocasio-Cortez campaigned for Democrats in Buffalo in the midterms.",
+      "outlets": [
+       "BBC"
+      ]
+     },
+     {
+      "fact": "A senior aide to a House Democrat spoke to the BBC about AOC's support.",
+      "outlets": [
+       "BBC"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Alexandria Ocasio-Cortez",
+     "Potential 2028 Democratic presidential candidates",
+     "Potential 2028 New York Senate primary challengers"
+    ],
+    "field_tilt": {
+     "Democratic Party": -3.11,
+     "Alexandria Ocasio-Cortez": 3.11
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Foreign affairs & defence",
+   "headline": "Cuban migrants deported by US to Africa left stranded without documents",
+   "summary": "Cuban migrants deported by the United States to the Central African Republic told the BBC they have been stranded without identity documents and fear for their lives.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+     "link": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb93/live/5a42edb0-f38d-11f1-8244-3758dc7a218f.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Executive linked to Megaspeed charged over diversion of Nvidia chips to China",
+   "summary": "An executive of Megaspeed, a Singaporean firm at the centre of a scandal involving Nvidia, has been charged with diverting chips worth billions to China.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+     "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fff/live/02404ab0-f3a4-11f1-b64c-832f19e17473.png",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
