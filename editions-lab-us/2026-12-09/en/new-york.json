@@ -1,0 +1,2216 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "new-york",
+ "name": "New York-Newark-Jersey City, NY-NJ",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Local politics",
+   "headline": "Mamdani unveils tax proposal to fund free child care and other services",
+   "summary": "New York City Mayor Zohran Mamdani unveiled a proposal to raise taxes on wealthy New Yorkers and big businesses, pairing the announcement with a rally at the Kings Theatre in Brooklyn. He said it's \"time to tax the rich\" as he pushes to fund free child care and other government services, and urged Albany to go beyond Gov. Kathy Hochul's proposed tax increases. Mamdani also criticized Elon Musk and Tesla, saying the company paid a federal tax rate of .04% while reporting earnings of more than $12.5 billion.",
+   "articles": [
+    {
+     "outlet": "NPR",
+     "author": "Steve Kastenbaum",
+     "title": "New York City Mayor Zohran Mamdani unveils proposal to tax the rich",
+     "link": "https://www.npr.org/2026/12/09/nx-s1-6069796/new-york-city-mayor-zohran-mamdani-unveils-proposal-to-tax-the-rich",
+     "angle": "Covers the proposal announcement and the Brooklyn rally where Mamdani unveiled it.",
+     "also_in": [],
+     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069796",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mamdani unveils proposal to tax the rich",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Zohran Mamdani",
+        "primary": true,
+        "side": 1,
+        "role": "NYC mayor",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "NYC Mayor Zohran Mamdani"
+      ],
+      "lead_with": "Mamdani unveiled a proposal to raise taxes on wealthy New Yorkers and big businesses.",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 6,
+      "left_out": [
+       "Mamdani urged Albany to go beyond Gov. Hochul's proposed tax increases.",
+       "Mamdani criticized Elon Musk and Tesla, saying Tesla paid a 0.04% federal tax rate.",
+       "Hochul proposed her own tax increases to fund universal childcare statewide.",
+       "Mamdani praised Hochul's proposal while pushing for additional tax increases."
+      ],
+      "tilt": {
+       "New York City Mayor Zohran Mamdani": 0,
+       "Government of New York State": 0,
+       "Partnership for New York City": 0,
+       "Tesla Inc.": 0
+      },
+      "tilt_rel": {
+       "New York City Mayor Zohran Mamdani": 0.12,
+       "Government of New York State": -0.62,
+       "Partnership for New York City": 0.38,
+       "Tesla Inc.": 0.12
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Washington Post",
+     "author": "Tim Craig",
+     "title": "Mamdani proposes tax hikes for NYC residents making more than $1 million",
+     "link": "https://www.washingtonpost.com/politics/2026/12/08/mamdani-proposes-tax-hikes-nyc-residents-making-more-than-1-million/",
+     "angle": "Specifies the tax hikes target residents making more than $1 million.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mamdani proposes tax hikes on NYC millionaires",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Zohran Mamdani",
+        "primary": true,
+        "side": 1,
+        "role": "NYC mayor",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "NYC Mayor Zohran Mamdani"
+      ],
+      "lead_with": "Mamdani unveiled a proposal to raise taxes on wealthy New Yorkers and big businesses.",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 6,
+      "left_out": [
+       "Mamdani paired the announcement with a rally at the Kings Theatre in Brooklyn.",
+       "Mamdani urged Albany to go beyond Gov. Hochul's proposed tax increases.",
+       "Mamdani criticized Elon Musk and Tesla, saying Tesla paid a 0.04% federal tax rate.",
+       "Hochul proposed her own tax increases to fund universal childcare statewide.",
+       "Mamdani praised Hochul's proposal while pushing for additional tax increases."
+      ],
+      "tilt": {
+       "New York City Mayor Zohran Mamdani": -1.25,
+       "Government of New York State": 0,
+       "Partnership for New York City": 0.75,
+       "Tesla Inc.": 0.75
+      },
+      "tilt_rel": {
+       "New York City Mayor Zohran Mamdani": -0.81,
+       "Government of New York State": -0.31,
+       "Partnership for New York City": 0.69,
+       "Tesla Inc.": 0.44
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "NBC News",
+     "author": "",
+     "title": "Mamdani talks Gov. Hochul's tax increase proposal, criticizes Elon Musk",
+     "link": "https://www.nbcnews.com/video/mamdani-talks-gov-hochul-s-tax-increase-proposal-criticizes-elon-musk-274922565567",
+     "angle": "Includes Mamdani's criticism of Elon Musk and Tesla's federal tax rate and earnings.",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796785209147_f_mo_la_mamdani_tax_increase_elon_261208_S3_1920x1080-b54xgn.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mamdani discusses Hochul tax proposal, criticizes Musk",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Zohran Mamdani",
+        "primary": true,
+        "side": 1,
+        "role": "NYC mayor",
+        "stake": "party"
+       },
+       {
+        "name": "Kathy Hochul",
+        "primary": false,
+        "side": 2,
+        "role": "NY governor",
+        "stake": "party"
+       },
+       {
+        "name": "Elon Musk",
+        "primary": false,
+        "side": 4,
+        "role": "criticized billionaire",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "NYC Mayor Zohran Mamdani",
+       "NY Gov. Kathy Hochul",
+       "Elon Musk and Tesla"
+      ],
+      "lead_with": "Mamdani criticized Elon Musk and Tesla, saying Tesla paid a 0.04% federal tax rate.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 5,
+      "left_out": [
+       "Mamdani unveiled a proposal to raise taxes on wealthy New Yorkers and big businesses.",
+       "Mamdani paired the announcement with a rally at the Kings Theatre in Brooklyn.",
+       "Mamdani urged Albany to go beyond Gov. Hochul's proposed tax increases.",
+       "Hochul proposed her own tax increases to fund universal childcare statewide.",
+       "Mamdani praised Hochul's proposal while pushing for additional tax increases."
+      ],
+      "tilt": {
+       "New York City Mayor Zohran Mamdani": -1.75,
+       "Government of New York State": 0,
+       "Partnership for New York City": 0,
+       "Tesla Inc.": 1.25
+      },
+      "tilt_rel": {
+       "New York City Mayor Zohran Mamdani": -1.44,
+       "Government of New York State": 0.31,
+       "Partnership for New York City": 0.06,
+       "Tesla Inc.": 1.06
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Gothamist",
+     "author": "Brigid Bergin, Giulia Heyward",
+     "title": "Mamdani rallies supporters behind $8B plan to tax NYC's wealthiest",
+     "link": "https://gothamist.com/news/mamdani-rallies-supporters-behind-8b-plan-to-tax-nycs-wealthiest",
+     "angle": "Frames the rally as an $8 billion affordability plan and notes Mamdani is pushing Albany beyond Hochul's proposals.",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/GettyImages-2308918940.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mamdani rallies behind $8B plan to tax wealthiest",
+      "claims": [
+       "Revenue would fund free buses, universal childcare, affordable housing, higher wages for city workers."
+      ],
+      "loaded": [
+       "crowded"
+      ],
+      "sources": [
+       {
+        "name": "Zohran Mamdani",
+        "primary": true,
+        "side": 1,
+        "role": "NYC mayor",
+        "stake": "party"
+       },
+       {
+        "name": "Kathy Hochul",
+        "primary": true,
+        "side": 2,
+        "role": "NY governor",
+        "stake": "party"
+       },
+       {
+        "name": "Steve Fulop",
+        "primary": true,
+        "side": 3,
+        "role": "head of Partnership for New York City",
+        "stake": "party"
+       },
+       {
+        "name": "Partnership for New York City",
+        "primary": false,
+        "side": 3,
+        "role": "business-aligned organization",
+        "stake": "party"
+       },
+       {
+        "name": "Bao Nguyen",
+        "primary": true,
+        "side": 0,
+        "role": "rally attendee",
+        "stake": "affected"
+       },
+       {
+        "name": "Jumaane Williams",
+        "primary": false,
+        "side": 1,
+        "role": "Public Advocate",
+        "stake": "other"
+       },
+       {
+        "name": "Mario Cilento",
+        "primary": false,
+        "side": 1,
+        "role": "NY State AFL-CIO president",
+        "stake": "other"
+       },
+       {
+        "name": "Sara Nelson",
+        "primary": false,
+        "side": 1,
+        "role": "Association of Flight Attendants-CWA president",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 4,
+      "relies_on": [
+       "THE CITY"
+      ],
+      "sides_named": [
+       "NYC Mayor Zohran Mamdani",
+       "NY Gov. Kathy Hochul",
+       "Business groups opposing tax hikes"
+      ],
+      "lead_with": "Mamdani's proposals would generate more than $8 billion in new city revenue annually.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 3,
+      "left_out": [
+       "Mamdani criticized Elon Musk and Tesla, saying Tesla paid a 0.04% federal tax rate."
+      ],
+      "tilt": {
+       "New York City Mayor Zohran Mamdani": 1.0,
+       "Government of New York State": 0,
+       "Partnership for New York City": 0,
+       "Tesla Inc.": -1.0
+      },
+      "tilt_rel": {
+       "New York City Mayor Zohran Mamdani": 2.0,
+       "Government of New York State": 0.0,
+       "Partnership for New York City": -0.25,
+       "Tesla Inc.": -1.75
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "City & State",
+     "author": "Annie McDonough",
+     "title": "Mamdani tries to recapture campaign excitement for ‘tax the rich’ push",
+     "link": "https://www.cityandstateny.com/politics/2026/12/mamdani-tries-recapture-campaign-excitement-tax-rich-push/417650/",
+     "angle": "City & State analysis on Mamdani's effort to recapture campaign energy for the tax push.",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/08/55698363483_4fe4fb6900_6k/large.jpg",
+     "image_credit": "Michael Appleton/Mayoral Photography Office",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mamdani tries to recapture campaign excitement",
+      "claims": [
+       "Mamdani is planning to preemptively counter opposition through campaign-style organizing."
+      ],
+      "loaded": [
+       "tries to recapture",
+       "Speech Mode",
+       "rallying his own troops",
+       "saved his ire"
+      ],
+      "sources": [
+       {
+        "name": "Zohran Mamdani",
+        "primary": true,
+        "side": 1,
+        "role": "NYC mayor",
+        "stake": "party"
+       },
+       {
+        "name": "Kathy Hochul",
+        "primary": false,
+        "side": 2,
+        "role": "NY governor",
+        "stake": "party"
+       },
+       {
+        "name": "Tascha Van Auken",
+        "primary": true,
+        "side": 1,
+        "role": "commissioner, Office of Mass Engagement",
+        "stake": "party"
+       },
+       {
+        "name": "Jeff Bezos",
+        "primary": false,
+        "side": 0,
+        "role": "billionaire criticized by Mamdani",
+        "stake": "party"
+       },
+       {
+        "name": "Elon Musk",
+        "primary": false,
+        "side": 4,
+        "role": "billionaire criticized by Mamdani",
+        "stake": "party"
+       }
+      ],
+      "headline": "overstated",
+      "sides_quoted": 3,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "NYC Mayor Zohran Mamdani",
+       "NY Gov. Kathy Hochul",
+       "Elon Musk and Tesla"
+      ],
+      "lead_with": "Mamdani paired the announcement with a rally at the Kings Theatre in Brooklyn.",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "New York City Mayor Zohran Mamdani": 0,
+       "Government of New York State": 0,
+       "Partnership for New York City": 0,
+       "Tesla Inc.": 0
+      },
+      "tilt_rel": {
+       "New York City Mayor Zohran Mamdani": 0.12,
+       "Government of New York State": 0.62,
+       "Partnership for New York City": -0.88,
+       "Tesla Inc.": 0.12
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Zohran Mamdani",
+      "role": "NYC mayor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "NPR",
+       "The Washington Post",
+       "NBC News",
+       "Gothamist",
+       "City & State"
+      ]
+     },
+     {
+      "name": "Kathy Hochul",
+      "role": "NY governor",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "NBC News",
+       "Gothamist",
+       "City & State"
+      ]
+     },
+     {
+      "name": "Elon Musk",
+      "role": "criticized billionaire",
+      "stake": "party",
+      "side": 4,
+      "outlets": [
+       "NBC News",
+       "City & State"
+      ]
+     },
+     {
+      "name": "Steve Fulop",
+      "role": "head of Partnership for New York City",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "name": "Partnership for New York City",
+      "role": "business-aligned organization",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "name": "Bao Nguyen",
+      "role": "rally attendee",
+      "stake": "affected",
+      "side": 0,
+      "outlets": [
+       "Gothamist"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Mamdani unveiled a proposal to raise taxes on wealthy New Yorkers and big businesses.",
+      "outlets": [
+       "NPR",
+       "The Washington Post"
+      ]
+     },
+     {
+      "lead": "Mamdani criticized Elon Musk and Tesla, saying Tesla paid a 0.04% federal tax rate.",
+      "outlets": [
+       "NBC News"
+      ]
+     },
+     {
+      "lead": "Mamdani's proposals would generate more than $8 billion in new city revenue annually.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "lead": "Mamdani paired the announcement with a rally at the Kings Theatre in Brooklyn.",
+      "outlets": [
+       "City & State"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Mamdani unveiled a proposal to raise taxes on wealthy New Yorkers and big businesses.",
+      "lacking": "NBC News",
+      "carried_by": [
+       "NPR",
+       "The Washington Post",
+       "Gothamist",
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Mamdani paired the announcement with a rally at the Kings Theatre in Brooklyn.",
+      "lacking": "NBC News",
+      "carried_by": [
+       "NPR",
+       "Gothamist",
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Mamdani criticized Elon Musk and Tesla, saying Tesla paid a 0.04% federal tax rate.",
+      "lacking": "Gothamist",
+      "carried_by": [
+       "NBC News",
+       "City & State"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 5
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Mamdani unveiled a proposal to raise taxes on wealthy New Yorkers and big businesses.",
+     "lead_agree": 2,
+     "lead_of": 5,
+     "shared": 6,
+     "left_out": [
+      "Hochul proposed her own tax increases to fund universal childcare statewide.",
+      "Mamdani praised Hochul's proposal while pushing for additional tax increases."
+     ],
+     "tilt": {
+      "New York City Mayor Zohran Mamdani": 0,
+      "Government of New York State": 0,
+      "Partnership for New York City": 0,
+      "Tesla Inc.": 0
+     },
+     "tilt_rel": {
+      "New York City Mayor Zohran Mamdani": 1.1,
+      "Government of New York State": -0.5,
+      "Partnership for New York City": -0.7,
+      "Tesla Inc.": 0.1
+     }
+    },
+    "only": [
+     {
+      "fact": "Mamdani said it's \"time to tax the rich\" to fund free child care and other services.",
+      "outlets": [
+       "The Washington Post"
+      ]
+     },
+     {
+      "fact": "Mamdani's proposals would generate more than $8 billion in new city revenue annually.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul's proposals would generate more than $3 billion annually.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani's tax increases would need state approval.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul said she was only prepared to support tax increases to fund childcare.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Partnership for New York City warned tax increases could hurt New York's competitiveness.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hundreds of New Yorkers attended the rally at Kings Theatre in Flatbush.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani's millionaire's tax would increase income tax 2 points for $1M-$2.5M earners, 3 points above $2.5M.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani proposed a 2-point increase in the city's top corporate tax rate.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani criticized billionaires including Jeff Bezos and Elon Musk.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Hochul said she knows there will be negotiations in the new year.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Mamdani's Office of Mass Engagement encouraged audience members to sign up for canvassing.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Mamdani is a year into the job with a record.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Hochul's plan includes a 1-point corporate tax increase for businesses with $10M+ taxable income.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani's revenue would fund free buses, universal childcare, affordable housing, higher wages for city workers.",
+      "outlets": [
+       "Gothamist"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "NYC Mayor Zohran Mamdani",
+     "NY Gov. Kathy Hochul",
+     "Business groups opposing tax hikes",
+     "Elon Musk and Tesla"
+    ],
+    "field_tilt": {
+     "New York City Mayor Zohran Mamdani": -0.4,
+     "Partnership for New York City": 0.15,
+     "Tesla Inc.": 0.2
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   },
+   "regions": [
+    "new-york"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "NYPD adds officers and National Guard to subways after chef's killing",
+   "summary": "The NYPD has added 100 officers to its daily subway deployment and sent more National Guard troops to patrol the system after the fatal beating of Chinese chef Jacky Liang on Thanksgiving Eve. Two teenage boys, ages 13 and 17, face murder charges in the killing, though New York's laws regarding youth offenders could lead to dramatically different outcomes for each.",
+   "articles": [
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "New York beefs up subway security after teens charged in killing of Chinese chef Jacky Liang",
+     "link": "https://kesq.com/news/national-world/cnn-national/2026/12/09/suspects-aged-13-and-17-now-face-murder-charges-in-death-of-brooklyn-immigrant-chef/",
+     "angle": "Reports the NYPD added 100 officers to daily subway deployment in response to the killing.",
+     "also_in": [],
+     "image": "https://kesq.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhjZTgyc2kwMDAwM2I2dGZmNXk0Mnh2-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGJ1Nmk3djAwNXoyOHA2N280YWRraXo-scaled.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "NYC beefs up subway security after teens charged in killing",
+      "claims": [],
+      "loaded": [
+       "brutal",
+       "growing outrage"
+      ],
+      "sources": [
+       {
+        "name": "NYPD",
+        "primary": true,
+        "side": 1,
+        "role": "police department",
+        "stake": "party"
+       },
+       {
+        "name": "Gov. Kathy Hochul",
+        "primary": true,
+        "side": 1,
+        "role": "New York governor",
+        "stake": "party"
+       },
+       {
+        "name": "NYPD detective",
+        "primary": true,
+        "side": 1,
+        "role": "detective in criminal complaint",
+        "stake": "authority"
+       },
+       {
+        "name": "Brooklyn DA Eric Gonzalez",
+        "primary": true,
+        "side": 1,
+        "role": "Brooklyn district attorney",
+        "stake": "party"
+       },
+       {
+        "name": "NYC Chief Medical Examiner's Office",
+        "primary": true,
+        "side": 0,
+        "role": "medical examiner",
+        "stake": "authority"
+       },
+       {
+        "name": "WABC",
+        "primary": false,
+        "side": 0,
+        "role": "CNN affiliate",
+        "stake": "other"
+       },
+       {
+        "name": "multiple law enforcement sources",
+        "primary": false,
+        "side": 0,
+        "role": "unnamed law enforcement",
+        "stake": "other"
+       },
+       {
+        "name": "city official",
+        "primary": false,
+        "side": 1,
+        "role": "unnamed city official",
+        "stake": "party"
+       },
+       {
+        "name": "law enforcement official",
+        "primary": false,
+        "side": 0,
+        "role": "unnamed law enforcement",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [
+       "THE CITY"
+      ],
+      "sides_named": [
+       "NYPD and New York officials"
+      ],
+      "lead_with": "NYPD added 100 officers to daily subway deployment",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 28,
+      "left_out": [
+       "Hochul expanding National Guard to 200 stations",
+       "Roughly 500 troops already patrol subway system",
+       "300 additional National Guard to be trained",
+       "Liang worked 11-hour days to support his family",
+       "Brooklyn DA Gonzalez never encountered such young murder suspect",
+       "Liang family attorney calls 18-month sentence 'outrageous'",
+       "Family attorney believes incident was hate-related",
+       "City helped family obtain visas for Liang's relatives",
+       "Stop AAPI Hate called attack not an isolated tragedy",
+       "Prosecutors charged under two theories: intent and depraved indifference",
+       "Trump called attack vicious and said there must be retribution",
+       "Family urged lawmakers to change law",
+       "DA asked anyone with evidence of bias to come forward",
+       "Liang paralyzed and placed in medically induced coma",
+       "15-year-old is girlfriend of the older boy",
+       "Family attorney said city should have protected Jacky"
+      ],
+      "tilt": {
+       "New York City Police Department": 2.67,
+       "Liang family": -5.33,
+       "Defense of the three juvenile suspects": 2.67
+      },
+      "tilt_rel": {
+       "New York City Police Department": 0.25,
+       "Liang family": -3.5,
+       "Defense of the three juvenile suspects": 3.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "New York Times",
+     "title": "NYPD to send more officers to patrol subway after deadly attacks",
+     "link": "https://www.staradvertiser.com/2026/12/08/breaking-news/nypd-to-send-more-officers-to-patrol-subway-after-deadly-attacks/",
+     "angle": "Covers both the NYPD and National Guard additions to subway patrols.",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_20261208_brk_sub01.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "NYPD sending more officers to subway after deadly attacks",
+      "claims": [
+       "Crime in subway is near longtime lows",
+       "Disturbing, sometimes random attacks raised safety concerns"
+      ],
+      "loaded": [
+       "disturbing",
+       "show of force"
+      ],
+      "sources": [
+       {
+        "name": "NYPD",
+        "primary": true,
+        "side": 1,
+        "role": "police department",
+        "stake": "party"
+       },
+       {
+        "name": "Gov. Kathy Hochul",
+        "primary": true,
+        "side": 1,
+        "role": "New York governor",
+        "stake": "party"
+       },
+       {
+        "name": "Mayor Zohran Mamdani",
+        "primary": true,
+        "side": 1,
+        "role": "NYC mayor",
+        "stake": "party"
+       },
+       {
+        "name": "President Donald Trump",
+        "primary": true,
+        "side": 0,
+        "role": "US president",
+        "stake": "other"
+       },
+       {
+        "name": "police statistics",
+        "primary": true,
+        "side": 0,
+        "role": "official data",
+        "stake": "authority"
+       },
+       {
+        "name": "The New York Times",
+        "primary": false,
+        "side": 0,
+        "role": "original publisher",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [
+       "The New York Times"
+      ],
+      "sides_named": [
+       "NYPD and New York officials"
+      ],
+      "lead_with": "NYPD added 100 officers to daily subway deployment",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 25,
+      "left_out": [
+       "Two boys, ages 13 and 17, face murder charges",
+       "New York youth laws could lead to different outcomes for each",
+       "15-year-old girl charged with attempted assault, theft, menacing",
+       "13-year-old was 12 at time of attack, cannot be charged as adult",
+       "13-year-old faces maximum 18 months in juvenile facility",
+       "17-year-old charged as adult, could face life in prison",
+       "No hate crime charges filed; DA says insufficient evidence",
+       "Liang worked 11-hour days to support his family",
+       "Brooklyn DA Gonzalez never encountered such young murder suspect",
+       "Liang family attorney calls 18-month sentence 'outrageous'",
+       "Family attorney believes incident was hate-related",
+       "City helped family obtain visas for Liang's relatives",
+       "Stop AAPI Hate called attack not an isolated tragedy",
+       "Prosecutors charged under two theories: intent and depraved indifference",
+       "Trump called attack vicious and said there must be retribution",
+       "Family urged lawmakers to change law",
+       "DA asked anyone with evidence of bias to come forward",
+       "Liang paralyzed and placed in medically induced coma",
+       "15-year-old is girlfriend of the older boy",
+       "Family attorney said city should have protected Jacky"
+      ],
+      "tilt": {
+       "New York City Police Department": 6.67,
+       "Liang family": -7.33,
+       "Defense of the three juvenile suspects": 0
+      },
+      "tilt_rel": {
+       "New York City Police Department": 5.25,
+       "Liang family": -6.0,
+       "Defense of the three juvenile suspects": 0.76
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Gothamist",
+     "author": "Catalina Gonella",
+     "title": "Hochul sends more National Guard into subways as NYPD steps up presence after Liang attack",
+     "link": "https://gothamist.com/news/hochul-sends-more-national-guard-into-subways-as-nypd-steps-up-presence-after-liang-attack",
+     "angle": "Notes that hundreds more National Guard troops would be trained for further deployments if needed.",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/GettyImages-2262865526.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Hochul sends more National Guard after Liang attack",
+      "claims": [],
+      "loaded": [
+       "horrific murder",
+       "disturbing videos"
+      ],
+      "sources": [
+       {
+        "name": "Gov. Kathy Hochul",
+        "primary": true,
+        "side": 1,
+        "role": "New York governor",
+        "stake": "party"
+       },
+       {
+        "name": "Hochul's office",
+        "primary": true,
+        "side": 1,
+        "role": "governor's office",
+        "stake": "party"
+       },
+       {
+        "name": "NYPD",
+        "primary": true,
+        "side": 1,
+        "role": "police department",
+        "stake": "party"
+       },
+       {
+        "name": "Mayor Zohran Mamdani",
+        "primary": true,
+        "side": 1,
+        "role": "NYC mayor",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "NYPD and New York officials"
+      ],
+      "lead_with": "National Guard troops sent to additional subway stations",
+      "lead_agree": 0,
+      "lead_of": 4,
+      "shared": 26,
+      "left_out": [
+       "New York youth laws could lead to different outcomes for each",
+       "Weekend protest drew thousands across Brooklyn Bridge",
+       "13-year-old was 12 at time of attack, cannot be charged as adult",
+       "13-year-old faces maximum 18 months in juvenile facility",
+       "17-year-old charged as adult, could face life in prison",
+       "No hate crime charges filed; DA says insufficient evidence",
+       "Liang worked 11-hour days to support his family",
+       "Brooklyn DA Gonzalez never encountered such young murder suspect",
+       "Liang family attorney calls 18-month sentence 'outrageous'",
+       "Family attorney believes incident was hate-related",
+       "City helped family obtain visas for Liang's relatives",
+       "Stop AAPI Hate called attack not an isolated tragedy",
+       "Prosecutors charged under two theories: intent and depraved indifference",
+       "Trump called attack vicious and said there must be retribution",
+       "Family urged lawmakers to change law",
+       "DA asked anyone with evidence of bias to come forward",
+       "Liang paralyzed and placed in medically induced coma",
+       "15-year-old is girlfriend of the older boy",
+       "Family attorney said city should have protected Jacky"
+      ],
+      "tilt": {
+       "New York City Police Department": 6.33,
+       "Liang family": -6.67,
+       "Defense of the three juvenile suspects": 0
+      },
+      "tilt_rel": {
+       "New York City Police Department": 4.83,
+       "Liang family": -5.17,
+       "Defense of the three juvenile suspects": 0.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different",
+     "link": "https://kesq.com/news/national-world/cnn-national/2026/12/08/teenage-boys-face-murder-charges-in-death-of-brooklyn-chef-just-years-apart-in-age-their-fates-could-look-very-different-2/",
+     "angle": "Details the murder charges against the two teens and how New York's youth offender laws could lead to different outcomes.",
+     "also_in": [],
+     "image": "https://kesq.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhkeml0d3AwMDA2MmU2azNtN2FxbTFs-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGRzOHhsaTAwMHkyOHFkM3l2ZWEyNDM-scaled.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Teenage boys face murder charges; fates could differ greatly",
+      "claims": [
+       "New York youth laws could dictate dramatically different outcomes",
+       "17-year-old charged as adult, could face life in prison",
+       "Family urged lawmakers to change the law"
+      ],
+      "loaded": [
+       "brutal",
+       "brutality",
+       "horrific",
+       "life-altering"
+      ],
+      "sources": [
+       {
+        "name": "President Donald Trump",
+        "primary": true,
+        "side": 2,
+        "role": "US president",
+        "stake": "other"
+       },
+       {
+        "name": "Brooklyn DA Eric Gonzalez",
+        "primary": true,
+        "side": 1,
+        "role": "Brooklyn district attorney",
+        "stake": "party"
+       },
+       {
+        "name": "Liang's cousin",
+        "primary": true,
+        "side": 2,
+        "role": "victim's family member",
+        "stake": "party"
+       },
+       {
+        "name": "Jennifer Wu",
+        "primary": true,
+        "side": 2,
+        "role": "family attorney",
+        "stake": "party"
+       },
+       {
+        "name": "Stop AAPI Hate",
+        "primary": true,
+        "side": 2,
+        "role": "anti-Asian hate coalition",
+        "stake": "party"
+       },
+       {
+        "name": "prosecutors",
+        "primary": true,
+        "side": 1,
+        "role": "prosecution",
+        "stake": "party"
+       },
+       {
+        "name": "authorities",
+        "primary": false,
+        "side": 1,
+        "role": "unnamed authorities",
+        "stake": "party"
+       },
+       {
+        "name": "Anderson Cooper",
+        "primary": false,
+        "side": 0,
+        "role": "CNN anchor",
+        "stake": "other"
+       },
+       {
+        "name": "NYPD",
+        "primary": true,
+        "side": 1,
+        "role": "police department",
+        "stake": "party"
+       },
+       {
+        "name": "Gov. Kathy Hochul",
+        "primary": true,
+        "side": 1,
+        "role": "New York governor",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "NYPD and New York officials",
+       "Liang family and Asian American community"
+      ],
+      "lead_with": "Two boys, ages 13 and 17, face murder charges",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 16,
+      "left_out": [
+       "Weekend protest drew thousands across Brooklyn Bridge",
+       "Hochul expanding National Guard to 200 stations",
+       "Roughly 500 troops already patrol subway system",
+       "300 additional National Guard to be trained"
+      ],
+      "tilt": {
+       "New York City Police Department": -1.67,
+       "Liang family": 3.33,
+       "Defense of the three juvenile suspects": -1.67
+      },
+      "tilt_rel": {
+       "New York City Police Department": -5.17,
+       "Liang family": 7.33,
+       "Defense of the three juvenile suspects": -2.17
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Dos adolescentes enfrentan cargos de homicidio por la muerte de un chef de Brooklyn. Sus destinos podrían ser muy diferentes",
+     "link": "https://kesq.com/kunamundo/noticias-cnn/cnn-spanish/2026/12/08/dos-adolescentes-enfrentan-cargos-de-asesinato-por-la-muerte-de-un-chef-de-brooklyn-sus-destinos-podrian-ser-muy-diferentes/",
+     "angle": "Spanish-language version of the story about the teens' murder charges and differing legal outcomes.",
+     "also_in": [],
+     "image": "https://kesq.b-cdn.net/2025/04/Telemundo-15_Palm-Springs_.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Teenage boys face murder charges; fates could differ greatly",
+      "claims": [
+       "New York youth laws could have very different consequences",
+       "17-year-old charged as adult, could face life in prison",
+       "Family urged lawmakers to change the law"
+      ],
+      "loaded": [
+       "brutalmente",
+       "brutalidad",
+       "horribles"
+      ],
+      "sources": [
+       {
+        "name": "President Donald Trump",
+        "primary": true,
+        "side": 2,
+        "role": "US president",
+        "stake": "other"
+       },
+       {
+        "name": "Brooklyn DA Eric Gonzalez",
+        "primary": true,
+        "side": 1,
+        "role": "Brooklyn district attorney",
+        "stake": "party"
+       },
+       {
+        "name": "Liang's cousin",
+        "primary": true,
+        "side": 2,
+        "role": "victim's family member",
+        "stake": "party"
+       },
+       {
+        "name": "Jennifer Wu",
+        "primary": true,
+        "side": 2,
+        "role": "family attorney",
+        "stake": "party"
+       },
+       {
+        "name": "prosecutors",
+        "primary": true,
+        "side": 1,
+        "role": "prosecution",
+        "stake": "party"
+       },
+       {
+        "name": "authorities",
+        "primary": false,
+        "side": 1,
+        "role": "unnamed authorities",
+        "stake": "party"
+       },
+       {
+        "name": "Anderson Cooper",
+        "primary": false,
+        "side": 0,
+        "role": "CNN anchor",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "NYPD and New York officials",
+       "Liang family and Asian American community"
+      ],
+      "lead_with": "Two boys, ages 13 and 17, face murder charges",
+      "lead_agree": 1,
+      "lead_of": 4,
+      "shared": 16,
+      "left_out": [
+       "Weekend protest drew thousands across Brooklyn Bridge",
+       "Hochul expanding National Guard to 200 stations",
+       "Roughly 500 troops already patrol subway system",
+       "300 additional National Guard to be trained"
+      ],
+      "tilt": {
+       "New York City Police Department": -1.67,
+       "Liang family": 3.33,
+       "Defense of the three juvenile suspects": -1.67
+      },
+      "tilt_rel": {
+       "New York City Police Department": -5.17,
+       "Liang family": 7.33,
+       "Defense of the three juvenile suspects": -2.17
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "NYPD",
+      "role": "police department",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "KESQ",
+       "Honolulu Star-Advertiser",
+       "Gothamist"
+      ]
+     },
+     {
+      "name": "Gov. Kathy Hochul",
+      "role": "New York governor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "KESQ",
+       "Honolulu Star-Advertiser",
+       "Gothamist"
+      ]
+     },
+     {
+      "name": "Mayor Zohran Mamdani",
+      "role": "NYC mayor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Honolulu Star-Advertiser",
+       "Gothamist"
+      ]
+     },
+     {
+      "name": "President Donald Trump",
+      "role": "US president",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Honolulu Star-Advertiser",
+       "KESQ"
+      ]
+     },
+     {
+      "name": "NYPD detective",
+      "role": "detective in criminal complaint",
+      "stake": "authority",
+      "side": 1,
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "name": "Brooklyn DA Eric Gonzalez",
+      "role": "Brooklyn district attorney",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "KESQ"
+      ]
+     }
+    ],
+    "unheard": [
+     "Defense of the three juvenile suspects"
+    ],
+    "leads": [
+     {
+      "lead": "NYPD added 100 officers to daily subway deployment",
+      "outlets": [
+       "KESQ",
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "lead": "National Guard troops sent to additional subway stations",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "lead": "Two boys, ages 13 and 17, face murder charges",
+      "outlets": [
+       "KESQ",
+       "KESQ"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Two boys, ages 13 and 17, face murder charges",
+      "lacking": "Honolulu Star-Advertiser",
+      "carried_by": [
+       "KESQ",
+       "Gothamist",
+       "KESQ",
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "15-year-old girl charged with attempted assault, theft, menacing",
+      "lacking": "Honolulu Star-Advertiser",
+      "carried_by": [
+       "KESQ",
+       "Gothamist",
+       "KESQ",
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "New York youth laws could lead to different outcomes for each",
+      "lacking": "Honolulu Star-Advertiser",
+      "carried_by": [
+       "KESQ",
+       "KESQ",
+       "KESQ"
+      ]
+     }
+    ],
+    "read": {
+     "full": 5,
+     "of": 5
+    },
+    "digest": {
+     "claims": [
+      "New York's laws on youth offenders could lead to dramatically different outcomes"
+     ],
+     "loaded": [],
+     "ours": [
+      {
+       "text": "New York's laws on youth offenders could lead to dramatically different outcomes",
+       "holder": ""
+      }
+     ],
+     "lead_with": "NYPD added 100 officers to daily subway deployment",
+     "lead_agree": 2,
+     "lead_of": 5,
+     "shared": 29,
+     "left_out": [
+      "Liang died from injuries more than a week later",
+      "15-year-old girl charged with attempted assault, theft, menacing",
+      "Public outcry over subway safety and anti-Asian attacks",
+      "Weekend protest drew thousands across Brooklyn Bridge",
+      "13-year-old was 12 at time of attack, cannot be charged as adult",
+      "13-year-old faces maximum 18 months in juvenile facility",
+      "17-year-old charged as adult, could face life in prison",
+      "No hate crime charges filed; DA says insufficient evidence",
+      "Hochul expanding National Guard to 200 stations",
+      "Roughly 500 troops already patrol subway system",
+      "300 additional National Guard to be trained",
+      "Liang worked 11-hour days to support his family",
+      "Brooklyn DA Gonzalez never encountered such young murder suspect",
+      "Liang family attorney calls 18-month sentence 'outrageous'",
+      "Family attorney believes incident was hate-related",
+      "City helped family obtain visas for Liang's relatives",
+      "Stop AAPI Hate called attack not an isolated tragedy",
+      "Prosecutors charged under two theories: intent and depraved indifference",
+      "Trump called attack vicious and said there must be retribution",
+      "Family urged lawmakers to change law",
+      "DA asked anyone with evidence of bias to come forward",
+      "Liang paralyzed and placed in medically induced coma",
+      "15-year-old is girlfriend of the older boy",
+      "Family attorney said city should have protected Jacky"
+     ],
+     "tilt": {
+      "New York City Police Department": 3.67,
+      "Liang family": -8.33,
+      "Defense of the three juvenile suspects": 4.67
+     },
+     "tilt_rel": {
+      "New York City Police Department": 1.2,
+      "Liang family": -5.8,
+      "Defense of the three juvenile suspects": 4.6
+     }
+    },
+    "only": [
+     {
+      "fact": "13-year-old arrested six times since April",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "17-year-old has history of gun possession, assault, robberies",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "Subway crime near longtime lows",
+      "outlets": [
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "fact": "Ten killed on subway in 2026 vs four in all of 2025",
+      "outlets": [
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "fact": "2026 second safest year in transit in last 15 years",
+      "outlets": [
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "fact": "Trump offered to send help if Mamdani asked",
+      "outlets": [
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "fact": "64 additional felonies on subway, up about 3.2%",
+      "outlets": [
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "fact": "815 arrested for felonies; nearly two-thirds repeat offenders",
+      "outlets": [
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "fact": "Michael Brown, 37, fatally stabbed on Bronx subway platform",
+      "outlets": [
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "fact": "Hochul encouraged Mamdani to add even more officers",
+      "outlets": [
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "fact": "15-year-old girl described as chronic runaway, held in detention",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "Surveillance video reviewed by detective in criminal complaint",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "Liang suffered brain bleed and fractured skull",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "Medical examiner ruled death a homicide from blunt force injuries",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "13-year-old brought to police by mother after seeing photos online",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "15-year-old brought in by grandmother",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "NYPD did not clarify if deployment increase began after attack or death",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani said every New Yorker deserves to ride safely",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Videos of beating shared on social media revived subway fears",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul said increased presence through holiday season, likely beyond",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Liang beaten at Fort Hamilton Parkway station",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Liang died Dec. 4 at Maimonides Hospital",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "17-year-old indicted by grand jury on murder, manslaughter, assault",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "13-year-old entered general denial, remanded to ACS custody",
+      "outlets": [
+       "KESQ"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "NYPD and New York officials",
+     "Liang family and Asian American community",
+     "Juvenile suspects and their families"
+    ],
+    "field_tilt": {
+     "Liang family": -2.53,
+     "New York City Police Department": 2.47,
+     "Defense of the three juvenile suspects": -0.13
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   },
+   "regions": [
+    "new-york"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "NYC Council questions university leaders on campus sexual assault response",
+   "summary": "The New York City Council held an oversight hearing on campus sexual assault policies, questioning university leaders about their response. The hearing followed two high-profile allegations, one at Cornell University and the other at the Fashion Institute of Technology. Council Speaker Julie Menin and members of the public said they weren't totally satisfied with what they heard.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Samantha Max",
+     "title": "NYC Council grills university leaders on campus sexual assault policies",
+     "link": "https://gothamist.com/news/nyc-council-grills-university-leaders-on-campus-sexual-assault-policies",
+     "angle": "Identifies the hearing's focus and the two cases that prompted it, along with Councilmember Rita Joseph's role.",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/55697716008_77b3df5abc_o.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Council grills university leaders on campus sexual assault policies",
+      "claims": [
+       "A former Cornell student filed a lawsuit alleging gang rape at a fraternity house.",
+       "Council members questioned the effectiveness of current training programs.",
+       "Councilmember Brewer questioned whether schools emphasize victim avoidance too much."
+      ],
+      "loaded": [
+       "grills",
+       "illuminating moments"
+      ],
+      "sources": [
+       {
+        "name": "Rita Joseph",
+        "primary": true,
+        "side": 1,
+        "role": "Councilmember, higher education committee chair",
+        "stake": "party"
+       },
+       {
+        "name": "Eric Dinowitz",
+        "primary": true,
+        "side": 1,
+        "role": "Councilmember",
+        "stake": "party"
+       },
+       {
+        "name": "Tania Tetlow",
+        "primary": true,
+        "side": 2,
+        "role": "Fordham University President",
+        "stake": "party"
+       },
+       {
+        "name": "Sandy Nurse",
+        "primary": true,
+        "side": 1,
+        "role": "Councilmember",
+        "stake": "party"
+       },
+       {
+        "name": "Emma Wolfe",
+        "primary": true,
+        "side": 2,
+        "role": "NYU Chief of Staff",
+        "stake": "party"
+       },
+       {
+        "name": "Susan Parish",
+        "primary": true,
+        "side": 2,
+        "role": "Mercy University President",
+        "stake": "party"
+       },
+       {
+        "name": "Harvey Epstein",
+        "primary": true,
+        "side": 1,
+        "role": "Councilmember",
+        "stake": "party"
+       },
+       {
+        "name": "Chi Ossé",
+        "primary": true,
+        "side": 1,
+        "role": "Councilmember",
+        "stake": "party"
+       },
+       {
+        "name": "Gale Brewer",
+        "primary": true,
+        "side": 1,
+        "role": "Councilmember",
+        "stake": "party"
+       },
+       {
+        "name": "court papers",
+        "primary": true,
+        "side": 0,
+        "role": "court filing",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "New York City Council",
+       "New York City universities"
+      ],
+      "lead_with": "Council members questioned university leaders about their response.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "New York City Council": 2.0,
+       "New York City universities": -2.0
+      },
+      "tilt_rel": {
+       "New York City Council": 0.0,
+       "New York City universities": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "City & State",
+     "author": "Nila Roper and Emily Wilson",
+     "title": "NYC council interrogates university representatives about sexual assault response",
+     "link": "https://www.cityandstateny.com/policy/2026/12/nyc-council-interrogates-university-representatives-about-sexual-assault-response/417645/",
+     "angle": "Emphasizes the dissatisfaction of Council Speaker Julie Menin, the public and testifying community members with the responses.",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/08/55697715958_a65371b56c_o_headline/large.jpg",
+     "image_credit": "Gerardo Romo / NYC Council Media Unit",
+     "coverage": {
+      "kind": "news",
+      "lead": "Council interrogates university representatives about sexual assault response",
+      "claims": [
+       "Menin questioned longstanding tax benefits for universities.",
+       "The Cornell case triggered a reckoning on college campuses nationwide."
+      ],
+      "loaded": [
+       "interrogates",
+       "grilled",
+       "sweeping",
+       "tensions rose"
+      ],
+      "sources": [
+       {
+        "name": "Julie Menin",
+        "primary": true,
+        "side": 1,
+        "role": "Council Speaker",
+        "stake": "party"
+       },
+       {
+        "name": "Jennifer Mnookin",
+        "primary": true,
+        "side": 2,
+        "role": "Columbia University President",
+        "stake": "party"
+       },
+       {
+        "name": "Eric Dinowitz",
+        "primary": true,
+        "side": 1,
+        "role": "Councilmember, education committee chair",
+        "stake": "party"
+       },
+       {
+        "name": "Rita Joseph",
+        "primary": true,
+        "side": 1,
+        "role": "Councilmember, higher education committee chair",
+        "stake": "party"
+       },
+       {
+        "name": "Eva Santos Veloz",
+        "primary": true,
+        "side": 0,
+        "role": "advocate",
+        "stake": "affected"
+       },
+       {
+        "name": "Jennifer Hirsch",
+        "primary": true,
+        "side": 0,
+        "role": "author and Columbia professor",
+        "stake": "expert"
+       },
+       {
+        "name": "state data",
+        "primary": true,
+        "side": 0,
+        "role": "state data on sexual assaults",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "New York City Council",
+       "New York City universities"
+      ],
+      "lead_with": "Council members questioned university leaders about their response.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "New York City Council": 2.0,
+       "New York City universities": -2.0
+      },
+      "tilt_rel": {
+       "New York City Council": 0.0,
+       "New York City universities": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Rita Joseph",
+      "role": "Councilmember, higher education committee chair",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Gothamist",
+       "City & State"
+      ]
+     },
+     {
+      "name": "Eric Dinowitz",
+      "role": "Councilmember",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Gothamist",
+       "City & State"
+      ]
+     },
+     {
+      "name": "Tania Tetlow",
+      "role": "Fordham University President",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "name": "Sandy Nurse",
+      "role": "Councilmember",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "name": "Emma Wolfe",
+      "role": "NYU Chief of Staff",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "name": "Susan Parish",
+      "role": "Mercy University President",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Gothamist"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [
+      "Council Speaker Julie Menin and members of the public weren't totally satisfied."
+     ],
+     "loaded": [],
+     "ours": [
+      {
+       "text": "Council Speaker Julie Menin and members of the public weren't totally satisfied.",
+       "holder": "Julie Menin"
+      }
+     ],
+     "lead_with": "Council members questioned university leaders about their response.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 5,
+     "left_out": [
+      "A former Cornell University student filed a lawsuit in September.",
+      "The lawsuit alleges she was gang raped at a fraternity house."
+     ],
+     "tilt": {
+      "New York City Council": 1.5,
+      "New York City universities": -1.5
+     },
+     "tilt_rel": {
+      "New York City Council": -0.5,
+      "New York City universities": 0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "The hearing followed a Fashion Institute of Technology sexual assault allegation.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Council Speaker Julie Menin and members of the public said they weren't totally satisfied.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Leaders of nearly a dozen local universities defended their policies.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Administrators from Columbia University, NYU, CUNY and other colleges attended.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Council members pressed university presidents for more data.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Council members urged universities to update their training protocols.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Council members expressed concerns about holding perpetrators accountable.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "A federal grand jury in October indicted a man.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Prosecutors say the man drugged and raped an FIT student.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "The FIT student died days later from fentanyl intoxication complications.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "No administrator raised their hand for mandatory minimum punishment for sexual assault.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Councilmember Dinowitz noted policies at SUNY Oswego and SUNY Morrisville.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Only two administrators tracked how many sexual assault survivors left school.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Only a few university leaders said they refund tuition for survivors who withdraw.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Council members questioned the effectiveness of current training programs.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Councilmember Epstein urged schools to mandate in-person courses about sexual violence.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Councilmember Ossé asked administrators to add AI harassment information to trainings.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Councilmember Brewer questioned whether schools emphasize victim avoidance too much.",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Menin questioned whether universities should continue receiving tax breaks.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Menin cited state data showing just over 10% of incidents lead to formal discipline.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Menin called the reporting process 'completely unacceptable.'",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Menin said she wasn't entirely satisfied with what she heard.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Menin said mandatory consent training was absent at most universities.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Menin suggested a legislative solution to require consent training.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Menin cited over $350 million in combined tax exemptions for NYU and Columbia.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Neither representative directly answered Menin's tax exemption question.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Columbia President Mnookin said accountability should matter.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Menin said she would look at tying tax exceptions to student safety standards.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Some raised their hands hesitantly for mandatory suspension, then lowered them.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Almost all university representatives exited before public testimony.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Advocate Eva Santos Veloz testified about being assaulted by Robert Hadden.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Robert Hadden was convicted in 2023.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Veloz said she was repeatedly ignored by Columbia University.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "The Cornell case led prosecutors to reopen an investigation.",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "The Cornell case triggered a reckoning on college campuses nationwide.",
+      "outlets": [
+       "City & State"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "New York City Council",
+     "New York City universities"
+    ],
+    "field_tilt": {
+     "New York City Council": 2.0,
+     "New York City universities": -2.0
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   },
+   "regions": [
+    "new-york"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Mamdani unveils $162 million homelessness plan as encampment sweeps continue",
+   "summary": "Mayor Zohran Mamdani unveiled a $162 million plan to address homelessness, calling for more private shelter rooms, intensive medical care and expanded street outreach. Meanwhile, records obtained by Gothamist show the Mamdani administration is clearing fewer homeless encampments than the previous Adams administration did.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Karen Yi",
+     "title": "Mamdani unveils NYC homelessness plan focused on getting people off streets",
+     "link": "https://gothamist.com/news/mamdani-unveils-nyc-homelessness-plan-focused-on-getting-people-off-streets",
+     "angle": "Details the $162 million plan's components: private shelter rooms, medical care and street outreach.",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/GettyImages-1192515764.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Gothamist",
+     "author": "Karen Yi",
+     "title": "Mamdani is clearing fewer homeless encampments than Adams, data shows",
+     "link": "https://gothamist.com/news/mamdani-is-clearing-fewer-homeless-encampments-than-adams-data-shows",
+     "angle": "Reports on encampment sweep data showing Mamdani is clearing fewer encampments than the Adams administration.",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/GettyImages-1395519300.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "new-york"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Inside life at one of NYC's largest supportive housing buildings",
+   "summary": "THE CITY reports on conditions at 90 Sands St. in Dumbo, a nearly 500-unit mixed-income supportive housing building that debuted in November 2022, finding death, drugs and disorder inside.",
+   "articles": [
+    {
+     "outlet": "THE CITY",
+     "author": "Andrew Giambrone",
+     "title": "Death, Drugs, Disorder: Inside Life at One of NYC’s Largest Supportive Housing Buildings",
+     "link": "https://www.thecityreporter.nyc/2026/12/09/90-sands-street-supportive-housing-safety-drugs-breaking-ground/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.thecityreporter.nyc/wp-content/uploads/2026/12/110226_90_sands_st-8-1.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "new-york"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Air pollution in lower Westchester linked to hundreds of deaths annually",
+   "summary": "Air pollution in parts of Westchester could be responsible for hundreds of deaths every year, and New York is years behind on coming up with a plan to address it.",
+   "articles": [
+    {
+     "outlet": "New York Focus",
+     "author": "Colin Kinniburgh",
+     "title": "Air Pollution’s Deadly Toll in Lower Westchester",
+     "link": "https://nysfocus.com/2026/12/08/westchester-diesel-air-pollution",
+     "angle": "",
+     "also_in": [],
+     "image": "https://imgproxy.gridwork.co/GQZxF3hahR3kHJUoLp4Gc4sZyAZembX5XFFfC9aKFrU/w:820/h:546/rt:fill/g:fp:0.5:0.5/q:90/el:1/aHR0cHM6Ly9zMy51cy1lYXN0LTIuYW1hem9uYXdzLmNvbS9ueXNmb2N1cy9XZXN0Y2hlc3Rlci1haXItcG9sbHV0aW9uLW5ldy15b3JrLmpwZw.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "new-york"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Former NYPD officer sentenced to 6 months for choking man in ambulance",
+   "summary": "Omar Habib, a former NYPD officer convicted of felony strangulation for choking a man in the back of a Bronx ambulance in 2023, was sentenced to six months in jail. His attorney said he plans to appeal the sentence.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Ben Feuerherd",
+     "title": "Former NYPD officer gets 6 months in jail for choking man in Bronx ambulance",
+     "link": "https://gothamist.com/news/former-nypd-officer-gets-6-months-in-jail-for-choking-man-in-bronx-ambulance",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/IMG_0984.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "new-york"
+   ]
+  }
+ ]
+}

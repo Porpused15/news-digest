@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "ri",
+ "name": "Rhode Island",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Education",
+   "headline": "Advocacy groups press McKee to implement Freedom to Read Act in schools",
+   "summary": "More than 17 months after Gov. Dan McKee signed the Freedom to Read Act to protect Rhode Island library collections, three advocacy groups are urging him to fully implement the law in schools before his term ends in a few weeks. The Rhode Island Department of Education is involved in the implementation process.",
+   "articles": [
+    {
+     "outlet": "Rhode Island Current",
+     "author": "Alexander Castro",
+     "title": "A year and a half since McKee signed the Freedom to Read Act, advocates are still waiting",
+     "link": "https://rhodeislandcurrent.com/2026/12/08/a-year-and-a-half-since-mckee-signed-the-freedom-to-read-act-advocates-are-still-waiting/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://rhodeislandcurrent.com/wp-content/uploads/2026/04/IMG_3151-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Hospitality foundation buys historic Providence building, plans tax exemption bid",
+   "summary": "The Rhode Island Hospitality Education Foundation purchased the Remington Building at 91 Friendship St. in Providence for $1.85 million from Johnson & Wales University, with the sale completed on Dec. 1. The foundation plans to restore the building's tax-exempt status and renovate the historic downtown property.",
+   "articles": [
+    {
+     "outlet": "Rhode Island Current",
+     "author": "Alexander Castro",
+     "title": "Hospitality foundation buys historic downtown building from JWU, plans to seek tax exemption",
+     "link": "https://rhodeislandcurrent.com/2026/12/08/hospitality-foundation-buys-historic-downtown-building-from-jwu-plans-to-seek-tax-exemption/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://rhodeislandcurrent.com/wp-content/uploads/2026/12/remington-1024x576.png",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

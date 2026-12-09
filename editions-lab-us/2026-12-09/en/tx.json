@@ -1,0 +1,513 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "tx",
+ "name": "Texas",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "DHS secretary says Texas may not get $7.5 billion in border security reimbursements",
+   "summary": "DHS Secretary Markwayne Mullin said Texas may not receive $7.5 billion in border security reimbursements appropriated by Congress last year. Mullin told reporters the money \"isn't guaranteed,\" months after Trump administration officials informed the state it would receive all the funds it sought for costs incurred during the Biden administration.",
+   "articles": [
+    {
+     "outlet": "Houston Public Media",
+     "author": "",
+     "title": "DHS Secretary says Texas may not get $7.5 billion in border security reimbursements",
+     "link": "https://www.houstonpublicmedia.org/articles/news/politics/immigration/2026/12/08/568747/dhs-secretary-says-texas-may-not-get-7-5billion-in-birder-security-reimbursements/",
+     "angle": "Covers the press conference where Mullin made the remarks.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mullin says $7.5B border reimbursement isn't guaranteed",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Markwayne Mullin",
+        "primary": true,
+        "side": 1,
+        "role": "DHS Secretary",
+        "stake": "party"
+       },
+       {
+        "name": "Todd Blanche",
+        "primary": true,
+        "side": 1,
+        "role": "U.S. Attorney General",
+        "stake": "party"
+       },
+       {
+        "name": "Texas leaders' letter",
+        "primary": true,
+        "side": 2,
+        "role": "bipartisan letter to DHS/DOJ",
+        "stake": "party"
+       },
+       {
+        "name": "Jeanine Pirro",
+        "primary": true,
+        "side": 1,
+        "role": "U.S. Attorney for D.C.",
+        "stake": "party"
+       },
+       {
+        "name": "Joaquin Castro",
+        "primary": true,
+        "side": 2,
+        "role": "U.S. Congressman",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Trump administration (DHS, DOJ)",
+       "Texas state government"
+      ],
+      "lead_with": "DHS Secretary Mullin said Texas may not receive $7.5B in border reimbursements.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "U.S. Department of Homeland Security": 0,
+       "Government of Texas": 0
+      },
+      "tilt_rel": {
+       "U.S. Department of Homeland Security": 0.0,
+       "Government of Texas": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Texas Tribune",
+     "author": "Alejandro Serrano",
+     "title": "DHS secretary says entire border security reimbursement “isn’t guaranteed to Texas”",
+     "link": "https://feeds.texastribune.org/link/16799/17566029/texas-operation-lone-star-reimbursement-markwayne-mullin",
+     "angle": "Provides context on earlier assurances that Texas would receive the full reimbursement.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20260318-Markwayne-Mullin-REUTERS-.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "REUTERS/Nathan Howard",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mullin says entire reimbursement \"isn't guaranteed to Texas\"",
+      "claims": [
+       "Mullin suggested the $7.5B reimbursement won't come through.",
+       "Texas spent at least $11B since 2021 on border security."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Markwayne Mullin",
+        "primary": true,
+        "side": 1,
+        "role": "DHS Secretary",
+        "stake": "party"
+       },
+       {
+        "name": "Cynthia Spishak",
+        "primary": true,
+        "side": 1,
+        "role": "FEMA acting associate administrator",
+        "stake": "party"
+       },
+       {
+        "name": "Texas leaders' letter",
+        "primary": true,
+        "side": 2,
+        "role": "bipartisan letter to DHS/DOJ",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Trump administration (DHS, DOJ)",
+       "Texas state government"
+      ],
+      "lead_with": "DHS Secretary Mullin said Texas may not receive $7.5B in border reimbursements.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "U.S. Department of Homeland Security": 0,
+       "Government of Texas": 0
+      },
+      "tilt_rel": {
+       "U.S. Department of Homeland Security": 0.0,
+       "Government of Texas": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Markwayne Mullin",
+      "role": "DHS Secretary",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Houston Public Media",
+       "Texas Tribune"
+      ]
+     },
+     {
+      "name": "Texas leaders' letter",
+      "role": "bipartisan letter to DHS/DOJ",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Houston Public Media",
+       "Texas Tribune"
+      ]
+     },
+     {
+      "name": "Todd Blanche",
+      "role": "U.S. Attorney General",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "name": "Jeanine Pirro",
+      "role": "U.S. Attorney for D.C.",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "name": "Joaquin Castro",
+      "role": "U.S. Congressman",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "name": "Cynthia Spishak",
+      "role": "FEMA acting associate administrator",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Texas Tribune"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "DHS Secretary Mullin said Texas may not receive $7.5B in border reimbursements.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 8,
+     "left_out": [
+      "DHS approved the $7.5B for Texas in September.",
+      "Texas leaders sent a letter to Mullin and Blanche requesting release of funds.",
+      "Letter signers included Abbott, Hinojosa, Talarico, Cruz, and Cornyn.",
+      "Texas claims $11.1B in costs since 2021 for border security."
+     ],
+     "tilt": {
+      "U.S. Department of Homeland Security": 3.0,
+      "Government of Texas": -2.86
+     },
+     "tilt_rel": {
+      "U.S. Department of Homeland Security": 2.5,
+      "Government of Texas": -2.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Blanche said his office is in talks with border-state governors.",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Mullin said DHS must balance needs of multiple states.",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Press conference also touted Operation Hydra results.",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Mullin defended ICE officers' use of force during press conference.",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "ICE shot Honduran national Josre Marchos Izaguirre in the back on Dec. 4.",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Mullin said Izaguirre had been previously deported and fled.",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Rep. Joaquin Castro called for criminal investigation into the ICE officer.",
+      "outlets": [
+       "Houston Public Media"
+      ]
+     },
+     {
+      "fact": "Reimbursement is for Operation Lone Star under Abbott.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "FEMA letter in September notified Texas of $7.5B approval.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Reimbursement delay continues as Texas prepares two-year budget.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     },
+     {
+      "fact": "Mullin said Texas is \"punching above their weight\" on the claim.",
+      "outlets": [
+       "Texas Tribune"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Trump administration (DHS, DOJ)",
+     "Texas state government"
+    ],
+    "field_tilt": null,
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   }
+  },
+  {
+   "topic": "State politics",
+   "headline": "Push to restore Texas Dream Act gains momentum after midterms",
+   "summary": "Supporters are working with lawmakers to revive in-state tuition for undocumented students, which ended last year when GOP leaders declined to defend it from a federal challenge.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "Sneha Dey",
+     "title": "Push to restore the Texas Dream Act gains momentum after midterms’ political shift",
+     "link": "https://feeds.texastribune.org/link/16799/17563494/texas-dream-act-tuition-legislature-2027",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2020/08/DACA20Dreamers20REUTERS20TT2001-2-scaled.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Texas Republicans win one of three top U.S. House committee races",
+   "summary": "U.S. Rep. Brandon Gill beat fellow Texan Pat Fallon for the top GOP spot on the Oversight Committee. Reps. Lance Gooden and Ronny Jackson lost their bids for the Judiciary and Armed Services committees.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "Gabby Birenbaum",
+     "title": "In bid for more clout, Texas Republicans win just one of three top U.S. House committee races",
+     "link": "https://feeds.texastribune.org/link/16799/17561960/texas-republicans-house-committees-ranking-member-fallon-gill-gooden-jackson-congress",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20261203-Capitol-Hill-REUTERS.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "REUTERS/Kylie Cooper"
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Texas cities seek local control as Democrats weigh restoring power",
+   "summary": "Texas Republicans have stripped power from local governments over the past decade. Some newly elected Democrats want to restore it.",
+   "articles": [
+    {
+     "outlet": "Houston Public Media",
+     "author": "",
+     "title": "Some Texas cities want more local control returned. Will Democrats deliver?",
+     "link": "https://www.houstonpublicmedia.org/articles/news/texas/2026/12/08/568690/some-texas-cities-want-more-local-control-returned-will-democrats-deliver/",
+     "angle": "",
+     "also_in": [
+      "Texas Public Radio"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Texas General Land Office backs Big Bend landowners in border wall lawsuit",
+   "summary": "The Texas General Land Office filed a legal document supporting plaintiffs suing the Trump administration over its border wall plan for the Big Bend region.",
+   "articles": [
+    {
+     "outlet": "Houston Public Media",
+     "author": "",
+     "title": "Texas General Land Office backs Big Bend area landowners in border wall legal fight",
+     "link": "https://www.houstonpublicmedia.org/articles/news/politics/immigration/2026/12/08/568732/texas-general-land-office-backs-big-bend-area-landowners-in-border-wall-legal-fight/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Bill seeks to halt water projects decades in planning, including Marvin Nichols",
+   "summary": "Incoming lawmaker Chris Spencer's HB 1328 could make the Marvin Nichols reservoir site in East Texas ineligible for state funding. The East Texas location has been a proposed state reservoir since 1968.",
+   "articles": [
+    {
+     "outlet": "Fort Worth Report",
+     "author": "Nicole Lopez",
+     "title": "Bill seeks to shut off water projects 50 years in planning, including Marvin Nichols",
+     "link": "https://fortworthreport.org/2026/12/08/bill-seeks-to-shut-off-water-projects-50-years-in-planning-including-marvin-nichols/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://fortworthreport.org/wp-content/uploads/2023/11/image3-300x200.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Texas Tech continues Nvidia partnership amid U.S. investigation of China ties",
+   "summary": "Texas Tech is continuing its partnership with Nvidia even as the U.S. investigates the chipmaker's ties to China. University leaders have said Nvidia employees will work directly with researchers and students.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "Jessica Priest",
+     "title": "Texas Tech continues partnership with Nvidia as U.S. investigates company’s ties to China",
+     "link": "https://feeds.texastribune.org/link/16799/17561959/texas-tech-nvidia-partnership-national-security",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/TxTrib-Texas-Tech-Campus-03.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "Mark Rogers for The Texas Tribune"
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Texas asks judge to require TikTok warning label and higher age rating",
+   "summary": "Texas attorneys accused TikTok of misleading Apple about harmful content on its platform. The company defended its safety measures as a judge considered a temporary injunction.",
+   "articles": [
+    {
+     "outlet": "KXAN",
+     "author": "Adam Schwager",
+     "title": "Texas asks judge to make TikTok have a warning label and have higher age rating",
+     "link": "https://www.kxan.com/news/texas-politics/texas-asks-judge-to-make-tiktok-have-a-warning-label-and-have-higher-age-rating/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.kxan.com/wp-content/uploads/sites/40/2026/10/68d304cabe7d11.20495568-e1790960269526.jpeg?w=900",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "About $1 billion spent in Texas this election cycle",
+   "summary": "Roughly $1 billion was spent in Texas during this election cycle. The Senate race was the most expensive federal, non-presidential election ever, and the total would amount to about $32 per Texas resident.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "Apurva Mahajan",
+     "title": "About $1 billion was spent in Texas this election cycle. Here’s what else that money could have bought.",
+     "link": "https://feeds.texastribune.org/link/16799/17561958/texas-general-election-billion-dollars-us-senate-blue-wave",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/05/Paxton-Talarico-01.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "Shelby Tauber and Leila Saidane for The Texas Tribune"
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Comptroller Huffines denies authorizing $3 million office renovation now canceled",
+   "summary": "Texas Comptroller George Huffines said he did not authorize a $3 million office renovation project that has been canceled. Huffines said no taxpayer money would have been used; a state trust company he oversees was to fund the project, and its COO wrote that some elements might be privately funded.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "Alejandro Serrano",
+     "title": "Texas Comptroller Huffines denies authorizing $3 million for office renovation that’s now canceled",
+     "link": "https://feeds.texastribune.org/link/16799/17565825/texas-comptroller-don-huffines-office-renovation-canceled",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/11/20260414-JJ-TTE-One-on-One-with-Don-Huffines-07.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "John Jordan/The Texas Tribune"
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Texas Gov.-elect Hinojosa condemns ICE raids",
+   "summary": "Texas Gov.-elect Hinojosa condemned what she called reckless, dangerous, and violent ICE raids. She said her office will roll out specific policy goals to keep Texans safe in response to the raids.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "Uriel J. García",
+     "title": "Texas Gov.-elect Hinojosa condemns “reckless, dangerous and violent” ICE raids",
+     "link": "https://feeds.texastribune.org/link/16799/17565826/texas-gina-hinojosa-san-antonio-ice-shooting",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/Gina-Hinojosa-San-Antonio-presser-1.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "Brenda Bazán for The Texas Tribune"
+    }
+   ]
+  }
+ ]
+}

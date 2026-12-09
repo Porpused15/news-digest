@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "atlanta",
+ "name": "Atlanta-Sandy Springs-Roswell, GA",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Education",
+   "headline": "DeKalb County proposes rezoning to ease overcrowding in six school clusters",
+   "summary": "DeKalb County School Superintendent Dr. Norman C. Sauce III has shared recommendations to rezone schools within the Tucker cluster to address overcrowding, with a special board meeting expected to vote on the plan before the end of 2026.",
+   "articles": [
+    {
+     "outlet": "Rough Draft Atlanta",
+     "author": "Cathy Cobbs",
+     "title": "DeKalb proposes recommendations to address overcrowding in six school clusters",
+     "link": "https://roughdraftatlanta.com/2026/12/08/dekalb-sap-recommendations/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/202692393141883_image-600x474.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "atlanta"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Atlanta council member introduces resolution to overhaul city procurement rules",
+   "summary": "Following a November discussion about the Hartsfield-Jackson Atlanta International Airport procurement process, Council member Thomas Worthy introduced a resolution during the Dec. 7 Atlanta City Council meeting to establish a task force to rewrite the city's procurement code.",
+   "articles": [
+    {
+     "outlet": "Rough Draft Atlanta",
+     "author": "Stephanie Toone",
+     "title": "City council considers task force to overhaul procurement rules",
+     "link": "https://roughdraftatlanta.com/2026/12/08/atlanta-procurement-code-rewrite-taskforce/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://roughdraftatlanta.com/wp-content/uploads/2024/07/Atlanta-City-Hall-scaled-1-600x359.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "atlanta"
+   ]
+  }
+ ]
+}

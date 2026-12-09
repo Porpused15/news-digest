@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "nj",
+ "name": "New Jersey",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "NJ political powerbrokers grapple with the end of 'The Line'",
+   "summary": "With state party leaders no longer able to control ballot placement under New Jersey's election law, experts say they are looking for new ways to control endorsements and campaign spending. Essex County Democratic Committee Chairman LeRoy Jones is among those navigating the change.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Mike Hayes",
+     "title": "How NJ political powerbrokers still grapple with the end of 'The Line'",
+     "link": "https://gothamist.com/news/how-nj-political-powerbrokers-still-grapple-with-the-end-of-the-line",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/GettyImages-1403537879.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "NJ bill to fix data broker law needs changes, critics say",
+   "summary": "A new bill would allow political groups to buy voter demographic data after an inadvertent ban in a law targeting data brokers. Legislators said the measure needs changes before it can move forward.",
+   "articles": [
+    {
+     "outlet": "New Jersey Monitor",
+     "author": "Nikita Biryukov",
+     "title": "NJ lawmakers’ bid to fix law targeting data brokers needs its own fix, critics say",
+     "link": "https://newjerseymonitor.com/2026/12/08/nj-data-broker-bill/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://newjerseymonitor.com/wp-content/uploads/2023/12/FullSizeRender-8-1024x625.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

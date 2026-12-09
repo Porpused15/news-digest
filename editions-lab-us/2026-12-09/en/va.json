@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "va",
+ "name": "Virginia",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "Three Richmond health clinics close amid funding shortfalls",
+   "summary": "Capital Area Health Network announced Tuesday that three of its four Richmond-based clinics have closed. The clinics are federally qualified health centers that offer sliding-scale payments and treat people regardless of ability to pay.",
+   "articles": [
+    {
+     "outlet": "Virginia Mercury",
+     "author": "Charlotte Rene Woods",
+     "title": "Three Richmond health clinics close amid funding shortfalls",
+     "link": "https://virginiamercury.com/2026/12/09/three-richmond-health-clinics-close-amid-funding-shortfalls/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://virginiamercury.com/wp-content/uploads/2026/03/3D95B481-EC9E-47BD-8CA5-FD6940524168_1_105_c-1024x650.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Richmond ranks 49th nationally on clean energy, ACEEE scorecard finds",
+   "summary": "Richmond ranked 49th out of 75 cities nationwide in the American Council for an Energy-Efficient Economy's national scorecard, according to the nonprofit's Tuesday report. The city has made strides in cleaner transportation but continues to score low on greenhouse gas emissions goals, building energy efficiency, and community energy infrastructure.",
+   "articles": [
+    {
+     "outlet": "Virginia Mercury",
+     "author": "Shannon Heckt",
+     "title": "Richmond’s clean energy efforts have improved, national scorecard finds, but room for growth remains",
+     "link": "https://virginiamercury.com/2026/12/09/richmonds-clean-energy-efforts-have-improved-national-scorecard-finds-but-room-for-growth-remains/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://virginiamercury.com/wp-content/uploads/2021/07/210609_Richmond_City_Hall-05-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Spanberger appoints Amanda Baxter to lead Virginia transportation agency",
+   "summary": "Gov. Abigail Spanberger has appointed Amanda Baxter as the next commissioner of the Virginia Department of Transportation, succeeding Stephen Brich after eight years of service. Baxter will lead VDOT's efforts to improve roads, bridges, and infrastructure, reduce congestion, and deliver major transportation projects statewide.",
+   "articles": [
+    {
+     "outlet": "Virginia Mercury",
+     "author": "Nathaniel Cline",
+     "title": "Spanberger taps Amanda Baxter to lead Virginia transportation agency",
+     "link": "https://virginiamercury.com/2026/12/09/spanberger-taps-amanda-baxter-to-lead-virginia-transportation-agency/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://virginiamercury.com/wp-content/uploads/2021/07/210609_VA_Department_of_Transportation-02-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

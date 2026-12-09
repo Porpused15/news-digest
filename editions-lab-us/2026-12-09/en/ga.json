@@ -1,0 +1,44 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "ga",
+ "name": "Georgia",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "Georgia Supreme Court weighs whether abuse-victim law protects death row inmate",
+   "summary": "Justices on Georgia's highest court are set to decide whether a law passed to protect abuse victims should also apply to a convicted killer on death row. Justice Benjamin argued during oral arguments that the court must enforce the statute as written, regardless of how the interpretation might be received.",
+   "articles": [
+    {
+     "outlet": "Georgia Recorder",
+     "author": "Ross Williams",
+     "title": "Does Georgia law intended for abuse victims apply to convicted murderers on death row?",
+     "link": "https://georgiarecorder.com/2026/12/08/does-georgia-law-intended-for-abuse-victims-apply-to-convicted-murderers-on-death-row/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://georgiarecorder.com/wp-content/uploads/2026/12/DSC_6554-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

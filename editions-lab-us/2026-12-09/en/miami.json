@@ -1,0 +1,1615 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "miami",
+ "name": "Miami-Fort Lauderdale-West Palm Beach, FL",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Local politics",
+   "headline": "Miami-Dade approves 99-year lease for Seaquarium site redevelopment",
+   "summary": "Miami-Dade County commissioners approved a 99-year lease and land use change allowing developer David Martin to redevelop the former Miami Seaquarium site into a marina, after an hourslong hearing with most speakers opposed. The marina is capped at 262 wet slips, and the lease still needs bankruptcy court approval. A judge could rule Friday on a lawsuit seeking a voter referendum, and Friends of Biscayne Bay has warned the fast-tracked plans bypass safeguards for public park and conservation lands.",
+   "articles": [
+    {
+     "outlet": "WLRN",
+     "author": "Jenny Staletovich",
+     "title": "Miami-Dade approves 99-year lease for Seaquarium, clearing the way for mega yachts at a new marina",
+     "link": "https://www.wlrn.org/environment/2026-12-08/miami-dade-approves-99-year-lease-for-seaquarium-clearing-the-way-for-mega-yachts-at-a-new-marina",
+     "angle": "Focuses on the hearing itself and the developer behind the project.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/6aeae50/2147483647/strip/false/crop/1758x1028+0+0/resize/792x463!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe3%2F81%2F39a304f84431b1aaedebfea3ed5f%2Fscreenshot-2026-10-14-at-6-29-44-pm.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Commissioners clear way for marina at old Seaquarium.",
+      "claims": [
+       "Commissioners agreed to let Martin revamp the park rather than let it linger in bankruptcy court.",
+       "The county waived a normal requirement to get two appraisals on the land.",
+       "A lawsuit challenges whether a voter referendum is required under the county charter."
+      ],
+      "loaded": [
+       "sprawling",
+       "fast-tracked"
+      ],
+      "sources": [
+       {
+        "name": "Miami-Dade County",
+        "primary": true,
+        "side": 1,
+        "role": "county government",
+        "stake": "party"
+       },
+       {
+        "name": "Commissioner Oliver Gilbert",
+        "primary": true,
+        "side": 1,
+        "role": "Miami-Dade commissioner",
+        "stake": "party"
+       },
+       {
+        "name": "Friends of Biscayne Bay",
+        "primary": true,
+        "side": 3,
+        "role": "environmental group",
+        "stake": "party"
+       },
+       {
+        "name": "Miami Waterkeeper",
+        "primary": true,
+        "side": 3,
+        "role": "environmental group",
+        "stake": "party"
+       },
+       {
+        "name": "Tropical Audubon",
+        "primary": true,
+        "side": 3,
+        "role": "environmental group",
+        "stake": "party"
+       },
+       {
+        "name": "University of Miami",
+        "primary": true,
+        "side": 0,
+        "role": "university professors on science council",
+        "stake": "expert"
+       },
+       {
+        "name": "Save the Manatee Club",
+        "primary": true,
+        "side": 5,
+        "role": "conservation group",
+        "stake": "party"
+       },
+       {
+        "name": "Phil Stoddard",
+        "primary": true,
+        "side": 0,
+        "role": "FIU emeritus biology professor",
+        "stake": "expert"
+       },
+       {
+        "name": "Commissioner Raquel Regalado",
+        "primary": true,
+        "side": 1,
+        "role": "Miami-Dade commissioner",
+        "stake": "party"
+       },
+       {
+        "name": "Commissioner Danielle Cohen Higgins",
+        "primary": true,
+        "side": 1,
+        "role": "Miami-Dade commissioner",
+        "stake": "party"
+       },
+       {
+        "name": "Deputy Mayor Roy Coley",
+        "primary": true,
+        "side": 1,
+        "role": "Miami-Dade deputy mayor",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [
+       "Miami-Dade County and its commissioners",
+       "Environmental groups opposing the marina",
+       "Save the Manatee Club"
+      ],
+      "lead_with": "Miami-Dade County commissioners approved a 99-year lease for the former Seaquarium site.",
+      "lead_agree": 4,
+      "lead_of": 5,
+      "shared": 5,
+      "left_out": [
+       "The marina is capped at 262 wet slips.",
+       "The lease still needs bankruptcy court approval.",
+       "The vote was 9-2."
+      ],
+      "tilt": {
+       "Miami-Dade County": 0,
+       "Terra Group": 0,
+       "Friends of Biscayne Bay": 0,
+       "Save the Manatee Club": 0
+      },
+      "tilt_rel": {
+       "Miami-Dade County": 0.92,
+       "Terra Group": 1.32,
+       "Friends of Biscayne Bay": -2.36,
+       "Save the Manatee Club": 0.12
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "WPLG Local 10",
+     "author": "Christina Vazquez, Ryan Mackey",
+     "title": "County commissioners approve amended 99-year lease for Miami Seaquarium redevelopment",
+     "link": "https://www.local10.com/news/local/2026/12/08/dont-destroy-the-bay-residents-urge-miami-dade-to-slow-down-seaquarium-redevelopment-decision/",
+     "angle": "Explains the bankruptcy court deadline pressuring commissioners toward a decision.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Commissioners approve amended 99-year lease for Seaquarium.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Miami-Dade County commissioners approved a 99-year lease for the former Seaquarium site.",
+      "lead_agree": 4,
+      "lead_of": 5,
+      "shared": 11,
+      "left_out": [
+       "Developer David Martin can redevelop the site into a marina.",
+       "The public hearing lasted more than four hours.",
+       "The marina is capped at 262 wet slips.",
+       "The lease still needs bankruptcy court approval.",
+       "A judge could rule Friday on a lawsuit seeking a voter referendum.",
+       "Save the Manatee Club warned manatees would likely be harmed, amounting to an illegal take.",
+       "A dry dock storage facility covering nearly 700,000 square feet will provide space for more than 550 boats.",
+       "The county waived a normal requirement to get two appraisals on the land.",
+       "Deputy Mayor Roy Coley said the creditor threatened to look for another bidder.",
+       "The vote was 9-2."
+      ],
+      "tilt": {
+       "Miami-Dade County": 0,
+       "Terra Group": -1.6,
+       "Friends of Biscayne Bay": 1.8,
+       "Save the Manatee Club": 0
+      },
+      "tilt_rel": {
+       "Miami-Dade County": -0.04,
+       "Terra Group": -0.84,
+       "Friends of Biscayne Bay": 0.52,
+       "Save the Manatee Club": 0.36
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBS Miami",
+     "author": "Abby Dodge",
+     "title": "Miami-Dade commissioners approve 99-year lease for redevelopment of former Miami Seaquarium site",
+     "link": "https://www.cbsnews.com/miami/news/miami-dade-commission-approves-99-year-seaquarium-lease-terra-virginia-key-marina/",
+     "angle": "Details the 262-slip cap and the pending referendum lawsuit.",
+     "also_in": [],
+     "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/5b670f8f-bace-4803-9134-ecab0a161f30/thumbnail/1024x576/b8b21bac3fba24e575ce0403512ae531/gettyimages-1206751875.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Commissioners vote 9-2 to approve 99-year lease.",
+      "claims": [],
+      "loaded": [
+       "atrocities"
+      ],
+      "sources": [
+       {
+        "name": "Miami-Dade County",
+        "primary": true,
+        "side": 1,
+        "role": "county government",
+        "stake": "party"
+       },
+       {
+        "name": "Terra Group",
+        "primary": true,
+        "side": 2,
+        "role": "developer",
+        "stake": "party"
+       },
+       {
+        "name": "Laura Reynolds",
+        "primary": true,
+        "side": 3,
+        "role": "Friends of Biscayne Bay policy adviser",
+        "stake": "party"
+       },
+       {
+        "name": "Deputy Mayor Roy Coley",
+        "primary": true,
+        "side": 1,
+        "role": "Miami-Dade deputy mayor",
+        "stake": "party"
+       },
+       {
+        "name": "Commissioner Raquel Regalado",
+        "primary": true,
+        "side": 1,
+        "role": "Miami-Dade commissioner",
+        "stake": "party"
+       },
+       {
+        "name": "Greg Frankel",
+        "primary": true,
+        "side": 4,
+        "role": "lawsuit plaintiff",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 4,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [
+       "Miami-Dade County and its commissioners",
+       "Developer David Martin / Terra Group",
+       "Environmental groups opposing the marina",
+       "Plaintiffs seeking a voter referendum"
+      ],
+      "lead_with": "Miami-Dade County commissioners approved a 99-year lease for the former Seaquarium site.",
+      "lead_agree": 4,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "Developer David Martin can redevelop the site into a marina.",
+       "The public hearing lasted more than four hours.",
+       "Save the Manatee Club warned manatees would likely be harmed, amounting to an illegal take.",
+       "A dry dock storage facility covering nearly 700,000 square feet will provide space for more than 550 boats.",
+       "The county waived a normal requirement to get two appraisals on the land."
+      ],
+      "tilt": {
+       "Miami-Dade County": 1.8,
+       "Terra Group": -2.2,
+       "Friends of Biscayne Bay": 1.6,
+       "Save the Manatee Club": -1.2
+      },
+      "tilt_rel": {
+       "Miami-Dade County": 2.84,
+       "Terra Group": -1.56,
+       "Friends of Biscayne Bay": 0.28,
+       "Save the Manatee Club": -1.56
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBS Miami",
+     "author": "CBS Miami",
+     "title": "Miami-Dade commissioners approve redevelopment plans for former Miami Seaquarium site",
+     "link": "https://www.cbsnews.com/miami/video/miami-dade-commissioners-approve-redevelopment-plans-for-former-miami-seaquarium-site/",
+     "angle": "Same core details as the other CBS Miami article on the vote.",
+     "also_in": [],
+     "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/cfbc427c-fdab-411d-b9bd-34aae0340949/thumbnail/1024x576/0bbe7eb0fe28e33d345ddc4b9b1297c2/a8b77544b0117f2e86f912454b465ccc.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Commissioners approve redevelopment plans for Seaquarium site.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Miami-Dade County commissioners approved a 99-year lease for the former Seaquarium site.",
+      "lead_agree": 4,
+      "lead_of": 5,
+      "shared": 9,
+      "left_out": [
+       "Developer David Martin can redevelop the site into a marina.",
+       "The public hearing lasted more than four hours.",
+       "Save the Manatee Club warned manatees would likely be harmed, amounting to an illegal take.",
+       "A dry dock storage facility covering nearly 700,000 square feet will provide space for more than 550 boats.",
+       "The county waived a normal requirement to get two appraisals on the land.",
+       "Deputy Mayor Roy Coley said the creditor threatened to look for another bidder.",
+       "The vote was 9-2."
+      ],
+      "tilt": {
+       "Miami-Dade County": 0,
+       "Terra Group": -2.0,
+       "Friends of Biscayne Bay": 2.0,
+       "Save the Manatee Club": 0
+      },
+      "tilt_rel": {
+       "Miami-Dade County": 0.68,
+       "Terra Group": -1.32,
+       "Friends of Biscayne Bay": 0.76,
+       "Save the Manatee Club": -0.12
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBS Miami",
+     "author": "CBS Miami",
+     "title": "Miami-Dade approves plan for new Miami Seaquarium development",
+     "link": "https://www.cbsnews.com/miami/video/miami-dade-approves-plan-for-new-miami-seaquarium-development/",
+     "angle": "Reports the 9-2 vote tally and length of debate.",
+     "also_in": [],
+     "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/1e35c8ab-659b-4331-8964-4649664e37bb/thumbnail/1024x576/64355c9fea52d2075eeba48e1727e48b/9bfb5f617215eb1ab547c88ae40a6e54.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "County approves plan for new Seaquarium development.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Miami-Dade County commissioners approved a 99-year lease for the former Seaquarium site.",
+      "lead_agree": 4,
+      "lead_of": 5,
+      "shared": 9,
+      "left_out": [
+       "Developer David Martin can redevelop the site into a marina.",
+       "The marina is capped at 262 wet slips.",
+       "The lease still needs bankruptcy court approval.",
+       "A judge could rule Friday on a lawsuit seeking a voter referendum.",
+       "Save the Manatee Club warned manatees would likely be harmed, amounting to an illegal take.",
+       "A dry dock storage facility covering nearly 700,000 square feet will provide space for more than 550 boats.",
+       "The county waived a normal requirement to get two appraisals on the land.",
+       "Deputy Mayor Roy Coley said the creditor threatened to look for another bidder."
+      ],
+      "tilt": {
+       "Miami-Dade County": 0,
+       "Terra Group": -1.8,
+       "Friends of Biscayne Bay": 1.4,
+       "Save the Manatee Club": 0
+      },
+      "tilt_rel": {
+       "Miami-Dade County": 0.92,
+       "Terra Group": -1.08,
+       "Friends of Biscayne Bay": 0.04,
+       "Save the Manatee Club": 0.12
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "WLRN",
+     "author": "Jenny Staletovich",
+     "title": "Could another legal fight be on the horizon for a new marina at the Miami Seaquarium?",
+     "link": "https://www.wlrn.org/environment/2026-12-08/marina-miami-seaquarium-lawsuit",
+     "angle": "Covers a potential legal challenge from Friends of Biscayne Bay over procedural concerns.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/6aeae50/2147483647/strip/false/crop/1758x1028+0+0/resize/792x463!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe3%2F81%2F39a304f84431b1aaedebfea3ed5f%2Fscreenshot-2026-10-14-at-6-29-44-pm.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Marina at Seaquarium could face another legal challenge.",
+      "claims": [
+       "It could face another legal challenge.",
+       "The county wants to waive requirements for two appraisals and competitive bidding."
+      ],
+      "loaded": [
+       "dramatic",
+       "running roughshod",
+       "massive",
+       "annihilate"
+      ],
+      "sources": [
+       {
+        "name": "Miami-Dade County",
+        "primary": true,
+        "side": 1,
+        "role": "county government",
+        "stake": "party"
+       },
+       {
+        "name": "Enrique Arana",
+        "primary": true,
+        "side": 3,
+        "role": "Friends of Biscayne Bay attorney",
+        "stake": "party"
+       },
+       {
+        "name": "Save the Manatee Club",
+        "primary": true,
+        "side": 5,
+        "role": "conservation group",
+        "stake": "party"
+       },
+       {
+        "name": "Elizabeth Neville",
+        "primary": true,
+        "side": 5,
+        "role": "Save the Manatee Club attorney",
+        "stake": "party"
+       },
+       {
+        "name": "David Martin",
+        "primary": true,
+        "side": 2,
+        "role": "developer",
+        "stake": "party"
+       },
+       {
+        "name": "Bruce Matheson",
+        "primary": true,
+        "side": 3,
+        "role": "Friends of Biscayne Bay president",
+        "stake": "party"
+       },
+       {
+        "name": "Dan Paul",
+        "primary": true,
+        "side": 0,
+        "role": "charter attorney, deceased",
+        "stake": "other"
+       },
+       {
+        "name": "Mayor Danielle Levine Cava",
+        "primary": true,
+        "side": 1,
+        "role": "Miami-Dade mayor",
+        "stake": "party"
+       },
+       {
+        "name": "Geri Bonzon-Keenan",
+        "primary": true,
+        "side": 1,
+        "role": "county attorney",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 4,
+      "sides_of": 5,
+      "relies_on": [],
+      "sides_named": [
+       "Miami-Dade County and its commissioners",
+       "Developer David Martin / Terra Group",
+       "Environmental groups opposing the marina",
+       "Save the Manatee Club"
+      ],
+      "lead_with": "A judge could rule Friday on a lawsuit seeking a voter referendum.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 7,
+      "left_out": [
+       "Miami-Dade County commissioners approved a 99-year lease for the former Seaquarium site.",
+       "The public hearing lasted more than four hours.",
+       "The marina is capped at 262 wet slips.",
+       "The lease still needs bankruptcy court approval.",
+       "A judge could rule Friday on a lawsuit seeking a voter referendum.",
+       "Deputy Mayor Roy Coley said the creditor threatened to look for another bidder.",
+       "The vote was 9-2."
+      ],
+      "tilt": {
+       "Miami-Dade County": -5.0,
+       "Terra Group": 2.0,
+       "Friends of Biscayne Bay": 2.0,
+       "Save the Manatee Club": 1.0
+      },
+      "tilt_rel": {
+       "Miami-Dade County": -5.32,
+       "Terra Group": 3.48,
+       "Friends of Biscayne Bay": 0.76,
+       "Save the Manatee Club": 1.08
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Miami-Dade County",
+      "role": "county government",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "WLRN",
+       "CBS Miami"
+      ]
+     },
+     {
+      "name": "Commissioner Raquel Regalado",
+      "role": "Miami-Dade commissioner",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "WLRN",
+       "CBS Miami"
+      ]
+     },
+     {
+      "name": "Deputy Mayor Roy Coley",
+      "role": "Miami-Dade deputy mayor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "WLRN",
+       "CBS Miami"
+      ]
+     },
+     {
+      "name": "Commissioner Oliver Gilbert",
+      "role": "Miami-Dade commissioner",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "name": "Friends of Biscayne Bay",
+      "role": "environmental group",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "name": "Miami Waterkeeper",
+      "role": "environmental group",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "WLRN"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Miami-Dade County commissioners approved a 99-year lease for the former Seaquarium site.",
+      "outlets": [
+       "WLRN",
+       "WPLG Local 10",
+       "CBS Miami",
+       "CBS Miami",
+       "CBS Miami"
+      ]
+     },
+     {
+      "lead": "A judge could rule Friday on a lawsuit seeking a voter referendum.",
+      "outlets": [
+       "WLRN"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Miami-Dade County commissioners approved a 99-year lease for the former Seaquarium site.",
+      "lacking": "WLRN",
+      "carried_by": [
+       "WLRN",
+       "WPLG Local 10",
+       "CBS Miami",
+       "CBS Miami",
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "A judge could rule Friday on a lawsuit seeking a voter referendum.",
+      "lacking": "WLRN",
+      "carried_by": [
+       "WLRN",
+       "CBS Miami",
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "The marina is capped at 262 wet slips.",
+      "lacking": "WLRN",
+      "carried_by": [
+       "CBS Miami",
+       "CBS Miami"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Miami-Dade County commissioners approved a 99-year lease for the former Seaquarium site.",
+     "lead_agree": 5,
+     "lead_of": 6,
+     "shared": 11,
+     "left_out": [
+      "Save the Manatee Club warned manatees would likely be harmed, amounting to an illegal take.",
+      "A dry dock storage facility covering nearly 700,000 square feet will provide space for more than 550 boats.",
+      "The county waived a normal requirement to get two appraisals on the land.",
+      "Deputy Mayor Roy Coley said the creditor threatened to look for another bidder.",
+      "The vote was 9-2."
+     ],
+     "tilt": {
+      "Miami-Dade County": 0,
+      "Terra Group": -1.4,
+      "Friends of Biscayne Bay": 2.2,
+      "Save the Manatee Club": 0
+     },
+     "tilt_rel": {
+      "Miami-Dade County": 0.17,
+      "Terra Group": -0.5,
+      "Friends of Biscayne Bay": 0.83,
+      "Save the Manatee Club": -0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "The lease includes a land use change for the Virginia Key marine park.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Most of the 80 speakers at the hearing opposed the project.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Friends of Biscayne Bay warned the plans bypass safeguards for public park and conservation lands.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Commissioners agreed to let Martin revamp the park rather than let it linger in bankruptcy court.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "The project would cover nearly 60 acres of bay waters.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Friends of Biscayne Bay, Miami Waterkeeper and Tropical Audubon asked to slow the project.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "A science council organized by Martin said it had not had time to vet the project.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "The proposed marina would narrow the boat channel by 86%, down to 100 feet.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "A bankruptcy judge picked Martin as the best candidate to redevelop the project.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Regalado persuaded Martin to reduce wet slips from 325 to 267 before the vote.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Cohen Higgins raised concerns over the waived appraisals and rushing the project.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Cohen Higgins said the board should not make decisions based on other people's business interests.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "The lease allows Terra Group, operating as Resilient Aquarium LLC, to move forward.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "The site has sat vacant since the Seaquarium ceased operations about a year ago.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "The Seaquarium faced years of criticism over animal welfare before its lease was terminated.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "The previous lease still had 28 years remaining when terminated.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "Permitting could take about two years after bankruptcy court approval.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "Greg Frankel is a plaintiff in the lawsuit and called the case strong.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "Martin offered a $100 million makeover including a new aquarium, wave pool, shops and restaurants.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Martin will pay the county $1.1 million in rent with potential increases up to 3% yearly.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "The marina includes space for nearly 90 yachts over 80 feet.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "The county would receive 5% of the marina revenue.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "The county wants to waive requirements for two appraisals and competitive bidding.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "County staff said efforts to find other bidders fulfilled the requirement.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Voters approved the Save Our Parks amendment in 1993 requiring public approval for commercial use on park land.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Voters rejected commercial advertising in parks in November.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Virginia Key is home to a protected wildlife refuge off-limits to motorboats.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "The marina includes 295 wet and 552 dry slips per Save the Manatee Club's letter.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Neither Mayor Levine Cava nor county attorneys responded to a request for comment.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Dan Paul wrote the original county charter in 1957 and drafted the Save Our Parks referendum.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Friends of Biscayne Bay's attorney Enrique Arana wrote a letter warning plans run roughshod over safeguards.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Save the Manatee Club's attorney Elizabeth Neville warned of illegal take of manatees.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Bruce Matheson helped organize the Save Our Parks referendum in the early 1990s.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Commissioner Oliver Gilbert said the certainty of the agreement was preferable to bankruptcy court uncertainty.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Cohen Higgins said residents are not asking for the marina and questioned encumbering land for 99 years.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "The project drew widespread opposition from environmental groups.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "Laura Reynolds is a policy adviser for Friends of Biscayne Bay.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "Phil Stoddard is an emeritus biology professor at Florida International University.",
+      "outlets": [
+       "WLRN"
+      ]
+     },
+     {
+      "fact": "The county terminated the Seaquarium's previous lease.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "The proposed marina is the largest-scale marina with the largest vessels Friends of Biscayne Bay has seen.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "The county is holding a special meeting to vote on the project.",
+      "outlets": [
+       "WLRN"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Miami-Dade County and its commissioners",
+     "Developer David Martin / Terra Group",
+     "Environmental groups opposing the marina",
+     "Plaintiffs seeking a voter referendum",
+     "Save the Manatee Club"
+    ],
+    "field_tilt": {
+     "Terra Group": -0.93,
+     "Save the Manatee Club": -0.03,
+     "Miami-Dade County": -0.53,
+     "Friends of Biscayne Bay": 1.47
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   },
+   "regions": [
+    "miami"
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "Law enforcement prepares for G20 summit in Doral",
+   "summary": "South Florida law enforcement agencies are preparing for one of the region's largest security operations as more than 30 heads of state are expected at the G20 summit at President Donald Trump's nearby golf resort in Doral. Security checkpoints could begin as soon as this weekend, with city police planning to ease commuters through starting Saturday morning ahead of Monday's summit.",
+   "articles": [
+    {
+     "outlet": "WPLG Local 10",
+     "author": "Saira Anwer, Byron Tollefson",
+     "title": "South Florida law enforcement prepares for massive G20 summit in Doral",
+     "link": "https://www.local10.com/news/local/2026/12/08/south-florida-law-enforcement-prepares-for-massive-g20-summit-in-doral/",
+     "angle": "Overview of the scale of the security operation and agencies involved.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Law enforcement preparing for massive G20 security operation.",
+      "claims": [],
+      "loaded": [
+       "descend upon",
+       "massive"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "South Florida law enforcement agencies are preparing for a major security operation.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "ABC News",
+     "author": "",
+     "title": "Miami’s diplomatic star rises under Trump as city prepares to host G20",
+     "link": "https://abcnews.com/Politics/wireStory/miamis-diplomatic-star-rises-trump-city-prepares-host-138776790",
+     "angle": "Context on Miami's diplomatic role and the summit's location at Trump's resort.",
+     "also_in": [],
+     "image": "https://s.abcnews.com/images/US/wirestory_def32f14f2666a8849fd10be01f79bd4_4x3_384.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "Miami's rising diplomatic profile under Trump.",
+      "claims": [
+       "Miami has become a gathering place for the world's power brokers under Trump.",
+       "Trump has been less restrained since returning, and Republicans showed little appetite to push back."
+      ],
+      "loaded": [
+       "frenzied diplomacy",
+       "less restrained"
+      ],
+      "sources": [
+       {
+        "name": "Madeline Pumariega",
+        "primary": true,
+        "side": 0,
+        "role": "president of Miami Dade College",
+        "stake": "other"
+       },
+       {
+        "name": "Francis Suarez",
+        "primary": true,
+        "side": 0,
+        "role": "former Miami mayor",
+        "stake": "other"
+       },
+       {
+        "name": "Charlene Mires",
+        "primary": false,
+        "side": 0,
+        "role": "author of 'Capital of the World'",
+        "stake": "expert"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": null,
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBS Miami",
+     "author": "CBS Miami",
+     "title": "G20 security checkpoints could begin in Doral this weekend",
+     "link": "https://www.cbsnews.com/miami/video/g20-security-checkpoints-could-begin-in-doral-this-weekend/",
+     "angle": "Specifics on checkpoint timing and how police will manage commuter access.",
+     "also_in": [],
+     "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/08/db3e23f6-cf96-480d-af77-35d486067e53/thumbnail/1024x576/caf6a4fd4585d326a91e55a47ce53d6a/2d66cf44523a8a27e304752413e78dbd.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "G20 security checkpoints could begin this weekend in Doral.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Security checkpoints could begin as soon as this weekend.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Madeline Pumariega",
+      "role": "president of Miami Dade College",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "name": "Francis Suarez",
+      "role": "former Miami mayor",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "name": "Charlene Mires",
+      "role": "author of 'Capital of the World'",
+      "stake": "expert",
+      "side": 0,
+      "outlets": [
+       "ABC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "South Florida law enforcement agencies are preparing for a major security operation.",
+      "outlets": [
+       "WPLG Local 10"
+      ]
+     },
+     {
+      "lead": "Security checkpoints could begin as soon as this weekend.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 3
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "South Florida law enforcement agencies are preparing for a major security operation.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "South Florida law enforcement agencies are preparing for a major security operation.",
+      "outlets": [
+       "WPLG Local 10"
+      ]
+     },
+     {
+      "fact": "More than 30 heads of state are expected at the G20 summit.",
+      "outlets": [
+       "WPLG Local 10"
+      ]
+     },
+     {
+      "fact": "The G20 summit is at President Trump's golf resort in Doral.",
+      "outlets": [
+       "WPLG Local 10"
+      ]
+     },
+     {
+      "fact": "Security checkpoints could begin as soon as this weekend.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "City police plan to ease commuters through checkpoints starting Saturday morning.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "The summit is on Monday.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "It is one of the largest security operations the region has seen.",
+      "outlets": [
+       "WPLG Local 10"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "miami"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Miami-Dade approves private jet terminal lease talks at MIA",
+   "summary": "Miami-Dade County commissioners voted to move forward with lease negotiations for a second private jet terminal at Miami International Airport, despite criticism from Florida Attorney General James Uthmeier, who called it a no-bid contract. Commission Chair Keon Hardemon said direct negotiations are standard practice at the airport.",
+   "articles": [
+    {
+     "outlet": "WPLG Local 10",
+     "author": "Ryan Mackey",
+     "title": "Miami-Dade approves 2nd private jet terminal at MIA amid state scrutiny",
+     "link": "https://www.local10.com/news/local/2026/12/08/miami-dade-approves-2nd-private-jet-terminal-at-mia-amid-state-scrutiny/",
+     "angle": "Covers the vote and the state attorney general's scrutiny.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Commissioners approve second private jet terminal plan.",
+      "claims": [
+       "The attorney general scrutinized the proposed no-bid contract."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Miami-Dade commissioners voted to move forward with lease negotiations for a second private jet terminal at MIA.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "Commission Chair Keon Hardemon said direct negotiations are standard practice at the airport."
+      ],
+      "tilt": {
+       "Miami-Dade Board of County Commissioners": 0,
+       "Office of the Attorney General of Florida": 0
+      },
+      "tilt_rel": {
+       "Miami-Dade Board of County Commissioners": -0.67,
+       "Office of the Attorney General of Florida": 0.67
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBS Miami",
+     "author": "Manuel Bojorquez",
+     "title": "Miami-Dade approves lease talks for MIA private jet terminal despite attorney general's threat",
+     "link": "https://www.cbsnews.com/miami/news/miami-dade-commission-private-jet-terminal-lease-mia-uthmeier-no-bid-hardemon/",
+     "angle": "Quotes Uthmeier and Hardemon on the no-bid dispute.",
+     "also_in": [],
+     "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/08/d00a12a7-e30d-4056-aa65-00706aceafe8/thumbnail/1024x576/67880bb2e7bcb1e1136b091cc1a6796a/snapshot-61.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Commissioners approve lease talks despite attorney general's threat.",
+      "claims": [
+       "The deal pushed past threats of a potential state takeover."
+      ],
+      "loaded": [
+       "threat"
+      ],
+      "sources": [
+       {
+        "name": "James Uthmeier",
+        "primary": true,
+        "side": 2,
+        "role": "Florida Attorney General",
+        "stake": "party"
+       },
+       {
+        "name": "Danielle Cohen Higgins",
+        "primary": true,
+        "side": 1,
+        "role": "Miami-Dade Commissioner",
+        "stake": "party"
+       },
+       {
+        "name": "Keon Hardemon",
+        "primary": true,
+        "side": 1,
+        "role": "Commission Chair",
+        "stake": "party"
+       },
+       {
+        "name": "Rene Garcia",
+        "primary": true,
+        "side": 1,
+        "role": "Miami-Dade Commissioner",
+        "stake": "party"
+       },
+       {
+        "name": "CBS News Miami",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "CBS News"
+      ],
+      "sides_named": [
+       "Miami-Dade County Commission",
+       "Florida Attorney General"
+      ],
+      "lead_with": "Miami-Dade commissioners voted to move forward with lease negotiations for a second private jet terminal at MIA.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Miami-Dade Board of County Commissioners": 0,
+       "Office of the Attorney General of Florida": 0
+      },
+      "tilt_rel": {
+       "Miami-Dade Board of County Commissioners": 0.67,
+       "Office of the Attorney General of Florida": -0.67
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBS Miami",
+     "author": "CBS Miami",
+     "title": "Miami-Dade OKs lease talks for MIA private jet terminal despite Uthmeier criticism",
+     "link": "https://www.cbsnews.com/miami/video/miami-dade-oks-lease-talks-for-mia-private-jet-terminal-despite-uthmeier-criticism/",
+     "angle": "Same core reporting as the other CBS Miami article.",
+     "also_in": [],
+     "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/08/c9b5d5aa-9187-46ca-9ce2-892416fcc0d9/thumbnail/1024x576/7dc820660ce1f120d8c76d819f879ed2/95ee9b0fe712f048e84e901d961a95fc.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Commissioners OK lease talks despite Uthmeier criticism.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "James Uthmeier",
+        "primary": true,
+        "side": 2,
+        "role": "Florida Attorney General",
+        "stake": "party"
+       },
+       {
+        "name": "Keon Hardemon",
+        "primary": true,
+        "side": 1,
+        "role": "Commission Chair",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Miami-Dade County Commission",
+       "Florida Attorney General"
+      ],
+      "lead_with": "Miami-Dade commissioners voted to move forward with lease negotiations for a second private jet terminal at MIA.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "The vote took place on Tuesday."
+      ],
+      "tilt": {
+       "Miami-Dade Board of County Commissioners": 0,
+       "Office of the Attorney General of Florida": 0
+      },
+      "tilt_rel": {
+       "Miami-Dade Board of County Commissioners": 0.67,
+       "Office of the Attorney General of Florida": -0.67
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Tampa Bay Times",
+     "author": "Douglas Hanks, Times/Herald Tallahassee Bureau",
+     "title": "Despite Florida attorney general warning, Miami-Dade backs airport deal",
+     "link": "https://www.tampabay.com/news/florida-politics/2026/12/08/miami-airport-uthmeier-attorney-general-terminal/",
+     "angle": "Tallahassee bureau perspective on the state-local tension.",
+     "also_in": [],
+     "image": "https://www.tampabay.com/resizer/v2/7TXUHCBCRVAVPEDNYKIVREX3UY.jpg?auth=6668a2d781741136f2aa1e60b6d70028aa4c77b8ba190db1b6cbef151f08f65d&height=675&width=1200&smart=true",
+     "image_credit": "Pedro Portal",
+     "coverage": {
+      "kind": "news",
+      "lead": "Miami-Dade backs airport deal despite AG warning.",
+      "claims": [],
+      "loaded": [
+       "warning"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Miami-Dade commissioners voted to move forward with lease negotiations for a second private jet terminal at MIA.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 4,
+      "left_out": [
+       "Commission Chair Keon Hardemon said direct negotiations are standard practice at the airport.",
+       "The vote took place on Tuesday."
+      ],
+      "tilt": {
+       "Miami-Dade Board of County Commissioners": 0,
+       "Office of the Attorney General of Florida": 0
+      },
+      "tilt_rel": {
+       "Miami-Dade Board of County Commissioners": -0.67,
+       "Office of the Attorney General of Florida": 0.67
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "James Uthmeier",
+      "role": "Florida Attorney General",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "name": "Danielle Cohen Higgins",
+      "role": "Miami-Dade Commissioner",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "name": "Keon Hardemon",
+      "role": "Commission Chair",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "name": "Rene Garcia",
+      "role": "Miami-Dade Commissioner",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "name": "CBS News Miami",
+      "role": "news outlet",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBS Miami"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 4
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Miami-Dade commissioners voted to move forward with lease negotiations for a second private jet terminal at MIA.",
+     "lead_agree": 4,
+     "lead_of": 4,
+     "shared": 4,
+     "left_out": [
+      "The vote took place on Tuesday."
+     ],
+     "tilt": {
+      "Miami-Dade Board of County Commissioners": 0,
+      "Office of the Attorney General of Florida": 0
+     },
+     "tilt_rel": {
+      "Miami-Dade Board of County Commissioners": 0.5,
+      "Office of the Attorney General of Florida": -0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "The deal was not subjected to a competitive bidding process.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "Uthmeier wrote on X about MIA closures and broken escalators.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "Uthmeier suggested the legislature consider a bill requiring MIA privatization with FDOT oversight.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "Uthmeier called MIA a landing strip for corrupt political handouts.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "Commissioner Danielle Cohen Higgins said the parcel should be put out to bid.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "Three commissioners voted against the measure, including Commissioner Rene Garcia.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "Garcia said direct contracting is legal but transparency is important.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     },
+     {
+      "fact": "CBS Miami reached out to Mayor Levine Cava's office and is awaiting a reply.",
+      "outlets": [
+       "CBS Miami"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Miami-Dade County Commission",
+     "Florida Attorney General"
+    ],
+    "field_tilt": null,
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   },
+   "regions": [
+    "miami"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Flu cases rise across South Florida ahead of holiday season",
+   "summary": "Flu cases are rising across South Florida, with a Coconut Creek pediatrician reporting that cases started climbing in late September — earlier than last year. The CDC rates Florida's respiratory illness activity as moderate, and doctors are urging early treatment.",
+   "articles": [
+    {
+     "outlet": "CBS Miami",
+     "author": "Bri Buckley",
+     "title": "Flu cases rise across South Florida as doctors see earlier surge, urge early treatment",
+     "link": "https://www.cbsnews.com/miami/news/flu-cases-rise-across-south-florida-as-doctors-see-earlier-surge-urge-early-treatment/",
+     "angle": "Pediatrician's perspective on the early surge and treatment advice.",
+     "also_in": [],
+     "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/71c4e113-c9ce-499f-8be6-e78db0ff315b/thumbnail/1024x576/f6c585f8a2f7122d2057f690ccf884c4/gettyimages-2259681191-170667a.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBS Miami",
+     "author": "CBS Miami",
+     "title": "South Florida hospitals and urgent cares are seeing spike in illnesses ahead of holiday season",
+     "link": "https://www.cbsnews.com/miami/video/south-florida-hospitals-and-urgent-cares-are-seeing-spike-in-illnesses-ahead-of-holiday-season/",
+     "angle": "Focuses on hospital and urgent care impacts ahead of the holidays.",
+     "also_in": [],
+     "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/08/3c884afb-bb5f-4b28-9f42-9a4643d0e03f/thumbnail/1024x576/c89be6b82233536c9232d470acca5eb7/19f6a29590130542ea1efb2f77a02e70.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "miami"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Broward approves moratorium on AI data centers",
+   "summary": "Broward County commissioners approved a moratorium banning construction of data centers in unincorporated Broward County, passing the measure 9-0.",
+   "articles": [
+    {
+     "outlet": "WLRN",
+     "author": "Carlton Gillespie",
+     "title": "Broward approves AI data center moratorium",
+     "link": "https://www.wlrn.org/government-politics/2026-12-08/broward-county-ai-data-center-moratorium-florida",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/f153185/2147483647/strip/false/crop/3304x1856+0+0/resize/792x445!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F7c%2F5e%2F096cdde540899f38ef72596188fb%2Fap26174068173663.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "miami"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Broward students return from winter break early after flood closures",
+   "summary": "Students in Broward County Public Schools will be coming back from winter break a day early to make up for closures caused by flooding.",
+   "articles": [
+    {
+     "outlet": "WPLG Local 10",
+     "author": "Chris Gothner",
+     "title": "Broward students to return from winter break early to make up for flood closures",
+     "link": "https://www.local10.com/news/local/2026/12/08/broward-students-to-return-from-winter-break-early-to-make-up-for-flood-closures/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "miami"
+   ]
+  }
+ ]
+}

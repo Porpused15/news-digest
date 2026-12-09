@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "al",
+ "name": "Alabama",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Work continues on new Alabama Statehouse ahead of legislative session",
+   "summary": "Construction crews are putting finishing touches on the new Alabama Statehouse, including installing door frames and lobby lights, as legislators prepare for the upcoming session.",
+   "articles": [
+    {
+     "outlet": "Alabama Reflector",
+     "author": "Andrea Tinker, Anna Barrett",
+     "title": "Inside Alabama’s new Statehouse, legislators hope for ‘a fresh start’",
+     "link": "https://alabamareflector.com/2026/12/08/inside-alabamas-new-statehouse-legislators-hope-for-a-fresh-start/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://alabamareflector.com/wp-content/uploads/2026/12/DSC_5545-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Freshman Rep. Lloyd Peeples says he's trying to find his footing",
+   "summary": "Freshman Rep. Lloyd Peeples, R-Vestavia Hills, says he doesn't know what to expect from the upcoming legislative session but anticipates it will be busy. He compared his approach to learning law, saying he modeled his early career on watching more experienced colleagues.",
+   "articles": [
+    {
+     "outlet": "Alabama Reflector",
+     "author": "Andrea Tinker",
+     "title": "Lloyd Peeples trying to ‘gain my footing’ in Alabama House",
+     "link": "https://alabamareflector.com/2026/12/08/lloyd-peeples-trying-to-gain-my-footing-in-alabama-house/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://alabamareflector.com/wp-content/uploads/2026/12/Lloyd-Peeples-1024x576.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

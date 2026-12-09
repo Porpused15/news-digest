@@ -1,0 +1,424 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "il",
+ "name": "Illinois",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Supreme Court denies Madigan's appeal as Illinois House seeks new leader",
+   "summary": "The U.S. Supreme Court denied the appeal of former Illinois House Speaker Michael Madigan, who was sentenced to seven and a half years in federal prison for corruption convictions. The Illinois House is seeking a new leader as Madigan serves his sentence.",
+   "articles": [
+    {
+     "outlet": "Block Club Chicago",
+     "author": "Capitol News Illinois",
+     "title": "U.S. Supreme Court Denies Michael Madigan’s Appeal As Illinois House Seeks A New Leader",
+     "link": "https://blockclubchicago.org/2026/12/08/u-s-supreme-court-denies-michael-madigans-appeal-as-illinois-house-seeks-a-new-leader/",
+     "angle": "Notes Madigan's age and his record as the longest-serving state speaker in U.S. history.",
+     "also_in": [],
+     "image": "https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/240103-MADIGAN-AA-web.jpeg?fit=1024%2C512&ssl=1",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Supreme Court denial and Illinois House leadership search.",
+      "claims": [
+       "The appeal was a likely last-ditch plea at clearing his name.",
+       "The appeal was widely viewed as a longshot.",
+       "The ruling gave Madigan hope convictions stand on shakier footing.",
+       "Welch was chosen in a rushed lame-duck session in 2021."
+      ],
+      "loaded": [
+       "longest-serving state House speaker in American history",
+       "once-impenetrable armor",
+       "chinks in the once-impenetrable armor"
+      ],
+      "sources": [
+       {
+        "name": "Judge Michael Scudder",
+        "primary": true,
+        "side": 0,
+        "role": "7th Circuit appeals judge",
+        "stake": "authority"
+       },
+       {
+        "name": "Judge John Blakey",
+        "primary": true,
+        "side": 0,
+        "role": "U.S. District Judge",
+        "stake": "authority"
+       },
+       {
+        "name": "Federal prosecutors",
+        "primary": true,
+        "side": 2,
+        "role": "federal prosecution team",
+        "stake": "party"
+       },
+       {
+        "name": "WTTW",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       },
+       {
+        "name": "Legislative inspector general",
+        "primary": true,
+        "side": 0,
+        "role": "state oversight body",
+        "stake": "authority"
+       },
+       {
+        "name": "Emanuel 'Chris' Welch",
+        "primary": true,
+        "side": 3,
+        "role": "former Illinois House Speaker",
+        "stake": "party"
+       },
+       {
+        "name": "Snider v. United States",
+        "primary": true,
+        "side": 0,
+        "role": "U.S. Supreme Court ruling",
+        "stake": "authority"
+       },
+       {
+        "name": "Capitol News Illinois",
+        "primary": false,
+        "side": 0,
+        "role": "nonprofit news service",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [
+       "Capitol News Illinois"
+      ],
+      "sides_named": [
+       "Federal prosecutors",
+       "Illinois House Democrats"
+      ],
+      "lead_with": "U.S. Supreme Court denied Michael Madigan's appeal.",
+      "lead_agree": 0,
+      "lead_of": 0,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Michael Madigan": -1.33,
+       "United States Department of Justice": 0,
+       "Illinois General Assembly": 0
+      },
+      "tilt_rel": null,
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "St. Louis Public Radio",
+     "author": "Jerry Nowicki",
+     "title": "U.S. Supreme Court denies Madigan’s appeal as Illinois House seeks a new leader",
+     "link": "https://www.stlpr.org/government-politics-issues/2026-12-08/u-s-supreme-court-denies-madigans-appeal-illinois-house-seeks-new-leader",
+     "angle": "Brief account of the denial and the leadership vacancy.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/d7e6a59/2147483647/strip/false/crop/1140x759+0+0/resize/792x527!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F66%2F9e%2Fd7b502a3402a9a8cfcb438481212%2F240103-madigan-aa-web.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Supreme Court denial and Illinois House leadership search.",
+      "claims": [
+       "The appeal was a likely last-ditch plea at clearing his name.",
+       "The appeal was widely viewed as a longshot.",
+       "The ruling gave Madigan hope convictions stand on shakier footing.",
+       "Welch was chosen in a rushed lame-duck session in 2021."
+      ],
+      "loaded": [
+       "longest-serving state House speaker in American history",
+       "once-impenetrable armor",
+       "chinks in the once-impenetrable armor"
+      ],
+      "sources": [
+       {
+        "name": "Judge Michael Scudder",
+        "primary": true,
+        "side": 0,
+        "role": "7th Circuit appeals judge",
+        "stake": "authority"
+       },
+       {
+        "name": "Judge John Blakey",
+        "primary": true,
+        "side": 0,
+        "role": "U.S. District Judge",
+        "stake": "authority"
+       },
+       {
+        "name": "Federal prosecutors",
+        "primary": true,
+        "side": 2,
+        "role": "federal prosecution team",
+        "stake": "party"
+       },
+       {
+        "name": "WTTW",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       },
+       {
+        "name": "Legislative inspector general",
+        "primary": true,
+        "side": 0,
+        "role": "state oversight body",
+        "stake": "authority"
+       },
+       {
+        "name": "Emanuel 'Chris' Welch",
+        "primary": true,
+        "side": 3,
+        "role": "former Illinois House Speaker",
+        "stake": "party"
+       },
+       {
+        "name": "Snider v. United States",
+        "primary": true,
+        "side": 0,
+        "role": "U.S. Supreme Court ruling",
+        "stake": "authority"
+       },
+       {
+        "name": "Capitol News Illinois",
+        "primary": false,
+        "side": 0,
+        "role": "nonprofit news service",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [
+       "Capitol News Illinois"
+      ],
+      "sides_named": [
+       "Federal prosecutors",
+       "Illinois House Democrats"
+      ],
+      "lead_with": "U.S. Supreme Court denied Michael Madigan's appeal.",
+      "lead_agree": 0,
+      "lead_of": 0,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Michael Madigan": -1.33,
+       "United States Department of Justice": 0,
+       "Illinois General Assembly": 0
+      },
+      "tilt_rel": null,
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Judge Michael Scudder",
+      "role": "7th Circuit appeals judge",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Block Club Chicago",
+       "St. Louis Public Radio"
+      ]
+     },
+     {
+      "name": "Judge John Blakey",
+      "role": "U.S. District Judge",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Block Club Chicago",
+       "St. Louis Public Radio"
+      ]
+     },
+     {
+      "name": "Federal prosecutors",
+      "role": "federal prosecution team",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Block Club Chicago",
+       "St. Louis Public Radio"
+      ]
+     },
+     {
+      "name": "WTTW",
+      "role": "news outlet",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Block Club Chicago",
+       "St. Louis Public Radio"
+      ]
+     },
+     {
+      "name": "Legislative inspector general",
+      "role": "state oversight body",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Block Club Chicago",
+       "St. Louis Public Radio"
+      ]
+     },
+     {
+      "name": "Emanuel 'Chris' Welch",
+      "role": "former Illinois House Speaker",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "Block Club Chicago",
+       "St. Louis Public Radio"
+      ]
+     }
+    ],
+    "unheard": [
+     "Michael Madigan"
+    ],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 1
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "U.S. Supreme Court denied Michael Madigan's appeal.",
+     "lead_agree": 1,
+     "lead_of": 1,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Michael Madigan": 0,
+      "United States Department of Justice": 0,
+      "Illinois General Assembly": 0
+     },
+     "tilt_rel": {
+      "Michael Madigan": 1.33,
+      "United States Department of Justice": -0.67,
+      "Illinois General Assembly": -0.67
+     }
+    },
+    "only": [],
+    "same": [
+     [
+      "Block Club Chicago",
+      "St. Louis Public Radio"
+     ]
+    ],
+    "sides": [
+     "Michael Madigan",
+     "Federal prosecutors",
+     "Illinois House Democrats"
+    ],
+    "field_tilt": {
+     "Michael Madigan": -1.33
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Illinois finds record number of people unfit for trial as they remain in jail",
+   "summary": "Illinois has found more people unfit for trial than in any year in the past eight, yet many remain incarcerated while awaiting resolution. In October, a task force recommended increasing funding for outpatient fitness restoration and improving data collection.",
+   "articles": [
+    {
+     "outlet": "Block Club Chicago",
+     "author": "Meredith Newman, Illinois Answers Project",
+     "title": "Illinoisans Are Being Found Unfit For Trial At Highest Number In 8 Years. They’re Still Languishing In Jail",
+     "link": "https://blockclubchicago.org/2026/12/08/illinoisans-are-being-found-unfit-for-trial-at-highest-number-in-8-years-theyre-still-languishing-in-jail/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/DHS_1_DRAFT.webp?fit=1024%2C732&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Immigration",
+   "headline": "Illinois attorney general missed forbidden ICE transfers during sheriff's office probe",
+   "summary": "Illinois Attorney General Kwame Raoul's office closed its investigation into the Madison County sheriff's office in September 2025 without catching violations of the TRUST Act. The sheriff's office was identified as the state's worst TRUST Act offender.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Aura Bogado",
+     "title": "Illinois attorney general failed to catch forbidden ICE transfers while probing sheriff’s office",
+     "link": "https://chicago.suntimes.com/the-watchdogs/2026/12/08/ice-raoul-trump-injustice-watch",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/b4be9f0/2147483647/strip/true/crop/6122x4083+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5f%2Fe9%2Fc262328d4b72b4f9846827177ff7%2Fraoultrump-260121-19.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Analysis: 3 in 4 reported rapes at Illinois colleges occurred in student housing",
+   "summary": "An analysis shows that since 2014, three out of every four reported rapes at Illinois colleges happened in student housing.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Cam Rodriguez",
+     "title": "At Illinois colleges, 3 in 4 reported rapes happened in student housing since 2014, analysis shows",
+     "link": "https://chicago.suntimes.com/education/2026/12/08/at-illinois-colleges-3-in-4-reported-rapes-happened-in-student-housing-since-2014-analysis-shows",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/83a8941/2147483647/strip/true/crop/4096x2304+0+0/resize/840x473!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3c%2Ff2%2Fa344629a429ca94fd1786fb05256%2Fdrom-illo-draft-3.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "AOC's Senate run reshapes 2028 Democratic field, could boost Pritzker bid",
+   "summary": "U.S. Rep. Alexandria Ocasio-Cortez's decision to run for Chuck Schumer's Senate seat has created a ripple effect in the 2028 Democratic presidential field. The Sun-Times reports that the move could send progressive voters toward Gov. JB Pritzker, who has run on a progressive economic populist platform since his first campaign for governor in 2018.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Tina Sfondeles",
+     "title": "What AOC's Senate run means for a Gov. JB Pritzker presidential bid",
+     "link": "https://chicago.suntimes.com/elections/2026/12/08/what-aocs-senate-run-means-for-a-gov-jb-pritzker-presidential-bid",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/2a0bf15/2147483647/strip/true/crop/8192x5464+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F6d%2F41e28b874a74a5cd7b557784ae00%2Filgovernor-261104-279.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1218 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "md",
+ "name": "Maryland",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Education",
+   "headline": "Maryland public school enrollment falls to lowest level in a decade",
+   "summary": "Maryland public school enrollment dropped by nearly 20,000 students over the past year to 860,783 this fall, the lowest point in a decade, according to data released Tuesday by the state Department of Education. Montgomery and Prince George's County schools were among the hardest hit.",
+   "articles": [
+    {
+     "outlet": "Maryland Matters",
+     "author": "William J. Ford",
+     "title": "Public school enrollment fell by nearly 20,000 students across the state last year",
+     "link": "https://marylandmatters.org/2026/12/09/public-school-enrollment-fell-by-nearly-20000-students-across-the-state-last-year/",
+     "angle": "Provides the full enrollment figure and the size of the decline over the past year.",
+     "also_in": [],
+     "image": "https://marylandmatters.org/wp-content/uploads/2026/12/MD-State-Dept.-of-Ed-12-8-2026-1024x570.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Enrollment fell by nearly 20,000 students across the state.",
+      "claims": [
+       "Unclear if public schools will receive additional funding."
+      ],
+      "loaded": [
+       "sobering"
+      ],
+      "sources": [
+       {
+        "name": "Maryland State Department of Education",
+        "primary": true,
+        "side": 1,
+        "role": "state education agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Geoff Sanderson",
+        "primary": true,
+        "side": 1,
+        "role": "deputy state superintendent of accountability",
+        "stake": "authority"
+       },
+       {
+        "name": "National Education Association",
+        "primary": false,
+        "side": 0,
+        "role": "teachers' union",
+        "stake": "party"
+       },
+       {
+        "name": "Maryland Department of Planning",
+        "primary": true,
+        "side": 2,
+        "role": "state planning agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Peggy Carr",
+        "primary": true,
+        "side": 0,
+        "role": "state board member, former NCES commissioner",
+        "stake": "expert"
+       },
+       {
+        "name": "Joshua Michael",
+        "primary": true,
+        "side": 0,
+        "role": "state board president",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Maryland State Department of Education",
+       "Maryland Department of Planning"
+      ],
+      "lead_with": "Maryland public school enrollment fell by nearly 20,000 students over the past year.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "Maryland State Department of Education": 0,
+       "Maryland Department of Planning": 0
+      },
+      "tilt_rel": {
+       "Maryland State Department of Education": 0.17,
+       "Maryland Department of Planning": -0.17
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBS Baltimore",
+     "author": "Adam Thompson",
+     "title": "Maryland public school enrollment falls to lowest level in a decade",
+     "link": "https://www.cbsnews.com/baltimore/news/maryland-public-school-enrollment-falls-to-lowest-level-in-a-decade/",
+     "angle": "Confirms the 10-year low reported by the state Department of Education.",
+     "also_in": [],
+     "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2020/09/08/fbd23c73-50c4-4e92-8c2a-00eec4d8625d/thumbnail/1024x576/b23b9df37f87ce1cfb2e525dc056869f/school.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Enrollment falls to lowest level in 10 years.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Maryland State Department of Education",
+        "primary": true,
+        "side": 1,
+        "role": "state education agency",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Maryland State Department of Education"
+      ],
+      "lead_with": "Enrollment stood at 860,783 this fall, the lowest point in a decade.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 12,
+      "left_out": [
+       "Montgomery and Prince George's County schools were among the hardest hit.",
+       "Second straight year of enrollment declines.",
+       "Enrollment peaked at 909,414 in 2019.",
+       "School funding is based on student population.",
+       "Officials looking to refine Blueprint for Maryland's Future.",
+       "All 24 school systems lost students.",
+       "Black students at 32.3%; white students at 30.7%; Latino students at 23.8%.",
+       "Peggy Carr said national data resembles Maryland figures.",
+       "Sanderson attributed decline to lower birth rates and drop in English learners."
+      ],
+      "tilt": {
+       "Maryland State Department of Education": 0,
+       "Maryland Department of Planning": 0
+      },
+      "tilt_rel": {
+       "Maryland State Department of Education": 0.17,
+       "Maryland Department of Planning": -0.17
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBS Baltimore",
+     "author": "CBS Baltimore",
+     "title": "Maryland State Department of Education reports lowest enrollment in a decade",
+     "link": "https://www.cbsnews.com/baltimore/video/maryland-state-department-of-education-reports-lowest-enrollment-in-a-decade/",
+     "angle": "Brief summary of the Department of Education's enrollment report.",
+     "also_in": [],
+     "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/7789a3fe-0379-4679-b9df-bf78696f5539/thumbnail/1024x576/c9e9b493fe0a3ae12821423b2cdd98e3/fc5244a1a28ddf7252e6ccd9705c485e.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "State education department reports lowest enrollment in a decade.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Maryland State Department of Education",
+        "primary": true,
+        "side": 1,
+        "role": "state education agency",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Maryland State Department of Education"
+      ],
+      "lead_with": "Enrollment stood at 860,783 this fall, the lowest point in a decade.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 12,
+      "left_out": [
+       "Maryland public school enrollment fell by nearly 20,000 students over the past year.",
+       "Montgomery and Prince George's County schools were among the hardest hit.",
+       "Second straight year of enrollment declines.",
+       "Enrollment peaked at 909,414 in 2019.",
+       "School funding is based on student population.",
+       "Officials looking to refine Blueprint for Maryland's Future.",
+       "All 24 school systems lost students.",
+       "Black students at 32.3%; white students at 30.7%; Latino students at 23.8%.",
+       "Peggy Carr said national data resembles Maryland figures.",
+       "Sanderson attributed decline to lower birth rates and drop in English learners."
+      ],
+      "tilt": {
+       "Maryland State Department of Education": 0,
+       "Maryland Department of Planning": 0
+      },
+      "tilt_rel": {
+       "Maryland State Department of Education": 0.17,
+       "Maryland Department of Planning": -0.17
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Baltimore Banner",
+     "author": "Liz Bowie",
+     "title": "Maryland public school enrollment drops to lowest point in 10 years",
+     "link": "https://www.thebanner.com/education/k-12-schools/maryland-public-school-enrollment-drop-LL66FMZWEJE2XHIUHWTXQ35THA/",
+     "angle": "Identifies Montgomery and Prince George's County as the hardest-hit districts.",
+     "also_in": [],
+     "image": "https://baltimorebanner-the-baltimore-banner-prod.web.arc-cdn.net/resizer/v2/CKKOB7E44NHLDKD3LDZDJ7YREA.jpg?auth=8dcbd9499d2243e4f810aa74329de99ca300eaeca9bd855d415adb3d0bac3a3f&smart=true&width=3000&height=2000",
+     "image_credit": "Meredith Rizzo for The Banner",
+     "coverage": {
+      "kind": "news",
+      "lead": "Schools lost more than 19,000 students; lowest point in a decade.",
+      "claims": [
+       "School districts forced to confront closing schools and hiring fewer teachers.",
+       "Public schools bracing for potential decline in revenue.",
+       "Unclear if districts will receive expected Blueprint funding.",
+       "Many families abandoned public schools for homeschooling and private schools."
+      ],
+      "loaded": [
+       "falling off the cliff",
+       "abandoned",
+       "landmark"
+      ],
+      "sources": [
+       {
+        "name": "Maryland State Department of Education",
+        "primary": true,
+        "side": 1,
+        "role": "state education agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Peggy Carr",
+        "primary": true,
+        "side": 0,
+        "role": "state board member",
+        "stake": "expert"
+       },
+       {
+        "name": "Geoff Sanderson",
+        "primary": true,
+        "side": 1,
+        "role": "chief of accountability, state education department",
+        "stake": "authority"
+       },
+       {
+        "name": "Maryland Department of Planning",
+        "primary": true,
+        "side": 2,
+        "role": "state planning agency",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Maryland State Department of Education",
+       "Maryland Department of Planning"
+      ],
+      "lead_with": "Enrollment stood at 860,783 this fall, the lowest point in a decade.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [],
+      "tilt": {
+       "Maryland State Department of Education": 0,
+       "Maryland Department of Planning": 0
+      },
+      "tilt_rel": {
+       "Maryland State Department of Education": -0.5,
+       "Maryland Department of Planning": 0.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Maryland State Department of Education",
+      "role": "state education agency",
+      "stake": "authority",
+      "side": 1,
+      "outlets": [
+       "Maryland Matters",
+       "CBS Baltimore",
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "name": "Geoff Sanderson",
+      "role": "deputy state superintendent of accountability",
+      "stake": "authority",
+      "side": 1,
+      "outlets": [
+       "Maryland Matters",
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "name": "Maryland Department of Planning",
+      "role": "state planning agency",
+      "stake": "authority",
+      "side": 2,
+      "outlets": [
+       "Maryland Matters",
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "name": "Peggy Carr",
+      "role": "state board member, former NCES commissioner",
+      "stake": "expert",
+      "side": 0,
+      "outlets": [
+       "Maryland Matters",
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "name": "National Education Association",
+      "role": "teachers' union",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "name": "Joshua Michael",
+      "role": "state board president",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Maryland Matters"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Maryland public school enrollment fell by nearly 20,000 students over the past year.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "lead": "Enrollment stood at 860,783 this fall, the lowest point in a decade.",
+      "outlets": [
+       "CBS Baltimore",
+       "CBS Baltimore",
+       "Baltimore Banner"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 4
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Enrollment stood at 860,783 this fall, the lowest point in a decade.",
+     "lead_agree": 3,
+     "lead_of": 4,
+     "shared": 12,
+     "left_out": [
+      "Second straight year of enrollment declines.",
+      "Enrollment peaked at 909,414 in 2019.",
+      "School funding is based on student population.",
+      "Officials looking to refine Blueprint for Maryland's Future.",
+      "All 24 school systems lost students.",
+      "Black students at 32.3%; white students at 30.7%; Latino students at 23.8%.",
+      "Peggy Carr said national data resembles Maryland figures.",
+      "Sanderson attributed decline to lower birth rates and drop in English learners."
+     ],
+     "tilt": {
+      "Maryland State Department of Education": 0,
+      "Maryland Department of Planning": 0
+     },
+     "tilt_rel": {
+      "Maryland State Department of Education": 0.12,
+      "Maryland Department of Planning": -0.12
+     }
+    },
+    "only": [
+     {
+      "fact": "2.2% drop was second-biggest of the decade after 2.9% pandemic-era drop.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Geoff Sanderson said most states are experiencing enrollment reductions.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "NEA report: only six states/DC showed slight enrollment increases.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Maryland births fell from ~74,000 in 2015 to 65,783 in 2024.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Homeschooling grew from 27,828 to 40,653 over the decade.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Nonpublic school enrollment grew from 123,541 to 134,955 over the decade.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "State faces a nearly $3 billion budget shortfall.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "State faces a $2.5 billion funding gap for next year.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Wicomico County had highest decline at 3.5%; Kent County lowest at 0.2%.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Kindergarten had highest decline at 8.1% since 2023.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "State board President Joshua Michael called the data 'sobering.'",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Private and nonpublic school attendance also declined.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Nationwide birth decline began in 2010; projections say it continues through 2035.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Planning department predicted 5,000 loss over two years; actual loss was 30,000.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Planning department did not immediately answer a request for comment.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Sanderson suggested national immigration crackdown could be at play.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "5.5% drop in English learners reported last year.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Prince George's and Montgomery each lost more than 4,200 students (3%).",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Baltimore County lost 2,562; Howard lost 1,449; Baltimore City lost 1,655.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Anne Arundel County's decline was less than 1%.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Enrollment fell off during the pandemic when schools moved online.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Public school enrollment bounced back to ~890,000 in 2023.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Homeschooling percentage decline slightly larger than public school decline.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Over 80% of 1.05 million students in the state attend public schools.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Black students slightly surpassed white students in enrollment for two years.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Planning department will release updated forecasts later this week.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Maryland State Department of Education",
+     "Maryland Department of Planning"
+    ],
+    "field_tilt": null,
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   }
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Maryland, DC and Virginia sign agreement on cross-border traffic camera enforcement",
+   "summary": "The governors of Maryland and Virginia and the mayor of Washington, DC signed a Memorandum of Agreement to create a first-in-the-nation regional ticket reciprocity system for speed and red light camera violations. Currently, there is no effective way to enforce camera tickets across the three jurisdictions, allowing out-of-state drivers to accrue unpaid fines.",
+   "articles": [
+    {
+     "outlet": "CBS Baltimore",
+     "author": "Bryan Lynn",
+     "title": "Maryland signs agreement with DC and Virginia to cooperate on enforcing camera-based traffic violations",
+     "link": "https://www.cbsnews.com/baltimore/news/maryland-virgina-dc-agreement-enforce-camera-traffic-violations/",
+     "angle": "Reports on the agreement from the perspective of the three leaders involved.",
+     "also_in": [],
+     "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2025/03/06/8a51b3bb-eb57-4960-8e63-226c45f35a75/thumbnail/1024x576/3a0a70ea91af6e4c5f1056e26d02d4fa/gettyimages-2167189015.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Drivers will be held accountable across state lines.",
+      "claims": [
+       "Drivers in the DMV will soon be held accountable for camera violations across state lines.",
+       "Drivers hope the agreement levels the playing field."
+      ],
+      "loaded": [
+       "primary offender",
+       "racked up"
+      ],
+      "sources": [
+       {
+        "name": "Gov. Wes Moore",
+        "primary": true,
+        "side": 1,
+        "role": "Maryland governor",
+        "stake": "party"
+       },
+       {
+        "name": "Maryland Motor Vehicle Administrator Chrissy Nizer",
+        "primary": true,
+        "side": 1,
+        "role": "Maryland motor vehicle administrator",
+        "stake": "party"
+       },
+       {
+        "name": "Ron Weiss",
+        "primary": true,
+        "side": 1,
+        "role": "SafeRoadsMD road safety advocate",
+        "stake": "other"
+       },
+       {
+        "name": "SafeRoadsMD",
+        "primary": false,
+        "side": 1,
+        "role": "road safety advocacy group",
+        "stake": "other"
+       },
+       {
+        "name": "Baltimore City officials",
+        "primary": true,
+        "side": 1,
+        "role": "city officials",
+        "stake": "party"
+       },
+       {
+        "name": "state audit",
+        "primary": true,
+        "side": 0,
+        "role": "state auditor",
+        "stake": "authority"
+       },
+       {
+        "name": "MDTA",
+        "primary": true,
+        "side": 1,
+        "role": "Maryland Transportation Authority",
+        "stake": "party"
+       },
+       {
+        "name": "David Sanchez",
+        "primary": true,
+        "side": 0,
+        "role": "Baltimore driver",
+        "stake": "affected"
+       },
+       {
+        "name": "Dashaun Kay",
+        "primary": true,
+        "side": 0,
+        "role": "Washington DC driver",
+        "stake": "affected"
+       },
+       {
+        "name": "leaders' statement",
+        "primary": true,
+        "side": 1,
+        "role": "joint statement by three leaders",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [
+       "THE CITY"
+      ],
+      "sides_named": [
+       "Maryland, DC and Virginia governments"
+      ],
+      "lead_with": "Unpaid tickets will lead to registration holds on vehicles.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 5,
+      "left_out": [
+       "Maryland passed a law authorizing reciprocal agreements with other jurisdictions.",
+       "Officials say agreement is about safety, not recouping money."
+      ],
+      "tilt": {
+       "Government of Maryland": 2.0,
+       "Out-of-state drivers with unpaid camera tickets": -2.0
+      },
+      "tilt_rel": {
+       "Government of Maryland": 0.67,
+       "Out-of-state drivers with unpaid camera tickets": -0.67
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "WYPR",
+     "author": "Sarah Petrowich",
+     "title": "Maryland, DC and Virginia to pursue unpaid speed and red light camera ticket reciprocity system",
+     "link": "https://www.wypr.org/wypr-news/2026-12-08/maryland-dc-and-virginia-to-pursue-unpaid-speed-and-red-light-camera-ticket-reciprocity-system",
+     "angle": "Explains the current enforcement gap and describes the agreement as first-in-the-nation.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/ee550bc/2147483647/strip/false/crop/1024x625+0+0/resize/792x483!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fef%2F0c%2F773c4d8d47fa95000d703d1479de%2Fjonesfalls.JPG",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Three jurisdictions pursue camera ticket reciprocity system.",
+      "claims": [
+       "Registration holds will be placed on vehicles with unpaid violations by April 2028."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Gov. Wes Moore",
+        "primary": true,
+        "side": 1,
+        "role": "Maryland governor",
+        "stake": "party"
+       },
+       {
+        "name": "Maryland senior administrative official",
+        "primary": true,
+        "side": 1,
+        "role": "senior administrative official",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Maryland, DC and Virginia governments"
+      ],
+      "lead_with": "Governors of MD and VA and DC mayor signed a Memorandum of Agreement.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 5,
+      "left_out": [
+       "Nearly 82% of camera tickets to Virginia drivers in Baltimore in 2024 went unpaid.",
+       "Jurisdictions will limit registering vehicles where drivers don't reside."
+      ],
+      "tilt": {
+       "Government of Maryland": 0,
+       "Out-of-state drivers with unpaid camera tickets": 0
+      },
+      "tilt_rel": {
+       "Government of Maryland": -1.33,
+       "Out-of-state drivers with unpaid camera tickets": 1.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBS Baltimore",
+     "author": "CBS Baltimore",
+     "title": "Maryland signs agreement with DC and Virginia to cooperate on enforcing camera-based traffic violati",
+     "link": "https://www.cbsnews.com/baltimore/video/maryland-signs-agreement-with-dc-and-virginia-to-cooperate-on-enforcing-camera-based-traffic-violati/",
+     "angle": "Brief summary of the agreement.",
+     "also_in": [],
+     "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/08/8444ace2-d89a-4721-a41f-2d32a7797c73/thumbnail/1024x576/64397c28920a53c3421b580a40ad20bf/b5b074d84c329594af2f766a6044e6be.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Maryland, Virginia and DC agree to cooperate on camera enforcement.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Governors of MD and VA and DC mayor signed a Memorandum of Agreement.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 12,
+      "left_out": [
+       "The agreement creates a first-in-the-nation regional ticket reciprocity system.",
+       "The system covers speed and red light camera violations.",
+       "Currently no effective way to enforce camera tickets across jurisdictions.",
+       "Out-of-state drivers can currently accrue unpaid fines without enforcement.",
+       "Nearly 82% of camera tickets to Virginia drivers in Baltimore in 2024 went unpaid.",
+       "Implementation agreement due by July 1, 2027; changes effective April 1, 2028.",
+       "Maryland and DC have laws in place; Virginia needs enabling legislation.",
+       "Unpaid tickets will lead to registration holds on vehicles.",
+       "Jurisdictions will limit registering vehicles where drivers don't reside.",
+       "Maryland passed a law authorizing reciprocal agreements with other jurisdictions.",
+       "Officials say agreement is about safety, not recouping money."
+      ],
+      "tilt": {
+       "Government of Maryland": -2.0,
+       "Out-of-state drivers with unpaid camera tickets": 2.0
+      },
+      "tilt_rel": {
+       "Government of Maryland": -4.67,
+       "Out-of-state drivers with unpaid camera tickets": 4.67
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Baltimore Banner",
+     "author": "Daniel Zawodny",
+     "title": "Maryland gets help from Virginia in trying to make bad drivers pay up",
+     "link": "https://www.thebanner.com/community/transportation/maryland-virginia-tags-speeding-tickets-6744DTLJABCFDFQQMIVJNKN7ZM/",
+     "angle": "Focuses on how the deal could close a loophole for Maryland drivers with Virginia plates.",
+     "also_in": [],
+     "image": "https://baltimorebanner-the-baltimore-banner-prod.web.arc-cdn.net/resizer/v2/UZW557HXFNDE3KMGG3M4QR52L4.jpg?auth=87cd32d42aab128104810e05bd011b92fe24354ffc1aee87e35a1f03eb545abc&smart=true&width=3145&height=2001",
+     "image_credit": "Kevin Dietsch",
+     "coverage": {
+      "kind": "news",
+      "lead": "Virginia-registered bad drivers may have to pay up.",
+      "claims": [
+       "A Baltimore driver with a Virginia plate could become an endangered species.",
+       "Virginia's lack of residency requirement is a long-abused loophole.",
+       "Tens of thousands of Marylanders got Virginia plates to avoid camera fines."
+      ],
+      "loaded": [
+       "bad drivers",
+       "endangered species",
+       "pay up",
+       "long-abused loophole",
+       "effectively shielding them",
+       "get away with unsafe driving habits",
+       "A whopping 82%"
+      ],
+      "sources": [
+       {
+        "name": "Gov. Wes Moore",
+        "primary": true,
+        "side": 1,
+        "role": "Maryland governor",
+        "stake": "party"
+       },
+       {
+        "name": "officials from three jurisdictions",
+        "primary": true,
+        "side": 1,
+        "role": "jurisdiction officials",
+        "stake": "party"
+       },
+       {
+        "name": "Open Baltimore",
+        "primary": true,
+        "side": 0,
+        "role": "city open data portal",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Maryland, DC and Virginia governments"
+      ],
+      "lead_with": "Governors of MD and VA and DC mayor signed a Memorandum of Agreement.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 8,
+      "left_out": [
+       "The agreement creates a first-in-the-nation regional ticket reciprocity system.",
+       "The system covers speed and red light camera violations.",
+       "Currently no effective way to enforce camera tickets across jurisdictions.",
+       "Implementation agreement due by July 1, 2027; changes effective April 1, 2028.",
+       "Maryland and DC have laws in place; Virginia needs enabling legislation."
+      ],
+      "tilt": {
+       "Government of Maryland": 5.5,
+       "Out-of-state drivers with unpaid camera tickets": -5.5
+      },
+      "tilt_rel": {
+       "Government of Maryland": 5.33,
+       "Out-of-state drivers with unpaid camera tickets": -5.33
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Gov. Wes Moore",
+      "role": "Maryland governor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBS Baltimore",
+       "WYPR",
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "name": "Maryland Motor Vehicle Administrator Chrissy Nizer",
+      "role": "Maryland motor vehicle administrator",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBS Baltimore"
+      ]
+     },
+     {
+      "name": "Ron Weiss",
+      "role": "SafeRoadsMD road safety advocate",
+      "stake": "other",
+      "side": 1,
+      "outlets": [
+       "CBS Baltimore"
+      ]
+     },
+     {
+      "name": "SafeRoadsMD",
+      "role": "road safety advocacy group",
+      "stake": "other",
+      "side": 1,
+      "outlets": [
+       "CBS Baltimore"
+      ]
+     },
+     {
+      "name": "Baltimore City officials",
+      "role": "city officials",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBS Baltimore"
+      ]
+     },
+     {
+      "name": "state audit",
+      "role": "state auditor",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBS Baltimore"
+      ]
+     }
+    ],
+    "unheard": [
+     "Out-of-state drivers with unpaid camera tickets"
+    ],
+    "leads": [
+     {
+      "lead": "Unpaid tickets will lead to registration holds on vehicles.",
+      "outlets": [
+       "CBS Baltimore"
+      ]
+     },
+     {
+      "lead": "Governors of MD and VA and DC mayor signed a Memorandum of Agreement.",
+      "outlets": [
+       "WYPR",
+       "CBS Baltimore",
+       "Baltimore Banner"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Maryland passed a law authorizing reciprocal agreements with other jurisdictions.",
+      "lacking": "CBS Baltimore",
+      "carried_by": [
+       "WYPR",
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Officials say agreement is about safety, not recouping money.",
+      "lacking": "CBS Baltimore",
+      "carried_by": [
+       "WYPR",
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Nearly 82% of camera tickets to Virginia drivers in Baltimore in 2024 went unpaid.",
+      "lacking": "WYPR",
+      "carried_by": [
+       "CBS Baltimore",
+       "Baltimore Banner"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 4
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Governors of MD and VA and DC mayor signed a Memorandum of Agreement.",
+     "lead_agree": 3,
+     "lead_of": 4,
+     "shared": 12,
+     "left_out": [
+      "Nearly 82% of camera tickets to Virginia drivers in Baltimore in 2024 went unpaid.",
+      "Implementation agreement due by July 1, 2027; changes effective April 1, 2028.",
+      "Maryland and DC have laws in place; Virginia needs enabling legislation.",
+      "Unpaid tickets will lead to registration holds on vehicles.",
+      "Jurisdictions will limit registering vehicles where drivers don't reside.",
+      "Maryland passed a law authorizing reciprocal agreements with other jurisdictions.",
+      "Officials say agreement is about safety, not recouping money."
+     ],
+     "tilt": {
+      "Government of Maryland": -2.0,
+      "Out-of-state drivers with unpaid camera tickets": 2.0
+     },
+     "tilt_rel": {
+      "Government of Maryland": -3.5,
+      "Out-of-state drivers with unpaid camera tickets": 3.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Out-of-state vehicles have $818.1 million in unpaid tolls.",
+      "outlets": [
+       "CBS Baltimore"
+      ]
+     },
+     {
+      "fact": "Virginia vehicles responsible for $234.7 million in unpaid tolls alone.",
+      "outlets": [
+       "CBS Baltimore"
+      ]
+     },
+     {
+      "fact": "DC will allocate up to $150 million in fines to WMATA.",
+      "outlets": [
+       "CBS Baltimore"
+      ]
+     },
+     {
+      "fact": "Roughly 26% of automated enforcement violations involved out-of-state vehicles.",
+      "outlets": [
+       "WYPR"
+      ]
+     },
+     {
+      "fact": "Virginia does not require state residency to register a vehicle.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "12 of 25 vehicles with most unpaid Baltimore tickets had Virginia plates.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "Roughly 23% of tickets to Maryland-tagged vehicles went unpaid.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     },
+     {
+      "fact": "More than 68,000 parking citations issued to out-of-state vehicles in 2025.",
+      "outlets": [
+       "CBS Baltimore"
+      ]
+     },
+     {
+      "fact": "MDTA did not take available action to collect unpaid tolls, audit found.",
+      "outlets": [
+       "CBS Baltimore"
+      ]
+     },
+     {
+      "fact": "Revenue from camera program flows to entity managing the camera.",
+      "outlets": [
+       "WYPR"
+      ]
+     },
+     {
+      "fact": "Maryland MVA can issue fines for improperly registered vehicles.",
+      "outlets": [
+       "WYPR"
+      ]
+     },
+     {
+      "fact": "Owners of top unpaid-ticket vehicles owed over $74,000 for 1,650 tickets.",
+      "outlets": [
+       "Baltimore Banner"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Maryland, DC and Virginia governments",
+     "Out-of-state drivers with unpaid camera tickets"
+    ],
+    "field_tilt": {
+     "Government of Maryland": 1.38,
+     "Out-of-state drivers with unpaid camera tickets": -1.38
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   }
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Maryland's fired federal workers seek congressional investigation with Democrats in charge",
+   "summary": "Maryland's fired federal workers want Congress to investigate their dismissals and whether any laws were broken, establish new job protections, and document the costs and consequences of the Trump administration's actions.",
+   "articles": [
+    {
+     "outlet": "Baltimore Banner",
+     "author": "Brenda Wintrode",
+     "title": "Maryland’s fired feds want answers on DOGE with Democrats taking charge",
+     "link": "https://www.thebanner.com/economy/careers/trump-federal-workers-maryland-firings-doge-JSZ4AOP2FBCCLMMT4434OQNYQM/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://baltimorebanner-the-baltimore-banner-prod.web.arc-cdn.net/resizer/v2/KZG45VMKDNGY5PBSICF6VGAYSI.jpg?auth=948993c5e0dbfda7c90c8477cef9a10abf0a6d0d00092bbde882bc1d1ab3a13e&smart=true&width=8192&height=5464",
+     "image_credit": "Chip Somodevilla"
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "State Board of Education looks to refine Blueprint education reform plan",
+   "summary": "The state Board of Education approved a 2027 legislative agenda Tuesday that includes refining the Blueprint for Maryland's Future, one day after an independent report said the multibillion-dollar education reform plan is working but needs improvement.",
+   "articles": [
+    {
+     "outlet": "Maryland Matters",
+     "author": "William J. Ford",
+     "title": "State Department of Education looks to ‘refine’ Blueprint education reform plan",
+     "link": "https://marylandmatters.org/2026/12/09/state-department-of-education-looks-to-refine-blueprint-education-reform-plan/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://marylandmatters.org/wp-content/uploads/2026/10/Tom-Fetherman-8th-grade-math-8-28-2026-1024x768.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Teacher attendance could factor into Maryland school ratings",
+   "summary": "The state's revamped school rating system could include teacher attendance as a measure of school quality.",
+   "articles": [
+    {
+     "outlet": "Baltimore Banner",
+     "author": "Kristen Griffith",
+     "title": "Teacher attendance could soon influence Maryland school ratings",
+     "link": "https://www.thebanner.com/education/k-12-schools/maryland-teacher-attendance-LSBCRV6D4RCYTCOHXQQOISTRSM/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://baltimorebanner-the-baltimore-banner-prod.web.arc-cdn.net/resizer/v2/AFYSALNIQJHVHMYNWRS423B2KA.jpg?auth=bc63ff605d075c202fffec2783d83fcabbae1ee88975af2dfa5d9409c3fd7b33&smart=true&width=6016&height=4016",
+     "image_credit": "Marie Machin for The Baltimore Banner"
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Maryland pediatrician urges families to stay up to date on measles vaccines",
+   "summary": "With measles cases reported across the country, a Maryland pediatrician addressed parental concerns and urged families to stay current on vaccinations, noting that some vaccinated people can still become infected.",
+   "articles": [
+    {
+     "outlet": "CBS Baltimore",
+     "author": "Nicky Zizaza",
+     "title": "Maryland pediatrician addresses measles concerns, urges families to stay up to date on vaccines",
+     "link": "https://www.cbsnews.com/baltimore/news/maryland-pediatrician-measles-concerns-vaccines/",
+     "angle": "Addresses parental concerns about measles protection amid rising cases.",
+     "also_in": [],
+     "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/16/154b4164-bf51-4229-9f5b-152b4102ea98/thumbnail/1024x576/f0d5cb5310e0af8214b4fd9592b9bdc1/cbsn-fusion-dr-deborah-birx-on-us-loss-of-measles-elimination-status-thumbnail.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBS Baltimore",
+     "author": "CBS Baltimore",
+     "title": "Maryland doctor stresses importance and effectiveness of MMR vaccine",
+     "link": "https://www.cbsnews.com/baltimore/video/maryland-doctor-stresses-importance-and-effectiveness-of-mmr-vaccine/",
+     "angle": "Focuses on the importance and effectiveness of the MMR vaccine.",
+     "also_in": [],
+     "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/08/fd863d8f-882c-4b8c-8013-5472c572d832/thumbnail/1024x576/49e7273ae5f3ee6d114c7de49b669388/f668e20c7373f7dc234cfc3c9895eda6.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Lt. Gov. Aruna Miller heading to India for trade trip",
+   "summary": "Lt. Gov. Aruna Miller will travel to India next week for a trade trip focused on Maryland's growing industries of quantum computing, aerospace and life sciences, as well as building partnerships with Indian universities and companies.",
+   "articles": [
+    {
+     "outlet": "Baltimore Banner",
+     "author": "Pamela Wood",
+     "title": "Lt. Gov. Aruna Miller heading to India for trade trip next week",
+     "link": "https://www.thebanner.com/politics-power/state-government/aruna-miller-india-trade-trip-5IQACUGWFFDBBCWPOUTCJGSXYU/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://baltimorebanner-the-baltimore-banner-prod.web.arc-cdn.net/resizer/v2/7LZFP7EJQBFRHP3W76KMNUKG6U.jpg?auth=c2f7d382a31ea164a865e938a4b415feec1a53d6e801465bf1647f09b29a4278&smart=true&width=5136&height=3424",
+     "image_credit": "Ulysses Muñoz"
+    }
+   ]
+  }
+ ]
+}

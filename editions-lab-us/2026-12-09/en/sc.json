@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "sc",
+ "name": "South Carolina",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "South Carolina House Democrats oust longtime minority leader Todd Rutherford",
+   "summary": "South Carolina's House Democrats have elected new leadership, removing longtime House Minority Leader Todd Rutherford from his position.",
+   "articles": [
+    {
+     "outlet": "SC Daily Gazette",
+     "author": "Jessica Holdman",
+     "title": "Longtime SC House minority leader out as Democrats elect new leadership",
+     "link": "https://scdailygazette.com/2026/12/08/longtime-sc-house-minority-leader-out-as-democrats-elect-new-leadership/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://scdailygazette.com/wp-content/uploads/2026/05/58B66DE1-86F7-4854-A57D-C89DDA5C89F2_1_201_a-1024x683.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "NH could again disrupt SC's first-in-the-nation primary status in 2028",
+   "summary": "New Hampshire could break from the Democratic presidential primary schedule again in 2028, potentially muddying South Carolina's first-in-the-nation status, according to a party leader.",
+   "articles": [
+    {
+     "outlet": "SC Daily Gazette",
+     "author": "Katharine Wilson",
+     "title": "NH could again hold first Dem primary, but SC’s contest will be what counts, party leader says",
+     "link": "https://scdailygazette.com/2026/12/08/new-hampshire-south-carolina-primary-order/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://scdailygazette.com/wp-content/uploads/2026/11/DSC_0202-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

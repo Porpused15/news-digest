@@ -1,0 +1,608 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "washington",
+ "name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Transit & transportation",
+   "headline": "Maryland, DC, and Virginia agree to share traffic enforcement data",
+   "summary": "Maryland, Virginia, and Washington, D.C. have agreed to collect delinquent fines on red light and speed camera citations and share data starting in 2028. Officials say the deal will also let them try to collect unpaid tolls racked up by out-of-state drivers.",
+   "articles": [
+    {
+     "outlet": "Maryland Matters",
+     "author": "Bryan P. Sears",
+     "title": "Maryland, DC, Virginia agree to crack down on speeding citation and toll scofflaws",
+     "link": "https://marylandmatters.org/2026/12/08/maryland-dc-virginia-agree-to-crack-down-on-speeding-citation-and-toll-scofflaws/",
+     "angle": "Focuses on the 2028 start date and the plan to collect unpaid tolls from out-of-state drivers.",
+     "also_in": [],
+     "image": "https://marylandmatters.org/wp-content/uploads/2019/12/InsuranceAmnesty-1.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Crackdown on speeding citation and toll scofflaws",
+      "claims": [
+       "It is not clear how effective the agreement would be."
+      ],
+      "loaded": [
+       "scofflaws"
+      ],
+      "sources": [
+       {
+        "name": "Gov. Wes Moore",
+        "primary": true,
+        "side": 1,
+        "role": "Maryland governor",
+        "stake": "party"
+       },
+       {
+        "name": "Maryland transportation officials",
+        "primary": true,
+        "side": 1,
+        "role": "state transportation officials",
+        "stake": "party"
+       },
+       {
+        "name": "Office of Program Evaluation and Government Accountability",
+        "primary": true,
+        "side": 0,
+        "role": "Maryland oversight office",
+        "stake": "authority"
+       },
+       {
+        "name": "Auditors",
+        "primary": true,
+        "side": 0,
+        "role": "September audit report authors",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Maryland, Virginia, and Washington, D.C. governments"
+      ],
+      "lead_with": "Maryland, Virginia, and D.C. agreed to collect delinquent fines on red light and speed camera citations.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Maryland, Government of Virginia, and Government of the District of Columbia": 1.0,
+       "Out-of-state drivers with unpaid tickets and tolls": -1.0
+      },
+      "tilt_rel": {
+       "Government of Maryland, Government of Virginia, and Government of the District of Columbia": -1.5,
+       "Out-of-state drivers with unpaid tickets and tolls": 1.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Virginia Mercury",
+     "author": "Nathaniel Cline",
+     "title": "Virginia, Maryland and DC plan cross-border traffic ticket enforcement",
+     "link": "https://virginiamercury.com/2026/12/08/virginia-maryland-and-d-c-plan-cross-border-traffic-ticket-enforcement/",
+     "angle": "Frames the agreement as a response to the specific challenge of out-of-state drivers crossing jurisdiction lines to avoid automated camera tickets.",
+     "also_in": [],
+     "image": "https://virginiamercury.com/wp-content/uploads/2023/12/IMG_1318-1024x683.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Cross-border traffic ticket enforcement plan announced",
+      "claims": [
+       "Many out-of-state drivers accruing thousands in fines for unsafe driving."
+      ],
+      "loaded": [
+       "scofflaws",
+       "unsafe driving"
+      ],
+      "sources": [
+       {
+        "name": "Gov. Abigail Spanberger",
+        "primary": true,
+        "side": 1,
+        "role": "Virginia governor",
+        "stake": "party"
+       },
+       {
+        "name": "Secretary of Transportation Nick Donohue",
+        "primary": true,
+        "side": 1,
+        "role": "Virginia transportation secretary",
+        "stake": "party"
+       },
+       {
+        "name": "Metropolitan Washington Council of Governments",
+        "primary": true,
+        "side": 0,
+        "role": "regional planning body",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Maryland, Virginia, and Washington, D.C. governments"
+      ],
+      "lead_with": "Maryland, Virginia, and D.C. agreed to collect delinquent fines on red light and speed camera citations.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Maryland, Government of Virginia, and Government of the District of Columbia": 2.5,
+       "Out-of-state drivers with unpaid tickets and tolls": -2.5
+      },
+      "tilt_rel": {
+       "Government of Maryland, Government of Virginia, and Government of the District of Columbia": 1.5,
+       "Out-of-state drivers with unpaid tickets and tolls": -1.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Gov. Wes Moore",
+      "role": "Maryland governor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "name": "Maryland transportation officials",
+      "role": "state transportation officials",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "name": "Office of Program Evaluation and Government Accountability",
+      "role": "Maryland oversight office",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "name": "Auditors",
+      "role": "September audit report authors",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "name": "Gov. Abigail Spanberger",
+      "role": "Virginia governor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Virginia Mercury"
+      ]
+     },
+     {
+      "name": "Secretary of Transportation Nick Donohue",
+      "role": "Virginia transportation secretary",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Virginia Mercury"
+      ]
+     }
+    ],
+    "unheard": [
+     "Out-of-state drivers with unpaid tickets and tolls"
+    ],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Maryland, Virginia, and D.C. agreed to collect delinquent fines on red light and speed camera citations.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 10,
+     "left_out": [
+      "Those who fail to pay will be blocked from renewing their vehicle registrations.",
+      "Virginia must pass enabling legislation.",
+      "The agreement sets April 1, 2028, as a potential implementation date.",
+      "The agreement applies only to citations and tolls issued after July 1, 2028.",
+      "Some D.C. money could offset payments to WMATA.",
+      "The agreement will not cover tickets or tolls predating implementation."
+     ],
+     "tilt": {
+      "Government of Maryland, Government of Virginia, and Government of the District of Columbia": 1.5,
+      "Out-of-state drivers with unpaid tickets and tolls": -1.5
+     },
+     "tilt_rel": {
+      "Government of Maryland, Government of Virginia, and Government of the District of Columbia": -0.25,
+      "Out-of-state drivers with unpaid tickets and tolls": 0.25
+     }
+    },
+    "only": [
+     {
+      "fact": "The agreement was signed by Gov. Wes Moore, Gov. Abigail Spanberger, and Mayor Muriel Bowser.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "All three signatories are Democrats.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Officials stressed the effort was about traffic safety rather than money.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "The agreement has reportedly been more than a quarter-century in the making.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Officials characterized it as a first-in-the-nation agreement.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Maryland, Virginia, and D.C. agree to finalize the effort by July 1.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Maryland lawmakers passed a bill earlier this year enabling the state to take action.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Money collected in Maryland goes to the jurisdiction operating the camera.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "More than 50 Maryland jurisdictions operated speed cameras between fiscal 2023 and 2025.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Roughly 7,000 daily citations totaled more than $25 million in fines.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "About 62% of drivers received just one violation.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "About 9% received five or more citations.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "33 vehicles were identified as 'super speeders' with 50+ violations.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Only 5% of super speeder citations were ever paid.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Maryland is owed more than $800 million in unpaid tolls from out-of-state vehicles.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "About 25% of unpaid Maryland tolls came from Virginia-registered vehicles.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "D.C. has recorded $1.8 billion in unpaid tickets since October 2015.",
+      "outlets": [
+       "Virginia Mercury"
+      ]
+     },
+     {
+      "fact": "Maryland drivers owe $906 million and Virginia drivers owe $713 million.",
+      "outlets": [
+       "Virginia Mercury"
+      ]
+     },
+     {
+      "fact": "A working group staffed by the Metropolitan Washington Council of Governments would develop the agreement.",
+      "outlets": [
+       "Virginia Mercury"
+      ]
+     },
+     {
+      "fact": "The agreement is expected to be complete by July 1, 2027.",
+      "outlets": [
+       "Virginia Mercury"
+      ]
+     },
+     {
+      "fact": "Speeding accounts for 45% of all Virginia traffic fatalities.",
+      "outlets": [
+       "Virginia Mercury"
+      ]
+     },
+     {
+      "fact": "Maryland sent 62,549 warning letters to residents with vehicles registered in Virginia.",
+      "outlets": [
+       "Virginia Mercury"
+      ]
+     },
+     {
+      "fact": "D.C. could allocate up to $150 million in first-year fines to offset WMATA costs.",
+      "outlets": [
+       "Virginia Mercury"
+      ]
+     },
+     {
+      "fact": "Virginia worked with D.C. and Maryland for about six months to advance the agreement.",
+      "outlets": [
+       "Virginia Mercury"
+      ]
+     },
+     {
+      "fact": "The jurisdictions will limit ability to register vehicles outside one's residential state.",
+      "outlets": [
+       "Virginia Mercury"
+      ]
+     },
+     {
+      "fact": "It is not clear how effective the agreement would be.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Maryland did not execute reciprocity agreements with other states as allowed by state law.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     },
+     {
+      "fact": "Pedestrian survival rates drop sharply with speed above the limit.",
+      "outlets": [
+       "Maryland Matters"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Maryland, Virginia, and Washington, D.C. governments",
+     "Out-of-state drivers with unpaid tickets and tolls"
+    ],
+    "field_tilt": {
+     "Government of Maryland, Government of Virginia, and Government of the District of Columbia": 1.75,
+     "Out-of-state drivers with unpaid tickets and tolls": -1.75
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   },
+   "regions": [
+    "washington"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "D.C. keeps Children's National Hospital on local soil",
+   "summary": "Outgoing Mayor Muriel Bowser announced that Children's National Hospital will move from MedStar Washington Hospital Center to the former site of the hospital in Ward 5. Washington City Paper notes that while keeping the hospital on D.C. soil is a win, its location east of the river remains an issue.",
+   "articles": [
+    {
+     "outlet": "Washington City Paper",
+     "author": "Jennifer Hijazi",
+     "title": "D.C. Gets to Keep Children’s Hospital, But East of the River “Distance Matters”",
+     "link": "https://washingtoncitypaper.com/article/798238/dc-gets-to-keep-childrens-hospital-but-east-of-the-river-distance-matters/",
+     "angle": "Highlights the contrast between the victory of keeping the hospital in the District and the concerns regarding its new location east of the river.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "washington"
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Settlement money funds Trump's D.C. projects",
+   "summary": "The New York Times reports that money paid by defendants to settle federal lawsuits is being funneled into President Trump's projects in the capital. The settlements include $300 million from TikTok.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Rachel Abrams, David A. Fahrenthold, Clare Toeniskoetter, Eric Krupke, Michael Benoist, Liz O. Baylen, Rowan Niemisto, Dan Powell, Marion Lozano, Alyssa Moxley and Patricia Sulbarán",
+     "title": "The Secret Money Behind Trump’s D.C. Makeover",
+     "link": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
+     "angle": "Details the specific flow of funds from federal lawsuit settlements, including a $300 million payment from TikTok, into Trump's capital projects.",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08daily-dc-tiktok-funds-c-photo-kfhw/08daily-dc-tiktok-funds-c-photo-kfhw-mediumSquareAt3X-v2.jpg",
+     "image_credit": "Tierney L. Cross/The New York Times"
+    }
+   ],
+   "regions": [
+    "washington"
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Trump proposes new promenade at Lincoln Memorial",
+   "summary": "President Trump has posted several AI-generated images showing a proposed promenade in Washington, D.C. The BBC compares this proposal with a historic plan for the site.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+     "link": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+     "angle": "Examines the AI-generated images posted by the President and compares the new promenade proposal to a historic plan for the area.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/933d/live/fe438360-f31b-11f1-99a1-253766e7ad8b.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "washington"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Prince George's County Council names Eric Olson as next chair",
+   "summary": "The Prince George's County Council selected Eric Olson, a College Park resident in his fourth term, as its new chair.",
+   "articles": [
+    {
+     "outlet": "Baltimore Banner",
+     "author": "Jack Hogan",
+     "title": "Prince George’s council names even-keeled Eric Olson as next chair",
+     "link": "https://www.thebanner.com/politics-power/local-government/prince-georges-council-chair-WIFEPCHITRDGJLBPX6OMTU32N4/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://baltimorebanner-the-baltimore-banner-prod.web.arc-cdn.net/resizer/v2/KUUWRP6OHVCTDHD3DNMZQFRDPU.JPG?auth=41da701481d695f210ef366378e545ed5c68aeb446ae845fbb15cd9ce9e93b65&smart=true&width=3600&height=2401",
+     "image_credit": "Valerie Plesch for The Banner"
+    }
+   ],
+   "regions": [
+    "washington"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Prince George's school board swears in new members, elects new leadership",
+   "summary": "The Prince George's County school board swore in three new members, elected Phelton Moss as chair and Zakiya Goins-McCants as vice chair, and honored outgoing Chair Branndon Jackson.",
+   "articles": [
+    {
+     "outlet": "Baltimore Banner",
+     "author": "Mennatalla Ibrahim",
+     "title": "Prince George’s school board swears in new members, elects new leadership",
+     "link": "https://www.thebanner.com/education/k-12-schools/prince-georges-school-board-4LTJOZETXRBMLPHJF46BXW55IE/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://baltimorebanner-the-baltimore-banner-prod.web.arc-cdn.net/resizer/v2/Q6XOFBCSM5ALNDTIEDOIPQJ3JE.jpg?auth=1ad868a1b6626e58dc2d91fa4ff2976b6de096e277f1ddd42954534b645867aa&smart=true&width=4692&height=3128",
+     "image_credit": "Mennatalla Ibrahim"
+    }
+   ],
+   "regions": [
+    "washington"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Frederick County swears in most diverse council in its history",
+   "summary": "Frederick County's seven-member council is the youngest and most diverse in the county's history, featuring a woman majority and its first African American woman and openly queer male members. The new council plans to focus on transparency, affordable housing, special needs students, school funding, and representation.",
+   "articles": [
+    {
+     "outlet": "WYPR",
+     "author": "Nathanael Miller",
+     "title": "Frederick County swears in most diverse council in its history",
+     "link": "https://www.wypr.org/wypr-news/2026-12-08/frederick-county-swears-in-most-diverse-council-in-its-history",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/a0aec7c/2147483647/strip/false/crop/4032x3024+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F6e%2F317ebdaa4cc5a1ed38b8452a2f1f%2Fimage-40.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "washington"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Marilyn Balcombe selected as new Montgomery County Council president",
+   "summary": "Marilyn Balcombe, a former president and chief executive of the Gaithersburg-Germantown Chamber of Commerce, will serve as Montgomery County Council president for one year.",
+   "articles": [
+    {
+     "outlet": "Baltimore Banner",
+     "author": "Jeff Barker",
+     "title": "Balcombe selected as new Montgomery County Council president: ‘The needs are endless’",
+     "link": "https://www.thebanner.com/economy/growth-development/montgomery-county-council-president-marilyn-balcombe-natali-fani-gonzalez-3WFQAECE2RDR5CUERGC5S6PHV4/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://baltimorebanner-the-baltimore-banner-prod.web.arc-cdn.net/resizer/v2/KETL3I26TFCK3NDPOVI6ARASPQ.jpg?auth=53f15ab7915aeb0e92f9f1a542c10de46219f65db21868e5c91e7de13c165bbb&smart=true&width=2571&height=1714",
+     "image_credit": "Maansi Srivastava for The Banner"
+    }
+   ],
+   "regions": [
+    "washington"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Montgomery County executive's inaugural gala relied on private financing",
+   "summary": "A gala Monday night at The Fillmore in Silver Spring for Montgomery County's inaugural celebration relied on money from a nonprofit organization that may accept unlimited contributions from corporations, PACs and individuals and is not required to publicly disclose its donors.",
+   "articles": [
+    {
+     "outlet": "Baltimore Banner",
+     "author": "Jeff Barker",
+     "title": "Jawando shunned private financing as a candidate — but not for his inaugural party",
+     "link": "https://www.thebanner.com/politics-power/local-government/jawando-gala-donors-L2HQZPGQGJFJLMHO3DU6D62VGY/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://baltimorebanner-the-baltimore-banner-prod.web.arc-cdn.net/resizer/v2/JR6CC6KEEBDSJMSPUNG7LJ4U3Y.JPG?auth=f2f3a20b5fd877d0b9a480a0e57d9620beabbff86377dbb221789fc8be17064b&smart=true&width=6663&height=4442",
+     "image_credit": "Jessica Gallagher"
+    }
+   ],
+   "regions": [
+    "washington"
+   ]
+  }
+ ]
+}

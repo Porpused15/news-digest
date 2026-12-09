@@ -1,0 +1,47 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "phoenix",
+ "name": "Phoenix-Mesa-Chandler, AZ",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Local politics",
+   "headline": "Tempe police union recommends officers stop responding to some calls",
+   "summary": "The Tempe police union is recommending officers stop responding to certain types of calls in response to potential budget cuts about seven months from now.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Matthew Casey",
+     "title": "Tempe police union says officers should stop responding to some calls over potential budget cuts",
+     "link": "https://www.kjzz.org/politics/2026-12-08/tempe-police-union-says-officers-should-stop-responding-to-some-calls-over-potential-budget-cuts",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/23ab43e/2147483647/strip/false/crop/1500x1125+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fs3fs-public%2Ffield%2Fimage%2FIMG_0152.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "phoenix"
+   ]
+  }
+ ]
+}

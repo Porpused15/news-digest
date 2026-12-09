@@ -1,0 +1,107 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "denver",
+ "name": "Denver-Aurora-Centennial, CO",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Local politics",
+   "headline": "Aurora approves stricter rules for data centers",
+   "summary": "Aurora voted to impose new regulations on large data centers, requiring them to estimate their noise pollution and sit at least 750 feet from homes.",
+   "articles": [
+    {
+     "outlet": "CPR News",
+     "author": "",
+     "title": "Aurora votes to approve stricter rules for data centers",
+     "link": "https://www.cpr.org/2026/12/08/aurora-stricter-rules-data-centers/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "denver"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Denver woman wins $601K after SWAT raid based on iPhone information",
+   "summary": "Ruby Johnson took Denver police officers to trial twice after a SWAT team raided her home based on information from an iPhone. She won $601,000.",
+   "articles": [
+    {
+     "outlet": "Denverite",
+     "author": "",
+     "title": "Denver grandma wins $601K after SWAT team raids home based on iPhone information",
+     "link": "https://denverite.com/2026/12/08/denver-grandma-montbello-swat-raid-lawsuit/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "denver"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "National Western Center CEO departs after just six months",
+   "summary": "Kate Girotti, who was the sole finalist for the CEO role at the National Western Center, has quietly left after six months. The board said the role was not the right fit.",
+   "articles": [
+    {
+     "outlet": "Denverite",
+     "author": "",
+     "title": "National Western Center CEO quietly departs after just 6 months",
+     "link": "https://denverite.com/2026/12/08/national-western-center-ceo-leaves/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://wp-denverite.s3.amazonaws.com/wp-content/uploads/sites/4/2026/12/K.-Girotti-Headshot-edited.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "denver"
+   ]
+  },
+  {
+   "topic": "Labor",
+   "headline": "DIA's forthcoming daycare is step toward childcare plan for workers",
+   "summary": "Denver International Airport hopes to eventually provide childcare for all 40,000 of its employees. The forthcoming daycare center is a first step toward that goal.",
+   "articles": [
+    {
+     "outlet": "Denverite",
+     "author": "Kyle Harris",
+     "title": "DIA’s forthcoming daycare is a small step toward a big plan for its workers",
+     "link": "https://denverite.com/2026/12/08/denver-airport-daycare-childcare-plan/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "denver"
+   ]
+  }
+ ]
+}

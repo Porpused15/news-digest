@@ -1,0 +1,47 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "portland",
+ "name": "Portland-Vancouver-Hillsboro, OR-WA",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Labor",
+   "headline": "Portland union leaders reach tentative agreement with city",
+   "summary": "The City of Portland Professional Workers Union has reached a tentative agreement with the city and paused picketing. Union members are set to vote on the deal Tuesday evening, which could end the longest city strike.",
+   "articles": [
+    {
+     "outlet": "OPB",
+     "author": "Bryce Dole",
+     "title": "Portland union leaders reach tentative agreement with city as workers pause picketing",
+     "link": "https://www.opb.org/article/2026/12/08/portland-oregon-city-worker-strike-union-employees/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/Z57UHKOPSJH4NDW5KW43THU2CM.jpg?auth=f21002ddf3e027741d8cc74b1f9414d45e54ef0b2bd53ef3d0d2785508a14f7a&smart=true&width=5625&height=3940",
+     "image_credit": "Alex Zielinski"
+    }
+   ],
+   "regions": [
+    "portland"
+   ]
+  }
+ ]
+}

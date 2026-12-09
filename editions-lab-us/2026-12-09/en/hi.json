@@ -1,0 +1,562 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "hi",
+ "name": "Hawaii",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "EPA pledges support for H-POWER fuel spill response",
+   "summary": "Environmental Protection Agency officials on Tuesday vowed to support state and city efforts to respond to and clean up a 403,000-gallon fuel spill at the H-POWER waste-to-energy plant at Campbell Industrial Park in Kapolei. EPA officials have traveled to Hawaii to help with the response.",
+   "articles": [
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "Chloe Jones",
+     "title": "EPA pledges support for H-POWER fuel spill response",
+     "link": "https://www.staradvertiser.com/2026/12/09/hawaii-news/epa-pledges-support-for-h-power-fuel-spill-response/",
+     "angle": "Details the scale of the spill and the EPA's pledge to support cleanup efforts.",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_CTY-hpower-round-table-24.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "EPA pledges support for spill response",
+      "claims": [],
+      "loaded": [
+       "massive"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "EPA officials vowed to support state and city efforts to respond to and clean up the spill.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "United States Environmental Protection Agency": 0,
+       "Reworld Holdings": 0
+      },
+      "tilt_rel": {
+       "United States Environmental Protection Agency": 0.0,
+       "Reworld Holdings": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Hawaii News Now",
+     "author": "Daryl Huff",
+     "title": "EPA officials arrive to support H-POWER spill response",
+     "link": "https://www.hawaiinewsnow.com/2026/12/09/epa-officials-arrive-support-h-power-spill-response/",
+     "angle": "Confirms EPA officials have arrived in Hawaii to assist with the response.",
+     "also_in": [],
+     "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2//FXXUDARSJJEEFDQDQ634KB55AA.JPG?auth=714a15c1f4e5d548102215738b7fff582b2e7c20fc5cee09fa0b337047e2b620&smart=false",
+     "image_credit": "Huff, Daryl",
+     "coverage": {
+      "kind": "news",
+      "lead": "EPA officials arrive to support spill response",
+      "claims": [
+       "The EPA does not have jurisdiction over the spill because it is not seen as a threat to drinking water or the ocean.",
+       "The cleanup could take years and could include excavating tons of soil and rock.",
+       "Reworld is expected to submit an initial remediation plan in two days."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Mike Martucci",
+        "primary": true,
+        "side": 1,
+        "role": "EPA Region 9 administrator",
+        "stake": "party"
+       },
+       {
+        "name": "Jeffrey Hall",
+        "primary": true,
+        "side": 1,
+        "role": "EPA assistant administrator for enforcement",
+        "stake": "party"
+       },
+       {
+        "name": "Ian Schuerring",
+        "primary": true,
+        "side": 0,
+        "role": "city deputy managing director",
+        "stake": "other"
+       },
+       {
+        "name": "Kathy Ho",
+        "primary": true,
+        "side": 0,
+        "role": "state health department deputy",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Government agencies coordinating the spill response"
+      ],
+      "lead_with": "EPA officials traveled to Hawaii to help with the response.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "United States Environmental Protection Agency": 0,
+       "Reworld Holdings": 0
+      },
+      "tilt_rel": {
+       "United States Environmental Protection Agency": 0.0,
+       "Reworld Holdings": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Mike Martucci",
+      "role": "EPA Region 9 administrator",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "name": "Jeffrey Hall",
+      "role": "EPA assistant administrator for enforcement",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "name": "Ian Schuerring",
+      "role": "city deputy managing director",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "name": "Kathy Ho",
+      "role": "state health department deputy",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     }
+    ],
+    "unheard": [
+     "Reworld Holdings"
+    ],
+    "leads": [
+     {
+      "lead": "EPA officials vowed to support state and city efforts to respond to and clean up the spill.",
+      "outlets": [
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "lead": "EPA officials traveled to Hawaii to help with the response.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "EPA officials vowed to support state and city efforts to respond to and clean up the spill.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": [],
+     "tilt": {
+      "United States Environmental Protection Agency": 0,
+      "Reworld Holdings": 0
+     },
+     "tilt_rel": {
+      "United States Environmental Protection Agency": 0.0,
+      "Reworld Holdings": 0.0
+     }
+    },
+    "only": [
+     {
+      "fact": "EPA officials vowed to support state and city efforts to respond to and clean up the spill.",
+      "outlets": [
+       "Honolulu Star-Advertiser"
+      ]
+     },
+     {
+      "fact": "EPA officials traveled to Hawaii to help with the response.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Two EPA officials met at the governor's office with representatives of every local agency involved.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Mike Martucci is EPA Region 9 administrator.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Martucci said the EPA has experience with similar cleanups and a host of experts.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "The EPA does not have jurisdiction over the spill because it is not seen as a threat to drinking water or the ocean.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "The EPA has rules designed to prevent spills and inspected the plant a few days ago.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Jeffrey Hall, EPA assistant administrator for enforcement and compliance assurance, declined to discuss enforcement.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Hall said the EPA closely coordinates with states and uses their authorities.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Many agencies with different missions are involved, and some have new or temporary leadership.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Ian Schuerring, deputy managing director, said he appreciated help from the state water committee.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Reworld has taken responsibility for the spill and must clean up the damage.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Agencies pledged to oversee Reworld's response.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Martucci said, \"we believe the operator can do more.\"",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "The cleanup could take years and could include excavating tons of soil and rock.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "The size of the spill and how much fuel can be recovered remain unclear.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Martucci said 100% of the product will not be recoverable.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Kathy Ho, a deputy with the state health department, said fuel degrades over time.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Reworld was not represented at the meeting.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     },
+     {
+      "fact": "Reworld is expected to submit an initial remediation plan in two days.",
+      "outlets": [
+       "Hawaii News Now"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Government agencies coordinating the spill response",
+     "H-POWER waste-to-energy plant operator"
+    ],
+    "field_tilt": null,
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "HPD shifts $20M to cover patrol, delays vehicle and radio purchases",
+   "summary": "Record police recruiting has strained the Honolulu Police Department's budget, prompting a $20 million shift to cover patrol costs while delaying vehicle and radio purchases. The union says reliable vehicles and radios remain essential to officer safety.",
+   "articles": [
+    {
+     "outlet": "Hawaii News Now",
+     "author": "Lynn Kawano",
+     "title": "HPD shifts $20M to cover patrol, delays vehicle and radio purchases",
+     "link": "https://www.hawaiinewsnow.com/2026/12/09/hpd-shifts-20m-cover-patrol-delays-vehicle-radio-purchases/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2//S7YPRBHBR5FTPEBWYHKZIVE6PM.PNG?auth=3d394174959eb00060ebcc36ad8489a25058d5354c4a41520ae63dd813f22940&smart=false",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Green vows to boost housing, lower healthcare and energy costs at inauguration",
+   "summary": "Gov. Josh Green pledged to boost housing and lower the costs of healthcare and energy at his inauguration. Joining his administration is a new lieutenant governor, Derek Kawakami, the former Kauaʻi mayor who became Green's running mate after winning the Democratic primary.",
+   "articles": [
+    {
+     "outlet": "Hawaii Public Radio",
+     "author": "Audrey McAvoy",
+     "title": "Inauguration: Green vows to boost housing and lower costs of healthcare and energy",
+     "link": "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy",
+     "angle": "Covers Green's inauguration promises on housing, healthcare, and energy costs.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/35208fc/2147483647/strip/false/crop/3776x2517+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2F20%2Fbb32bb494866b861d0b8ac57b854%2Fimg-8790.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Hawaii Public Radio",
+     "author": "Audrey McAvoy",
+     "title": "Lt. Gov. Kawakami speaks on his priorities — and his predecessor",
+     "link": "https://www.hawaiipublicradio.org/the-conversation/2026-12-08/lt-gov-kawakami-speaks-on-his-priorities-and-his-predecessor",
+     "angle": "Features an interview with Lt. Gov. Kawakami on his priorities ahead of his first term.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/4b924d2/2147483647/strip/false/crop/4891x3261+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2Fe9%2Fdd6c792242769011bb65e98c0912%2Fimg-8606.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "OHA trustees reelect Kahele as chair, choose Alapa as vice chair",
+   "summary": "Office of Hawaiian Affairs trustees reelected Kaialiʻi Kahele as chair and chose Luana Alapa as vice chair for the next two years. The vote comes amid the board's decision to pick a permanent CEO.",
+   "articles": [
+    {
+     "outlet": "Hawaii News Now",
+     "author": "HNN Staff",
+     "title": "OHA trustees reelect Kahele as chair, choose Alapa as vice chair",
+     "link": "https://www.hawaiinewsnow.com/2026/12/09/oha-trustees-reelect-kahele-chair-choose-alapa-vice-chair/",
+     "angle": "Reports the officer elections and the two-year terms for Kahele and Alapa.",
+     "also_in": [],
+     "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2//KTGT5SX5A5EQ7CND7LZDSQVWVM.png?auth=8382d930459d72973ce22f9f995e3cf196ae0279b7b34ebf737df6f81275e4cc&smart=false",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Hawaii Public Radio",
+     "author": "Cassie Ordonio",
+     "title": "OHA trustees puts Kai Kahele back in charge",
+     "link": "https://www.hawaiipublicradio.org/local-news/2026-12-08/oha-trustees-puts-kai-kahele-back-in-charge",
+     "angle": "Notes the vote comes amid the board's ongoing search for a permanent CEO.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/aac8231/2147483647/strip/false/crop/4032x3024+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F81%2F9314c8884a1ca94a38efe742fc2c%2Fimg-3300.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "New rules may force tough calls on sea level rise in Hawaiʻi",
+   "summary": "Hawaiʻi is reckoning with rampant sandbags and other measures coastal property owners are using to protect their homes from erosion. New rules may force difficult decisions on sea level rise.",
+   "articles": [
+    {
+     "outlet": "Honolulu Civil Beat",
+     "author": "Marcel Honoré",
+     "title": "‘Broken System’: New Rules May Force Tough Calls On Sea Level Rise",
+     "link": "https://www.civilbeat.org/2026/12/broken-system-new-rules-may-force-tough-calls-on-sea-level-rise/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.civilbeat.org/wp-content/uploads/2024/07/240720-kf-Mantokuji-Soto-Mission-Erosion_038.jpg?fit=1024%2C682&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Water at HPD facility deemed safe, but testing continues",
+   "summary": "The City and County of Honolulu is investigating a water quality issue after concerns it could have led to illnesses among Honolulu Police Department employees and canines. Officials say the water is safe, but testing continues.",
+   "articles": [
+    {
+     "outlet": "Hawaii Public Radio",
+     "author": "Mark Ladao",
+     "title": "Officials say the water at HPD facility is safe after reports of illnesses, but testing continues",
+     "link": "https://www.hawaiipublicradio.org/local-news/2026-12-08/officials-say-the-water-at-hpd-facility-is-safe-after-reports-of-illnesses-but-testing-continues",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/e5054de/2147483647/strip/false/crop/5046x3782+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2F0a%2F40991fb74b3395a77270d033a605%2Fimg-7054.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Cyberattack disrupts services at Waianae Coast Comprehensive Health Center",
+   "summary": "Waianae Coast Comprehensive Health Center remains open amid a cyberattack, but patients may experience delays and limited services.",
+   "articles": [
+    {
+     "outlet": "Hawaii News Now",
+     "author": "HNN Staff",
+     "title": "Cyberattack disrupts services at Waianae Coast Comprehensive Health Center",
+     "link": "https://www.hawaiinewsnow.com/2026/12/09/cyberattack-disrupts-services-waianae-coast-comprehensive-health-center/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2//AY7MVSWIIVCVJEYIHAZBNO2UQE.jpg?auth=ff252b2730948be3c3d874e7daf388b579baa0ae3313fff541c6353aed47c6f2&smart=false",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "EPA administrator tours Maui wildfire recovery sites",
+   "summary": "Environmental Protection Agency Administrator Lee Zeldin toured several locations on Maui on Tuesday to track recovery from the 2023 wildfire disaster.",
+   "articles": [
+    {
+     "outlet": "Hawaii News Now",
+     "author": "Chelsea Davis",
+     "title": "EPA administrator tours Maui wildfire recovery sites",
+     "link": "https://www.hawaiinewsnow.com/2026/12/09/epa-administrator-tours-maui-wildfire-recovery-sites/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2//SHIOO7YZFRCZZKRUGZQJ3XBJPU.JPG?auth=997e2ac449e40cfc3d93c8200d9707786d78035f0b12832611f0d71eb65c16e0&smart=false",
+     "image_credit": "Davis, Chelsea"
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Oahu lifeguards perform 120 rescues amid high surf warning",
+   "summary": "Oahu lifeguards performed 120 rescues as of Tuesday afternoon. A high surf warning remains in effect until 6 p.m. Wednesday.",
+   "articles": [
+    {
+     "outlet": "Hawaii News Now",
+     "author": "HNN Staff",
+     "title": "Oahu lifeguards perform 120 rescues amid high surf warning",
+     "link": "https://www.hawaiinewsnow.com/2026/12/09/oahu-lifeguards-perform-120-rescues-amid-high-surf-warning/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2//EKHS6ZZDTZEWPGD347VBWNJD3U.jpg?auth=39f88c9877e800c50b5c345e6aee06fdd707faa5d5ea7edbc0fb901679424787&smart=false",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "State health agency completes exit from deteriorated headquarters",
+   "summary": "The state Department of Health has finished vacating its 65-year-old Honolulu headquarters, where asbestos issues made parts of the building uninhabitable.",
+   "articles": [
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "Andrew Gomes",
+     "title": "State health agency completes exit from its deteriorated headquarters",
+     "link": "https://www.staradvertiser.com/2026/12/09/hawaii-news/state-health-agency-completes-exit-from-its-deteriorated-headquarters/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_P1029043.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "State works to obtain Naniloa Golf Course for Banyan Drive plan",
+   "summary": "Five months after Gov. Josh Green signed a law intended to revitalize the Waiakea Peninsula and Banyan Drive in Hilo, a key element needed to drive the plan forward—the Naniloa Golf Course—has yet to be acquired.",
+   "articles": [
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "None",
+     "title": "State works to obtain Naniloa Golf Course for Banyan Drive plan",
+     "link": "https://www.staradvertiser.com/2026/12/09/hawaii-news/state-works-to-obtain-naniloa-golf-course-for-banyan-drive-plan/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_Banyan-Drive-7-22-25.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Hanalei's priciest hotel faces local pushback on expansion bid",
+   "summary": "Starwood wants to build six homes starting at around $10 million apiece at its Hanalei resort property and then likely flip the resort in a few years, drawing local opposition.",
+   "articles": [
+    {
+     "outlet": "Honolulu Civil Beat",
+     "author": "Noelle Fujii-Oride",
+     "title": "Hanalei’s Priciest Hotel Faces Local Pushback On Expansion Bid",
+     "link": "https://www.civilbeat.org/2026/12/hanaleis-priciest-hotel-faces-local-pushback-on-expansion-bid/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.civilbeat.org/wp-content/uploads/2026/12/1-Hotel-Hanalei-expansion-aerial-view_Credit-Earthjustice-scaled.jpg?fit=1024%2C767&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

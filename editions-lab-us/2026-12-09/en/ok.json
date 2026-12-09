@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "ok",
+ "name": "Oklahoma",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Oklahoma court orders secretary of state to identify discarded signatures",
+   "summary": "The Oklahoma Supreme Court on Monday ordered Secretary of State Benjamin Lepak to provide supporters of a state question seeking open primaries with information about why 57,841 signatures were discarded for allegedly failing to meet requirements, which led to the measure's disqualification from the ballot.",
+   "articles": [
+    {
+     "outlet": "Oklahoma Voice",
+     "author": "Barbara Hoberock",
+     "title": "Secretary of state must identify the 57,000 signatures tossed out, Oklahoma court rules",
+     "link": "https://oklahomavoice.com/2026/12/08/secretary-of-state-must-identify-the-57000-signatures-tossed-out-oklahoma-court-rules/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://oklahomavoice.com/wp-content/uploads/2023/12/Judicial-Center-1024x712.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Mapping shows where toxic waste threatens to spill from Oklahoma oil wells",
+   "summary": "ProPublica mapped locations where toxic waste from Oklahoma oil wells poses a threat of spewing out.",
+   "articles": [
+    {
+     "outlet": "ProPublica",
+     "author": "Nick Bowlin",
+     "title": "We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells",
+     "link": "https://www.propublica.org/article/oklahoma-oil-gas-wells-pollution-purge-risk-map",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.propublica.org/wp-content/uploads/2026/10/20260927-Flynn-OK-Oil-00020.jpg?w=1149",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

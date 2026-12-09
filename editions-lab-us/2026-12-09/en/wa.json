@@ -1,0 +1,1750 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "wa",
+ "name": "Washington",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Immigration",
+   "headline": "Ferguson restricts immigration enforcement access to state driver data",
+   "summary": "Washington Gov. Bob Ferguson signed an executive order directing the Washington State Patrol to shut down all accounts for state driver and vehicle information except those tied to border-control functions, legitimate public safety purposes, and Trusted Traveler programs. The Justice Department sued Washington state over its immigration laws, including a mask ban and license plate reader restrictions, claiming they unconstitutionally obstruct federal law enforcement. Ferguson also asked airlines to urge the federal administration to end ICE arrests at airports, and the Port of Seattle Commission voted Tuesday to order an independent review of federal immigration enforcement actions at Seattle-Tacoma International Airport after two travelers were detained there on November 21.",
+   "articles": [
+    {
+     "outlet": "KOMO",
+     "author": "",
+     "title": "Ferguson's new executive order blocks CBP accounts from state driver, vehicle data",
+     "link": "https://komonews.com/news/local/governor-ferguson-new-executive-order-blocks-customs-border-protection-accounts-accessing-state-driver-vehicle-data-ice",
+     "angle": "Brief overview of the executive order and what it blocks.",
+     "also_in": [],
+     "image": "https://komonews.com/resources/media2/16x9/4608/986/0x240/90/fdedfed9-b9cf-4f7b-85bf-c8b381842962-GettyImages648808478.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ferguson blocks CBP accounts from state driver data",
+      "claims": [
+       "State estimates about 0.01% of monitored searches used for civil immigration enforcement"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Governor's office",
+        "primary": true,
+        "side": 1,
+        "role": "governor's communications office",
+        "stake": "party"
+       },
+       {
+        "name": "Justice Department",
+        "primary": true,
+        "side": 2,
+        "role": "federal law enforcement",
+        "stake": "party"
+       },
+       {
+        "name": "Government of Washington",
+        "primary": true,
+        "side": 1,
+        "role": "state government",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Washington state and Gov. Ferguson",
+       "U.S. Department of Justice / Trump administration"
+      ],
+      "lead_with": "More than 1,000 CBP accounts blocked from state driver/vehicle data",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 12,
+      "left_out": [
+       "DOJ sued Washington state over immigration laws including mask ban and ALPR rules",
+       "DOJ claims state laws unconstitutionally obstruct federal law enforcement",
+       "Two travelers detained at Sea-Tac on November 21",
+       "Travel Without Fear Act would restrict ICE use of TSA/airline data",
+       "Port of Seattle supports Travel Without Fear Act",
+       "Ferguson said Washington will never bend the knee to Trump Administration",
+       "Guynn said states cannot regulate federal law enforcement operations",
+       "Serrano said Governor hid behind Keep Washington Working Act to refuse cooperation",
+       "Immigration advocates repeatedly called on state to limit federal access to driver data",
+       "Serrano said governor's refusal to cooperate prevents safe immigration enforcement"
+      ],
+      "tilt": {
+       "Government of Washington": 0,
+       "U.S. Department of Justice": 0
+      },
+      "tilt_rel": {
+       "Government of Washington": 1.3,
+       "U.S. Department of Justice": -1.3
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KUOW",
+     "author": "Gustavo Sagrero Álvarez",
+     "title": "WA governor further limits immigration enforcement access to state driver info",
+     "link": "https://www.kuow.org/immigration/2026-12-08/wa-governor-further-limits-immigration-enforcement-access-to-state-driver-info",
+     "angle": "Details the specific instructions in the order to the Washington State Patrol.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/a710468/2147483647/strip/false/crop/800x533+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fstore%2F6a67603e638567a9aae8924368b1feaf.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "WA governor further limits immigration enforcement access to driver info",
+      "claims": [
+       "ACLU of Washington filed class-action alleging thousands of unlawful arrests"
+      ],
+      "loaded": [
+       "clamping down"
+      ],
+      "sources": [
+       {
+        "name": "Governor's office",
+        "primary": true,
+        "side": 1,
+        "role": "governor's communications office",
+        "stake": "party"
+       },
+       {
+        "name": "Department of Justice",
+        "primary": true,
+        "side": 2,
+        "role": "federal law enforcement",
+        "stake": "party"
+       },
+       {
+        "name": "Angelina Godoy",
+        "primary": true,
+        "side": 1,
+        "role": "UW Center for Human Rights director",
+        "stake": "expert"
+       },
+       {
+        "name": "UW Center for Human Rights",
+        "primary": true,
+        "side": 0,
+        "role": "research center",
+        "stake": "expert"
+       },
+       {
+        "name": "ACLU of Washington",
+        "primary": true,
+        "side": 1,
+        "role": "civil rights organization",
+        "stake": "party"
+       },
+       {
+        "name": "Customs and Border Protection",
+        "primary": false,
+        "side": 2,
+        "role": "federal border agency",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Washington state and Gov. Ferguson",
+       "U.S. Department of Justice / Trump administration"
+      ],
+      "lead_with": "Ferguson signed an executive order restricting CBP access to state driver/vehicle data",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 11,
+      "left_out": [
+       "DOJ claims state laws unconstitutionally obstruct federal law enforcement",
+       "Two travelers detained at Sea-Tac on November 21",
+       "Travel Without Fear Act would restrict ICE use of TSA/airline data",
+       "Port of Seattle supports Travel Without Fear Act",
+       "Ferguson said Washington will never bend the knee to Trump Administration",
+       "Guynn said states cannot regulate federal law enforcement operations",
+       "Serrano said Governor hid behind Keep Washington Working Act to refuse cooperation",
+       "Serrano said governor's refusal to cooperate prevents safe immigration enforcement"
+      ],
+      "tilt": {
+       "Government of Washington": 2.0,
+       "U.S. Department of Justice": -2.0
+      },
+      "tilt_rel": {
+       "Government of Washington": 3.1,
+       "U.S. Department of Justice": -3.1
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KIRO 7",
+     "author": "Aaron Taylor",
+     "title": "DOJ sues Washington over ICE mask ban, immigration enforcement restrictions",
+     "link": "https://www.kiro7.com/news/local/doj-sues-washington-over-ice-mask-ban-immigration-enforcement-restrictions/GKW2U6RDQRBZ5OJ7E365CQR4SI/",
+     "angle": "Reports on the Justice Department lawsuit against Washington state.",
+     "also_in": [],
+     "image": "https://www.kiro7.com/resizer/v2/ZISQG5REZ442PD6GC5LTO772BQ.jpg?auth=635ca42ec121015cdfd1e1548b92a58895d5156cea55f339e7f920b49cf669cc&smart=true&width=3000&height=2000",
+     "image_credit": "Ryan Murphy",
+     "coverage": {
+      "kind": "news",
+      "lead": "DOJ sues Washington over mask ban and immigration restrictions",
+      "claims": [
+       "Lawsuit challenges laws federal officials say interfere with immigration enforcement",
+       "Lawsuit targets mask ban exposing officers to lawsuits and punitive damages",
+       "Lawsuit challenges sanctuary-style restrictions including consent requirements and detention limits"
+      ],
+      "loaded": [
+       "sanctuary-style",
+       "law enforcement heroes",
+       "bend the knee"
+      ],
+      "sources": [
+       {
+        "name": "U.S. Department of Justice",
+        "primary": true,
+        "side": 2,
+        "role": "federal law enforcement",
+        "stake": "party"
+       },
+       {
+        "name": "Stanley E. Woodward Jr.",
+        "primary": true,
+        "side": 2,
+        "role": "Associate Attorney General",
+        "stake": "party"
+       },
+       {
+        "name": "Jonathan D. Guynn",
+        "primary": true,
+        "side": 2,
+        "role": "Acting Assistant Attorney General",
+        "stake": "party"
+       },
+       {
+        "name": "Charles Neil Floyd",
+        "primary": true,
+        "side": 2,
+        "role": "Acting U.S. Attorney, Western District",
+        "stake": "party"
+       },
+       {
+        "name": "Pete Serrano",
+        "primary": true,
+        "side": 2,
+        "role": "First Assistant U.S. Attorney, Eastern District",
+        "stake": "party"
+       },
+       {
+        "name": "Bob Ferguson",
+        "primary": true,
+        "side": 1,
+        "role": "Washington governor",
+        "stake": "party"
+       },
+       {
+        "name": "Nick Brown",
+        "primary": true,
+        "side": 1,
+        "role": "Washington attorney general",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Washington state and Gov. Ferguson",
+       "U.S. Department of Justice / Trump administration"
+      ],
+      "lead_with": "DOJ sued Washington state over immigration laws including mask ban and ALPR rules",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 9,
+      "left_out": [
+       "Ferguson signed an executive order restricting CBP access to state driver/vehicle data",
+       "More than 1,000 CBP accounts blocked from state driver/vehicle data",
+       "Order requires judicial warrant for civil immigration enforcement data access",
+       "State previously cut off ICE access to driver/vehicle data",
+       "Two travelers detained at Sea-Tac on November 21",
+       "Travel Without Fear Act would restrict ICE use of TSA/airline data",
+       "Port of Seattle supports Travel Without Fear Act",
+       "Immigration advocates repeatedly called on state to limit federal access to driver data"
+      ],
+      "tilt": {
+       "Government of Washington": -7.0,
+       "U.S. Department of Justice": 7.0
+      },
+      "tilt_rel": {
+       "Government of Washington": -7.7,
+       "U.S. Department of Justice": 7.7
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KUOW",
+     "author": "Jake Goldstein-Street/Washington State Standard",
+     "title": "Trump administration challenges Washington mask ban, license plate reader rules",
+     "link": "https://www.kuow.org/governing/2026-12-08/trump-administration-challenges-washington-mask-ban-license-plate-reader-rules",
+     "angle": "Covers the Trump administration's legal challenge to Washington's mask ban and license plate reader rules.",
+     "also_in": [
+      "Washington State Standard"
+     ],
+     "image": "https://npr.brightspotcdn.com/dims4/default/dfdcc39/2147483647/strip/false/crop/1170x650+0+0/resize/792x440!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fstore%2F4c4851215376fced34b43434406c7337.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Trump administration challenges Washington mask ban and ALPR rules",
+      "claims": [
+       "DOJ sued Washington state over three laws meant to stymie immigration crackdown",
+       "Washington's law focused on ICE officers covering faces during detentions",
+       "Possible they wore surgical masks still allowed under the law",
+       "Lawsuit part of string of federal challenges to immigration-limiting laws",
+       "Researchers connected hundreds of arrests to searches of driver data"
+      ],
+      "loaded": [
+       "stymie",
+       "so-called"
+      ],
+      "sources": [
+       {
+        "name": "Jonathan D. Guynn",
+        "primary": true,
+        "side": 2,
+        "role": "Acting Assistant Attorney General",
+        "stake": "party"
+       },
+       {
+        "name": "Bob Ferguson",
+        "primary": true,
+        "side": 1,
+        "role": "Washington governor",
+        "stake": "party"
+       },
+       {
+        "name": "Pete Serrano",
+        "primary": true,
+        "side": 2,
+        "role": "First Assistant U.S. Attorney, Eastern District",
+        "stake": "party"
+       },
+       {
+        "name": "University of Washington",
+        "primary": true,
+        "side": 0,
+        "role": "public university",
+        "stake": "expert"
+       },
+       {
+        "name": "U.S. Department of Justice",
+        "primary": true,
+        "side": 2,
+        "role": "federal law enforcement",
+        "stake": "party"
+       },
+       {
+        "name": "Nick Brown",
+        "primary": true,
+        "side": 1,
+        "role": "Washington attorney general",
+        "stake": "party"
+       },
+       {
+        "name": "Marcus Glasper",
+        "primary": true,
+        "side": 1,
+        "role": "Director of state Dept. of Licensing",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Washington state and Gov. Ferguson",
+       "U.S. Department of Justice / Trump administration"
+      ],
+      "lead_with": "DOJ sued Washington state over immigration laws including mask ban and ALPR rules",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 8,
+      "left_out": [
+       "More than 1,000 CBP accounts blocked from state driver/vehicle data",
+       "State previously cut off ICE access to driver/vehicle data",
+       "Two travelers detained at Sea-Tac on November 21",
+       "Travel Without Fear Act would restrict ICE use of TSA/airline data",
+       "Port of Seattle supports Travel Without Fear Act"
+      ],
+      "tilt": {
+       "Government of Washington": -2.0,
+       "U.S. Department of Justice": 2.0
+      },
+      "tilt_rel": {
+       "Government of Washington": -1.7,
+       "U.S. Department of Justice": 1.7
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KOMO",
+     "author": "",
+     "title": "DOJ mocks WA governor's request for airlines to push to end ICE enforcement at airports",
+     "link": "https://komonews.com/news/local/doj-mocks-wa-governors-request-for-airlines-to-push-to-end-ice-enforcement-at-airports-trump-sea-tac-airport-seattle-tacoma-immigration-arrest-bob-ferguson-law-legal-x-social-media-viral-video",
+     "angle": "Reports on the DOJ's social media response to Ferguson's letter to airlines about ICE arrests at airports.",
+     "also_in": [],
+     "image": "https://komonews.com/resources/media2/16x9/1920/986/center/90/0aec3ec1-a953-44cc-a48a-8a799efd9675-UntitledNovember082026at15.54.523.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "DOJ mocks Ferguson's request for airlines to end ICE airport enforcement",
+      "claims": [
+       "DOJ issued mocking social media response to Ferguson's airline letter",
+       "Ferguson's letter asked airlines to request policy change, not instruction to violate law"
+      ],
+      "loaded": [
+       "mocking",
+       "grilling",
+       "rogue agency",
+       "violent and chaotic",
+       "outrage"
+      ],
+      "sources": [
+       {
+        "name": "DOJ Rapid Response account",
+        "primary": true,
+        "side": 2,
+        "role": "federal DOJ social media",
+        "stake": "party"
+       },
+       {
+        "name": "Bob Ferguson",
+        "primary": true,
+        "side": 1,
+        "role": "Washington governor",
+        "stake": "party"
+       },
+       {
+        "name": "Olia Catala",
+        "primary": true,
+        "side": 1,
+        "role": "immigration attorney",
+        "stake": "party"
+       },
+       {
+        "name": "Port of Seattle",
+        "primary": true,
+        "side": 1,
+        "role": "airport authority",
+        "stake": "party"
+       },
+       {
+        "name": "Alaska Airlines",
+        "primary": true,
+        "side": 0,
+        "role": "airline",
+        "stake": "other"
+       },
+       {
+        "name": "Pramila Jayapal",
+        "primary": true,
+        "side": 1,
+        "role": "U.S. Representative",
+        "stake": "party"
+       },
+       {
+        "name": "Markwayne Mullin",
+        "primary": true,
+        "side": 2,
+        "role": "Homeland Security Secretary",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Washington state and Gov. Ferguson",
+       "U.S. Department of Justice / Trump administration"
+      ],
+      "lead_with": "DOJ issued mocking social media response to Ferguson's airline letter",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 11,
+      "left_out": [
+       "Ferguson signed an executive order restricting CBP access to state driver/vehicle data",
+       "More than 1,000 CBP accounts blocked from state driver/vehicle data",
+       "Order requires judicial warrant for civil immigration enforcement data access",
+       "State previously cut off ICE access to driver/vehicle data",
+       "DOJ sued Washington state over immigration laws including mask ban and ALPR rules",
+       "DOJ claims state laws unconstitutionally obstruct federal law enforcement",
+       "Ferguson said Washington will never bend the knee to Trump Administration",
+       "Guynn said states cannot regulate federal law enforcement operations",
+       "Serrano said Governor hid behind Keep Washington Working Act to refuse cooperation",
+       "Immigration advocates repeatedly called on state to limit federal access to driver data",
+       "Serrano said governor's refusal to cooperate prevents safe immigration enforcement"
+      ],
+      "tilt": {
+       "Government of Washington": 2.5,
+       "U.S. Department of Justice": -2.5
+      },
+      "tilt_rel": {
+       "Government of Washington": 3.7,
+       "U.S. Department of Justice": -3.7
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KOMO",
+     "author": "",
+     "title": "Port of Seattle orders independent review of controversial ICE arrests at Sea-Tac airport",
+     "link": "https://komonews.com/news/local/port-of-seattle-orders-independent-review-of-controversial-ice-arrests-at-seatac-airport-work-without-fear-act-civil-immigration-detainment",
+     "angle": "Covers the Port of Seattle Commission vote on an independent review of ICE actions at Sea-Tac.",
+     "also_in": [],
+     "image": "https://komonews.com/resources/media2/16x9/1280/986/center/90/74027729-63f6-493e-bd04-7a5bf3697090-dn8PortOfSeattleCommissionMeetingJ.Scott_frame_88821.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Port of Seattle orders independent review of ICE arrests at Sea-Tac",
+      "claims": [],
+      "loaded": [
+       "controversial",
+       "grilling"
+      ],
+      "sources": [
+       {
+        "name": "Port of Seattle Commission",
+        "primary": true,
+        "side": 1,
+        "role": "airport authority",
+        "stake": "party"
+       },
+       {
+        "name": "Northwest Immigrant Rights Project",
+        "primary": true,
+        "side": 1,
+        "role": "immigration legal services org",
+        "stake": "party"
+       },
+       {
+        "name": "Jacky Rosen",
+        "primary": true,
+        "side": 1,
+        "role": "U.S. Senator",
+        "stake": "party"
+       },
+       {
+        "name": "Alex Padilla",
+        "primary": true,
+        "side": 1,
+        "role": "U.S. Senator",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Washington state and Gov. Ferguson"
+      ],
+      "lead_with": "Port of Seattle Commission voted to order independent review of ICE actions at Sea-Tac",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 11,
+      "left_out": [
+       "Ferguson signed an executive order restricting CBP access to state driver/vehicle data",
+       "More than 1,000 CBP accounts blocked from state driver/vehicle data",
+       "Order requires judicial warrant for civil immigration enforcement data access",
+       "State previously cut off ICE access to driver/vehicle data",
+       "DOJ sued Washington state over immigration laws including mask ban and ALPR rules",
+       "DOJ claims state laws unconstitutionally obstruct federal law enforcement",
+       "Ferguson said Washington will never bend the knee to Trump Administration",
+       "Guynn said states cannot regulate federal law enforcement operations",
+       "Serrano said Governor hid behind Keep Washington Working Act to refuse cooperation",
+       "Immigration advocates repeatedly called on state to limit federal access to driver data",
+       "Serrano said governor's refusal to cooperate prevents safe immigration enforcement"
+      ],
+      "tilt": {
+       "Government of Washington": 0,
+       "U.S. Department of Justice": 0
+      },
+      "tilt_rel": {
+       "Government of Washington": 1.3,
+       "U.S. Department of Justice": -1.3
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Bob Ferguson",
+      "role": "Washington governor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "KIRO 7",
+       "KUOW",
+       "KOMO"
+      ]
+     },
+     {
+      "name": "Governor's office",
+      "role": "governor's communications office",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "KOMO",
+       "KUOW"
+      ]
+     },
+     {
+      "name": "U.S. Department of Justice",
+      "role": "federal law enforcement",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "KIRO 7",
+       "KUOW"
+      ]
+     },
+     {
+      "name": "Jonathan D. Guynn",
+      "role": "Acting Assistant Attorney General",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "KIRO 7",
+       "KUOW"
+      ]
+     },
+     {
+      "name": "Pete Serrano",
+      "role": "First Assistant U.S. Attorney, Eastern District",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "KIRO 7",
+       "KUOW"
+      ]
+     },
+     {
+      "name": "Nick Brown",
+      "role": "Washington attorney general",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "KIRO 7",
+       "KUOW"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "More than 1,000 CBP accounts blocked from state driver/vehicle data",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "lead": "Ferguson signed an executive order restricting CBP access to state driver/vehicle data",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "lead": "DOJ sued Washington state over immigration laws including mask ban and ALPR rules",
+      "outlets": [
+       "KIRO 7",
+       "KUOW"
+      ]
+     },
+     {
+      "lead": "DOJ issued mocking social media response to Ferguson's airline letter",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "lead": "Port of Seattle Commission voted to order independent review of ICE actions at Sea-Tac",
+      "outlets": [
+       "KOMO"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "DOJ sued Washington state over immigration laws including mask ban and ALPR rules",
+      "lacking": "KOMO",
+      "carried_by": [
+       "KUOW",
+       "KIRO 7",
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Ferguson signed an executive order restricting CBP access to state driver/vehicle data",
+      "lacking": "KIRO 7",
+      "carried_by": [
+       "KOMO",
+       "KUOW",
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Ferguson signed an executive order restricting CBP access to state driver/vehicle data",
+      "lacking": "KOMO",
+      "carried_by": [
+       "KOMO",
+       "KUOW",
+       "KUOW"
+      ]
+     }
+    ],
+    "read": {
+     "full": 6,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Ferguson signed an executive order restricting CBP access to state driver/vehicle data",
+     "lead_agree": 1,
+     "lead_of": 6,
+     "shared": 14,
+     "left_out": [
+      "More than 1,000 CBP accounts blocked from state driver/vehicle data",
+      "Order requires judicial warrant for civil immigration enforcement data access",
+      "State previously cut off ICE access to driver/vehicle data",
+      "Travel Without Fear Act would restrict ICE use of TSA/airline data",
+      "Port of Seattle supports Travel Without Fear Act",
+      "Ferguson said Washington will never bend the knee to Trump Administration",
+      "Guynn said states cannot regulate federal law enforcement operations",
+      "Serrano said Governor hid behind Keep Washington Working Act to refuse cooperation",
+      "Immigration advocates repeatedly called on state to limit federal access to driver data",
+      "Serrano said governor's refusal to cooperate prevents safe immigration enforcement"
+     ],
+     "tilt": {
+      "Government of Washington": -1.5,
+      "U.S. Department of Justice": 1.5
+     },
+     "tilt_rel": {
+      "Government of Washington": -0.92,
+      "U.S. Department of Justice": 0.92
+     }
+    },
+    "only": [
+     {
+      "fact": "Order shuts down all accounts except border-control, public safety, Trusted Traveler",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "State estimates ~0.01% of monitored searches used for civil immigration enforcement",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Nlets system lets law enforcement search driver, vehicle and other records",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Order directs state to create online form to report data misuse",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Ferguson asked airlines to urge federal admin to end ICE arrests at airports",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Port of Seattle Commission voted to order independent review of ICE actions at Sea-Tac",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Masked ICE agents detained father and daughter on Alaska Airlines jet bridge",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "DOJ issued mocking social media response to Ferguson's airline letter",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Ferguson's letter described ICE as a 'rogue agency' with 'violent and chaotic' tactics",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Mendoza and Mejia came to U.S. legally in 2015 on tourist visas",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Mendoza has pending asylum application; Mejia married a U.S. citizen",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Port of Seattle said federal notices did not include identifying information",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Alaska Airlines said it was not given advance notice of enforcement action",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Jayapal said Mullin told her TSA sent DHS a list of passengers with warrants",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Mendoza flagged because of alleged final deportation order",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Washington mask ban covers local, state and federal law enforcement",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Federal judge blocked California's similar mask law for applying only to federal agents",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Flock camera law limits ALPR use to felonies/gross misdemeanors, deletes data after 21 days",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "ALPR law received bipartisan support in Legislature",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "UW report found local police authorized Border Patrol to use license plate reader databases",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Keep Washington Working Act in place since 2019",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "DOJ alleges state laws threaten officer safety amid harassment and doxxing",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "Floyd said state laws allowed release of people charged with serious crimes",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "Washington rejected over 200,000 attempts to access driver info for immigration enforcement",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "UW Center for Human Rights found CBP made over a million requests circumventing blocks",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Thousands of habeas petitions filed in Washington federal courts over immigration enforcement",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "ACLU of Washington filed class-action lawsuit alleging thousands of unlawful arrests",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Port previously prohibited new civil immigration detention facilities on Port property",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Port contracts with Northwest Immigrant Rights Project for legal services",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "DOJ post did not specify which law airlines would violate",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Ferguson's letter asked airlines to request policy change, not violate law",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Multiple Alaska flight crew members chose not to fly after incident",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "State's lawsuit against federal government over data and license-plate policies ongoing",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "DOJ complaint says delayed access to vehicle data can result in loss of investigative leads",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "State says it is defending the lawsuit",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Woodward said Washington's sanctuary laws undermine community safety",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "Over 52.7 million passengers traveled through Sea-Tac in 2025",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Commission reaffirmed opposition to civil immigration enforcement at airports",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Commission called on Congress to end immigration enforcement at airports nationwide",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Godoy said warrant requirement is not enough because it's not being followed",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Researchers connected hundreds of arrests to searches of Washington driver data",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Opponents argued unmasking officers could put them and families at risk",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Ferguson's office said it found evidence of federal searches used for civil immigration enforcement",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "DOJ wrote to Ferguson, Brown, and Glasper in October about data access",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Ferguson's office said it has never seen federal administration with this disregard for law",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Port commissioners called for independent investigation after public comment",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Order says immigration enforcement at airports can disrupt operations and create fear",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Commission endorsed Travel Without Fear Act on November 24",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Port prohibited new ICE leases, permits, and agreements on Port property",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Alaska Airlines team met with Ferguson on November 21",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Catala alleged both clients allowed to stay legally due to pending asylum",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Bystander videos of detention circulated online drawing widespread attention",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "DOJ complaint argues state laws impede investigation of transnational criminal organizations",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "DOJ complaint argues state laws violate Supremacy Clause",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Ferguson said he wanted to avoid fully shutting off access for public safety",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Mask ban law focused on ICE officers who cover faces while detaining immigrants",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "People detained by illegally masked officers can sue in official capacity",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Agents may have worn surgical masks still allowed under the law",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Hearing in case not scheduled as of Tuesday afternoon",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Lawsuit part of string of federal challenges to immigration-limiting laws nationwide",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Ferguson signed executive order Monday limiting federal access to driver data",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "DOJ cites Ferguson's directive in the lawsuit",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Ferguson said Trump administration made a mockery of DOJ",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Port said it will continue engaging federal officials to end enforcement at SEA",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Port established Immigration Workgroup and trained employees on response protocols",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Commission called for advance notification of enforcement on August 27, 2026",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Port prohibited new immigration detention facilities on February 24, 2026",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Ferguson's office said it identified necessary accounts for border security and public safety",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Ferguson's office said it spent past year understanding how CBP uses the system",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Port said notices were one-way communications for situational awareness",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Port staff took no action on notices per Port account",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Mendoza and Mejia held in Northwest ICE Processing Center in Tacoma",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Tourist visa typically allows up to six months stay",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Mejia reportedly married U.S. citizen and obtaining Green Card",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Work permits continuously renewed for both detainees",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Commission said review meant to provide public information and ensure accountability",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Commission wants recommendations on Port policies for federal notifications",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "ICE enforcement incompatible with Port's Welcoming Port Policy",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Travel Without Fear Act led by Sens. Rosen and Padilla",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Ferguson's letter cited Sea-Tac as nation's 11th-busiest airport",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "State's mask ban followed similar California law",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Washington's ALPR law regulated cameras for first time this year",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Numerous other states regulate ALPR cameras",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Democratic lawmakers passed mask ban and ALPR regulation this year",
+      "outlets": [
+       "KUOW"
+      ]
+     },
+     {
+      "fact": "Floyd said cooperation would reduce dangerous community arrests",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "Investigator will have full access to records and personnel",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Commission will release findings with redactions only as required by law",
+      "outlets": [
+       "KOMO"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Washington state and Gov. Ferguson",
+     "U.S. Department of Justice / Trump administration"
+    ],
+    "field_tilt": {
+     "Government of Washington": -0.75,
+     "U.S. Department of Justice": 0.75
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   }
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Advocates press for three-year moratorium on large data centers",
+   "summary": "A coalition of environmental advocates and community groups joined state lawmakers in Olympia on Tuesday to renew their call for a three-year statewide pause on the approval and construction of new large data centers in Washington.",
+   "articles": [
+    {
+     "outlet": "KOMO",
+     "author": "",
+     "title": "Community leaders join lawmakers in Olympia to call for a moratorium on large data centers",
+     "link": "https://komonews.com/news/local/community-leaders-walla-walla-spokane-join-lawmakers-in-olympia-to-call-for-a-moratorium-on-large-data-centers-what-areas-in-washington-state-are-there-new-data-centers",
+     "angle": "Highlights the coalition of environmental advocates and lawmakers pushing for the pause.",
+     "also_in": [],
+     "image": "https://komonews.com/resources/media2/16x9/1919/986/0x151/90/43f1b9d4-4373-4f7d-9cb0-e1caa83b554e-6a979432602c4588a5d5703f612fbad3.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "KUOW",
+     "author": "Tom Banse",
+     "title": "Data center foes renew call for statewide moratorium at WA Capitol",
+     "link": "https://www.kuow.org/governing/2026-12-08/data-center-foes-renew-call-for-statewide-moratorium-at-wa-capitol",
+     "angle": "Provides more detail on the coalition and the specific scope of the proposed moratorium.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/85abc83/2147483647/strip/false/crop/4032x3024+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2a%2F10%2F6bd029ac492ab3da9d024dc10ce1%2Fimg-7687.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Billy Frank Jr. statue to be dedicated in U.S. Capitol",
+   "summary": "A bronze statue of Native American leader Billy Frank Jr. will be unveiled next week in the National Statuary Hall in the U.S. Capitol. The 9-foot statue shows Frank seated on driftwood, overlooking water with salmon at his feet, and family members, friends, and political leaders will gather for the dedication.",
+   "articles": [
+    {
+     "outlet": "KIRO 7",
+     "author": "Brandon Thompson",
+     "title": "Washington civil rights icon Billy Frank Jr. to be honored with statue at U.S. Capitol",
+     "link": "https://www.kiro7.com/news/local/washington-civil-rights-icon-billy-frank-jr-be-honored-us-capitol/P5PGAUC6XVHYXASA6KQEJZTUKM/",
+     "angle": "Provides broader context on Frank's influence in Washington state history.",
+     "also_in": [],
+     "image": "https://www.kiro7.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-09-2026%2Ft_ff739731df5d40c89ba7f195f2de6ca9_name_file_1920x1080_5400_v4_.jpg?auth=79d599f8d15034cc4daf6b0fe70576e5e441f5519cc3ff632191030d4cb23b22&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Civil rights icon Billy Frank Jr. honored with Capitol statue.",
+      "claims": [
+       "The unveiling is a once-in-a-generation event."
+      ],
+      "loaded": [
+       "civil rights icon",
+       "most influential",
+       "most hallowed",
+       "once-in-a-generation",
+       "a good human being"
+      ],
+      "sources": [
+       {
+        "name": "William Frank III",
+        "primary": true,
+        "side": 0,
+        "role": "Billy Frank Jr.'s son",
+        "stake": "affected"
+       },
+       {
+        "name": "Hai Ying Wu",
+        "primary": true,
+        "side": 0,
+        "role": "sculptor of the statue",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "A bronze statue of Billy Frank Jr. will be unveiled in the U.S. Capitol's National Statuary Hall.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Washington State Standard",
+     "author": "Jerry Cornfield",
+     "title": "Dedication of Billy Frank Jr. statue set for next week in the U.S. Capitol",
+     "link": "https://washingtonstatestandard.com/2026/12/08/dedication-of-billy-frank-jr-statue-set-for-next-week-in-the-u-s-capitol/",
+     "angle": "Describes the statue in detail and the dedication ceremony.",
+     "also_in": [],
+     "image": "https://washingtonstatestandard.com/wp-content/uploads/2024/01/IMG_7709-Large-1024x798.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Dedication of Billy Frank Jr. statue set for next week.",
+      "claims": [],
+      "loaded": [
+       "indomitable force",
+       "the best of our best"
+      ],
+      "sources": [
+       {
+        "name": "Lt. Gov. Denny Heck",
+        "primary": true,
+        "side": 0,
+        "role": "Lieutenant Governor of Washington",
+        "stake": "party"
+       },
+       {
+        "name": "Lieutenant Governor's Office",
+        "primary": true,
+        "side": 0,
+        "role": "state government office",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "A bronze statue of Billy Frank Jr. will be unveiled in the U.S. Capitol's National Statuary Hall.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "William Frank III",
+      "role": "Billy Frank Jr.'s son",
+      "stake": "affected",
+      "side": 0,
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "name": "Hai Ying Wu",
+      "role": "sculptor of the statue",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "name": "Lt. Gov. Denny Heck",
+      "role": "Lieutenant Governor of Washington",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "Washington State Standard"
+      ]
+     },
+     {
+      "name": "Lieutenant Governor's Office",
+      "role": "state government office",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "Washington State Standard"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "A bronze statue of Billy Frank Jr. will be unveiled in the U.S. Capitol's National Statuary Hall.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 8,
+     "left_out": [
+      "Each state donates two statues to the U.S. Capitol Statuary Hall.",
+      "The effort to change Washington's statue began in 2021."
+     ]
+    },
+    "only": [
+     {
+      "fact": "Frank's impact helped secure rights for Native tribes across the country.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "Treaties of Medicine Creek and Elliot Point granted tribes right to half the fish harvest.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "Native people were forbidden from fishing, assaulted, arrested, and had gear taken.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "The fight for treaty rights culminated in the Fish Wars in the 1960s and 70s.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "Billy Frank Jr. was arrested dozens of times.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "A 1974 U.S. District Court ruling upheld that treaties must be respected.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "William Frank III is Billy Frank Jr.'s son.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "The statue base includes 'Tell your story' in Lushootseed.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "Sculptor Hai Ying Wu created the statue.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "The statue will be unveiled on December 15.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "A companion statue will be placed in the Washington State Capitol in spring 2027.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "Frank was a member of the Nisqually tribe.",
+      "outlets": [
+       "Washington State Standard"
+      ]
+     },
+     {
+      "fact": "The statue has been in place since summer but covered pending dedication.",
+      "outlets": [
+       "Washington State Standard"
+      ]
+     },
+     {
+      "fact": "It will be the first contemporary Native American in the Statuary Hall collection.",
+      "outlets": [
+       "Washington State Standard"
+      ]
+     },
+     {
+      "fact": "Lt. Gov. Denny Heck praised the statue and Frank's legacy.",
+      "outlets": [
+       "Washington State Standard"
+      ]
+     },
+     {
+      "fact": "Frank replaces Marcus Whitman, a 19th-century doctor and missionary.",
+      "outlets": [
+       "Washington State Standard"
+      ]
+     },
+     {
+      "fact": "Whitman's statue was added in 1953; his legacy has been viewed more critically.",
+      "outlets": [
+       "Washington State Standard"
+      ]
+     },
+     {
+      "fact": "Washington's other statue is of Mother Joseph, added in 1980.",
+      "outlets": [
+       "Washington State Standard"
+      ]
+     },
+     {
+      "fact": "The Whitman replica in the state Capitol will be moved to make room for Frank's copy.",
+      "outlets": [
+       "Washington State Standard"
+      ]
+     },
+     {
+      "fact": "The first Congress with two Native women senators will attend the unveiling.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     },
+     {
+      "fact": "Frank's D.C. statue is now at a site in Walla Walla.",
+      "outlets": [
+       "Washington State Standard"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Power outages hit western Washington as wind, rain move through",
+   "summary": "Gusty winds and rain moved through western Washington Tuesday, causing power outages across the region. Olympia firefighters are urging residents to prepare for continued wet and windy weather over the next several days.",
+   "articles": [
+    {
+     "outlet": "KOMO",
+     "author": "",
+     "title": "Power outages reported across western Washington as wind, rain move through region",
+     "link": "https://komonews.com/news/local/power-outages-reported-across-western-washington-as-wind-rain-move-through-region-areas-without-power-peninsulas-snohomish-pse",
+     "angle": "Reports on the outages already occurring across the region.",
+     "also_in": [],
+     "image": "https://komonews.com/resources/media2/16x9/901/986/0x317/90/548ceb1b-45c6-4a6c-8130-8a542060bb0d-HZDsrfraMAAt2JJ.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "KIRO 7",
+     "author": "Madeline Ottilie",
+     "title": "Olympia firefighters urge residents to prepare for strong winds, possible power outages",
+     "link": "https://www.kiro7.com/news/local/olympia-firefighters-urge-residents-prepare-strong-winds-possible-power-outages/WO3X5EPQTZDIZKS744IEURKPQY/",
+     "angle": "Covers the warnings from Olympia firefighters for upcoming weather.",
+     "also_in": [],
+     "image": "https://www.kiro7.com/resizer/v2/KWSL7ZVKTZAY5JZUBDB3FYYSPI.jpeg?auth=805d86c04ec84e0183c7eff18c988e1c3bbc05a5bd823ad28ba38c0d9812774f&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "coverage": {
+    "voices": [],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Gusty winds and rain moved through western Washington Tuesday.",
+     "lead_agree": 0,
+     "lead_of": 0,
+     "shared": 0,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Gusty winds and rain moved through western Washington Tuesday.",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Power outages occurred across the region.",
+      "outlets": [
+       "KOMO"
+      ]
+     },
+     {
+      "fact": "Olympia firefighters urged residents to prepare for continued wet and windy weather.",
+      "outlets": [
+       "KIRO 7"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Supreme Court debates Washington law protecting runaway youth",
+   "summary": "The U.S. Supreme Court on Monday heard arguments on whether a Washington law intended to protect runaway transgender youth creates additional friction between parents and children, raising questions about the statute's legality.",
+   "articles": [
+    {
+     "outlet": "Washington State Standard",
+     "author": "Jerry Cornfield",
+     "title": "Justices debate if WA law protecting runaway youth harms parents",
+     "link": "https://washingtonstatestandard.com/2026/12/08/justices-debate-if-wa-law-protecting-runaway-youth-harms-parents/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://washingtonstatestandard.com/wp-content/uploads/2026/11/scotusoctober92024.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "UW study links mild flu to placenta damage in pregnancy",
+   "summary": "New research published in October suggests even a mild case of the flu could damage the placenta, according to a University of Washington study.",
+   "articles": [
+    {
+     "outlet": "KUOW",
+     "author": "Eilís O'Neill",
+     "title": "Even mild flu can be dangerous in pregnancy, UW study finds",
+     "link": "https://www.kuow.org/health-care/2026-12-08/even-mild-flu-can-be-dangerous-in-pregnancy-uw-study-finds",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/ad5c05c/2147483647/strip/false/crop/5472x3648+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fstore%2Ff37efb91644afb1a46715c0053a68e04.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Crews prepare Washington mountain passes for winter avalanche control",
+   "summary": "As winter weather moves into Washington's mountain passes, crews are preparing for avalanche control work to help keep highways safe for travelers.",
+   "articles": [
+    {
+     "outlet": "KIRO 7",
+     "author": "Paola Tristan Arruda",
+     "title": "Avalanche control work: How crews prepare Washington mountain passes for winter travel",
+     "link": "https://www.kiro7.com/news/local/avalanche-control-work-how-crews-prepare-washington-mountain-passes-winter-travel/RGSM3GABKZFERAIEG2I6C5AZQM/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.kiro7.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-09-2026%2Ft_e5704c35167d425986b8c562b91e7103_name_file_1920x1080_5400_v4_.jpg?auth=0714fc335c2b673555b7364fdf04b137c988ca2c12b844251fd56e59c84a1e0d&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

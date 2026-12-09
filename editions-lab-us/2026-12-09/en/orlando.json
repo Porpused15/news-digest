@@ -1,0 +1,695 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "orlando",
+ "name": "Orlando-Kissimmee-Sanford, FL",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Immigration",
+   "headline": "ICE protesters disrupt Orlando city council meeting",
+   "summary": "A protester was arrested Monday at Orlando City Hall after a group began singing during a meeting where city leaders were preparing to approve a $7.2 million agreement tied to immigration enforcement reporting requirements. Despite the public pushback, the Orlando City Council moved to accept the funds.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Jayna Manohalal",
+     "title": "ICE protesters disrupt Orlando city council",
+     "link": "https://www.clickorlando.com/news/local/2026/12/08/ice-protesters-disrupt-orlando-city-council/",
+     "angle": "Focuses on the arrest and the disruption itself.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/d319dbc9-e572-434e-ae94-9bee3b22d4d9/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Protester arrested after singing during Orlando council meeting.",
+      "claims": [],
+      "loaded": [
+       "disrupt"
+      ],
+      "sources": [
+       {
+        "name": "Kayla Hoffman (Obsidian)",
+        "primary": true,
+        "side": 2,
+        "role": "coalition member",
+        "stake": "party"
+       },
+       {
+        "name": "Orlando police",
+        "primary": true,
+        "side": 1,
+        "role": "city police department",
+        "stake": "party"
+       },
+       {
+        "name": "the city",
+        "primary": true,
+        "side": 1,
+        "role": "city government",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [
+       "THE CITY"
+      ],
+      "sides_named": [
+       "Orlando City Council",
+       "Immigrant rights protesters"
+      ],
+      "lead_with": "A protester was arrested Monday at Orlando City Hall.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Orlando City Council": 0,
+       "Immigrants Are Welcome Here Coalition": 0,
+       "Government of Florida": 0
+      },
+      "tilt_rel": {
+       "Orlando City Council": 1.34,
+       "Immigrants Are Welcome Here Coalition": -0.66,
+       "Government of Florida": -0.66
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Central Florida Public Media",
+     "author": "Molly Duerig",
+     "title": "Immigration concern evolves into protest song at Orlando council meeting",
+     "link": "https://www.cfpublic.org/politics/2026-12-08/immigration-concern-evolves-protest-song-orlando-council",
+     "angle": "Covers the council's decision to accept the funds despite protests.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/b420401/2147483647/strip/false/crop/2000x1500+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fcf%2Fa0b49e2c4908b2eead2c969e0924%2Ftoned-12072026-orlando-council-duerig-2.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Council accepted immigration-related funds despite protest songs.",
+      "claims": [],
+      "loaded": [
+       "strong public pushback",
+       "forcefully removed",
+       "majorly ramping up",
+       "wound up looking — and sounding — a lot different than usual"
+      ],
+      "sources": [
+       {
+        "name": "Mayor Buddy Dyer",
+        "primary": true,
+        "side": 1,
+        "role": "Orlando mayor",
+        "stake": "party"
+       },
+       {
+        "name": "Police Chief Eric D. Smith",
+        "primary": true,
+        "side": 1,
+        "role": "Orlando police chief",
+        "stake": "party"
+       },
+       {
+        "name": "lawyer representing the Police Department",
+        "primary": true,
+        "side": 1,
+        "role": "police department lawyer",
+        "stake": "party"
+       },
+       {
+        "name": "State Board of Immigration Enforcement",
+        "primary": true,
+        "side": 3,
+        "role": "state agency",
+        "stake": "party"
+       },
+       {
+        "name": "Orlando Weekly",
+        "primary": false,
+        "side": 0,
+        "role": "local news outlet",
+        "stake": "other"
+       },
+       {
+        "name": "Linda Coffin",
+        "primary": true,
+        "side": 2,
+        "role": "resident and public commenter",
+        "stake": "affected"
+       },
+       {
+        "name": "state data",
+        "primary": true,
+        "side": 0,
+        "role": "state dataset",
+        "stake": "other"
+       },
+       {
+        "name": "Orlando police representative",
+        "primary": true,
+        "side": 1,
+        "role": "police spokesperson",
+        "stake": "party"
+       },
+       {
+        "name": "Obsidian Tiburón",
+        "primary": true,
+        "side": 2,
+        "role": "protester",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Orlando City Council",
+       "Immigrant rights protesters",
+       "State of Florida"
+      ],
+      "lead_with": "The Orlando City Council moved to accept the funds.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Orlando City Council": 0,
+       "Immigrants Are Welcome Here Coalition": 0,
+       "Government of Florida": 0
+      },
+      "tilt_rel": {
+       "Orlando City Council": -1.34,
+       "Immigrants Are Welcome Here Coalition": 0.66,
+       "Government of Florida": 0.66
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Kayla Hoffman (Obsidian)",
+      "role": "coalition member",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "name": "Orlando police",
+      "role": "city police department",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "name": "Mayor Buddy Dyer",
+      "role": "Orlando mayor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "name": "Police Chief Eric D. Smith",
+      "role": "Orlando police chief",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "name": "lawyer representing the Police Department",
+      "role": "police department lawyer",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "name": "State Board of Immigration Enforcement",
+      "role": "state agency",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "A protester was arrested Monday at Orlando City Hall.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "lead": "The Orlando City Council moved to accept the funds.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [
+      "disrupt"
+     ],
+     "ours": [],
+     "lead_with": "A protester was arrested Monday at Orlando City Hall.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 11,
+     "left_out": [
+      "The grant provides state funding for 750 new police radios.",
+      "The grant requires Orlando police to report encounters with suspected undocumented people.",
+      "The coalition attended to oppose or delay the agreement.",
+      "Video shows protesters standing and singing during the meeting.",
+      "Mayor Buddy Dyer asked police to remove protesters.",
+      "Obsidian was charged with trespassing and disorderly conduct."
+     ],
+     "tilt": {
+      "Orlando City Council": 0,
+      "Immigrants Are Welcome Here Coalition": -1.33,
+      "Government of Florida": 0
+     },
+     "tilt_rel": {
+      "Orlando City Council": 0.67,
+      "Immigrants Are Welcome Here Coalition": -1.33,
+      "Government of Florida": 0.67
+     }
+    },
+    "only": [
+     {
+      "fact": "Kayla Hoffman (Obsidian) is a coalition member.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Obsidian said the group wanted city leaders to delay the vote.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Four protesters left with officers; Obsidian stayed.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Obsidian said officers were rough taking protesters into custody.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Orlando police said Obsidian repeatedly refused to leave.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "The city said the group was given an opportunity to speak during public comment.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Obsidian said the arrest exposed hypocrisy and will reduce votes for officials.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Obsidian said the arrest will not stop continued protests.",
+      "outlets": [
+       "WKMG News 6"
+      ]
+     },
+     {
+      "fact": "Orlando police already have a 287(g) agreement with ICE.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "The 287(g) agreement took effect last year amid public outcry.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "State law requires county sheriffs to enter 287(g) agreements, not municipal police.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "The grant funds must be used for fostering cooperation with federal agencies.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "The immigration funds were part of the consent agenda.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Dozens of people spoke against the grant during public comment.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Mayor Dyer invited Police Chief Eric Smith to address questions.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Dyer said the agreement creates no new immigration enforcement responsibilities for OPD.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Smith affirmed the mayor's understanding.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "A lawyer said reporting requirements are identical to existing ones as of August 2025.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Smith said ICE is not on any OPD radio channels.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Dyer listed local agencies that accepted the same grant with no issues.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Some attendees shouted 'So?!' in response.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Dyer directed attendees to be polite and listen.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Advocates broke out in song during the consent agenda introduction.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Five advocates gathered at the front holding 'No dirty ICE money' signs.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Dyer said 'Let's clear them' after asking once to sit down.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Police escorted out all but one advocate.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Obsidian Tiburón wore an American Indian headdress and carried a conch shell.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Police forcefully removed Tiburón from the chambers.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "An Orlando police representative confirmed the charges.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Trump has been ramping up immigration enforcement since taking office.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Florida enacted a statewide requirement for county sheriffs to partner with ICE.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Since August, Florida agencies recorded close to 39,000 encounters with suspected unauthorized immigrants.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Close to 48% of those encounters resulted in federal immigration arrests.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Fifty encounters were with Orlando police; 47 arrested on local/state charges, two on federal.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     },
+     {
+      "fact": "Resident Linda Coffin said only 50 people have been affected by the 287(g) agreement.",
+      "outlets": [
+       "Central Florida Public Media"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Orlando City Council",
+     "Immigrant rights protesters",
+     "State of Florida"
+    ],
+    "field_tilt": null,
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   },
+   "regions": [
+    "orlando"
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Orlando could become WWE headquarters under $100M deal",
+   "summary": "Orlando is poised to become the home base for a new WWE Performance Center under a long-term partnership that would also bring major WWE and UFC events to the city and across Florida.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Nick Neville",
+     "title": "Orlando could become WWE ‘Florida Headquarters’ with $100M deal",
+     "link": "https://www.clickorlando.com/news/local/2026/12/09/orlando-could-become-wwe-florida-headquarters-with-100m-deal/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/7cf05100-134d-4737-a330-ab5e13c8efdd/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "orlando"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Tiffany Moore Russell sworn in as Orange County mayor",
+   "summary": "Tiffany Moore Russell was sworn in as Orange County's first Black woman mayor at a ceremony in Downtown Orlando, alongside four new commissioners. Moore Russell said she is optimistic about the county's future even as it faces difficult budgeting decisions with the passage of Amendment 3.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Amy Russo",
+     "title": "Tiffany Moore Russell sworn in as Orange County’s first Black woman mayor",
+     "link": "https://www.clickorlando.com/news/politics/2026/12/08/tiffany-moore-russell-sworn-in-as-orange-countys-first-black-woman-mayor/",
+     "angle": "Covers the swearing-in ceremony and the four new commissioners.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/5a3df845-209b-42e9-8ca2-43cd6a96878c/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Central Florida Public Media",
+     "author": "Sam Stockbridge",
+     "title": "Tiffany Moore Russell sworn in as Orange County mayor, making history",
+     "link": "https://www.cfpublic.org/politics/2026-12-08/moore-russell-sworn-in-mayor",
+     "angle": "Quotes Moore Russell on budget challenges tied to Amendment 3.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/700b987/2147483647/strip/false/crop/5180x2914+0+0/resize/792x446!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa1%2F81%2Fd3e2b006472f96ded9625e311dd7%2Fpc082232.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "orlando"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "State identifies 10 possible violations at Apopka mulch site",
+   "summary": "The Florida Department of Environmental Protection found 10 possible violations at the Apopka mulch site where a massive fire erupted, including unauthorized burial of yard debris, inadequate firefighting access, towering piles of wood waste, and a state registration that expired nearly 16 months before the fire. Buried debris caused a ground collapse.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Paul Dolan",
+     "title": "Apopka mulch fire: State identifies 10 possible violations, says buried debris caused ground collapse",
+     "link": "https://www.clickorlando.com/news/local/2026/12/09/apopka-mulch-fire-state-identifies-10-possible-violations-says-buried-debris-caused-ground-collapse/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/333de4e1-fb55-49f0-9d79-d01020efcd12/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "orlando"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Winter Springs to discuss playground demolition and rebuild",
+   "summary": "Winter Springs is discussing a plan to demolish a 20-year-old playground at Central Winds Park and rebuild nearby after a safety inspection found rusted equipment and repair costs topping $82,000.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Mark Lehman",
+     "title": "Winter Springs to discuss playground demolition, rebuild at Central Winds Park",
+     "link": "https://www.clickorlando.com/news/local/2026/12/09/winter-springs-to-discuss-playground-demolition-rebuild-at-central-winds-park/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/357d7113-a06a-4ffe-ae3c-7e2dfed38677/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "orlando"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Mount Dora pushes FDOT to widen congested stretch of U.S. 441",
+   "summary": "Rapid growth is fueling traffic congestion on U.S. 441, prompting Mount Dora city leaders to push the Florida Department of Transportation to prioritize a widening project.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Jarell Baker",
+     "title": "Mount Dora pushes FDOT to widen congested stretch of U.S. 441",
+     "link": "https://www.clickorlando.com/news/local/2026/12/08/mount-dora-pushes-fdot-to-widen-congested-stretch-of-us-441/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/9f83907e-f687-4104-95c7-e15df9c59cb4/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "orlando"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Armed Seminole County deputy arrested in trespassing case",
+   "summary": "A Seminole County deputy was arrested after she entered someone's home without permission and refused to leave, according to the sheriff's office, which announced the case Tuesday.",
+   "articles": [
+    {
+     "outlet": "WKMG News 6",
+     "author": "Anthony Talcott",
+     "title": "Armed Seminole County deputy arrested in local trespassing case",
+     "link": "https://www.clickorlando.com/news/local/2026/12/08/armed-seminole-county-deputy-arrested-in-local-trespassing-case/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/3LYR5FGPEFB6LPB6WAE2L5EXHY.jpg?api_key=clickorlando_488cff2bcc157b2e",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "orlando"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Orlando joins push for housing for medically vulnerable unhoused people",
+   "summary": "The Health Care Center for the Homeless will convert a hotel into housing and a space for ongoing supportive care for unhoused people discharged from the hospital. AdventHealth and Orlando Health have joined the effort.",
+   "articles": [
+    {
+     "outlet": "Central Florida Public Media",
+     "author": "Joe Byrnes",
+     "title": "Orlando joins AdventHealth and Orlando Health in support of housing for the medically vulnerable",
+     "link": "https://www.cfpublic.org/politics/2026-12-08/orlando-joins-adventhealth-and-orlando-health-in-support-of-housing-for-the-medically-vulnerable",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/0f62ffc/2147483647/strip/false/crop/1610x960+0+0/resize/792x472!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb3%2F64%2F73861578486b98fcad7b77010923%2Fbakariburns120726-edited.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "orlando"
+   ]
+  }
+ ]
+}

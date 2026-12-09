@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "vt",
+ "name": "Vermont",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Vermont enshrines collective bargaining rights and equal legal protections in constitution",
+   "summary": "Vermont has formally added collective bargaining rights and equal legal protections to its constitution. Secretary of State said Tuesday morning that people have the power to shape the constitution and ensure it continues to reflect shared values.",
+   "articles": [
+    {
+     "outlet": "VTDigger",
+     "author": "Theo Wells-Spackman",
+     "title": "Vermont formally enshrines collective bargaining rights and equal legal protections in constitution",
+     "link": "https://vtdigger.org/2026/12/08/vermont-formally-enshrines-collective-bargaining-rights-and-equal-legal-protections-in-constitution/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://vtdigger.org/wp-content/uploads/2023/04/20190301STATEHOUSE1-scaled.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "State extends contract for dispatch and records system amid prolonged outage",
+   "summary": "The state has extended its contract for a computer-aided dispatch and records system while a cyberthreat-related outage continues. Without the system, officers must respond to 911 calls with incomplete or outdated information.",
+   "articles": [
+    {
+     "outlet": "VTDigger",
+     "author": "Greta Solsaa",
+     "title": "State extends contract for dispatch and records system while cyberthreat-related outage drags on",
+     "link": "https://vtdigger.org/2026/12/08/state-extends-contract-for-dispatch-and-records-system-while-cyberthreat-related-outage-drags-on/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://vtdigger.org/wp-content/uploads/2025/02/jennifer-morrison-1-20250212-1024x676.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Stowe to try again for 2% local tax",
+   "summary": "Stowe's selectboard will pursue a 2% local tax again after lawmakers were reluctant to approve it last session. This time the selectboard has support from the Vermont League of Cities and Towns and a small group of towns looking to expand their revenue-raising authority.",
+   "articles": [
+    {
+     "outlet": "VTDigger",
+     "author": "Stowe Reporter",
+     "title": "Take two? Stowe will try again for 2% local tax",
+     "link": "https://vtdigger.org/2026/12/08/take-two-stowe-will-try-again-for-2-local-tax/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://vtdigger.org/wp-content/uploads/2023/04/Stowe-Downtown-Vermont-scaled.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

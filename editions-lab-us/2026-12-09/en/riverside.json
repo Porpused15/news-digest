@@ -1,0 +1,1513 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "riverside",
+ "name": "Riverside-San Bernardino-Ontario, CA",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Immigration",
+   "headline": "ICE operations draw scrutiny in Southern California",
+   "summary": "ICE carried out immigration operations across the Coachella Valley, with Palm Springs police saying they had no prior knowledge of the raid, while a video of a bystander kicking an ICE agent during a clash in South Los Angeles circulated widely. Separately, faith leaders were turned away from an immigration court in downtown Los Angeles, and Alameda Health System defended its handling of ICE at Highland Hospital after a man described a six-day detention there.",
+   "articles": [
+    {
+     "outlet": "Los Angeles Times",
+     "author": "Ruben Vives",
+     "title": "DHS silent after video shows bystander kicking ICE agent in face during South L.A. clash",
+     "link": "https://www.latimes.com/california/story/2026-12-08/dhs-silent-after-video-shows-man-kicking-ice-agent-in-face-in-la",
+     "angle": "Focuses on the viral video of a bystander kicking an ICE agent in South Los Angeles and the social media backlash and calls for criminal charges.",
+     "also_in": [],
+     "image": "https://ca-times.brightspotcdn.com/dims4/default/9878019/2147483647/strip/false/crop/4947x3298+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F87%2Ff4%2F1206626e4931a90101487690555c%2F1579366-me-ice-watchers-0390-rb.jpg",
+     "image_credit": "Ronaldo Bolaños / Los Angeles Times",
+     "coverage": {
+      "kind": "news",
+      "lead": "Video of bystander kicking ICE agent; DHS silent",
+      "claims": [
+       "The video further spotlighted the deep divide over mass deportation.",
+       "That claim of increased assaults has come under scrutiny.",
+       "In some cases U.S. citizens have been wounded or killed."
+      ],
+      "loaded": [
+       "deep divide",
+       "attacking"
+      ],
+      "sources": [
+       {
+        "name": "Los Angeles Police Department",
+        "primary": true,
+        "side": 0,
+        "role": "local police department",
+        "stake": "authority"
+       },
+       {
+        "name": "Officer Charles Miller",
+        "primary": true,
+        "side": 0,
+        "role": "LAPD spokesperson",
+        "stake": "authority"
+       },
+       {
+        "name": "U.S. Department of Homeland Security",
+        "primary": true,
+        "side": 2,
+        "role": "federal immigration agency",
+        "stake": "party"
+       },
+       {
+        "name": "U.S. Atty. Todd Blanche",
+        "primary": false,
+        "side": 0,
+        "role": "federal prosecutor named by users",
+        "stake": "party"
+       },
+       {
+        "name": "X users",
+        "primary": false,
+        "side": 0,
+        "role": "social media commenters",
+        "stake": "other"
+       },
+       {
+        "name": "TikTok user",
+        "primary": false,
+        "side": 4,
+        "role": "social media commenter",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 9,
+      "relies_on": [],
+      "sides_named": [
+       "U.S. Department of Homeland Security",
+       "Immigrant rights advocates and faith leaders"
+      ],
+      "lead_with": "A video shows a bystander kicking an ICE agent in the face in South L.A.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 3,
+      "left_out": [
+       "ICE carried out immigration operations across the Coachella Valley.",
+       "Palm Springs police said they had no prior knowledge of the ICE operation.",
+       "IC4IJ reported ICE used the Palm Springs police department parking lot."
+      ],
+      "tilt": {
+       "U.S. Immigration and Customs Enforcement": -1.22,
+       "U.S. Department of Homeland Security": 0.78,
+       "Palm Springs Police Department": -1.22,
+       "Inland Coalition for Immigrant Justice": 2.78,
+       "Clergy and Laity United for Economic Justice": 0,
+       "Alameda Health System": 0,
+       "none": 0,
+       "Office of the President of the United States": 0
+      },
+      "tilt_rel": {
+       "U.S. Immigration and Customs Enforcement": -0.2,
+       "U.S. Department of Homeland Security": 0.6,
+       "Palm Springs Police Department": -1.2,
+       "Inland Coalition for Immigrant Justice": 2.4,
+       "Clergy and Laity United for Economic Justice": -0.6,
+       "Alameda Health System": 0.0,
+       "none": -1.4,
+       "Office of the President of the United States": 0.4
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KESQ",
+     "author": "Jesus Reyes",
+     "title": "Policía de Palm Springs: ‘No teníamos conocimiento previo’ de la operación de ICE",
+     "link": "https://kesq.com/kunamundo/noticias-principales/2026/12/08/policia-de-palm-springs-no-teniamos-conocimiento-previo-de-la-operacion-de-ice/",
+     "angle": "Spanish-language report on the Coachella Valley raids, including IC4IJ's account of ICE using the Palm Springs police department parking lot.",
+     "also_in": [],
+     "image": "https://kesq.b-cdn.net/2020/02/PALM-SPRINGS-POLICE-PSPD.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Palm Springs police: no prior knowledge of ICE operation",
+      "claims": [
+       "Immigration raids are not stopping in the region."
+      ],
+      "loaded": [
+       "Las redadas migratorias no paran"
+      ],
+      "sources": [
+       {
+        "name": "Palm Springs Police Department",
+        "primary": true,
+        "side": 3,
+        "role": "local police department",
+        "stake": "party"
+       },
+       {
+        "name": "Inland Coalition for Immigrant Justice",
+        "primary": true,
+        "side": 4,
+        "role": "immigrant justice organization",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 9,
+      "relies_on": [],
+      "sides_named": [
+       "Palm Springs Police Department",
+       "Immigrant rights advocates and faith leaders"
+      ],
+      "lead_with": "Palm Springs police said they had no prior knowledge of the ICE operation.",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "U.S. Immigration and Customs Enforcement": -1.33,
+       "U.S. Department of Homeland Security": 0,
+       "Palm Springs Police Department": 1.67,
+       "Inland Coalition for Immigrant Justice": 1.67,
+       "Clergy and Laity United for Economic Justice": 0,
+       "Alameda Health System": 0,
+       "none": 0,
+       "Office of the President of the United States": 0
+      },
+      "tilt_rel": {
+       "U.S. Immigration and Customs Enforcement": -0.33,
+       "U.S. Department of Homeland Security": -0.73,
+       "Palm Springs Police Department": 2.27,
+       "Inland Coalition for Immigrant Justice": 1.07,
+       "Clergy and Laity United for Economic Justice": -0.73,
+       "Alameda Health System": -0.13,
+       "none": -1.66,
+       "Office of the President of the United States": 0.27
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "KESQ",
+     "author": "Jesus Reyes",
+     "title": "Palm Springs police issue statement after ICE presence at department’s parking lot",
+     "link": "https://kesq.com/news/2026/12/08/palm-springs-police-issue-statement-after-ice-presence-at-departments-parking-lot/",
+     "angle": "English-language account with the Palm Springs Police Department's official statement about the ICE operation in Cathedral City.",
+     "also_in": [],
+     "image": "https://kesq.b-cdn.net/2020/02/PALM-SPRINGS-POLICE-PSPD.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Palm Springs police statement on ICE at department lot",
+      "claims": [],
+      "loaded": [
+       "apparently masked"
+      ],
+      "sources": [
+       {
+        "name": "Palm Springs Police Department",
+        "primary": true,
+        "side": 3,
+        "role": "local police department",
+        "stake": "party"
+       },
+       {
+        "name": "Inland Coalition for Immigrant Justice",
+        "primary": true,
+        "side": 4,
+        "role": "immigrant justice organization",
+        "stake": "party"
+       },
+       {
+        "name": "Facebook posts",
+        "primary": false,
+        "side": 4,
+        "role": "community social media posts",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 9,
+      "relies_on": [],
+      "sides_named": [
+       "Palm Springs Police Department",
+       "Immigrant rights advocates and faith leaders"
+      ],
+      "lead_with": "Palm Springs police said they had no prior knowledge of the ICE operation.",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "U.S. Immigration and Customs Enforcement": -1.22,
+       "U.S. Department of Homeland Security": 0,
+       "Palm Springs Police Department": 1.78,
+       "Inland Coalition for Immigrant Justice": 0.78,
+       "Clergy and Laity United for Economic Justice": 0,
+       "Alameda Health System": 0,
+       "none": 0,
+       "Office of the President of the United States": 0
+      },
+      "tilt_rel": {
+       "U.S. Immigration and Customs Enforcement": -0.2,
+       "U.S. Department of Homeland Security": -0.6,
+       "Palm Springs Police Department": 2.4,
+       "Inland Coalition for Immigrant Justice": 0.0,
+       "Clergy and Laity United for Economic Justice": -0.6,
+       "Alameda Health System": 0.0,
+       "none": -1.4,
+       "Office of the President of the United States": 0.4
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "LAist",
+     "author": "",
+     "title": "Faith leaders, community members stopped while attempting to enter LA’s basement immigration court",
+     "link": "https://laist.com/news/politics/faith-leaders-community-members-stopped-while-attempting-to-enter-las-basement-immigration-court",
+     "angle": "Covers faith leaders and community members blocked from observing immigration hearings at the Los Angeles Federal Building.",
+     "also_in": [],
+     "image": "https://scpr.brightspotcdn.com/dims4/default/00d2e6c/2147483647/strip/false/crop/1024x768+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fi0.wp.com%2Fthelalocal.org%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_0196-scaled.jpeg%3Ffit%3D1024%2C768%26ssl%3D1",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Faith leaders stopped from entering basement immigration court",
+      "claims": [
+       "The denial raises questions of whether hearings are held in virtual secrecy.",
+       "An ICE agent is typically the only other person in the room."
+      ],
+      "loaded": [
+       "basement immigration court",
+       "virtual secrecy",
+       "smack of"
+      ],
+      "sources": [
+       {
+        "name": "LAist",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       },
+       {
+        "name": "Jill Replogle",
+        "primary": false,
+        "side": 0,
+        "role": "LAist reporter",
+        "stake": "other"
+       },
+       {
+        "name": "Security guards at the federal building",
+        "primary": true,
+        "side": 1,
+        "role": "court security",
+        "stake": "other"
+       },
+       {
+        "name": "Executive Office for Immigration Review clerk",
+        "primary": true,
+        "side": 1,
+        "role": "immigration court clerk",
+        "stake": "party"
+       },
+       {
+        "name": "Trump administration",
+        "primary": true,
+        "side": 1,
+        "role": "federal government",
+        "stake": "party"
+       },
+       {
+        "name": "Clergy and Laity United for Economic Justice",
+        "primary": true,
+        "side": 5,
+        "role": "faith and community group",
+        "stake": "party"
+       },
+       {
+        "name": "Pastor Tanya Lopez",
+        "primary": true,
+        "side": 5,
+        "role": "clergy member",
+        "stake": "party"
+       },
+       {
+        "name": "Rabbi Susan Goldberg",
+        "primary": true,
+        "side": 5,
+        "role": "clergy member",
+        "stake": "party"
+       },
+       {
+        "name": "Yoshi Kuramoto",
+        "primary": true,
+        "side": 5,
+        "role": "pastor and peace patroller",
+        "stake": "party"
+       },
+       {
+        "name": "Councilmember Ysabel Jurado's office",
+        "primary": true,
+        "side": 5,
+        "role": "city council staffer",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 9,
+      "relies_on": [],
+      "sides_named": [
+       "U.S. Immigration and Customs Enforcement",
+       "Clergy and community members seeking court access"
+      ],
+      "lead_with": "About a dozen clergy and community members were denied access to immigration hearings.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 3,
+      "left_out": [
+       "ICE carried out immigration operations across the Coachella Valley.",
+       "Palm Springs police said they had no prior knowledge of the ICE operation.",
+       "IC4IJ reported ICE used the Palm Springs police department parking lot."
+      ],
+      "tilt": {
+       "U.S. Immigration and Customs Enforcement": -2.0,
+       "U.S. Department of Homeland Security": 0,
+       "Palm Springs Police Department": -1.0,
+       "Inland Coalition for Immigrant Justice": 0,
+       "Clergy and Laity United for Economic Justice": 3.0,
+       "Alameda Health System": 0,
+       "none": 0,
+       "Office of the President of the United States": 0
+      },
+      "tilt_rel": {
+       "U.S. Immigration and Customs Enforcement": -1.14,
+       "U.S. Department of Homeland Security": -0.34,
+       "Palm Springs Police Department": -0.94,
+       "Inland Coalition for Immigrant Justice": -0.94,
+       "Clergy and Laity United for Economic Justice": 3.26,
+       "Alameda Health System": 0.26,
+       "none": -0.87,
+       "Office of the President of the United States": 0.66
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Oaklandside",
+     "author": "Roselyn Romero",
+     "title": "Alameda Health System defends its handling of ICE at Highland Hospital in new report",
+     "link": "https://oaklandside.org/2026/12/08/highland-hospital-ice-arrests-alameda-county/",
+     "angle": "Details Alameda Health System's report defending its response to ICE activity at Highland Hospital and criticism from healthcare workers.",
+     "also_in": [],
+     "image": "https://oaklandside.org/wp-content/uploads/2026/12/ICE-at-Santa-Rita-Jail-and-Highland-Hospital.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Alameda Health System defends handling of ICE presence",
+      "claims": [
+       "The findings did little to assuage concerns of workers and advocates.",
+       "Staff released Ruiz-Garcia to ICE without a judicial warrant."
+      ],
+      "loaded": [
+       "did little to assuage",
+       "apparent violation"
+      ],
+      "sources": [
+       {
+        "name": "Alameda Health System",
+        "primary": true,
+        "side": 6,
+        "role": "hospital system",
+        "stake": "party"
+       },
+       {
+        "name": "Long Do",
+        "primary": true,
+        "side": 6,
+        "role": "Athene Law report author",
+        "stake": "party"
+       },
+       {
+        "name": "Eduardo Antonio Ruiz-Garcia",
+        "primary": true,
+        "side": 7,
+        "role": "man detained at Highland Hospital",
+        "stake": "affected"
+       },
+       {
+        "name": "Nikki Fortunato Bas",
+        "primary": true,
+        "side": 7,
+        "role": "Alameda County supervisor",
+        "stake": "party"
+       },
+       {
+        "name": "Alameda County Sheriff's Office",
+        "primary": true,
+        "side": 0,
+        "role": "hospital security provider",
+        "stake": "other"
+       },
+       {
+        "name": "El Tímpano",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       },
+       {
+        "name": "U.S. Department of Homeland Security",
+        "primary": true,
+        "side": 2,
+        "role": "federal agency overseeing ICE",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 9,
+      "relies_on": [],
+      "sides_named": [
+       "U.S. Department of Homeland Security",
+       "Alameda Health System",
+       "Eduardo Antonio Ruiz-Garcia"
+      ],
+      "lead_with": "AHS investigation found no violation of Alameda County's ICE-free zones policy.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 3,
+      "left_out": [
+       "ICE carried out immigration operations across the Coachella Valley.",
+       "Palm Springs police said they had no prior knowledge of the ICE operation.",
+       "IC4IJ reported ICE used the Palm Springs police department parking lot."
+      ],
+      "tilt": {
+       "U.S. Immigration and Customs Enforcement": 0,
+       "U.S. Department of Homeland Security": 0,
+       "Palm Springs Police Department": -1.33,
+       "Inland Coalition for Immigrant Justice": 0,
+       "Clergy and Laity United for Economic Justice": 0,
+       "Alameda Health System": 0,
+       "none": 2.34,
+       "Office of the President of the United States": 0
+      },
+      "tilt_rel": {
+       "U.S. Immigration and Customs Enforcement": 0.87,
+       "U.S. Department of Homeland Security": 0.47,
+       "Palm Springs Police Department": -1.33,
+       "Inland Coalition for Immigrant Justice": -1.33,
+       "Clergy and Laity United for Economic Justice": -0.73,
+       "Alameda Health System": -0.13,
+       "none": 1.94,
+       "Office of the President of the United States": 0.27
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KQED",
+     "author": "Steph Rodriguez",
+     "title": "ICE Wants to Deport SF Nursing Professor. Her Fate Could Hinge on Supreme Court Case",
+     "link": "https://ww2.kqed.org/news/2026/12/08/ice-wants-to-deport-sf-nursing-professor-her-fate-could-hinge-on-supreme-court-case/",
+     "angle": "Tells the story of an SF nursing professor detained in Louisiana whose deportation case could turn on a Supreme Court ruling.",
+     "also_in": [],
+     "image": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/20261202_SCOTUS3rdCountry_GC-18-KQED_1-4e1fa11c.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "ICE detention of SF nursing professor; Supreme Court case",
+      "claims": [
+       "The third-country deportation policy is unprecedented.",
+       "More than 29,000 people have been deported to third countries in two years.",
+       "Many people sent to third countries are imprisoned in inhumane conditions."
+      ],
+      "loaded": [
+       "locked in detention",
+       "unprecedented",
+       "unchecked global removals"
+      ],
+      "sources": [
+       {
+        "name": "Eileen Fry-Bowers",
+        "primary": true,
+        "side": 9,
+        "role": "USF nursing school dean",
+        "stake": "affected"
+       },
+       {
+        "name": "Erwin Chemerinsky",
+        "primary": true,
+        "side": 0,
+        "role": "UC Berkeley Law School dean",
+        "stake": "expert"
+       },
+       {
+        "name": "John Sauer",
+        "primary": true,
+        "side": 8,
+        "role": "U.S. Solicitor General",
+        "stake": "party"
+       },
+       {
+        "name": "Sens. Alex Padilla and Adam Schiff",
+        "primary": true,
+        "side": 9,
+        "role": "U.S. senators",
+        "stake": "party"
+       },
+       {
+        "name": "Supreme Court interim rulings",
+        "primary": true,
+        "side": 0,
+        "role": "court rulings",
+        "stake": "authority"
+       },
+       {
+        "name": "Natalia Vieira Santanna",
+        "primary": true,
+        "side": 9,
+        "role": "immigration attorney",
+        "stake": "party"
+       },
+       {
+        "name": "U.S. Department of Homeland Security",
+        "primary": true,
+        "side": 2,
+        "role": "federal agency",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 9,
+      "relies_on": [],
+      "sides_named": [
+       "U.S. Department of Homeland Security",
+       "Trump administration on third-country deportations",
+       "Ann Lawani"
+      ],
+      "lead_with": "Lawani has been detained nearly three months at a South Louisiana ICE facility.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 3,
+      "left_out": [
+       "ICE carried out immigration operations across the Coachella Valley.",
+       "Palm Springs police said they had no prior knowledge of the ICE operation.",
+       "IC4IJ reported ICE used the Palm Springs police department parking lot."
+      ],
+      "tilt": {
+       "U.S. Immigration and Customs Enforcement": 0,
+       "U.S. Department of Homeland Security": 0.78,
+       "Palm Springs Police Department": -1.22,
+       "Inland Coalition for Immigrant Justice": 0,
+       "Clergy and Laity United for Economic Justice": 0,
+       "Alameda Health System": 0,
+       "none": 3.56,
+       "Office of the President of the United States": -2.22
+      },
+      "tilt_rel": {
+       "U.S. Immigration and Customs Enforcement": 1.0,
+       "U.S. Department of Homeland Security": 0.6,
+       "Palm Springs Police Department": -1.2,
+       "Inland Coalition for Immigrant Justice": -1.2,
+       "Clergy and Laity United for Economic Justice": -0.6,
+       "Alameda Health System": 0.0,
+       "none": 3.4,
+       "Office of the President of the United States": -2.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "U.S. Department of Homeland Security",
+      "role": "federal immigration agency",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Los Angeles Times",
+       "The Oaklandside",
+       "KQED"
+      ]
+     },
+     {
+      "name": "Los Angeles Police Department",
+      "role": "local police department",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "name": "Officer Charles Miller",
+      "role": "LAPD spokesperson",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "name": "U.S. Atty. Todd Blanche",
+      "role": "federal prosecutor named by users",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "name": "X users",
+      "role": "social media commenters",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "name": "TikTok user",
+      "role": "social media commenter",
+      "stake": "other",
+      "side": 4,
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "A video shows a bystander kicking an ICE agent in the face in South L.A.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "lead": "Palm Springs police said they had no prior knowledge of the ICE operation.",
+      "outlets": [
+       "KESQ",
+       "KESQ"
+      ]
+     },
+     {
+      "lead": "About a dozen clergy and community members were denied access to immigration hearings.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "lead": "AHS investigation found no violation of Alameda County's ICE-free zones policy.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "lead": "Lawani has been detained nearly three months at a South Louisiana ICE facility.",
+      "outlets": [
+       "KQED"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "ICE carried out immigration operations across the Coachella Valley.",
+      "lacking": "Los Angeles Times",
+      "carried_by": [
+       "KESQ",
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "Palm Springs police said they had no prior knowledge of the ICE operation.",
+      "lacking": "Los Angeles Times",
+      "carried_by": [
+       "KESQ",
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "ICE carried out immigration operations across the Coachella Valley.",
+      "lacking": "LAist",
+      "carried_by": [
+       "KESQ",
+       "KESQ"
+      ]
+     }
+    ],
+    "read": {
+     "full": 5,
+     "of": 6
+    },
+    "digest": {
+     "claims": [
+      "Alameda Health System defended its handling of ICE at Highland Hospital.",
+      "A man described a six-day detention at Highland Hospital."
+     ],
+     "loaded": [],
+     "ours": [
+      {
+       "text": "Alameda Health System defended its handling of ICE at Highland Hospital.",
+       "holder": "Alameda Health System"
+      },
+      {
+       "text": "A man described a six-day detention at Highland Hospital.",
+       "holder": "Eduardo Antonio Ruiz-Garcia"
+      }
+     ],
+     "lead_with": "ICE carried out immigration operations across the Coachella Valley.",
+     "lead_agree": 0,
+     "lead_of": 6,
+     "shared": 3,
+     "left_out": [
+      "IC4IJ reported ICE used the Palm Springs police department parking lot."
+     ],
+     "tilt": {
+      "U.S. Immigration and Customs Enforcement": 0,
+      "U.S. Department of Homeland Security": 0,
+      "Palm Springs Police Department": 0,
+      "Inland Coalition for Immigrant Justice": 0,
+      "Clergy and Laity United for Economic Justice": 0,
+      "Alameda Health System": 1.56,
+      "none": 0,
+      "Office of the President of the United States": 0
+     },
+     "tilt_rel": {
+      "U.S. Immigration and Customs Enforcement": 0.61,
+      "U.S. Department of Homeland Security": -0.72,
+      "Palm Springs Police Department": 0.78,
+      "Inland Coalition for Immigrant Justice": -1.22,
+      "Clergy and Laity United for Economic Justice": -0.72,
+      "Alameda Health System": 1.78,
+      "none": -0.61,
+      "Office of the President of the United States": 0.11
+     }
+    },
+    "only": [
+     {
+      "fact": "Operations were reported in Desert Hot Springs, Cathedral City and Palm Springs.",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "PSPD said ICE used the lot to complete administrative paperwork after the operation.",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "PSPD said permission was not requested or granted to use the parking lot.",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "PSPD said it did not participate in, coordinate, or assist the operation.",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "PSPD said ICE personnel left about five minutes after being contacted.",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "PSPD said it does not assist federal civil immigration enforcement under California law.",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "Community members spotted agents; videos and Facebook posts showed ICE vehicles.",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "IC4IJ posted that multiple confirmed kidnappings and ICE vehicles were confirmed.",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "IC4IJ video showed masked ICE agents escorting a man into a tinted van.",
+      "outlets": [
+       "KESQ"
+      ]
+     },
+     {
+      "fact": "A video shows a bystander kicking an ICE agent in the face in South L.A.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "At least two videos show the incident; a second officer chased the man.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "It is unclear whether the man who kicked the agent was arrested.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "The federal immigration officer is seen bleeding from his nose.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "The man agents had pinned to the ground escaped.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "LAPD responded around 4 a.m. Saturday to a call from federal agents.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "LAPD said the suspect was no longer at the scene when officers arrived.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "LAPD referred further questions to DHS; an ambulance was called for a 30-year-old.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "DHS did not respond to multiple requests for comment over three days.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "DHS has said assaults on ICE officers are increasing, a claim under scrutiny.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "Videos spread online, drawing reactions from supporters and critics of ICE.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "Some users called for the man to be arrested, charged, or shot.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "Some users defended or celebrated the attack on the agent.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "The clash is one of many since the mass deportation campaign began last year.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "The campaign has sparked protests and clashes; some U.S. citizens wounded or killed.",
+      "outlets": [
+       "Los Angeles Times"
+      ]
+     },
+     {
+      "fact": "About a dozen clergy and community members were denied access to immigration hearings.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "Hearings are held in basement courtroom B-118 in the L.A. Federal Building.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "CLUE, faith leaders, and a Councilmember Jurado staffer tried to enter B-118.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "Security guards turned the group away.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "LAist's Jill Replogle reported on basement hearings and was also denied access.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "CLUE volunteers had been denied access during previous attempts.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "In B-118 immigrants appear in person; judge and attorney join remotely.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "Most immigrants in B-118 have no attorney, per records.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "An ICE agent is typically the only other person in the room.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "An EOIR clerk cited a policy allowing 'reasonable limitations' on public access.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "Trump administration says pop-up courtrooms speed up immigration hearings.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "Critics say secluded hearing locations resemble 'secret courts'.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "Group held a news conference outside the federal building after the attempt.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "CLUE members argued limiting attendance to webcasts is cruel and illegal.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "Pastor Tanya Lopez said the public should be allowed to observe.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "Rabbi Susan Goldberg questioned the motives behind excluding the public.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "Pastor Yoshi Kuramoto asked why legitimate procedures are done in a hidden basement.",
+      "outlets": [
+       "LAist"
+      ]
+     },
+     {
+      "fact": "AHS investigation found no violation of Alameda County's ICE-free zones policy.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Investigators never obtained a copy of the arrest warrant for the man.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Findings were presented to the Board of Supervisors' Together for All committee.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Findings did not assuage concerns of workers, advocates, and some officials.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "On Oct. 16 Ruiz-Garcia was arrested by ICE agents in Emeryville.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Advocates say federal agents fractured six of his ribs during the arrest.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "He was taken to Oakland's Highland Hospital for treatment.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "ICE agents remained at Highland throughout his six-day stay.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Community members kept watch outside the hospital.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Many said they saw ICE use the hospital loading dock as a staging area.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "County sanctuary policies bar immigration agents from using county property.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Staff released Ruiz-Garcia to ICE custody after six days without a warrant.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Ruiz-Garcia described his experience from ICE custody as a 'nightmare'.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "He said agents used extreme violence against him.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "He said he was handcuffed to the hospital bed under continuous monitoring.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "He said agents pressured him to sign papers for premature release.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "He said immigration authorities told him he couldn't contact loved ones.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "He said 'I was kidnapped there. There's no other explanation.'",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Hospital workers and chaplains offered to help him contact family and cared for him.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "He said he felt protected by hospital staff because of pressure from officers.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "He said agents practically threw him into the car with injured ribs.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "He implored officials to keep ICE out of hospitals and schools.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Some people avoided Highland for care because of ICE's presence, per El Tímpano.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "AHS retained Athene Law attorneys to investigate the hospital's handling.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "For four weeks they reviewed records and interviewed 18 employees and others.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Author Long Do said administrators' actions were consistent with the ICE-free policy.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Do said Highland provided adequate care and facilitated access to legal representation.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Do wrote AHS never permitted federal authorities to use hospital property.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Do said staff failed to follow security protocols for checking in ICE agents.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Staff did not ask ICE for credentials or track arrival and departure times.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Supervisor Nikki Fortunato Bas said the report raised questions about intervention.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Fortunato Bas said she was disappointed by findings and how it was conducted.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "AHS expects revised policies for encounters with federal agents by Jan. 1.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Changes include updated badges, signage, reference materials, and mandatory training.",
+      "outlets": [
+       "The Oaklandside"
+      ]
+     },
+     {
+      "fact": "Ann Lawani runs a master's nursing program with 230 students at USF.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Lawani has been detained nearly three months at a South Louisiana ICE facility.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Colleagues and students have struggled to cope with her absence.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Students and faculty plastered a wall with sticky notes wishing her return.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Lawani, 39, has protection from deportation to Nigeria after a judge's finding.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "She is at risk of being deported to some other country.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Dean Eileen Fry-Bowers called the prospect terrifying and inhumane.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Trump administration has deported more than 29,000 people to third countries.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Some deported had protections like Lawani's.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Trump's first-day executive order called for prompt removal of unauthorized immigrants.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "DHS guidance identified categories to target, including withholding-of-removal recipients.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "The Supreme Court will hear arguments on the policy's legality Wednesday.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Administration argues it has unfettered discretion, per Chemerinsky.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Lower courts found the policy violates U.S. law, the Constitution, and treaties.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Chemerinsky said third-country removals were never done at this scale or punitively.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Reporting shows many sent to third countries face inhumane conditions.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Solicitor General John Sauer argued courts have limited jurisdiction over removals.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Senators Padilla and Schiff filed an amicus brief against the policy.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Senators said Congress intended case-by-case analysis for third-country removals.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Senators said administration created a standing system of unchecked global removals.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Six conservative justices have twice allowed the deportations to continue.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Chemerinsky said two of six conservatives must join three liberals to end it.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Lawani came to the U.S. on a visitor visa nearly two decades ago.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "In 2013 she was granted withholding of removal with a work permit.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Withholding of removal lacks a path to permanent residency, unlike asylum.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Courts have granted such protections to more than 53,000 people.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Attorney Natalia Vieira Santanna said Lawani has always functioned inside the law.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Vieira said Lawani has never committed a crime and complied with ICE.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "Vieira filed a habeas petition in September seeking Lawani's release.",
+      "outlets": [
+       "KQED"
+      ]
+     },
+     {
+      "fact": "The petition argues detention violates the Fifth Amendment's due process protection.",
+      "outlets": [
+       "KQED"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "U.S. Immigration and Customs Enforcement",
+     "U.S. Department of Homeland Security",
+     "Palm Springs Police Department",
+     "Immigrant rights advocates and faith leaders",
+     "Clergy and community members seeking court access",
+     "Alameda Health System",
+     "Eduardo Antonio Ruiz-Garcia",
+     "Trump administration on third-country deportations",
+     "Ann Lawani"
+    ],
+    "field_tilt": {
+     "none": 0.98,
+     "U.S. Immigration and Customs Enforcement": -0.96,
+     "Palm Springs Police Department": -0.22,
+     "Clergy and Laity United for Economic Justice": 0.5,
+     "Office of the President of the United States": -0.37,
+     "Inland Coalition for Immigrant Justice": 0.87,
+     "U.S. Department of Homeland Security": 0.26
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   },
+   "regions": [
+    "los-angeles",
+    "riverside",
+    "san-francisco"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Riverside County sees 50% drop in fentanyl deaths as fourth conviction sentenced",
+   "summary": "Fentanyl-related deaths in Riverside County have declined by 50% since reaching a peak in 2023, according to the District Attorney's Office. The office has secured its fourth conviction in a fentanyl-related homicide case since 2023.",
+   "articles": [
+    {
+     "outlet": "KESQ",
+     "author": "Jesus Reyes",
+     "title": "Riverside County reports decline in fentanyl-related deaths as fourth conviction is sentenced",
+     "link": "https://kesq.com/news/2026/12/08/riverside-county-reports-decline-in-fentanyl-related-deaths-as-fourth-conviction-is-sentenced/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://kesq.com/wp-content/uploads/2026/12/John-Fredrick-Sandoval.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "riverside"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Indian Wells holds Hanukkah and Christmas lighting ceremonies despite controversy",
+   "summary": "Indian Wells went forward with two holiday lighting ceremonies Tuesday night, lighting a menorah for the first time in the city's history as part of its Hanukkah Lighting ceremony at 4:30 p.m., followed by a Tree Lighting Ceremony at 5:00 p.m.",
+   "articles": [
+    {
+     "outlet": "KESQ",
+     "author": "Gavin Nguyen",
+     "title": "Indian Wells celebrates Hanukkah, Christmas lighting ceremonies despite controversy",
+     "link": "https://kesq.com/news/top-stories/2026/12/08/indian-wells-celebrates-hanukkah-christmas-lighting-ceremonies-despite-controversy/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://kesq.com/wp-content/uploads/2026/12/IMG_5711.MOV.00_00_00_00.Still001.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "riverside"
+   ]
+  }
+ ]
+}

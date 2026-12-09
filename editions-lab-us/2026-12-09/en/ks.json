@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "ks",
+ "name": "Kansas",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "Former Comanche County clerk charged with theft, misuse of public funds",
+   "summary": "Casey L. Huck, a Comanche County clerk, has been charged with 11 counts including misuse of public funds and theft related to her four years working in the rural south-central Kansas county. The charges include three counts of theft of property or services, one over $100,000 and another between $25,000 and higher amounts.",
+   "articles": [
+    {
+     "outlet": "Kansas Reflector",
+     "author": "Morgan Chilson",
+     "title": "Former Kansas county clerk faces 11 counts including theft, misuse of public funds",
+     "link": "https://kansasreflector.com/2026/12/08/former-kansas-county-clerk-faces-11-counts-including-theft-misuse-of-public-funds/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://kansasreflector.com/wp-content/uploads/2026/12/Casey-Huck-booking-photo.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Pitt State president among officials found responsible for retaliation against professor",
+   "summary": "A dismissed music professor received a nearly $150,000 settlement from Southeastern Oklahoma State University after four officials — including its current and former presidents — were found responsible under federal discrimination law for retaliating against him. The university, which enrolls about 6,000 students in Durant, Oklahoma, agreed to the settlement in October.",
+   "articles": [
+    {
+     "outlet": "Kansas Reflector",
+     "author": "Nuria Martinez-Keel",
+     "title": "Pitt State president among those found responsible for retaliation in dismissing Oklahoma professor",
+     "link": "https://kansasreflector.com/2026/12/08/repub/pitt-state-president-among-those-found-responsible-for-retaliation-in-dismissing-oklahoma-professor/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://kansasreflector.com/wp-content/uploads/2026/12/Southeastern-Oklahoma-State-University-building-scaled-1-1024x736-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "la",
+ "name": "Louisiana",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "Ombudsman reports ongoing concerns at Louisiana's juvenile prisons",
+   "summary": "A first-of-its-kind ombudsman report offers insight into how well Louisiana handles the safety, education and well-being of more than 300 youth offenders housed at its six juvenile prisons.",
+   "articles": [
+    {
+     "outlet": "Louisiana Illuminator",
+     "author": "Greg LaRose",
+     "title": "‘Areas of concern remain’ at Louisiana’s juvenile prisons, ombudsman reports",
+     "link": "https://lailluminator.com/2026/12/08/louisiana-juvenile-prisons/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://lailluminator.com/wp-content/uploads/2026/12/Acadiana-bunkie-2.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Louisiana's shrimpers face a 'make-or-break moment'",
+   "summary": "With billions of pounds of imported shrimp entering the market, the U.S. shrimping industry has become less profitable and less sustainable.",
+   "articles": [
+    {
+     "outlet": "Louisiana Illuminator",
+     "author": "Vivi Smilgius, The Lens",
+     "title": "Louisiana’s shrimpers face a ‘make-or-break moment’",
+     "link": "https://lailluminator.com/2026/12/08/louisiana-shrimp/",
+     "angle": "",
+     "also_in": [
+      "Ohio Capital Journal"
+     ],
+     "image": "https://lailluminator.com/wp-content/uploads/2026/12/TLN-20261029-GBP_8849_2048px-thelens.png-1024x682.webp",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

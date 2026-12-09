@@ -1,0 +1,451 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "detroit",
+ "name": "Detroit-Warren-Dearborn, MI",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "Detroit police prepare warrant for assistant chief, demote him to lieutenant",
+   "summary": "The Detroit Police Department is preparing to submit a warrant to Wayne County's prosecutor over the alleged conduct of First Assistant Chief Franklin Hayes, who has been suspended since last month. Hayes has been demoted to lieutenant following the department's internal investigation.",
+   "articles": [
+    {
+     "outlet": "WXYZ",
+     "author": "Ross Jones",
+     "title": "Detroit police prepare warrant for asst. chief, demote him to lieutenant as upheaval grows",
+     "link": "https://www.wxyz.com/news/local-news/investigations/detroit-police-prepare-warrant-for-asst-chief-demote-him-to-lieutenant",
+     "angle": "Reports the warrant being prepared for the prosecutor and Hayes's demotion to lieutenant.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Samantha Sayles",
+     "title": "Detroit police’s investigation into Assistant Chief to be sent to prosecutor’s office for review",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/08/detroit-polices-investigation-into-assistant-chief-to-be-sent-to-prosecutors-office-for-review/",
+     "angle": "Details the department's decision to forward the internal investigation to the prosecutor's office for independent review.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/EP4JRLPKIFF67ETALOASYSBH3Q.png?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    },
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Samantha Sayles",
+     "title": "Detroit Police Assistant Chief Franklin Hayes demoted following internal investigation",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/08/detroit-police-assistant-chief-franklin-hayes-demoted-following-internal-investigation/",
+     "angle": "Confirms Hayes's demotion following the internal investigation.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wdiv/c1ae967e-c1c7-481b-80eb-a5bbf0a308e5/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Man charged in Gibraltar Election Day bomb threat faces additional charges",
+   "summary": "A man who allegedly called in a bomb threat to a Gibraltar high school polling location on Election Day, forcing voters and poll workers outside for hours, has been extradited from Mexico and charged. He is now facing multiple felony charges after allegedly continuing to make threatening calls to Michigan police departments up until his arrest.",
+   "articles": [
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Noelle Friel, Darrius Smith",
+     "title": "Man charged with Election Day bomb threat also accused of making string of threats to police",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/09/man-charged-with-election-day-bomb-threat-also-accused-of-making-string-of-threats-to-police/",
+     "angle": "Reports the man's extradition from Mexico and additional charges for threatening calls to Michigan police departments.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wdiv/d410c6a3-5ab8-4297-a0c1-11338eabc921/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Man charged with Election Day bomb threat also accused of threatening police.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Gary Robinson",
+        "primary": true,
+        "side": 0,
+        "role": "Gibraltar Detective",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The man allegedly continued making threatening calls to Michigan police departments up until his arrest.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Samantha Sayles",
+     "title": "Man charged in bomb threat at Gibraltar high school polling location on Election Day",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/08/man-charged-in-bomb-threat-at-gibraltar-high-school-polling-location-on-election-day/",
+     "angle": "Covers the initial bomb threat charge at the Gibraltar high school polling location.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/IUK7PFQK2ZHPJNLUA2PLVQLINA.png?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Man charged with bomb threat at Gibraltar polling location on Election Day.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The man has been charged with multiple felony charges.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "WXYZ",
+     "author": "Max White",
+     "title": "Man charged with making bomb threat to Wayne County polling place on Election Day",
+     "link": "https://www.wxyz.com/news/man-charged-with-making-bomb-threat-to-wayne-county-polling-place-on-election-day",
+     "angle": "Confirms the charges filed against the suspect.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Man charged with bomb threat to Wayne County polling place on Election Day.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The man has been charged with multiple felony charges.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 3,
+      "left_out": [
+       "The bomb threat forced voters and poll workers outside for hours."
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Gary Robinson",
+      "role": "Gibraltar Detective",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "The man allegedly continued making threatening calls to Michigan police departments up until his arrest.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     },
+     {
+      "lead": "The man has been charged with multiple felony charges.",
+      "outlets": [
+       "WDIV ClickOnDetroit",
+       "WXYZ"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 3
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "The man has been charged with multiple felony charges.",
+     "lead_agree": 2,
+     "lead_of": 3,
+     "shared": 3,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "The man was extradited from Mexico to Michigan.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     },
+     {
+      "fact": "The man allegedly continued making threatening calls to Michigan police departments up until his arrest.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     },
+     {
+      "fact": "The man is Marcus Olah, 38.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     },
+     {
+      "fact": "Olah was arraigned in 34th District Court and given a $100,000 cash bond.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     },
+     {
+      "fact": "Gibraltar Detective Gary Robinson said Olah began making threatening calls the day before the election.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     },
+     {
+      "fact": "Calls continued for weeks after Election Day, targeting multiple Michigan police departments and dispatch centers.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     },
+     {
+      "fact": "Olah posted political rants on social media.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     },
+     {
+      "fact": "Gibraltar police worked with Woodhaven PD, DHS, and U.S. Marshals to locate and extradite Olah.",
+      "outlets": [
+       "WDIV ClickOnDetroit"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Livingston County tenants get unexplained fees wiped after news report",
+   "summary": "Residents at Tyrone Woods, a Livingston County manufactured home community, had unexplained fees wiped from their ledgers after a Local 4 report revealed they had been charged hundreds of dollars in mysterious fees. The charges were removed a few weeks after the report aired.",
+   "articles": [
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Kyla Russell, Marty Herak",
+     "title": "Livingston County tenants get fees wiped after months of unexplained charges and Local 4 report",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/09/livingston-county-tenants-get-fees-wiped-after-months-of-unexplained-charges-and-local-4-report/",
+     "angle": "Reports that the fees have been wiped from tenants' ledgers following the Local 4 investigation.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wdiv/26f46437-4843-4573-a43c-390660f3e0d8/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    },
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Kyla Russell, Marty Herak",
+     "title": "Livingston County tenants charged hundreds and didn’t know why. What it took to get fees dropped",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/08/livingston-county-tenants-charged-hundreds-and-didnt-know-why-what-it-took-to-get-fees-dropped/",
+     "angle": "Details the unexplained charges and what it took to get them dropped.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wdiv/26f46437-4843-4573-a43c-390660f3e0d8/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Broken boilers leave Detroit apartment residents without heat for months",
+   "summary": "Residents at a westside Detroit apartment complex say they have been without heat since mid-October. Management has blamed broken boilers as tenants wait for repairs, with temperatures dropping and the situation becoming harder to endure.",
+   "articles": [
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Khalil Maycock, Joel Deaner",
+     "title": "‘Where’s the heat?’ broken boilers leave Detroit apartment residents waiting for heat",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/08/wheres-the-heat-broken-boilers-leave-detroit-apartment-residents-waiting-for-heat/",
+     "angle": "Focuses on residents' experience without heat and management's explanation.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wdiv/9ccb1a40-637e-457e-934e-23087e10029d/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    },
+    {
+     "outlet": "WDIV ClickOnDetroit",
+     "author": "Khalil Maycock, Joel Deaner",
+     "title": "A Detroit apartment complex has had no heat for nearly two months -- here’s what management says",
+     "link": "https://www.clickondetroit.com/news/local/2026/12/09/a-detroit-apartment-complex-has-had-no-heat-for-nearly-two-months-heres-what-management-says/",
+     "angle": "Details management's responses to tenants seeking answers about when heat will be restored.",
+     "also_in": [],
+     "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wdiv/9ccb1a40-637e-457e-934e-23087e10029d/image.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Vitti says he intends to stay as Detroit schools superintendent amid board shakeup",
+   "summary": "Superintendent Nikolai Vitti told Chalkbeat he intends to stay and work with the new Detroit Public Schools Community District board majority elected this month, after his future with the district became uncertain following the election.",
+   "articles": [
+    {
+     "outlet": "BridgeDetroit",
+     "author": "Hannah Dellinger, Chalkbeat Detroit",
+     "title": "Exclusive: Vitti says he intends to stay at the helm of Detroit public schools amid board shakeup",
+     "link": "https://www.bridgedetroit.com/exclusive-vitti-says-he-intends-to-stay-at-the-helm-of-detroit-public-schools-amid-board-shakeup/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.bridgedetroit.com/wp-content/uploads/2026/12/DSJSMBNHPVFANAPIYPRDJRKPY4.jpeg?fit=1024%2C682&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Detroit teachers could earn $5,000 for science of reading training",
+   "summary": "An initial $4.5 million will support stipends for 600 Detroit elementary literacy educators to complete science of reading professional training, with the potential to expand to 2,000 educators.",
+   "articles": [
+    {
+     "outlet": "BridgeDetroit",
+     "author": "Hannah Dellinger, Chalkbeat Detroit",
+     "title": "Some Detroit teachers could earn $5,000 to complete science of reading professional training",
+     "link": "https://www.bridgedetroit.com/detroit-teacher-training-stipend/",
+     "angle": "",
+     "also_in": [
+      "Michigan Advance"
+     ],
+     "image": "https://i0.wp.com/www.bridgedetroit.com/wp-content/uploads/2026/12/school-training.png?fit=1024%2C680&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Pontiac School Board to vote on firing principal as community rallies behind her",
+   "summary": "A longtime Pontiac school principal is facing possible termination after a student wandered off school property earlier this year. Parents, teachers and community members have rallied in support, saying she deserves to keep her job, and the school board will vote on her firing.",
+   "articles": [
+    {
+     "outlet": "WXYZ",
+     "author": "Jolie Sherman",
+     "title": "Pontiac School Board to vote on firing longtime elementary principal as community rallies behind her",
+     "link": "https://www.wxyz.com/news/pontiac-school-board-to-vote-on-firing-longtime-elementary-principal-as-community-rallies-behind-her",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Detroit volunteers hand out free gun locks after shootings involving children",
+   "summary": "Detroit volunteers are going door to door handing out free gun locks following recent shootings involving children. One grieving mother shared her warning about gun safety.",
+   "articles": [
+    {
+     "outlet": "WXYZ",
+     "author": "Megan Lee",
+     "title": "Detroit volunteers go door to door handing out free gun locks after recent shootings involving children",
+     "link": "https://www.wxyz.com/news/detroit-volunteers-go-door-to-door-handing-out-free-gun-locks-after-recent-shootings-involving-children",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ewscripps.brightspotcdn.com/b4/30/ed910b574791a0a6f0df4baf8ea6/screenshot-2026-12-08-at-22-04-07.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Local politics",
+   "headline": "Proposed women's sports restaurant in Detroit faces zoning pushback",
+   "summary": "A proposed restaurant dedicated to women's sports is drawing both excitement and concern in Detroit's West Village neighborhood, where supporters say the business would bring something new to the community but zoning issues have emerged.",
+   "articles": [
+    {
+     "outlet": "WXYZ",
+     "author": "Ruta Ulcinaite",
+     "title": "Bar IX wants to raise the bar for women’s sports in Detroit, but is facing pushback on zoning",
+     "link": "https://www.wxyz.com/news/bar-ix-wants-to-raise-the-bar-for-womens-sports-in-detroit-but-is-facing-pushback-on-zoning",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ewscripps.brightspotcdn.com/5a/2b/aa6057e449d5bffbe9ffc30e8d86/screenshot-2026-12-08-at-8-36-38-pm.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Detroit anti-poverty leader remains hopeful despite rising costs and Medicaid cuts",
+   "summary": "Luke Shaefer, chief executive of Health, Human Services and Poverty Solutions, expressed hope for Detroit's anti-poverty efforts despite rising costs and Medicaid cuts, saying, \"For every step backwards, there can be a step forward.\"",
+   "articles": [
+    {
+     "outlet": "WDET",
+     "author": "Sam Corey",
+     "title": "Despite rising costs and Medicaid cuts, Detroit anti-poverty leader is hopeful | The Metro",
+     "link": "https://wdet.org/2026/12/08/despite-rising-costs-and-medicaid-cuts-detroits-anti-poverty-leader-is-hopeful-the-metro/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://wdet.org/wp-content/uploads/2026/07/55428722316_fc36fa9fd2_k-450x450.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "detroit"
+   ]
+  }
+ ]
+}

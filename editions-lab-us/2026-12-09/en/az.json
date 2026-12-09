@@ -1,0 +1,746 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "az",
+ "name": "Arizona",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Supreme Court hears Arizona challenge to voting restrictions",
+   "summary": "The U.S. Supreme Court heard oral arguments on Tuesday in a case over whether Arizona can enforce two voting restrictions approved in 2022 by Republican legislators, including requirements tied to proof of citizenship. The Arizona Mirror reports that the court's conservative justices appeared open to siding with the Republican Party, which could empower states to remove suspected noncitizen voters in the final days before elections. The New York Times notes that Democrats, who hold new majorities in Arizona, could repeal the laws at issue.",
+   "articles": [
+    {
+     "outlet": "Arizona Mirror",
+     "author": "Jonathan Shorman",
+     "title": "Supreme Court hears Arizona voter purge case — but Democrats may repeal the laws first",
+     "link": "https://azmirror.com/2026/12/08/repub/supreme-court-hears-arizona-voter-purge-case-but-democrats-may-repeal-the-laws-first/",
+     "angle": "Details the oral arguments and the justices' apparent stance on the case.",
+     "also_in": [],
+     "image": "https://azmirror.com/wp-content/uploads/2026/12/pc082332-2-1024x768.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Conservative justices open to GOP side; Democrats may repeal first",
+      "claims": [
+       "Conservative justices appeared open to siding with Republican Party",
+       "Ruling could empower sweeping removals of suspected noncitizen voters before elections",
+       "Roberts and Gorsuch seemed amenable to GOP arguments",
+       "9th Circuit found several provisions amounted to unlawful voter suppression",
+       "Roberts and Gorsuch appeared to agree noncitizens aren't 'ineligible voters'"
+      ],
+      "loaded": [
+       "sweeping",
+       "showy, exaggerated",
+       "meddle"
+      ],
+      "sources": [
+       {
+        "name": "Chief Justice John Roberts",
+        "primary": true,
+        "side": 3,
+        "role": "Supreme Court chief justice",
+        "stake": "authority"
+       },
+       {
+        "name": "Justice Neil Gorsuch",
+        "primary": true,
+        "side": 3,
+        "role": "Supreme Court justice",
+        "stake": "authority"
+       },
+       {
+        "name": "Joe Gruters",
+        "primary": true,
+        "side": 1,
+        "role": "RNC chairman",
+        "stake": "party"
+       },
+       {
+        "name": "Adrian Fontes",
+        "primary": true,
+        "side": 2,
+        "role": "Arizona Secretary of State",
+        "stake": "party"
+       },
+       {
+        "name": "David Becker",
+        "primary": true,
+        "side": 0,
+        "role": "Center for Election Innovation & Research director",
+        "stake": "expert"
+       },
+       {
+        "name": "María Teresa Kumar",
+        "primary": true,
+        "side": 2,
+        "role": "Voto Latino president",
+        "stake": "party"
+       },
+       {
+        "name": "National Conference of State Legislatures",
+        "primary": true,
+        "side": 0,
+        "role": "state legislature organization",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Republican National Committee and Trump administration",
+       "Democrats and voting rights organizations",
+       "U.S. Supreme Court"
+      ],
+      "lead_with": "Conservative justices appeared open to siding with Republican Party",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Republican National Committee": 1.59,
+       "Mi Familia Vota": 0,
+       "Supreme Court of the United States": -1.33
+      },
+      "tilt_rel": {
+       "Republican National Committee": 2.67,
+       "Mi Familia Vota": -1.0,
+       "Supreme Court of the United States": -1.66
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "KJZZ",
+     "author": "Howard Fischer/Capitol Media Services",
+     "title": "SCOTUS to weigh in on whether Arizona can enforce 2 voting restrictions approved in 2022",
+     "link": "https://www.kjzz.org/elections/2026-12-08/scotus-to-weigh-in-on-whether-arizona-can-enforce-2-voting-restrictions-approved-in-2022",
+     "angle": "Frames the central legal question the court must weigh.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/6ccf56c/2147483647/strip/false/crop/5000x3335+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F0f%2Fa2%2Fa85c7c00414eb55a13be4c6f6b5c%2Funited-states-supreme-court-building-washington-dc-2003-getty.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Supreme Court weighs Arizona voting restrictions",
+      "claims": [
+       "DHS claimed 250,000+ noncitizens registered in four states without backing it up"
+      ],
+      "loaded": [
+       "showy, exaggerated claims",
+       "without ever backing it up",
+       "unsubstantiated"
+      ],
+      "sources": [
+       {
+        "name": "Gilbert Dickey",
+        "primary": true,
+        "side": 1,
+        "role": "RNC attorney",
+        "stake": "party"
+       },
+       {
+        "name": "Danielle Lang",
+        "primary": true,
+        "side": 2,
+        "role": "Campaign Legal Center attorney",
+        "stake": "party"
+       },
+       {
+        "name": "Justice Sonia Sotomayor",
+        "primary": true,
+        "side": 3,
+        "role": "Supreme Court justice",
+        "stake": "authority"
+       },
+       {
+        "name": "Hashim Mooppan",
+        "primary": true,
+        "side": 1,
+        "role": "Trump administration attorney",
+        "stake": "party"
+       },
+       {
+        "name": "Justice Samuel Alito",
+        "primary": true,
+        "side": 3,
+        "role": "Supreme Court justice",
+        "stake": "authority"
+       },
+       {
+        "name": "Justice Katanji Brown Jackson",
+        "primary": true,
+        "side": 3,
+        "role": "Supreme Court justice",
+        "stake": "authority"
+       },
+       {
+        "name": "Chief Justice John Roberts",
+        "primary": true,
+        "side": 3,
+        "role": "Supreme Court chief justice",
+        "stake": "authority"
+       },
+       {
+        "name": "Department of Homeland Security",
+        "primary": true,
+        "side": 1,
+        "role": "federal agency",
+        "stake": "party"
+       },
+       {
+        "name": "Department of Justice",
+        "primary": true,
+        "side": 0,
+        "role": "federal agency",
+        "stake": "authority"
+       },
+       {
+        "name": "New York Times",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "The New York Times"
+      ],
+      "sides_named": [
+       "Republican National Committee and Trump administration",
+       "Democrats and voting rights organizations",
+       "U.S. Supreme Court"
+      ],
+      "lead_with": "Supreme Court heard oral arguments Tuesday in Arizona voting restrictions case",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Republican National Committee": -2.41,
+       "Mi Familia Vota": 1.67,
+       "Supreme Court of the United States": 0
+      },
+      "tilt_rel": {
+       "Republican National Committee": -2.66,
+       "Mi Familia Vota": 1.67,
+       "Supreme Court of the United States": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The New York Times",
+     "author": "Reis Thebault",
+     "title": "Newly empowered Democrats could repeal the Arizona laws at the center of the case.",
+     "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/arizona-democrats-could-repeal-voting-laws-supreme-court",
+     "angle": "Reports on Democrats' ability to repeal the laws through legislation.",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08scotus-arizona-arizona-topart-cgbm/08scotus-arizona-arizona-topart-cgbm-mediumSquareAt3X.jpg",
+     "image_credit": "Rebecca Noble/Getty Images",
+     "coverage": {
+      "kind": "news",
+      "lead": "Democrats could repeal Arizona laws at center of case",
+      "claims": [
+       "Newly empowered Democrats could repeal the Arizona laws at the center of the case"
+      ],
+      "loaded": [
+       "newly empowered"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Democrats hold new majorities in Arizona and could repeal the laws",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [
+       "Supreme Court heard oral arguments Tuesday in Arizona voting restrictions case",
+       "NVRA includes mandatory 90-day quiet period barring systematic purges"
+      ],
+      "tilt": {
+       "Republican National Committee": -1.08,
+       "Mi Familia Vota": 1.0,
+       "Supreme Court of the United States": 0
+      },
+      "tilt_rel": {
+       "Republican National Committee": -0.89,
+       "Mi Familia Vota": 0.78,
+       "Supreme Court of the United States": 0.11
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The New York Times",
+     "author": "Reis Thebault",
+     "title": "Arizona has a long and complicated history with proof of citizenship.",
+     "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/arizona-history-amendment-proof-of-citizenship",
+     "angle": "Provides background on Arizona's history with proof-of-citizenship requirements.",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08scotus-arizona-law-history-qkgh/08scotus-arizona-law-history-qkgh-mediumSquareAt3X.jpg",
+     "image_credit": "Stephen Crowley/The New York Times",
+     "coverage": {
+      "kind": "news",
+      "lead": "Arizona's long and complicated history with proof of citizenship",
+      "claims": [],
+      "loaded": [
+       "complicated"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Arizona has a long and complicated history with proof of citizenship",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [
+       "Supreme Court heard oral arguments Tuesday in Arizona voting restrictions case",
+       "NVRA includes mandatory 90-day quiet period barring systematic purges"
+      ],
+      "tilt": {
+       "Republican National Committee": 0,
+       "Mi Familia Vota": 0,
+       "Supreme Court of the United States": 0
+      },
+      "tilt_rel": {
+       "Republican National Committee": 0.88,
+       "Mi Familia Vota": -1.45,
+       "Supreme Court of the United States": 0.55
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Chief Justice John Roberts",
+      "role": "Supreme Court chief justice",
+      "stake": "authority",
+      "side": 3,
+      "outlets": [
+       "Arizona Mirror",
+       "KJZZ"
+      ]
+     },
+     {
+      "name": "Justice Neil Gorsuch",
+      "role": "Supreme Court justice",
+      "stake": "authority",
+      "side": 3,
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "name": "Joe Gruters",
+      "role": "RNC chairman",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "name": "Adrian Fontes",
+      "role": "Arizona Secretary of State",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "name": "David Becker",
+      "role": "Center for Election Innovation & Research director",
+      "stake": "expert",
+      "side": 0,
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "name": "María Teresa Kumar",
+      "role": "Voto Latino president",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Conservative justices appeared open to siding with Republican Party",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "lead": "Supreme Court heard oral arguments Tuesday in Arizona voting restrictions case",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "lead": "Democrats hold new majorities in Arizona and could repeal the laws",
+      "outlets": [
+       "The New York Times"
+      ]
+     },
+     {
+      "lead": "Arizona has a long and complicated history with proof of citizenship",
+      "outlets": [
+       "The New York Times"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 4
+    },
+    "digest": {
+     "claims": [
+      "Ruling could empower states to remove suspected noncitizen voters before elections"
+     ],
+     "loaded": [
+      "empower"
+     ],
+     "ours": [
+      {
+       "text": "Ruling could empower states to remove suspected noncitizen voters before elections",
+       "holder": ""
+      }
+     ],
+     "lead_with": "Supreme Court heard oral arguments Tuesday in Arizona voting restrictions case",
+     "lead_agree": 1,
+     "lead_of": 4,
+     "shared": 2,
+     "left_out": [
+      "NVRA includes mandatory 90-day quiet period barring systematic purges"
+     ],
+     "tilt": {
+      "Republican National Committee": 0,
+      "Mi Familia Vota": 0,
+      "Supreme Court of the United States": 0
+     },
+     "tilt_rel": {
+      "Republican National Committee": 0.66,
+      "Mi Familia Vota": -1.09,
+      "Supreme Court of the United States": 0.41
+     }
+    },
+    "only": [
+     {
+      "fact": "Case involves two voting restrictions approved in 2022 by Republican legislators",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Conservative justices appeared open to siding with Republican Party",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Ruling could empower states to remove suspected noncitizen voters before elections",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Democrats hold new majorities in Arizona and could repeal the laws",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "RNC wants Arizona to enforce monthly voter roll checks and proof-of-citizenship requirement",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "9th Circuit panel found several provisions amounted to unlawful voter suppression",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Chief Justice Roberts and Justice Gorsuch appeared to agree noncitizens aren't 'ineligible voters'",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "First voting rights case at Supreme Court since midterm elections",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Trump made exaggerated claims of noncitizen voting during midterms",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Arizona Secretary of State Adrian Fontes said he would push to repeal laws",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Democrats will control both chambers and governor's office after November",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "At least nine states have proof-of-citizenship registration laws",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "About 48,000 Arizona voters registered via federal form without proof of citizenship",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Justice Sotomayor said getting proof of citizenship is harder than people imagine",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "At least 10% of people have lost a birth certificate they may have had",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Trump administration argued large numbers of noncitizens could register in 90-day period",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "DHS claimed 250,000+ noncitizens registered in four states without backing it up",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Only about 236 voter fraud charges nationwide since Trump took office in 2024",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Texas database identified 98,000 ineligible voters but only about 80 confirmed",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Justice Jackson said pre-election purge would mistakenly scrub eligible voters",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "Arizona law allows voter registration up to 29 days before an election",
+      "outlets": [
+       "KJZZ"
+      ]
+     },
+     {
+      "fact": "RNC Chairman Joe Gruters said states should be able to enforce citizenship rules",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "David Becker said repealing laws could moot the case before Supreme Court decides",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "María Teresa Kumar said Roberts court has continually limited ability to vote",
+      "outlets": [
+       "Arizona Mirror"
+      ]
+     },
+     {
+      "fact": "Arizona has a long and complicated history with proof of citizenship",
+      "outlets": [
+       "The New York Times"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Republican National Committee and Trump administration",
+     "Democrats and voting rights organizations",
+     "U.S. Supreme Court"
+    ],
+    "field_tilt": {
+     "Mi Familia Vota": 0.67,
+     "Republican National Committee": -0.48,
+     "Supreme Court of the United States": -0.33
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   }
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Appeals judges weigh control of Arizona prison healthcare system",
+   "summary": "Three judges on the 9th U.S. Circuit Court of Appeals heard oral arguments on Tuesday over who should control the Arizona prison healthcare system. Attorneys for the state argued that a trial court judge was too quick to impose a receivership and should have allowed more time for other options.",
+   "articles": [
+    {
+     "outlet": "Arizona Mirror",
+     "author": "Kiera Riley",
+     "title": "Arizona prison healthcare receivership hangs on appeal as judges weigh who should run the system",
+     "link": "https://azmirror.com/2026/12/08/arizona-prison-healthcare-receivership-hangs-on-appeal-as-judges-weigh-who-should-run-the-system/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://azmirror.com/wp-content/uploads/2026/03/prison-health-care-handcuffs-doctor-getty-rf-1024x768.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Court bars anti-abortion groups from defending Arizona laws",
+   "summary": "The Arizona Court of Appeals rejected a bid by three anti-abortion groups to argue that voter approval of Proposition 139 in 2024 does not invalidate certain abortion restrictions, meaning the groups cannot defend some Arizona laws from legal challenge. Separately, a new report finds that legal challenges since the 2022 Supreme Court ruling overturning Roe v. Wade have contributed to a shortage of reproductive health care providers in rural Arizona.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Howard Fischer/Capitol Media Services",
+     "title": "3 anti-abortion groups won’t be able to defend some Arizona laws from legal challenge, court rules",
+     "link": "https://www.kjzz.org/politics/2026-12-08/3-anti-abortion-groups-wont-be-able-to-defend-some-arizona-laws-from-legal-challenge-court-rules",
+     "angle": "Covers the court ruling that blocked the groups from defending the laws.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/aff410c/2147483647/strip/false/crop/1500x1012+0+0/resize/783x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fs3fs-public%2Fcourt-gavel-getty-20230707.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "KJZZ",
+     "author": "Mark Brodie",
+     "title": "Legal challenges are adding to the shortage of abortion care providers in rural AZ, report finds",
+     "link": "https://www.kjzz.org/the-show/2026-12-08/legal-challenges-are-adding-to-the-shortage-of-abortion-care-providers-in-rural-az-report-finds",
+     "angle": "Reports on the broader impact of legal challenges on abortion care access in rural Arizona.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/faa6dae/2147483647/strip/false/crop/1500x1001+0+0/resize/791x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fs3fs-public%2FGettyImages-693893643.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Arizona's 211 hotline will cease operations in February",
+   "summary": "The company that operates Arizona's 211 helpline says it will end the service in February.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Jill Ryan",
+     "title": "Arizona's 211 hotline will cease operations in February",
+     "link": "https://www.kjzz.org/business/2026-12-08/arizonas-211-hotline-will-cease-operations-in-february",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/0959ff2/2147483647/strip/false/crop/2121x1414+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F9c%2Fd9%2Fc9ddc3864b85a3347f34e77b852b%2Fcellphone-hands-getty-20250124.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Giles-elect to lead Arizona workforce development",
+   "summary": "Gov. Katie Hobbs announced that Lt. Gov.-elect John Giles will focus on growing the state's workforce when he takes office next month.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Wayne Schutsky",
+     "title": "New Arizona Lt. Gov.-elect Giles will lead workforce development",
+     "link": "https://www.kjzz.org/politics/2026-12-08/new-arizona-lt-gov-elect-giles-will-lead-workforce-development",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/38bee65/2147483647/strip/false/crop/1500x1000+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fs3fs-public%2FMayor_John_Giles.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Two report writers say Dragon Bravo Fire account was changed to place blame",
+   "summary": "Two people who worked on the report about the Dragon Bravo Fire, which burned more than 145,000 acres and destroyed over 100 structures including the historic Grand Canyon Lodge last summer, say the report was later changed to place blame.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Lauren Gilger",
+     "title": "2 people who worked on Dragon Bravo Fire report say it was later changed to place blame",
+     "link": "https://www.kjzz.org/the-show/2026-12-08/2-people-who-worked-on-dragon-bravo-fire-report-say-it-was-later-changed-to-place-blame",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/e1d48b0/2147483647/strip/false/crop/1600x1200+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc1%2F48%2Fc1369abe481e94aa6114867414f4%2Fdragon-bravo-fire-firefighter-20250710.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Arizona White Mountains butterfly recommended for threatened species list",
+   "summary": "The U.S. Fish and Wildlife Service has proposed adding a butterfly found only in Arizona's White Mountains to the threatened species list. A conservation group first proposed protections for the butterfly in 2007.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Emma Bradford",
+     "title": "A butterfly only found in Arizona’s White Mountains recommended for the threatened species list",
+     "link": "https://www.kjzz.org/science/2026-12-08/a-butterfly-only-found-in-arizonas-white-mountains-recommended-for-the-threatened-species-list",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/d6c5912/2147483647/strip/false/crop/1200x1010+0+0/resize/627x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F73%2Fd2%2F92c5a149440dbcfd6947ca8bb71d%2Fferris-copper-butterfly-2021.png",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "nc",
+ "name": "North Carolina",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "North Carolina faces health care affordability challenges under new legislative leadership",
+   "summary": "One in three U.S. adults report skipping needed care in the past three months because they could not afford it, according to a State of States study by the West Health-Gallup Center on Healthcare in America. In North Carolina, new Senate leadership and Democrats taking control of the House create a different political landscape as lawmakers confront persistent health care affordability challenges, and some lawmakers hope the changes will make bipartisan collaboration possible.",
+   "articles": [
+    {
+     "outlet": "NC Newsline",
+     "author": "Clayton Henkel",
+     "title": "More North Carolinians delay care as a key commission looks to improve affordability",
+     "link": "https://ncnewsline.com/2026/12/08/more-north-carolinians-delay-care-as-a-key-commission-looks-to-improve-affordability/",
+     "angle": "Presents the new West Health-Gallup survey data on care delays and cost burdens across the U.S.",
+     "also_in": [],
+     "image": "https://ncnewsline.com/wp-content/uploads/2026/12/gettyimages-1487540665-1-1024x6831796642284-1.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "WFAE",
+     "author": "Ashley Fredde | NC Health News, Rose Hoban | NC Health News",
+     "title": "NC lawmakers will face familiar health care challenges with new leadership",
+     "link": "https://www.wfae.org/health/2026-12-08/nc-lawmakers-will-face-familiar-health-care-challenges-with-new-leadership",
+     "angle": "Focuses on how the shift in NC legislative control may affect bipartisan collaboration on health care.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/7f9b8e8/2147483647/strip/false/crop/1406x930+0+0/resize/792x524!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2F5b%2Feb9e95cb4497be1ac8340e4f3247%2Fscreenshot-2026-12-08-133549.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "North Carolina farmers lobby Congress to prevent federal hemp ban",
+   "summary": "North Carolina farmers are lobbying lawmakers on Capitol Hill to pass a regulatory framework that would preserve the hemp industry rather than allow a federal ban to take effect Dec. 11.",
+   "articles": [
+    {
+     "outlet": "NC Newsline",
+     "author": "Clayton Henkel",
+     "title": "North Carolina farmers push to protect hemp industry as federal ban looms",
+     "link": "https://ncnewsline.com/2026/12/08/north-carolina-farmers-push-to-protect-hemp-industry-as-federal-ban-looms/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ncnewsline.com/wp-content/uploads/2026/12/Golden-Sunset-Over-Hemp-Fields-1024x683.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Gov. Stein extends tax break on dyed diesel for NC farmers through 2026",
+   "summary": "Gov. Roy Cooper has extended a tax break on dyed diesel for North Carolina farmers through the end of 2026. Using tax-exempt diesel to transport crops to market could save a farmer about 41 cents per gallon.",
+   "articles": [
+    {
+     "outlet": "NC Newsline",
+     "author": "Christine Zhu",
+     "title": "Stein extends tax break for NC farmers on dyed diesel through end of 2026",
+     "link": "https://ncnewsline.com/2026/12/08/stein-extends-tax-break-for-nc-farmers-on-dyed-diesel-through-end-of-2026/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ncnewsline.com/wp-content/uploads/2026/12/IMG_5620-1024x768.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

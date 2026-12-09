@@ -1,0 +1,1214 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "ny",
+ "name": "New York",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Ocasio-Cortez's Senate announcement starts to clear New York's Democratic field",
+   "summary": "Rep. Alexandria Ocasio-Cortez announced she will run for Senate in 2028, seeking the seat of retiring Senate Minority Leader Chuck Schumer. More than a dozen New York lawmakers, senior aides and operatives told POLITICO they don't expect her to face a serious challenge, and several would-be challengers have begun rallying behind her. Rep. Pat Ryan, who had considered entering the race himself, endorsed her, while Yonkers Mayor Mike Spano is eyeing a run without having officially announced a candidacy.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Jess Bidgood",
+     "title": "AOC Announced a 2028 Senate Run. How Have NY Democrats Responded?",
+     "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-2028-senate-nyc-democrats.html",
+     "angle": "Details the speed of Ocasio-Cortez's announcement and the initial responses from New York Democrats.",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-onpolitics-aoc-newsletter-01-lzcg/08pol-onpolitics-aoc-newsletter-01-lzcg-mediumSquareAt3X.jpg",
+     "image_credit": "Gordon Welters for The New York Times",
+     "coverage": {
+      "kind": "news",
+      "lead": "AOC announced a 2028 Senate run; Democratic responses.",
+      "claims": [
+       "She wasted little time in announcing her decision."
+      ],
+      "loaded": [
+       "wasted little time"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Ocasio-Cortez announced she will run for Senate in 2028.",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Alexandria Ocasio-Cortez": 0,
+       "Democratic Party": 0
+      },
+      "tilt_rel": {
+       "Alexandria Ocasio-Cortez": 0.0,
+       "Democratic Party": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The New York Times",
+     "author": "Sally Goldenberg and Benjamin Oreskes",
+     "title": "New York Democrats Start Clearing the Field for Ocasio-Cortez",
+     "link": "https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html",
+     "angle": "Reports that would-be challengers are rallying behind her candidacy rather than competing.",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08aoc-senate-field-topart-lgvt/08aoc-senate-field-topart-lgvt-mediumSquareAt3X.jpg",
+     "image_credit": "Hiroko Masuike/The New York Times",
+     "coverage": {
+      "kind": "news",
+      "lead": "NY Democrats clearing the field for Ocasio-Cortez.",
+      "claims": [
+       "The announcement prompted would-be challengers to rally behind her."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Several would-be challengers have begun rallying behind her.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Alexandria Ocasio-Cortez": 1.0,
+       "Democratic Party": -0.96
+      },
+      "tilt_rel": {
+       "Alexandria Ocasio-Cortez": 0.6,
+       "Democratic Party": -0.6
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Politico",
+     "author": "Meredith Lee Hill, Chris Sommerfeldt and Nick Reisman",
+     "title": "‘I think she cruises’: AOC starts to clear the New York Senate field",
+     "link": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479",
+     "angle": "Quotes more than a dozen Democrats and operatives who say she won't face a serious primary challenge.",
+     "also_in": [],
+     "image": "https://static.politico.com/a3/f8/cef9c8f140f4a6145c8c00a5c78a/u-s-congress-893-5.jpg",
+     "image_credit": "Francis Chung/POLITICO",
+     "coverage": {
+      "kind": "news",
+      "lead": "AOC starts to clear the NY Senate field.",
+      "claims": [
+       "AOC starts to clear the New York Senate field."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "POLITICO",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Ocasio-Cortez announced she will run for Senate in 2028.",
+      "lead_agree": 1,
+      "lead_of": 5,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Alexandria Ocasio-Cortez": 1.0,
+       "Democratic Party": -0.96
+      },
+      "tilt_rel": {
+       "Alexandria Ocasio-Cortez": 0.6,
+       "Democratic Party": -0.6
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The New York Times",
+     "author": "Caroline Soler",
+     "title": "AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?",
+     "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-polls-popularity.html",
+     "angle": "Examines how she might poll in a statewide race, citing a recent poll finding she was viewed more favorably than either sitting New York senator.",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08aoc-senate-polling-topart-mvfg/08aoc-senate-polling-topart-mvfg-mediumSquareAt3X.jpg",
+     "image_credit": "Gordon Welters for The New York Times",
+     "coverage": {
+      "kind": "analysis",
+      "lead": "AOC's popularity among Democrats and statewide polling potential.",
+      "claims": [
+       "Ocasio-Cortez is popular among Democrats."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "poll",
+        "primary": true,
+        "side": 0,
+        "role": "unnamed poll",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "A recent poll found Ocasio-Cortez viewed more favorably than either sitting NY senator.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 1,
+      "left_out": [
+       "Ocasio-Cortez announced she will run for Senate in 2028."
+      ],
+      "tilt": {
+       "Alexandria Ocasio-Cortez": 0,
+       "Democratic Party": 0
+      },
+      "tilt_rel": {
+       "Alexandria Ocasio-Cortez": 0.0,
+       "Democratic Party": 0.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Washington Post",
+     "author": "Mica Soellner",
+     "title": "Sidelining his own Senate ambitions, Rep. Pat Ryan endorses Ocasio-Cortez",
+     "link": "https://www.washingtonpost.com/politics/2026/12/08/rep-pat-ryan-endorses-ocasio-cortez-forgoing-his-own-senate-bid/",
+     "angle": "Covers Rep. Pat Ryan's decision to set aside his own ambitions and endorse her.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Pat Ryan endorses Ocasio-Cortez, sidelining his own ambitions.",
+      "claims": [],
+      "loaded": [
+       "sidelining"
+      ],
+      "sources": [
+       {
+        "name": "Rep. Pat Ryan",
+        "primary": true,
+        "side": 1,
+        "role": "NY congressman",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Alexandria Ocasio-Cortez and her allies"
+      ],
+      "lead_with": "Pat Ryan endorsed Ocasio-Cortez.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Alexandria Ocasio-Cortez": 1.0,
+       "Democratic Party": -0.96
+      },
+      "tilt_rel": {
+       "Alexandria Ocasio-Cortez": 0.6,
+       "Democratic Party": -0.6
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Hill",
+     "author": "Tara Suter",
+     "title": "Yonkers mayor eyes Senate run following Ocasio-Cortez announcement",
+     "link": "https://thehill.com/homenews/campaign/6267558-ocasio-cortez-seeks-schumer-seat/",
+     "angle": "Reports Yonkers Mayor Mike Spano is considering a run, though he has not officially announced a candidacy.",
+     "also_in": [],
+     "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26295700941788-e1794423493305.jpg?w=900",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Yonkers mayor eyes Senate run after Ocasio-Cortez announcement.",
+      "claims": [
+       "Yonkers Mayor Mike Spano is eyeing a Senate run."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "The Hill",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       },
+       {
+        "name": "Yonkers city spokesperson",
+        "primary": true,
+        "side": 2,
+        "role": "city spokesperson",
+        "stake": "party"
+       },
+       {
+        "name": "Rep. Alexandria Ocasio-Cortez",
+        "primary": true,
+        "side": 1,
+        "role": "NY congresswoman",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "THE CITY"
+      ],
+      "sides_named": [
+       "Alexandria Ocasio-Cortez and her allies",
+       "Potential Democratic challengers to Ocasio-Cortez"
+      ],
+      "lead_with": "Yonkers Mayor Mike Spano is eyeing a run without officially announcing.",
+      "lead_agree": 0,
+      "lead_of": 5,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Alexandria Ocasio-Cortez": -1.0,
+       "Democratic Party": 1.04
+      },
+      "tilt_rel": {
+       "Alexandria Ocasio-Cortez": -1.8,
+       "Democratic Party": 1.8
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "poll",
+      "role": "unnamed poll",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "The New York Times"
+      ]
+     },
+     {
+      "name": "Rep. Pat Ryan",
+      "role": "NY congressman",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "The Washington Post"
+      ]
+     },
+     {
+      "name": "Yonkers city spokesperson",
+      "role": "city spokesperson",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "The Hill"
+      ]
+     },
+     {
+      "name": "Rep. Alexandria Ocasio-Cortez",
+      "role": "NY congresswoman",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "The Hill"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Ocasio-Cortez announced she will run for Senate in 2028.",
+      "outlets": [
+       "The New York Times",
+       "Politico"
+      ]
+     },
+     {
+      "lead": "Several would-be challengers have begun rallying behind her.",
+      "outlets": [
+       "The New York Times"
+      ]
+     },
+     {
+      "lead": "A recent poll found Ocasio-Cortez viewed more favorably than either sitting NY senator.",
+      "outlets": [
+       "The New York Times"
+      ]
+     },
+     {
+      "lead": "Pat Ryan endorsed Ocasio-Cortez.",
+      "outlets": [
+       "The Washington Post"
+      ]
+     },
+     {
+      "lead": "Yonkers Mayor Mike Spano is eyeing a run without officially announcing.",
+      "outlets": [
+       "The Hill"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 6
+    },
+    "digest": {
+     "claims": [
+      "Several would-be challengers have begun rallying behind her.",
+      "Yonkers Mayor Mike Spano is eyeing a run without officially announcing."
+     ],
+     "loaded": [],
+     "ours": [
+      {
+       "text": "Several would-be challengers have begun rallying behind her.",
+       "holder": ""
+      },
+      {
+       "text": "Yonkers Mayor Mike Spano is eyeing a run without officially announcing.",
+       "holder": ""
+      }
+     ],
+     "lead_with": "Ocasio-Cortez announced she will run for Senate in 2028.",
+     "lead_agree": 2,
+     "lead_of": 6,
+     "shared": 1,
+     "left_out": [],
+     "tilt": {
+      "Alexandria Ocasio-Cortez": 0,
+      "Democratic Party": 0
+     },
+     "tilt_rel": {
+      "Alexandria Ocasio-Cortez": 0.0,
+      "Democratic Party": 0.0
+     }
+    },
+    "only": [
+     {
+      "fact": "She is seeking the seat of retiring Senate Minority Leader Chuck Schumer.",
+      "outlets": [
+       "The Hill"
+      ]
+     },
+     {
+      "fact": "More than a dozen NY lawmakers, aides and operatives told POLITICO they don't expect a serious challenge.",
+      "outlets": [
+       "Politico"
+      ]
+     },
+     {
+      "fact": "Several would-be challengers have begun rallying behind her.",
+      "outlets": [
+       "The New York Times"
+      ]
+     },
+     {
+      "fact": "Rep. Pat Ryan had considered entering the race himself.",
+      "outlets": [
+       "The Washington Post"
+      ]
+     },
+     {
+      "fact": "Pat Ryan endorsed Ocasio-Cortez.",
+      "outlets": [
+       "The Washington Post"
+      ]
+     },
+     {
+      "fact": "Yonkers Mayor Mike Spano is eyeing a run without officially announcing.",
+      "outlets": [
+       "The Hill"
+      ]
+     },
+     {
+      "fact": "A recent poll found Ocasio-Cortez viewed more favorably than either sitting NY senator.",
+      "outlets": [
+       "The New York Times"
+      ]
+     },
+     {
+      "fact": "Ocasio-Cortez is described as a New York progressive.",
+      "outlets": [
+       "The New York Times"
+      ]
+     },
+     {
+      "fact": "A spokesperson for Yonkers said Spano had not officially announced his candidacy.",
+      "outlets": [
+       "The Hill"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Alexandria Ocasio-Cortez and her allies",
+     "Potential Democratic challengers to Ocasio-Cortez"
+    ],
+    "field_tilt": {
+     "Democratic Party": -0.31,
+     "Alexandria Ocasio-Cortez": 0.33
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   }
+  },
+  {
+   "topic": "State politics",
+   "headline": "Hochul announces tax plan to fund universal child care, at less than Mamdani wants",
+   "summary": "Gov. Kathy Hochul announced a plan to raise taxes to fund universal child care, though she made clear she won't allow New York City to further hike taxes. Business leaders have criticized the proposals, which would narrow a state-sanctioned loophole in a way that would make the wealthy pay more. Newly elected Senate Democratic Leader Shelley Mayer said she's \"rowing together\" with the governor and mayor and expressed new openness to zoning reform.",
+   "articles": [
+    {
+     "outlet": "City & State",
+     "author": "Kate Lisa",
+     "title": "Hochul will tax the rich, but by less than Mamdani wants",
+     "link": "https://www.cityandstateny.com/policy/2026/12/hochul-will-tax-rich-less-mamdani-wants/417648/",
+     "angle": "Details Hochul's plan and her refusal to allow further New York City tax increases.",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/08/55697678869_27ba1200d2_o_headline/large.jpg",
+     "image_credit": "Mike Groll/Office of Gov. Kathy Hochul",
+     "coverage": {
+      "kind": "news",
+      "lead": "Hochul taxing the rich, less than Mamdani wants",
+      "claims": [
+       "Mamdani proposes 2-point hike for $1M-$2.5M earners",
+       "Mamdani proposes 3-point hike for those earning over $2.5M",
+       "Mamdani wants corporations earning $1M+ to pay 2-3 points more",
+       "Mamdani's proposals would raise $8B+ for the city"
+      ],
+      "loaded": [
+       "circling the ring, ready to spar",
+       "democratic socialist mayor",
+       "wasting no time",
+       "much longer – and more expensive – wishlist"
+      ],
+      "sources": [
+       {
+        "name": "Gov. Kathy Hochul",
+        "primary": true,
+        "side": 1,
+        "role": "New York governor",
+        "stake": "party"
+       },
+       {
+        "name": "New York Post",
+        "primary": false,
+        "side": 0,
+        "role": "newspaper publishing Hochul op-ed",
+        "stake": "other"
+       },
+       {
+        "name": "Mayor Zohran Mamdani",
+        "primary": true,
+        "side": 3,
+        "role": "NYC mayor",
+        "stake": "party"
+       },
+       {
+        "name": "Grace Rauh",
+        "primary": true,
+        "side": 0,
+        "role": "Citizens Union Executive Director",
+        "stake": "expert"
+       },
+       {
+        "name": "Dede Hill",
+        "primary": true,
+        "side": 0,
+        "role": "Schuyler Center VP of policy",
+        "stake": "expert"
+       },
+       {
+        "name": "Assembly Speaker Carl Heastie",
+        "primary": true,
+        "side": 1,
+        "role": "Assembly Speaker",
+        "stake": "party"
+       },
+       {
+        "name": "Shelley Mayer",
+        "primary": true,
+        "side": 1,
+        "role": "Senate Majority Leader",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [
+       "The Hill"
+      ],
+      "sides_named": [
+       "Gov. Hochul and state Democratic leadership",
+       "Mayor Mamdani seeking larger tax increases"
+      ],
+      "lead_with": "Hochul announced a tax plan to fund universal child care",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of New York State": 0,
+       "Partnership for New York City": -1.67,
+       "Office of the New York City Mayor": 1.33
+      },
+      "tilt_rel": {
+       "Government of New York State": 3.33,
+       "Partnership for New York City": -5.17,
+       "Office of the New York City Mayor": 1.83
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Gothamist",
+     "author": "Jon Campbell",
+     "title": "Business leaders angered by NY Gov. Hochul’s tax plan",
+     "link": "https://gothamist.com/news/business-leaders-angered-by-ny-gov-hochuls-tax-plan",
+     "angle": "Covers business leaders' anger over the plan to narrow a state-sanctioned tax loophole.",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/IMG_2757_1.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Business leaders angered by Hochul's tax plan",
+      "claims": [
+       "Business leaders feel misled by Hochul's vows to oppose hikes",
+       "Plan would practically have same effect for some wealthy",
+       "Plan narrows a state-sanctioned loophole",
+       "Mamdani seeking income tax increase on earners over $1M",
+       "Mamdani's plan would raise $8B a year",
+       "Hochul tried to thread the needle between positions",
+       "Critics say the plan amounts to an income-tax hike"
+      ],
+      "loaded": [
+       "angered",
+       "feel misled",
+       "steadfastly opposed",
+       "steady pressure",
+       "thread the needle"
+      ],
+      "sources": [
+       {
+        "name": "Gov. Kathy Hochul",
+        "primary": true,
+        "side": 1,
+        "role": "New York governor",
+        "stake": "party"
+       },
+       {
+        "name": "Steven Fulop",
+        "primary": true,
+        "side": 2,
+        "role": "Partnership for NYC president/CEO",
+        "stake": "party"
+       },
+       {
+        "name": "Partnership for New York City",
+        "primary": true,
+        "side": 2,
+        "role": "major business organization",
+        "stake": "party"
+       },
+       {
+        "name": "Mayor Zohran Mamdani",
+        "primary": true,
+        "side": 3,
+        "role": "NYC mayor",
+        "stake": "party"
+       },
+       {
+        "name": "New York Post",
+        "primary": false,
+        "side": 0,
+        "role": "newspaper publishing Hochul op-ed",
+        "stake": "other"
+       },
+       {
+        "name": "Assembly Minority Leader Ed Ra",
+        "primary": true,
+        "side": 2,
+        "role": "Long Island Republican",
+        "stake": "party"
+       },
+       {
+        "name": "Julie Menin",
+        "primary": true,
+        "side": 3,
+        "role": "NYC Council Speaker",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [
+       "THE CITY"
+      ],
+      "sides_named": [
+       "Gov. Hochul and state Democratic leadership",
+       "NYC business leaders opposing tax increases",
+       "Mayor Mamdani seeking larger tax increases"
+      ],
+      "lead_with": "Business leaders criticized the tax proposals",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of New York State": -3.67,
+       "Partnership for New York City": 3.33,
+       "Office of the New York City Mayor": 0
+      },
+      "tilt_rel": {
+       "Government of New York State": -2.67,
+       "Partnership for New York City": 2.33,
+       "Office of the New York City Mayor": 0.33
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "New York Focus",
+     "author": "Nick Garber",
+     "title": "Shelley Mayer, New Senate Leader, on Tax Hikes, Housing and Mamdani",
+     "link": "https://nysfocus.com/2026/12/08/shelley-mayer-senate-majority-leader-interview",
+     "angle": "Interview with new Senate Democratic Leader Shelley Mayer on tax hikes, housing and her openness to zoning reform.",
+     "also_in": [],
+     "image": "https://imgproxy.gridwork.co/miJi6rjUTJKk3TM3JU0KbXet5O0j7blh5c_3NpEQ4Ws/w:820/h:546/rt:fill/g:fp:0.5:0.5/q:90/el:1/aHR0cHM6Ly9zMy51cy1lYXN0LTIuYW1hem9uYXdzLmNvbS9ueXNmb2N1cy9TaGVsbGV5LU1heWVyLTEucG5n.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Mayer on tax hikes, housing, and Mamdani",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Shelley Mayer",
+        "primary": true,
+        "side": 1,
+        "role": "new Senate Democratic Leader",
+        "stake": "party"
+       },
+       {
+        "name": "New York Focus",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet conducting interview",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Gov. Hochul and state Democratic leadership"
+      ],
+      "lead_with": "Shelley Mayer is newly elected Senate Democratic Leader",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 13,
+      "left_out": [
+       "Hochul announced a tax plan to fund universal child care",
+       "Hochul wants $3 billion in new revenue for childcare",
+       "Hochul published a New York Post op-ed on the plan",
+       "Plan includes 1-point tax increase for businesses earning $10M+",
+       "Plan cuts personal tax credit for pass-through entity tax at $2M+",
+       "Hochul held press conference at Albany childcare center",
+       "Mamdani to hold tax-the-rich rally at Kings Theatre",
+       "Mamdani proposes 2-3 point income tax hike on millionaires+",
+       "Mamdani wants corporations earning $1M+ to pay 2-3 points more",
+       "Mamdani's proposals would raise $8B+ for the city",
+       "Mamdani's wishlist includes fare-free buses and higher city wages",
+       "City cannot raise income or corporate taxes without state approval",
+       "Hochul implemented pied-à-terre tax on luxury second homes"
+      ],
+      "tilt": {
+       "Government of New York State": -2.33,
+       "Partnership for New York City": 3.67,
+       "Office of the New York City Mayor": -1.33
+      },
+      "tilt_rel": {
+       "Government of New York State": -0.66,
+       "Partnership for New York City": 2.84,
+       "Office of the New York City Mayor": -2.16
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Gov. Kathy Hochul",
+      "role": "New York governor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "City & State",
+       "Gothamist"
+      ]
+     },
+     {
+      "name": "New York Post",
+      "role": "newspaper publishing Hochul op-ed",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "City & State",
+       "Gothamist"
+      ]
+     },
+     {
+      "name": "Mayor Zohran Mamdani",
+      "role": "NYC mayor",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "City & State",
+       "Gothamist"
+      ]
+     },
+     {
+      "name": "Shelley Mayer",
+      "role": "Senate Majority Leader",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "City & State",
+       "New York Focus"
+      ]
+     },
+     {
+      "name": "Grace Rauh",
+      "role": "Citizens Union Executive Director",
+      "stake": "expert",
+      "side": 0,
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "name": "Dede Hill",
+      "role": "Schuyler Center VP of policy",
+      "stake": "expert",
+      "side": 0,
+      "outlets": [
+       "City & State"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Hochul announced a tax plan to fund universal child care",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "lead": "Business leaders criticized the tax proposals",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "lead": "Shelley Mayer is newly elected Senate Democratic Leader",
+      "outlets": [
+       "New York Focus"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 3
+    },
+    "digest": {
+     "claims": [
+      "Proposals would narrow a state-sanctioned loophole",
+      "The loophole change would make the wealthy pay more"
+     ],
+     "loaded": [
+      "at less than Mamdani wants"
+     ],
+     "ours": [
+      {
+       "text": "Proposals would narrow a state-sanctioned loophole",
+       "holder": "business leaders"
+      },
+      {
+       "text": "The loophole change would make the wealthy pay more",
+       "holder": "business leaders"
+      }
+     ],
+     "lead_with": "Hochul announced a tax plan to fund universal child care",
+     "lead_agree": 1,
+     "lead_of": 3,
+     "shared": 13,
+     "left_out": [
+      "Hochul wants $3 billion in new revenue for childcare",
+      "Hochul published a New York Post op-ed on the plan",
+      "Plan includes 1-point tax increase for businesses earning $10M+",
+      "Plan cuts personal tax credit for pass-through entity tax at $2M+",
+      "Hochul held press conference at Albany childcare center",
+      "Mamdani to hold tax-the-rich rally at Kings Theatre",
+      "Mamdani proposes 2-3 point income tax hike on millionaires+",
+      "Mamdani wants corporations earning $1M+ to pay 2-3 points more",
+      "Mamdani's proposals would raise $8B+ for the city",
+      "Mamdani's wishlist includes fare-free buses and higher city wages",
+      "City cannot raise income or corporate taxes without state approval",
+      "Hochul implemented pied-à-terre tax on luxury second homes"
+     ],
+     "tilt": {
+      "Government of New York State": -2.0,
+      "Partnership for New York City": 5.0,
+      "Office of the New York City Mayor": -3.0
+     },
+     "tilt_rel": {
+      "Government of New York State": -0.11,
+      "Partnership for New York City": 3.22,
+      "Office of the New York City Mayor": -3.11
+     }
+    },
+    "only": [
+     {
+      "fact": "Hochul said she won't allow NYC to further hike taxes",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Business leaders criticized the tax proposals",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Plan narrows a state-sanctioned loophole making wealthy pay more",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Shelley Mayer is newly elected Senate Democratic Leader",
+      "outlets": [
+       "New York Focus"
+      ]
+     },
+     {
+      "fact": "Mayer said she's \"rowing together\" with governor and mayor",
+      "outlets": [
+       "New York Focus"
+      ]
+     },
+     {
+      "fact": "Mayer expressed new openness to zoning reform",
+      "outlets": [
+       "New York Focus"
+      ]
+     },
+     {
+      "fact": "State provided $6B+ in additional aid to NYC last year",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Mamdani spokesperson did not respond to comment request",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Childcare costs $20,000-$40,000 per child per year in NY",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Citizens Union estimates free childcare brings 30,000 back to workforce",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Schuyler Center says $3B nearly doubles state childcare investment",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Schuyler Center says $3B may not be enough for universal childcare",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Assembly Speaker Heastie called proposal \"a good start\"",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Heastie awaiting more details before committing",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Mayer supports progressive taxation but hasn't backed either proposal",
+      "outlets": [
+       "City & State"
+      ]
+     },
+     {
+      "fact": "Fulop is president/CEO of Partnership for New York City",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Fulop said members support expanding childcare",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Fulop said members are \"very disappointed\" with Hochul's plan",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Fulop said Hochul promised not to raise taxes a month ago",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul opposed income-tax increases since taking office in 2021",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani won mayor's race campaigning on taxing the rich",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul said \"No\" when asked about income tax hikes in debate",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul increased downstate payroll tax to fund MTA in 2023/2025",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul approved tax hike on expensive second homes this year",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul said she cut middle-class tax rates to lowest in 70 years",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul said she assured business leaders about competitiveness last week",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Corporate tax would rise from 7.25% to 8.25% for businesses $10M+",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Rates for businesses under $5M would be cut from 6.5% to 5.65%",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Plan reduces pass-through entity tax credit for filers at $2.1M+",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Credit change would capture 10% of savings, ~$2.1B for state",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Change would align NY with MA, RI, and ME",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Critics say the plan amounts to an income-tax hike",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Assembly Minority Leader Ed Ra criticized the plan",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul said 7 months ago credit change would be income-tax increase",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul said \"that's why it's not happening\" in April",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani and Menin urged Hochul to support reducing the credit",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Mamdani's rally is titled \"Tax the Rich to Cut Our Costs\"",
+      "outlets": [
+       "Gothamist"
+      ]
+     },
+     {
+      "fact": "Hochul easily won re-election last month",
+      "outlets": [
+       "Gothamist"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Gov. Hochul and state Democratic leadership",
+     "NYC business leaders opposing tax increases",
+     "Mayor Mamdani seeking larger tax increases"
+    ],
+    "field_tilt": {
+     "Government of New York State": -2.0,
+     "Partnership for New York City": 1.78
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.7
+    }
+   }
+  },
+  {
+   "topic": "Health",
+   "headline": "Report says New York healthcare overhaul would save $45B annually",
+   "summary": "A study says New York's proposed healthcare overhaul would save $45 billion a year and expand benefits, though it would also cost 112,000 insurance jobs.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Caroline Lewis",
+     "title": "NY healthcare overhaul would save $45B a year, cost 112K insurance jobs, report says",
+     "link": "https://gothamist.com/news/ny-healthcare-overhaul-would-save-45b-a-year-cost-112k-insurance-jobs-report-says",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/GettyImages-2287651036.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Catalina Cruz becomes new Assembly majority leader",
+   "summary": "Queens lawmaker Catalina Cruz has been selected as the new Assembly majority leader, a break from the tradition of having a majority leader from upstate.",
+   "articles": [
+    {
+     "outlet": "City & State",
+     "author": "Rebecca C. Lewis",
+     "title": "Catalina Cruz is ready to get to work as the new Assembly majority leader",
+     "link": "https://www.cityandstateny.com/personality/2026/12/catalina-cruz-ready-get-work-new-assembly-majority-leader/417640/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/08/55030813968_310b3fe655_b_headline/large.jpg",
+     "image_credit": "NYS Assembly Majority"
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Left flank of Senate field shrinks after Ocasio-Cortez announcement",
+   "summary": "Hours after Rep. Alexandria Ocasio-Cortez announced she will run for U.S. Senate instead of president in 2028, the left half of the Democratic field is already shrinking.",
+   "articles": [
+    {
+     "outlet": "City & State",
+     "author": "Sahalie Donaldson and Sophie Krichevsky",
+     "title": "Did AOC just clear the field for Schumer’s Senate seat?",
+     "link": "https://www.cityandstateny.com/politics/2026/12/did-aoc-just-clear-field-schumers-senate-seat/417636/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cdn.cityandstateny.com/media/img/cd/2026/12/08/GettyImages_2287235700_headline/large.jpg",
+     "image_credit": "Anna Moneymaker/Getty Images"
+    }
+   ]
+  }
+ ]
+}

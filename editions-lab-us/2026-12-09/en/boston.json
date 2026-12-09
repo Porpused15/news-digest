@@ -1,0 +1,47 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "boston",
+ "name": "Boston-Cambridge-Newton, MA-NH",
+ "scanned": 1120,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries from prompts/editions/next/us, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "Boston hospitals face near-constant AI-driven cyberattacks",
+   "summary": "Cyberattacks on Mass General Brigham have \"skyrocketed in the past several years,\" according to Dr. Paul Biddinger, the network's chief preparedness and continuity officer and an emergency room physician. He describes what he is seeing daily, how the network is responding to AI disruptions, and what patients can do to prepare for possible interruptions.",
+   "articles": [
+    {
+     "outlet": "WBUR",
+     "author": "WBUR",
+     "title": "Boston hospitals see near-constant AI attacks. Here’s what patients should know",
+     "link": "https://www.wbur.org/news/2026/12/08/boston-hospitals-cyberattacks-ai-paul-biddinger",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media.wbur.org/wp/2026/12/0322_hospital-marathon-bombing02.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "boston"
+   ]
+  }
+ ]
+}
