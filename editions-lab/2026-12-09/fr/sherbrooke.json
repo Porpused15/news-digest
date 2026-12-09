@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "sherbrooke",
+ "name": "Sherbrooke & Eastern Townships",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Magog chiffré à 62 M$ le manque en infrastructures en eau",
+   "summary": "Magog admet qu’elle doit en faire plus sur les infrastructures en eau, alors que la Ville chiffre le manque à gagner sur 10 ans à 62 M$. Environ 70 % des infrastructures en eau sont en bon état.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un manque à gagner de 62 M$ sur 10 ans pour les infrastructures en eau à Magog",
+     "link": "https://ici.radio-canada.ca/article/info/2305857/pga-eau-infrastructures-magog",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/epuration-station-magog.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "sherbrooke"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Pas de piétonnisation prévue pour la rue Wellington Nord l'été prochain",
+   "summary": "Le Service de développement économique recommande de conserver une circulation automobile à sens unique sur la rue Wellington Nord plutôt que de la piétonniser l'été prochain.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Pas de piétonnisation en vue pour la rue Wellington Nord l’été prochain",
+     "link": "https://ici.radio-canada.ca/article/info/2306035/centre-ville-sherbrooke-rue-wellington-commerce",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bouffe-ton-centro-wellington-nord.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "sherbrooke"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Refonte du territoire scolaire primaire à Sherbrooke",
+   "summary": "Le CSSRS a annoncé une refonte majeure du territoire d'appartenance de ses écoles primaires à Sherbrooke, ce qui pourrait changer l'école de fréquentation de plusieurs enfants pour la prochaine rentrée.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Votre enfant pourrait changer d’école pour la prochaine rentrée scolaire à Sherbrooke",
+     "link": "https://ici.radio-canada.ca/article/info/2306029/redecoupage-ecoles-primaires-sherbrooke",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/generateur-images/16x9/eleve-etudiant-ecole-classe-civisme-politesse-scolaire-generique-votre-retour-ohdio.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "sherbrooke"
+   ]
+  }
+ ]
+}

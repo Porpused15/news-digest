@@ -1,0 +1,2073 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Les pharmaciens québécois obtiennent un champ de pratique élargi",
+   "summary": "Depuis le 9 décembre, les pharmaciens du Québec jouissent d'un champ de pratique élargi qui leur donne une plus grande autonomie dans le renouvellement d'ordonnances et la prise en charge de maladies courantes. Ils peuvent notamment renouveler une ordonnance expirée, assurer le suivi de maladies chroniques déjà diagnostiquées et changer des médicaments.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les nouveaux actes des pharmaciens entrent en vigueur",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-apres-midi-est-a-nous/segments/rattrapage/2550812/loi-39-est-ce-que-pharmaciens-sont-prets",
+     "angle": "Présente l'entrée en vigueur des nouveaux actes des pharmaciens et les nouvelles responsabilités prévues.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pharmacie-informatique-medicaments-docteur-ordonnance-10043.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "New pharmacist acts take effect Dec. 9.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Quebec pharmacists gained an expanded scope of practice on Dec. 9.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 6,
+      "left_out": [
+       "Pharmacists can renew expired prescriptions.",
+       "Pharmacists can monitor already diagnosed chronic diseases.",
+       "Pharmacists can change medications.",
+       "Bill 67 aims to ease pressure on front-line care."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec pharmacists gain new powers. Here's what that means for you",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-pharmacists-prescribing-9.7453332?cmp=rss",
+     "angle": "Explique concrètement ce que les nouveaux pouvoirs des pharmaciens changent pour les patients.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6310803,1642019545000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C230%2C5106%2C2872%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec pharmacists gain new powers and what they mean.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Aleck Brodeur",
+        "primary": true,
+        "side": 0,
+        "role": "pharmacist and pharmacy owner",
+        "stake": "affected"
+       },
+       {
+        "name": "arel Gilbert",
+        "primary": true,
+        "side": 0,
+        "role": "pharmacist and co-owner, Familiprix",
+        "stake": "affected"
+       },
+       {
+        "name": "Bill 67",
+        "primary": true,
+        "side": 0,
+        "role": "Quebec legislation",
+        "stake": "party"
+       },
+       {
+        "name": "CBC Montreal's Daybreak",
+        "primary": false,
+        "side": 0,
+        "role": "radio program",
+        "stake": "other"
+       },
+       {
+        "name": "Radio-Canada's Place publique",
+        "primary": false,
+        "side": 0,
+        "role": "TV program",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [
+       "Radio-Canada"
+      ],
+      "sides_named": [],
+      "lead_with": "Quebec pharmacists gained an expanded scope of practice on Dec. 9.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un pharmacien de Québec s'adapte à la nouvelle réglementation",
+     "link": "https://ici.radio-canada.ca/videos/1-10830716/un-pharmacien-quebec-s-adapte-a-nouvelle-reglementation",
+     "angle": "Suit un pharmacien de Québec qui s’adapte à la nouvelle réglementation.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pharmacien-stephane-villeneuve-jean-coutu.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec pharmacist adapts to new regulations.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Louis-Philippe Arsenault",
+        "primary": false,
+        "side": 0,
+        "role": "Radio-Canada reporter",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Quebec pharmacists gained an expanded scope of practice on Dec. 9.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "Bill 67 aims to ease pressure on front-line care."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les pharmaciens sont-ils prêts à offrir de nouveaux services?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10830869/pharmaciens-sont-ils-prets-a-offrir-nouveaux-services",
+     "angle": "Décrit la préparation de professionnels de l’Outaouais aux nouveaux services.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pharmacie-medicaments-femme-78740.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Pharmacists ready to offer new services?",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Quebec pharmacists gained an expanded scope of practice on Dec. 9.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 5,
+      "left_out": [
+       "Expanded scope gives pharmacists greater autonomy in renewing prescriptions and managing illnesses.",
+       "Pharmacists can renew expired prescriptions.",
+       "Pharmacists can monitor already diagnosed chronic diseases.",
+       "Pharmacists can change medications."
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Aleck Brodeur",
+      "role": "pharmacist and pharmacy owner",
+      "stake": "affected",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "arel Gilbert",
+      "role": "pharmacist and co-owner, Familiprix",
+      "stake": "affected",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Bill 67",
+      "role": "Quebec legislation",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "CBC Montreal's Daybreak",
+      "role": "radio program",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Radio-Canada's Place publique",
+      "role": "TV program",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Louis-Philippe Arsenault",
+      "role": "Radio-Canada reporter",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 4
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Quebec pharmacists gained an expanded scope of practice on Dec. 9.",
+     "lead_agree": 4,
+     "lead_of": 4,
+     "shared": 6,
+     "left_out": [
+      "Bill 67 aims to ease pressure on front-line care."
+     ]
+    },
+    "only": [
+     {
+      "fact": "Bill 67, passed in 2024, expands scope of practice of certain health professions.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Pharmacists can diagnose and treat certain common ailments (respiratory infections, UTIs, shingles, etc.).",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Pharmacists can prescribe new medications for conditions already diagnosed by a doctor.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Not all new services will be available in every pharmacy immediately.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Some pharmacists have undergone specialized training for physical examinations.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Pharmacists cannot diagnose chronic diseases on the spot; patients still need a physician for initial diagnosis.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Previously, pharmacists could only adjust dosages and had to refer patients back to doctors for new prescriptions.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Referrals to doctors could leave patients waiting two or three weeks.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Outaouais pharmacists are preparing for the change.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Québec Solidaire réclame une enquête publique sur le racisme dans les corps policiers",
+   "summary": "Québec Solidaire réclame une enquête publique sur le profilage racial dans tous les corps policiers, le plus rapidement possible, alors que s'accumulent les allégations d'actes racistes au sein des services de police, particulièrement à Montréal et à Québec.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "QS calls for public inquiry into alleged racism in police forces",
+     "link": "https://www.ctvnews.ca/montreal/article/qs-calls-for-public-inquiry-into-alleged-racism-in-police-forces/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/3YM5VOYPTJCS5M5D3KANBEDRSE.jpg?auth=7fd7504fba01fc76c2ab2e4f1b768cbb9d6c5bb15272dc5969220bbc525b4d72&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Avocat qui a contesté le serment au Roi devant les tribunaux dépose un nouveau recours",
+   "summary": "Lawrence David, l'avocat et University of Ottawa professeur agrégé qui a intenté une action en justice contre le gouvernement du Québec après qu'aucun de ses élus n'a prêté serment au Roi, a déposé un nouveau recours juridique. David conteste la validité constitutionnelle de Bill 3, qui permet à l'Assemblée nationale de remplacer le discours du Trône oral de la lieutenante-gouverneure par une version écrite. The Globe and Mail rapporte que David affirme que l'Assemblée législative provinciale n'a pas été ouverte légalement.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "After the Oath to the King, lawyer challenges Quebec’s Bill 3",
+     "link": "https://www.ctvnews.ca/montreal/article/after-the-oath-to-the-king-lawyer-challenges-quebecs-bill-3/",
+     "angle": "Présente le recours constitutionnel précis contre Bill 3 et ses dispositions sur le discours du Trône.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/FEVZAV3D3MA5UD3RA4LQTUY73Y.jpg?auth=53cb2c18d8d97388f8b01dce8300e985bc202766afdb8be7c3af06393bb7cea2&smart=true&width=1400&height=933",
+     "image_credit": "Justin Tang",
+     "coverage": {
+      "kind": "news",
+      "lead": "David challenges Quebec's Bill 3 after oath case",
+      "claims": [
+       "David is challenging the constitutional validity of Bill 3."
+      ],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "David filed a new legal challenge against the Quebec government.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 9,
+      "left_out": [
+       "David argues the provincial legislature hasn't been lawfully opened.",
+       "The Lieutenant Governor was prevented from delivering the Speech in person.",
+       "David argues Section 82 of the Constitution Act, 1867 requires oral delivery.",
+       "David argues a constitutional amendment under section 41(a) is required.",
+       "David argues restricting the LG to written text excludes her from the Assembly."
+      ],
+      "tilt": {
+       "Public Interest Litigation Institute": -2.0,
+       "Government of Quebec": 2.02
+      },
+      "tilt_rel": {
+       "Public Interest Litigation Institute": -1.1,
+       "Government of Quebec": 1.1
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Alyssiarubertucci",
+     "title": "After the oath to the King, a new legal battle against Quebec government for Lawrence David",
+     "link": "https://montreal.citynews.ca/2026/12/08/oath-to-king-new-legal-battle-lawrence-david/",
+     "angle": "Identifie David comme University of Ottawa professeur agrégé en droit et note qu'il agit avec d'autres personnes.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "David's new legal battle against Quebec government",
+      "claims": [
+       "David and the Public Interest Litigation Institute ask the Superior Court to declare Bill 3 unconstitutional."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Lawrence David",
+        "primary": true,
+        "side": 1,
+        "role": "lawyer and plaintiff",
+        "stake": "party"
+       },
+       {
+        "name": "Public Interest Litigation Institute",
+        "primary": true,
+        "side": 1,
+        "role": "co-founded legal organization",
+        "stake": "party"
+       },
+       {
+        "name": "La Presse Canadienne",
+        "primary": false,
+        "side": 0,
+        "role": "news wire service",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Lawrence David and Public Interest Litigation Institute"
+      ],
+      "lead_with": "David filed a new legal challenge against the Quebec government.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 5,
+      "left_out": [
+       "David argues the provincial legislature hasn't been lawfully opened."
+      ],
+      "tilt": {
+       "Public Interest Litigation Institute": 0.5,
+       "Government of Quebec": -0.48
+      },
+      "tilt_rel": {
+       "Public Interest Litigation Institute": 1.9,
+       "Government of Quebec": -1.9
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Stéphane Blais",
+     "title": "Lawyer who challenged Quebec over oath to the King launches new lawsuit",
+     "link": "https://www.cbc.ca/news/canada/montreal/lawyer-new-challenge-quebec-oath-king-9.7453260?cmp=rss",
+     "angle": "Contexte sur le recours juridique antérieur de David au sujet du serment au Roi.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ba9a3506-cee4-4e09-821c-0a8a55eb5d6c,1792602965015/full/max/0/default.jpg?im=Crop%2Crect%3D%28949%2C47%2C3082%2C1733%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Lawyer who challenged Quebec launches new lawsuit",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "David filed a new legal challenge against the Quebec government.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 9,
+      "left_out": [
+       "Bill 3 allows replacing the oral Speech from the Throne with a written one.",
+       "David argues the provincial legislature hasn't been lawfully opened.",
+       "The Lieutenant Governor was prevented from delivering the Speech in person.",
+       "David argues Section 82 of the Constitution Act, 1867 requires oral delivery.",
+       "David argues a constitutional amendment under section 41(a) is required.",
+       "David argues restricting the LG to written text excludes her from the Assembly."
+      ],
+      "tilt": {
+       "Public Interest Litigation Institute": -2.0,
+       "Government of Quebec": 2.02
+      },
+      "tilt_rel": {
+       "Public Interest Litigation Institute": -1.1,
+       "Government of Quebec": 1.1
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Maura Forrest",
+     "title": "Lawyer files challenge against Quebec over Lieutenant-Governor’s absence from assembly",
+     "link": "https://www.theglobeandmail.com/canada/article-quebec-lieutenant-governor-manon-jeannotte-national-assembly-speech/",
+     "angle": "Rapporte l'argument de David voulant que l'Assemblée législative provinciale n'ait pas été ouverte légalement.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/RJEWDA7MW5AQVI3QRSHJ6QDELM.JPG?auth=5ada387c888ce53a52f0a0612b41af6ab08e21ecf6c974b15eb0e3f06148b811&smart=true&width=6500&height=4334",
+     "image_credit": "Mathieu Belanger",
+     "coverage": {
+      "kind": "news",
+      "lead": "David files challenge over Lieutenant-Governor's absence",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Lawrence David",
+        "primary": true,
+        "side": 1,
+        "role": "lawyer and plaintiff",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Lawrence David and Public Interest Litigation Institute"
+      ],
+      "lead_with": "David filed a new legal challenge against the Quebec government.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 8,
+      "left_out": [
+       "David previously sued the Quebec government over the oath to the King.",
+       "Bill 3 allows replacing the oral Speech from the Throne with a written one.",
+       "The Lieutenant Governor was prevented from delivering the Speech in person.",
+       "David argues Section 82 of the Constitution Act, 1867 requires oral delivery.",
+       "David argues a constitutional amendment under section 41(a) is required.",
+       "David argues restricting the LG to written text excludes her from the Assembly."
+      ],
+      "tilt": {
+       "Public Interest Litigation Institute": -1.0,
+       "Government of Quebec": 1.02
+      },
+      "tilt_rel": {
+       "Public Interest Litigation Institute": 0.1,
+       "Government of Quebec": -0.1
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Lawyer who sued quebec over oath to the king files new legal challenge",
+     "link": "https://www.thestar.com/news/canada/quebec/lawyer-who-sued-quebec-over-oath-to-the-king-files-new-legal-challenge/article_0e8d4af0-8dd6-52f5-9828-53a9dea7a7d5.html",
+     "angle": "Bref résumé du nouveau recours juridique.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Lawyer files new legal challenge against Quebec",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "David filed a new legal challenge against the Quebec government.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 9,
+      "left_out": [
+       "Bill 3 allows replacing the oral Speech from the Throne with a written one.",
+       "David argues the provincial legislature hasn't been lawfully opened.",
+       "The Lieutenant Governor was prevented from delivering the Speech in person.",
+       "David argues Section 82 of the Constitution Act, 1867 requires oral delivery.",
+       "David argues a constitutional amendment under section 41(a) is required.",
+       "David argues restricting the LG to written text excludes her from the Assembly."
+      ],
+      "tilt": {
+       "Public Interest Litigation Institute": -2.0,
+       "Government of Quebec": 2.02
+      },
+      "tilt_rel": {
+       "Public Interest Litigation Institute": -1.1,
+       "Government of Quebec": 1.1
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Lawrence David conteste une nouvelle loi du Québec au nom de la Constitution",
+     "link": "https://ici.radio-canada.ca/article/info/2305889/lawrence-david-contestation-lieutenante-gouverneure",
+     "angle": "La couverture en français met l'accent sur l'objection de David à ce que les élus ont empêché la lieutenante-gouverneure de lire le discours d'ouverture.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lawrence-david-2925.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "David challenges new Quebec law over Constitution",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Lawrence David",
+        "primary": true,
+        "side": 1,
+        "role": "lawyer and plaintiff",
+        "stake": "party"
+       },
+       {
+        "name": "Paul St-Pierre Plamondon",
+        "primary": true,
+        "side": 2,
+        "role": "Quebec premier",
+        "stake": "party"
+       },
+       {
+        "name": "Marie-Claude Sarrazin",
+        "primary": true,
+        "side": 2,
+        "role": "Quebec justice minister",
+        "stake": "party"
+       },
+       {
+        "name": "Pascal Bérubé",
+        "primary": true,
+        "side": 2,
+        "role": "Quebec culture minister",
+        "stake": "party"
+       },
+       {
+        "name": "Éric Duhaime",
+        "primary": true,
+        "side": 2,
+        "role": "Conservative Party leader",
+        "stake": "party"
+       },
+       {
+        "name": "Étienne Grandmont",
+        "primary": true,
+        "side": 2,
+        "role": "Quebec Solidaire MP",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Lawrence David and Public Interest Litigation Institute",
+       "Quebec government and National Assembly"
+      ],
+      "lead_with": "David filed a new legal challenge against the Quebec government.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [],
+      "tilt": {
+       "Public Interest Litigation Institute": 0,
+       "Government of Quebec": 0
+      },
+      "tilt_rel": {
+       "Public Interest Litigation Institute": 1.3,
+       "Government of Quebec": -1.3
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Lawrence David",
+      "role": "lawyer and plaintiff",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CityNews",
+       "The Globe and Mail",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Public Interest Litigation Institute",
+      "role": "co-founded legal organization",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "name": "La Presse Canadienne",
+      "role": "news wire service",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "name": "Paul St-Pierre Plamondon",
+      "role": "Quebec premier",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Marie-Claude Sarrazin",
+      "role": "Quebec justice minister",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Pascal Bérubé",
+      "role": "Quebec culture minister",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [
+     {
+      "fact": "David argues the provincial legislature hasn't been lawfully opened.",
+      "lacking": "CityNews",
+      "carried_by": [
+       "The Globe and Mail",
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "read": {
+     "full": 2,
+     "of": 6
+    },
+    "digest": {
+     "claims": [
+      "David is contesting the constitutional validity of Bill 3."
+     ],
+     "loaded": [],
+     "ours": [
+      {
+       "text": "David is contesting the constitutional validity of Bill 3.",
+       "holder": "Lawrence David"
+      }
+     ],
+     "lead_with": "David filed a new legal challenge against the Quebec government.",
+     "lead_agree": 6,
+     "lead_of": 6,
+     "shared": 9,
+     "left_out": [
+      "The Lieutenant Governor was prevented from delivering the Speech in person.",
+      "David argues Section 82 of the Constitution Act, 1867 requires oral delivery.",
+      "David argues a constitutional amendment under section 41(a) is required.",
+      "David argues restricting the LG to written text excludes her from the Assembly."
+     ],
+     "tilt": {
+      "Public Interest Litigation Institute": -1.5,
+      "Government of Quebec": 1.52
+     },
+     "tilt_rel": {
+      "Public Interest Litigation Institute": -0.42,
+      "Government of Quebec": 0.42
+     }
+    },
+    "only": [
+     {
+      "fact": "David co-founded the Public Interest Litigation Institute.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Bill 3 was unanimously adopted by the National Assembly on Dec. 3.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "David argues Bill 3 is ultra vires, exceeding Quebec's granted powers.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Sitting members of the National Assembly did not take the required oath.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Bill 3 was part of an agreement among PQ, PLQ, PCQ, and QS.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "David seeks a declaration that the current parliamentary session is illegal.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Lieutenant Governor Manon Jeannotte was absent from the opening ceremony.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Paul St-Pierre Plamondon is the PQ premier of Quebec.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "David previously obtained a ruling that MPs cannot sit without the oath.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The oath ruling was suspended by the Court of Appeal.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Plamondon called the new challenge 'regrettable.'",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Plamondon said Quebec has other things to deal with.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Plamondon said he hopes David will respect parliament and democracy.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Justice Minister Marie-Claude Sarrazin suggested David find a new hobby.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Culture Minister Pascal Bérubé said he was speechless at the challenge.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bérubé said David is one of the best arguments for sovereignty.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "CAQ MP Étienne Grandmont told David to mind his own business.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Conservative leader Éric Duhaime called the challenge 'hounding.'",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Duhaime said parliamentarians have the right to decide.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "MPs are no longer required to swear allegiance to the Crown since Law 4 (2022).",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Jeannotte deposited a written text declaring the legislature open.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Lawrence David and Public Interest Litigation Institute",
+     "Quebec government and National Assembly"
+    ],
+    "field_tilt": {
+     "Government of Quebec": 1.1,
+     "Public Interest Litigation Institute": -1.08
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La Cour d'appel du Québec entend le débat sur les familles multiparentales",
+   "summary": "La Cour d'appel du Québec a commencé à entendre les arguments sur la question de savoir si un enfant peut légalement avoir plus de deux parents. Le gouvernement provincial affirme que le Code civil stipule qu'une famille est composée d'un ou deux parents, contestant ainsi un concept de familles multiparentales que la Cour supérieure a précédemment reconnu.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Pierre Saint-Arnaud",
+     "title": "Quebec Court of Appeal hears arguments on the number of parents a child can have",
+     "link": "https://www.cbc.ca/news/canada/montreal/arguments-quebec-court-of-appeal-parents-9.7453589?cmp=rss",
+     "angle": "Note que la Cour supérieure a déjà reconnu les familles multiparentales et que le gouvernement provincial fait appel.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0b5655a7-9f64-49f1-a2d8-b4fbf603115c,1796775634220/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C189%2C3500%2C1968%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Court of Appeal arguments on number of parents",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Luc-Vincent Gendron",
+        "primary": true,
+        "side": 1,
+        "role": "lawyer for Quebec attorney general",
+        "stake": "party"
+       },
+       {
+        "name": "Simon Jolin-Barrette",
+        "primary": true,
+        "side": 1,
+        "role": "former Quebec justice minister",
+        "stake": "party"
+       },
+       {
+        "name": "Christophe Savoie",
+        "primary": true,
+        "side": 2,
+        "role": "lawyer for multi-parent families",
+        "stake": "party"
+       },
+       {
+        "name": "Laura Cardenas",
+        "primary": true,
+        "side": 2,
+        "role": "lawyer for Association des juristes progressistes",
+        "stake": "party"
+       },
+       {
+        "name": "Judge Andres C. Garin",
+        "primary": true,
+        "side": 0,
+        "role": "Superior Court judge",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Quebec government",
+       "Multi-parent families"
+      ],
+      "lead_with": "Quebec Court of Appeal began hearing arguments on multi-parent families.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Government of Quebec": 0,
+       "The three multi-parent families in the case": 0
+      },
+      "tilt_rel": {
+       "Government of Quebec": -0.17,
+       "The three multi-parent families in the case": 0.17
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec Court of Appeal hears arguments on number of parents a child can have",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-court-of-appeal-hears-arguments-on-number-of-parents-a-child-can-have/",
+     "angle": "Cite la position du gouvernement selon laquelle le Code civil limite les familles à un ou deux parents.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/REL3ZTDFCDPFBGXXP76EB4AKZA.jpg?auth=1073cc5ef56371c015bb3cc3b2d1c122c5682eec6ec4e891c4f6e69e30877d7e&smart=true&width=1400&height=959",
+     "image_credit": "Graham Hughes",
+     "coverage": {
+      "kind": "news",
+      "lead": "Court of Appeal arguments on number of parents",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Quebec Court of Appeal began hearing arguments on multi-parent families.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 26,
+      "left_out": [
+       "Superior Court previously recognized multi-parent families.",
+       "Provincial government is challenging the Superior Court's recognition of multi-parent families.",
+       "Judge Garin concluded in April 2025 that the two-name birth certificate limit was discriminatory and unconstitutional.",
+       "The case involved three distinct multi-parent family situations combined for legal proceedings.",
+       "The three cases included a trouple, a surrogate arrangement, and a lesbian couple with a gay friend.",
+       "Lawyer Luc-Vincent Gendron represents the Quebec attorney general.",
+       "Gendron argued new partners cannot establish a legal parent-child relationship even if acting as parents.",
+       "Gendron criticized the trial judge for lacking legal basis or prior decisions to justify the change.",
+       "Gendron questioned where courts would set the limit on number of parents.",
+       "Gendron argued no disadvantage was identified from not having a three-parent legal relationship.",
+       "Simon Jolin-Barrette said when announcing the appeal that Quebec will remain two parents.",
+       "Jolin-Barrette argued multi-parent families could have significant consequences on the child.",
+       "Jolin-Barrette noted adult children have a legal obligation to care for parents.",
+       "Lawyer Christophe Savoie represents the three multi-parent families.",
+       "Savoie argued multi-parent structure differs from blended family due to pre-birth parenting plan.",
+       "Savoie argued discrimination is similar to marital status discrimination under the Charter.",
+       "Savoie argued non-recognition causes psychological and identity-related harm.",
+       "Savoie argued non-recognition perpetuates stereotypes and tells a child their family is less valuable.",
+       "Lawyer Laura Cardenas argued for Association des juristes progressistes.",
+       "Cardenas argued the legal definition of family has changed many times before.",
+       "Cardenas said family models evolve over time and the legal framework should adapt.",
+       "Hearings will continue on Wednesday in Montreal.",
+       "Ontario, BC, Saskatchewan, and Newfoundland recognize multi-parent families.",
+       "The issue has never been debated before the Supreme Court."
+      ],
+      "tilt": {
+       "Government of Quebec": 0.52,
+       "The three multi-parent families in the case": -0.5
+      },
+      "tilt_rel": {
+       "Government of Quebec": 0.5,
+       "The three multi-parent families in the case": -0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Quebec court of appeals hears arguments on the number of parents a child can have",
+     "link": "https://www.thestar.com/news/canada/quebec/quebec-court-of-appeals-hears-arguments-on-the-number-of-parents-a-child-can-have/article_88aff145-465c-5db1-91b4-569285106d1b.html",
+     "angle": "Bref résumé de la procédure judiciaire.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Court of appeals arguments on number of parents",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Quebec Court of Appeal began hearing arguments on multi-parent families.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 26,
+      "left_out": [
+       "Quebec Civil Code stipulates a family consists of one or two parents.",
+       "Superior Court previously recognized multi-parent families.",
+       "Provincial government is challenging the Superior Court's recognition of multi-parent families.",
+       "Judge Garin concluded in April 2025 that the two-name birth certificate limit was discriminatory and unconstitutional.",
+       "The case involved three distinct multi-parent family situations combined for legal proceedings.",
+       "The three cases included a trouple, a surrogate arrangement, and a lesbian couple with a gay friend.",
+       "Lawyer Luc-Vincent Gendron represents the Quebec attorney general.",
+       "Gendron argued new partners cannot establish a legal parent-child relationship even if acting as parents.",
+       "Gendron criticized the trial judge for lacking legal basis or prior decisions to justify the change.",
+       "Gendron questioned where courts would set the limit on number of parents.",
+       "Gendron argued no disadvantage was identified from not having a three-parent legal relationship.",
+       "Simon Jolin-Barrette said when announcing the appeal that Quebec will remain two parents.",
+       "Jolin-Barrette argued multi-parent families could have significant consequences on the child.",
+       "Jolin-Barrette noted adult children have a legal obligation to care for parents.",
+       "Lawyer Christophe Savoie represents the three multi-parent families.",
+       "Savoie argued multi-parent structure differs from blended family due to pre-birth parenting plan.",
+       "Savoie argued discrimination is similar to marital status discrimination under the Charter.",
+       "Savoie argued non-recognition causes psychological and identity-related harm.",
+       "Savoie argued non-recognition perpetuates stereotypes and tells a child their family is less valuable.",
+       "Lawyer Laura Cardenas argued for Association des juristes progressistes.",
+       "Cardenas argued the legal definition of family has changed many times before.",
+       "Cardenas said family models evolve over time and the legal framework should adapt.",
+       "Hearings will continue on Wednesday in Montreal.",
+       "Ontario, BC, Saskatchewan, and Newfoundland recognize multi-parent families.",
+       "The issue has never been debated before the Supreme Court."
+      ],
+      "tilt": {
+       "Government of Quebec": 0,
+       "The three multi-parent families in the case": 0
+      },
+      "tilt_rel": {
+       "Government of Quebec": -0.17,
+       "The three multi-parent families in the case": 0.17
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La Cour d’appel entend le débat sur le nombre de parents qu’un enfant peut avoir",
+     "link": "https://ici.radio-canada.ca/article/info/2305830/cour-appel-pluriparente-nombre-parents-enfant-quebec",
+     "angle": "La couverture en français confirme l'opposition du Québec au concept de pluriparenté.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cour-dappel-du-quebec-justice-edifice-ernest-cormier-6.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Court of Appeal arguments on number of parents",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Luc-Vincent Gendron",
+        "primary": true,
+        "side": 1,
+        "role": "lawyer for Quebec attorney general",
+        "stake": "party"
+       },
+       {
+        "name": "Simon Jolin-Barrette",
+        "primary": true,
+        "side": 1,
+        "role": "former Quebec justice minister",
+        "stake": "party"
+       },
+       {
+        "name": "Christophe Savoie",
+        "primary": true,
+        "side": 2,
+        "role": "lawyer for multi-parent families",
+        "stake": "party"
+       },
+       {
+        "name": "Laura Cardenas",
+        "primary": true,
+        "side": 2,
+        "role": "lawyer for Association des juristes progressistes",
+        "stake": "party"
+       },
+       {
+        "name": "Judge Andres C. Garin",
+        "primary": true,
+        "side": 0,
+        "role": "Superior Court judge",
+        "stake": "authority"
+       },
+       {
+        "name": "Judge Manon Savard",
+        "primary": true,
+        "side": 0,
+        "role": "presiding appeal judge",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Quebec government",
+       "Multi-parent families"
+      ],
+      "lead_with": "Quebec Court of Appeal began hearing arguments on multi-parent families.",
+      "lead_agree": 3,
+      "lead_of": 3,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Government of Quebec": 0,
+       "The three multi-parent families in the case": 0
+      },
+      "tilt_rel": {
+       "Government of Quebec": -0.17,
+       "The three multi-parent families in the case": 0.17
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Luc-Vincent Gendron",
+      "role": "lawyer for Quebec attorney general",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Simon Jolin-Barrette",
+      "role": "former Quebec justice minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Christophe Savoie",
+      "role": "lawyer for multi-parent families",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Laura Cardenas",
+      "role": "lawyer for Association des juristes progressistes",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Judge Andres C. Garin",
+      "role": "Superior Court judge",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Judge Manon Savard",
+      "role": "presiding appeal judge",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 4
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Quebec Court of Appeal began hearing arguments on multi-parent families.",
+     "lead_agree": 4,
+     "lead_of": 4,
+     "shared": 26,
+     "left_out": [
+      "Judge Garin concluded in April 2025 that the two-name birth certificate limit was discriminatory and unconstitutional.",
+      "The case involved three distinct multi-parent family situations combined for legal proceedings.",
+      "The three cases included a trouple, a surrogate arrangement, and a lesbian couple with a gay friend.",
+      "Lawyer Luc-Vincent Gendron represents the Quebec attorney general.",
+      "Gendron argued new partners cannot establish a legal parent-child relationship even if acting as parents.",
+      "Gendron criticized the trial judge for lacking legal basis or prior decisions to justify the change.",
+      "Gendron questioned where courts would set the limit on number of parents.",
+      "Gendron argued no disadvantage was identified from not having a three-parent legal relationship.",
+      "Simon Jolin-Barrette said when announcing the appeal that Quebec will remain two parents.",
+      "Jolin-Barrette argued multi-parent families could have significant consequences on the child.",
+      "Jolin-Barrette noted adult children have a legal obligation to care for parents.",
+      "Lawyer Christophe Savoie represents the three multi-parent families.",
+      "Savoie argued multi-parent structure differs from blended family due to pre-birth parenting plan.",
+      "Savoie argued discrimination is similar to marital status discrimination under the Charter.",
+      "Savoie argued non-recognition causes psychological and identity-related harm.",
+      "Savoie argued non-recognition perpetuates stereotypes and tells a child their family is less valuable.",
+      "Lawyer Laura Cardenas argued for Association des juristes progressistes.",
+      "Cardenas argued the legal definition of family has changed many times before.",
+      "Cardenas said family models evolve over time and the legal framework should adapt.",
+      "Hearings will continue on Wednesday in Montreal.",
+      "Ontario, BC, Saskatchewan, and Newfoundland recognize multi-parent families.",
+      "The issue has never been debated before the Supreme Court."
+     ],
+     "tilt": {
+      "Government of Quebec": 0.52,
+      "The three multi-parent families in the case": -0.5
+     },
+     "tilt_rel": {
+      "Government of Quebec": 0.38,
+      "The three multi-parent families in the case": -0.38
+     }
+    },
+    "only": [
+     {
+      "fact": "Judge Garin's decision invalidated 44 articles of the Civil Code and gave 12 months to comply.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The appeal was heard before a bench of three judges presided over by Manon Savard.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Quebec government",
+     "Multi-parent families"
+    ],
+    "field_tilt": {
+     "Government of Quebec": 0.13,
+     "The three multi-parent families in the case": -0.12
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Logement",
+   "headline": "Le taux d’inoccupation atteint 5 % à Montréal",
+   "summary": "Le taux d’inoccupation des logements atteignait 5 % à Montréal, un sommet en 30 ans, alors que la SCHL attribue le ralentissement de la demande au ralentissement démographique. La Montreal Gazette ajoute que la plupart des logements vacants sont dispendieux.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Logement : un taux d’inoccupation de 5 % à Montréal, un sommet en 30 ans",
+     "link": "https://ici.radio-canada.ca/article/info/2305881/taux-inoccupation-logement-montreal-sommet-30-ans",
+     "angle": "Donne le taux d’inoccupation montréalais et l’explication de la demande offer par la SCHL.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/images-generiques-de-logements-a-louer-a-montreal-crise-logement-itinerance-a-louer-logement-vides-etc-sur-la-photo-photo-prise-a-montreal-quebec-le-26-juin-2026-20260626-photo-ivanoh-demersradi-15214.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Montreal vacancy rate hits 30-year high of 5%.",
+      "claims": [
+       "Tenants may have caught a break in 2026.",
+       "Construction could slow due to costs and financing difficulties.",
+       "A housing shortage could reappear if construction slows too much."
+      ],
+      "loaded": [
+       "Bonne nouvelle",
+       "Le hic"
+      ],
+      "sources": [
+       {
+        "name": "SCHL",
+        "primary": true,
+        "side": 0,
+        "role": "federal housing agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Francis Cortellino",
+        "primary": true,
+        "side": 0,
+        "role": "SCHL real estate market economist",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "5% is a 30-year high for Montreal vacancy rate.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebec’s vacancy rate is up, but most empty units are on the pricey side",
+     "link": "https://montrealgazette.com/news/cmhc-quebec-housing-vacancy-rates-affordability-frapru-rclalq/",
+     "angle": "Mitige le portrait en soulignant que les logements vacants sont surtout dispendieux.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/0704-city-frapru-6162_304078500.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Vacancy rate up but empty units are pricey.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Most vacant units are expensive.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "SCHL",
+      "role": "federal housing agency",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Francis Cortellino",
+      "role": "SCHL real estate market economist",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "5% is a 30-year high for Montreal vacancy rate.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "lead": "Most vacant units are expensive.",
+      "outlets": [
+       "Montreal Gazette"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "5% is a 30-year high for Montreal vacancy rate.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Montreal housing vacancy rate reached 5%.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "5% is a 30-year high for Montreal vacancy rate.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "SCHL attributes slowdown in demand to demographic slowdown.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Fewer international students and temporary workers in Montreal.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "20,000 new rental apartments added in Greater Montreal last year.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "About 31,000 rental units under construction in Greater Montreal.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "National vacancy rate is 4.2%, highest since 1997.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Montreal average rent is $1,391, up 3.4%.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "National average two-bedroom rent is $1,596, growth slowed to 2.8%.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Market relaxation expected to continue in 2027.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Affordable rentals remain rare for low-income households.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "New units are often higher-end and more expensive.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Construction could slow due to high costs and financing difficulties.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   }
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des documents révèlent un coût de 1,26 G$ pour 336 mines abandonnées",
+   "summary": "Des documents obtenus par CBC News révèlent que le coût estimé de la réhabilitation de 336 sites miniers abandonnés à travers le Québec s'élève à 1,26 billion de dollars. Les groupes environnementaux et les dirigeants des Premières Nations disent que la province doit en faire plus pour réparer son héritage toxique et veiller à ce que les communautés ne supportent pas la majeure partie du fardeau de projets futurs.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Benjamin Shingler",
+     "title": "Quebec's $1.26B toxic legacy: Documents reveal toll, price tag of 336 abandoned mines",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-abandoned-mines-9.7441876?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/af47512b-b28e-4b76-bbc5-b91134621754,1796055690974/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5184%2C2916%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le ministère de la Justice a caché un retard informatique",
+   "summary": "Radio-Canada dit que le ministère de la Justice du Québec a caché le retard de son projet informatique. Le virage numérique, qui coûtera au moins 500 millions $, soulève des inquiétudes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le ministère de la Justice du Québec a caché le retard de son projet informatique",
+     "link": "https://ici.radio-canada.ca/article/info/2305965/projet-informatique-lexius-justice-quebec",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/photo-radio-canada-ivanoh-demers-logo-justice-devant-le-palais-de-justice-de-montreal-pour-image-generiques-de-problemes-avec-le-systeme-de-justice-au-quebec-photo-prise-au-coin-des-rues-saint-laurent-28923.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Une consultante craint le pire sur les seuils en immigration",
+   "summary": "Les nouveaux seuils en immigration du gouvernement du Québec pour 2027 seront annoncés cette semaine. Radio-Canada rapporte qu’une consultante craint le pire.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Seuils en immigration : une consultante craint le pire",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/ca-vaut-le-retour/segments/rattrapage/2550646/vers-nouvelles-cibles-en-immigration-au-quebec",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/celine-gelinas-agence-placement-developpement-internationale-immigration.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Québec ajoute 22,5 M$ à l’aide alimentaire",
+   "summary": "Québec ajoute 22,5 millions $ pour appuyer les organismes d’aide alimentaire. Radio-Canada dit que cette bonification financière a été saluée en Outaouais.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une bonification financière de Québec à l’aide alimentaire saluée en Outaouais",
+     "link": "https://ici.radio-canada.ca/article/info/2305706/aide-alimentaire-scolaire-bonification",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-mercier-banque-alimentaire-lievre.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Québec prolonge les subventions pour véhicules électriques neufs",
+   "summary": "Le programme de Québec de subventions à l’achat de véhicules électriques neufs sera prolongé, alors que l’aide gouvernementale devait se terminer à la fin de l’année. Le chef conservateur Éric Duhaime s’oppose au retour de ces subventions.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Québec prolongera son programme de subventions à l’achat de véhicules électriques neufs",
+     "link": "https://ici.radio-canada.ca/article/info/2305822/subventions-vehicules-electriques-roulez-vert",
+     "angle": "Confirme la prolongation du programme québécois et la fin prévue de l’aide.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/la-fin-pour-les-subventions-gouvernementales-pour-les-vehicules-electriques-au-quebec-d-ici-2027-95032.jpeg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Quebec prolongs Roulez vert EV subsidy program",
+      "claims": [],
+      "loaded": [
+       "Un programme qui change souvent"
+      ],
+      "sources": [
+       {
+        "name": "Radio-Canada",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet confirming report",
+        "stake": "other"
+       },
+       {
+        "name": "Médias de Québecor",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet with original report",
+        "stake": "other"
+       },
+       {
+        "name": "Nicolas Marceau",
+        "primary": true,
+        "side": 1,
+        "role": "Finance Minister",
+        "stake": "party"
+       },
+       {
+        "name": "St-Pierre Plamondon",
+        "primary": true,
+        "side": 1,
+        "role": "Premier",
+        "stake": "party"
+       },
+       {
+        "name": "PQ financial framework",
+        "primary": true,
+        "side": 1,
+        "role": "party budget document",
+        "stake": "party"
+       },
+       {
+        "name": "Mathieu Gohier",
+        "primary": false,
+        "side": 0,
+        "role": "Radio-Canada reporter",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Quebec government (Parti Québécois)"
+      ],
+      "lead_with": "Quebec's EV purchase subsidy program (Roulez vert) will be extended beyond its planned end date.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Parti Québécois": 0.46,
+       "Conservative Party of Canada": -0.5
+      },
+      "tilt_rel": {
+       "Parti Québécois": 1.5,
+       "Conservative Party of Canada": -1.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Conservatives oppose subsidies for electric vehicle purchases",
+     "link": "https://www.ctvnews.ca/montreal/article/conservatives-oppose-subsidies-for-electric-vehicle-purchases/",
+     "angle": "Rapporte l’opposition du chef conservateur Éric Duhaime.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/MWYJSGQHABQ4PV75QOHOROBARM.jpg?auth=73cf5f75ee9694a6d7cc3a2ae06fcc4cfc9f45961979a7db8375e3c13f9da82f&smart=true&width=1400&height=974",
+     "image_credit": "Jacques Boissinot",
+     "coverage": {
+      "kind": "news",
+      "lead": "Conservative opposition to EV subsidy return",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Éric Duhaime",
+        "primary": true,
+        "side": 2,
+        "role": "Conservative leader",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Conservative opposition"
+      ],
+      "lead_with": "Conservative leader Éric Duhaime opposes the return of EV subsidies.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Parti Québécois": -1.04,
+       "Conservative Party of Canada": 1.0
+      },
+      "tilt_rel": {
+       "Parti Québécois": -1.5,
+       "Conservative Party of Canada": 1.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Médias de Québecor",
+      "role": "news outlet with original report",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Nicolas Marceau",
+      "role": "Finance Minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "St-Pierre Plamondon",
+      "role": "Premier",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "PQ financial framework",
+      "role": "party budget document",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Mathieu Gohier",
+      "role": "Radio-Canada reporter",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Éric Duhaime",
+      "role": "Conservative leader",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Quebec's EV purchase subsidy program (Roulez vert) will be extended beyond its planned end date.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "lead": "Conservative leader Éric Duhaime opposes the return of EV subsidies.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Quebec's EV purchase subsidy program (Roulez vert) will be extended beyond its planned end date.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": [],
+     "tilt": {
+      "Parti Québécois": 0.46,
+      "Conservative Party of Canada": -0.5
+     },
+     "tilt_rel": {
+      "Parti Québécois": 0.75,
+      "Conservative Party of Canada": -0.75
+     }
+    },
+    "only": [
+     {
+      "fact": "The subsidy was originally supposed to end at the end of 2026.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Conservative leader Éric Duhaime opposes the return of EV subsidies.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The program was suspended for two months in 2025 due to lack of funds.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Extension will be announced in Thursday's economic update by Finance Minister Nicolas Marceau.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Extension is a PQ election promise made before the Aug. 12 campaign launch.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Only EVs with MSRP under $50,000 will be eligible for the subsidy.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "EVs under $40,000 MSRP qualify for a $3,000 subsidy; $40,000–$50,000 get $2,000.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hybrid vehicles qualify for half the EV subsidy amounts ($1,500 and $1,000).",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Program extended two years; subsidies halved from Jan. 1, 2029.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Roulez vert terms have changed multiple times in recent years.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Federal government offers $5,000 for 100% electric and $2,500 for hybrid.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Premier St-Pierre Plamondon confirmed a one-year gas tax cut by mid-January.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Gas tax cut expected to cost $350M in 2025-26 and $350M in 2026-27.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Program was paused by the former CAQ government, relaunched under Éric Girard's budget.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Quebec government (Parti Québécois)",
+     "Conservative opposition"
+    ],
+    "field_tilt": {
+     "Parti Québécois": -0.29,
+     "Conservative Party of Canada": 0.25
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "PSPP veut faire fonctionner l’entente de Churchill Falls",
+   "summary": "Paul St-Pierre Plamondon dit vouloir faire fonctionner l’entente de Churchill Falls. Le chef du Parti québécois prévoit même se rendre à Terre-Neuve en janvier.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Rencontre avec le PM de Terre-Neuve : PSPP veut « faire fonctionner » Churchill Falls",
+     "link": "https://www.journaldequebec.com/2026/12/08/rencontre-avec-le-pm-de-terre-neuve--pspp-veut--faire-fonctionner--churchill-falls",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/CONSEIL_DE_LA_FEDERATION_TORONTO_ARRIVEES_MINISTRES_CQ2616VR_frame_17412_3_413d942a-6f19-4cf1-bd51-edff6ead996d_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1920&h=1080&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "SAQ a versé 8,3 M$ en bonis aux dirigeants alors que les profits chutaient",
+   "summary": "La Canadian Taxpayers Federation affirme que la SAQ a versé 8,3 millions de dollars en bonis à ses dirigeants et à ses employés non syndiqués au cours de la dernière année, et ce, même alors que les profits diminuaient. La CTF a fait cette découverte au moyen de dossiers obtenus par accès à l'information.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Alyssiarubertucci",
+     "title": "SAQ boosts bonuses for executives as profits fall: Canadian Taxpayers Federation",
+     "link": "https://montreal.citynews.ca/2026/12/08/saq-boosts-bonuses-executives-canadian-taxpayers-federation/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Une étude de McGill relie la prise de congé de paternité aux collègues",
+   "summary": "Des chercheurs de McGill University ont constaté que les pères sont plus enclins à prendre un congé de paternité si un collègue l'a fait avant eux. L'étude pointe le Quebec Parental Leave Insurance Plan, mis en place en 2006, qui a commencé à offrir un congé au deuxième parent et aurait entraîné une hausse des congés de paternité au Québec.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "McGill study finds fathers more likely to take parental leave if a colleague does before",
+     "link": "https://montreal.citynews.ca/2026/12/08/mcgill-study-fathers-parental-leave/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Les accouchements déclenchés atteignent un sommet au Québec",
+   "summary": "Les déclenchements d’accouchements atteignent un sommet au Québec. Radio-Canada précise que cette hausse survient malgré la baisse des naissances.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les accouchements déclenchés atteignent un sommet au Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2305886/taux-declenchement-accouchement",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/accouchement-maternite-bebe-naissance.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Le Québec accorde trois semaines de vacances pour tous",
+   "summary": "Au Canada, seule la Saskatchewan accorde trois semaines de vacances par année de travail en continu. Radio-Canada cite la phrase « Y’a un boutte à toute! » dans son article sur le sujet.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "3 semaines de vacances pour tous au Québec : « Y’a un boutte à toute! »",
+     "link": "https://ici.radio-canada.ca/article/info/2305589/trois-semaines-vacances-promesse-pspp-saskatchewan",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paul-st-pierre-plamondon-discours-ouverture.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

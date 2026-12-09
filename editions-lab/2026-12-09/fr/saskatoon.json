@@ -1,0 +1,107 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "saskatoon",
+ "name": "Saskatoon & Northern Saskatchewan",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Saskatoon hésite entre des options coûteuses pour la vieillissante George Ward Pool",
+   "summary": "La mairie de Saskatoon dit que la George Ward Pool, qui a 61 ans, arrive en fin de vie. Un remplacement complet coûterait 15 millions de dollars, alors que le maintien en fonction de la piscine pendant cinq ans de plus pourrait coûter jusqu'à 3,85 millions de dollars.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Phil Tank",
+     "title": "Repair or replace: Saskatoon faces dilemma over aged George Ward Pool",
+     "link": "https://www.cbc.ca/news/canada/saskatoon/pool-outdoor-swimming-recreation-facility-lessons-neighbourhood-city-hall-9.7450373?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a098ac69-8cb2-4d4e-b083-bc570ee541c3,1796591974382/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de North Battleford approuve une hausse de 3,49 % des taxes foncières",
+   "summary": "Le conseil municipal de North Battleford a adopté à l'unanimité son budget pour 2027, qui comprend une hausse de 3,49 % des taxes foncières.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Emma Stuart-Kiss",
+     "title": "North Battleford city council approves 3.49 per cent property tax increase",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/north-battleford-budget-2027-9.7453630?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/4af427ed-3a5d-43d8-a9e4-7a57ae8e4def,1796776229796/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C584%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La criminalité contre les biens baisse à North Battleford, RCMP disent qu'il reste du travail",
+   "summary": "North Battleford a enregistré une baisse de 19 % de la criminalité contre les biens, mais une hausse de 11 % des infractions contre les personnes au troisième trimestre, selon RCMP.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Angela Brown",
+     "title": "Property crime down in North Battleford, but more work to do, say RCMP",
+     "link": "https://www.sasktoday.ca/battlefords-today/battlefords-news/property-crime-down-in-north-battleford-but-more-work-to-do-say-rcmp-13108198",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/police/ryan-how-nov-25-2025-edit-1.jpg;w=960",
+     "image_credit": "Angela Brown / SaskToday.ca"
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Melfort approuve un budget en capital de 5,9 M$ et une hausse fiscale de 4,86 %",
+   "summary": "Melfort a approuvé un budget en capital de 5,9 millions de dollars visant la mise à niveau des infrastructures, la planification de la croissance et l'entretien d'installations communautaires essentielles, ainsi qu'une hausse de 4,86 % des recettes fiscales foncières.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Nicole Goldsworthy, Local Journalism Initiative Reporter, SaskToday",
+     "title": "Melfort approves $5.9M capital budget, 4.86% property tax revenue hike",
+     "link": "https://www.sasktoday.ca/north/local-news/melfort-approves-59m-capital-budget-486-property-tax-revenue-hike-13100116",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/melfort-city-hall-2.jpg;w=960",
+     "image_credit": "Nicole Goldsworthy / SaskToday / Local Journalism Initiative"
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  }
+ ]
+}

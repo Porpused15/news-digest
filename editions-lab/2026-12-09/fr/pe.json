@@ -1,0 +1,163 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "pe",
+ "name": "Prince Edward Island",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Logement",
+   "headline": "L'î.P.-E. connaît une légère hausse des taux de vacance locative",
+   "summary": "De nouvelles données de la Canada Mortgage and Housing Corporation (Société canadienne d'hypothèques et de logement) indiquent qu'il pourrait devenir un peu plus facile de trouver un logement à loyer à l'Île-du-Prince-Édouard, les taux de vacance des logements locatifs augmentant légèrement. Mais cela ne signifie pas que les loyers sont en train de baisser.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lucas McInnis",
+     "title": "It may be getting easier to find a rental in P.E.I., but that doesn't mean it costs less",
+     "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-housing-rental-market-eased-costs-9.7453269?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f52a7ef7-0b31-4b06-a189-70ca60874e86,1796764730057/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "La pomme de terre injecte 2 milliards $ dans l’économie de l’Î.-P.-É.",
+   "summary": "Une étude révèle que la pomme de terre contribue pour 2 milliards $ à l’économie de l’Île-du-Prince-Édouard.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La pomme de terre : un moteur de 2 milliards $ à l’Î.-P.-É.",
+     "link": "https://ici.radio-canada.ca/article/info/2305825/retombee-economique-patate-ipe",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/patates-ipe-pommes-de-terre-patate-agriculture.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "L'association des professeurs de l'UPEI craint des coupures nuisibles",
+   "summary": "L'UPEI Faculty Association met en garde contre des classes plus encombrées, des cours annulés et moins d'occasions de recherche, affirmant que l'université effectue des coupes.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lucas McInnis",
+     "title": "UPEI faculty says university is making cuts that will hurt students",
+     "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-upei-faculty-association-budget-9.7453394?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/827a7307-e25c-4245-a46b-a435ef82e0ae,1796768839701/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "L'Î.-P.-É. explore des moyens d'acheter directement l'électricité du parc",
+   "summary": "Le gouvernement de l'Île-du-Prince-Édouard étudie des moyens d'acheter directement de l'électricité au plus grand parc éolien de la province, dont l'électricité est vendue en majeure partie hors de l'île.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Thinh Nguyen",
+     "title": "Most power from P.E.I.’s largest wind farm goes off-Island. Province exploring ways to buy direct",
+     "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-looking-options-buy-power-from-west-cape-wind-farm-9.7452672?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/2d586d11-bc9f-478d-98a0-baad01c8d15c,1796749139686/full/max/0/default.jpg?im=Crop%2Crect%3D%2830%2C67%2C924%2C519%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Un rapport met en lumière plusieurs lacunes au service d’incendie de Charlottetown",
+   "summary": "Un rapport met en lumière plusieurs lacunes au service d’incendie de Charlottetown. Le président du syndicat des pompiers réclame depuis longtemps une augmentation des effectifs à temps plein.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Service d’incendie à Charlottetown : un rapport met en lumière plusieurs lacunes",
+     "link": "https://ici.radio-canada.ca/article/info/2305866/rapport-service-incendie-charlottetown-manque-lacunes",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/camion-pompier-charlottetown-ipe.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "L'Î.-P.-É. se demande comment retenir les infirmières formées localement",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "author": "",
+     "title": "What does it take to keep locally trained nurses in P.E.I.?",
+     "link": "https://theguardian.ca/news/what-would-it-take-to-keep-locally-trained-nurses-in-pei/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://theguardian.ca/wp-content/uploads/sites/4/2026/11/1124-gd-nursing-story-2-_306477363.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Le gouvernement de l'Î.-P.-É. « déçu » par d'autres retards du traversier",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "author": "",
+     "title": "P.E.I. government ‘disappointed’ by further Wood Islands ferry delays",
+     "link": "https://theguardian.ca/news/pei-minister-disappointed-by-wood-islands-ferry-delays/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://theguardian.ca/wp-content/uploads/sites/4/2026/12/1204-gd-ferry-delays-1_306634491.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Borden-Carleton, Î.-P.-É., s'apprête à accueillir un nouveau camion",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "author": "",
+     "title": "Borden-Carleton, P.E.I., set to welcome new fire truck",
+     "link": "https://theguardian.ca/summerside/borden-carleton-pei-new-fire-truck/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://theguardian.ca/wp-content/uploads/sites/4/2026/12/1217-jp-borden-fire-truck_306635465.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

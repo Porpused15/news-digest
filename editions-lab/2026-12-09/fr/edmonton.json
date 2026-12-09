@@ -1,0 +1,881 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "edmonton",
+ "name": "Edmonton & Northern Alberta",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Le renvoi en motel d'un patient d'un hôpital d'Edmonton jugé abusif",
+   "summary": "Un rapport de Protection for Persons in Care a conclu que le renvoi en motel d'un patient d'un hôpital d'Edmonton constituait de la maltraitance. La décision est détaillée dans un rapport obtenu par CBC News et publié plus de deux ans après l'incident.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Julia Wong",
+     "title": "Government director concludes Edmonton hospital patient’s discharge to motel was abusive",
+     "link": "https://www.cbc.ca/news/canada/edmonton/edmonton-hospital-patient-suffered-abuse-discharge-ordeal-9.7451740?cmp=rss",
+     "angle": "Détaille la chronologie et la façon dont CBC News a obtenu le rapport",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d963f43e-c3d8-46f1-8f69-69ae62ad6edd,1796703346236/full/max/0/default.jpg?im=Crop%2Crect%3D%28216%2C1%2C878%2C493%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Government director concludes discharge to motel was abusive.",
+      "claims": [
+       "A July 2024 investigation determined the family's allegation was unfounded.",
+       "Newton disagreed with the July 2024 investigation's conclusion."
+      ],
+      "loaded": [
+       "public uproar",
+       "terrible situation"
+      ],
+      "sources": [
+       {
+        "name": "Connie Newton",
+        "primary": true,
+        "side": 1,
+        "role": "director of Protection for Persons in Care",
+        "stake": "authority"
+       },
+       {
+        "name": "Jeela Manniapik",
+        "primary": true,
+        "side": 2,
+        "role": "Canniff's stepdaughter",
+        "stake": "party"
+       },
+       {
+        "name": "Blair Canniff",
+        "primary": true,
+        "side": 2,
+        "role": "deceased patient",
+        "stake": "affected"
+       },
+       {
+        "name": "Protection for Persons in Care",
+        "primary": true,
+        "side": 1,
+        "role": "Alberta government oversight body",
+        "stake": "authority"
+       },
+       {
+        "name": "July 2024 investigation",
+        "primary": true,
+        "side": 1,
+        "role": "government investigation",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Alberta government health authorities",
+       "Canniff family"
+      ],
+      "lead_with": "A Protection for Persons in Care report found Canniff's discharge to a motel was abusive.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Alberta": -0.64,
+       "Canniff family": 0.5
+      },
+      "tilt_rel": {
+       "Government of Alberta": 1.5,
+       "Canniff family": -1.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Patient transféré contre son gré dans un motel : un rapport conclut à de la maltraitance",
+     "link": "https://ici.radio-canada.ca/article/info/2305826/mauvais-traitement-handicap-systeme-sante-provincial",
+     "angle": "Reportage en français sur les mêmes conclusions",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/blair-canniff.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Patient transferred against his will; report finds abuse.",
+      "claims": [
+       "Canniff was transferred against his will from Royal Alexandra Hospital to a motel.",
+       "A July 2024 investigation concluded the family's allegations were unfounded.",
+       "The new report dismissed that conclusion, finding serious emotional harm and abuse."
+      ],
+      "loaded": [
+       "tollé",
+       "balayée d'un revers de la main",
+       "maltraitance"
+      ],
+      "sources": [
+       {
+        "name": "Connie Newton",
+        "primary": true,
+        "side": 1,
+        "role": "director of Protection for Persons in Care",
+        "stake": "authority"
+       },
+       {
+        "name": "Jeela Manniapik",
+        "primary": true,
+        "side": 2,
+        "role": "Canniff's stepdaughter",
+        "stake": "party"
+       },
+       {
+        "name": "Protection for Persons in Care",
+        "primary": true,
+        "side": 1,
+        "role": "Alberta government oversight body",
+        "stake": "authority"
+       },
+       {
+        "name": "Alberta ministry of Independent Living and Social Services",
+        "primary": true,
+        "side": 1,
+        "role": "provincial government ministry",
+        "stake": "party"
+       },
+       {
+        "name": "Nathan Neudorf",
+        "primary": true,
+        "side": 1,
+        "role": "ministry minister",
+        "stake": "party"
+       },
+       {
+        "name": "July 2024 investigation",
+        "primary": true,
+        "side": 1,
+        "role": "government investigation",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Alberta government health authorities",
+       "Canniff family"
+      ],
+      "lead_with": "A Protection for Persons in Care report found Canniff's discharge to a motel was abusive.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Alberta": -2.14,
+       "Canniff family": 2.0
+      },
+      "tilt_rel": {
+       "Government of Alberta": -1.5,
+       "Canniff family": 1.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Connie Newton",
+      "role": "director of Protection for Persons in Care",
+      "stake": "authority",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Jeela Manniapik",
+      "role": "Canniff's stepdaughter",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Protection for Persons in Care",
+      "role": "Alberta government oversight body",
+      "stake": "authority",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "July 2024 investigation",
+      "role": "government investigation",
+      "stake": "authority",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Blair Canniff",
+      "role": "deceased patient",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Alberta ministry of Independent Living and Social Services",
+      "role": "provincial government ministry",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "A Protection for Persons in Care report found Canniff's discharge to a motel was abusive.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 30,
+     "left_out": [
+      "Canniff was in a wheelchair and paralyzed on his left side after a stroke.",
+      "Canniff was a patient at the Royal Alexandra Hospital in Edmonton.",
+      "Canniff was expecting to be sent to a long-term care home.",
+      "Canniff was placed in a non-accessible room at a Travelodge in Leduc.",
+      "Canniff was unable to use the toilet and was fed fast food.",
+      "Connie Newton is the director of Alberta's Protection for Persons in Care.",
+      "Newton found serious emotional harm occurred from staff failing to assess Canniff's needs.",
+      "The motel was not equipped to meet Canniff's health care needs.",
+      "Contentment Social Services was an unregulated, unvetted assisted living organization.",
+      "Canniff was re-admitted to hospital days after his discharge to the motel.",
+      "Canniff's story prompted several government investigations and a police investigation.",
+      "A Contentment Social Services worker received a jail sentence for defrauding a different client.",
+      "Canniff's family filed an abuse claim with Protection for Persons in Care in March 2024.",
+      "Canniff died in September 2024 from complications from a stroke.",
+      "A July 2024 investigation determined the family's allegation was unfounded.",
+      "Newton disagreed with the July 2024 investigation's conclusion.",
+      "Canniff's treatment meets the definition of abuse under the Protection for Persons in Care Act.",
+      "Staff did not check if the Travelodge had the equipment Canniff needed.",
+      "Canniff's continued recollection of the incident showed emotional impact was more than transient.",
+      "Jeela Manniapik is Canniff's stepdaughter.",
+      "Manniapik said the decision is validating after a long denial.",
+      "Manniapik said she wishes Canniff could have seen the report before he died.",
+      "Canniff was taken to the motel in a taxi.",
+      "The motel room lacked a commode and urinal.",
+      "Canniff described the situation as terrible.",
+      "CBC News broke the story in March 2024.",
+      "Canniff felt like a piece of garbage and felt disregarded.",
+      "Newton wrote that Canniff felt isolated, anxious, upset and afraid."
+     ],
+     "tilt": {
+      "Government of Alberta": 9.36,
+      "Canniff family": -9.5
+     },
+     "tilt_rel": {
+      "Government of Alberta": 10.75,
+      "Canniff family": -10.75
+     }
+    },
+    "only": [
+     {
+      "fact": "The report was obtained by CBC News.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The decision could be appealed to an appeal panel or result in further investigation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Manniapik said she doesn't feel the healthcare system gets enough funding or attention.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The province stepped in to find new accommodations for all Contentment Social Services clients.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Canniff was a man in his sixties.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Canniff was transferred without his consent.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The Alberta health ministry said it removed unregulated organizations from its reference list.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The ministry said no vulnerable Albertan should be placed in an unsafe environment.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Recent amendments to the Protection for Persons in Care Act will strengthen oversight.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The ministry is led by Nathan Neudorf.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Canniff waited in the hospital for months to be moved to a care centre.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Canniff did not meet the criteria of several facilities.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Manniapik said she trusted Canniff would be taken care of despite her mother's concerns.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Other Contentment Social Services clients were moved from the Travelodge to a different hotel.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Alberta government health authorities",
+     "Canniff family"
+    ],
+    "field_tilt": {
+     "Canniff family": 1.25,
+     "Government of Alberta": -1.39
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "200 employés perdent leur emploi chez Waiward, à Edmonton",
+   "summary": "L'entreprise Waiward, à Edmonton, a congédié 200 employés. Elle devait près de 14 millions de dollars à ATB.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "200 employés perdent leur emploi chez Waiward, à Edmonton",
+     "link": "https://ici.radio-canada.ca/article/info/2305995/waiward-fermeture-licenciement-acier",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/waiward-fermeture-licenciement-acier-29965.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Le TELUS World of Science rouvrira le 23 janvier après les inondations",
+   "summary": "Le TELUS World of Science – Edmonton rouvrira le 23 janvier 2027, soit plus de six mois après sa fermeture en raison des dégâts causés par le severe orages survus en juillet.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Edmonton’s TELUS World of Science to reopen in January",
+     "link": "https://edmonton.citynews.ca/2026/12/08/edmontons-telus-world-of-science-to-reopen-in-january/",
+     "angle": "Explique les inondations de juillet qui ont forcé la fermeture",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Science centre reopening in January after flood closure.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "TELUS World of Science",
+        "primary": true,
+        "side": 0,
+        "role": "science centre",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "TELUS World of Science – Edmonton will reopen Jan. 23, 2027.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le TELUS World of Science rouvre ses portes le 23 janvier",
+     "link": "https://ici.radio-canada.ca/article/info/2305907/rouverture-centre-sciences-edmonton",
+     "angle": "Reportage en français sur la date de réouverture",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/telus-world-science-edmonton.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Reopening date, new exhibition, and renovated spaces.",
+      "claims": [],
+      "loaded": [
+       "grand soulagement",
+       "enfin"
+      ],
+      "sources": [
+       {
+        "name": "Constance Scarlett",
+        "primary": true,
+        "side": 0,
+        "role": "CEO of TELUS World of Science",
+        "stake": "other"
+       },
+       {
+        "name": "City of Edmonton",
+        "primary": true,
+        "side": 0,
+        "role": "municipal government",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "TELUS World of Science – Edmonton will reopen Jan. 23, 2027.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Alex Antoneshyn",
+     "title": "Telus World of Science to reopen in January",
+     "link": "https://www.ctvnews.ca/edmonton/article/telus-world-of-science-to-reopen-in-january/",
+     "angle": "Brève confirmation de la réouverture",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/HSCQLSIRZ5AINGWTIC2C6BJZHM.jpg?auth=06b4894d41c8b27d0b6d67caafdf62e37e6aa639df243a40f7338efe6f295103&smart=true&width=4655&height=2618",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Science centre to reopen in January.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "TELUS World of Science – Edmonton will reopen Jan. 23, 2027.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [
+       "Centre closed in July after flooding from severe thunderstorms."
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "TELUS World of Science",
+      "role": "science centre",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "name": "Constance Scarlett",
+      "role": "CEO of TELUS World of Science",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "City of Edmonton",
+      "role": "municipal government",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 3
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "TELUS World of Science – Edmonton will reopen Jan. 23, 2027.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 2,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Closure lasted more than six months.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "July severe thunderstorms damaged many parts of Edmonton.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Reopening will include a new temporary exhibition and documentary Sea Otters: A Wild Family Adventure.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "CEO Constance Scarlett says visitors often asked when they could return.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Returning visitors will find renovated spaces with new experiences.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Centre thanks City of Edmonton and partners for help with repairs.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Centre had promised to reopen in early 2027 during the closure.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Centre also closed in 2022 for renovations and expansion.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Une panne du service EPark gêne des usagers du stationnement à Edmonton",
+   "summary": "Une panne de service touche le système de paiement EPark d'Edmonton, certains conducteurs étant incapables de s'inscrire ou de payer par le site Web ou le code QR. La City of Edmonton a conseillé aux usagers d'essayer l'application HotSpot à la place.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Craig Ellingson",
+     "title": "EPark payment disruption affects some parking users",
+     "link": "https://www.ctvnews.ca/edmonton/article/epark-payment-disruption-affects-some-parking-users/",
+     "angle": "Rapporte la panne du point de vue des conducteurs",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/C7CRRE6YDRH47EE3U3FOLPLI7Y.png?auth=8633de143304ae82758f4eea454fc67ef9ab771752950508cc30edd110d38008&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "EPark payment disruption affecting Edmonton drivers",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "A service disruption is affecting Edmonton's EPark parking payment system.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Edmonton facing ePark service disruptions",
+     "link": "https://edmonton.citynews.ca/2026/12/08/edmonton-facing-epark-service-disruptions/",
+     "angle": "Comprend la déclaration de la ville sur les médias sociaux et le conseil de solution de rechange",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Edmonton facing ePark service disruptions",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "City of Edmonton",
+        "primary": true,
+        "side": 1,
+        "role": "municipal government",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "A service disruption is affecting Edmonton's EPark parking payment system.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "City of Edmonton",
+      "role": "municipal government",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "A service disruption is affecting Edmonton's EPark parking payment system.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "Some drivers unable to register or pay through website or QR code.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "City of Edmonton advised users to try the HotSpot app instead.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "City of Edmonton posted about the disruption on social media.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Payment for parking will be required when the issue is resolved.",
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Les plans pour l'ancien site du Royal Alberta Museum dévoilés mercredi",
+   "summary": "Le gouvernement de l'Alberta dit qu'il dévoilera les plans pour l'ancien site du Royal Alberta Museum, au centre d'Edmonton, mercredi à 9 h.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Karyn Mulcahy",
+     "title": "Future of old RAM site to be announced Wednesday",
+     "link": "https://www.ctvnews.ca/edmonton/article/future-of-old-ram-site-to-be-announced-wednesday/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/RG3DOT7KKFGBZABFSDCZKWVAR4.jpeg?auth=4d9be04f2d05c0004baf6729bcec4998684975dceb297dd5c6bff0eb44b127fb&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Des policiers d'Edmonton suspendus sans solde pour des infractions",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Edmonton police officers given unpaid suspensions for offences",
+     "link": "https://edmontonjournal.com/news/crime/edmonton-police-officers-unpaid-suspensions-drunk-driving-database-personal-searches/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2025/07/202510526db006_295814556.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Un dépanneur près d'une école d'Edmonton perd sa demande de réouverture",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Convenience store charged with selling drugs, weapons near Edmonton high school loses bid to reopen",
+     "link": "https://edmontonjournal.com/news/convenience-store-charged-with-selling-drugs-weapons-near-edmonton-high-school-loses-bid-to-reopen/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/20261207db003.ej_306685265.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Retards dans les résultats d'une étude sur le cancer à Edmonton",
+   "summary": "Cela fait plus de sept ans que les responsables de la santé de l'Alberta enquêtent sur des taux de cancer élevés chez les résidents vivant près d'un ancien site d'usine de créosote dans le nord-est d'Edmonton. Les résultats de cette étude de santé sont toujours inconnus alors que prend forme le projet de construire plus de logements dans le secteur.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Wallis Snowdon",
+     "title": "Residents near contaminated land frustrated by continued delays on cancer study results",
+     "link": "https://www.cbc.ca/news/canada/edmonton/edmonton-domtar-cancer-redevelopment-9.7451123?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7039185,1700847909000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5472%2C3078%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "edmonton"
+   ]
+  }
+ ]
+}

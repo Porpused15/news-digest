@@ -1,0 +1,177 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "trois-rivieres",
+ "name": "Trois-Rivières, Mauricie & Centre-du-Québec",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Shawinigan annonce une hausse de taxes de 3,5 %",
+   "summary": "Le compte de taxes de Shawinigan augmentera de 3,5 %. Le taux de la taxe foncière résidentielle passe à 1,0605 $ par tranche de 100 $ d’évaluation.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Hausse du compte de taxes de 3,5 % à Shawinigan",
+     "link": "https://ici.radio-canada.ca/article/info/2306017/adoption-budget-shawinigan-hausse-taxes",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hotel-de-ville-shawinigan-exterieur-hiver-54330.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "TES Canada dépose un nouveau sondage au BAPE",
+   "summary": "TES Canada a déposé un nouveau sondage au Bureau d’audiences publiques sur l’environnement, portant sur 872 résidents de la Mauricie. Radio-Canada écrit aussi que l’échéancier critiqué pour l’éolienne offshore prévoit 3 ans de construction, 25 ans d’opération et 2 ans de démantèlement.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Démantèlement après 25 ans d’opération, l’échéancier de TES Canada critiqué",
+     "link": "https://ici.radio-canada.ca/article/info/2306044/audiences-publiques-bape-echeancier-projet",
+     "angle": "Présente l’échéancier du projet et la critique rapportée par Radio-Canada.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/audiences-publiques-bape-tes-canada-jour-2.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "TES Canada dépose un nouveau sondage au BAPE",
+     "link": "https://ici.radio-canada.ca/article/info/2305864/sondage-tes-bape-eoliennes",
+     "angle": "Signale le nouveau sondage déposé au BAPE et sa portée auprès des résidents.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/projet-mauricie-tes-canada-eolienne.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Plus du double d’appartements disponibles à Drummondville",
+   "summary": "Le taux d’inoccupation est passé à 4,1 % à Drummondville, selon les données de la SCHL. Radio-Canada dit que les appartements disponibles ont plus que doublé.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plus du double d’appartements disponibles à Drummondville",
+     "link": "https://ici.radio-canada.ca/article/info/2305929/logement-drummondville-locatif-schl",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/crise-du-logement-sans-abri-itinerance-centre-du-quebec-drummondville-victoriaville-remax-95544.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Des membres du personnel de l'École secondaire Jean-Nicolet visés par de l'hypertrucage vidéo",
+   "summary": "Des vidéos truquées montraient des membres du personnel de l'École secondaire Jean-Nicolet tenir des propos haineux, racistes et insultants à leur égard.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des membres du personnel de l’École secondaire Jean-Nicolet victimes d’hypertrucage vidéo",
+     "link": "https://ici.radio-canada.ca/article/info/2305980/hypertrucage-membres-personnel-jean-nicolet",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/adolescente-tiktok-cellulaire.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Une chaîne de collectes de dons de sang en mémoire d'un jeune accidenté",
+   "summary": "La mère d'un jeune accidenté de la route a lancé une série de collectes de dons de sang à travers la province.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un mouvement de collectes de dons de sang en mémoire d’un jeune accidenté de la route",
+     "link": "https://ici.radio-canada.ca/article/info/2305891/don-sang-memoire-gabriel-gelinas-drummondville",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marie-pierre-bouchard-dons-sang-memoriam.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Un citoyen fait la tournée des ponceaux pour prévenir les inondations",
+   "summary": "Alors que la rivière Milette monte, un résident du quartier se rend de ponceau en ponceau pour prévenir les inondations. L'anxiété des résidents grimme au même rythme que le niveau d'eau.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un citoyen fait la tournée des ponceaux pour prévenir les inondations dans son quartier",
+     "link": "https://ici.radio-canada.ca/article/info/2305824/riviere-milette-trois-rivieres-inondations",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/riviere-milette-trois-rivieres-debordements-23221.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Le coût d'un banc de parc pour une municipalité",
+   "summary": "Le prix des biens qui nous entourent est invisible dans un budget municipal, mais il reste important.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ça coûte combien, acheter un banc de parc pour une ville?",
+     "link": "https://ici.radio-canada.ca/article/info/2305837/cout-achat-mobilier-municipal-budget",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/mobilier-urbain-trois-rivieres-approvisionnement-amenagementv3r2405.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  }
+ ]
+}

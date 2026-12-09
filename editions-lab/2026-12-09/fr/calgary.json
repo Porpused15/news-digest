@@ -1,0 +1,382 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "calgary",
+ "name": "Calgary & Southern Alberta",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de Calgary face à une échéance budgétaire, peu de coupes trouvées",
+   "summary": "Le conseil municipal de Calgary doit encore examiner une longue liste de modifications avant d'approuver son prochain budget de quatre ans, au risque de perdre plus de 2 millions de dollars de revenus s'il ne respecte pas l'échéance de jeudi. Une hausse proposed de la taxe foncière a à peine changé malgré des semaines de délibérations.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Andrew Jeffrey",
+     "title": "No time for 'grandstanding': Calgary's weeks-long budget debate approaches hard deadline",
+     "link": "https://www.cbc.ca/news/canada/calgary/thursday-deadline-marathon-budget-9.7451819?cmp=rss",
+     "angle": "Détaille la longue liste de modifications en attente et le risque de perte de 2 millions de dollars",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/55865f66-70b5-4b59-a1c7-632b2ad8fcd0,1796747885782/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Budget debate approaching hard deadline; no time for grandstanding.",
+      "claims": [],
+      "loaded": [
+       "marathon meeting",
+       "grandstanding"
+      ],
+      "sources": [
+       {
+        "name": "Les Tochor",
+        "primary": true,
+        "side": 1,
+        "role": "Calgary chief financial officer",
+        "stake": "authority"
+       },
+       {
+        "name": "Jeromy Farkas",
+        "primary": true,
+        "side": 1,
+        "role": "Mayor of Calgary",
+        "stake": "party"
+       },
+       {
+        "name": "Myke Atkinson",
+        "primary": true,
+        "side": 1,
+        "role": "Ward 7 city councillor",
+        "stake": "party"
+       },
+       {
+        "name": "Andre Chabot",
+        "primary": true,
+        "side": 1,
+        "role": "Ward 10 city councillor",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Calgary city council"
+      ],
+      "lead_with": "Calgary city council faces a Thursday deadline to approve its four-year budget.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Calgary City Council": -0.5,
+       "Calgary taxpayers": 0.5
+      },
+      "tilt_rel": {
+       "Calgary City Council": 0.5,
+       "Calgary taxpayers": -0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Jordan Kanygin",
+     "title": "‘Not happy’: Calgary still working on city budget with few spending reductions found",
+     "link": "https://www.ctvnews.ca/calgary/article/not-happy-calgary-still-working-on-city-budget-with-few-spending-reductions-found/",
+     "angle": "Se concentre sur le manque de réductions de dépenses et la proposition de taxe foncière au point mort",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/MVDEJJY5WVAPFODJ3F3ZTVQMVI.bmp?auth=31ac1ac6dbf9eecec34fd02ef800164fe36b8aeb8904fb3a1836a6fb78516f72&smart=true&width=1920&height=1080",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Budget deadline looming; property tax increase barely budged.",
+      "claims": [
+       "A proposed property tax increase has barely budged."
+      ],
+      "loaded": [
+       "barely budged"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The proposed property tax increase has barely changed despite weeks of deliberations.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Calgary City Council": -1.5,
+       "Calgary taxpayers": 1.5
+      },
+      "tilt_rel": {
+       "Calgary City Council": -1.0,
+       "Calgary taxpayers": 1.0
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "‘End of the runway’: Calgary council’s budget deadline is rapidly approaching",
+     "link": "https://calgaryherald.com/news/calgary-city-hall/calgary-city-council-budget-deadline-rapidly-approaching/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/city-budget-112626-17.Ca-copy.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Budget deadline rapidly approaching for Calgary council.",
+      "claims": [],
+      "loaded": [
+       "End of the runway"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Calgary city council faces a Thursday deadline to approve its four-year budget.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [
+       "Council has a long list of amendments still to consider."
+      ],
+      "tilt": {
+       "Calgary City Council": -0.5,
+       "Calgary taxpayers": 0.5
+      },
+      "tilt_rel": {
+       "Calgary City Council": 0.5,
+       "Calgary taxpayers": -0.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Les Tochor",
+      "role": "Calgary chief financial officer",
+      "stake": "authority",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Jeromy Farkas",
+      "role": "Mayor of Calgary",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Myke Atkinson",
+      "role": "Ward 7 city councillor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Andre Chabot",
+      "role": "Ward 10 city councillor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [
+     "Calgary taxpayers"
+    ],
+    "leads": [
+     {
+      "lead": "Calgary city council faces a Thursday deadline to approve its four-year budget.",
+      "outlets": [
+       "CBC News",
+       "Calgary Herald"
+      ]
+     },
+     {
+      "lead": "The proposed property tax increase has barely changed despite weeks of deliberations.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 3
+    },
+    "digest": {
+     "claims": [
+      "Proposed property tax increase has barely changed despite weeks of deliberations."
+     ],
+     "loaded": [],
+     "ours": [
+      {
+       "text": "Proposed property tax increase has barely changed despite weeks of deliberations.",
+       "holder": ""
+      }
+     ],
+     "lead_with": "Council has a long list of amendments still to consider.",
+     "lead_agree": 0,
+     "lead_of": 3,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Calgary City Council": -0.5,
+      "Calgary taxpayers": 0.5
+     },
+     "tilt_rel": {
+      "Calgary City Council": 0.33,
+      "Calgary taxpayers": -0.33
+     }
+    },
+    "only": [
+     {
+      "fact": "Missing the deadline risks more than $2 million in lost revenue.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The proposed property tax increase has barely changed despite weeks of deliberations.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Calgary city council",
+     "Calgary taxpayers"
+    ],
+    "field_tilt": {
+     "Calgary taxpayers": 0.83,
+     "Calgary City Council": -0.83
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Deux entreprises technologiques proposent d'immenses centres de données",
+   "summary": "Deux entreprises technologiques mondiales collaborent avec le gouvernement fédéral au sujet de plans de construction de grands centres de données et de centrales électriques dans le sud-est de l'Alberta. Il s'agit des premiers projets de ce genre proposés pour la région de Medicine Hat, dans le sillage d'un regain d'intérêt des entreprises informatiques pour la province.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Collin Gallant",
+     "title": "Massive data centre plans floated in Medicine Hat",
+     "link": "https://www.cbc.ca/news/canada/calgary/data-centre-medicine-hat-9.7451323?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8d9bfac8-7161-4aeb-bb06-bb6a0b90b339,1796679494156/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C8%2C2098%2C1180%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Calgary se rapproche de la levée des restrictions d'eau de l'étape 4",
+   "summary": "La consommation d'eau à Calgary demeurait sous l'objectif de la ville lundi, alors que les restrictions d'eau de l'étape 4 se poursuivaient, ce qui rapproche la ville de leur levée.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Melissa Gilligan",
+     "title": "Calgary is one step closer to lifting water restrictions",
+     "link": "https://www.ctvnews.ca/calgary/article/calgary-is-one-step-closer-to-lifting-water-restrictions/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/WRCGKERSRR27GUHQPVV7GDB6LM.jpg?auth=62ed5c8435ede7446e108825c0207407ad77b6f8ce686aaa1d4eb4c89304118e&smart=true&width=1020&height=576",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Calgary présente un projet pour un terrain vacant depuis longtemps",
+   "summary": "La City of Calgary recueille les commentaires du public sur son projet pour un terrain de 4,2 hectares situé au coin du 17e Avenue et de la 33e rue S.O., près de la station du CTrain de Westbrook.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Adam MacVicar",
+     "title": "City of Calgary unveils proposal for long vacant site at Westbrook CTrain station",
+     "link": "https://globalnews.ca/news/12183739/calgary-westbrook-ctrain-station-proposal/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/WESTBROOK-1.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Calgary propose un plan équilibrant loisirs et conservation à Medicine Hill",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "City hopes to balance recreation and conservation with proposed Medicine Hill/Paskapoo Slopes plan",
+     "link": "https://calgaryherald.com/news/balance-recreation-conservation-medicine-hill-paskapoo-slopes-plan/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/Kaitlyn-Bell-3-copy.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  }
+ ]
+}

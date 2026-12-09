@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "cote-nord",
+ "name": "Côte-Nord",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Sept-Îles ensevelie sous 40 cm de neige fait face aux défis du déneigement",
+   "summary": "Après une première tempête ayant déposé 40 centimètres de neige, Sept-Îles fait face à un déneigement complicated par la neige lourde et collante. Paul Fontaine relate les péripéties des travailleurs mobilisés.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Mésaventures et péripéties d’une ville enlisée",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/cote-a-cote/segments/rattrapage/2550761/lendemain-tempete-et-recits-deneigement",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hiver-sept-iles-coucher-soleil.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Retour à la normale après des milliers de pannes d'électricité sur la Côte-Nord",
+   "summary": "En matinée mardi, plus de 6000 foyers de la Côte-Nord ont été touchés par des pannes d'électricité. La situation est revenue à la normale.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Retour à la normale après des milliers de pannes d’électricité",
+     "link": "https://ici.radio-canada.ca/article/info/2305792/tempete-pannes-electricite-cote-nord",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/magpie-tempete-panne.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "350 travailleurs de retour avec la réouverture de la scierie Outardes",
+   "summary": "La scierie Outardes a rouvert ses portes avec 350 travailleurs. Domtar s'exprime publiquement pour la première fois depuis la fermeture qui avait été évitée de justesse.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "350 travailleurs de retour avec la réouverture de la scierie Outardes",
+     "link": "https://ici.radio-canada.ca/article/info/2305800/domtar-outardes-scierie-emploi",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/domtar-scierie-usine-outarde.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1652 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "on",
+ "name": "Ontario",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Une cour de l'Ontario confirme le refus de financement de traitement contre le cancer",
+   "summary": "Un tribunal de l'Ontario a confirmé la capacité du gouvernement provincial à refuser le financement de traitements médicaux à l'extérieur du pays après que deux patients atteints d'un cancer, Sabrina Apitz-Grossman et Kevin Nash, ont demandé un contrôle judiciaire. Le tribunal a statué que le gouvernement a le pouvoir de modifier les règlements concernant les traitements qu'il assure. Mme Apitz-Grossman, qui présente un rare cancer au genou qui s'est propagé à ses poumons, affirme que la décision porte un coup dévastateur de plus à sa lutte pour obtenir un traitement sauveur aux États-Unis.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Alina Snisarenko",
+     "title": "Cancer patients lose legal battle against Ontario over its refusal to fund out-of-country treatment",
+     "link": "https://www.cbc.ca/news/canada/toronto/ontario-cancer-patients-out-of-country-care-court-9.7453474?cmp=rss",
+     "angle": "Le compte rendu de CBC de la contestation juridique des deux patients et de son dénouement.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d6815498-ee4f-4d6d-8cc8-2e209dc9356f,1795488554056/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Cancer patients lose legal battle against Ontario",
+      "claims": [],
+      "loaded": [
+       "lose legal battle",
+       "death sentence"
+      ],
+      "sources": [
+       {
+        "name": "Sabrina Apitz-Grossman",
+        "primary": true,
+        "side": 2,
+        "role": "cancer patient and applicant",
+        "stake": "party"
+       },
+       {
+        "name": "Kevin Nash",
+        "primary": true,
+        "side": 2,
+        "role": "cancer patient and applicant",
+        "stake": "party"
+       },
+       {
+        "name": "Lily Barnes",
+        "primary": true,
+        "side": 1,
+        "role": "spokesperson for health minister",
+        "stake": "party"
+       },
+       {
+        "name": "Ontario Divisional Court",
+        "primary": true,
+        "side": 0,
+        "role": "court",
+        "stake": "authority"
+       },
+       {
+        "name": "Alyssa Holland",
+        "primary": true,
+        "side": 2,
+        "role": "lawyer for Apitz-Grossman",
+        "stake": "party"
+       },
+       {
+        "name": "U.S. National Cancer Institute",
+        "primary": false,
+        "side": 0,
+        "role": "cancer research authority",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Ontario provincial government",
+       "Cancer patients seeking out-of-country treatment"
+      ],
+      "lead_with": "Ontario court upheld the government's ability to deny out-of-country treatment funding",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 12,
+      "left_out": [
+       "Court noted patients' circumstances are 'heartbreaking' but regulation is legally valid",
+       "Changes were prompted after Alex Shved won a similar court challenge",
+       "Apitz-Grossman is raising money through crowdfunding"
+      ],
+      "tilt": {
+       "Government of Ontario": 1.0,
+       "Sabrina Apitz-Grossman and Kevin Nash": -1.0
+      },
+      "tilt_rel": {
+       "Government of Ontario": 0.0,
+       "Sabrina Apitz-Grossman and Kevin Nash": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Joshua McGinnis",
+     "title": "Ontario court upholds denial of potentially life-saving U.S. treatment funding for two cancer patients",
+     "link": "https://www.ctvnews.ca/toronto/politics/queens-park/article/ontario-court-upholds-denial-of-potentially-life-saving-us-treatment-funding-for-two-cancer-patients/",
+     "angle": "Précise la division du tribunal qui a statué et le fait que les traitements convoités ne sont disponibles qu'aux États-Unis.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/ZQNPDEAEBFBWTO6HICAKRE4ITI.jpg?auth=2cb834153a9497e18a8d3d87d727958eb874bc14a927fb4fd4c52bd6974498ea&smart=true&width=6702&height=4454",
+     "image_credit": "Colin N. Perkel",
+     "coverage": {
+      "kind": "news",
+      "lead": "Court upholds denial of life-saving U.S. treatment funding",
+      "claims": [
+       "Patients are seeking out-of-country life-saving treatment only available in the U.S."
+      ],
+      "loaded": [
+       "potentially life-saving"
+      ],
+      "sources": [
+       {
+        "name": "Ontario Divisional Court",
+        "primary": true,
+        "side": 0,
+        "role": "court",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Ontario court upheld the government's ability to deny out-of-country treatment funding",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 18,
+      "left_out": [
+       "Court ruled government has authority to amend regulations on insured treatments",
+       "Apitz-Grossman has rare knee cancer that spread to her lungs",
+       "Apitz-Grossman says the decision is a devastating blow to her fight",
+       "Patients sought T-cell therapy not yet approved in Canada but approved in the U.S.",
+       "Both patients said the decision is a 'death sentence'",
+       "Province changed criteria retroactively after patients filed their case",
+       "Under updated rules, out-of-country drugs funded only if already funded in Ontario but unavailable",
+       "Patients alleged the retroactive changes infringed their Charter rights",
+       "Court found the regulation valid and dismissed the applications",
+       "Court noted patients' circumstances are 'heartbreaking' but regulation is legally valid",
+       "Changes were prompted after Alex Shved won a similar court challenge",
+       "Nash has metastatic melanoma and sought tumour-infiltrating lymphocyte therapy",
+       "Health minister's spokesperson said decisions are made independently, not politically",
+       "Apitz-Grossman says she is not giving up and will keep fighting",
+       "Apitz-Grossman is raising money through crowdfunding",
+       "Nash said he never signed up for a political battle, only cancer treatment"
+      ],
+      "tilt": {
+       "Government of Ontario": 0,
+       "Sabrina Apitz-Grossman and Kevin Nash": 0
+      },
+      "tilt_rel": {
+       "Government of Ontario": -1.2,
+       "Sabrina Apitz-Grossman and Kevin Nash": 1.2
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Meredith Bond",
+     "title": "Ontario court upholds changes to out-of-country drug funding after cancer patients",
+     "link": "https://toronto.citynews.ca/2026/12/08/ontario-court-upholds-changes-to-out-of-country-drug-funding-after-cancer-patients/",
+     "angle": "Se penche sur la confirmation par le tribunal des modifications rétroactives apportées par la province aux règles de financement des médicaments à l'extérieur du pays.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Court upholds changes to out-of-country drug funding",
+      "claims": [
+       "Changes were prompted after Alex Shved won a similar court challenge"
+      ],
+      "loaded": [
+       "impossibly narrow"
+      ],
+      "sources": [
+       {
+        "name": "Ontario Divisional Court",
+        "primary": true,
+        "side": 0,
+        "role": "court",
+        "stake": "authority"
+       },
+       {
+        "name": "Sabrina Apitz-Grossman",
+        "primary": true,
+        "side": 2,
+        "role": "cancer patient",
+        "stake": "party"
+       },
+       {
+        "name": "Kevin Nash",
+        "primary": true,
+        "side": 2,
+        "role": "cancer patient",
+        "stake": "party"
+       },
+       {
+        "name": "Sylvia Jones",
+        "primary": true,
+        "side": 1,
+        "role": "Health Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Lily Barnes",
+        "primary": true,
+        "side": 1,
+        "role": "spokesperson for health minister",
+        "stake": "party"
+       },
+       {
+        "name": "Alex Shved",
+        "primary": true,
+        "side": 0,
+        "role": "man who won prior court challenge",
+        "stake": "party"
+       },
+       {
+        "name": "The Canadian Press",
+        "primary": false,
+        "side": 0,
+        "role": "news wire service",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Ontario provincial government",
+       "Cancer patients seeking out-of-country treatment"
+      ],
+      "lead_with": "Ontario court upheld the government's ability to deny out-of-country treatment funding",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 14,
+      "left_out": [
+       "Apitz-Grossman has rare knee cancer that spread to her lungs",
+       "Apitz-Grossman says the decision is a devastating blow to her fight",
+       "Both patients said the decision is a 'death sentence'",
+       "Health minister's spokesperson said decisions are made independently, not politically",
+       "Apitz-Grossman says she is not giving up and will keep fighting"
+      ],
+      "tilt": {
+       "Government of Ontario": 1.5,
+       "Sabrina Apitz-Grossman and Kevin Nash": -1.5
+      },
+      "tilt_rel": {
+       "Government of Ontario": 0.6,
+       "Sabrina Apitz-Grossman and Kevin Nash": -0.6
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Ha Tu Thanh",
+     "title": "Cancer patients lose court bid for Ontario to cover treatments in the U.S.",
+     "link": "https://www.theglobeandmail.com/canada/article-ontario-cancer-patients-lose-case-against-provinces-funding-rule/",
+     "angle": "The Globe and Mail cadre la décision autour du pouvoir du gouvernement de modifier les règlements d'assurance.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/WUGJWKQ3KRFBHEFT4LWC53RYP4.JPG?auth=cd9805ee16920d0620f995bff5656be9c2bbf094fafcf1dfd742b060fde5f332&smart=true&width=6767&height=4514",
+     "image_credit": "Cole Burston",
+     "coverage": {
+      "kind": "news",
+      "lead": "Cancer patients lose court bid for U.S. treatment coverage",
+      "claims": [],
+      "loaded": [
+       "lose court bid"
+      ],
+      "sources": [
+       {
+        "name": "Ontario Superior Court",
+        "primary": true,
+        "side": 0,
+        "role": "court",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Ontario court upheld the government's ability to deny out-of-country treatment funding",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 18,
+      "left_out": [
+       "Two cancer patients, Apitz-Grossman and Nash, sought judicial review",
+       "Court ruled government has authority to amend regulations on insured treatments",
+       "Apitz-Grossman has rare knee cancer that spread to her lungs",
+       "Apitz-Grossman says the decision is a devastating blow to her fight",
+       "Patients sought T-cell therapy not yet approved in Canada but approved in the U.S.",
+       "Both patients said the decision is a 'death sentence'",
+       "Province changed criteria retroactively after patients filed their case",
+       "Under updated rules, out-of-country drugs funded only if already funded in Ontario but unavailable",
+       "Patients alleged the retroactive changes infringed their Charter rights",
+       "Court found the regulation valid and dismissed the applications",
+       "Court noted patients' circumstances are 'heartbreaking' but regulation is legally valid",
+       "Changes were prompted after Alex Shved won a similar court challenge",
+       "Nash has metastatic melanoma and sought tumour-infiltrating lymphocyte therapy",
+       "Health minister's spokesperson said decisions are made independently, not politically",
+       "Apitz-Grossman says she is not giving up and will keep fighting",
+       "Apitz-Grossman is raising money through crowdfunding",
+       "Nash said he never signed up for a political battle, only cancer treatment"
+      ],
+      "tilt": {
+       "Government of Ontario": 2.0,
+       "Sabrina Apitz-Grossman and Kevin Nash": -2.0
+      },
+      "tilt_rel": {
+       "Government of Ontario": 1.2,
+       "Sabrina Apitz-Grossman and Kevin Nash": -1.2
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Trillium",
+     "author": "Tina Yazdani",
+     "title": "Court upholds Ford government’s retroactive changes to out-of-country cancer drug funding",
+     "link": "https://www.thetrillium.ca/news/health/court-upholds-ford-governments-retroactive-changes-to-out-of-country-cancer-drug-funding-13108092",
+     "angle": "Cite les patients qui qualifient la décision de coup dévastateur porté à leur lutte.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/trillium/img_9515.jpg;w=960",
+     "image_credit": "Tina Yazdani / The Trillium",
+     "coverage": {
+      "kind": "news",
+      "lead": "Court upholds Ford government's retroactive changes to funding",
+      "claims": [],
+      "loaded": [
+       "devastating blow",
+       "life-saving"
+      ],
+      "sources": [
+       {
+        "name": "Ontario court",
+        "primary": true,
+        "side": 0,
+        "role": "court",
+        "stake": "authority"
+       },
+       {
+        "name": "Sabrina Apitz-Grossman",
+        "primary": true,
+        "side": 2,
+        "role": "cancer patient",
+        "stake": "party"
+       },
+       {
+        "name": "Kevin Nash",
+        "primary": true,
+        "side": 2,
+        "role": "cancer patient",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Cancer patients seeking out-of-country treatment"
+      ],
+      "lead_with": "Ontario court upheld the government's ability to deny out-of-country treatment funding",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 17,
+      "left_out": [
+       "Court ruled government has authority to amend regulations on insured treatments",
+       "Apitz-Grossman has rare knee cancer that spread to her lungs",
+       "Patients sought T-cell therapy not yet approved in Canada but approved in the U.S.",
+       "Both patients said the decision is a 'death sentence'",
+       "Province changed criteria retroactively after patients filed their case",
+       "Under updated rules, out-of-country drugs funded only if already funded in Ontario but unavailable",
+       "Patients alleged the retroactive changes infringed their Charter rights",
+       "Court found the regulation valid and dismissed the applications",
+       "Court noted patients' circumstances are 'heartbreaking' but regulation is legally valid",
+       "Changes were prompted after Alex Shved won a similar court challenge",
+       "Nash has metastatic melanoma and sought tumour-infiltrating lymphocyte therapy",
+       "Health minister's spokesperson said decisions are made independently, not politically",
+       "Apitz-Grossman says she is not giving up and will keep fighting",
+       "Apitz-Grossman is raising money through crowdfunding",
+       "Nash said he never signed up for a political battle, only cancer treatment"
+      ],
+      "tilt": {
+       "Government of Ontario": -1.0,
+       "Sabrina Apitz-Grossman and Kevin Nash": 1.0
+      },
+      "tilt_rel": {
+       "Government of Ontario": -2.4,
+       "Sabrina Apitz-Grossman and Kevin Nash": 2.4
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Traitement contre le cancer refusé : une Ontarienne déboutée en cour",
+     "link": "https://ici.radio-canada.ca/article/info/2305938/cancer-sabrina-apitz-grossman-ontario-kevin-nash",
+     "angle": "Reportage en français avec des détails sur le rare cancer au genou de Mme Apitz-Grossman, propagé à ses poumons.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sabrina-apitz-grossman-patiente-cancer-ontario.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Cancer treatment denied; Ontario woman dismissed in court",
+      "claims": [
+       "Government retroactively modified a regulation, complicating the patients' case",
+       "After Shved's loss, the government retroactively changed the rules"
+      ],
+      "loaded": [
+       "déboutée"
+      ],
+      "sources": [
+       {
+        "name": "Ontario Superior Court",
+        "primary": true,
+        "side": 0,
+        "role": "court",
+        "stake": "authority"
+       },
+       {
+        "name": "Sabrina Apitz-Grossman",
+        "primary": true,
+        "side": 2,
+        "role": "cancer patient",
+        "stake": "party"
+       },
+       {
+        "name": "Kevin Nash",
+        "primary": true,
+        "side": 2,
+        "role": "cancer patient",
+        "stake": "party"
+       },
+       {
+        "name": "Lily Barnes",
+        "primary": true,
+        "side": 1,
+        "role": "spokesperson for health minister",
+        "stake": "party"
+       },
+       {
+        "name": "Sylvia Jones",
+        "primary": true,
+        "side": 1,
+        "role": "Health Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Alex Shved",
+        "primary": true,
+        "side": 0,
+        "role": "man who won prior court challenge",
+        "stake": "party"
+       },
+       {
+        "name": "La Presse canadienne",
+        "primary": false,
+        "side": 0,
+        "role": "news wire service",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "The Canadian Press"
+      ],
+      "sides_named": [
+       "Ontario provincial government",
+       "Cancer patients seeking out-of-country treatment"
+      ],
+      "lead_with": "Ontario court upheld the government's ability to deny out-of-country treatment funding",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 11,
+      "left_out": [
+       "Apitz-Grossman says the decision is a devastating blow to her fight",
+       "Nash has metastatic melanoma and sought tumour-infiltrating lymphocyte therapy"
+      ],
+      "tilt": {
+       "Government of Ontario": 2.5,
+       "Sabrina Apitz-Grossman and Kevin Nash": -2.5
+      },
+      "tilt_rel": {
+       "Government of Ontario": 1.8,
+       "Sabrina Apitz-Grossman and Kevin Nash": -1.8
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Sabrina Apitz-Grossman",
+      "role": "cancer patient and applicant",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "CityNews",
+       "The Trillium",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Kevin Nash",
+      "role": "cancer patient and applicant",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "CityNews",
+       "The Trillium",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Lily Barnes",
+      "role": "spokesperson for health minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "CityNews",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Ontario Divisional Court",
+      "role": "court",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "CTV News",
+       "CityNews"
+      ]
+     },
+     {
+      "name": "Sylvia Jones",
+      "role": "Health Minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CityNews",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Alex Shved",
+      "role": "man who won prior court challenge",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "CityNews",
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [
+     {
+      "fact": "Court noted patients' circumstances are 'heartbreaking' but regulation is legally valid",
+      "lacking": "CBC News",
+      "carried_by": [
+       "CityNews",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Changes were prompted after Alex Shved won a similar court challenge",
+      "lacking": "CBC News",
+      "carried_by": [
+       "CityNews",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Apitz-Grossman is raising money through crowdfunding",
+      "lacking": "CBC News",
+      "carried_by": [
+       "CityNews",
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Ontario court upheld the government's ability to deny out-of-country treatment funding",
+     "lead_agree": 6,
+     "lead_of": 6,
+     "shared": 18,
+     "left_out": [
+      "Patients sought T-cell therapy not yet approved in Canada but approved in the U.S.",
+      "Both patients said the decision is a 'death sentence'",
+      "Province changed criteria retroactively after patients filed their case",
+      "Under updated rules, out-of-country drugs funded only if already funded in Ontario but unavailable",
+      "Patients alleged the retroactive changes infringed their Charter rights",
+      "Court found the regulation valid and dismissed the applications",
+      "Court noted patients' circumstances are 'heartbreaking' but regulation is legally valid",
+      "Changes were prompted after Alex Shved won a similar court challenge",
+      "Nash has metastatic melanoma and sought tumour-infiltrating lymphocyte therapy",
+      "Health minister's spokesperson said decisions are made independently, not politically",
+      "Apitz-Grossman says she is not giving up and will keep fighting",
+      "Apitz-Grossman is raising money through crowdfunding",
+      "Nash said he never signed up for a political battle, only cancer treatment"
+     ],
+     "tilt": {
+      "Government of Ontario": 0.5,
+      "Sabrina Apitz-Grossman and Kevin Nash": -0.5
+     },
+     "tilt_rel": {
+      "Government of Ontario": -0.5,
+      "Sabrina Apitz-Grossman and Kevin Nash": 0.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Court found no Charter right to public funding for healthcare under section 7",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Health Minister Sylvia Jones announced changes to out-of-country funding on Oct. 6",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Apitz-Grossman's best option is Tecelra, costing US$727,000, available only in the U.S.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Tecelra manufacturer has no plans to apply for approval in Canada",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Nash said the decision left his three children devastated",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Doctors gave Apitz-Grossman 12 to 18 months to live; she is on month 15",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Court may award some costs to the patients but did not indicate amount",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lawyers for patients said they are 'profoundly disappointed'",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Government said it clarified a long-standing policy retroactive to 2011",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Jones said policy ensures manufacturers can't circumvent Health Canada processes",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Health Canada-unapproved drugs are not funded in Ontario or any province",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Court noted the Health Insurance Law explicitly allows retroactive regulations",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Court found the law gives government very wide discretion on covered treatments",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Apitz-Grossman called the decision hard to accept as non-political given the law change",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Nash wants to continue fighting for funding for his treatment",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Ontario provincial government",
+     "Cancer patients seeking out-of-country treatment"
+    ],
+    "field_tilt": {
+     "Sabrina Apitz-Grossman and Kevin Nash": -1.0,
+     "Government of Ontario": 1.0
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Transports",
+   "headline": "L'Ontario élargira sur 45 kilomètres Queen Elizabeth Way",
+   "summary": "Le gouvernement de l'Ontario a annoncé son plan pour élargir sur 45 kilomètres la Queen Elizabeth Way, du Burlington Skyway jusqu'à la Highway 406, à St. Catharines. Les responsables indiquent que l'agrandissement ajoutera une voie réservée aux véhicules à passagers multiples (VPV) dans chaque direction, la province envisageant également une voie supplémentaire à usage général si la circulation l'exige.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Chris Fox",
+     "title": "Ontario to widen 45-kilometre stretch of Queen Elizabeth Way",
+     "link": "https://www.ctvnews.ca/toronto/article/ontario-to-widen-45-kilometre-stretch-of-queen-elizabeth-way/",
+     "angle": "L'annonce de base de CTV sur les plans d'élargissement.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/CDMVATIN5NCYBHKOPGELRDTCDU.png?auth=15b966d800b7729e7adec36cc6212588974f881efd57102366cc6672883c03be&smart=true&width=909&height=494",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ontario government's plan to widen QEW stretch.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Ontario plans to widen 45 km of QEW from Burlington Skyway to Highway 406 in St. Catharines.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 10,
+      "left_out": [
+       "Expansion will add one HOV lane in each direction.",
+       "Province considering an additional general-purpose lane if traffic requires.",
+       "Transportation Minister Prabmeet Sarkaria announced the plan at a news conference.",
+       "Sarkaria said expansion will help drivers and benefit trade.",
+       "Sarkaria cited Highway 401 gridlock as a reason to expand QEW capacity.",
+       "Expansion will increase capacity through Hamilton, Grimsby, Beamsville and St. Catharines.",
+       "Construction start date unknown; preliminary design and environmental assessment expected to take about four years.",
+       "Cost of expansion and project completion date not yet revealed.",
+       "Provincial government has not designated the work as a special economic zone."
+      ],
+      "tilt": {
+       "Government of Ontario": -1.33,
+       "Ontario New Democratic Party": 0.61,
+       "Ontario Green Party": 0.67
+      },
+      "tilt_rel": {
+       "Government of Ontario": -0.67,
+       "Ontario New Democratic Party": 0.34,
+       "Ontario Green Party": 0.34
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Patricia D'Cunha",
+     "title": "Ontario plans to expand QEW from Burlington Skyway to St. Catharines",
+     "link": "https://toronto.citynews.ca/2026/12/08/qew-expansion-burlington-skyway-st-catharines/",
+     "angle": "Détaille la configuration des voies et la possibilité d'une voie supplémentaire à usage général.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ontario plans to expand QEW corridor.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Prabmeet Sarkaria",
+        "primary": true,
+        "side": 1,
+        "role": "Ontario Transportation Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Ontario officials",
+        "primary": true,
+        "side": 1,
+        "role": "provincial government officials",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Ontario government"
+      ],
+      "lead_with": "Ontario plans to widen 45 km of QEW from Burlington Skyway to Highway 406 in St. Catharines.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 6,
+      "left_out": [],
+      "tilt": {
+       "Government of Ontario": 0.67,
+       "Ontario New Democratic Party": 0,
+       "Ontario Green Party": 0
+      },
+      "tilt_rel": {
+       "Government of Ontario": 1.83,
+       "Ontario New Democratic Party": -0.92,
+       "Ontario Green Party": -0.92
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Travis Fortnum",
+     "title": "Province to widen 45 kilometres of QEW highway between Hamilton and Niagara",
+     "link": "https://www.cbc.ca/news/canada/hamilton/qew-expansion-hamilton-to-niagara-9.7452589?cmp=rss",
+     "angle": "CBC met en lumière le tronçon traversant Stoney Creek, Grimsby et Beamsville.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.3763094,1473939892000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C852%2C479%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Province plans to widen 45 km of QEW.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Prabmeet Sarkaria",
+        "primary": true,
+        "side": 1,
+        "role": "Ontario Transportation Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Sam Oosterhoff",
+        "primary": true,
+        "side": 1,
+        "role": "Niagara West MPP",
+        "stake": "party"
+       },
+       {
+        "name": "Ontario government",
+        "primary": true,
+        "side": 1,
+        "role": "provincial government",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Ontario government"
+      ],
+      "lead_with": "Ontario plans to widen 45 km of QEW from Burlington Skyway to Highway 406 in St. Catharines.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 9,
+      "left_out": [
+       "Sarkaria said expansion will help drivers and benefit trade.",
+       "Sarkaria cited Highway 401 gridlock as a reason to expand QEW capacity.",
+       "Provincial government has not designated the work as a special economic zone."
+      ],
+      "tilt": {
+       "Government of Ontario": -0.67,
+       "Ontario New Democratic Party": 0,
+       "Ontario Green Party": 0
+      },
+      "tilt_rel": {
+       "Government of Ontario": 0.16,
+       "Ontario New Democratic Party": -0.09,
+       "Ontario Green Party": -0.09
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’Ontario veut ajouter 4 voies à l’autoroute Queen Elizabeth",
+     "link": "https://ici.radio-canada.ca/article/info/2305853/qew-ontario-sarkaria-autoroute-niagara",
+     "angle": "Reportage en français signalant que le gouvernement n'a pas divulgué les coûts ni un échéancier.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/queens-elizabeth-autoroute-ontario.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Ontario wants to add four lanes to QEW.",
+      "claims": [],
+      "loaded": [
+       "tollé politique",
+       "énième dépassement de coûts"
+      ],
+      "sources": [
+       {
+        "name": "Prabmeet Sarkaria",
+        "primary": true,
+        "side": 1,
+        "role": "Ontario Transportation Minister",
+        "stake": "party"
+       },
+       {
+        "name": "Lee Fairclough",
+        "primary": true,
+        "side": 2,
+        "role": "NDP MPP for Etobicoke-Lakeshore",
+        "stake": "party"
+       },
+       {
+        "name": "Mike Schreiner",
+        "primary": true,
+        "side": 3,
+        "role": "Ontario Green Party leader",
+        "stake": "party"
+       },
+       {
+        "name": "Marit Stiles",
+        "primary": true,
+        "side": 2,
+        "role": "Ontario NDP leader",
+        "stake": "party"
+       },
+       {
+        "name": "Gendarmerie royale du Canada",
+        "primary": true,
+        "side": 0,
+        "role": "federal police service",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Ontario government",
+       "Ontario NDP",
+       "Ontario Green Party"
+      ],
+      "lead_with": "Ontario plans to widen 45 km of QEW from Burlington Skyway to Highway 406 in St. Catharines.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 7,
+      "left_out": [
+       "Expansion will increase capacity through Hamilton, Grimsby, Beamsville and St. Catharines."
+      ],
+      "tilt": {
+       "Government of Ontario": -1.33,
+       "Ontario New Democratic Party": 0.61,
+       "Ontario Green Party": 0.67
+      },
+      "tilt_rel": {
+       "Government of Ontario": -0.67,
+       "Ontario New Democratic Party": 0.34,
+       "Ontario Green Party": 0.34
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Qew hamilton sarkaria widening",
+     "link": "https://www.thespec.com/news/hamilton-region/qew-hamilton-sarkaria-widening/article_0c594be8-1335-5f25-99a0-6919893182e9.html",
+     "angle": "La couverture locale de Hamilton Spectator sur l'élargissement de la QEW près de Hamilton.",
+     "also_in": [
+      "St. Catharines Standard"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "QEW Hamilton Sarkaria widening.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Ontario plans to widen 45 km of QEW from Burlington Skyway to Highway 406 in St. Catharines.",
+      "lead_agree": 4,
+      "lead_of": 4,
+      "shared": 10,
+      "left_out": [
+       "Ontario plans to widen 45 km of QEW from Burlington Skyway to Highway 406 in St. Catharines.",
+       "Expansion will add one HOV lane in each direction.",
+       "Province considering an additional general-purpose lane if traffic requires.",
+       "Transportation Minister Prabmeet Sarkaria announced the plan at a news conference.",
+       "Sarkaria said expansion will help drivers and benefit trade.",
+       "Sarkaria cited Highway 401 gridlock as a reason to expand QEW capacity.",
+       "Expansion will increase capacity through Hamilton, Grimsby, Beamsville and St. Catharines.",
+       "Construction start date unknown; preliminary design and environmental assessment expected to take about four years.",
+       "Cost of expansion and project completion date not yet revealed.",
+       "Provincial government has not designated the work as a special economic zone."
+      ],
+      "tilt": {
+       "Government of Ontario": -1.33,
+       "Ontario New Democratic Party": 0.61,
+       "Ontario Green Party": 0.67
+      },
+      "tilt_rel": {
+       "Government of Ontario": -0.67,
+       "Ontario New Democratic Party": 0.34,
+       "Ontario Green Party": 0.34
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Prabmeet Sarkaria",
+      "role": "Ontario Transportation Minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CityNews",
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Ontario officials",
+      "role": "provincial government officials",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "name": "Sam Oosterhoff",
+      "role": "Niagara West MPP",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Ontario government",
+      "role": "provincial government",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Lee Fairclough",
+      "role": "NDP MPP for Etobicoke-Lakeshore",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Mike Schreiner",
+      "role": "Ontario Green Party leader",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [
+     {
+      "fact": "Sarkaria said expansion will help drivers and benefit trade.",
+      "lacking": "CBC News",
+      "carried_by": [
+       "CityNews",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Sarkaria cited Highway 401 gridlock as a reason to expand QEW capacity.",
+      "lacking": "CBC News",
+      "carried_by": [
+       "CityNews",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Provincial government has not designated the work as a special economic zone.",
+      "lacking": "CBC News",
+      "carried_by": [
+       "CityNews",
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 5
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Ontario plans to widen 45 km of QEW from Burlington Skyway to Highway 406 in St. Catharines.",
+     "lead_agree": 5,
+     "lead_of": 5,
+     "shared": 10,
+     "left_out": [
+      "Transportation Minister Prabmeet Sarkaria announced the plan at a news conference.",
+      "Sarkaria said expansion will help drivers and benefit trade.",
+      "Sarkaria cited Highway 401 gridlock as a reason to expand QEW capacity.",
+      "Expansion will increase capacity through Hamilton, Grimsby, Beamsville and St. Catharines.",
+      "Construction start date unknown; preliminary design and environmental assessment expected to take about four years.",
+      "Cost of expansion and project completion date not yet revealed.",
+      "Provincial government has not designated the work as a special economic zone."
+     ],
+     "tilt": {
+      "Government of Ontario": -0.67,
+      "Ontario New Democratic Party": 0,
+      "Ontario Green Party": 0
+     },
+     "tilt_rel": {
+      "Government of Ontario": 0.13,
+      "Ontario New Democratic Party": -0.07,
+      "Ontario Green Party": -0.07
+     }
+    },
+    "only": [
+     {
+      "fact": "Project could see up to five lanes in both directions into Niagara Region.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Ontario hired AECOM Canada ULC for preliminary design and environmental assessment.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Sarkaria said traffic costs time, productivity and money for people.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "QEW carries commuters, Niagara Falls tourists, and trucks to border crossings.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Sarkaria cited population growth and need to move goods as reasons for widening.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Niagara West MPP Sam Oosterhoff said congestion deters people from visiting Niagara.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Design work will include consulting communities, moving utilities, and assessing bridges.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Project would draw from Ontario's $31-billion, 10-year infrastructure budget.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ministry did not disclose how much it is paying AECOM for the study.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Ontario pursuing separate Garden City Skyway bridge project over Welland Canal.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP MPP Lee Fairclough predicted project will cost much more than planned.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Fairclough said road congestion is worse after eight years of Ford government.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Green Party leader Mike Schreiner said he is not opposed to the widening.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schreiner said 75 years of history show building roads doesn't solve congestion.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Schreiner said improving public transit investment is the only way to solve congestion.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Sarkaria noted proximity of construction zone to the Greenbelt.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Sarkaria said roads and bridges can be built in some Greenbelt areas.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "In 2022, Ford government removed 7,400 acres from the Greenbelt for housing.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Independent investigations found the Greenbelt removal favoured party-connected developers.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Premier apologized in September 2023 and returned the land to the Greenbelt.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "RCMP opened a criminal investigation into the Greenbelt removal process.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Sarkaria did not rule out using a special economic zone to accelerate work.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Ontario intends to designate Highway 7 phase 3 as province's first special economic zone.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "NDP leader Marit Stiles said special economic zones bypass Ontarians' rights to have a say.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Fairclough said she does not trust the Ford government on this project.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Ontario government",
+     "Ontario NDP",
+     "Ontario Green Party"
+    ],
+    "field_tilt": {
+     "Ontario Green Party": 0.4,
+     "Ontario New Democratic Party": 0.37,
+     "Government of Ontario": -0.8
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Transports",
+   "headline": "L'Ontario accusée de planification des transports « à l'intuition » en pleine enquête",
+   "summary": "Des experts affirment que l'Ontario doit améliorer la transparence entourant son plan d'expansion des transports de plusieurs billions de dollars pour préserver la confiance du public, alors que l'opposition continue de faire pression sur le gouvernement au sujet d'une enquête portant sur deux grandes lignes de métro.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Shawn Jeffords",
+     "title": "Ontario is accused of 'vibes-based' transit planning. Experts say transparency will help bolster public trust",
+     "link": "https://www.cbc.ca/news/canada/toronto/ontario-transit-building-transparency-9.7453101?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0d20a981-c217-4e56-9c64-5ef61644e0bf,1786460658967/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6144%2C3456%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Des étudiants de collèges privés et des vétérans en difficulté à cause du gel de OSAP",
+   "summary": "Des étudiants de collèges privés et un collège professionnel qui réadapte des vétérans sont durement touchés par la pause continue du financement de OSAP à l'approche des Fêtes.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Private college students grapple with osap freeze as holidays approach",
+     "link": "https://www.thestar.com/news/gta/private-college-students-grapple-with-osap-freeze-as-holidays-approach/article_44d8efb2-65dc-47e7-be37-f661d784d3d8.html",
+     "angle": "Toronto Star se penche sur les étudiants de collèges privés qui doivent composer avec le gel de OSAP.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Career college retraining veterans takes a hit amid osap pause",
+     "link": "https://www.thestar.com/news/ontario/career-college-retraining-veterans-takes-a-hit-amid-osap-pause/article_a1e94ff4-62f6-5bc0-a834-af1dea0f5714.html",
+     "angle": "Se penche sur les répercussions pour un collège professionnel qui réadapte des vétérans.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Winnipeg Free Press"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Les maisons en ruelle discutées pour Toronto, Windsor et Barrie",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Laneway homes toronto windsor barrie",
+     "link": "https://www.thepeterboroughexaminer.com/news/laneway-homes-toronto-windsor-barrie/article_6f111a30-271d-5d0e-baa7-3f6d70955d6d.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Ontario PAR program s'attaque à la violence domestique",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Ontario par program domestic violence",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario-par-program-domestic-violence/article_036082ba-6d7c-5782-b3b2-fbecba78683f.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Ontario auditor general sonne l'alerte sur les données de vaccins pédiatriques",
+   "summary": "Le Ontario auditor general a sonné l'alerte au sujet des données de vaccins pédiatriques, et le Toronto Star fait rapport sur les lacunes du système.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Ontario auditor general raised alarm about childhood vaccine data here s where the system is failing",
+     "link": "https://www.thestar.com/news/ontario/ontario-auditor-general-raised-alarm-about-childhood-vaccine-data-here-s-where-the-system-is-failing/article_6ce56b81-c4d7-4de6-a86a-2a7bdf295d91.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Ce qu'il faut savoir sur le fonctionnement des Amber Alert en Ontario",
+   "summary": "Deux filles qui étaient au centre d'un Amber Alert la semaine dernière ont été retrouvées en sécurité après que la police a reçu un indice d'un employé d'une pizzeria dans la région de Waterloo. Les filles avaient été aperçues pour la dernière fois à Hamilton avant d'être réunies avec leur grand-mère.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Coleman Molnar",
+     "title": "What to know about how Amber Alerts work in Ontario",
+     "link": "https://www.cbc.ca/news/canada/hamilton/amber-alert-helped-locate-two-missing-girls-9.7453126?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.816393,1378500336000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Des barrières obligatoires devant les nouvelles garderies dès 2027",
+   "summary": "La province resserre de nouveau les règles de sécurité des garderies après une tragédie. L'installation de barrières sera obligatoire devant les nouvelles installations en 2027.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Sécurité des garderies : la province resserre de nouveau les règles après une tragédie",
+     "link": "https://ici.radio-canada.ca/article/info/2296265/garderie-enfants-securite-accident-mort",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/timmins-garderie-barrieres.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "L'Ontario dévoile une stratégie de 10 ans pour l'industrie de la défense",
+   "summary": "L'Ontario a annoncé une nouvelle stratégie de 10 ans pour renforcer sa position dans l'industrie de la défense au cours de la prochaine décennie, visant à faire croître et à soutenir le secteur dans la province.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Joshua Freeman",
+     "title": "Ontario announces plan to lean into defence industry over next decade",
+     "link": "https://www.ctvnews.ca/toronto/politics/queens-park/article/ontario-announces-plan-to-lean-into-defence-industry-over-next-decade/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/XE3YOPO36NHNTO53F3GDMTXIVU.JPG?auth=ac848e709c79ee7fbd101f9bd3a6b52376cd76ff65eca793233ecb41fa22bd54&smart=true&width=4032&height=3024",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le premier ministre de l'Ontario appuie une « loi du château fort »",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "Home invasions: What to know about Ontario premier’s push for a ‘castle law’",
+     "link": "https://lfpress.com/news/home-invasions-what-to-know-about-ontario-premiers-push-for-a-castle-law/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/HomeInvasion-e1796762498232.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La loi ontarienne sur le dépassement s'élargit aux véhicules de travail",
+   "summary": "À partir du 1er janvier, la loi ontarienne sur le dépassement s'appliquera aux véhicules de travail munis de gyrophares ambre, y compris les véhicules d'utilités publiques, d'assistance routière et de collecte des déchets.",
+   "articles": [
+    {
+     "outlet": "BarrieToday",
+     "author": "BarrieToday Staff",
+     "title": "Ontario drivers face steeper risks under expanded move-over law",
+     "link": "https://www.barrietoday.com/police-beat/ontario-drivers-face-steeper-risks-under-expanded-move-over-law-13106068",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/06062025hydroonetruck.jpeg;w=960",
+     "image_credit": "Kevin Lamb/BarrieToday"
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Des travailleurs blessés manifestent contre la fermeture des bureaux",
+   "summary": "Le Thunder Bay and District Injured Workers Support Group a tenu son rassemblement annuel de Noël devant les anciens bureaux du WSIB, rejoint par des membres du public. Le groupe s'est penché sur les défis liés à la fermeture des bureaux en personne du WSIB à Thunder Bay, Timmins, North Bay et Windsor.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Nicky Shaw",
+     "title": "Thunder Bay & District Injured Workers Support Group voice ongoing concerns over WSIB services",
+     "link": "https://www.cbc.ca/news/canada/thunder-bay/injured-workers-9.7451754?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/9595a443-1de1-4cd6-be2f-bafc62be96e4,1796686119483/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Les libéraux de l'Ontario minimisent la chute dans les sondages",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Ontario liberals shrug off plunge in polls under new leader",
+     "link": "https://www.thestar.com/politics/provincial/ontario-liberals-shrug-off-plunge-in-polls-under-new-leader/article_98eaa373-259b-4785-a080-658cbc104676.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Des députés d'opposition sauvent Intimate Images Protection Act après une erreur de vote",
+   "summary": "Les députés néo-démocrates, libéraux et verts ont facilité le renouveau de Intimate Images Protection Act après que des députés progressistes-conservateurs ont voté par erreur contre un projet de loi de leur propre gouvernement.",
+   "articles": [
+    {
+     "outlet": "The Trillium",
+     "author": "Charlie Pinkerton and Tina Yazdani",
+     "title": "‘It was chaos’: opposition MPPs rescue Intimate Images Protection Act after PCs’ mis-vote",
+     "link": "https://www.thetrillium.ca/insider-news/politics/it-was-chaos-opposition-mpps-rescue-intimate-images-protection-act-after-pcs-mis-vote-13108643",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/trillium/images/anthonyleardi_socialpolicycommittee_071226.jpeg;w=960",
+     "image_credit": "Tina Yazdani/The Trillium"
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Des municipalités répliquent aux accusations de la ministre de l'Éducation",
+   "summary": "Une note destinée aux gestionnaires municipaux des services sociaux indique que jusqu'à 6000 places en garde éducative à la petite enfance risquent de ne pas respecter le délai de construction du 31 décembre. Le ministre de l'Éducation, Calandra, affirme que les parents ne peuvent pas continuer à attendre.",
+   "articles": [
+    {
+     "outlet": "The Trillium",
+     "author": "Tina Yazdani",
+     "title": "Municipalities push back on education minister’s claim that they are to blame for child-care delays",
+     "link": "https://www.thetrillium.ca/insider-news/education-and-training/municipalities-push-back-on-education-ministers-claim-that-they-are-to-blame-for-child-care-delays-13106106",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/trillium/cp174503084.JPG;w=960",
+     "image_credit": "THE CANADIAN PRESS/Nathan Denette"
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le prochain essor solaire de l'Ontario évitera-t-il la guerre culturelle?",
+   "summary": "L'énergie solaire porte un lourd fardeau politique en Ontario. Un nouveau modèle pourrait réussir à s'en défaire, selon TVO.",
+   "articles": [
+    {
+     "outlet": "TVO",
+     "author": "John Michael McGrath",
+     "title": "Can Ontario’s next solar boom avoid the culture war?",
+     "link": "https://www.tvo.org/article/can-ontarios-next-solar-boom-avoid-the-culture-war",
+     "angle": "",
+     "also_in": [],
+     "image": "https://files.tvo.org/files/s3fs-public/media-library/gettyimages-2169877472.jpg?VersionId=zM9xFVIogBtVuEuocd_OpY9gRt8VD6dn",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

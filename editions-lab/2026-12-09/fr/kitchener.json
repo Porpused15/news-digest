@@ -1,0 +1,492 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "kitchener",
+ "name": "Kitchener-Waterloo, Guelph & Midwestern Ontario",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil régional entend des options pour répondre à la demande en eau d'ici 2051",
+   "summary": "Le conseil régional a eu l'occasion de poser des questions sur l'avenir de la stratégie hydrique de la région, alors que le personnel a présenté plusieurs options à court et à long terme pour répondre à la demande de service en 2051, quand la région est censée atteindre un million d'habitants.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Carmen Groleau",
+     "title": "Region's staff answer questions on proposed solutions to meet future water demand",
+     "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/region-s-staff-answer-questions-on-proposed-solutions-to-meet-future-water-demand-9.7452489?cmp=rss",
+     "angle": "Détaille les options à court et à long terme présentées par le personnel pour répondre à la demande en eau d'ici 2051.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/87671b3f-36a4-4dc4-abc4-9d21efa94ecc,1796743967289/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5280%2C2970%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Staff answered questions on future water demand.",
+      "claims": [
+       "Groundwater will no longer be sustainable in 2051.",
+       "Wilkinson raised concerns about taking water from Wilmot."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Pam Law",
+        "primary": true,
+        "side": 1,
+        "role": "water infrastructure director",
+        "stake": "party"
+       },
+       {
+        "name": "Doug Craig",
+        "primary": true,
+        "side": 1,
+        "role": "regional councillor",
+        "stake": "party"
+       },
+       {
+        "name": "Michael Harris",
+        "primary": true,
+        "side": 1,
+        "role": "regional councillor",
+        "stake": "party"
+       },
+       {
+        "name": "Kris Wilkinson",
+        "primary": true,
+        "side": 2,
+        "role": "Wilmot mayor",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Region of Waterloo staff and council",
+       "Township of Wilmot residents relying on private wells"
+      ],
+      "lead_with": "Regional council heard staff presentations on options to meet water demand by 2051.",
+      "lead_agree": 0,
+      "lead_of": 0,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Region of Waterloo": 0,
+       "Township of Wilmot": 0
+      },
+      "tilt_rel": {
+       "Region of Waterloo": -1.0,
+       "Township of Wilmot": 1.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Waterloo region chair committed to long term correction",
+     "link": "https://www.stcatharinesstandard.ca/news/ontario/waterloo-region-chair-committed-to-long-term-correction/article_0c43ef25-3dc3-5022-9e7e-32d7f795aa86.html",
+     "angle": "Fait rapport sur l'engagement du président du Waterloo region à corriger le tir à long terme sur la stratégie hydrique.",
+     "also_in": [
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Waterloo region chair faces dual-role scrutiny.",
+      "claims": [
+       "Davey has faced scrutiny over holding both positions.",
+       "The letters align regional decisions with provincial objectives."
+      ],
+      "loaded": [
+       "scrutiny and criticism"
+      ],
+      "sources": [
+       {
+        "name": "Scott Davey",
+        "primary": true,
+        "side": 1,
+        "role": "Region of Waterloo chair",
+        "stake": "party"
+       },
+       {
+        "name": "Mike Farwell",
+        "primary": false,
+        "side": 0,
+        "role": "Kitchener broadcaster",
+        "stake": "other"
+       },
+       {
+        "name": "The Record",
+        "primary": false,
+        "side": 0,
+        "role": "news outlet",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Region of Waterloo staff and council"
+      ],
+      "lead_with": null,
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Region of Waterloo": 1.0,
+       "Township of Wilmot": -1.0
+      },
+      "tilt_rel": {
+       "Region of Waterloo": 1.0,
+       "Township of Wilmot": -1.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Pam Law",
+      "role": "water infrastructure director",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Doug Craig",
+      "role": "regional councillor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Michael Harris",
+      "role": "regional councillor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Kris Wilkinson",
+      "role": "Wilmot mayor",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Scott Davey",
+      "role": "Region of Waterloo chair",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "St. Catharines Standard"
+      ]
+     },
+     {
+      "name": "Mike Farwell",
+      "role": "Kitchener broadcaster",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "St. Catharines Standard"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Regional council heard staff presentations on options to meet water demand by 2051.",
+     "lead_agree": 1,
+     "lead_of": 1,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "Region of Waterloo": 0.5,
+      "Township of Wilmot": -0.5
+     },
+     "tilt_rel": {
+      "Region of Waterloo": 0.0,
+      "Township of Wilmot": 0.0
+     }
+    },
+    "only": [
+     {
+      "fact": "Regional council heard staff presentations on options to meet water demand by 2051.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Waterloo Region is expected to reach one million people by 2051.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Staff presented several short- and long-term water supply options.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Groundwater will no longer be a sustainable option in 2051.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Options are part of the region's Water Supply Strategy Update.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Short-term option includes expanding groundwater wells.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Another option blends deeper-aquifer water with existing groundwater wells.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Long-term options include an 80 km Lake Erie pipeline.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Long-term options include a Grand River dam and reservoir.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Reservoir would require 600 hectares 20 km outside the region.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Pam Law is director of water and waste water infrastructure management.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Law said each long-term solution is a massive capital project.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Law said the region would focus on a singular long-term investment.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Councillors Michael Harris and Doug Craig raised cost questions.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Craig cited other major projects and short-term cost concerns.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Law said some short-term projects are already in the 2027 budget.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Law said cost estimates will come back to council in the new year.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Harris said the pipeline could receive provincial support.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wilmot Mayor Kris Wilkinson raised concerns about water extraction.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Wilkinson asked how rural private well owners will be reassured.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Law said there will be testing and community engagement.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Law said monitoring information is made public every six months.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Law said surface water could improve system efficiency.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Region of Waterloo staff and council",
+     "Township of Wilmot residents relying on private wells"
+    ],
+    "field_tilt": {
+     "Region of Waterloo": 0.5,
+     "Township of Wilmot": -0.5
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La construction de la rue Lancaster nuit aux ventes à Kitchener",
+   "summary": "Un projet de reconstruction routière de plusieurs années sur Lancaster Street à Kitchener impose de lourdes pertes financières aux entreprises locales. Certains propriétaires disent qu'ils pourraient être forcés de fermer si le trafic de la clientèle ne se rétablit pas.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Heather Senoran",
+     "title": "Business owners worry about potential closures as Lancaster Street construction hurts sales",
+     "link": "https://www.ctvnews.ca/kitchener/article/business-owners-worry-about-closures-as-lancaster-street-construction-hurts-sales/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/URHYEDUNQRBSHMLAFKFURNDEBY.png?auth=4ec35705fad9cd587ecf13ff3d492b58c995a6128fd06b718d305e31fdafa103&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Des camions salateurs « intelligents » déployés à Guelph et Niagara Region",
+   "summary": "Deux municipalités du sud de l'Ontario utilisent une technologie intelligente pour orienter le fonctionnement de leur flotte de véhicules d'entretien cet hiver.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Krista Sharpe-Kilpatrick",
+     "title": "‘Smart’ salt trucks deployed in Guelph and Niagara Region",
+     "link": "https://www.ctvnews.ca/kitchener/guelph/article/smart-salt-trucks-deployed-in-guelph-and-niagara-region/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/BOFYTVTJR5CR7LBMCA27FCK52U.png?auth=979e120fb39406a05cb874db2c2d2cb303ddb968605f17616ac12c0466f8f6d2&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener",
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Des municipalités de la région de Waterloo mènent une étude d'apaisement",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Waterloo Region Record",
+     "author": "",
+     "title": "Waterlooregion townships traffic calming study",
+     "link": "https://www.therecord.com/news/council/waterlooregion-townships-traffic-calming-study/article_3d949acc-3055-5146-8de2-a6c54a174586.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Une brèche à la centrale nucléaire de Bruce a causé une tuerie de poissons",
+   "summary": "Une barrière de protection à la plus grande centrale nucléaire du Canada présentait une brèche de quatre mètres sous elle depuis au moins 16 ans. L'office de réglementation nucléaire du Canada a dit à CBC News que ce défaut avait contribué à la mort de millions de poissons en 2025.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Colin Butler",
+     "title": "Bruce nuclear plant barrier had hole for 16 years that helped cause massive fish kill, regulator says",
+     "link": "https://www.cbc.ca/news/canada/bruce-power-fish-barrier-gap-9.7442174?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/6315e54b-c1ff-45f3-a9ac-4d735fb55cf4,1796093192155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C116%2C1240%2C697%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "red-deer",
+ "name": "Red Deer & Central Alberta",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Deux soldats blessés dans l'incendie de la BCF Wainwright sortis de l'hôpital",
+   "summary": "Deux soldats blessés dans un incendie mortel à la base des Forces canadiennes Wainwright, en Alberta, ont été congédiés de l'hôpital, indique Canadian Armed Forces. Dix-neuf soldats restent hospitalisés en Alberta et en Ontario, sept semaines après qu'un feu de broussailles a encerclé des troupes lors d'un exercice d'entraînement.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "2 more soldiers injured in CFB Wainwright fire released from hospital",
+     "link": "https://globalnews.ca/news/12184876/cfb-wainwright-injured-soldier-update-week-7/",
+     "angle": "Précise le délai de sept semaines depuis l'incendie survenu lors d'un exercice d'entraînement",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/10/image3.jpeg?quality=65&strip=all",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Two more soldiers released from hospital.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Canadian Armed Forces",
+        "primary": true,
+        "side": 0,
+        "role": "military organization",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Two soldiers injured in the CFB Wainwright fire have been discharged from hospital.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [
+       "The fire at CFB Wainwright was deadly."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Two more soldiers injured in fire at CFB Wainwright released from hospital: military (Alberta)",
+     "link": "https://www.castanet.net/news/Alberta/640509/Two-more-soldiers-injured-in-fire-at-CFB-Wainwright-released-from-hospital-military",
+     "angle": "Mentionne que le bilan était auparavant de 21 soldats en Alberta, en Ontario et en Colombie-Britannique",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Two more soldiers discharged from hospital.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Canadian Armed Forces",
+        "primary": true,
+        "side": 0,
+        "role": "military organization",
+        "stake": "other"
+       },
+       {
+        "name": "Officials",
+        "primary": false,
+        "side": 0,
+        "role": "unnamed officials",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Two soldiers injured in the CFB Wainwright fire have been discharged from hospital.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "2 more soldiers injured in fire at CFB Wainwright released from hospital: military",
+     "link": "https://www.ctvnews.ca/edmonton/article/2-more-soldiers-injured-in-fire-at-cfb-wainwright-released-from-hospital-military/",
+     "angle": "Sommaire direct des congés de l'hôpital",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/N2SLODD67WHVIYCSDM54ET3NMU.jpg?auth=f020f14801cbc6a66a4a8f7b74960c4f753e133c33a8a50b0fc9bc8cd3a64ee7&smart=true&width=1400&height=933",
+     "image_credit": "Christopher Katsarov",
+     "coverage": {
+      "kind": "news",
+      "lead": "Two more soldiers released from hospital.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "military",
+        "primary": true,
+        "side": 0,
+        "role": "military organization",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Two soldiers injured in the CFB Wainwright fire have been discharged from hospital.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [
+       "Nineteen soldiers remain hospitalized in Alberta and Ontario."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Two more soldiers injured in CFB Wainwright fire released from hospital",
+     "link": "https://www.cbc.ca/news/canada/edmonton/two-soldiers-wainwright-released-hospital-9.7453625?cmp=rss",
+     "angle": "Rapport concis sur les congés de l'hôpital",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5a9cea8a-dbc5-4b52-920f-c3e5479eef41,1796775636615/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Two more soldiers released from hospital.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Two soldiers injured in the CFB Wainwright fire have been discharged from hospital.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [
+       "The discharge information comes from the Canadian Armed Forces.",
+       "Nineteen soldiers remain hospitalized in Alberta and Ontario."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Two soldiers wounded in Wainwright fire discharged from hospital",
+     "link": "https://www.theglobeandmail.com/canada/alberta/article-wainwright-fire-soldiers-hospital/",
+     "angle": "Brève confirmation des 19 soldats encore hospitalisés",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/QA7THLAJJNGKZK7HL7KGKN2RQM.jpg?auth=daaaa85560df093bf49bf18da8be730123c28f4e3a0fd084fd820dc2a3548837&smart=true&width=3872&height=2581",
+     "image_credit": "Christopher Katsarov",
+     "coverage": {
+      "kind": "news",
+      "lead": "Two soldiers discharged; nineteen remain hospitalized.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Canadian Armed Forces",
+        "primary": true,
+        "side": 0,
+        "role": "military organization",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Two soldiers injured in the CFB Wainwright fire have been discharged from hospital.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [
+       "The discharge information comes from the Canadian Armed Forces."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Two more soldier injured in fire at cfb wainwright released from hospital military",
+     "link": "https://www.thestar.com/news/canada/two-more-soldier-injured-in-fire-at-cfb-wainwright-released-from-hospital-military/article_8272c8d7-d955-569f-a87c-32f6aba7b146.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Two more soldiers released from hospital.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "military",
+        "primary": true,
+        "side": 0,
+        "role": "military organization",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Two soldiers injured in the CFB Wainwright fire have been discharged from hospital.",
+      "lead_agree": 5,
+      "lead_of": 5,
+      "shared": 4,
+      "left_out": [
+       "Nineteen soldiers remain hospitalized in Alberta and Ontario.",
+       "The fire at CFB Wainwright was deadly."
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Canadian Armed Forces",
+      "role": "military organization",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Global News",
+       "Castanet",
+       "The Globe and Mail"
+      ]
+     },
+     {
+      "name": "military",
+      "role": "military organization",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CTV News",
+       "Toronto Star"
+      ]
+     },
+     {
+      "name": "Officials",
+      "role": "unnamed officials",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Castanet"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 6
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Two soldiers injured in the CFB Wainwright fire have been discharged from hospital.",
+     "lead_agree": 6,
+     "lead_of": 6,
+     "shared": 4,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "The fire occurred seven weeks ago.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "A grass fire overtook troops during a training exercise.",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Officials last week said 21 soldiers were hospitalized in Alberta, Ontario, and British Columbia.",
+      "outlets": [
+       "Castanet"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "red-deer"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Red Deer approuve un permis pour l'hébergement d'urgence Project Nexus",
+   "summary": "Le conseil municipal de Red Deer a approuvé à l'unanimité un nouveau permis d'aménagement assorti de conditions pour l'hébergement d'urgence de la phase 1, à l'installation Project Nexus dans le parc industriel Riverside.",
+   "articles": [
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "Sean McIntosh",
+     "title": "Red Deer council approves new permit for Project Nexus emergency shelter",
+     "link": "https://reddeeradvocate.com/2026/12/08/red-deer-council-approves-new-permit-for-project-nexus-emergency-shelter/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "red-deer"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Red Deer établit des principes pour les négociations sur l'autoroute 2",
+   "summary": "Le conseil de Red Deer a accepté la décision du gouvernement de l'Alberta de poursuivre l'élargissement de l'autoroute 2 entre la 32e rue et l'autoroute 11, et a approuvé des principes pour les négociations.",
+   "articles": [
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "Sean McIntosh",
+     "title": "Red Deer council sets principles for negotiations as Highway 2 expansion moves ahead",
+     "link": "https://reddeeradvocate.com/2026/12/08/council-reluctantly-accepts-provincial-governments-decision-to-proceed-with-highway-2-expansion-project/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "red-deer"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Le service Action Bus de Red Deer réduit après un rappel de véhicules",
+   "summary": "La City of Red Deer réduit le service Action Bus afin que des réparations puissent être effectuées à huit autobus visés par un rappel de sécurité émis par Fiat Chrysler Automobiles.",
+   "articles": [
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "none",
+     "title": "Red Deer Action Bus service temporarily reduced after vehicle recall",
+     "link": "https://reddeeradvocate.com/2026/12/08/action-bus-service-temporarily-reduced-after-vehicle-recall/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "red-deer"
+   ]
+  }
+ ]
+}

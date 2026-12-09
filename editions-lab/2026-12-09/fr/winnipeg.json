@@ -1,0 +1,356 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "winnipeg",
+ "name": "Winnipeg, Interlake & Northern Manitoba",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Winnipeg réduit temporairement le fluor dans l'eau potable",
+   "summary": "La City of Winnipeg réduit les niveaux de fluor dans son traitement d'eau potable en raison d'une pénurie nationale de ce minéral. La ville dit que cette réduction temporaire permettra de maintenir une dose moindre jusqu'à l'arrivée de la prochaine livraison, prévue à la mi-décembre.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Winnipeg temporarily reducing fluoride in water amid nationwide shortage",
+     "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-water-fluoride-shortage-9.7453202?cmp=rss",
+     "angle": "Indique que la réduction devrait durer au moins environ une semaine.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.5385425,1678474280000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5000%2C2812%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Winnipeg reducing fluoride amid nationwide shortage",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "City of Winnipeg",
+        "primary": true,
+        "side": 0,
+        "role": "municipal government",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The reduction is due to a nationwide shortage of fluoride.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "CTVNewsWinnipeg.ca Staff",
+     "title": "Winnipeg temporarily reducing fluoride levels in drinking water treatment. Here’s why",
+     "link": "https://www.ctvnews.ca/winnipeg/article/winnipeg-temporarily-reducing-fluoride-levels-in-drinking-water-treatment-heres-why/",
+     "angle": "Confirme que la ville a annoncé le changement mardi.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/ATXKM3YFEGEECT4KAUE6LXZ6YQ.jpg?auth=07f5e52dba52a6589390b58639a8e86ef975d3c9fff64efd996ce5a0b7ff970e&smart=true&width=1400&height=936",
+     "image_credit": "JONATHAN HAYWARD",
+     "coverage": {
+      "kind": "news",
+      "lead": "Winnipeg temporarily reducing fluoride levels, city announced",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "City of Winnipeg",
+        "primary": true,
+        "side": 0,
+        "role": "municipal government",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "City of Winnipeg is reducing fluoride levels in drinking water treatment.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "The reduction is due to a nationwide shortage of fluoride."
+      ],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Winnipeg temporarily reducing fluoride in drinking water due to national shortage",
+     "link": "https://winnipeg.citynews.ca/2026/12/08/winnipeg-temporarily-reducing-fluoride-in-drinking-water-due-to-national-shortage/",
+     "angle": "Comprend la déclaration de la ville selon laquelle la prochaine livraison est prévue à la mi-décembre.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Winnipeg reducing fluoride due to national shortage",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "City of Winnipeg",
+        "primary": true,
+        "side": 0,
+        "role": "municipal government",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The reduction is due to a nationwide shortage of fluoride.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [],
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Fluoride levels reduced in winnipeg drinking water to stretch supply",
+     "link": "https://www.thestar.com/news/canada/manitoba/fluoride-levels-reduced-in-winnipeg-drinking-water-to-stretch-supply/article_5fbb8f48-5f84-5e72-aae8-435707840c9c.html",
+     "angle": "Couverture supplémentaire de la réduction du fluor.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Fluoride levels reduced to stretch supply",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The reduction is due to a nationwide shortage of fluoride.",
+      "lead_agree": 2,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "The reduction is temporary."
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "City of Winnipeg",
+      "role": "municipal government",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "CTV News",
+       "CityNews"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "The reduction is due to a nationwide shortage of fluoride.",
+      "outlets": [
+       "CBC News",
+       "CityNews",
+       "Toronto Star"
+      ]
+     },
+     {
+      "lead": "City of Winnipeg is reducing fluoride levels in drinking water treatment.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 4
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "The reduction is due to a nationwide shortage of fluoride.",
+     "lead_agree": 3,
+     "lead_of": 4,
+     "shared": 3,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "A smaller dose of fluoride will be maintained until next shipment.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Next shipment of fluoride expected to arrive in mid-December.",
+      "outlets": [
+       "CityNews"
+      ]
+     },
+     {
+      "fact": "Fluoride helps prevent tooth decay.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Reduced fluoride levels will last at least the next week or so.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "City announced the reduction on Tuesday.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "City says the change will have no impact.",
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "winnipeg"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Winnipeg retarde le vote sur les règles de location à court terme",
+   "summary": "Les conseillers municipaux de Winnipeg ont retardé une décision sur la mise à jour des règles de location à court terme de la ville après que Airbnb se sont opposés aux nouvelles exigences imposées aux hôtes locaux.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Cameron MacLean",
+     "title": "Committee delays vote on Winnipeg short-term rental rules after pushback from Airbnb",
+     "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-short-term-rental-rules-police-hq-inquiry-south-transcona-9.7453446?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ce0162b3-f59f-4480-af3b-451849ae02b9,1784776159382/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "winnipeg"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Winnipeg lance un comité consultatif des services en français",
+   "summary": "La Ville de Winnipeg a entamé le processus de création d'un comité consultatif des services en français. Les fonctionnaires municipaux devront présenter un cadre de mise en œuvre d'ici septembre 2027.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Winnipeg lance le processus de création d’un comité consultatif des services en français",
+     "link": "https://ici.radio-canada.ca/article/info/2305956/winnipeg-comite-consultatif-services-francais",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bilinguisme-francais-anglais-langues-officielles-service-deux-langues-60625.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "winnipeg"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un simulateur de réalité virtuelle pour former les premiers répondants",
+   "summary": "Les premiers répondants de Winnipeg utilisent un nouveau programme de réalité virtuelle alimenté par l'intelligence artificielle, développé en partenariat avec l'Université du Manitoba et le Dr Lawrence Gillman. L'outil permet de s'exercer à annoncer des décès aux familles. L'instructeur paramédic André Lacroix et le Dr Gillman indiquent que le simulateur aide à atténuer les impacts psychologiques comme l'épuisement professionnel et le trouble de stress post-traumatique.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Entraînement en réalité virtuelle par IA pour les premiers répondants",
+     "link": "https://ici.radio-canada.ca/videos/1-10830304/entrainement-en-realite-virtuelle-par-ia-pour-premiers-repondants",
+     "angle": "Présente le partenariat avec l'Université du Manitoba et rapporte que 545 membres ont déjà suivi la formation.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/ia-intelligence-humaine.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une IA pour se former à l’annonce de mauvaises nouvelles aux proches des patients",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/le-6-a-9/segments/rattrapage/2550399/un-nouvel-outil-ia-pour-premiers-intervenants-winnipeg",
+     "angle": "Met l'accent sur l'objectif des conversations difficiles, en cas de décès ou de maladie incurable.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ambulanciers-paramedics-penurie-winnipeg-pompiers-syndicat.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "winnipeg"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La police du Manitoba intensifie les points de contrôle des Fêtes",
+   "summary": "La police partout au Manitoba intensifie les points de contrôle des Fêtes, Winnipeg police ayant arrêté 737 véhicules et pris des mesures contre 16 conducteurs rien que lors de la première semaine. Deux conducteurs ont été accusés criminellement.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Police ramp up holiday Checkstops as a Manitoba man shares the lasting impact of impaired driving",
+     "link": "https://winnipeg.citynews.ca/2026/12/08/police-ramp-up-holiday-checkstops-as-a-manitoba-man-shares-the-lasting-impact-of-impaired-driving/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "winnipeg"
+   ]
+  }
+ ]
+}

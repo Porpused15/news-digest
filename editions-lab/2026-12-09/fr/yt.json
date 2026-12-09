@@ -1,0 +1,425 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "yt",
+ "name": "Yukon",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Carcross/Tagish First Nation bannira les dealers de drogue",
+   "summary": "Carcross/Tagish First Nation annonce qu'elle bannira les dealers de drogue de la communauté afin de les « nommer et shamer ». Dans une lettre datée du 7 décembre, la Première Nation affirmant que cette démarche vise à « prendre position contre la crise de la drogue toxique » invoque également les lois traditionnelles.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Paul Tukker",
+     "title": "Carcross/Tagish First Nation in Yukon to 'name and shame' drug dealers through banishment",
+     "link": "https://www.cbc.ca/news/canada/north/carcross-tagish-first-nation-in-yukon-to-name-and-shame-drug-dealers-through-banishment-9.7453230?cmp=rss",
+     "angle": "La déclaration complète de la Première Nation, y compris la façon dont elle présente cette démarche comme un geste contre la crise de la drogue toxique.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3716174a-7750-4233-97d5-c0dfd23b416e,1775162390041/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "First Nation's banishment plan to name and shame dealers",
+      "claims": [
+       "Some banishment efforts have raised questions about rights and legalities."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Ian Foss",
+        "primary": true,
+        "side": 1,
+        "role": "First Nation executive director",
+        "stake": "party"
+       },
+       {
+        "name": "Carcross/Tagish First Nation",
+        "primary": true,
+        "side": 1,
+        "role": "First Nation leadership",
+        "stake": "party"
+       },
+       {
+        "name": "Yukon chief coroner",
+        "primary": true,
+        "side": 0,
+        "role": "territorial chief coroner",
+        "stake": "authority"
+       },
+       {
+        "name": "RCMP",
+        "primary": false,
+        "side": 0,
+        "role": "police partner",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [
+       "Yukon News"
+      ],
+      "sides_named": [
+       "Carcross/Tagish First Nation"
+      ],
+      "lead_with": "Carcross/Tagish First Nation says it will banish drug dealers from its community.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Carcross/Tagish First Nation": 0.5,
+       "Drug dealers and traffickers": -0.5
+      },
+      "tilt_rel": {
+       "Carcross/Tagish First Nation": -0.5,
+       "Drug dealers and traffickers": 0.5
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Yukon News",
+     "author": "Jake Howarth",
+     "title": "Carcross/Tagish First Nation to banish drug dealers amid toxic-drug deaths",
+     "link": "https://yukon-news.com/2026/12/08/carcross-tagish-first-nation-to-banish-drug-dealers-amid-toxic-drug-deaths/",
+     "angle": "Des détails sur la lettre datée du 7 décembre et sur les lois traditionnelles invoquées par la Première Nation.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "First Nation to banish drug dealers amid deaths",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Carcross/Tagish First Nation",
+        "primary": true,
+        "side": 1,
+        "role": "First Nation leadership",
+        "stake": "party"
+       },
+       {
+        "name": "Yukon Chief Coroner Heather Jones",
+        "primary": true,
+        "side": 0,
+        "role": "territorial chief coroner",
+        "stake": "authority"
+       },
+       {
+        "name": "Premier Currie Dixon",
+        "primary": true,
+        "side": 0,
+        "role": "Yukon premier",
+        "stake": "party"
+       },
+       {
+        "name": "Math'ieya Alatini",
+        "primary": true,
+        "side": 1,
+        "role": "Council of Yukon First Nations Grand Chief",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Carcross/Tagish First Nation"
+      ],
+      "lead_with": "Carcross/Tagish First Nation says it will banish drug dealers from its community.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Carcross/Tagish First Nation": 1.0,
+       "Drug dealers and traffickers": -1.0
+      },
+      "tilt_rel": {
+       "Carcross/Tagish First Nation": 0.5,
+       "Drug dealers and traffickers": -0.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Carcross/Tagish First Nation",
+      "role": "First Nation leadership",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Yukon News"
+      ]
+     },
+     {
+      "name": "Ian Foss",
+      "role": "First Nation executive director",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Yukon chief coroner",
+      "role": "territorial chief coroner",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "RCMP",
+      "role": "police partner",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Yukon Chief Coroner Heather Jones",
+      "role": "territorial chief coroner",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Yukon News"
+      ]
+     },
+     {
+      "name": "Premier Currie Dixon",
+      "role": "Yukon premier",
+      "stake": "party",
+      "side": 0,
+      "outlets": [
+       "Yukon News"
+      ]
+     }
+    ],
+    "unheard": [
+     "Drug dealers and traffickers"
+    ],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Carcross/Tagish First Nation says it will banish drug dealers from its community.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 7,
+     "left_out": [
+      "The First Nation declared an opioid state of emergency in January 2022.",
+      "The First Nation says banishment is not a new concept under traditional laws.",
+      "The First Nation says it is not targeting citizens who struggle with addictions.",
+      "The First Nation says it has authority to banish people from its territory."
+     ],
+     "tilt": {
+      "Carcross/Tagish First Nation": -1.0,
+      "Drug dealers and traffickers": 1.0
+     },
+     "tilt_rel": {
+      "Carcross/Tagish First Nation": -1.75,
+      "Drug dealers and traffickers": 1.75
+     }
+    },
+    "only": [
+     {
+      "fact": "The First Nation describes the move as a way to \"name and shame\" dealers.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The First Nation says the move is about \"taking a stand against the toxic drug crisis.\"",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The Yukon territorial government declared a substance-use health emergency after the First Nation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Yukon chief coroner said 13 Yukoners died from toxic drugs since July.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Yukon chief coroner reported 11 confirmed toxic substance-related deaths since July.",
+      "outlets": [
+       "Yukon News"
+      ]
+     },
+     {
+      "fact": "Ten of the 11 confirmed deaths were First Nations; eight were female.",
+      "outlets": [
+       "Yukon News"
+      ]
+     },
+     {
+      "fact": "Ian Foss is the First Nation's executive director.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Other northern and Canadian Indigenous communities have enacted or proposed banishment.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Some banishment efforts have raised questions about individual rights and legalities.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "It is not clear how the First Nation will decide or enforce banishments.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The First Nation is working with legal counsel and the RCMP on enforcement.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Five people were ordered banished from Taku River Tlingit territory.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Premier Currie Dixon said the Yukon government's substance-use strategy hasn't been working well.",
+      "outlets": [
+       "Yukon News"
+      ]
+     },
+     {
+      "fact": "Council of Yukon First Nations Grand Chief said the existing response is not doing enough.",
+      "outlets": [
+       "Yukon News"
+      ]
+     },
+     {
+      "fact": "The First Nation says it will also uphold banishment orders from other Indigenous governments.",
+      "outlets": [
+       "Yukon News"
+      ]
+     },
+     {
+      "fact": "The First Nation says banishment alone will not resolve the crisis.",
+      "outlets": [
+       "Yukon News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Carcross/Tagish First Nation",
+     "Drug dealers and traffickers"
+    ],
+    "field_tilt": {
+     "Drug dealers and traffickers": -0.75,
+     "Carcross/Tagish First Nation": 0.75
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un jury recommande des réformes à Whitehorse Correctional Centre",
+   "summary": "Un jury coroner a émis sept recommandations à l'endroit de Whitehorse Correctional Centre à la suite d'un décès survenu en 2024. Les recommandations comprennent l'embauche de personnel bilingue et des réformes en matière de prévention du suicide.",
+   "articles": [
+    {
+     "outlet": "Yukon News",
+     "author": "Jake Howarth",
+     "title": "Jury recommends bilingual staff, suicide-prevention reforms at Whitehorse jail",
+     "link": "https://yukon-news.com/2026/12/08/jury-recommends-bilingual-staff-suicide-prevention-reforms-at-whitehorse-jail/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "La première visite officielle de la première ministre du Yukon à Old Crow",
+   "summary": "La première ministre Currie Dixon a effectué sa première visite officielle à Old Crow, où des délégués de Vuntut Gwitchin l'ont accueillie à l'aéroport et lui ont fait faire le tour de la ville. Le chef et le conseil ont également tenu une réunion à huis clos avec Dixon, avant une rencontre avec la communauté à la maison municipale.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Dana Hatherly",
+     "title": "Vuntut Gwitchin chief welcomes Yukon premier’s 1st official trip to Old Crow",
+     "link": "https://www.cbc.ca/news/canada/north/vgfn-welcomes-yukon-premier-currie-dixon-on-first-official-trip-to-old-crow-9.7451606?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ce76c8b3-8339-4a85-b646-2b758160c823,1796681790406/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C756%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Whitehorse recommande le financement de la place Whistle Bend",
+   "summary": "Des employés de la Ville de Whitehorse recommandent au conseil de prévoir 2 millions de dollars au budget pour la construction d'une place dans Whistle Bend. Le financement provisoire serait étalé sur deux exercices budgétaires, à compter de 2028.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Julien Greene",
+     "title": "Whitehorse city staff recommend funding for Whistle Bend town square construction",
+     "link": "https://www.cbc.ca/news/canada/north/yukon-whitehorse-whistle-bend-town-square-budget-9.7452756?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6571456,1709083601000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C756%2C4096%2C2304%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

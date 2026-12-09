@@ -1,0 +1,207 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "quebec-city",
+ "name": "Québec City & Chaudière-Appalaches",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "Un rapport relie profilage racial et interpellations au SPVQ",
+   "summary": "Un rapport indépendant sur les interpellations du Service de police de la Ville de Québec dit que les personnes noires et arabes y sont visées proportionnellement près de trois fois plus souvent que les personnes blanches. Les données reposent sur plus de 1820 fiches d’interpellation colligées entre janvier 2024 et août 2026.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Rapport sur le profilage racial et les interpellations au SPVQ",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2549921/profilage-raciale-au-spvq-reaction-ligue-droits-et-libertes",
+     "angle": "Résume les données principales du rapport et la réaction de Christian Djoko Kamgain.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/police-spvq-ville-quebec.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un rapport sur les interpellations policières à Québec",
+     "link": "https://ici.radio-canada.ca/videos/1-10830742/un-rapport-sur-interpellations-policieres-a-quebec",
+     "angle": "Offre une entrevue radio avec Victor Armony, coauteur du rapport.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tjqc-victor-armony-uqam-profilage-racial-spvq.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Québec veut transformer des églises excédentaires en logements",
+   "summary": "La Ville de Québec confirme son intention de transformer certaines églises excédentaires en logements. Le Journal de Québec présente la mesure en pleine crise du logement.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Ville de Québec: des églises «excédentaires» transformées en logements",
+     "link": "https://www.journaldequebec.com/2026/12/08/ville-de-quebec-des-eglises-excedentaires-transformees-en-logements",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/4ead98e0-7635-11f1-bd22-f1630904e7b3_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1440&h=1920&width=1440",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Le taux d’inoccupation des logements fait du surplace à Québec",
+   "summary": "Le taux d’inoccupation demeure bas dans l’agglomération de Québec, mais augmente sur la Rive-Sud, selon un rapport de la SCHL. Radio-Canada décortique aussi les données marquantes sur le coût du logement dans la ville en 2026.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le taux d’inoccupation des logements fait du surplace à Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2305979/taux-inoccupation-logements-ville-quebec",
+     "angle": "Se concentre sur l’évolution du taux d’inoccupation à Québec et sur la Rive-Sud.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/escalier-appartement-limoilou-quebec.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Combien ça coûte de se loger à Québec en 2026?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10830640/combien-ca-coute-se-loger-a-quebec-en-2026",
+     "angle": "Détaille le coût du logement à Québec en 2026 à partir des données de la SCHL.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logement-locatif-anne-sophie-roy.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Des syndicats demandent au Québec de mieux gérer la congestion liée au tramway",
+   "summary": "Des syndicats invitent le gouvernement du Québec à faire sa part pour amoindrir l'impact des travaux du tramway sur la congestion routière.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Québec invité à en faire plus pour alléger la congestion liée aux travaux du tramway",
+     "link": "https://ici.radio-canada.ca/article/info/2305994/consultation-fonctionnaires-impacts-travaux-tramway",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/travaux-prepratoires-tramway-ville-quebec-ouest-sainte-foy-20261029tramtravaux40-2.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil municipal de Mont-Tourbillon autorise l'entente pour le projet de condos",
+   "summary": "Après une longue saga judiciaire, la Ville de Mont-Tourbillon pourra signer avec le promoteur pour la construction de condos.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Mont Tourbillon : le conseil municipal autorise l’entente du projet de condos",
+     "link": "https://ici.radio-canada.ca/article/info/2305845/lac-beauport-resolution-protocole-mairesse",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mont-tourbillon-44496.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Des extraits vidéo manquants du conseil municipal de Sainte-Pétronille font réagir",
+   "summary": "Une partie de l'intervention de l'ancien maire au conseil municipal d'octobre ne se retrouve nulle part en ligne, ce qui suscite des réactions.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Sainte-Pétronille : des extraits vidéo manquants du conseil municipal font réagir",
+     "link": "https://ici.radio-canada.ca/article/info/2305514/ile-orleans-maire-seance-transparence",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/village-ste-petronille-ile-orleans-automne.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Une grève générale illimitée entame les examens à l'Université Laval",
+   "summary": "Une grève générale illimitée des auxiliaires administratifs, d'enseignement et de recherche débutera malgré la période d'examens des étudiants à l'Université Laval. Babacar Fall, président du Syndicat des travailleuses et travailleurs étudiants et postdoctoraux, expose les revendications du STEP.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’Université Laval en pleins examens",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2550671/greve-personnel-etudiant-a-universite-laval-des-demain",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/babacar-fall-ceml.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Visite des nouvelles installations du Patro Laval",
+   "summary": "Marika Wheeler a visité les nouvelles installations du Patro Laval, un projet de plus de 1,7 million de dollars.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Visite des nouvelles installations du Patro Laval",
+     "link": "https://ici.radio-canada.ca/videos/1-10830728/visite-nouvelles-installations-patro-laval",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/patro-laval-saint-sauveur-quebec.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  }
+ ]
+}

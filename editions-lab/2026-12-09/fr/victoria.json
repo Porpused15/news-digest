@@ -1,0 +1,701 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "victoria",
+ "name": "Victoria & Vancouver Island",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "Des vidéos présentées à l'enquête sur la mort de Jared Lowndes",
+   "summary": "Des vidéos de la fusillade mortelle par la police de Jared Lowndes ont été présentées lors d'une enquête inquisiteure sur sa mort. Lowndes a été tué par des agents de la RCMP de Campbell River qui l'avaient encadré dans un drive-thru de Tim Hortons le 8 juillet 2021. L'enquête a également entendu des témoignages voulant que Lowndes éprouvait une profonde méfiance envers la police.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Karin Larsen",
+     "title": "Videos of fatal police shooting shown at inquest into death of Jared Lowndes",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/jared-lowndes-inquest-fatal-police-shooting-video-9.7453606?cmp=rss",
+     "angle": "Rapporte sur l'enquête inquisiteure et les preuves vidéo présentées.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6099813,1626123999000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C60%2C479%2C269%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Videos of fatal police shooting shown at inquest.",
+      "claims": [
+       "Videos showed the chaotic scene after police boxed Lowndes in.",
+       "Coles used the term 'excited delirium' to describe Lowndes."
+      ],
+      "loaded": [
+       "chaotic scene"
+      ],
+      "sources": [
+       {
+        "name": "Const. Ewan Coles",
+        "primary": true,
+        "side": 1,
+        "role": "RCMP officer at scene",
+        "stake": "party"
+       },
+       {
+        "name": "Neil Chantler",
+        "primary": false,
+        "side": 2,
+        "role": "counsel for Lowndes family",
+        "stake": "party"
+       },
+       {
+        "name": "Independent Investigations Office",
+        "primary": true,
+        "side": 0,
+        "role": "police oversight agency",
+        "stake": "authority"
+       },
+       {
+        "name": "B.C. Prosecution Service",
+        "primary": true,
+        "side": 0,
+        "role": "Crown prosecution agency",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "RCMP",
+       "Jared Lowndes' family"
+      ],
+      "lead_with": "Videos of the fatal police shooting were shown at a coroner's inquest.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Royal Canadian Mounted Police": -0.56,
+       "Lowndes family": 0.5
+      },
+      "tilt_rel": {
+       "Royal Canadian Mounted Police": 2.0,
+       "Lowndes family": -2.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Victoria News",
+     "author": "Marc Kitteringham",
+     "title": "Campbell River man had deep distrust of police, coroner’s inquest hears",
+     "link": "https://vicnews.com/2026/12/08/campbell-river-man-had-deep-distrust-of-police-coroners-inquest-hears/",
+     "angle": "Se concentre sur le témoignage concernant la méfiance de Lowndes envers la police, y compris une lettre qu'il a écrite en 2021.",
+     "also_in": [
+      "Nanaimo News Bulletin"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Lowndes had deep distrust of police, inquest hears.",
+      "claims": [
+       "The letter became 'tragically prophetic.'"
+      ],
+      "loaded": [
+       "tragically prophetic",
+       "deep distrust"
+      ],
+      "sources": [
+       {
+        "name": "Laura Holland",
+        "primary": true,
+        "side": 2,
+        "role": "Lowndes' mother",
+        "stake": "affected"
+       },
+       {
+        "name": "B.C. Prosecution Service",
+        "primary": true,
+        "side": 0,
+        "role": "Crown prosecution agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Independent Investigations Office",
+        "primary": true,
+        "side": 0,
+        "role": "police oversight agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Jared Lowndes' letter",
+        "primary": true,
+        "side": 2,
+        "role": "letter by Lowndes",
+        "stake": "affected"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Jared Lowndes' family"
+      ],
+      "lead_with": "The inquest heard Lowndes had a deep distrust of police.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Royal Canadian Mounted Police": -2.56,
+       "Lowndes family": 2.5
+      },
+      "tilt_rel": {
+       "Royal Canadian Mounted Police": -2.0,
+       "Lowndes family": 2.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Independent Investigations Office",
+      "role": "police oversight agency",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Victoria News"
+      ]
+     },
+     {
+      "name": "B.C. Prosecution Service",
+      "role": "Crown prosecution agency",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Victoria News"
+      ]
+     },
+     {
+      "name": "Const. Ewan Coles",
+      "role": "RCMP officer at scene",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Neil Chantler",
+      "role": "counsel for Lowndes family",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Laura Holland",
+      "role": "Lowndes' mother",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "name": "Jared Lowndes' letter",
+      "role": "letter by Lowndes",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "Victoria News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Videos of the fatal police shooting were shown at a coroner's inquest.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "lead": "The inquest heard Lowndes had a deep distrust of police.",
+      "outlets": [
+       "Victoria News"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Videos of the fatal police shooting were shown at a coroner's inquest.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 5,
+     "left_out": [
+      "The IIO found reasonable grounds to believe officers committed offences.",
+      "B.C. Prosecution Service declined to pursue charges.",
+      "BCPS said evidence did not meet the proof-beyond-reasonable-doubt standard."
+     ],
+     "tilt": {
+      "Royal Canadian Mounted Police": -0.56,
+      "Lowndes family": 0.5
+     },
+     "tilt_rel": {
+      "Royal Canadian Mounted Police": 1.0,
+      "Lowndes family": -1.0
+     }
+    },
+    "only": [
+     {
+      "fact": "Videos of the fatal police shooting were shown at a coroner's inquest.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Officers boxed Lowndes in at a Tim Hortons drive-thru.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The inquest heard Lowndes had a deep distrust of police.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "Lowndes was a Wet'suwet'en First Nation man, age 38.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A responding officer testified lethal force became an option once Lowndes exited with a knife.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lowndes was shot in the back.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "RCMP vehicles pursued Lowndes through the Tim Hortons parking lot.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lowndes fired yellow bear spray from his car windows.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A police dog was sent through the driver-side window.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lowndes stabbed the police dog with a long knife; the dog died.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The knife measured about one foot long including the handle.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Const. Ewan Coles attempted to Taser Lowndes twice with little effect.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Coles testified the Taser was a non-lethal option to incapacitate Lowndes.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lowndes exited the passenger side; three gunshots were heard.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The confrontation lasted approximately 90 seconds.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Coles told IIO investigators he and colleagues exercised incredible patience.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Coles used the term 'excited delirium' to describe Lowndes in his IIO interview.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Coles said he was not aware the term had been rejected by medical bodies.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lowndes had rammed his Audi into a police cruiser earlier that morning.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Const. Colby Hendrickson is believed to have fired the fatal shot.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Hendrickson and retired Sgt. Terry Deley were excused due to medical issues.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Coroner's inquests in B.C. do not find fault.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A five-person jury will review evidence and can make recommendations.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Lowndes was 37 years old at the time of his death.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "A police dog handler was injured during the incident.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "IIO announced in December 2022 it would ask Crown counsel to consider charges against three officers.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "BCPS concluded in April 2024 that evidence did not meet the charge assessment standard.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "The coroner's inquest began on Dec. 7 in Burnaby.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "Laura Holland, Lowndes' mother, testified about his life and distrust of police.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "Holland recounted police handcuffing Lowndes at age 5 during a social services visit.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "Lowndes wrote a letter in 2021 saying the RCMP was going to kill him.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "The letter referenced historical grievances against Indigenous peoples in the justice system.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "Holland described Lowndes as a good, protective father, 'like a teddy bear.'",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "Lowndes had a lifetime firearms ban.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "Lowndes purchased a knife and bear spray to protect his children on family property.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "The letter stated Lowndes would respond with deadly force if officers came with a warrant.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "The inquest did not identify the writer of the letter, though it was understood to be Lowndes.",
+      "outlets": [
+       "Victoria News"
+      ]
+     },
+     {
+      "fact": "Neil Chantler is counsel for the Lowndes family.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The confrontation happened around 9 a.m. PT.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The earlier ramming incident occurred around 5:30 a.m.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "RCMP",
+     "Jared Lowndes' family"
+    ],
+    "field_tilt": {
+     "Royal Canadian Mounted Police": -1.56,
+     "Lowndes family": 1.5
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Saanich franchit une étape pour un immeuble locatif près de l'UVic",
+   "summary": "Un projet de six étages sur la rue Gordon Head à Saanich a franchi une étape d'approbation clé. Le bâtiment comptera 146 logements locatifs avec un espace commercial au rez-de-chaussée.",
+   "articles": [
+    {
+     "outlet": "Times Colonist",
+     "author": "Andrew A. Duffy",
+     "title": "Saanich clears hurdle for rental building across from UVic",
+     "link": "https://www.timescolonist.com/local-news/saanich-clears-hurdle-for-rental-building-across-from-uvic-13106633",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/victoriatimescolonist/json/2026/12/web1_vka-rental-06346.jpg;w=960",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Incendie criminel présumé détruit des décennies d'art à Victoria",
+   "summary": "Un homme a été arrêté après qu'un incendie criminel présumé a dévasté deux institutions de longue date de la scène artistique et musicale de Victoria, détruisant des décennies de travail créatif et laissant une librairie et un atelier d'imprimerie face à un avenir incertain.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Megan Yamoah",
+     "title": "Fire destroys decades of art, threatens future of beloved bookstore and print shop",
+     "link": "https://www.ctvnews.ca/vancouver/vancouver-island/article/fire-destroys-decades-of-art-threatens-future-of-beloved-bookstore-and-print-shop/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/A5U2YWIKNRELBF5EE7CCGXRYGA.png?auth=c95115f3c788eb417008045c1a8f24ffcbae04bb2984b90f354265d681895d3e&smart=true&width=1600&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "La police de Victoria recherche une femme âgée portée disparue",
+   "summary": "La police de Victoria recherche une femme âgée connue sous le nom de Delores, aussi appelée Diane, qui a été aperçue pour la dernière fois en train de quitter son établissement de soins de la rue Niagara.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "Nikhil Nikhil",
+     "title": "Victoria police searching for missing elderly woman",
+     "link": "https://vicnews.com/2026/12/08/victoria-police-searching-for-missing-elderly-woman/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "BC Transit annule 80 trajets pendant l'heure de pointe à Greater Victoria",
+   "summary": "BC Transit annule 80 trajets pendant l'heure de pointe du matin à Greater Victoria. Un horaire révisé est prévu pour entrer en vigueur le 4 janvier et vise à améliorer la fiabilité du service.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "Nikhil Nikhil",
+     "title": "BC Transit cancels 80 trips during Greater Victoria morning rush",
+     "link": "https://vicnews.com/2026/12/08/bc-transit-cancels-80-trips-during-greater-victoria-morning-rush/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Plus de 2500 clients toujours sans électricité à Greater Victoria",
+   "summary": "De forts vents, des arbres tombés et des lignes électriques coupées ont laissé plus de 2500 clients sans électricité dans tout Greater Victoria.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "Nikhil Nikhil",
+     "title": "Update: More than 2,500 remain without power across Greater Victoria",
+     "link": "https://vicnews.com/2026/12/08/more-than-12000-without-power-as-outages-sweep-greater-victoria/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Une équipe desearch and rescue ramène à la sécurité un randonneur perdu",
+   "summary": "Une équipe de recherche et de sauvetage a ramené en sécurité un randonneur perdu à Sooke après plusieurs heures de progression à travers fourrés dans le réseau de sentiers Harbourview Trail.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "none",
+     "title": "Search and rescue team brings lost hiker in Sooke to safety",
+     "link": "https://vicnews.com/2026/12/08/search-and-rescue-team-brings-lost-hiker-in-sooke-to-safety/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des pompiers interviennent dans un incendie d'une église de Vancouver Island",
+   "summary": "Des équipes de pompiers étaient sur les lieux d'un incendie dans une église de Vancouver Island mardi après-midi.",
+   "articles": [
+    {
+     "outlet": "Nanaimo News Bulletin",
+     "author": "Ben Fenlon",
+     "title": "Fire crews tackle blaze at Vancouver Island church",
+     "link": "https://nanaimobulletin.com/2026/12/08/fire-crews-tackle-blaze-at-vancouver-island-church/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Nanaimo envisage d'élargir son programme contre le vandalisme commercial",
+   "summary": "Nanaimo envisage d'élargir son programme de lutte contre le vandalisme visant les entreprises. S'il est approuvé, le budget du programme augmenterait à 50 000 $ par année et serait élargi à l'ensemble de la ville.",
+   "articles": [
+    {
+     "outlet": "Nanaimo News Bulletin",
+     "author": "Robert Barron",
+     "title": "Nanaimo eyes expanding vandalism program for businesses",
+     "link": "https://nanaimobulletin.com/2026/12/08/nanaimo-eyes-expanding-vandalism-program-for-businesses/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  }
+ ]
+}

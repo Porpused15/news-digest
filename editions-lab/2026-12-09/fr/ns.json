@@ -1,0 +1,1436 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "ns",
+ "name": "Nova Scotia",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "La vérificatrice générale de la N.-É. signale des risques pour les finances",
+   "summary": "La vérificatrice générale de la Nova Scotia a rendu un rapport soulignant le déficit record de 1,4 milliard de dollars de la province et les 1,9 milliard de dollars record de dépenses hors budget, et mettant en garde contre d'importants défis budgétaires à venir. Le rapport note également que la dette nette de la province dépasse 22 000 $ par habitant.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lyndsay Armstrong",
+     "title": "Auditor general calls out 'red flags' risking Nova Scotia's financial sustainability",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/ag-red-flags-risking-nova-scotia-financial-sustainability-9.7453180?cmp=rss",
+     "angle": "Détaille le déficit record et les chiffres des dépenses hors budget signalés dans le rapport.",
+     "also_in": [
+      "CTV News",
+      "Global News"
+     ],
+     "image": "https://i.cbc.ca/ais/2f44c5e1-c574-47bd-a965-245503b0b774,1796762384118/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Auditor general calls out red flags on sustainability.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Auditor General Kim Adair",
+        "primary": true,
+        "side": 2,
+        "role": "provincial auditor general",
+        "stake": "authority"
+       },
+       {
+        "name": "Finance Department",
+        "primary": true,
+        "side": 1,
+        "role": "provincial finance department",
+        "stake": "party"
+       },
+       {
+        "name": "Finance Minister John Lohr",
+        "primary": true,
+        "side": 1,
+        "role": "finance minister",
+        "stake": "party"
+       },
+       {
+        "name": "NDP Leader Claudia Chender",
+        "primary": true,
+        "side": 3,
+        "role": "NDP opposition leader",
+        "stake": "party"
+       },
+       {
+        "name": "Liberal Leader Becky Druhan",
+        "primary": true,
+        "side": 4,
+        "role": "Liberal Party leader",
+        "stake": "party"
+       },
+       {
+        "name": "New Brunswick Auditor General Paul Martin",
+        "primary": true,
+        "side": 0,
+        "role": "New Brunswick auditor general",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 4,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Nova Scotia provincial government",
+       "Nova Scotia auditor general",
+       "Nova Scotia NDP",
+       "Nova Scotia Liberal Party"
+      ],
+      "lead_with": "Auditor general warns of major fiscal challenges ahead.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Government of Nova Scotia": 0,
+       "Office of the Auditor General of Nova Scotia": 0.75,
+       "Nova Scotia New Democratic Party": 0,
+       "Nova Scotia Liberal Party": 0
+      },
+      "tilt_rel": {
+       "Government of Nova Scotia": 2.88,
+       "Office of the Auditor General of Nova Scotia": -1.12,
+       "Nova Scotia New Democratic Party": -0.62,
+       "Nova Scotia Liberal Party": -1.12
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Auditor general raises alarm over Nova Scotia’s ‘major fiscal challenges’ on the horizon",
+     "link": "https://halifaxherald.com/news/nova-scotia-news/auditor-general-raises-alarm-over-nova-scotias-major-fiscal-challenges-on-the-horizon/",
+     "angle": "Se penche sur l'avertissement plus large de la vérificatrice générale au sujet des défis budgétaires à venir.",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/tch-rt-091526-kimadair2_305230627.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Auditor general raises alarm over major fiscal challenges.",
+      "claims": [
+       "Auditor general raises alarm over major fiscal challenges on horizon."
+      ],
+      "loaded": [
+       "raises alarm"
+      ],
+      "sources": [
+       {
+        "name": "Nova Scotia auditor general",
+        "primary": true,
+        "side": 2,
+        "role": "provincial auditor general",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Nova Scotia auditor general"
+      ],
+      "lead_with": "Auditor general warns of major fiscal challenges ahead.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 24,
+      "left_out": [
+       "Nova Scotia recorded a record-breaking $1.4-billion deficit.",
+       "Nova Scotia recorded $1.9 billion in over-budget spending.",
+       "Auditor general Kim Adair authored the report.",
+       "Over-budget spending approved by cabinet without legislature vote.",
+       "No other Canadian jurisdiction allows over-budget spending to same extent.",
+       "Adair recommended for four years that government adjust Finance Act.",
+       "Province repeatedly refused to accept recommendation to restrict over-budget spending.",
+       "Finance Department said Finance Act provides accountability and transparency.",
+       "Finance Minister John Lohr said government needs spending flexibility.",
+       "Government said it shares auditor general's concerns about sustainability.",
+       "Province's net debt increased by $3.25 billion in 2025-26 to $24.1 billion.",
+       "Adair said province in very different position than during pandemic surpluses.",
+       "Provincial health care spending almost $8.4 billion in 2025-26.",
+       "Health care spending increased $2.6 billion over five years.",
+       "Adair recommended reinstating health authority board of directors.",
+       "Houston and Health Minister Thompson eliminated health authority board in September 2021.",
+       "Board replaced by a single administrator.",
+       "Health Minister Thompson's department accepted recommendation; new board by January 2028.",
+       "NDP Leader Claudia Chender said relieved board will be reinstated.",
+       "Chender said NDP has pushed for board since it was disbanded.",
+       "Chender concerned about precarious fiscal situation and refusal to restrict spending.",
+       "Liberal Leader Becky Druhan echoed concerns about accountability and transparency."
+      ],
+      "tilt": {
+       "Government of Nova Scotia": -4.75,
+       "Office of the Auditor General of Nova Scotia": 2.25,
+       "Nova Scotia New Democratic Party": 0,
+       "Nova Scotia Liberal Party": 2.25
+      },
+      "tilt_rel": {
+       "Government of Nova Scotia": -3.88,
+       "Office of the Auditor General of Nova Scotia": 1.12,
+       "Nova Scotia New Democratic Party": 0.12,
+       "Nova Scotia Liberal Party": 2.62
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La vérificatrice générale de la N.-É. tire la sonnette d’alarme sur les finances de 2026",
+     "link": "https://ici.radio-canada.ca/article/info/2305949/verificatrice-generale-finances-2026-nouvelle-ecosse",
+     "angle": "Couverture en français avec des détails supplémentaires sur la dette nette par habitant et les finances de 2026.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/verificatrice-generale-nouvelle-ecosse-kim-adair.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Auditor general sounds alarm on 2026 finances.",
+      "claims": [
+       "Auditor general predicts major budgetary challenges for province.",
+       "Opposition parties called financial situation very serious."
+      ],
+      "loaded": [
+       "tire la sonnette d'alarme"
+      ],
+      "sources": [
+       {
+        "name": "Auditor General Kim Adair",
+        "primary": true,
+        "side": 2,
+        "role": "provincial auditor general",
+        "stake": "authority"
+       },
+       {
+        "name": "Finance Department",
+        "primary": true,
+        "side": 1,
+        "role": "provincial finance department",
+        "stake": "party"
+       },
+       {
+        "name": "NDP Leader Claudia Chender",
+        "primary": true,
+        "side": 3,
+        "role": "NDP opposition leader",
+        "stake": "party"
+       },
+       {
+        "name": "Liberal Leader Becky Druhan",
+        "primary": true,
+        "side": 4,
+        "role": "Liberal Party leader",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 4,
+      "sides_of": 4,
+      "relies_on": [],
+      "sides_named": [
+       "Nova Scotia provincial government",
+       "Nova Scotia auditor general",
+       "Nova Scotia NDP",
+       "Nova Scotia Liberal Party"
+      ],
+      "lead_with": "Auditor general warns of major fiscal challenges ahead.",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [],
+      "tilt": {
+       "Government of Nova Scotia": -1.5,
+       "Office of the Auditor General of Nova Scotia": 1.5,
+       "Nova Scotia New Democratic Party": 0.5,
+       "Nova Scotia Liberal Party": -0.5
+      },
+      "tilt_rel": {
+       "Government of Nova Scotia": 1.0,
+       "Office of the Auditor General of Nova Scotia": 0.0,
+       "Nova Scotia New Democratic Party": 0.5,
+       "Nova Scotia Liberal Party": -1.5
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Auditor General Kim Adair",
+      "role": "provincial auditor general",
+      "stake": "authority",
+      "side": 2,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Finance Department",
+      "role": "provincial finance department",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "NDP Leader Claudia Chender",
+      "role": "NDP opposition leader",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Liberal Leader Becky Druhan",
+      "role": "Liberal Party leader",
+      "stake": "party",
+      "side": 4,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Finance Minister John Lohr",
+      "role": "finance minister",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "New Brunswick Auditor General Paul Martin",
+      "role": "New Brunswick auditor general",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 3
+    },
+    "digest": {
+     "claims": [
+      "Report warns of major fiscal challenges ahead."
+     ],
+     "loaded": [],
+     "ours": [
+      {
+       "text": "Report warns of major fiscal challenges ahead.",
+       "holder": "Auditor General Kim Adair"
+      }
+     ],
+     "lead_with": "Auditor general warns of major fiscal challenges ahead.",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 24,
+     "left_out": [
+      "Auditor general Kim Adair authored the report.",
+      "Over-budget spending approved by cabinet without legislature vote.",
+      "No other Canadian jurisdiction allows over-budget spending to same extent.",
+      "Adair recommended for four years that government adjust Finance Act.",
+      "Province repeatedly refused to accept recommendation to restrict over-budget spending.",
+      "Finance Department said Finance Act provides accountability and transparency.",
+      "Finance Minister John Lohr said government needs spending flexibility.",
+      "Government said it shares auditor general's concerns about sustainability.",
+      "Province's net debt increased by $3.25 billion in 2025-26 to $24.1 billion.",
+      "Adair said province in very different position than during pandemic surpluses.",
+      "Provincial health care spending almost $8.4 billion in 2025-26.",
+      "Health care spending increased $2.6 billion over five years.",
+      "Adair recommended reinstating health authority board of directors.",
+      "Houston and Health Minister Thompson eliminated health authority board in September 2021.",
+      "Board replaced by a single administrator.",
+      "Health Minister Thompson's department accepted recommendation; new board by January 2028.",
+      "NDP Leader Claudia Chender said relieved board will be reinstated.",
+      "Chender said NDP has pushed for board since it was disbanded.",
+      "Chender concerned about precarious fiscal situation and refusal to restrict spending.",
+      "Liberal Leader Becky Druhan echoed concerns about accountability and transparency."
+     ],
+     "tilt": {
+      "Government of Nova Scotia": -4.0,
+      "Office of the Auditor General of Nova Scotia": 2.0,
+      "Nova Scotia New Democratic Party": 0,
+      "Nova Scotia Liberal Party": 2.0
+     },
+     "tilt_rel": {
+      "Government of Nova Scotia": -1.83,
+      "Office of the Auditor General of Nova Scotia": 0.5,
+      "Nova Scotia New Democratic Party": -0.17,
+      "Nova Scotia Liberal Party": 1.5
+     }
+    },
+    "only": [
+     {
+      "fact": "Nova Scotia's net debt exceeds $22,000 per resident.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nova Scotia recorded over $7.5 billion in over-budget spending since 2021-22.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Premier Tim Houston led PCs to majority government in 2021-22.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Government introduced four-year fiscal stability plan in last budget.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Net debt per capita rose steadily since 2021 to five-year high.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Province forecasting net debt to grow each year until 2029-30.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Adair said health authority is largest and most complex public sector organization.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Adair had no concerns about administrator skills but questioned oversight.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Druhan said government ignoring repeated auditor general calls for transparency.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Deficit exceeded initial budget projections by more than $500 million.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Provincial spending reached $19.4 billion, up $5.7 billion over five years.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "New Brunswick auditor general said province's financial health in bad shape.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Druhan left PC caucus to sit as independent.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Government said health care costs will only increase.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Chender called financial situation very serious.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Druhan questioned what health care successes government cites.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Nova Scotia provincial government",
+     "Nova Scotia auditor general",
+     "Nova Scotia NDP",
+     "Nova Scotia Liberal Party"
+    ],
+    "field_tilt": {
+     "Nova Scotia New Democratic Party": 0.17,
+     "Office of the Auditor General of Nova Scotia": 1.5,
+     "Nova Scotia Liberal Party": 0.58,
+     "Government of Nova Scotia": -2.08
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Santé",
+   "headline": "La N.-É. promet de rétablir le conseil de Santé-N.-É. d'ici 2028",
+   "summary": "Plus de cinq ans après que le premier ministre Tim Houston et la ministre de la Santé Michelle Thompson ont dissous le conseil d'administration de la Nova Scotia Health et l'ont remplacé par un administrateur unique, le gouvernement a manifesté son intention de rétablir un conseil — finalement, en 2028. La décision répond à une recommandation du rapport financier 2026 de la vérificatrice générale.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Michael Gorman",
+     "title": "N.S. government pledges to reinstate health authority board — in 2028",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/health-care-auditor-general-nsh-kim-adair-tim-houston-michelle-thompson-9.7452929?cmp=rss",
+     "angle": "Détaille la chronologie et l'historique de la dissolution du conseil et de la promesse de le rétablir.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/da067ecf-c4b8-48be-be25-a602f3046a02,1796755433088/full/max/0/default.jpg?im=Crop%2Crect%3D%28256%2C549%2C3631%2C2042%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Government pledges to reinstate board — in 2028",
+      "claims": [],
+      "loaded": [
+       "fired",
+       "hand-picked",
+       "cleaned house"
+      ],
+      "sources": [
+       {
+        "name": "Auditor General Kim Adair",
+        "primary": true,
+        "side": 3,
+        "role": "Nova Scotia auditor general",
+        "stake": "authority"
+       },
+       {
+        "name": "Auditor General Kim Adair's annual financial report",
+        "primary": true,
+        "side": 3,
+        "role": "provincial auditor general's report",
+        "stake": "authority"
+       },
+       {
+        "name": "Health Department spokesperson",
+        "primary": true,
+        "side": 1,
+        "role": "provincial health department",
+        "stake": "party"
+       },
+       {
+        "name": "Health Department response to auditor general",
+        "primary": true,
+        "side": 1,
+        "role": "provincial health department",
+        "stake": "party"
+       },
+       {
+        "name": "NDP Leader Claudia Chender",
+        "primary": true,
+        "side": 2,
+        "role": "NDP leader",
+        "stake": "party"
+       },
+       {
+        "name": "Liberal Leader Becky Druhan",
+        "primary": true,
+        "side": 2,
+        "role": "Liberal Party leader",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 3,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Nova Scotia government",
+       "Nova Scotia NDP and Liberal leaders",
+       "Auditor General of Nova Scotia"
+      ],
+      "lead_with": "Target date for reinstatement is January 2028.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Nova Scotia": -1.33,
+       "Nova Scotia New Democratic Party; Nova Scotia Liberal Party": 0.67,
+       "Office of the Auditor General of Nova Scotia": 0.67
+      },
+      "tilt_rel": {
+       "Government of Nova Scotia": -1.66,
+       "Nova Scotia New Democratic Party; Nova Scotia Liberal Party": 1.34,
+       "Office of the Auditor General of Nova Scotia": 0.34
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Halifax Examiner",
+     "author": "Jennifer Henderson",
+     "title": "Province to reinstate Nova Scotia Health board",
+     "link": "https://www.halifaxexaminer.ca/province-house-2/province-to-reinstate-nova-scotia-health-board/",
+     "angle": "Relie la décision à la recommandation du rapport 2026 de la vérificatrice générale.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.halifaxexaminer.ca/wp-content/uploads/2021/07/halifax-infirmary-hallway.png?fit=1024%2C708&ssl=1",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Province to reinstate Nova Scotia Health board",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Auditor General of Nova Scotia 2026 financial report",
+        "primary": true,
+        "side": 3,
+        "role": "provincial auditor general",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Auditor General of Nova Scotia"
+      ],
+      "lead_with": "Government signalled intent to reinstate a board.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Government of Nova Scotia": 0,
+       "Nova Scotia New Democratic Party; Nova Scotia Liberal Party": -0.67,
+       "Office of the Auditor General of Nova Scotia": 0
+      },
+      "tilt_rel": {
+       "Government of Nova Scotia": 1.66,
+       "Nova Scotia New Democratic Party; Nova Scotia Liberal Party": -1.34,
+       "Office of the Auditor General of Nova Scotia": -0.34
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Auditor General Kim Adair",
+      "role": "Nova Scotia auditor general",
+      "stake": "authority",
+      "side": 3,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Auditor General Kim Adair's annual financial report",
+      "role": "provincial auditor general's report",
+      "stake": "authority",
+      "side": 3,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Health Department spokesperson",
+      "role": "provincial health department",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Health Department response to auditor general",
+      "role": "provincial health department",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "NDP Leader Claudia Chender",
+      "role": "NDP leader",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Liberal Leader Becky Druhan",
+      "role": "Liberal Party leader",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Target date for reinstatement is January 2028.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "lead": "Government signalled intent to reinstate a board.",
+      "outlets": [
+       "Halifax Examiner"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [
+      "eventually"
+     ],
+     "ours": [],
+     "lead_with": "Target date for reinstatement is January 2028.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": [],
+     "tilt": {
+      "Government of Nova Scotia": 0.67,
+      "Nova Scotia New Democratic Party; Nova Scotia Liberal Party": -1.33,
+      "Office of the Auditor General of Nova Scotia": 0.67
+     },
+     "tilt_rel": {
+      "Government of Nova Scotia": 1.17,
+      "Nova Scotia New Democratic Party; Nova Scotia Liberal Party": -1.33,
+      "Office of the Auditor General of Nova Scotia": 0.17
+     }
+    },
+    "only": [
+     {
+      "fact": "Nova Scotia Health board and president were dissolved in 2021.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A one-person administrator replaced the board.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Premier Tim Houston and Health Minister Michelle Thompson made the decision.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "More than five years have passed since the dissolution.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Government signalled intent to reinstate a board.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Target date for reinstatement is January 2028.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Auditor General Kim Adair released the report on Tuesday.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nova Scotia Health is a $4-billion operation with 30,000 employees.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Adair said a single administrator cannot demonstrate required oversight.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Janet Davidson and Chris Power served as administrators.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Adair had no concerns about administrators' skills and qualifications.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Houston installed Karen Oldfield as interim CEO in 2021.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Dr. Nicole Boutilier was hired as CEO earlier in 2026.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "No public meetings have been held under the administrator model.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Meeting minutes are sparsely detailed and out of date.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Adair said the intent of the Health Authorities Act is not being followed.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The Health Authorities Act has no timeline for administrator tenure.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "A board governance review will happen before reinstatement.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Health Department justified the approach as necessary for transformation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "NDP Leader Claudia Chender called for transparency and accountability.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Liberal Leader Becky Druhan called the move too little, too late.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Both opposition leaders said a board should be reinstated immediately.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Nova Scotia government",
+     "Nova Scotia NDP and Liberal leaders",
+     "Auditor General of Nova Scotia"
+    ],
+    "field_tilt": {
+     "Office of the Auditor General of Nova Scotia": 0.34,
+     "Government of Nova Scotia": -0.67
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "La famille d'une femme mi'kmaue assassinée réclame une enquête",
+   "summary": "La famille de Shaylene Johnson Paul, une femme mi'kmaue tuée il y a deux ans en Nouvelle-Écosse, réclame une enquête indépendante après la disparition de preuves policières dans l'affaire. Son père dit que la famille mérite d'obtenir des réponses.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Tori Fitzpatrick",
+     "title": "Family of slain Mi'kmaw woman calling for review after police evidence went missing",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/shaylene-johnson-paul-family-independent-review-9.7453166?cmp=rss",
+     "angle": "Se penche sur la revendication de la famille et la déclaration du père.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7274225,1721852097000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C204%2C4032%2C2268%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Family calls for review after police evidence went missing",
+      "claims": [],
+      "loaded": [
+       "epidemic",
+       "crisis"
+      ],
+      "sources": [
+       {
+        "name": "Clifford Paul",
+        "primary": true,
+        "side": 1,
+        "role": "victim's father",
+        "stake": "affected"
+       },
+       {
+        "name": "Josie Nepinak",
+        "primary": true,
+        "side": 4,
+        "role": "Native Women's Association president",
+        "stake": "party"
+       },
+       {
+        "name": "Margie Johnson",
+        "primary": true,
+        "side": 1,
+        "role": "victim's mother",
+        "stake": "affected"
+       },
+       {
+        "name": "2018 independent federal review",
+        "primary": true,
+        "side": 0,
+        "role": "federal review of RCMP investigation",
+        "stake": "authority"
+       },
+       {
+        "name": "Assembly of Nova Scotia Mi'kmaw Chiefs",
+        "primary": true,
+        "side": 5,
+        "role": "Mi'kmaw political body",
+        "stake": "party"
+       },
+       {
+        "name": "Chief Leroy Denny",
+        "primary": true,
+        "side": 5,
+        "role": "assembly co-chair",
+        "stake": "party"
+       },
+       {
+        "name": "Canada's Department of Crown-Indigenous Relations",
+        "primary": true,
+        "side": 6,
+        "role": "federal department",
+        "stake": "party"
+       },
+       {
+        "name": "Nova Scotia Department of Justice",
+        "primary": true,
+        "side": 7,
+        "role": "provincial department",
+        "stake": "party"
+       },
+       {
+        "name": "Cape Breton Regional Police Service",
+        "primary": true,
+        "side": 2,
+        "role": "police service",
+        "stake": "party"
+       },
+       {
+        "name": "Agreed statement of facts",
+        "primary": true,
+        "side": 0,
+        "role": "court document",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 6,
+      "sides_of": 7,
+      "relies_on": [],
+      "sides_named": [
+       "Family of Shaylene Johnson Paul",
+       "Cape Breton Regional Police Service",
+       "Native Women's Association of Canada",
+       "Assembly of Nova Scotia Mi'kmaw Chiefs",
+       "Government of Canada",
+       "Government of Nova Scotia"
+      ],
+      "lead_with": "The family is calling for an independent review.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Clifford Paul and Margie Johnson": 1.0,
+       "Cape Breton Regional Police Service": 0,
+       "Leonard Anthony Tenass": -1.0,
+       "Native Women's Association of Canada": 0,
+       "Assembly of Nova Scotia Mi'kmaw Chiefs": 0,
+       "Government of Canada": 0,
+       "Government of Nova Scotia": 0
+      },
+      "tilt_rel": {
+       "Clifford Paul and Margie Johnson": 0.14,
+       "Cape Breton Regional Police Service": 0.14,
+       "Leonard Anthony Tenass": -0.86,
+       "Native Women's Association of Canada": 0.14,
+       "Assembly of Nova Scotia Mi'kmaw Chiefs": 0.14,
+       "Government of Canada": 0.14,
+       "Government of Nova Scotia": 0.14
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Family of Mi'kmaw woman killed in Nova Scotia is calling for independent review",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/family-of-mikmaw-woman-killed-in-nova-scotia-is-calling-for-independent-review/",
+     "angle": "Compte rendu d'agence de la demande de la famille d'une enquête indépendante.",
+     "also_in": [
+      "Global News"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/XF7P7CYNKFA5FKDELWY6P2WPG4.jpeg?auth=5c2194335e50273f36803d0904388c9f4ee97c3803f7b4f64c4bbc20293904c7&smart=true&width=4032&height=2268",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Family calls for independent review after evidence lost",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 7,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The family is calling for an independent review.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Clifford Paul and Margie Johnson": 0.86,
+       "Cape Breton Regional Police Service": 0,
+       "Leonard Anthony Tenass": 0,
+       "Native Women's Association of Canada": 0,
+       "Assembly of Nova Scotia Mi'kmaw Chiefs": 0,
+       "Government of Canada": 0,
+       "Government of Nova Scotia": 0
+      },
+      "tilt_rel": {
+       "Clifford Paul and Margie Johnson": -0.14,
+       "Cape Breton Regional Police Service": -0.14,
+       "Leonard Anthony Tenass": 0.86,
+       "Native Women's Association of Canada": -0.14,
+       "Assembly of Nova Scotia Mi'kmaw Chiefs": -0.14,
+       "Government of Canada": -0.14,
+       "Government of Nova Scotia": -0.14
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Clifford Paul",
+      "role": "victim's father",
+      "stake": "affected",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Josie Nepinak",
+      "role": "Native Women's Association president",
+      "stake": "party",
+      "side": 4,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Margie Johnson",
+      "role": "victim's mother",
+      "stake": "affected",
+      "side": 1,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "2018 independent federal review",
+      "role": "federal review of RCMP investigation",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Assembly of Nova Scotia Mi'kmaw Chiefs",
+      "role": "Mi'kmaw political body",
+      "stake": "party",
+      "side": 5,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Chief Leroy Denny",
+      "role": "assembly co-chair",
+      "stake": "party",
+      "side": 5,
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "unheard": [
+     "Leonard Anthony Tenass"
+    ],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "The family is calling for an independent review.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 3,
+     "left_out": [],
+     "tilt": {
+      "Clifford Paul and Margie Johnson": 1.71,
+      "Cape Breton Regional Police Service": 0,
+      "Leonard Anthony Tenass": 0,
+      "Native Women's Association of Canada": 0,
+      "Assembly of Nova Scotia Mi'kmaw Chiefs": 0,
+      "Government of Canada": 0,
+      "Government of Nova Scotia": 0
+     },
+     "tilt_rel": {
+      "Clifford Paul and Margie Johnson": 0.78,
+      "Cape Breton Regional Police Service": -0.22,
+      "Leonard Anthony Tenass": 0.28,
+      "Native Women's Association of Canada": -0.22,
+      "Assembly of Nova Scotia Mi'kmaw Chiefs": -0.22,
+      "Government of Canada": -0.22,
+      "Government of Nova Scotia": -0.22
+     }
+    },
+    "only": [
+     {
+      "fact": "Clifford Paul says the family deserves answers.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Johnson Paul was of Membertou First Nation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "She was found dead in an apartment in Sydney, Nova Scotia in July 2024.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Crown charged Leonard Anthony Tenass with second degree murder.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Tenass pleaded guilty to manslaughter last week after police lost key evidence.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Clifford Paul called the handling of the evidence botched and mishandled.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Josie Nepinak, president of the Native Women's Association of Canada, also calls for an independent review.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nepinak says the case is an example of systemic racism in the justice system.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Johnson Paul was a mother of four, killed after a fight with Tenass on July 23, 2024.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "An agreed statement of facts said Tenass inflicted fatal injuries; cause of death was a lethal brain injury and blood loss.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "After the fight, Tenass covered her body with sweaters, moved a couch over her and barricaded the door.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Cape Breton Regional Police arrested Tenass at the scene after discovering her body.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The force lost a police officer's video of the scene and a witness sketch.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The force called the incident an anomaly and is working to determine what happened.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Margie Johnson does not believe justice was served after the manslaughter conviction.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nepinak highlighted Amber Tuccaro's case; a 2018 federal review found the RCMP investigation deficient.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Assembly of Nova Scotia Mi'kmaw Chiefs called on federal and provincial governments to do more.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Chief Leroy Denny said Mi'kmaw people deserve a justice system that listens and treats them with fairness.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The release noted the recent death of Tyrah Nicholas of Eskasoni First Nation.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The release said Mi'kmaw communities are losing trust in the justice system.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Canada's Department of Crown-Indigenous Relations said safety of Indigenous women is an urgent priority.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "It listed investments including about $220 million over five years in Budget 2025.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nova Scotia Department of Justice said it supports Indigenous-led approaches to address gender-based violence.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Nova Scotia Justice did not respond before deadline on whether it would consider an independent review.",
+      "outlets": [
+       "CBC News"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Family of Shaylene Johnson Paul",
+     "Cape Breton Regional Police Service",
+     "Leonard Anthony Tenass",
+     "Native Women's Association of Canada",
+     "Assembly of Nova Scotia Mi'kmaw Chiefs",
+     "Government of Canada",
+     "Government of Nova Scotia"
+    ],
+    "field_tilt": {
+     "Clifford Paul and Margie Johnson": 0.93,
+     "Leonard Anthony Tenass": -0.5
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   }
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "L'opposition en N.-É. exige une action alors que les tarifs grimperont",
+   "summary": "Les partis d'opposition de la Nouvelle-Écosse demandent une intervention du gouvernement après que les régulateurs ont approuvé un plan financier qui devrait augmenter les tarifs d'électricité au nouvel an.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Nova Scotia opposition calls for government action as power rates set to spike",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/nova-scotia-opposition-calls-for-government-action-as-power-rates-set-to-spike/",
+     "angle": "",
+     "also_in": [
+      "Global News",
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/54XKRDOHPZQD56K4WZLKRZQHQQ.jpg?auth=e097de6c5369ca3daeb9be9006cc52da9a1b06a7c32e7b3c1ef849b1c210a858&smart=true&width=1400&height=1023",
+     "image_credit": "Andrew Vaughan"
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "La Nouvelle-Écosse aux prises avec une pénurie d'hygiénistes dentaires",
+   "summary": "La Nouvelle-Écosse fait face à une pénurie d'hygiénistes dentaires, ce qui entraîne des annulations et des reports de rendez-vous et complique l'accès aux soins.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La Nouvelle-Écosse aux prises avec une pénurie d’hygiénistes dentaires",
+     "link": "https://ici.radio-canada.ca/article/info/2305896/penurie-hygienistes-dentaires-nouvelle-ecosse",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/clinique-dentaire-cegep-garneau.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le NPD dénonce les longs temps d'attente aux urgences",
+   "summary": "Selon le NPD, les visites et les temps d'attente ont fortement augmenté au centre de santé Cobequid. L'opposition dénonce la situation.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le NPD dénonce les temps d’attente aux urgences",
+     "link": "https://ici.radio-canada.ca/article/info/2305695/temps-attente-urgence-hopital-cobequid",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/urgence-hopital-cobequid-sackville-halifax-nouvelle-ecosse.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "L'approche « pragmatique » de Houston aide les progressistes-conservateurs, disent des observateurs",
+   "summary": "Des observateurs politiques disent que les partis d'opposition de la Nouvelle-Écosse sont divisés et peinent à joindre les électeurs, et que l'approche pragmatique de gouvernement du premier ministre Tim Houston pourrait être l'une des raisons pour lesquelles les progressistes-conservateurs tiennent le coup.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Andrew Lam",
+     "title": "Tim Houston's PCs don't always act like conservatives, and that could be helping them",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/tim-houston-governance-approach-9.7442245?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/07d4ce95-6f25-4f31-8908-6b1b9acabad1,1796765601828/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "L'ASFC a intercepté 94 véhicules volés au Canada atlantique en 2026",
+   "summary": "L'Canada Border Services Agency a intercepté 94 véhicules volés au Canada atlantique en 2026, dont 91 en Nouvelle-Écosse, selon le directeur général régional Dominic Mallette.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "2026 a busy year for CBSA in Nova Scotia",
+     "link": "https://www.cbc.ca/player/play/9.7453197?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8c302404-fe31-487f-9ef1-2b118d6e211e,1796765438354/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

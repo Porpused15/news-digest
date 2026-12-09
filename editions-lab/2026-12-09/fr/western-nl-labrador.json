@@ -1,0 +1,47 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "western-nl-labrador",
+ "name": "Corner Brook, Western Newfoundland & Labrador",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Une mère de Stephenville inquiète du soutien scolaire pour son enfant diabétique",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "Stephenville mom worried about lack of support for her diabetic child in school",
+     "link": "https://thetelegram.com/news/health/stephenville-mom-diabetic-child-school/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2026/12/1218-tg-diabetes-student-with-mom.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "western-nl-labrador"
+   ]
+  }
+ ]
+}

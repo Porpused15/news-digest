@@ -1,0 +1,157 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "ottawa-gatineau",
+ "name": "Ottawa–Gatineau & Eastern Ontario",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Gatineau adopte un budget sans hausser les taxes au-delà de 3 %",
+   "summary": "Gatineau a adopté un budget que Radio-Canada qualifie de rigoureux, avec une hausse de la taxe foncière résidentielle limitée à 3 %. L’article dit que le budget ne fait pas l’unanimité.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Gatineau adopte un budget « rigoureux » qui ne fait pas l’unanimité",
+     "link": "https://ici.radio-canada.ca/article/info/2305934/budget-gatineau-2027-adoption-hausse-taxes",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/conseil-municipal-gatineau-91020.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Ottawa Community Housing ouvre deux nouveaux ensembles locatifs dans Little Italy",
+   "summary": "Ottawa Community Housing affirme que ses deux nouveaux projets dans Little Italy sont conçus pour des locataires qui gagnent trop pour admissibilité à un logement profondément subventionné, mais qui ont de la difficulté à se permettre de payer le loyer.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Cameron Mahler",
+     "title": "Ottawa Community Housing's 2 latest projects cater to a different kind of renter",
+     "link": "https://www.cbc.ca/news/canada/ottawa/ottawa-community-housing-s-2-latest-projects-cater-to-a-different-kind-of-renter-9.7452978?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/44676d2c-e5b8-4bbc-8b78-a34ac177cbea,1796756553771/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Des conseillers frustrés alors que la province veut retirer Hydro Ottawa de son pouvoir",
+   "summary": "Des conseillers municipaux d'Ottawa pourraient bientôt avoir beaucoup moins de pouvoir sur l'utilitaire hydroélectrique détenu entièrement par la ville, alors que la province cherche à leur retirer leur voix au conseil d'administration de Hydro Ottawa.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Arthur White-Crummey",
+     "title": "Councillors peeved as province looks to strip them of votes on Hydro Ottawa board",
+     "link": "https://www.cbc.ca/news/canada/ottawa/councillors-peeved-as-province-looks-to-strip-them-of-votes-on-hydro-ottawa-board-9.7453043?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/54d91eaa-ec6e-4fa2-8043-991dfc03e1f4,1796759298257/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C4464%2C2511%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "La soumission d'Ottawa-Gatineau pour la banque mondiale de la défense est solide",
+   "summary": "Le ministre de la Défense David McGuinty affirme qu'Ottawa-Gatineau est un très bon candidat dans la course pour accueillir la nouvelle banque mondiale de la défense qui sera établie au Canada.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Leah Larocque",
+     "title": "Defence minister says Ottawa-Gatineau’s pitch to host global defence bank is strong",
+     "link": "https://www.ctvnews.ca/ottawa/article/defence-minister-says-ottawa-gatineaus-pitch-to-host-global-defence-bank-is-strong/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4HMLRS3XTZFBFAQRZ6UHDH5AL4.png?auth=6556c558cac912129409cca83c12701e113353ffc4d24a67b63c027e54017dc6&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "OC Transpo promet de meilleurs horaires et lance une application de signalement",
+   "summary": "L'horaire hivernal de OC Transpo entre en vigueur le 20 décembre et comprendra des horaires améliorés pour plus de deux douzaines d'itinéraires de bus. Le service de transport a également lancé une nouvelle application qui permet aux usagers de signaler des incidents de sécurité dans le transport en commun directement aux agents spéciaux.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Ted Raymond",
+     "title": "OC Transpo promising better schedules for 25 more bus routes this winter",
+     "link": "https://www.ctvnews.ca/ottawa/article/oc-transpo-promising-better-schedules-for-25-more-bus-routes-this-winter/",
+     "angle": "Détaille les horaires hivernaux améliorés pour 25 itinéraires de bus.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/SYDFLA65UBGD7MYQ7WAHNDQ26A.jpg?auth=b587ec35d510568e24220b2d81c9af2f8f0a64c511c5610afa0e038dfdf2b11a&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Ted Raymond",
+     "title": "OC Transpo launches new app to report security incidents on public transit",
+     "link": "https://www.ctvnews.ca/ottawa/article/oc-transpo-launches-new-app-to-report-security-incidents-on-public-transit/",
+     "angle": "Traite de la nouvelle application permettant de signaler des incidents de sécurité aux agents spéciaux.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/IUYBIJ5HXNDUXACLGH35TDXCOY.png?auth=347d752931c61a29e3ec7252937748a693c44c209ed6932eed8bbef3bd04f436&smart=true&width=1166&height=656",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Le banlieue ottavienne de Kanata parmi les loyers les plus élevés au Canada",
+   "summary": "La banlieue ottavienne de Kanata affichait l'un des taux de location les plus élevés au Canada, alors que les loyers à Ottawa ont baissé dans toutes les catégories le mois dernier.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Josh Pringle",
+     "title": "This Ottawa surburb has one of the highest rental rates in Canada",
+     "link": "https://www.ctvnews.ca/ottawa/article/this-ottawa-surburb-has-one-of-the-highest-rental-rates-in-canada/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DFRMKQCKOBN6MS724USOH5IW2Q.jpg?auth=fccf3ee7ffc9c62baef1be74b5e28b36b873e1e0328404e7eb7e98223695e6ea&smart=true&width=1400&height=826",
+     "image_credit": "Adrian Wyld"
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  }
+ ]
+}

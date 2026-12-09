@@ -1,0 +1,167 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "thunder-bay",
+ "name": "Thunder Bay & Northwestern Ontario",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Logement",
+   "headline": "L'itinérance en hausse de près de 12 % à Thunder Bay",
+   "summary": "729 personnes étaient en situation d'itinérance la nuit du 15 octobre à Thunder Bay, soit une hausse de près de 12 %. Le récit de personnes touchées par cette situation s'installe durablement.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "« Est-ce que ce sera ça, le reste de ma vie ? » : hausse d’itinérance à Thunder Bay",
+     "link": "https://ici.radio-canada.ca/article/info/2305842/taux-itinerance-eleve-thunder-bay-denombrement",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/itinerance-sans-abris-campement-thunderbay.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Police de Thunder Bay alerte face à une fausse collecte",
+   "summary": "La police de Thunder Bay met en garde les résidents contre des appels frauduleux cherchant à recueillir des dons pour une fausse campagne de financement au profit d'oursons en peluche, et leur demande d'ignorer ces appels, de ne fournir aucune information de paiement et de signaler la fraude en ligne.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Dan Bertrand",
+     "title": "Thunder Bay police warn of teddy bear donation scam",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/thunder-bay-police-warn-of-teddy-bear-donation-scam/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/6ZA7CAZECFDLPHXVMNIKBW4WTQ.jpg?auth=207c0a2cca378ef47ca3e6278e8369166b18669c09da7aaa0bf59f0ffaa1aa4f&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Shaun Crabbe nommé nouveau chef de police pour la région Nord-Ouest",
+   "summary": "La région Nord-Ouest de la Ontario Provincial Police a officiellement nommé Shaun Crabbe comme nouveau chef de police divisionnaire et commandant régional.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Joey Langdon",
+     "title": "VIDEO: OPP welcomes new chief superintendent for North West Region",
+     "link": "https://www.tbnewswatch.com/tbt-news-stories/video-opp-welcomes-new-chief-superintendent-for-north-west-region-13109438",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.ytimg.com/vi/8yV1oT0ma5M/0.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un nouveau juge de la Cour supérieure prête serment à Thunder Bay",
+   "summary": "Le juge Chris Arnone, le plus récent juge de Thunder Bay, dit être prêt à contribuer à réduire les retards et les arriérés de procès qui frappent le système judiciaire local.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "TBT News Staff",
+     "title": "VIDEO: New Superior Court judge takes oath at Thunder Bay courthouse",
+     "link": "https://www.tbnewswatch.com/tbt-news-stories/video-new-superior-court-judge-takes-oath-at-thunder-bay-courthouse-13109434",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.ytimg.com/vi/V9Rtk71SAWk/0.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Interdiction de fréquentation levée pour un blogueur judiciaire",
+   "summary": "Un juge a levé la condition qui interdisait au blogueur judiciaire local Brian Webster de fréquenter les salles d'audience en attente de l'issue de ses accusations criminelles.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Alicia Anderson, Local Journalism Initiative reporter",
+     "title": "Court ban lifted for local blogger accused of breaching publication bans",
+     "link": "https://www.tbnewswatch.com/local-journalism-initiative-lji/court-ban-lifted-for-local-blogger-accused-of-breaching-publication-bans-13108701",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/court/dec-7-courthouse.jpg;w=960",
+     "image_credit": "Alicia Anderson"
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Une fuite d'ammoniac ferme le centre communautaire de Manitouwadge",
+   "summary": "Le Manitouwadge Community Centre a été évacué après une fuite d'ammoniac du système de réfrigération, mais il a rouvert après des réparations.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Newswatch Staff",
+     "title": "Ammonia leak closed a community recreation centre",
+     "link": "https://www.snnewswatch.com/local-news/ammonia-leak-closed-a-community-recreation-centre-13104121",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/snnewswatch/images/local-news/2024/april/manitouwadge/manitouwadge-community-centre.jpg;w=960",
+     "image_credit": "Google Maps"
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "LRCA adopte son budget 2027 alors qu'un changement de nom approche",
+   "summary": "L'organisme a adopté son budget 2027 à la fin du mois dernier, approuvant un document de 3,6 millions de dollars.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Carl Clutchey, Local Journalism Initiative Reporter",
+     "title": "LRCA passes budget as name change looms",
+     "link": "https://www.tbnewswatch.com/local-news/lrca-passes-budget-as-name-change-looms-13106827",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2025/november/lrca/lrca-sign.JPG;w=960",
+     "image_credit": "Alicia Anderson"
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  }
+ ]
+}

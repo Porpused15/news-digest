@@ -1,0 +1,1537 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "peterborough",
+ "name": "Peterborough, Kawarthas & Northumberland",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Travail",
+   "headline": "Des ambulanciers de Peterborough et le comté parviennent à une entente provisoire",
+   "summary": "Des ambulanciers de Peterborough ont conclu une entente provisoire avec Peterborough County pour mettre fin à une grève qui a commencé le 16 novembre au sujet des salaires, des prestations de santé mentale et du recrutement. L'entente, conclue au cours de la quatrième semaine de la grève, exige l'approbation des membres de CUPE 4911 et du conseil comtal, les détails étant tenus secrets en attendant la ratification.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Greg Davis",
+     "title": "Peterborough paramedics, County reach tentative agreement to end weeks-long strike",
+     "link": "https://globalnews.ca/news/12183707/peterborough-paramedics-county-reach-tentative-agreement/",
+     "angle": "Global News dresse le portrait des principaux enjeux derrière la grève de plusieurs semaines.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/video-capture-t0091.59seg-311.png",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Tentative agreement ends weeks-long strike",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Peterborough County",
+        "primary": true,
+        "side": 1,
+        "role": "municipal government",
+        "stake": "party"
+       },
+       {
+        "name": "CUPE 4911",
+        "primary": true,
+        "side": 2,
+        "role": "paramedics' union",
+        "stake": "party"
+       },
+       {
+        "name": "Jordan Lean",
+        "primary": true,
+        "side": 2,
+        "role": "CUPE 4911 president",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Peterborough County",
+       "CUPE 4911 paramedics"
+      ],
+      "lead_with": "Tentative agreement reached between paramedics and Peterborough County",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 8,
+      "left_out": [
+       "Union sought pay parity with police and firefighters"
+      ],
+      "tilt": {
+       "Peterborough County": 0.5,
+       "Canadian Union of Public Employees, Local 4911": -0.56
+      },
+      "tilt_rel": {
+       "Peterborough County": 2.0,
+       "Canadian Union of Public Employees, Local 4911": -2.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "kawarthaNOW",
+     "author": "kawarthaNOW",
+     "title": "Peterborough County announces tentative agreement with striking paramedics",
+     "link": "https://kawarthanow.com/2026/12/08/peterborough-county-announces-tentative-agreement-with-striking-paramedics/",
+     "angle": "kawarthaNOW note que l'entente exige une ratification par les membres du syndicat et par le conseil.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "County announces tentative agreement with paramedics",
+      "claims": [
+       "County and union offered conflicting accounts of breakdown",
+       "Union sought pay parity with police and firefighters"
+      ],
+      "loaded": [
+       "finally"
+      ],
+      "sources": [
+       {
+        "name": "Peterborough County",
+        "primary": true,
+        "side": 1,
+        "role": "municipal government",
+        "stake": "party"
+       },
+       {
+        "name": "CUPE 4911",
+        "primary": true,
+        "side": 2,
+        "role": "paramedics' union",
+        "stake": "party"
+       },
+       {
+        "name": "Jordan Lean",
+        "primary": true,
+        "side": 2,
+        "role": "CUPE 4911 president",
+        "stake": "party"
+       },
+       {
+        "name": "Peterborough Examiner",
+        "primary": false,
+        "side": 0,
+        "role": "local newspaper",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [
+       "Peterborough Examiner"
+      ],
+      "sides_named": [
+       "Peterborough County",
+       "CUPE 4911 paramedics"
+      ],
+      "lead_with": "Tentative agreement reached between paramedics and Peterborough County",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 8,
+      "left_out": [
+       "Normal paramedic services to resume during ratification process"
+      ],
+      "tilt": {
+       "Peterborough County": -1.0,
+       "Canadian Union of Public Employees, Local 4911": 0.94
+      },
+      "tilt_rel": {
+       "Peterborough County": -0.25,
+       "Canadian Union of Public Employees, Local 4911": 0.25
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Paramedics reach tentative agreement with county",
+     "link": "https://www.thepeterboroughexaminer.com/news/paramedics-reach-tentative-agreement-with-county/article_84f956fe-4833-5d20-93ca-cbbdcfb59fdd.html",
+     "angle": "La couverture locale de Peterborough Examiner sur l'entente provisoire.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Paramedics reach tentative agreement ending strike",
+      "claims": [
+       "Key issues included wage parity with police and fire services",
+       "Union resisted county calls for interest arbitration"
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "CUPE 4911",
+        "primary": true,
+        "side": 2,
+        "role": "paramedics' union",
+        "stake": "party"
+       },
+       {
+        "name": "Jordan Lean",
+        "primary": true,
+        "side": 2,
+        "role": "CUPE 4911 president",
+        "stake": "party"
+       },
+       {
+        "name": "Peterborough County",
+        "primary": true,
+        "side": 1,
+        "role": "municipal government",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Peterborough County",
+       "CUPE 4911 paramedics"
+      ],
+      "lead_with": "Tentative agreement reached between paramedics and Peterborough County",
+      "lead_agree": 2,
+      "lead_of": 2,
+      "shared": 11,
+      "left_out": [
+       "Strike lasted nearly four weeks",
+       "County's previous offer: 18% wage hike over three years",
+       "County's previous offer: $5,000 mental health benefits full-time, $2,000 part-time",
+       "Jordan Lean is CUPE 4911 president"
+      ],
+      "tilt": {
+       "Peterborough County": -2.0,
+       "Canadian Union of Public Employees, Local 4911": 1.94
+      },
+      "tilt_rel": {
+       "Peterborough County": -1.75,
+       "Canadian Union of Public Employees, Local 4911": 1.75
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Peterborough County",
+      "role": "municipal government",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Global News",
+       "kawarthaNOW",
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "name": "CUPE 4911",
+      "role": "paramedics' union",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Global News",
+       "kawarthaNOW",
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "name": "Jordan Lean",
+      "role": "CUPE 4911 president",
+      "stake": "party",
+      "side": 2,
+      "outlets": [
+       "Global News",
+       "kawarthaNOW",
+       "Peterborough Examiner"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [],
+    "missing": [
+     {
+      "fact": "Union sought pay parity with police and firefighters",
+      "lacking": "Global News",
+      "carried_by": [
+       "kawarthaNOW",
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Normal paramedic services to resume during ratification process",
+      "lacking": "kawarthaNOW",
+      "carried_by": [
+       "Global News",
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Strike lasted nearly four weeks",
+      "lacking": "Peterborough Examiner",
+      "carried_by": [
+       "Global News",
+       "kawarthaNOW"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 3
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Tentative agreement reached between paramedics and Peterborough County",
+     "lead_agree": 3,
+     "lead_of": 3,
+     "shared": 13,
+     "left_out": [
+      "Essential ambulance services agreement maintained coverage during strike",
+      "Parties returned to bargaining table Monday after paramedics rejected offer",
+      "County's previous offer: 18% wage hike over three years",
+      "County's previous offer: $5,000 mental health benefits full-time, $2,000 part-time",
+      "Jordan Lean is CUPE 4911 president",
+      "Normal paramedic services to resume during ratification process",
+      "Union sought pay parity with police and firefighters"
+     ],
+     "tilt": {
+      "Peterborough County": -0.5,
+      "Canadian Union of Public Employees, Local 4911": 0.44
+     },
+     "tilt_rel": {
+      "Peterborough County": 0.33,
+      "Canadian Union of Public Employees, Local 4911": -0.33
+     }
+    },
+    "only": [
+     {
+      "fact": "CUPE 4911 represents more than 180 paramedics",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "CUPE 4911 called agreement 'an important step forward'",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "Union expressed gratitude for resident support during strike",
+      "outlets": [
+       "Global News"
+      ]
+     },
+     {
+      "fact": "County did not announce ratification dates or strike suspension",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Union had not released statement at time of kawarthaNOW publication",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Union returned to table with 'optimism and hope' for meaningful negotiations",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "New mediator to work with both sides",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "County welcomed return to talks, believed agreement possible",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Negotiations resumed Nov. 23 but broke down that day",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "County and union gave conflicting accounts of Nov. 23 breakdown",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Essential services agreement: 68 paramedics staffing 10 ambulances",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Agreement reached early Tuesday morning per union media release",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Ratification vote expected later this week",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "County council ratification expected early next week",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Bargaining negotiations began in March after nearly nine months",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Union resisted county calls for interest arbitration",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Union rejected two county offers two weeks ago",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Niagara CUPE 911 reached deal with 16% wage increase one week earlier",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Essential services maintained at 80% service levels",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Peterborough County",
+     "CUPE 4911 paramedics"
+    ],
+    "field_tilt": {
+     "Canadian Union of Public Employees, Local 4911": 0.77,
+     "Peterborough County": -0.83
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "peterborough"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de Peterborough rejette une designation patrimoniale, appuie la sécurité",
+   "summary": "Le conseil municipal de Peterborough a rejeté la designation patrimoniale de Welsh Street tout en faisant progresser le financement de la sécurité des chauffeurs de bus. Dans d'autres votes, le conseil a à l'unanimité réintégré des conseillers aux comités consultatifs citoyens, ajouté une réunion publique virtuelle sur le budget préliminaire de 2027 et approuvé des comités sur les terrains de l'aéroport et les négociations syndicales.",
+   "articles": [
+    {
+     "outlet": "kawarthaNOW",
+     "author": "Bruce Head",
+     "title": "Peterborough council rejects Welsh Street heritage designation and advances bus driver safety funding",
+     "link": "https://kawarthanow.com/2026/12/08/peterborough-council-rejects-welsh-street-heritage-designation-and-advances-bus-driver-safety-funding/",
+     "angle": "kawarthaNOW couvre la séance complète du conseil, y compris la designation patrimoniale et les décisions budgétaires.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Unanimous council meeting; heritage designation rejected.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Mayor Michael Eamon",
+        "primary": true,
+        "side": 1,
+        "role": "mayor",
+        "stake": "party"
+       },
+       {
+        "name": "Eamon's report",
+        "primary": true,
+        "side": 1,
+        "role": "mayor's council report",
+        "stake": "party"
+       },
+       {
+        "name": "Jeff Leal",
+        "primary": true,
+        "side": 0,
+        "role": "former mayor",
+        "stake": "other"
+       },
+       {
+        "name": "Coun. Joy Lachica",
+        "primary": true,
+        "side": 1,
+        "role": "town ward councillor",
+        "stake": "party"
+       },
+       {
+        "name": "Coun. Alex Bierk",
+        "primary": true,
+        "side": 1,
+        "role": "councillor",
+        "stake": "party"
+       },
+       {
+        "name": "Amalgamated Transit Union Local 1320",
+        "primary": true,
+        "side": 3,
+        "role": "transit union",
+        "stake": "party"
+       },
+       {
+        "name": "CUPE Locals 126, 504, 1833",
+        "primary": true,
+        "side": 0,
+        "role": "municipal unions",
+        "stake": "party"
+       },
+       {
+        "name": "kawarthaNOW",
+        "primary": false,
+        "side": 0,
+        "role": "November interview",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Peterborough city council",
+       "Transit union"
+      ],
+      "lead_with": "Council voted unanimously on every item at its Dec. 7 meeting.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 1,
+      "left_out": [],
+      "tilt": {
+       "Peterborough City Council": 0,
+       "Property owner and tenant of 281 Welsh Street": -0.67,
+       "Amalgamated Transit Union Local 1320": 0
+      },
+      "tilt_rel": {
+       "Peterborough City Council": -1.0,
+       "Property owner and tenant of 281 Welsh Street": -0.67,
+       "Amalgamated Transit Union Local 1320": 1.66
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Council talks transit worker safety and parking revenues",
+     "link": "https://www.thepeterboroughexaminer.com/news/council-talks-transit-worker-safety-and-parking-revenues/article_6462fd4d-0ee0-52ce-98b5-271a3ed9e389.html",
+     "angle": "Peterborough Examiner se penche sur la sécurité des travailleurs des transports et les revenus de stationnement.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Council discussed transit safety and parking revenues.",
+      "claims": [
+       "Bierk's request treats arts as nondiscretionary and focuses on internal expenditures."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Rob Hailman",
+        "primary": true,
+        "side": 0,
+        "role": "former mayoral candidate",
+        "stake": "other"
+       },
+       {
+        "name": "Coun. Alex Bierk",
+        "primary": true,
+        "side": 1,
+        "role": "councillor",
+        "stake": "party"
+       },
+       {
+        "name": "Blair Nelson",
+        "primary": true,
+        "side": 1,
+        "role": "commissioner of infrastructure",
+        "stake": "authority"
+       },
+       {
+        "name": "David McFadden",
+        "primary": true,
+        "side": 3,
+        "role": "ATU Local 1320 acting financial secretary",
+        "stake": "party"
+       },
+       {
+        "name": "Coun. Joy Lachica",
+        "primary": true,
+        "side": 1,
+        "role": "councillor",
+        "stake": "party"
+       },
+       {
+        "name": "Coun. Chris Potter",
+        "primary": true,
+        "side": 1,
+        "role": "councillor",
+        "stake": "party"
+       },
+       {
+        "name": "Coun. AJ Shearer",
+        "primary": true,
+        "side": 1,
+        "role": "councillor",
+        "stake": "party"
+       },
+       {
+        "name": "Peterborough Police Services Board",
+        "primary": true,
+        "side": 0,
+        "role": "police services board",
+        "stake": "authority"
+       },
+       {
+        "name": "Unaudited financial statements",
+        "primary": true,
+        "side": 0,
+        "role": "city financial statements",
+        "stake": "authority"
+       },
+       {
+        "name": "Downtown Business Improvement Area council",
+        "primary": true,
+        "side": 0,
+        "role": "BIA council",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Peterborough city council",
+       "Transit union"
+      ],
+      "lead_with": "Discussions included downtown and garage parking revenues.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 3,
+      "left_out": [
+       "General committee had endorsed the designation 6-5.",
+       "Council heard delegations from the owner and a tenant."
+      ],
+      "tilt": {
+       "Peterborough City Council": 0.67,
+       "Property owner and tenant of 281 Welsh Street": -1.33,
+       "Amalgamated Transit Union Local 1320": 0.67
+      },
+      "tilt_rel": {
+       "Peterborough City Council": -0.55,
+       "Property owner and tenant of 281 Welsh Street": -1.55,
+       "Amalgamated Transit Union Local 1320": 2.12
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Church gets heritage designation ludgate house does not",
+     "link": "https://www.thepeterboroughexaminer.com/news/church-gets-heritage-designation-ludgate-house-does-not/article_dc0a652a-d07f-5409-adde-d6a34fe3df27.html",
+     "angle": "Signale qu'une église a reçu une designation patrimoniale, alors que Ludgate House ne l'a pas obtenue.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Church designated; Ludgate House designation rejected.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Rudy Smit",
+        "primary": true,
+        "side": 2,
+        "role": "property owner",
+        "stake": "party"
+       },
+       {
+        "name": "Kelly King",
+        "primary": true,
+        "side": 2,
+        "role": "tenant",
+        "stake": "affected"
+       },
+       {
+        "name": "Coun. Alex Bierk",
+        "primary": true,
+        "side": 1,
+        "role": "councillor",
+        "stake": "party"
+       },
+       {
+        "name": "city staff report",
+        "primary": true,
+        "side": 0,
+        "role": "heritage staff report",
+        "stake": "authority"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [
+       "Peterborough city council",
+       "Ludgate House owner and tenant"
+      ],
+      "lead_with": "Council rejected the Welsh Street heritage designation.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 4,
+      "left_out": [
+       "Council advanced funding for bus driver safety barriers.",
+       "Council heard a delegation from ATU Local 1320.",
+       "Council moved $400,000 for barriers into the 2027 draft budget."
+      ],
+      "tilt": {
+       "Peterborough City Council": 1.0,
+       "Property owner and tenant of 281 Welsh Street": 2.0,
+       "Amalgamated Transit Union Local 1320": -3.0
+      },
+      "tilt_rel": {
+       "Peterborough City Council": -0.11,
+       "Property owner and tenant of 281 Welsh Street": 2.89,
+       "Amalgamated Transit Union Local 1320": -2.78
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Committees airport land and union talks approved",
+     "link": "https://www.thepeterboroughexaminer.com/news/committees-airport-land-and-union-talks-approved/article_20494b9b-cf0e-52ba-96a9-9f6547ea2319.html",
+     "angle": "Traite des approbations relatives aux comités sur les terrains de l'aéroport et aux négociations syndicales.",
+     "also_in": [],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Committees on airport land and union talks approved.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 3,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Council approved committees on airport land and union talks.",
+      "lead_agree": 0,
+      "lead_of": 3,
+      "shared": 6,
+      "left_out": [
+       "Council rejected the Welsh Street heritage designation.",
+       "Council advanced funding for bus driver safety barriers.",
+       "General committee had endorsed the designation 6-5.",
+       "Council heard delegations from the owner and a tenant.",
+       "Council heard a delegation from ATU Local 1320.",
+       "Council moved $400,000 for barriers into the 2027 draft budget."
+      ],
+      "tilt": {
+       "Peterborough City Council": 2.33,
+       "Property owner and tenant of 281 Welsh Street": -0.67,
+       "Amalgamated Transit Union Local 1320": -1.67
+      },
+      "tilt_rel": {
+       "Peterborough City Council": 1.66,
+       "Property owner and tenant of 281 Welsh Street": -0.67,
+       "Amalgamated Transit Union Local 1320": -1.0
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Coun. Joy Lachica",
+      "role": "town ward councillor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "kawarthaNOW",
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "name": "Coun. Alex Bierk",
+      "role": "councillor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "kawarthaNOW",
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "name": "Mayor Michael Eamon",
+      "role": "mayor",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "name": "Eamon's report",
+      "role": "mayor's council report",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "name": "Jeff Leal",
+      "role": "former mayor",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "name": "Amalgamated Transit Union Local 1320",
+      "role": "transit union",
+      "stake": "party",
+      "side": 3,
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Council voted unanimously on every item at its Dec. 7 meeting.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "lead": "Discussions included downtown and garage parking revenues.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "lead": "Council rejected the Welsh Street heritage designation.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "lead": "Council approved committees on airport land and union talks.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "General committee had endorsed the designation 6-5.",
+      "lacking": "Peterborough Examiner",
+      "carried_by": [
+       "kawarthaNOW",
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Council heard delegations from the owner and a tenant.",
+      "lacking": "Peterborough Examiner",
+      "carried_by": [
+       "kawarthaNOW",
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Council advanced funding for bus driver safety barriers.",
+      "lacking": "Peterborough Examiner",
+      "carried_by": [
+       "kawarthaNOW",
+       "Peterborough Examiner"
+      ]
+     }
+    ],
+    "read": {
+     "full": 3,
+     "of": 4
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Council rejected the Welsh Street heritage designation.",
+     "lead_agree": 1,
+     "lead_of": 4,
+     "shared": 6,
+     "left_out": [
+      "General committee had endorsed the designation 6-5.",
+      "Council heard delegations from the owner and a tenant.",
+      "Council heard a delegation from ATU Local 1320.",
+      "Council moved $400,000 for barriers into the 2027 draft budget."
+     ],
+     "tilt": {
+      "Peterborough City Council": 0.67,
+      "Property owner and tenant of 281 Welsh Street": 0.67,
+      "Amalgamated Transit Union Local 1320": -1.33
+     },
+     "tilt_rel": {
+      "Peterborough City Council": -0.41,
+      "Property owner and tenant of 281 Welsh Street": 0.84,
+      "Amalgamated Transit Union Local 1320": -0.41
+     }
+    },
+    "only": [
+     {
+      "fact": "Council unanimously restored councillors to citizen advisory committees.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Council approved committees on airport land and union talks.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Council voted unanimously on every item at its Dec. 7 meeting.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Council voted 11-0 to approve general committee recommendations.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "General committee met in closed session on CUPE bargaining and airport land.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Mayor recommended councillor appointments to committees, portfolios and boards.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "A revised by-law allows councillors to return to advisory committees.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "General committee unanimously endorsed the mayor's appointments and the by-law.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Lachica and Bierk thanked the mayor for engaging councillors.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Bierk pointed out inconsistencies between portfolios and appointments.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Eamon said he limited appointments to a term ending Sept. 1, 2027.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Eamon said more changes and shifting may be needed.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Eamon's report said the term allows committees to meet in the new year.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Eamon said councillors would have roles on action and liaison committees.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Appointed councillors serve as non-voting members, cannot chair, and do not count toward quorum.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "The change revisits the previous council's 2024 removal of councillors.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Leal's 2024 report argued reducing committee duties would let councillors focus.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Lachica had made restoring participation a priority.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Lachica said absence left a gap in dialogue with citizen committees.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Lachica and Parnell named deputy mayors.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Beamer continues to chair general committee with Crowley as vice-chair.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Stabler presides over Planning Act meetings with Parnell as vice.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Four portfolio assignments pair councillors as co-chairs.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "Advisory committee appointments were listed for several councillors.",
+      "outlets": [
+       "kawarthaNOW"
+      ]
+     },
+     {
+      "fact": "No changes to the draft budget were made.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "A 9.2 per cent all-inclusive tax increase will follow into the new year.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Monday was the last meeting of 2026 and first of the new council.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Discussions included downtown and garage parking revenues.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Bus upgrades were a 2028 line item in the draft budget.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Lachica's motion asked to move the barriers to 2027.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Staff will report in January on feasibility and impacts.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Budget discussions are set for Jan. 18-19, or the 20th if needed.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Bierk's amendment directs staff to find 2 per cent savings.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Bierk's request is about $4.8 million and treats arts as nondiscretionary.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Police board released a revised budget asking for a 5.96 per cent increase.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "The revised request is down from 6.9 per cent, a $532,177 difference.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "The police board will discuss its revised budget Tuesday.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Rob Hailman addressed council Monday evening.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Hailman said the biggest issue is revenue, not spending.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Hailman said inefficiency reports would have found problems by now.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Hailman said the efficiency review's options carry greater social cost.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Hailman said doing the reporting for four years would save $21 million.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Bierk asked why a September 2024 parking report never materialized.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Unaudited statements show parking revenue exceeding budget by $210,000.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Bierk said targets are met only by reducing anticipated revenue.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Bierk said 2024 budget levels were over $1 million higher than 2026 targets.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Bierk said the two downtown garages remain empty.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Nelson said a parking report is forthcoming but delayed by unfunded study.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Nelson said the report is expected in mid-2027.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "David McFadden, ATU acting financial secretary, addressed council.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "McFadden said assaults on operators happen all the time and go unreported.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "McFadden called the situation an epidemic needing help.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Lachica's motion could add $400,000 to the 2027 capital budget.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Potter offered full support for Lachica's motion.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Shearer said he wished he had more time with the motion.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Council approved a designation for the Murray Street Baptist Church.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Ludgate House was built in the 1870s.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Rudy Smit has owned the property since 1987.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Smit said designation would make maintenance harder and rents higher.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Smit said he is dismayed at being pushed to make things expensive.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Smit said tenants staying 10 years are called short-term.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Smit said many tenants have stayed over 20 or 30 years.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Smit said designation would strain the building's community.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Bierk asked Smit about changes to heritage features or selling.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Smit said he had no plans to change features or sell.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "A staff report said the home offers insight into Ashburnham Village's development.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Staff called it a unique example of an Italianate villa.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Staff linked the property to Ludgate and Claude Henry Rogers.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Staff said it reflects tastes of professional and industrial classes.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Tenant Kelly King has lived there eight years, paying under $800.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "King said his rent is about half the market rate.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "King said landlords maintain the property beautifully.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "King said repairs are in keeping with the home's charm.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "King said the city is moving to take partial control.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "King said designations rarely bring tax breaks or incentives.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "King cited a backlog and lack of data on the rebate wait list.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "King pointed to permitting delays under the Ontario Heritage Act.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "The church designation passed unanimously under a consent motion.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "The church was built between 1911 and 1912.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "A staff report called it Gothic Revival ecclesiastical architecture.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "The report said the style prevailed for churches and public buildings.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "The church demonstrates the work of Burke, Horwood & White.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "The firm also worked on former Trinity United Church.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     },
+     {
+      "fact": "Other firm works include the Robert Simpson store and Prince Edward Viaduct.",
+      "outlets": [
+       "Peterborough Examiner"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Peterborough city council",
+     "Ludgate House owner and tenant",
+     "Transit union"
+    ],
+    "field_tilt": {
+     "Property owner and tenant of 281 Welsh Street": -0.17,
+     "Peterborough City Council": 1.0,
+     "Amalgamated Transit Union Local 1320": -1.0
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "peterborough"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Peterborough police board réclame une augmentation budgétaire de 5,96 %",
+   "summary": "Le Peterborough police board réclame une augmentation budgétaire de 5,96 %.",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Peterborough police board asking for 5 96 budget increase",
+     "link": "https://www.thepeterboroughexaminer.com/news/council/peterborough-police-board-asking-for-5-96-budget-increase/article_c06858be-5482-530c-b7ef-3c0b27165a07.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "peterborough"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des projets de réhabilitation se poursuivent le long de Trent-Severn waterway",
+   "summary": "Des projets de réhabilitation se poursuivent le long de Trent-Severn waterway.",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Rehabilitation projects continue along trent severn waterway",
+     "link": "https://www.thepeterboroughexaminer.com/news/rehabilitation-projects-continue-along-trent-severn-waterway/article_f58c3354-8cb1-52fb-a678-7e6b7eace639.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "peterborough"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Cobourg propose un programme de permis de location pour les propriétaires",
+   "summary": "Cobourg propose un programme de permis de location pour les propriétaires.",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Cobourg proposing rental licensing program for landlords",
+     "link": "https://www.thepeterboroughexaminer.com/news/cobourg-proposing-rental-licensing-program-for-landlords/article_f539c86e-14ec-595e-b880-eecba8685ae9.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "peterborough"
+   ]
+  }
+ ]
+}

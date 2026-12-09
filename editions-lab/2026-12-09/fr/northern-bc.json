@@ -1,0 +1,232 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "northern-bc",
+ "name": "Prince George & Northern BC",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "AltaGas et Vopak approuvent une expansion de 500 M$ à Prince Rupert",
+   "summary": "AltaGas et Vopak ont approuvé une expansion de 500 millions de dollars de Ridley Island Energy Export Facility près de Prince Rupert qui ajoutera 65 000 barils par jour de capacité d'exportation, plus que doublant la quantité de propane et de butane que le terminal peut expédier d'ici la fin de la décennie.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lauren Krugel",
+     "title": "AltaGas, Vopak approve next expansion to Prince Rupert petroleum gas export terminal",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/altagas-volpak-expansion-prince-rupert-9.7453302?cmp=rss",
+     "angle": "Rapporte l'approbation et l'augmentation précise de la capacité.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/456abc08-3894-40b1-b8fc-55486f46e379,1796766171288/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C314%2C6500%2C3656%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Owners approve expansion to double propane export capacity.",
+      "claims": [
+       "Share could grow to more than 10% once the REEF expansion comes online."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Vern Yu",
+        "primary": true,
+        "side": 1,
+        "role": "AltaGas CEO",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "AltaGas and Vopak (REEF partners)"
+      ],
+      "lead_with": "AltaGas and Vopak approved a $500-million expansion of the REEF terminal.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "AltaGas Ltd.": 1.5,
+       "Royal Vopak": -1.5
+      },
+      "tilt_rel": {
+       "AltaGas Ltd.": 0.0,
+       "Royal Vopak": 0.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "AltaGas, Vopak approve next expansion to B.C. petroleum gas export terminal",
+     "link": "https://vancouver.citynews.ca/2026/12/08/altagas-vopak-approve-next-expansion-to-bc-petroleum-gas-export-terminal/",
+     "angle": "Note que la construction de l'installation actuelle est près d'être terminée.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Owners approve expansion to double propane export capacity.",
+      "claims": [
+       "Share could grow to more than 10% once the REEF expansion comes online."
+      ],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Vern Yu",
+        "primary": true,
+        "side": 1,
+        "role": "AltaGas CEO",
+        "stake": "party"
+       },
+       {
+        "name": "Lauren Krugel",
+        "primary": false,
+        "side": 0,
+        "role": "Canadian Press reporter",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 1,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "AltaGas and Vopak (REEF partners)"
+      ],
+      "lead_with": "AltaGas and Vopak approved a $500-million expansion of the REEF terminal.",
+      "lead_agree": 1,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "AltaGas Ltd.": 1.5,
+       "Royal Vopak": -1.5
+      },
+      "tilt_rel": {
+       "AltaGas Ltd.": 0.0,
+       "Royal Vopak": 0.0
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Vern Yu",
+      "role": "AltaGas CEO",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "CBC News",
+       "CityNews"
+      ]
+     },
+     {
+      "name": "Lauren Krugel",
+      "role": "Canadian Press reporter",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "unheard": [
+     "Royal Vopak"
+    ],
+    "leads": [],
+    "missing": [],
+    "read": {
+     "full": 2,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "AltaGas and Vopak approved a $500-million expansion of the REEF terminal.",
+     "lead_agree": 2,
+     "lead_of": 2,
+     "shared": 22,
+     "left_out": [
+      "AltaGas is Calgary-based; Vopak is a Dutch company.",
+      "The first 55,000-barrel-per-day phase is 95% complete, on track for late February.",
+      "A 30,000-barrel-per-day ramp-up is set to start mid-next year, construction underway.",
+      "Construction for the 65,000-barrel phase likely starts in summer.",
+      "The $500-million cost is split evenly between AltaGas and Vopak.",
+      "The expansion adds storage, processing equipment and rail capabilities.",
+      "LPGs are high-value petroleum products used for fuel, petrochemicals and fertilizer.",
+      "REEF is adjacent to an existing AltaGas-Vopak propane facility operating since 2019.",
+      "Asia is the biggest market for propane and butane, importing about four million barrels per day.",
+      "About two-thirds of Asia's LPG imports come from the United States.",
+      "Before the U.S.-Israel war on Iran, the rest of Asia's demand was filled by the Middle East.",
+      "AltaGas facilities make up six per cent of Canada's total trade with Asia.",
+      "Share could grow to more than 10% once the REEF expansion comes online.",
+      "AltaGas could later enable REEF to export ethane.",
+      "A regulatory application for the ethane project could be filed next year.",
+      "Consultations with First Nations are underway.",
+      "AltaGas plans a $1.9-billion capital program next year, 60% to utilities.",
+      "AltaGas utility business serves the Washington, D.C. region and Virginia data centre markets."
+     ],
+     "tilt": {
+      "AltaGas Ltd.": -6.0,
+      "Royal Vopak": 6.0
+     },
+     "tilt_rel": {
+      "AltaGas Ltd.": -7.5,
+      "Royal Vopak": 7.5
+     }
+    },
+    "only": [
+     {
+      "fact": "CityNews includes AltaGas dividend increase and earnings forecasts.",
+      "outlets": [
+       "CityNews"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "AltaGas and Vopak (REEF partners)",
+     "AltaGas and Vopak (REEF partners)"
+    ],
+    "field_tilt": {
+     "Royal Vopak": -1.5,
+     "AltaGas Ltd.": 1.5
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "northern-bc"
+   ]
+  }
+ ]
+}

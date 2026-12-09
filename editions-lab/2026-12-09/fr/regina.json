@@ -1,0 +1,334 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "regina",
+ "name": "Regina & Southern Saskatchewan",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Le plan de financement de Regina Public Library domine les délibérations budgétaires municipales",
+   "summary": "Le plan de financement de Regina Public Library pour son projet de renouvellement de la bibliothèque centrale a été au cœur des échanges lorsque le conseil municipal est entré dans son deuxième jour complet de délibérations budgétaires pour 2027.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Donovan Maess",
+     "title": "‘We need money’: Regina Public Library’s funding plan for new downtown hub hoards Day 2 of civic budget deliberations",
+     "link": "https://www.ctvnews.ca/regina/article/we-need-money-regina-public-librarys-funding-plan-for-new-downtown-hub-hoards-day-2-of-civic-budget-deliberations/",
+     "angle": "Couverture du débat sur le plan de financement de la bibliothèque pendant le deuxième jour des délibérations budgétaires du conseil.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/22PII2PJB5HURIEXB637CQ4AJ4.jpg?auth=aecde012c1081151943c1ac9e5da41f9078b6ccd8cc4bfe7c8fb70b31fb973e8&smart=true&width=1920&height=1080",
+     "image_credit": "Donovan Maess",
+     "coverage": {
+      "kind": "news",
+      "lead": "Library funding plan for new downtown hub dominates",
+      "claims": [],
+      "loaded": [
+       "hoards"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Regina Public Library's funding plan for central library renewal project was central to deliberations.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Regina": -0.5,
+       "Regina Public Library Board": 0.5
+      },
+      "tilt_rel": {
+       "City of Regina": -0.5,
+       "Regina Public Library Board": 0.5
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Comment les Villes gèrent-elles leur budget?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/point-du-jour/segments/rattrapage/2550212/au-coeur-vie-municipale-gestion-et-transparence-budgets",
+     "angle": "Segment sur la façon dont les villes de la Saskatchewan gèrent leur budget en toute transparence, avec la présidente de Association of Municipalities of Urban Saskatchewan.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/point-du-jour-augmentation-impots-regina-saskatoon.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "How Saskatchewan cities manage their budgets",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Jean-Marc Nadeau",
+        "primary": true,
+        "side": 0,
+        "role": "SUMA CEO",
+        "stake": "other"
+       },
+       {
+        "name": "Vincent Savard",
+        "primary": false,
+        "side": 0,
+        "role": "Radio-Canada journalist",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Nadeau discussed how Saskatchewan cities manage budgets transparently for citizens.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "City of Regina": 0,
+       "Regina Public Library Board": 0
+      },
+      "tilt_rel": {
+       "City of Regina": 0.5,
+       "Regina Public Library Board": -0.5
+      },
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Jean-Marc Nadeau",
+      "role": "SUMA CEO",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Vincent Savard",
+      "role": "Radio-Canada journalist",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [
+     "City of Regina",
+     "Regina Public Library Board"
+    ],
+    "leads": [
+     {
+      "lead": "Regina Public Library's funding plan for central library renewal project was central to deliberations.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "lead": "Nadeau discussed how Saskatchewan cities manage budgets transparently for citizens.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 0,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Regina Public Library's funding plan for central library renewal project was central to deliberations.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 0,
+     "left_out": [],
+     "tilt": {
+      "City of Regina": -0.5,
+      "Regina Public Library Board": 0.5
+     },
+     "tilt_rel": {
+      "City of Regina": -0.25,
+      "Regina Public Library Board": 0.25
+     }
+    },
+    "only": [
+     {
+      "fact": "Regina Public Library's funding plan for central library renewal project was central to deliberations.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "City council entered its second full day of 2027 budget deliberations.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Jean-Marc Nadeau is CEO of the Saskatchewan Union of Municipalities (SUMA).",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Nadeau discussed how Saskatchewan cities manage budgets transparently for citizens.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Segment is part of 'Au cœur de la vie municipale' with Vincent Savard.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Regina City Council",
+     "Regina Public Library"
+    ],
+    "field_tilt": {
+     "City of Regina": -0.25,
+     "Regina Public Library Board": 0.25
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil approuve le passage de l'abri-chauffage de St. Mary's à 24 heures",
+   "summary": "Le conseil municipal a approuvé la transformation du centre d'accueil nocturne d'hiver situé à St. Mary's Parish Hall en un centre d'accueil ouvert 24 heures sur 24.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Keenan Sorokan",
+     "title": "City council backs expansion of St. Mary’s warming shelter to 24-hour operations",
+     "link": "https://www.ctvnews.ca/regina/article/city-council-backs-expansion-of-st-marys-warming-shelter-to-24-hour-operations/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4U67RG2P55B53DXYAG4R7GK33M.jpg?auth=fa182d82bc30e83ea2aaaa582180bd1c6f032baf25bb1c301fdb639a59865be9&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "CUPE affirme que d'importantes coupures arrivent à University of Regina",
+   "summary": "CUPE affirme que d'importantes coupages de programmes et des mises à pied massives s'en viennent à University of Regina. Le ministre de l'Enseignement supérieur Ken Cheveldayoff s'est dit surpris par ces affirmations.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "John Cairns",
+     "title": "CUPE claims major cuts coming at University of Regina",
+     "link": "https://www.sasktoday.ca/regina-today/regina-news/cupe-claims-major-cuts-coming-at-university-of-regina-13108273",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/people/kent-peterson.jpg;w=960",
+     "image_credit": "Photo courtesy CUPE"
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Nelson Pohl remporte les élections partielles à Yorkton-Melville",
+   "summary": "Le candidat du parti d'opposition fédéral, Nelson Pohl, a remporté les élections partielles dans la circonscription de Yorkton-Melville avec près de 62,6 % des voix. La course s'est terminée sans suspense, la circonscription demeurant un bastion conservateur.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Yorkton-Melville demeure un bastion conservateur",
+     "link": "https://ici.radio-canada.ca/videos/1-10830591/yorkton-melville-demeure-un-bastion-conservateur",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nelson-pohl-yorkton-melville-pcc.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les achats d'eau de Moose Jaw ont plus que doublé lors de la rupture du 7 décembre",
+   "summary": "Moose Jaw a acheté plus du double de son volume quotidien habituel d'eau en décembre pendant la rupture du tuyau principal du 7 décembre, même si la demande de pointe a tout de même dépassé celle de Regina. La Buffalo Pound Water Treatment Plant avait une capacité suffisante pour répondre à la hausse, indique son président et chef de la direction.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Aaron Walker",
+     "title": "Moose Jaw’s Dec. 7 water purchases more than double, peak demand tops Regina’s",
+     "link": "https://www.sasktoday.ca/southwest/newsletter-southwest/moose-jaws-dec-7-water-purchases-more-than-double-peak-demand-tops-reginas-13108990",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/moose-jaw/city-of-moose-jaw/city-of-moose-jaw-construction-updates/december-2026/water-feeder-break-underpass-2026/water-feeder-break-7-dec-2026-3.jpg;w=960",
+     "image_credit": "Aaron Walker"
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Un modèle de financement régional proposé pour le service d'incendie de Melville",
+   "summary": "Un modèle de financement régional proposé reflète le rôle croissant à l'échelle régionale du service d'incendie de Melville, puisque la plupart des appels de la sorte dans le secteur surviennent hors des limites de la ville.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Andrea Moss, Local Journalism Initiative Reporter, SaskToday",
+     "title": "Regional funding model proposed as most Melville fire calls occur outside city limits",
+     "link": "https://www.sasktoday.ca/yorkton-today/yorkton-news/regional-funding-model-proposed-as-most-melville-fire-calls-occur-outside-city-limits-13108170",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/a-thumbs/melville-fire-hall.jpg;w=960",
+     "image_credit": "Photo via Melville Fire and Rescue Facebook"
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  }
+ ]
+}

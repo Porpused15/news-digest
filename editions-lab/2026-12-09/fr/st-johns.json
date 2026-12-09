@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "st-johns",
+ "name": "St. John's & Eastern Newfoundland",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Logement",
+   "headline": "La Ville-les-Tentes de St. John’s s’agrandit avec l’arrivée de l’hiver",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "St. John’s Tent City grows as winter weather sets in",
+     "link": "https://thetelegram.com/news/health/st-johns-tent-city-grows/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2026/11/1130-tg-tent-city-5_306569265-e1796729138771.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "st-johns"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Mount Pearl présente son budget 2027 avec des taux milliaires plus bas",
+   "summary": "Mount Pearl a présenté son budget pour 2027, qui comprend des baisses de taux milliaires, mais aussi de possibles hausses de taxes foncières.",
+   "articles": [
+    {
+     "outlet": "VOCM",
+     "author": "Richard Duggan",
+     "title": "Mil Rates Going Down, but Property Tax Increases Possible as Mount Pearl Tables 2027 Budget",
+     "link": "https://vocm.com/2026/12/08/mount-pearl-budget-2027/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/city-of-mount-pearl-stock-photo.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "st-johns"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Les municipalités du nord de Conception Bay cherchent des fonds régionaux",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "‘It’s a big expense’: Conception Bay North towns looking for regional recreation funding",
+     "link": "https://thetelegram.com/news/politics/cbn-towns-recreation-funding/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2019/10/aln-bay-roberts-bay-arena-file-e1796298116796.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "st-johns"
+   ]
+  }
+ ]
+}

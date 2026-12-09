@@ -1,0 +1,1379 @@
+{
+ "format": 4,
+ "date": "2026-12-09",
+ "edition": "northern-ontario",
+ "name": "Sudbury, North Bay, Timmins & Sault Ste. Marie",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries from prompts/editions/next, coverage read from article bodies where outlets allow it",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les normes sur les PFAS demeurent inapplicables malgré la contamination",
+   "summary": "Des villes canadiennes, dont North Bay en Ontario, sont touchées par des décennies de contamination aux substances perfluoroalkylées et polyfluoroalkylées (PFAS), surnommées les « polluants éternels ». Les normes fédérales et provinciales demeurent des recommandations qui ne sont pas juridiquement applicables.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jonathan Migneault",
+     "title": "North Bay, Ont., among cities grappling with PFAS contamination, yet standards not legally enforceable",
+     "link": "https://www.cbc.ca/news/canada/sudbury/pfas-standards-enforcement-ontario-9.7448246?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7242249,1738002897000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C375%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Christmas Cheer connaît une demande record à Sault Ste. Marie",
+   "summary": "Plus de 2100 familles à Sault Ste. Marie comptent sur Christmas Cheer pour des jouets et des cadeaux cette saison des Fêtes, marquant la saison la plus achalandée de l'organisme en ses 60 ans d'histoire.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Alex Flood",
+     "title": "Christmas Cheer experiencing highest demand on record in Sault Ste. Marie, Ont.",
+     "link": "https://www.cbc.ca/news/canada/sudbury/christmas-cheer-sault-demand-9.7453250?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/62f896df-b0f7-4dcc-82e6-e0fa963369c0,1796764543966/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2888%2C1624%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Des salles de classe fermées après découverte d'un puits de mine",
+   "summary": "Une école primaire de Kirkland Lake, en Ontario, a fermé certaines de ses salles de classe après qu'un puits de mine historique a été découvert sous une partie du bâtiment.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Faith Greco",
+     "title": "Classrooms close after historic mine shaft discovered under Kirkland Lake, Ont., school",
+     "link": "https://www.cbc.ca/news/canada/sudbury/mine-shaft-kirkland-lake-9.7453016?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/784530c4-8321-43be-a975-dd92b5984f56,1796757192354/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C29%2C1221%2C686%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Électricité et eau rétablies à Gogama après un incendie",
+   "summary": "Un incendie à l'usine de traitement de l'eau a laissé la communauté de Gogama avec un accès limité à l'eau potable et des coupures d'électricité. L'électricité est depuis principalement rétablie, et l'accès à l'eau pour la sanitation et l'eau potable est offert au centre communautaire.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Martha Dillman",
+     "title": "Water use limited in Gogama, Ont. after fire at treatment plant",
+     "link": "https://www.cbc.ca/news/canada/sudbury/gogama-water-use-limited-9.7452220?cmp=rss",
+     "angle": "Couvre la perturbation initiale et l'incendie qui l'a causée.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/141726df-8761-4242-99c2-31fc113c3f44,1796736216585/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Water use limited after fire at treatment plant.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Paul Veronneau",
+        "primary": true,
+        "side": 0,
+        "role": "Gogama Local Services Board member",
+        "stake": "other"
+       },
+       {
+        "name": "France Gélinas",
+        "primary": true,
+        "side": 0,
+        "role": "MPP for Nickel Belt",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The pumped water is not potable; residents cannot drink or cook with it.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [
+       "Power has been mostly restored for most Gogama residents."
+      ],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’électricité et l’eau courante rétablies à Gogama",
+     "link": "https://ici.radio-canada.ca/article/info/2305794/electricite-eau-courante-gogama-incendie",
+     "angle": "Reportage en français confirmant que l'électricité et l'eau courante ont été rétablies.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/eau-embouteille-centre-communautaire-gogama.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Electricity and running water restored for most residents.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Hydro One",
+        "primary": true,
+        "side": 0,
+        "role": "electricity utility",
+        "stake": "other"
+       },
+       {
+        "name": "France Gélinas",
+        "primary": true,
+        "side": 0,
+        "role": "MPP for Nickel Belt",
+        "stake": "other"
+       },
+       {
+        "name": "Sudbury and Districts Public Health",
+        "primary": true,
+        "side": 0,
+        "role": "public health agency",
+        "stake": "authority"
+       },
+       {
+        "name": "Gogama Local Services Board",
+        "primary": true,
+        "side": 0,
+        "role": "local services board",
+        "stake": "other"
+       },
+       {
+        "name": "IAMGOLD",
+        "primary": true,
+        "side": 0,
+        "role": "mining company",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Power has been mostly restored for most Gogama residents.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 1,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Darren MacDonald",
+     "title": "Power, access to water restored in Gogama",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/power-access-to-water-restored-in-gogama/",
+     "angle": "Détaille les progrès de la restauration, y compris l'accès à l'eau au centre communautaire.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/H3BV6YABEBFNHFPLLESG7IT2HE.jpg?auth=63302804a182100936f6eed84e20874b541c3af24fb81446eb2fa6ea6f5460c4&smart=true&width=1351&height=760",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Power and access to water restored in Gogama.",
+      "claims": [
+       "Residents are slowly getting back to normal after a very difficult day."
+      ],
+      "loaded": [
+       "very difficult day"
+      ],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Power has been mostly restored for most Gogama residents.",
+      "lead_agree": 1,
+      "lead_of": 2,
+      "shared": 7,
+      "left_out": [
+       "The fire destroyed the water treatment plant in Gogama.",
+       "An electricity outage occurred at the same time as the fire.",
+       "As of Tuesday morning, 60 customers remained without power.",
+       "Water trucks pumped water through the distribution system via fire hydrants.",
+       "The pumped water is not potable; residents cannot drink or cook with it.",
+       "The local services board declared a state of emergency."
+      ],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "France Gélinas",
+      "role": "MPP for Nickel Belt",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News",
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Paul Veronneau",
+      "role": "Gogama Local Services Board member",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "name": "Hydro One",
+      "role": "electricity utility",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Sudbury and Districts Public Health",
+      "role": "public health agency",
+      "stake": "authority",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Gogama Local Services Board",
+      "role": "local services board",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "IAMGOLD",
+      "role": "mining company",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "The pumped water is not potable; residents cannot drink or cook with it.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "lead": "Power has been mostly restored for most Gogama residents.",
+      "outlets": [
+       "Radio-Canada",
+       "CTV News"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "Power has been mostly restored for most Gogama residents.",
+      "lacking": "CBC News",
+      "carried_by": [
+       "Radio-Canada",
+       "CTV News"
+      ]
+     }
+    ],
+    "read": {
+     "full": 2,
+     "of": 3
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "Power has been mostly restored for most Gogama residents.",
+     "lead_agree": 2,
+     "lead_of": 3,
+     "shared": 8,
+     "left_out": [
+      "The fire destroyed the water treatment plant in Gogama.",
+      "An electricity outage occurred at the same time as the fire.",
+      "As of Tuesday morning, 60 customers remained without power.",
+      "Water trucks pumped water through the distribution system via fire hydrants.",
+      "The pumped water is not potable; residents cannot drink or cook with it.",
+      "The local services board declared a state of emergency."
+     ]
+    },
+    "only": [
+     {
+      "fact": "Gogama is a community of about 300 people.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Fully restoring the water system could take a lengthy process.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "The fire marshal was expected to arrive Tuesday to investigate.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Neighbouring communities and businesses donated bottled water.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Officials contacted MPP France Gélinas for assistance.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Gélinas contacted the provincial minister of emergency preparedness.",
+      "outlets": [
+       "CBC News"
+      ]
+     },
+     {
+      "fact": "Portable generators needed to be installed for sewage pumping.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "A meeting was held with public health, environment ministry, and IAMGOLD representatives.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bottled water was offered at the community centre with home delivery available.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Access to water for sanitation and drinking water available at community centre.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "Sudbury and Districts Public Health issued an advisory about the water.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des préoccupations soulevées à la séance sur la ligne Barrie–Sudbury",
+   "summary": "Environ 100 résidents ont assisté à une séance d'information dans le quartier Hanmer, du Grand Sudbury, pour en savoir plus sur une ligne de transport d'électricité prévue jusqu'à Barrie. Le tracé privilégié sera choisi en 2027, avec le début des travaux en 2029.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ligne d’électricité Barrie-Sudbury : des citoyens déçus de la séance d’Hydro One",
+     "link": "https://ici.radio-canada.ca/article/info/2305723/hydro-one-ligne-sudbury-barrie-ontario-electrique",
+     "angle": "Reportage en français sur la déception des citoyens face à la séance d'Hydro One et sur le calendrier 2027-2029.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hydro-one-ligne-electrique-sudbury-barrie-carte-traces-nicole-steve-pankow-hanmer.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Citizens disappointed by Hydro One open house",
+      "claims": [
+       "Residents were disappointed by the Hydro One open house."
+      ],
+      "loaded": [
+       "déçus",
+       "déploré",
+       "bouleversé"
+      ],
+      "sources": [
+       {
+        "name": "Patrick McCaffrey",
+        "primary": true,
+        "side": 2,
+        "role": "Hanmer farmer",
+        "stake": "affected"
+       },
+       {
+        "name": "Allan Chamberlain",
+        "primary": true,
+        "side": 2,
+        "role": "Hanmer farmer",
+        "stake": "affected"
+       },
+       {
+        "name": "Steve Pankow",
+        "primary": true,
+        "side": 2,
+        "role": "Hanmer homeowner",
+        "stake": "affected"
+       },
+       {
+        "name": "Nicole Rhéaume",
+        "primary": true,
+        "side": 2,
+        "role": "cottage owner",
+        "stake": "affected"
+       },
+       {
+        "name": "Mary Anne Caron",
+        "primary": true,
+        "side": 0,
+        "role": "open-house attendee",
+        "stake": "other"
+       },
+       {
+        "name": "Glen Bateman",
+        "primary": true,
+        "side": 1,
+        "role": "Cast Construction Resources",
+        "stake": "party"
+       },
+       {
+        "name": "Hydro One",
+        "primary": true,
+        "side": 1,
+        "role": "transmission utility",
+        "stake": "party"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Hydro One",
+       "Hanmer-area residents and landowners"
+      ],
+      "lead_with": "Participants said no engineers, municipal officials, or official representatives were present.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Hydro One Inc.": -2.5,
+       "Hanmer-area residents and landowners": 2.5
+      },
+      "tilt_rel": {
+       "Hydro One Inc.": -2.0,
+       "Hanmer-area residents and landowners": 2.0
+      },
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Angela Gemmill",
+     "title": "Open house hears concerns about Sudbury-to-Barrie transmission line",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/open-house-hears-concerns-about-sudbury-to-barrie-transmission-line/",
+     "angle": "Détaille la participation à la séance d'information à Hanmer et les préoccupations soulevées au sujet de la ligne.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JJQXE3G2VVCPFPBH6KCDJCWNDM.jpg?auth=f50afed6dd4a10bae8187de1a845399a0d0d6d5c54029231320f35f2cd34ef8c&smart=true&width=1351&height=760",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Open house hears concerns about line",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "About 100 residents attended an open house in Hanmer, Greater Sudbury.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 0,
+      "left_out": [],
+      "tilt": {
+       "Hydro One Inc.": 0,
+       "Hanmer-area residents and landowners": 0
+      },
+      "tilt_rel": {
+       "Hydro One Inc.": 1.75,
+       "Hanmer-area residents and landowners": -1.75
+      },
+      "read": "lead"
+     }
+    },
+    {
+     "outlet": "Sudbury Star",
+     "author": "",
+     "title": "New hydro line will impact many Sudbury landowners",
+     "link": "https://www.thesudburystar.com/news/new-hydro-line-will-impact-many-sudbury-landowners/",
+     "angle": "Se penche sur les impacts que la nouvelle ligne aura sur les propriétaires terriens du Sudbury.",
+     "also_in": [],
+     "image": "https://www.thesudburystar.com/wp-content/uploads/sites/12/2026/12/20261207jl1793.su_.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "New hydro line will impact landowners",
+      "claims": [
+       "The fourth route crosses the lake where there are fewer homes but more wildlife."
+      ],
+      "loaded": [
+       "destroy it all",
+       "great deal of stress"
+      ],
+      "sources": [
+       {
+        "name": "Gerry Viau",
+        "primary": true,
+        "side": 2,
+        "role": "Nepewassi Lake homeowner",
+        "stake": "affected"
+       },
+       {
+        "name": "Stephanie Hodsoll",
+        "primary": true,
+        "side": 1,
+        "role": "Hydro One community relations",
+        "stake": "party"
+       },
+       {
+        "name": "Matt Peredery",
+        "primary": true,
+        "side": 2,
+        "role": "Hanmer farmer",
+        "stake": "affected"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 2,
+      "sides_of": 2,
+      "relies_on": [],
+      "sides_named": [
+       "Hydro One",
+       "Hanmer-area residents and landowners"
+      ],
+      "lead_with": "Three of four proposed routes cross Viau's 2.5-acre property.",
+      "lead_agree": 0,
+      "lead_of": 2,
+      "shared": 2,
+      "left_out": [
+       "About 100 residents attended an open house in Hanmer, Greater Sudbury.",
+       "The open house concerned a planned transmission line from Sudbury to Barrie."
+      ],
+      "tilt": {
+       "Hydro One Inc.": -1.0,
+       "Hanmer-area residents and landowners": 1.0
+      },
+      "tilt_rel": {
+       "Hydro One Inc.": 0.25,
+       "Hanmer-area residents and landowners": -0.25
+      },
+      "read": "body"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Patrick McCaffrey",
+      "role": "Hanmer farmer",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Allan Chamberlain",
+      "role": "Hanmer farmer",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Steve Pankow",
+      "role": "Hanmer homeowner",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Nicole Rhéaume",
+      "role": "cottage owner",
+      "stake": "affected",
+      "side": 2,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Mary Anne Caron",
+      "role": "open-house attendee",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "name": "Glen Bateman",
+      "role": "Cast Construction Resources",
+      "stake": "party",
+      "side": 1,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "Participants said no engineers, municipal officials, or official representatives were present.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "lead": "About 100 residents attended an open house in Hanmer, Greater Sudbury.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "lead": "Three of four proposed routes cross Viau's 2.5-acre property.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     }
+    ],
+    "missing": [
+     {
+      "fact": "About 100 residents attended an open house in Hanmer, Greater Sudbury.",
+      "lacking": "Sudbury Star",
+      "carried_by": [
+       "Radio-Canada",
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The open house concerned a planned transmission line from Sudbury to Barrie.",
+      "lacking": "Sudbury Star",
+      "carried_by": [
+       "Radio-Canada",
+       "CTV News"
+      ]
+     }
+    ],
+    "read": {
+     "full": 2,
+     "of": 3
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "About 100 residents attended an open house in Hanmer, Greater Sudbury.",
+     "lead_agree": 1,
+     "lead_of": 3,
+     "shared": 2,
+     "left_out": [],
+     "tilt": {
+      "Hydro One Inc.": 0,
+      "Hanmer-area residents and landowners": 0
+     },
+     "tilt_rel": {
+      "Hydro One Inc.": 1.17,
+      "Hanmer-area residents and landowners": -1.17
+     }
+    },
+    "only": [
+     {
+      "fact": "Construction is slated to start in 2029.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hydro One ran the open house at Centennial Arena in Hanmer.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "An Hydro One sign welcomed \"respectful conversations\" at the arena entrance.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Attendees included owners on proposed routes, supportive neighbours, and curious citizens.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hydro One staff were present to inform visitors.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Participants said no engineers, municipal officials, or official representatives were present.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Comments could be submitted via sticky notes, an interactive map, or a paper form.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Hydro One's brochure said it wanted to listen, answer questions, and gather comments.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Patrick McCaffrey farms on Radar Road with a cattle herd.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "McCaffrey fears effects of a 500-kV line on his crops and livestock.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "McCaffrey reports ~50% calf loss near an existing high-tension line.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "McCaffrey says losses dropped after moving cattle away from the existing line.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "McCaffrey asks Hydro One to move the corridor north toward Lake Garson.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Allan Chamberlain farms in Hanmer and has done so for 52 years.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The proposed route crosses one of Chamberlain's best fields.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Chamberlain asks the line to bypass farms via the mountain.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Steve Pankow renovated his home to view the mountain.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Pankow fears a pylon on his property.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Nicole Rhéaume owns a seasonal cottage at Lake Nipissing, Astorville.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "All three proposed routes cross Rhéaume's area.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Rhéaume fears losing the cottage she hoped to leave her children.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Mary Anne Caron feared pylons would cross a sacred Indigenous site.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Caron learned the ceremonial and healing site is spared by the project.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Caron supports adding electricity to Northern Ontario.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Caron questions why power would come from Barrie, not northern dams.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Glen Bateman of Cast Construction Resources sees economic benefits and jobs.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bateman cites the Sault Ste. Marie segment as a similar project.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Bateman says the company works with First Nations on these projects.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Gerry Viau and his spouse bought a home on Nepewassi Lake 18 months ago.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Three of four proposed routes cross Viau's 2.5-acre property.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "The fourth route crosses the lake where there are fewer homes but more wildlife.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "The corridor spans roughly 300 km between Hanmer and Barrie.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hydro One says the project meets growing power demand and enables growth.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll: the line will energize up to 40 new mines by 2033.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll: the project will create more than 9,000 jobs.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll: capacity of 1,500 MW north and 1,000 MW south.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll: northern energy demand expected to rise 81% by 2050.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "The Monday open house drew a steady stream of concerned landowners.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Close to 200 people joined the Tuesday virtual session.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Viau says hundreds of houses could be affected, per an Hydro One rep.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Viau says he was promised market value plus 25% if expropriated.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Viau has spent about $100,000 improving the property himself.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll says Hydro One prefers routes avoiding land acquisition or displacement.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "The anticipated right of way is 150 metres wide.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Hodsoll says Hydro One seeks voluntary easements unless homes are in the right of way.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Easement signers are provided financial compensation.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Matt Peredery farms on Radar Road at Willow Lane Farm.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery says offered money could not outweigh the hit to her livelihood.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery says cable radiation disorients animals and harms embryonic development.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery cites a farmer with ~50 stillbirths from pasturing under a power line.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery moved to her property to escape EMF effects at Wahnapitae.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery says crop yields were lower and livestock had short lifespans there.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "Peredery raises rare heritage breeds she calls critically endangered.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     },
+     {
+      "fact": "A proposed route would cut behind Peredery's house and livestock barn.",
+      "outlets": [
+       "Sudbury Star"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [
+     "Hydro One",
+     "Hanmer-area residents and landowners"
+    ],
+    "field_tilt": {
+     "Hanmer-area residents and landowners": 1.17,
+     "Hydro One Inc.": -1.17
+    },
+    "decoder": {
+     "measured": "2026-12-09",
+     "floor": 0.42
+    }
+   },
+   "regions": [
+    "barrie",
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Sault-Sainte-Marie investit pour l'aréna des Greyhounds",
+   "summary": "Les Greyhounds de Sault-Sainte-Marie obtiennent 1,8 M$ pour leur aréna, un projet qui ajouterait 342 sièges à sa capacité d'environ 4900 places. Le conseil municipal a appuyé un plan de 8,4 millions de dollars qui inclut aussi des loges supplémentaires et la mise à niveau des installations des joueurs.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les Greyhounds de Sault-Sainte-Marie obtiennent 1,8 M$ pour leur aréna",
+     "link": "https://ici.radio-canada.ca/article/info/2305865/greyhound-sault-sainte-marie-financement-arena",
+     "angle": "Détaille le financement de 1,8 M$ et l'ajout de 342 sièges à l'aréna.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/greyhounds-sault-sainte-marie-fiancement-arena.jpg",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Council unanimously backs $1.8M in arena aid for Greyhounds.",
+      "claims": [],
+      "loaded": [],
+      "sources": [
+       {
+        "name": "Tim Lukenda",
+        "primary": true,
+        "side": 0,
+        "role": "Greyhounds president",
+        "stake": "other"
+       }
+      ],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "The city is providing $1.8 million to the Greyhounds for arena improvements.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "body"
+     }
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Darren MacDonald",
+     "title": "Sault city council backs plan to upgrade GFL Memorial Gardens",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/sault-city-council-backs-plan-to-upgrade-gfl-memorial-gardens/",
+     "angle": "Rapporte le vote du conseil municipal en faveur d'un plan global de 8,4 M$, incluant des loges et des installations pour les joueurs.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/AOXATTNWNRDLRALW2NKDS7NLRY.jpg?auth=5d225c2ccdcfb807528d1cf7f464bf861df34ee6e39467514d3cd78d439a15c6&smart=true&width=1186&height=713",
+     "image_credit": "",
+     "coverage": {
+      "kind": "news",
+      "lead": "Council backs $8.4M plan to upgrade GFL Memorial Gardens.",
+      "claims": [],
+      "loaded": [],
+      "sources": [],
+      "headline": "supported",
+      "sides_quoted": 0,
+      "sides_of": 0,
+      "relies_on": [],
+      "sides_named": [],
+      "lead_with": "Sault Ste. Marie city council backed an $8.4-million plan for arena upgrades.",
+      "lead_agree": 0,
+      "lead_of": 1,
+      "shared": 0,
+      "left_out": [],
+      "read": "lead"
+     }
+    }
+   ],
+   "coverage": {
+    "voices": [
+     {
+      "name": "Tim Lukenda",
+      "role": "Greyhounds president",
+      "stake": "other",
+      "side": 0,
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "unheard": [],
+    "leads": [
+     {
+      "lead": "The city is providing $1.8 million to the Greyhounds for arena improvements.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "lead": "Sault Ste. Marie city council backed an $8.4-million plan for arena upgrades.",
+      "outlets": [
+       "CTV News"
+      ]
+     }
+    ],
+    "missing": [],
+    "read": {
+     "full": 1,
+     "of": 2
+    },
+    "digest": {
+     "claims": [],
+     "loaded": [],
+     "ours": [],
+     "lead_with": "The city is providing $1.8 million to the Greyhounds for arena improvements.",
+     "lead_agree": 1,
+     "lead_of": 2,
+     "shared": 1,
+     "left_out": []
+    },
+    "only": [
+     {
+      "fact": "The city is providing $1.8 million to the Greyhounds for arena improvements.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The project would add 342 premium seats to the arena's ~4,900 capacity.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The plan includes additional suites and upgrades to player facilities.",
+      "outlets": [
+       "CTV News"
+      ]
+     },
+     {
+      "fact": "The council vote was unanimous.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "GFL Memorial Gardens was built in 2006 at a cost of $25 million.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "The 13 existing suites are fully leased with a waitlist.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Tim Lukenda is president of the Greyhounds de Sault-Sainte-Marie.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Lukenda told council the upgrades would avoid needing a new arena for the foreseeable future.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Lukenda said the upgrades would position facilities for the next 20 years.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Other plans include reconfigurations for rehab, medical care, and building wellness.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Lukenda said upgrades would allow hosting the Memorial Cup, Brier, and major concerts.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Lukenda said many renovations and new arenas are underway across the league.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Lukenda expects the Greyhounds to repay the city within 10 years through increased revenue sharing.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "fact": "Lukenda hopes construction can begin next spring.",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     }
+    ],
+    "same": [],
+    "sides": [],
+    "field_tilt": null,
+    "decoder": null
+   },
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le pôle culturel de Sudbury ouvre la première phase",
+   "summary": "Sudbury Multicultural and Folk Arts Association a ouvert son domicile permanent à la place Tom Davies, marquant la première phase d'un pôle de 60 millions de dollars qui accueillera également une bibliothèque, une salle conseil et Art Gallery of Sudbury.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Madison Marier",
+     "title": "Sudbury cultural hub opens phase one as multicultural group moves in",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/sudbury-cultural-hub-opens-phase-one-as-multicultural-group-moves-in/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/PXZM5QEBVBC4VBL3DJ4KXMGA4A.jpg?auth=a04bc0375f2cb721110d2a71ac054031b849beebd23a2609ba52d39b3963f638&smart=true&width=1280&height=720",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La ville espère une entente sur le bail portuaire",
+   "summary": "Le maire conteste les accusations selon lesquelles un nouveau cadre pourrait contourner le processus convenu de consultation publique au sujet des centres de données.",
+   "articles": [
+    {
+     "outlet": "SooToday",
+     "author": "David Helwig",
+     "title": "City hopes for deal on port lease within 45 days",
+     "link": "https://www.sootoday.com/local-news/city-hopes-for-deal-on-port-lease-within-45-days-13108455",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sootoday/images/business/2026-11-20-portannouncementjh01.jpg;w=960",
+     "image_credit": "James Hopkin/SooToday"
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le marché du travail continue de se détériorer au Grand Sudbury",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Sudbury Star",
+     "author": "",
+     "title": "Job market continues to soften in Greater Sudbury",
+     "link": "https://www.thesudburystar.com/news/job-market-continues-to-soften/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.thesudburystar.com/wp-content/uploads/sites/12/2024/09/jobs-0906-ph.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Un changement pourrait améliorer la réponse aux accidents routiers",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Sudbury Star",
+     "author": "",
+     "title": "This change could improve response to highway crashes in N. Ontario",
+     "link": "https://www.thesudburystar.com/news/ontario-news/this-change-could-improve-response-to-highway-crashes-in-n-ontario/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.thesudburystar.com/wp-content/uploads/sites/12/2026/04/0411-su-petition.su_.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  }
+ ]
+}
