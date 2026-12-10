@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Lab editions, started by news-lab.service after the morning editions (news-editions.service,
-# OnSuccess=). Reads the day's runs again with no deadline: candidate prompts (prompts/editions/next/),
-# article bodies, and how each story was covered (lab_run.py). Publishes editions-lab/ and
-# editions-lab-us/ for the Lab app. Logs: ~/editions-logs/<date>-lab-<country>.log
+# OnSuccess=): the day's stories rewritten with the candidate prompts (prompts/editions/next/,
+# lab_run.py), published to editions-lab/ and editions-lab-us/ for the Lab app.
+# Logs: ~/editions-logs/<date>-lab-<country>.log
 set -uo pipefail
 cd "$(dirname "$0")/.."
 logs="$HOME/editions-logs"

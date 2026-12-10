@@ -153,34 +153,20 @@ ever committed there.
 ## Lab (second pipeline, second app)
 
 When the morning run succeeds, `news-editions.service` starts `news-lab.service` (`OnSuccess=`),
-which switches back to NEWS mode and runs `scripts/lab_editions.sh`: `lab_run.py` for Canada, then
-the US. It fetches and sorts nothing: it reads the day's run folder again, with no deadline, and
-
-1. rewrites the summaries with the candidate prompts when `prompts/editions/next/` (`next/us/`) has
-   a `write.txt`, so a prompt change is seen on real days before it goes live;
-2. fetches the bodies of articles in stories with two or more outlets (`bodies.py`): robots.txt for
-   our own user agent decides, a publisher's own statement against AI use is a no, and blocks on AI
-   companies' crawlers are only listed. Bodies stay in the run folder, never published;
-3. measures the reading model's own lean, once per instrument (prompt and model): `decoder.py`
-   reads mirror-image made-up articles (the country's `mirror_actors` in `country.json`, each
-   pair in set roles, then swapped) and keeps the offsets in `runs/decoder-<country>.json`. No
-   measurement, no direction published;
-4. reads how each of those stories was covered (`coverage.py`, `prompts/lab/coverage.txt`): per
-   article its kind, lead, contested claims in its own voice, loaded words and sources, the fact
-   its lead puts first and how many other sources put the same fact first (framing), and the
-   shared facts (carried by two or more other sources) it leaves out (omission), which of the
-   story's sides it quotes (only where two or more parties disagree), whether its own text bears
-   out its headline, the other outlets it cites as sources (citation chains), and its direction:
-   how its choices lean toward each actor (side) in the story, on its own with the reader's lean
-   taken off, and relative to the story's other sources; per story the
-   facts only one source has, outlets that ran the same text, and our own summary read the same
-   way. Recorded, not yet scored: a verdict would be a weighted sum of the traits with a
-   threshold, the weights learned from labelled examples, which we don't have yet (`profiles.py`);
-5. publishes `editions-lab/` and `editions-lab-us/` in the editions' format, plus `coverage`.
+which switches back to NEWS mode and runs `scripts/lab_editions.sh`: `lab_run.py` for Canada and
+the US side by side. It fetches, sorts and groups nothing: it rewrites the day's stories with the
+candidate prompts in `prompts/editions/next/` (`next/us/`) and publishes `editions-lab/` and
+`editions-lab-us/` in the editions' format, so a prompt change is read on real days before it goes
+live (then it moves to `prompts/editions/`). With no candidate `write.txt` it publishes nothing.
 
 The app has two flavors from one codebase: `standard` (Digest Editions) and `lab` (Digest Lab,
-app id `….editions.lab`, blue icon), which reads the lab folders, with its rewritten summaries. It no longer shows "How it was covered": per story the traits only
-restated what the articles say (who said what), low information for someone reading them. They
-are still recorded, for the outlet profiles and any context built across stories and over time. Build: `./gradlew assembleStandardRelease` / `assembleLabDebug`; tests:
+app id `….editions.lab`, blue icon), which reads the lab folders (the region list comes from the
+main editions). Build: `./gradlew assembleStandardRelease` / `assembleLabDebug`; tests:
 `./gradlew testStandardDebugUnitTest`. Logs: `~/editions-logs/<date>-lab-ca.log` and `-lab-us.log`,
-`journalctl -u news-lab`. Tests of the reading itself: `compare/bias_test.py`, `compare/body_access.py`.
+`journalctl -u news-lab`.
+
+A bias reading was tried in the lab (Dec 2026) and removed: per story its traits only restated the
+articles (who said what), low information for a reader, and readers who want a bias meter are the
+heavy-news minority most prone to the distortion it measures. What it left is the attribution rule
+in the write prompt (views carry whoever holds them), which measurably cut contested claims in our
+summaries' own voice. The code is in the git history (coverage.py, decoder.py, profiles.py).

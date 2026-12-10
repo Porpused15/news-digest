@@ -623,11 +623,8 @@ def publish(date, items, stories, regions, langs, scanned, note):
                    "articles": [{"outlet": items[i]["outlet"], "author": items[i]["author"],
                                  "title": items[i]["title"], "link": items[i]["link"],
                                  "angle": notes.get(i, ""), "also_in": items[i]["also_in"],
-                                 "image": items[i].get("image", ""), "image_credit": items[i].get("image_credit", ""),
-                                 **({"coverage": cov["articles"][i]} if (cov := st.get("coverage")) and i in cov["articles"] else {})}
+                                 "image": items[i].get("image", ""), "image_credit": items[i].get("image_credit", "")}
                                 for i in st["ids"]]}
-            if st.get("coverage"):  # the lab's editions (lab_run.py): how the story was covered
-                doc["coverage"] = {k: v for k, v in st["coverage"].items() if k != "articles"}
             if regs:
                 doc["regions"] = regs
             for f in st["files"]:

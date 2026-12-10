@@ -3,7 +3,7 @@
 #   sudo cp systemd/news-lab.service systemd/news-editions.service /etc/systemd/system/ && sudo systemctl daemon-reload
 # Run now:  sudo systemctl start news-lab      Log:  journalctl -u news-lab
 [Unit]
-Description=News digest lab editions (bodies, coverage, candidate prompts; Qwen4)
+Description=News digest lab editions (candidate prompts; Qwen4)
 Wants=network-online.target
 After=network-online.target news-editions.service
 

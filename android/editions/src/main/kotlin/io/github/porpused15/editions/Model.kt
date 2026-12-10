@@ -69,8 +69,6 @@ data class Article(
     /** The picture the outlet's feed supplies for this article (loaded from the outlet). */
     val image: String? = null,
     @SerialName("image_credit") val imageCredit: String? = null,
-    /** Lab editions only: how this article covered the story (Coverage.kt). */
-    val coverage: ArticleCoverage? = null,
 ) {
     /** A merged wire copy counts for every outlet that ran it. */
     val outlets: List<String> get() = listOf(outlet) + alsoIn
@@ -90,8 +88,6 @@ data class Story(
     val summary: String,
     val topic: String = "",
     val articles: List<Article> = emptyList(),
-    /** Lab editions only: how the story was covered, across its articles (Coverage.kt). */
-    val coverage: StoryCoverage? = null,
 )
 
 /** A story's picture: the first of its articles whose feed supplied one. */
