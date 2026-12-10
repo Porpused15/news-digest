@@ -1,0 +1,542 @@
+{
+ "format": 4,
+ "date": "2026-12-10",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 1271,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "New powers take effect for Quebec pharmacists",
+   "summary": "As of Wednesday, Quebec pharmacists can renew an expired prescription, treat common health problems, manage follow-up care for already diagnosed chronic illnesses and change medications. Nova Scotia has offered these services since 2020.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un pharmacien de Québec s'adapte à la nouvelle réglementation",
+     "link": "https://ici.radio-canada.ca/videos/1-10830716/un-pharmacien-quebec-s-adapte-a-nouvelle-reglementation",
+     "angle": "Report by Louis-Philippe Arsenault on a Quebec City pharmacist adapting to the new regulations.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pharmacien-stephane-villeneuve-jean-coutu.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Plus de services de santé: voici ce qui change à partir d’aujourd’hui avec votre pharmacien",
+     "link": "https://www.journaldequebec.com/2026/12/09/plus-de-services-de-sante-voici-ce-qui-change-a-partir-daujourdhui-avec-votre-pharmacien",
+     "angle": "Overview of the new services offered to Quebecers without a medical consultation.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/e8ea4096-e32b-4fd6-bd9b-d220c19396dd/female-pharmacist-holding-medicine-bottle-giving-advice-to-customer-in-chemist-s_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1012&h=569&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "New powers for Quebec pharmacists are coming into effect",
+     "link": "https://www.ctvnews.ca/montreal/article/new-powers-for-quebec-pharmacists-are-coming-into-effect/",
+     "angle": "English-language framing of the new powers of pharmacists.",
+     "also_in": [
+      "Global News",
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/NCR745FHHNQQZFTPM7ECRCHX3U.jpg?auth=3bb81e456f374747f10ccf7c3b07c57230eb81b953e0f67c9a2924fdd3a08a4c&smart=true&width=1400&height=1089",
+     "image_credit": "Ryan Remiorz"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plus d’autonomie dans la pratique pour les pharmaciens de l’Estrie",
+     "link": "https://ici.radio-canada.ca/article/info/2306063/pharmacies-pouvoirs-patients-medicament-ordonnance-estrie",
+     "angle": "Estrie angle: the owner-pharmacist chooses which services to offer.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mac-pherson-anacreon-pharmacie-sherbrooke-estrie.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plus de pouvoirs aux pharmaciens : quel bilan en Nouvelle-Écosse?",
+     "link": "https://ici.radio-canada.ca/videos/1-10831882/plus-pouvoirs-aux-pharmaciens-quel-bilan-en-nouvelle-ecosse",
+     "angle": "Nova Scotia record since 2020, with pharmacist Nicolas Desaulniers in Halifax.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/doxycycline-maladie-lyme-pharmacien-20491.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "PQ government replaces CEO of Recyc-Québec",
+   "summary": "Environment Minister Jean Pellerin announced the appointment of Martin Létourneau as president and CEO of Recyc-Québec, replacing Emmanuelle Géhin effective Thursday. The change comes under pressure from opposition parties over the rollout of the deposit reform and problems with Consignaction.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Recyc-Québec CEO Fired Over the Consignaction Fiasco",
+     "link": "https://www.ctvnews.ca/montreal/article/recyc-quebec-ceo-fired-over-the-consignaction-fiasco/",
+     "angle": "Frames the change as the CEO being fired over the Consignaction rollout.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VSHV4DUPMND6HHTWTT2JMX7NJQ.jpg?auth=eb3c4283d4c73335e3bf698cec58d9dcc822ad4fcb04d3562bc37026ea3ab32d&smart=true&width=4500&height=3020",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Mporco",
+     "title": "PQ government appoints new CEO at Recyc-Québec",
+     "link": "https://montreal.citynews.ca/2026/12/09/pq-new-ceo-recyc-quebec/",
+     "angle": "Names the incoming CEO and outgoing CEO and the effective date.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ratés de Consignaction : la PDG de Recyc-Québec limogée",
+     "link": "https://ici.radio-canada.ca/article/info/2306213/recyc-quebec-consignaction-martin-letourneau",
+     "angle": "French-language coverage confirming the leadership change and timeline.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/consignaction-contenant-recyclage-canette.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le vrai du faux de la consigne au Québec",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10831781/vrai-faux-consigne-au-quebec",
+     "angle": "A fact-check of claims about Quebec's deposit system and the Consignaction problems.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/consigne-consignaction-vrai-faux.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Quebec rejects public inquiry into police racism allegations",
+   "summary": "Domestic Security Minister Guy Lapointe Jr. rejected a request by Québec solidaire for a public inquiry into racism within police forces, saying investigations are already underway. The call followed allegations that Montreal police officers collected dreadlocks from Black men as trophies. Montreal police chief Roderick Cunningham addressed the allegations in an interview with Global News, while the Service de police de la Ville de Québec's director Dominic Gaudreau denied any racial profiling within his ranks.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Alessia Maratta",
+     "title": "Quebec minister rejects calls for public inquiry into Montreal police racism allegations",
+     "link": "https://globalnews.ca/news/12186700/quebec-minister-rejects-public-inquiry-montreal-police-racism/",
+     "angle": "Details the allegations about dreadlocks and the groups that called for an inquiry.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/11/3a743c33cf9f4f2e732b9b3486f3cddfe4e985a1b4c248ef3441b0b5b7d8fc0e.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "Alessia Maratta",
+     "title": "Montreal police chief addresses racism scandal, public trust in Global News interview",
+     "link": "https://globalnews.ca/news/12185062/montreal-police-chief-racism-scandal-interview/",
+     "angle": "Global News interview with the Montreal police chief on accountability and public trust.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/Designer-4.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Quebec closes door on public inquiry into police racism and racial profiling",
+     "link": "https://montreal.citynews.ca/2026/12/09/quebec-inquiry-police-racism-racial-profiling/",
+     "angle": "Quotes the minister explaining why existing investigations make an inquiry unnecessary.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec government closes door on public inquiry into alleged racism in police forces",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-government-closes-door-on-public-inquiry-into-alleged-racism-in-police-forces/",
+     "angle": "Broader coverage of the government's decision across police forces.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/X75VD2NPRJHTRB6B5PP32ZDAMY.jpeg?auth=0d3c2b80b1806ea160a19134328af304e67f6ca482fe04687f51a9c63d45df6d&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Profilage racial : le SPVQ se base « sur des faits » tranche sa direction",
+     "link": "https://ici.radio-canada.ca/article/info/2306150/profilage-racial-spvq-racisme-interpellations-police-quebec",
+     "angle": "The SPVQ director's response to racial profiling allegations within his own service.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dominic-gaudreau-directeur-spvq-chef-police.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Quebec to unveil first economic update under new PQ government",
+   "summary": "Finance Minister Nicolas Marceau was set to deliver the Parti Québécois government's first economic update, offering a look at how the new administration plans to balance the provincial books by 2028-29 — a year ahead of the legally required schedule.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec set to unveil 1st economic update under new PQ government",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-economic-update-9.7454761?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/60edc809-a9b0-47d8-a134-f1f8462b3edb,1792610588387/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3266%2C1837%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Quebec legislature speaker linked to $6.9 million in unpaid bills",
+   "summary": "Two affordable housing projects in Quebec's Eastern Townships led until recently by the new speaker of the legislature have been put on hold due to millions of dollars in unpaid bills. A co-op is seeking $6.9 million. Parti Québécois leader Charles-Arsenault saw the situation, though leader Pascal St-Pierre Plamondon reiterated his confidence in him.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec legislature speaker left $6.9 million in unpaid bills at housing co-op",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-legislature-speaker-left-69-million-in-unpaid-bills-at-housing-co-op/",
+     "angle": "Details on the unpaid bills and the housing projects put on hold.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/Z5JK6MOKXRH2MGRZTLMAV5GWPE.jpg?auth=da9f32627920cf9566c6b9588b9e448f5cc3bb8b8487814d6436ab2520b4af67&smart=true&width=1400&height=1006",
+     "image_credit": "Jacques Boissinot"
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Quebec legislature speaker left $6.9M in unpaid bills at housing co-op",
+     "link": "https://globalnews.ca/news/12186040/quebec-legislature-speaker-bill/",
+     "angle": "Similar coverage of the housing co-op's financial situation.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/b2600281ede90e8b5076f507bb248bb6b67a6f32856a10de65e0f44a288a6d7b.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Factures impayées : St-Pierre Plamondon réitère sa confiance envers Arsenault",
+     "link": "https://ici.radio-canada.ca/article/info/2306176/pspp-jean-francois-arsenault-logement-sociaux",
+     "angle": "Reports that Parti Québécois leader Pascal St-Pierre Plamondon reiterated his confidence in the speaker.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pspp-jeanfrancois-arsenault-president.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "PQ to renew notwithstanding clause for Bill 96 early",
+   "summary": "The Parti Québécois has put the National Assembly on notice that a bill will be tabled to renew the notwithstanding clause for Bill 96. The Liberal Party called the move a diversion.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Matt Grillo",
+     "title": "PQ to renew notwithstanding clause for Bill 96 early; Liberals say it’s a ‘diversion’",
+     "link": "https://www.ctvnews.ca/montreal/article/pq-to-renew-notwithstanding-clause-for-bill-96-early-liberals-say-its-a-diversion/",
+     "angle": "Reports the PQ's plan to renew the notwithstanding clause and the Liberal response.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/HOKHMVXGZJH35DXDOVK6JYO6XM.jpeg?auth=9d7af5f7fca956c9e09c1ece10c865354a212c32632c6d85e673747f8402518a&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "PQ ‘trying to create a diversion’ with early renewal of notwithstanding clause on Bill 96, Liberals say",
+     "link": "https://montrealgazette.com/news/provincial-news/provincial-politics/quebec-language-and-culture-minister-pascal-berube-hospitalized-after-malaise/",
+     "angle": "Focuses on the Liberal Party's characterization of the move as a diversion.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/paule-gauthier_305879177.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Quebec's energy drink ban for youth takes effect Friday",
+   "summary": "Quebec's law restricting the sale of caffeinated energy drinks to anyone under 16 takes effect Friday, making Quebec the first jurisdiction in North America to impose such a restriction. A Gatineau convenience store is preparing for the new rules.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Annabelle Olivier",
+     "title": "Quebec's energy drink ban for youth takes effect Friday. Here's what you should know",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-energy-drinks-law-9.7451522?cmp=rss",
+     "angle": "Explains what the law covers and what consumers should know.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/cd528edc-ac4f-45a5-b904-53701ecbe689,1779990488455/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C720%2C3841%2C2160%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Jodie Applewaithe",
+     "title": "'We're ready for it': Gatineau convenience store prepares for new energy drink restrictions",
+     "link": "https://www.cbc.ca/news/canada/ottawa/gatineau-convenience-store-readying-for-youth-energy-drink-ban-9.7454839?cmp=rss",
+     "angle": "Ground-level look at how a Gatineau dépanneur is preparing for the ban.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1792761c-889c-4a77-af84-45c6dadda7e0,1796851312185/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3187%2C1792%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Indonesian mogul's forestry empire raises concerns over Quebec forests",
+   "summary": "Indonesian billionaire Jackson Wijaya has built a forestry empire over almost 20 years, acquiring companies such as Domtar and Resolute. Critics are questioning what his family's controversial track record in Indonesia might mean for Canada's forests.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Gil Shochat, Brigitte Noël",
+     "title": "Inside an Indonesian mogul’s paper empire — and the concerns about his impact on Quebec’s forests",
+     "link": "https://www.cbc.ca/news/canada/montreal/forests-quebec-environment-9.7444349?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/b8cbb5d8-d255-4046-bd94-d58da891afe2,1796846001570/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2924%2C1644%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Quebec needs $21 billion for its IT projects",
+   "summary": "A briefing note reveals that the cost of Quebec's IT projects is twice the government's delivery capacity.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Québec a besoin de 21 milliards $ pour réaliser ses projets informatiques",
+     "link": "https://ici.radio-canada.ca/article/info/2306198/quebec-milliards-projets-informatiques-marceau",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nicolas-marceau-cadre-financier.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Students have little exposure to Quebec culture at school, commissioner says",
+   "summary": "The Commissioner of the French Language tabled a report finding that students have little exposure to Quebec culture at school and that the role of French in young people's cultural practices is declining. The report makes five recommendations to the Ministry of Education to ensure the school system promotes exposure to Quebec and Francophone content.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Mporco",
+     "title": "Commissioner’s report: Students have little exposure to Quebec culture at school",
+     "link": "https://montreal.citynews.ca/2026/12/09/quebec-students-culture-school-dubreuil/",
+     "angle": "Outlines the report's findings and five recommendations to the Ministry of Education.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des élèves peu exposés à la culture québécoise, selon le commissaire à la langue française",
+     "link": "https://ici.radio-canada.ca/article/info/2306273/eleves-culture-quebecoise-commissaire-langue-francaise",
+     "angle": "Highlights the finding that cultural transmission depends too much on individual teachers' initiative.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-conference-de-presse-commissaire-a-la-langue-francaise-sur-la-photo-benoit-dubreuil-photo-prise-a-lassemblee-nationale-quebec-canada-le-09-decembre-2026_09122026-photo-sylvain-roy-35540.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Nearly one in two births induced in Quebec",
+   "summary": "Induced labour is more frequent than ever in Quebec: it accounts for 46% of vaginal births last year, according to data from the health ministry.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Près d’un accouchement sur deux a été déclenché au Québec",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2551890/accouchements-declenches-atteignent-un-sommet-au-quebec",
+     "angle": "In-depth report by Marie-Pier Mercier on the issue.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/femmes-enceintes-alimentation-dmeo.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les déclenchements d’accouchement plus fréquents que jamais",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18152/accouchements-declenches-ocytocine-sante-quebec",
+     "angle": "Clarification that the 46% figure applies to vaginal births.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouveau-ne-labrador-autochtone-innus-hopital-protection-jeunesse.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Sainte-Justine to lead Quebec perinatal mental health initiative",
+   "summary": "Sainte-Justine Hospital will lead Quebec's participation in a new national initiative to improve perinatal mental health care for pregnant and postpartum women across Canada.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Robin Della Corte",
+     "title": "Ste-Justine to lead Quebec efforts in push to improve perinatal mental health care",
+     "link": "https://www.ctvnews.ca/montreal/article/ste-justine-to-lead-quebec-efforts-in-push-to-improve-perinatal-mental-health-care/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/OEVVVHPAYBFZBEEEABT7VJIC64.jpg?auth=aed5537ace81802cdb35ae2318d9a7fcf3f13ca6af9eee5815a2464a821e3442&smart=true&width=5770&height=3847",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Women's groups say Quebec must do more on endometriosis",
+   "summary": "Women's groups say Quebec must do more and better on endometriosis, reacting to the case of a woman from Val-d'Or who had to undergo surgery in Mexico.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Endométriose : Québec doit faire plus et mieux selon des groupes de femmes",
+     "link": "https://ici.radio-canada.ca/article/info/2306195/endometriose-soins-quebec-mexique-douleurs",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/endometriose-operation-mexique-val-dor-yannina-guache-6.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Class action alleges medical privacy breach affecting thousands of Quebecers",
+   "summary": "A class action against Santé Québec alleges that thousands of Quebecers had their medical privacy breached.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Thousands of Quebecers had medical privacy breached, alleges class action against Santé Québec",
+     "link": "https://montrealgazette.com/news/provincial-news/sante-quebec-class-action-privacy-breaches/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/04/0407-city-ers.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Québec solidaire warns AI puts democracy \"at risk\"",
+   "summary": "Québec solidaire is concerned about the effects of artificial intelligence on democracy and wants a special commission created. The MNA for Étienne Grandmont, party critic on AI and digital matters, discussed the issue.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "IA : la démocratie est « à risque », prévient QS",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2551079/entrevue",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/etiennne-grandmont-qs-depute.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Court rules Judicial Council need not set secularism rules for judges",
+   "summary": "The Superior Court rejected an application asking the Judicial Council to set rules for judges under the Act respecting the secularism of the State. Judge Sylvain Lussier concluded the Council's reflection guide on secularism was sufficient to supervise judges.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Judicial Council will not have to set rules on secularism of judges",
+     "link": "https://montreal.citynews.ca/2026/12/09/judicial-council-secularism-judges/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "OQLF operating with smaller budget despite increased workload",
+   "summary": "The Office québécois de la langue française is busier but working with a smaller budget.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "The OQLF is busier, but its budget is smaller",
+     "link": "https://montrealgazette.com/news/provincial-news/provincial-politics/quebec-french-language-inspections-less-money/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/0128-city-tyler-5-things-6376_96429014.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Paul St-Pierre Plamondon refuses to penalize good municipal students",
+   "summary": "Quebec Premier Paul St-Pierre Plamondon said that good students should not be penalized when it comes to the aid that could be provided to municipalities.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Qui sont les bons élèves municipaux?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10831426/qui-sont-bons-eleves-municipaux",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/photo-olivier-croteau-mauricie-centre-du-quebec-hotel-de-ville-de-trois-rivieres-hoteldevilletr9723.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Autistic children stuck five more years in Quebec's most run-down school",
+   "summary": "Students at École de l'Étincelle, many of whom have autism spectrum disorder, will have to put up with a crumbling, vermin-infested building for at least five more years.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des enfants TSA coincés encore cinq ans dans l’école la plus vétuste du Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2306179/enfants-autisme-ecole-etincelle-vetuste-souris-coquerelles",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/reportage-sur-letat-lamentable-de-lecole-letincelle-a-montreal-sur-la-photo-jules-et-alexandra-denoncent-la-situation-de-la-degradation-physique-de-lecole-photo-prise-au-6080-rue-de-lesplanade-a-68965.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Lighter sentence when the sexual assault victim was a girl",
+   "summary": "Before 1983, sex crimes committed against men were punished more severely than those committed against women.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une peine plus clémente lorsque la victime d’agressions sexuelles était une fille",
+     "link": "https://ici.radio-canada.ca/article/info/2306116/peine-agression-sexuelle-code-criminel",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vctime-agressions-sexuelles-peine.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
