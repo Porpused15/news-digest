@@ -1,0 +1,80 @@
+{
+ "format": 4,
+ "date": "2026-12-10",
+ "edition": "il",
+ "name": "Illinois",
+ "scanned": 1111,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Immigration",
+   "headline": "Illinois undocumented students lose access to state aid, some put college on hold",
+   "summary": "After a federal court overturned Illinois laws allowing undocumented students to receive state financial aid and in-state tuition, students like Bolingbrook resident Lui Rodriguez — nine credits from finishing his associate degree — have had to pause their education. Rodriguez's situation is one of many among the thousands of Illinois undocumented students affected by the ruling.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Lisa Kurian Philip",
+     "title": "After thousands of Illinois undocumented students lose access to state aid, some put college dreams on hold",
+     "link": "https://chicago.suntimes.com/education/2026/12/09/after-thousands-of-illinois-undocumented-students-lose-access-to-state-aid-some-put-college-dreams-on-hold",
+     "angle": "Tells the personal story of one student affected by the loss of state aid and in-state tuition.",
+     "also_in": [
+      "WBEZ"
+     ],
+     "image": "https://cst.brightspotcdn.com/dims4/default/1ffe6bd/2147483647/strip/true/crop/3840x2160+0+0/resize/840x473!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2Fac%2F0f6774a74207adece9e85730be7d%2Fpxl-20260929-164223411-portrait-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Illinois bill expanding retiree healthcare options awaits governor's signature",
+   "summary": "A bill that would expand healthcare coverage options for state retirees is awaiting the governor's signature.",
+   "articles": [
+    {
+     "outlet": "Capitol News Illinois",
+     "author": "SI Source",
+     "title": "Bill expanding retiree healthcare options awaiting governor’s signature",
+     "link": "https://capitolnewsillinois.com/news/bill-expanding-retiree-healthcare-options-awaiting-governors-signature/",
+     "angle": "Reports on the bill's status and what it would change for state retirees.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Midterm election turnout was average in Illinois",
+   "summary": "Voter turnout in Illinois' midterm election was average, with about half of voters casting ballots by mail or early voting.",
+   "articles": [
+    {
+     "outlet": "Capitol News Illinois",
+     "author": "Ben Szalinski",
+     "title": "Midterm election turnout was average in Illinois",
+     "link": "https://capitolnewsillinois.com/news/midterm-election-turnout-was-average-in-illinois/",
+     "angle": "Breaks down how Illinois voters participated, including the share who voted by mail or early.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
