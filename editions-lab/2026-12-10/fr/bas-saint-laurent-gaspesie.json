@@ -1,0 +1,356 @@
+{
+ "format": 4,
+ "date": "2026-12-10",
+ "edition": "bas-saint-laurent-gaspesie",
+ "name": "Bas-Saint-Laurent & Gaspésie",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Économie et commerce",
+   "headline": "GE Vernova de Gaspé réduit drastiquement sa production",
+   "summary": "L'usine de pales d'éoliennes GE Vernova de Gaspé, le plus important employeur privé de la Gaspésie avec 460 employés, réduit sa production à deux jours par semaine faute de commandes. Les employés seront inscrits à un programme fédéral de temps partagé pour toucher des prestations bonifiées d'assurance-emploi.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ralentissement majeur pour l’usine de pales d’éoliennes de Gaspé",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/plein-phare/segments/rattrapage/2551991/ralentissement-majeur-pour-usine-pales-eoliennes-gaspe",
+     "angle": "Signale l'effondrement du principal marché aux États-Unis comme cause du ralentissement.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/lm-wind-power-pale-eolienne-gaspe-36391.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "GE Vernova à Gaspé réduit sa cadence faute de commandes",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-escale/segments/rattrapage/2551503/operations-ge-vernova-dans-eolien-reduites-a-2-jours-par-semaine",
+     "angle": "Détaille le programme fédéral de temps partagé et contient une entrevue avec le maire Daniel Côté.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/eolienne-hiver-baie-sables-pales.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ralentissement majeur des activités chez GE Vernova de Gaspé",
+     "link": "https://ici.radio-canada.ca/article/info/2306087/ralentissement-fabrication-pale-eoliennes-commandes",
+     "angle": "Brève confirmant le passage à deux jours d'activité par semaine.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lm-wind-power-pales-eolienne-energies-renouvelables-gaspesie-general-electric-91174.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le Forestier en chef réduit de 24 % les possibilités forestières du Québec",
+   "summary": "Les possibilités forestières du Québec diminuent de 24 % pour la période 2028-2033. La baisse la plus marquée touche la Capitale-Nationale, les Laurentides et l'Outaouais, tandis que le Saguenay–Lac-Saint-Jean perdra 31 % et la Mauricie 25 %.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Forestier en chef diminue de 24 % les possibilités forestières du Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2306186/recolte-bois-foresterie-rendement",
+     "angle": "Vue d'ensemble provinciale de la baisse de 24 %.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/sepaq-coupe-arbres-foresterie-dsc00701.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La possibilité forestière diminue de 10 % au Bas-Saint-Laurent",
+     "link": "https://ici.radio-canada.ca/article/info/2306287/diminution-capacite-forestiere-bas-saint-laurent",
+     "angle": "Baisse de 10 % au Bas-Saint-Laurent, moins marquée que la moyenne provinciale.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/coupes-forestieres-zec-du-bas-st-laurent-secteur-saint-charles-garnier-les-hauteurs-de-rimouski-arbres-coupes-buches-plantation-andain-img7695.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La baisse drastique des possibilités forestières révèle « un spectaculaire échec »",
+     "link": "https://ici.radio-canada.ca/article/info/2306277/forestier-chef-possibilites-forestieres-industrie",
+     "angle": "Baisse de 31 % au Saguenay–Lac-Saint-Jean, avec des réactions qualifiantant la situation d'échec.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bois-du-fjord-saguenay-shipshaw-tarifs-douaniers.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "25 % moins de possibilités de récolte de bois en Mauricie",
+     "link": "https://ici.radio-canada.ca/article/info/2306280/possibilites-forestieres-diminution-mauricie-recolte",
+     "angle": "Baisse de 25 % en Mauricie pour 2028-2033.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bois-doeuvre-conflit-2.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie",
+    "saguenay",
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Taux d'inoccupation au plus haut, mais loyers toujours élevés",
+   "summary": "Le taux d'inoccupation des logements atteint des sommets à Montréal, Trois-Rivières et Gatineau, selon les données de la Société canadienne d'hypothèque et de logement. Malgré cette disponibilité accrue, les loyers continuent de grimper, avec des hausses de près de 15 % à Rivière-du-Loup et Rimouski et une flambée sur la Côte-Nord.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Montreal vacancy rate at 30-year high, but renters still struggle to pay up",
+     "link": "https://www.ctvnews.ca/montreal/article/montreal-vacancy-rate-at-30-year-high-but-renters-still-struggle-to-pay-up/",
+     "angle": "Données fédérales sur Montréal, taux d'inoccupation au plus haut en près de 30 ans.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/7RUVVL2I5ZA75FUBLSM743H2SA.jpg?auth=60c8f7c19720969cfaf5d326738c3720a1a35f80a3a0dcd33f3260a414bc8762&smart=true&width=6361&height=4567",
+     "image_credit": "Christinne Muschi"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le taux d’inoccupation frôle les 5 % à Trois-Rivières",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/toujours-le-matin/segments/rattrapage/2551311/logements-un-taux-inoccupation-presque-5-a-trois-rivieres",
+     "angle": "Taux frôlant 5 % à Trois-Rivières, avec explications de l'économiste Francis Cortellino.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/appartement-a-louer-loyers-chers.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Hausse importante du taux d’inoccupation des logements à Trois-Rivières",
+     "link": "https://ici.radio-canada.ca/article/info/2306102/hausse-importante-inoccupation-logements-trois-rivieres",
+     "angle": "Angle sur le ralentissement de la crise du logement à Trois-Rivières.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chantier-gosier-construction-logements-edifice.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Gatineau compte plus de logements vacants, mais les moins chers restent rares",
+     "link": "https://ici.radio-canada.ca/article/info/2306038/logement-locatif-inoccupation-schl-gatineau-ottawa",
+     "angle": "Gatineau : les logements neufs et dispendieux tirent le taux vers le haut.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logement-location-gatineau-9951.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Hausses de loyer de près de 15% dans la région",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2551256/hausses-loyer-pres-15-a-rimouski-et-riviere-loup",
+     "angle": "Hausses de loyer de près de 15 % à Rivière-du-Loup et Rimouski.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/crise-du-logement-stockshots-de-logements-a-louer-sur-lile-de-montreal-photo-prise-a-montreal-quebec-sur-la-photo-gauche-a-droite-logement-a-louer-frappru-louer-a-louer-location-housing-crisis-logemen-65852.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le prix des loyers bondit encore sur la Côte-Nord",
+     "link": "https://ici.radio-canada.ca/article/info/2306276/hausse-loyers-sept-iles-baie-comeau-schl",
+     "angle": "Hausse persistante des loyers sur la Côte-Nord malgré un léger ralentissement.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logements-codelo-abordable-2026-sept-iles.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal",
+    "trois-rivieres",
+    "ottawa-gatineau",
+    "bas-saint-laurent-gaspesie",
+    "cote-nord",
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Matane adopte un budget avec une hausse de taxes de 3,4 %",
+   "summary": "Le compte de taxes de Matane augmente de 3,4 %, près du double de la hausse de 2026 qui était de 1,88 %. Le maire qualifie le budget de « respectable » compte tenu des défis municipaux.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une hausse de taxes « respectable » à Matane",
+     "link": "https://ici.radio-canada.ca/article/info/2306033/taxes-impot-foncier-hausse-budget-2027",
+     "angle": "Chiffres précis de la hausse (3,4 % vs 1,88 % en 2026).",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/matane-budget-taxes-impots.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un budget « respectable » pour Matane",
+     "link": "https://ici.radio-canada.ca/videos/1-10831778/un-budget-respectable-pour-matane",
+     "angle": "Position du maire qualifiant le budget de respectable.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/matane-budget-taxes-impots.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Témiscouata-sur-le-Lac met en vente des terrains pour 2 M$",
+   "summary": "La Ville de Témiscouata-sur-le-Lac met en vente les terrains près de la marina et de la piste cyclable de Notre-Dame-du-Lac pour au moins 2 M$, à la recherche d'un promoteur résidentiel.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Témiscouata-sur-le-Lac cherche un promoteur résidentiel",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18156/temiscouata-lac-vente-terrains-construction",
+     "angle": "Précise le prix minimum de 2 M$ et l'emplacement près de la marina et de la piste cyclable.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marina-notre-dame-du-lac-temiscouata-21139.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Témiscouata-sur-le-Lac recherche un promoteur résidentiel",
+     "link": "https://ici.radio-canada.ca/article/info/2306188/vente-terrains-marina-temiscouata-logements",
+     "angle": "Version plus brève de l'avis de mise en vente.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marina-camping-temiscouata-sur-le-lac.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Mise en service graduelle du parc éolien PPAW 1",
+   "summary": "Les turbines du parc éolien PPAW 1 seront graduellement mises en opération au cours du mois de décembre pour alimenter le réseau.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Mise en service graduelle du parc éolien PPAW 1",
+     "link": "https://ici.radio-canada.ca/article/info/2306201/ppaw-eoliennes-hydro-quebec-ouvert",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/eoliennes-ppaw-accident-automne.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La démission du maire de Murdochville révèle l'impuissance face aux minières",
+   "summary": "La démission du maire Stéphane Gamache à Murdochville a fait couler beaucoup d'encre depuis une semaine. Son départ met en lumière l'impuissance et le désarroi des petites municipalités face aux grands projets miniers.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Décortiquer la posture des petites municipalités face aux minières",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/plein-phare/segments/rattrapage/2551877/decortiquer-posture-petites-municipalites-face-aux-minieres",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/une-autre-compagnie-lorgne-le-cuivre-gaspesien.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Le Comité logement Bas-Saint-Laurent informe les locataires sur leurs droits",
+   "summary": "Le Comité logement Bas-Saint-Laurent fait une tournée dans certaines municipalités de sa région pour rencontrer des locataires et les informer sur leurs droits.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Comité logement BSL veut informer les locataires sur leurs droits",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/plein-phare/segments/rattrapage/2551853/comite-logement-bsl-veut-informer-locataires-sur-leurs-droits",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/thomas-savy-logement-comite-bsl.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des manifestants dénoncent la violence faite aux femmes en Gaspésie",
+   "summary": "Des citoyens et citoyennes ont manifesté dans plusieurs villes de la Gaspésie–Îles-de-la-Madeleine, mercredi, pour dénoncer la violence faite aux femmes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Dans la rue pour décrier la violence",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10831604/dans-rue-pour-decrier-violence",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifestations-violence-femmes-feminicides.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Bonaventure et Saint-Siméon s'unissent pour les loisirs",
+   "summary": "Les deux municipalités vont partager leurs infrastructures de loisirs et un employé dans le but d'enrichir l'offre.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Bonaventure et Saint-Siméon s’unissent pour enrichir l’offre de loisirs",
+     "link": "https://ici.radio-canada.ca/article/info/2306245/partenariat-loisirs-st-simeon-bonaventure",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/canal-rideau-ouverture-bal-neige-48068.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  }
+ ]
+}

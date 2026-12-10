@@ -1,0 +1,159 @@
+{
+ "format": 4,
+ "date": "2026-12-10",
+ "edition": "saguenay",
+ "name": "Saguenay–Lac-Saint-Jean",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le Forestier en chef réduit de 24 % les possibilités forestières du Québec",
+   "summary": "Les possibilités forestières du Québec diminuent de 24 % pour la période 2028-2033. La baisse la plus marquée touche la Capitale-Nationale, les Laurentides et l'Outaouais, tandis que le Saguenay–Lac-Saint-Jean perdra 31 % et la Mauricie 25 %.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Forestier en chef diminue de 24 % les possibilités forestières du Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2306186/recolte-bois-foresterie-rendement",
+     "angle": "Vue d'ensemble provinciale de la baisse de 24 %.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/sepaq-coupe-arbres-foresterie-dsc00701.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La possibilité forestière diminue de 10 % au Bas-Saint-Laurent",
+     "link": "https://ici.radio-canada.ca/article/info/2306287/diminution-capacite-forestiere-bas-saint-laurent",
+     "angle": "Baisse de 10 % au Bas-Saint-Laurent, moins marquée que la moyenne provinciale.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/coupes-forestieres-zec-du-bas-st-laurent-secteur-saint-charles-garnier-les-hauteurs-de-rimouski-arbres-coupes-buches-plantation-andain-img7695.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La baisse drastique des possibilités forestières révèle « un spectaculaire échec »",
+     "link": "https://ici.radio-canada.ca/article/info/2306277/forestier-chef-possibilites-forestieres-industrie",
+     "angle": "Baisse de 31 % au Saguenay–Lac-Saint-Jean, avec des réactions qualifiantant la situation d'échec.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bois-du-fjord-saguenay-shipshaw-tarifs-douaniers.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "25 % moins de possibilités de récolte de bois en Mauricie",
+     "link": "https://ici.radio-canada.ca/article/info/2306280/possibilites-forestieres-diminution-mauricie-recolte",
+     "angle": "Baisse de 25 % en Mauricie pour 2028-2033.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bois-doeuvre-conflit-2.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie",
+    "saguenay",
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Saguenay adopte un budget avec une hausse moyenne de 2,5 % du compte de taxes",
+   "summary": "Le conseil municipal de Saguenay a adopté son budget lors d'une séance extraordinaire. Le compte de taxes augmente en moyenne de 2,5 %, en dessous du taux d'inflation d'octobre de 3,4 %; le taux de taxes foncières grimpe de 1 % et les services gonflent le reste de la facture.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Hausse moyenne de 2,5 % du compte de taxes à Saguenay",
+     "link": "https://ici.radio-canada.ca/article/info/2306132/taxes-foncieres-saguenay-budget-conseil",
+     "angle": "Annonce de la hausse moyenne de 2,5 % et de la séance extraordinaire.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/budget-saguenay-conseil-municipal.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le coût des services augmente",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10831530/cout-services-augmente",
+     "angle": "Détail de la répartition entre taxes foncières (1 %) et services.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/maire-saguenay-luc-boivin-budget.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Compte de taxes à Saguenay : hausse moyenne de 2,5 %",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18154/budget-ville-saguenay-2027",
+     "angle": "Contexte inflationniste : la hausse de 2,5 % est sous le taux d'inflation de 3,4 %.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/budget-saguenay-conseil-municipal.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Une aile de l'hôpital de Chicoutimi sera décontaminée",
+   "summary": "Une portion d'une aile administrative de l'hôpital de Chicoutimi sera décontaminée. Les entreprises spécialisées avaient jusqu'au 7 décembre pour soumettre leur proposition.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une portion d’une aile administrative de l’hôpital de Chicoutimi sera décontaminée",
+     "link": "https://ici.radio-canada.ca/article/info/2306166/travaux-amiante-contaminants-saguenay",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pavillon-augustines-chicoutimi.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Les élus exigent un échéancier clair pour les travaux de la côte du Cran",
+   "summary": "Les élus réclament un échéancier clair du gouvernement pour les travaux de la côte du Cran. Ils veulent aussi que le ministère procède à la réalisation d'une étude d'opportunité.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Travaux de la côte du Cran : les élus exigent un échéancier clair du gouvernement",
+     "link": "https://ici.radio-canada.ca/article/info/2306071/route-accident-mortel-ministere-transports-saint-prime-roberval",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cote-du-cran-roberval-saint-prime-76352.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  }
+ ]
+}

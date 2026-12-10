@@ -1,0 +1,464 @@
+{
+ "format": 4,
+ "date": "2026-12-10",
+ "edition": "toronto",
+ "name": "Greater Toronto Area",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Toronto accuse un déficit de 1,1 G$ alors que Ford suggère une intervention",
+   "summary": "Le conseil municipal de Toronto est sur le point de voter sur trois nouveaux outils de financement — une hausse de la taxe hôtelière, une taxe sur les places de stationnement commerciales et une redevance de 2 $ par mois sur les factures de téléphone cellulaire — pour combler un déficit de 1,1 milliard de dollars dans son budget de 2027. Le premier ministre de l'Ontario, Doug Ford, dit que son gouvernement pourrait placer un ministre aux commandes des finances de Toronto, tandis que la mairesse Olivia Chow a menacé de retirer le financement de services essentiels.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Arrthy Thayaparan, Eleanor Yuneun Park",
+     "title": "Toronto city council set to vote on 3 new revenue tools in face of $1.1B budget hole",
+     "link": "https://www.cbc.ca/news/canada/toronto/chow-revenue-shortfall-toronto-funding-ontario-9.7454029?cmp=rss",
+     "angle": "Détaille les trois outils de financement précis sur lesquels le conseil votera",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/002f94c6-e73c-469d-a662-71a3f1c98cb3,1790621186232/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C309%2C5931%2C3336%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Doug Ford « doit payer ses factures », dit la mairesse de Toronto",
+     "link": "https://ici.radio-canada.ca/article/info/2306101/budget-toronto-olivia-chow-doug-ford",
+     "angle": "Présente la réaction de la mairesse Chow, qui exhorte le premier ministre Ford à payer sa part",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/olivia-chow-mairesse-toronto-5081.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Sun",
+     "author": "Justin Holmes",
+     "title": "Toronto city hall has ‘no credibility’ on finances as new taxes loom: Councillor",
+     "link": "https://torontosun.com/news/local-news/city-council-financial-woes-credibility-burnside",
+     "angle": "Comprend les critiques du conseiller Jon Burnside à l'égard de la crédibilité financière de l'hôtel de ville",
+     "also_in": [],
+     "image": "https://smartcdn.gprod.postmedia.digital/torontosun/wp-content/uploads/2026/12/jon-burnside-elec.jpg?quality=100&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Jermaine Wilson",
+     "title": "Doug Ford says Queen’s Park could put minister in charge of Toronto amid financial woes",
+     "link": "https://www.ctvnews.ca/toronto/article/ford-says-government-could-put-minister-in-charge-of-toronto-to-straighten-out-their-house/",
+     "angle": "Rapporte la suggestion de Ford d'une intervention provinciale dans les finances de Toronto",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/XXLTROZ2QBAYBGESTAIILUHL6U.jpg?auth=e6b29d365676de56505dca2df9ba9b8f3804176bd4c9056121f9c1786e4303e5&smart=true&width=3000&height=1688",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Laura Stone",
+     "title": "Provincial minister could be sent to remedy Toronto’s financial situation, Ford says",
+     "link": "https://www.theglobeandmail.com/canada/article-provincial-minister-sent-toronto-finances-ford/",
+     "angle": "Confirme l'ampleur du déficit et les commentaires de Ford sur l'envoi d'un ministre",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/N6RQEMH735CTTHIHJGHQ6EJOT4.JPG?auth=324cece16c073d2c2bb2b73dfd1b7085c186046338864ae7dee4950e517b9110&smart=true&width=4511&height=3007",
+     "image_credit": "Arlyn McAdorey"
+    },
+    {
+     "outlet": "The Trillium",
+     "author": "Aidan Chamandy",
+     "title": "New city taxes see Ford and Chow trade threats with city staring down $1.1B shortfall",
+     "link": "https://www.thetrillium.ca/news/municipalities-transit-and-infrastructure/new-city-taxes-ford-chow-threats-11b-shortfall-13113945",
+     "angle": "Rend compte de l'échange de menaces entre Ford et Chow au sujet du déficit",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/torontotoday/images/government/municipal/mayor-olivia-chow/img_2166.JPG;w=960",
+     "image_credit": "Aidan Chamandy/TorontoToday"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les appels au sujet de ratons laveurs malades en hausse de 72 %",
+   "summary": "La City of Toronto a enregistré une hausse de 72 % des appels au 311 au sujet de ratons laveurs malages cet automne, par rapport à la même période l'an dernier. Un expert dit que la flambée est probablement attribuables au distemper canin, une maladie qui provoque un comportement anormal.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Linus Mulherin",
+     "title": "Sick raccoon calls in Toronto up 72% from last fall, city numbers show",
+     "link": "https://www.cbc.ca/news/canada/toronto/sick-raccoon-calls-jump-9.7454418?cmp=rss",
+     "angle": "Identifie le distemper canin comme la cause probable et explique la maladie",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/7d4351b5-9a51-4ef8-92ef-eeef50cc30c0,1796837247633/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Joanna Lavoie",
+     "title": "Sick raccoon calls are up 72 per cent in Toronto this fall",
+     "link": "https://www.ctvnews.ca/toronto/article/sick-raccoon-calls-are-up-72-per-cent-in-toronto-this-fall-says-the-city/",
+     "angle": "Rapport simplement la flambée des appels au 311",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/O44AW3GA6B2RRMJ6CEBPX43HSM.jpg?auth=8f48468b461f5645a1ca4319346d3314d690d05db63f0745e2fb3f445c88b9d7&smart=true&width=1020&height=573",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Les matchs du Mondial de la FIFA à Toronto ont coûté 9,9 M$ de moins que prévu",
+   "summary": "Les six matchs joués à Toronto dans le cadre du Mondial de la FIFA auront coûté 370 millions de dollars, soit 9,9 millions de moins que le budget initial. La part de la Ville est estimée à 164,2 millions de dollars.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Mondial de la FIFA : les matchs à Toronto ont coûté 9,9 M$ de moins que prévu",
+     "link": "https://ici.radio-canada.ca/article/info/2306086/toronto-cout-fifa-coupe-monde-soccer",
+     "angle": "Détaille les coûts totaux et la part de la Ville.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fifa-croatie-toronto-drapeau-partisan-57934.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Toronto s world cup came in 9 9 million under budget but with a catch",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/toronto-s-world-cup-came-in-9-9-million-under-budget-but-with-a-catch/article_e6ac781b-f413-53ea-a7f1-4bd24ee8e0d5.html",
+     "angle": "Signale une réserve (« with a catch ») à l'économie réalisée.",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Crime Stoppers of York Region reprend les appels anonymes après une fuite de données",
+   "summary": "York Regional Police ont repris leur collaboration avec Crime Stoppers of York Region, qui accepte de nouveau les dénonciations anonymes par téléphone à la suite d'un incident de cybersécurité impliquant un fournisseur tiers en mars. Le signalement par téléphone seulement demeurera en place pendant qu'une plateforme en ligne sécurisée est recherchée.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Crime Stoppers of York Region taking telephone-only tips following data breach, police say",
+     "link": "https://www.cbc.ca/news/canada/toronto/york-regional-police-crime-stoppers-anonymous-phone-tip-line-9.7455293?cmp=rss",
+     "angle": "Rend compte de la reprise de la collaboration et du retour des appels",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f356cb50-cd8f-4032-96e9-87515bf6230b,1796865882295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C1790%2C1006%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Meredith Bond",
+     "title": "York police resumes partnership with Crime Stoppers after data breach",
+     "link": "https://toronto.citynews.ca/2026/12/09/york-police-resumes-partnership-with-crime-stoppers-after-data-breach/",
+     "angle": "Explique l'incident de cybersécurité de mars et pourquoi la collaboration avait été suspendue",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Cheryl Browne",
+     "title": "Crime Stoppers of York Region resumes anonymous phone tip line",
+     "link": "https://www.ctvnews.ca/barrie/article/crime-stoppers-of-york-region-resumes-anonymous-phone-tip-line/",
+     "angle": "Précise que les dénonciations en ligne demeurent indisponibles pendant qu'une plateforme de rechange est trouvée",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DHCFNTH2DU6A4Y7Q4ZLIXZDALQ.jpg?auth=6c4490105393c11c1f65947a01116fc9b7018b4206bfb20883aa97149b2f68bd&smart=true&width=1400&height=933",
+     "image_credit": "Graeme Roy"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des pompiers de Mississauga tiennent un vote de confiance inédit",
+   "summary": "Des pompiers de Mississauga tiennent un vote de confiance à l'égard de leur chef pour la première fois dans l'histoire du service. Le président du syndicat dit que la relation est difficile et irrespectueuse depuis l'embauche de Stephane Malo l'an dernier, bien que le résultat du vote soit non contraignant.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Alex Arsenych",
+     "title": "Mississauga firefighters holding first-ever confidence vote in their chief. Here’s why",
+     "link": "https://www.ctvnews.ca/toronto/local/peel/article/mississauga-firefighters-holding-first-ever-confidence-vote-in-their-chief-heres-why/",
+     "angle": "Rapporte le caractère historique du vote de confiance",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VDZKLQHFFVGQLOBI2TDXLJ7JHA.jpg?auth=121f878e516cf9fd9394c2f869d0f3dc56423fb30b222a8b905e10396b75d08e&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Sun",
+     "author": "Spiro Papuckoski",
+     "title": "Mississauga firefighters holding confidence vote on fire chief",
+     "link": "https://torontosun.com/news/local-news/mississauga-firefighters-confidence-vote-fire-chief",
+     "angle": "Comprend la caractérisation de la relation par le président du syndicat et précise que le vote est non contraignant",
+     "also_in": [],
+     "image": "https://smartcdn.gprod.postmedia.digital/torontosun/wp-content/uploads/2026/12/Stephane-Malo-handout-Dec9.jpg?quality=100&strip=all",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Un terrain sportif de North York portera le nom de Marc Pinizzotto",
+   "summary": "Un terrain sportif à North York, en face du quartier général de la task force intégrée de la police de Toronto, sera nommé en l'honneur du policier Marc Pinizzotto, un agent de la police de Toronto tué en service l'an dernier lors d'une perquisition liée à un meurtre commandité.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "North york field to be named for officer marc pinizzotto killed during gun for hire raid",
+     "link": "https://www.thestar.com/news/gta/north-york-field-to-be-named-for-officer-marc-pinizzotto-killed-during-gun-for-hire-raid/article_ad5a5617-9417-48e4-b89d-d1964ef7c071.html",
+     "angle": "Précise que le terrain porte le nom de l'agent tué lors d'une perquisition particulière",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Bryann Aguilar",
+     "title": "Athletic field across from Toronto police’s ETF HQ to be named after Const. Pinizzotto",
+     "link": "https://www.ctvnews.ca/toronto/article/athletic-field-across-from-toronto-polices-etf-hq-to-be-named-after-const-pinizzotto/",
+     "angle": "Situe le terrain en face du quartier général de la task force intégrée",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/TVWXN2ZJ6NHWJECNVYSMWXXVZE.jpg?auth=178cf62e28d8f2d328d8d370c7a5ac2318d4c4a95d3f38fab4a5809bbdac1330&smart=true&width=1221&height=687",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les centres de données sous scrutiny pour concurrence avec le logement",
+   "summary": "Le conseil municipal de Toronto pourrait restreindre l'accès des centres de données à l'électricité, qui entre en concurrence avec les besoins en logement et en transport en commun. À Centre Wellington, un moratoire d'un an sur les nouveaux centres de données fait l'objet d'un appel devant le Ontario Land Tribunal, tandis que Burlington a accordé une approbation conditionnelle pour un centre de données.",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Data centres are competing with housing and transit for toronto s electricity this week council may put a stop to that",
+     "link": "https://www.stcatharinesstandard.ca/news/ontario/data-centres-are-competing-with-housing-and-transit-for-toronto-s-electricity-this-week-council-may-put-a-stop-to-that/article_39f5c9a3-2c0d-5024-a652-dec8ef1fe133.html",
+     "angle": "Rend compte de la démarche possible du conseil de Toronto pour limiter l'utilisation d'électricité des centres de données",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Diego Pizarro",
+     "title": "Centre Wellington's decision to place 1-year moratorium on new data centres faces appeal",
+     "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/centre-wellington-data-centre-moratorium-appeal-9.7444897?cmp=rss",
+     "angle": "Rapporte l'appel du moratoire de Centre Wellington devant le Ontario Land Tribunal",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f02f9883-aa40-43d4-a83e-885483fbfaa5,1796756150191/full/max/0/default.jpg?im=Crop%2Crect%3D%2857%2C0%2C576%2C324%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Burlington data centre conditional approval",
+     "link": "https://www.thespec.com/news/burlington-data-centre-conditional-approval/article_9342a72b-e772-5d44-85dd-2a681a2e610b.html",
+     "angle": "Rend compte de l'approbation conditionnelle d'un centre de données par Burlington",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto",
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Les ventes forcées d'immeubles se multiplient dans la région de Toronto",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Forced real estate sales are spiking across the toronto region as lenders must sell at any price",
+     "link": "https://www.thestar.com/real-estate/forced-real-estate-sales-are-spiking-across-the-toronto-region-as-lenders-must-sell-at-any-price/article_cc98e127-3d1f-4628-8706-a0721f18c320.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "L'embauche d'un piégeur de coyotes à Toronto fait réagir",
+   "summary": "La décision de la Ville de Toronto d'engager un piégeur de coyotes dans le secteur de York Mills suscite des réactions.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des coyotes dans la controverse",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10831487/coyotes-dans-controverse",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/coyotte-toronto.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Un an après son lancement, le train léger Finch Ouest tire son bilan",
+   "summary": "Le 7 décembre 2025, le train léger sur la ligne Finch Ouest à Toronto amorçait ses opérations avec quatre ans de retard. Un an plus tard, on dresse le bilan des leçons apprises.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les leçons du train léger Finch Ouest, 1 an après son lancement",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/y-a-pas-deux-matins-pareils/segments/rattrapage/2551187/train-leger-finch-ouest-a-un-an-bilan",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/finch-ouest-train-leger.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Bike Share Toronto dépensera 8,7 millions $ pour agrandir son réseau en 2027",
+   "summary": "Bike Share Toronto dépensera environ 8,7 millions $ en nouvel équipement l'an prochain alors qu'il cherche à répondre à la demande croissante de plus en plus grande du programme.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Aaron D'Andrea",
+     "title": "Bike Share Toronto to spend $8.7M on network expansion in 2027",
+     "link": "https://globalnews.ca/news/12185533/bike-share-toronto-2027-expansion/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/Bike-Share-Toronto-2.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Une patiente conteste le comportement de gardiens à Southlake",
+   "summary": "Elham Mafi demande à Southlake de faire une enquête après avoir affirmé que plusieurs gardiens l'ont accompagnée hors du service d'urgence et ont menacé de lui donner un avis d'interdiction de territoire. Elle a décrit l'expérience comme « intimidante » et « humiliante ».",
+   "articles": [
+    {
+     "outlet": "BarrieToday",
+     "author": "Alex Hunt",
+     "title": "'Intimidating, humiliating': Visitor questions security guards' conduct",
+     "link": "https://www.barrietoday.com/local-news/intimidating-humiliating-visitor-questions-security-guards-conduct-13113444",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/health/southlake/southlake-emergency-dk.jpg;w=960",
+     "image_credit": "Debora Kelly/NewmarketToday"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de Clarington veut ouvrir au public les plans du front de mer",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Clarington council wants waterfront plans open to public",
+     "link": "https://www.thepeterboroughexaminer.com/news/clarington-council-wants-waterfront-plans-open-to-public/article_0deecb7c-633a-5eba-a275-716ba83c953a.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Les rangées James Street à Halton Hills dans l'actualité",
+   "summary": "Les logements en rangée sur la rue James à Halton Hills font l'actualité.",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Halton hills james street townhouses",
+     "link": "https://www.thespec.com/news/halton-hills-james-street-townhouses/article_a94d1dc6-ec8b-544d-ada4-19ec34cef3d0.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Oakville achète une propriété en bord de l'eau",
+   "summary": "Oakville a acheté une propriété en bord de l'eau.",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Oakville buys waterfront property",
+     "link": "https://www.thespec.com/news/oakville-buys-waterfront-property/article_0a39f46d-6887-5522-8391-657ed564508c.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  }
+ ]
+}

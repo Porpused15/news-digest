@@ -1,0 +1,58 @@
+{
+ "format": 4,
+ "date": "2026-12-10",
+ "edition": "saint-john",
+ "name": "Saint John & Southern New Brunswick",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des résidents et des commerçants s'inquiètent de la criminalité au N.-B.",
+   "summary": "Des résidents du quartier Waterloo Village à Saint John ont exprimé leur frustration face à ce qu'ils décrivent comme une augmentation incontrôlée de la consommation de drogue en public, du vandalisme, du vol et du harcèlement. À Moncton, des commerçants ont assisté à une présentation sur la criminalité et ont dénoncé les crimes récents dans le secteur.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jennifer Sweet",
+     "title": "Residents of Saint John neighbourhood air grievances over crime, drug use",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/saint-john-waterloo-drug-use-crime-9.7454680?cmp=rss",
+     "angle": "Porte sur la rencontre communautaire à Saint John et sur les griefs précis.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/b8bf61ba-b19a-48f9-8bbc-e451028c2aad,1796847555525/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1071%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Derek Haggett",
+     "title": "‘It should not be normal’: Moncton business owners attend anti-crime presentation",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/it-should-not-be-normal-moncton-business-owners-attend-anti-crime-presentation/",
+     "angle": "Présente le point de vue des commerçants de Moncton et la présentation sur la criminalité.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/WP3ESDS4T5BG7NVS6YIQOUPQTQ.jpg?auth=f87f20041b2f60d6288bdd94561656b5c4e322647e13c675da5f99cf6f150d64&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saint-john",
+    "moncton"
+   ]
+  }
+ ]
+}

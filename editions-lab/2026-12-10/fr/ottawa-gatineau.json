@@ -1,0 +1,294 @@
+{
+ "format": 4,
+ "date": "2026-12-10",
+ "edition": "ottawa-gatineau",
+ "name": "Ottawa–Gatineau & Eastern Ontario",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Logement",
+   "headline": "Taux d'inoccupation au plus haut, mais loyers toujours élevés",
+   "summary": "Le taux d'inoccupation des logements atteint des sommets à Montréal, Trois-Rivières et Gatineau, selon les données de la Société canadienne d'hypothèque et de logement. Malgré cette disponibilité accrue, les loyers continuent de grimper, avec des hausses de près de 15 % à Rivière-du-Loup et Rimouski et une flambée sur la Côte-Nord.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Montreal vacancy rate at 30-year high, but renters still struggle to pay up",
+     "link": "https://www.ctvnews.ca/montreal/article/montreal-vacancy-rate-at-30-year-high-but-renters-still-struggle-to-pay-up/",
+     "angle": "Données fédérales sur Montréal, taux d'inoccupation au plus haut en près de 30 ans.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/7RUVVL2I5ZA75FUBLSM743H2SA.jpg?auth=60c8f7c19720969cfaf5d326738c3720a1a35f80a3a0dcd33f3260a414bc8762&smart=true&width=6361&height=4567",
+     "image_credit": "Christinne Muschi"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le taux d’inoccupation frôle les 5 % à Trois-Rivières",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/toujours-le-matin/segments/rattrapage/2551311/logements-un-taux-inoccupation-presque-5-a-trois-rivieres",
+     "angle": "Taux frôlant 5 % à Trois-Rivières, avec explications de l'économiste Francis Cortellino.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/appartement-a-louer-loyers-chers.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Hausse importante du taux d’inoccupation des logements à Trois-Rivières",
+     "link": "https://ici.radio-canada.ca/article/info/2306102/hausse-importante-inoccupation-logements-trois-rivieres",
+     "angle": "Angle sur le ralentissement de la crise du logement à Trois-Rivières.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chantier-gosier-construction-logements-edifice.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Gatineau compte plus de logements vacants, mais les moins chers restent rares",
+     "link": "https://ici.radio-canada.ca/article/info/2306038/logement-locatif-inoccupation-schl-gatineau-ottawa",
+     "angle": "Gatineau : les logements neufs et dispendieux tirent le taux vers le haut.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logement-location-gatineau-9951.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Hausses de loyer de près de 15% dans la région",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2551256/hausses-loyer-pres-15-a-rimouski-et-riviere-loup",
+     "angle": "Hausses de loyer de près de 15 % à Rivière-du-Loup et Rimouski.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/crise-du-logement-stockshots-de-logements-a-louer-sur-lile-de-montreal-photo-prise-a-montreal-quebec-sur-la-photo-gauche-a-droite-logement-a-louer-frappru-louer-a-louer-location-housing-crisis-logemen-65852.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le prix des loyers bondit encore sur la Côte-Nord",
+     "link": "https://ici.radio-canada.ca/article/info/2306276/hausse-loyers-sept-iles-baie-comeau-schl",
+     "angle": "Hausse persistante des loyers sur la Côte-Nord malgré un léger ralentissement.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logements-codelo-abordable-2026-sept-iles.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal",
+    "trois-rivieres",
+    "ottawa-gatineau",
+    "bas-saint-laurent-gaspesie",
+    "cote-nord",
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de ville de Gatineau adopte un budget avec hausse de 3 %",
+   "summary": "Le conseil de ville de Gatineau a adopté un budget de 971,1 millions $ qui augmente les taxes foncières résidentielles de trois pour cent et coupe certains services locaux.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Gatineau city council passes 2027 budget",
+     "link": "https://www.cbc.ca/news/canada/ottawa/ottawa-gatineau-budget-2027-passes-9.7453772?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/90208a97-8745-4400-aa9b-14bd4e122b6d,1770148569344/full/max/0/default.jpg?im=Crop%2Crect%3D%28825%2C1579%2C2712%2C1525%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Le Cégep de l'Outaouais crée une épicerie à 1 $",
+   "summary": "La Fondation du Cégep de l'Outaouais a installé une épicerie éphémère à 1 $ sur le campus Gabrielle-Roy, ouverte mercredi, afin d'aider les étudiants à joindre les deux bouts face à l'insécurité alimentaire.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Insécurité alimentaire : le Cégep de l’Outaouais crée une épicerie à 1 $",
+     "link": "https://ici.radio-canada.ca/article/info/2306136/cegep-outaouais-un-dollar-epicerie",
+     "angle": "Présentation de l'épicerie installée au cœur du campus.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/epicerie-un-dollar-cegep-outaouais-65818.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une épicerie éphémère à 1 $ au Cégep de l'Outaouais",
+     "link": "https://ici.radio-canada.ca/videos/1-10831880/une-epicerie-ephemere-a-1-$-au-cegep-outaouais",
+     "angle": "Détails sur l'ouverture éphémère et l'objectif d'aider les étudiants.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/epicerie-un-dollar-cegep-outaouais-30004.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil d'Ottawa fixe un plafond de 2,5 % et un passe de 95 $",
+   "summary": "Ottawa City Council a adopté les orientations budgétaires de 2027, qui demandent au personnel d'élaborer le plan de dépenses avec une hausse de la taxe foncière d'au plus 2,5 % et un passe de transport en commun annuel de 95 $, reflétant des promesses électorales clés du maire Mark Sutcliffe.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Ted Raymond",
+     "title": "City of Ottawa’s 2027 budget to be drafted with 2–2.5% tax hike, $95 transit pass",
+     "link": "https://www.ctvnews.ca/ottawa/article/city-of-ottawas-2027-budget-to-be-drafted-with-225-tax-hike-95-transit-pass/",
+     "angle": "Détaille les orientations budgétaires, y compris des baisses de frais alongside le plafond fiscal",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/7YA7JY6KJFFXVFCUIIDXHCOUUU.jpg?auth=78a875d111e4b0c89f052aa0fe578d8e5ec8628af235d2a6f9e00e3eef80d6e7&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Arthur White-Crummey",
+     "title": "Council backs mayor on $95 transit passes, 2.5% property tax ceiling",
+     "link": "https://www.cbc.ca/news/canada/ottawa/council-backs-mayor-on-95-transit-passes-2-5-property-tax-ceiling-9.7454226?cmp=rss",
+     "angle": "Présente les décisions comme la concrétisation des promesses électorales clés du maire Sutcliffe",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.2812604,1718395830000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C67%2C1535%2C863%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le conseil municipal d’Ottawa appuie le plafonnement de la taxe foncière du maire",
+     "link": "https://ici.radio-canada.ca/article/info/2306222/budget-ottawa-taxes-laissez-passer-transport",
+     "angle": "Précise que la hausse de la taxe foncière résidentielle se situera entre 2 % et 2,5 %",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/maire-ottawa-mark-sutcliffe-66332.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Gestionnaire de la preuve de la police d'Ottawa inculpé",
+   "summary": "Un gestionnaire civil de la Ottawa Police Service comparaîtra en cour l'an prochain sur des chefs d'accusation comprenant voies de fait causant des lésions corporelles par étranglement, agression sexuelle, usurpation d'un policier et séquestration. Un arbitre a rétabli le salaire du gestionnaire après que le chef de police l'avait suspendu sans solde.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Kristy Nease",
+     "title": "Ottawa police evidence manager charged with impersonating officer, assault by choking and more",
+     "link": "https://www.cbc.ca/news/canada/ottawa/ottawa-police-evidence-manager-charged-with-impersonating-officer-assault-by-choking-and-more-9.7453087?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/55c735a8-daa8-477c-a58a-469dd3c0d3a4,1796830447156/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4800%2C2700%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Budget 2027 : les Comtés unis de Prescott et Russell réduisent la hausse de l'imposition à 5,44 %",
+   "summary": "Les Comtés unis de Prescott et Russell ont réduit à 5,44 % la hausse prévue du taux d'imposition pour 2027. Le municipality termine l'année 2026 avec un déficit de 589 421 $.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Budget 2027 : les CUPR réduisent à 5,44 % la hausse prévue du taux d’imposition",
+     "link": "https://ici.radio-canada.ca/article/info/2306156/budget-2027-cupr-prescott-russell-taux-taxe-hausse",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cupr-comtes-unis-prescott-russell-budget.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "« La honte doit changer de camp » : la région se souvient des victimes de féminicides",
+   "summary": "De Gatineau à Brockville, en passant par Ottawa, plusieurs féminicides ont ébranlé la région en 2026. La région a rendu hommage aux victimes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "« La honte doit changer de camp » : la région se souvient des victimes de féminicides",
+     "link": "https://ici.radio-canada.ca/article/info/2305398/journee-violence-femmes-gatineau-ontario",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/feminicides-violence-femmes-gatineau-vigile.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Comment les pompiers d'Ottawa combattent les feux ruraux",
+   "summary": "Dans les régions rurales sans hydrants municipaux, se procurer assez d'eau pour un incendie peut être l'un des plus grands obstacles pour les pompiers d'Ottawa.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Tyler Fleming",
+     "title": "‘We are the best at it’: How Ottawa firefighters battle rural blazes without fire hydrants",
+     "link": "https://www.ctvnews.ca/ottawa/article/we-are-the-best-at-it-how-ottawa-firefighters-battle-rural-blazes-without-fire-hydrants/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KIISEK5X7RGDRHSKHUJZ7UOB6U.jpeg?auth=a53f3c944c3a675a6eb6e2dad04645fd28bc04c8abdd8d092570817455667853&smart=true&width=1320&height=749",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Un lotissement de 170 logements proposé à Stittsville",
+   "summary": "Un nouveau projet de développement prévu à Stittsville comprend 170 logements et la restauration de la maison historique Boyd House pour en faire une résidence privée.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Josh Pringle",
+     "title": "170 home subdivison proposed for Stittsville",
+     "link": "https://www.ctvnews.ca/ottawa/article/170-home-subdivison-proposed-for-stittsville/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JM5I4CN6F5G4ZGPW7EPZMKFDJ4.png?auth=cff6aa0a414078f7cf328caf388545fe63156bfd03b450668d0ccaa8d41bb8f9&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "format": 4,
+ "date": "2026-12-10",
+ "edition": "abitibi",
+ "name": "Abitibi-Témiscamingue & Nord-du-Québec",
+ "scanned": 1271,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Logement",
+   "headline": "Taux d'inoccupation au plus haut, mais loyers toujours élevés",
+   "summary": "Le taux d'inoccupation des logements atteint des sommets à Montréal, Trois-Rivières et Gatineau, selon les données de la Société canadienne d'hypothèque et de logement. Malgré cette disponibilité accrue, les loyers continuent de grimper, avec des hausses de près de 15 % à Rivière-du-Loup et Rimouski et une flambée sur la Côte-Nord.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Montreal vacancy rate at 30-year high, but renters still struggle to pay up",
+     "link": "https://www.ctvnews.ca/montreal/article/montreal-vacancy-rate-at-30-year-high-but-renters-still-struggle-to-pay-up/",
+     "angle": "Données fédérales sur Montréal, taux d'inoccupation au plus haut en près de 30 ans.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/7RUVVL2I5ZA75FUBLSM743H2SA.jpg?auth=60c8f7c19720969cfaf5d326738c3720a1a35f80a3a0dcd33f3260a414bc8762&smart=true&width=6361&height=4567",
+     "image_credit": "Christinne Muschi"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le taux d’inoccupation frôle les 5 % à Trois-Rivières",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/toujours-le-matin/segments/rattrapage/2551311/logements-un-taux-inoccupation-presque-5-a-trois-rivieres",
+     "angle": "Taux frôlant 5 % à Trois-Rivières, avec explications de l'économiste Francis Cortellino.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/appartement-a-louer-loyers-chers.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Hausse importante du taux d’inoccupation des logements à Trois-Rivières",
+     "link": "https://ici.radio-canada.ca/article/info/2306102/hausse-importante-inoccupation-logements-trois-rivieres",
+     "angle": "Angle sur le ralentissement de la crise du logement à Trois-Rivières.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chantier-gosier-construction-logements-edifice.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Gatineau compte plus de logements vacants, mais les moins chers restent rares",
+     "link": "https://ici.radio-canada.ca/article/info/2306038/logement-locatif-inoccupation-schl-gatineau-ottawa",
+     "angle": "Gatineau : les logements neufs et dispendieux tirent le taux vers le haut.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logement-location-gatineau-9951.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Hausses de loyer de près de 15% dans la région",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2551256/hausses-loyer-pres-15-a-rimouski-et-riviere-loup",
+     "angle": "Hausses de loyer de près de 15 % à Rivière-du-Loup et Rimouski.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/crise-du-logement-stockshots-de-logements-a-louer-sur-lile-de-montreal-photo-prise-a-montreal-quebec-sur-la-photo-gauche-a-droite-logement-a-louer-frappru-louer-a-louer-location-housing-crisis-logemen-65852.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le prix des loyers bondit encore sur la Côte-Nord",
+     "link": "https://ici.radio-canada.ca/article/info/2306276/hausse-loyers-sept-iles-baie-comeau-schl",
+     "angle": "Hausse persistante des loyers sur la Côte-Nord malgré un léger ralentissement.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logements-codelo-abordable-2026-sept-iles.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal",
+    "trois-rivieres",
+    "ottawa-gatineau",
+    "bas-saint-laurent-gaspesie",
+    "cote-nord",
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Glencore promet 400 M$ pour réduire les émissions à Horne Smelter",
+   "summary": "Glencore Canada annonce qu'il investira 400 millions $ pour améliorer la performance environnementale de la fonderie de cuivre Horne à Rouyn-Noranda, qui a été scrutée pour ses émissions. L'investissement vise la capture des polluants s'échappant des bâtiments de la fonderie.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Glencore pledges $400 million to reduce emissions at Horne Smelter in Quebec",
+     "link": "https://www.ctvnews.ca/montreal/business/article/glencore-pledges-400-million-to-reduce-emissions-at-horne-smelter-in-quebec/",
+     "angle": "Rapporte l'engagement d'investissement et le scrutin sur les émissions de la fonderie.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/X5Z7POBMKA354CK6LOLFCZMPV4.jpg?auth=7ab1a4e07c6969ea2522b4b9a50eca9384b3de839e6993b5ddb75a70688c83f5&smart=true&width=1400&height=1050",
+     "image_credit": "Stephane Blais"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Fonderie Horne : 400 M$ pour capter les polluants s’échappant des bâtiments",
+     "link": "https://ici.radio-canada.ca/article/info/2305831/fonderie-horne-investissements-gaz-rouyn-arsenic",
+     "angle": "Détaille ce que l'investissement visera concrètement — les polluants s'échappant des bâtiments.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fonderie-horne-rouyn-noranda-decembre-2026.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Fermeture temporaire du service d'accouchement à Amos",
+   "summary": "Le service d'accouchement d'Amos fermera pour plusieurs jours en raison d'un manque d'effectifs médicaux, selon Santé Québec.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le service d’accouchement fermera pour plusieurs jours à Amos",
+     "link": "https://ici.radio-canada.ca/article/info/2305175/accouchement-obstetrique-ferme-amos",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hopital-amos-exterieur-entree.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Lorrainville baisse ses taxes de 7,3 %",
+   "summary": "À contre-courant de bien des municipalités, Lorrainville, au Témiscamingue, a baissé ses taxes de 7,3 %.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "À contre-courant, cette petite municipalité baisse ses taxes de 7,3 %",
+     "link": "https://ici.radio-canada.ca/article/info/2306196/taxes-municipales-lorrainville-baisse",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/elections-lorrainville-mairie-jean-martineau.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Un CPE d'Amos n'ouvre que la moitié de ses nouvelles places",
+   "summary": "Au CPE des Petits Élans à Amos, 39 des 80 nouvelles places sont ouvertes, dont 15 pour les poupons.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un CPE d’Amos forcé d’ouvrir seulement la moitié de ses nouvelles places",
+     "link": "https://ici.radio-canada.ca/article/info/2306013/cpe-enfant-garderie-petits-elans-employes",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/zoe-gregoire-educatrice-cpe-amos-petits-elans-marie-eve-gagnon-nolet.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  }
+ ]
+}
