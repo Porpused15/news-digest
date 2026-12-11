@@ -1,0 +1,532 @@
+{
+ "format": 4,
+ "date": "2026-12-11",
+ "edition": "toronto",
+ "name": "Greater Toronto Area",
+ "scanned": 1311,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de Toronto approuve une hausse de la taxe hôtelière et une taxe de stationnement",
+   "summary": "Le conseil municipal de Toronto a voté jeudi pour hausser les taxes sur les hôtels et les Airbnb et pour imposer une taxe sur les espaces de stationnement commercial, dans le but de combler un déficit budgétaire de 1,1 milliard de dollars. Le milieu des affaires a averti que la taxe de stationnement pèserait sur les contribuables.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Eleanor Yuneun Park",
+     "title": "Toronto will hike hotel tax rates, implement commercial parking space levy",
+     "link": "https://www.cbc.ca/news/canada/toronto/toronto-hotel-tax-hike-parking-council-9.7455879?cmp=rss",
+     "angle": "Couvre le vote du conseil et le déficit budgétaire qui motive la décision.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/652242e7-db2d-48f6-a226-3fb1d187832b,1796931351833/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto council approves new 150m parking levy hotel tax hike despite doug ford warnings",
+     "link": "https://www.thestar.com/news/gta/toronto-council-approves-new-150m-parking-levy-hotel-tax-hike-despite-doug-ford-warnings/article_598bc2e0-a402-4545-a600-9701960962fd.html",
+     "angle": "Souligne que la taxe de stationnement et la hausse de la taxe hôtelière ont été approuvées malgré les mises en garde du premier ministre Doug Ford.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto approves new parking levy hotel tax hike as it faces 1 1b budget crunch",
+     "link": "https://www.thestar.com/news/ontario/toronto-approves-new-parking-levy-hotel-tax-hike-as-it-faces-1-1b-budget-crunch/article_3437dd77-5727-5669-9eb7-b85ed5818dd0.html",
+     "angle": "Situe les approbations dans le contexte du resserrement budgétaire de 1,1 milliard de dollars.",
+     "also_in": [
+      "Global News"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Jermaine Wilson",
+     "title": "What Toronto’s approved hotel tax hike, commercial parking levy mean for you",
+     "link": "https://www.ctvnews.ca/toronto/article/what-torontos-approved-hotel-tax-hike-commercial-parking-levy-mean-for-you/",
+     "angle": "Explique ce que la hausse de la taxe et la taxe de stationnement signifient pour les résidents.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DYORC6OA4BAODO3E3X7FY7IAEY.jpg?auth=cb2364cfb91f064ffa010e69b519e98314833beb6a5a6888929e54202b99c908&smart=true&width=3000&height=1688",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Sun",
+     "author": "Justin Holmes",
+     "title": "Toronto city council OKs parking tax, puts ‘911 fee’ on hold",
+     "link": "https://torontosun.com/news/local-news/parking-tax-approved-911-fee-on-hold-toronto-city-council",
+     "angle": "Rapporte l'opposition du milieu des affaires et le fait qu'une « taxe 911 » proposée a été mise de côté.",
+     "also_in": [],
+     "image": "https://smartcdn.gprod.postmedia.digital/torontosun/wp-content/uploads/2026/12/2020-queensway-ikea-e1796159069957.jpg?quality=100&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Déficit de 1,1 G $ à Toronto : le stationnement et les hôtels mis à contribution",
+     "link": "https://ici.radio-canada.ca/article/info/2306440/toronto-approuve-taxes-stationnement-hotels",
+     "angle": "Couverture en français signalant qu'une taxe cellulaire proposée de 2 $ par mois sera réexaminée.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/toronto-conseil-municipal-hotel-ville.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de Toronto approuve un moratoire d'un an sur les centres de données",
+   "summary": "Le conseil municipal de Toronto a voté jeudi en faveur d'au moins un gel d'un an sur les projets de centres de données à grande échelle, faisant de Toronto la plus grande ville du Canada à adopter cette mesure. D'autres municipalités du Grand Toronto, dont Mississauga et Burlington, ont pris des mesures semblables.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Alina Snisarenko",
+     "title": "Toronto council votes in favour of 1-year moratorium on large-scale data centres",
+     "link": "https://www.cbc.ca/news/canada/toronto/toronto-city-council-data-centre-freeze-9.7456684?cmp=rss",
+     "angle": "Couvre le vote du conseil et note que d'autres municipalités du Grand Toronto ont agi de la même façon.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f6fa325d-5ca3-49cb-bbb2-3218e15b1346,1785510301637/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2135%2C1200%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "John Marchesan",
+     "title": "Toronto city council approves 1-year freeze on hyperscale AI data centres",
+     "link": "https://toronto.citynews.ca/2026/12/10/toronto-city-council-approves-1-year-freeze-on-hyperscale-ai-data-centres/",
+     "angle": "Met en évidence que Toronto est la plus grande ville canadienne à adopter la mesure.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Moratoire sur les centres de données : Toronto emboîte le pas",
+     "link": "https://ici.radio-canada.ca/article/info/2306562/toronto-moratoire-centres-donnees-ia",
+     "angle": "Couverture en français précisant que le gel s'applique aux centres de données de 5 000 mètres carrés ou plus.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-donnes-toronto.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Toronto council approves one year moratorium on hyperscale data centres",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/toronto-council-approves-one-year-moratorium-on-hyperscale-data-centres/article_bb468461-b444-5d3f-a5a0-747d4ddd6945.html",
+     "angle": "Rapporte l'approbation par le conseil.",
+     "also_in": [
+      "CTV News",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "St. Catharines Standard",
+      "TimminsToday",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Toronto council approves one-year pause on ‘hyperscale’ data centre permits",
+     "link": "https://www.theglobeandmail.com/canada/toronto/article-toronto-council-data-centre-pause/",
+     "angle": "Explique que le moratoire donne à la municipalité le temps d'examiner les répercussions.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/KRIWVMIA3RGJNE2PQ6NMUZAMEQ.JPG?auth=72aa06293742162dbcd0efd0167d75fb814280a2bb54b3f7ef0c01d17c5ad94e&smart=true&width=5000&height=3333",
+     "image_credit": "Sammy Kogan"
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto council votes to ban data centres for a year",
+     "link": "https://www.thestar.com/business/toronto-council-votes-to-ban-data-centres-for-a-year/article_3a053a24-f411-44ad-8a2a-5f623317c5a1.html",
+     "angle": "Rapporte le vote du conseil.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "La visite de Narendra Modi au Canada suscite enthousiasme et protestations à Toronto",
+   "summary": "Alors que le Canada cherche à rétablir ses liens diplomatiques et économiques avec l'Inde, certains résidents de Peel sont impatients de souhaiter la bienvenue au premier ministre Narendra Modi, tandis que d'autres se demandent ce que cet engagement renouvelé signifie pour leur sécurité.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Isha Bhargava, Jayden Dill, Gaurav Bhatt",
+     "title": "Narendra Modi's visit to Canada draws excitement and protests in Toronto area",
+     "link": "https://www.cbc.ca/news/canada/toronto/modi-visit-peel-mixed-response-9.7456422?cmp=rss",
+     "angle": "Rapporte à la fois l'enthousiasme et les inquiétudes chez les résidents de Peel.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/621fd6e7-bef5-4bc7-bffd-6c484e0f092c,1796952065230/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Why a rally for india pm narendra modi on friday has split opinions across the toronto region",
+     "link": "https://www.thestar.com/news/gta/why-a-rally-for-india-pm-narendra-modi-on-friday-has-split-opinions-across-the-toronto-region/article_0c4b0ca4-5a0b-42a9-b911-9e12418ce447.html",
+     "angle": "Se penche sur la façon dont un rassemblement en faveur de Modi, vendredi, a divisé les opinions dans la région de Toronto.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Unifor allègue que Amazon empêche les travailleurs d'entrepôts du Grand Toronto de se syndiquer",
+   "summary": "Unifor a déposé une plainte auprès de la Ontario Labour Relations Board, mardi, alléguant que des gestionnaires de Amazon tentent d'empêcher les travailleurs d'entrepôts du Grand Toronto de former un syndicat.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Uday Rana",
+     "title": "Amazon preventing GTA warehouse workers from unionizing, Unifor alleges",
+     "link": "https://globalnews.ca/news/12187629/amazon-gta-warehouse-workers-unionizing-unifor/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/Amazon-Union-Unifor.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le maire d'Ajax destine le DG et un employé de haute direction",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Ajax mayor marilyn crawford ousts cao and senior staffer",
+     "link": "https://www.thepeterboroughexaminer.com/news/ajax-mayor-marilyn-crawford-ousts-cao-and-senior-staffer/article_ec18e3be-5c76-5923-8f2a-f06fe5b67275.html",
+     "angle": "",
+     "also_in": [
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Des obstacles à l'accessibilité persistent dans le nouveau Mirvish Village",
+   "summary": "Une femme de Toronto dont le fils se déplace en fauteuil roulant dit que son nouveau logement dans le Mirvish Village présente des obstacles à l'accessibilité. Le propriétaire de l'immeuble affirme que la structure a été construite conformément aux autorisations et comprend des logements accessibles, tandis qu'un groupe de défense des droits avance que les exigences minimales en matière de conception ne suffisent pas toujours.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Talia Ricci",
+     "title": "Toronto mother says accessibility barriers persist in new Mirvish Village development",
+     "link": "https://www.cbc.ca/news/canada/toronto/accessibility-issues-mirvish-village-9.7456292?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/958cbaef-4aee-4346-a153-7ac4d85ff446,1796931034758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le maire de Mississauga rencontre Ford en pleine menace de coupes",
+   "summary": "Un jour après que les conseillers de Mississauga ont approuvé plusieurs hausses de frais, le maire Alvin Tedjo a rencontré le premier ministre ontarien Doug Ford à Queen's Park. Tedjo dit avoir eu une « bonne conversation » avec Ford au sujet de l'obtention des outils dont la ville a besoin pour assurer les services, et affirme que « tout est sur la table » quant à d'éventuelles coupes de services.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Dana Roberts",
+     "title": "'Everything's on the table,' Mississauga mayor says of possible service cuts as he meets with Ford",
+     "link": "https://www.cbc.ca/news/canada/toronto/mississauga-mayor-alvin-tedjo-seeking-deeper-provincial-ties-as-budget-talks-continue-9.7455943?cmp=rss",
+     "angle": "Le récit de la CBC de la rencontre et les commentaires de Tedjo au sujet des coupes de services sur la table.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/82c7d7d4-4d61-4828-a40f-c3c5947d6ace,1794958686571/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Joshua Freeman",
+     "title": "Tedjo says he had ‘good conversation’ with Ford about getting ‘tools’ Mississauga needs",
+     "link": "https://www.ctvnews.ca/toronto/local/peel/article/tedjo-says-he-had-good-conversation-with-ford-about-getting-tools-mississauga-needs/",
+     "angle": "La version de CTV de la characterization que fait Tedjo de la conversation et des « outils » qu'il a demandé à Ford.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/M2HI6TDLZBHR3GJ342HES3MSCI.jpg?auth=49e55f1791dca95ac210e6a9a6020f0d3bde93e4e1a8f357d186effc5acc8810&smart=true&width=3406&height=1912",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Les paramédics de Toronto passent 60 % de quart dans les hôpitaux",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Toronto paramedics spend 60 per cent of their shifts in hospitals olivia chow says the province is to blame",
+     "link": "https://www.stcatharinesstandard.ca/news/ontario/toronto-paramedics-spend-60-per-cent-of-their-shifts-in-hospitals-olivia-chow-says-the-province-is-to-blame/article_0940fdc6-9129-50a2-b43b-410e01eebe89.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Transport en commun gratuit à Toronto pour le Jour de l'An",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "New years free transit toronto",
+     "link": "https://www.thespec.com/news/new-years-free-transit-toronto/article_e4d76c1f-cb96-5068-bc39-ed5b425af33f.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Deuxième service de bus quotidien entre London et Toronto ajouté par Flixbus",
+   "summary": "Flixbus a ajouté un deuxième service de bus quotidien entre London et Toronto.",
+   "articles": [
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "Second daily London-to-Toronto bus route added by Flixbus",
+     "link": "https://lfpress.com/news/second-daily-london-to-toronto-bus-route-added-by-flixbus/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2025/06/0126-flixbus-08.OT_-e1796920049282.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london",
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Le procureur en diffamation Julian Porter, défenseur de la liberté d'expression, est mort",
+   "summary": "Le procureur en diffamation Julian Porter, connu pour avoir défendu la liberté d'expression, est mort. Il a appuyé des institutions civiles et culturelles, siégeant comme président du TTC, président de la CNE et administrateur du Stratford Festival.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Alan Freeman",
+     "title": "Libel lawyer Julian Porter renowned defender of free expression",
+     "link": "https://www.theglobeandmail.com/canada/article-libel-lawyer-julian-porter-renowned-defender-of-free-expression/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/L74Z7X5LX5ELHNF3IW6PPIIYDI.JPG?auth=304e360f14f5b8a30c2fdd3460dfe05373dadded637068ab3be9e01a9d1e992f&smart=true&width=3344&height=2244",
+     "image_credit": "Peter Power"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Ann Mulvale relève le nouveau défi de présidente de la Halton régionale",
+   "summary": "Ann Mulvale a été nommée présidente de la Halton régionale, citant l'abordabilité du logement, la confiance publique et la collaboration parmi ses priorités. Elle a encouragé les membres du conseil à travailler ensemble au cours du nouveau mandat.",
+   "articles": [
+    {
+     "outlet": "The Trillium",
+     "author": "Bambang Sadewo",
+     "title": "‘I’m up for it’: Mulvale embraces new challenge as Halton regional chair",
+     "link": "https://www.thetrillium.ca/municipalities-newsletter/im-up-for-it-mulvale-embraces-new-challenge-as-halton-regional-chair-13119890",
+     "angle": "Présente les priorités de Mulvale, dont l'abordabilité du logement et la confiance publique.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/miltontoday/images/government/20261210_annmulvale.JPG;w=960",
+     "image_credit": "Lukas Bernasiewicz/Oakville News"
+    },
+    {
+     "outlet": "The Trillium",
+     "author": "Bambang Sadewo",
+     "title": "‘We have more to achieve’: Halton regional council begins new term",
+     "link": "https://www.thetrillium.ca/municipalities-newsletter/we-have-more-to-achieve-halton-regional-council-begins-new-term-13119861",
+     "angle": "Traite de l'appel de Mulvale à la collaboration du conseil au début du nouveau mandat.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/miltontoday/images/government/20261209_haltonchairannmulvale.JPG;w=960",
+     "image_credit": "Lukas Bernasiewicz/Oakville News"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Halton Hills envisage un moratoire sur les hisses de drapeau et les proclamations",
+   "summary": "Face à une demande croissante, Halton Hills envisage un moratoire sur les hisses de drapeau et les proclamations. Le conseil tranchera la question la semaine prochaine.",
+   "articles": [
+    {
+     "outlet": "The Trillium",
+     "author": "Herb Garbutt",
+     "title": "Halton Hills considering moratorium on flag raisings, proclamations amidst rising demand",
+     "link": "https://www.thetrillium.ca/municipalities-newsletter/halton-hills-considering-moratorium-on-flag-raisings-proclamations-amidst-rising-demand-13119880",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/haltonhillstoday/20241002uwflag.jpg;w=960",
+     "image_credit": "Herb Garbutt/HaltonHillsToday"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Les contribuables assumeront une plus grande part des coûts d'investissement policiers",
+   "summary": "Une réduction des redevances d'aménagement régionales fait reporter une plus grande part des coûts des projets d'investissement policiers sur les contribuables, créant un fardeau de dette supplémentaire pour des projets comme le Public Safety Communications Centre au siège de la police.",
+   "articles": [
+    {
+     "outlet": "The Trillium",
+     "author": "Doug Coxson",
+     "title": "Taxpayers, not developers, to shoulder more of the cost of police capital spending",
+     "link": "https://www.thetrillium.ca/municipalities-newsletter/taxpayers-not-developers-to-shoulder-more-of-the-cost-of-police-capital-spending-13119878",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/cambridgetoday/images/2025wrpsstock2.jpg;w=960",
+     "image_credit": "Keegan Kozolanka/CambridgeToday file photo"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La ville franchit une étape vers un investissement de 250 000 $ à Freeman Station",
+   "summary": "Les plans de restauration de Freeman Station sur son site actuel seront soumis au conseil la semaine prochaine, la ville n'ayant trouvé aucun emplacement approprié pour déplacer le site patrimonial. L'investissement est estimé à 250 000 $.",
+   "articles": [
+    {
+     "outlet": "The Trillium",
+     "author": "Calum O'Malley",
+     "title": "City takes step toward $250,000 Freeman Station investment",
+     "link": "https://www.thetrillium.ca/municipalities-newsletter/city-takes-step-toward-250000-freeman-station-investment-13119859",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/burlingtontoday/images/misc-feature-photos/2023-04-29-freeman-station-lh-1.jpg;w=960",
+     "image_credit": "Lawson Hunter photo"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Un conseiller de Bronte veut que le nouveau terrain en bord de mer soit ouvert avant le Jour de l'Confédération",
+   "summary": "Oakville a dépensé 2,36 millions de dollars pour acheter un petit terrain stratégique reliant les ports intérieur et extérieur de Bronte. Un conseiller de Bronte veut que le terrain soit ouvert au public d'ici le Jour de la Confédération.",
+   "articles": [
+    {
+     "outlet": "The Trillium",
+     "author": "Kim Arnott",
+     "title": "Bronte councillor wants new waterfront land open to public by Canada Day",
+     "link": "https://www.thetrillium.ca/municipalities-newsletter/bronte-councillor-wants-new-waterfront-land-open-to-public-by-canada-day-13119856",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/oakville/import/b0db55cc_Bronte Creek - Bronte Harbour Yacht Club.jpg;w=960",
+     "image_credit": "M Painchaud"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Toronto lance une affiche contre la violence conjugale",
+   "summary": "La Ville de Toronto a lancé une campagne d'affiches contre la violence entre conjoints. Toronto Police disent qu'il y a eu 19 685 cas de violence entre conjoints et de violence familiale en 2025, ce qui en fait le crime grave le plus fréquent dans la ville.",
+   "articles": [
+    {
+     "outlet": "Toronto Sun",
+     "author": "Jane Stevenson",
+     "title": "City of Toronto launches IPV poster campaign to combat partner violence",
+     "link": "https://torontosun.com/news/local-news/toronto-launches-ipv-poster-campaign-combat-partner-violence",
+     "angle": "",
+     "also_in": [],
+     "image": "https://smartcdn.gprod.postmedia.digital/torontosun/wp-content/uploads/2019/02/gettyimages-149015591-e1549492098841.jpg?quality=100&strip=all",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Toronto Sun refusée des contrats de consultants de la TTC en pleine dispute sur la DG",
+   "summary": "Toronto Sun s'est vu refuser des contrats de consultants de la TTC alors que le poste de la DG est en jeu. Mandeep Lali avait promis au public une transparence complète sur les consultants étrangers, mais le refus semble être un appel de dernière minute.",
+   "articles": [
+    {
+     "outlet": "Toronto Sun",
+     "author": "Justin Holmes",
+     "title": "With CEO’s job in peril, Toronto Sun denied TTC consultant contracts",
+     "link": "https://torontosun.com/news/local-news/no-transparency-ttc-ceo-mandeep-lali-octa-contract",
+     "angle": "",
+     "also_in": [],
+     "image": "https://smartcdn.gprod.postmedia.digital/torontosun/wp-content/uploads/2026/12/ttc-foi-deny.jpg?quality=100&strip=all",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  }
+ ]
+}
