@@ -1,0 +1,10 @@
+Below are events from Wikipedia's "{year} in Canada" page, numbered. For each event, decide whether it set something in motion whose outcome came later: a bill or promise, a project, a lawsuit or trial, an inquiry, a negotiation, a policy, a company's plan, an investigation. An event that was complete when it happened (an accident, a death, a sports result, an award, a disaster with no follow-up decision) is not open-ended.
+
+For each event return:
+- id: its number.
+- open_ended: true or false.
+- article: for an open-ended event, the one linked article (from its "links" list, exactly as written) that is about the matter itself, not a place, person or date. Empty if none fits.
+- pending: for an open-ended event, the words from the event text that state what was still to come (copied exactly, a short span). Empty if the text states nothing pending.
+
+Events:
+{events}

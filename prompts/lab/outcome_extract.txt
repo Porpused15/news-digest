@@ -1,0 +1,16 @@
+A news event from {date}, and the Wikipedia article about the matter, written later. Find what was expected at the time and what actually happened.
+
+Every quote must be copied exactly from the article or the event text, word for word, a sentence or less. Do not paraphrase inside a quote. If the article does not say, leave the quote empty: an empty answer is a correct answer.
+
+Return:
+- expected: what was expected, promised, planned or feared at the time of the event (quote).
+- expected_by: who held that expectation, as named in the text (a government, a company, a court, "observers"); empty if the text names no one.
+- outcome: what eventually happened (quote), the latest outcome the article reports.
+- outcome_date: when the outcome happened, as written in the article; empty if not stated.
+- status: "resolved" (the matter ended), "partly" (some of it ended, some is still open), "open" (still unresolved when the article was written), or "no outcome found" (the article says nothing about what happened next).
+- note: one plain sentence, no judgement of who was right, saying how the outcome compares with the expectation (met, not met, changed, abandoned, delayed), or empty.
+
+Event ({date}): {event}
+
+Article "{title}":
+{article}
