@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-13",
+ "edition": "thunder-bay",
+ "name": "Thunder Bay & Northwestern Ontario",
+ "scanned": 578,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Logement",
+   "headline": "Nouveau projet aux coins de Fifth et Frenette aux stades initiaux",
+   "summary": "Le plus récent plan pour l'ancienne cour d'école prévoit la construction d'un seul immeuble d'appartements de 58 logements. Le projet en est à ses débuts.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Liam Oliver Neilson, Local Journalism Initiative Reporter",
+     "title": "New plan for Fifth and Frenette project in early stages",
+     "link": "https://www.nwonewswatch.com/local-news/new-plan-for-fifth-and-frenette-project-in-early-stages-13120898",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/fifth-and-frenette.jpg;w=960",
+     "image_credit": "DRRSB Facebook photo"
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le gouvernement fédéral offre près de 3 M$ pour les startups du Nord",
+   "summary": "Le gouvernement fédéral a versé près de 3 millions de dollars pour soutenir les startups du Nord. Northern Ontario Angels a lancé un nouveau fonds de croissance.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Northern Ontario Business Staff",
+     "title": "Feds give nearly $3M to support northern startups",
+     "link": "https://www.snnewswatch.com/local-news/feds-give-nearly-3m-to-support-northern-startups-13106069",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/nob/uploadedImages/Industry-News/small-business-focus/2026-12-07-viviane-lapointe-supplied.jpg;w=960",
+     "image_credit": "Viviane Lapointe / Supplied"
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  }
+ ]
+}

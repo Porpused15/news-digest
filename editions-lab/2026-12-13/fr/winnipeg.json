@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-13",
+ "edition": "winnipeg",
+ "name": "Winnipeg, Interlake & Northern Manitoba",
+ "scanned": 578,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "Enquête : la responsable du dossier de la fille décédée avait peu d’expérience",
+   "summary": "Une enquête menée par le plus grand organisme de protection de l'enfance du Manitoba a conclu que la travailleuse responsable du suivi d'une fille de 4 ans décédée en soins avait une expérience limitée dans le système de protection de l'enfance et gère une charge de travail lourde, selon des documents judiciaires déposés par la province. L'enquête a également relevé plusieurs autres dysfonctionnements.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Ozten Shebahkeget",
+     "title": "Case manager responsible for 4-year-old who died in care had 'little CFS experience': review",
+     "link": "https://www.cbc.ca/news/canada/manitoba/sco-waywayseecappo-review-9.7458053?cmp=rss",
+     "angle": "Détails tirés des documents judiciaires sur l'expérience limitée de la responsable de dossier et sa charge de travail lourde.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4546896,1663184857000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1000%2C562%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Mort en famille d’accueil : le responsable de la fille de 4 ans avait peu d’expérience",
+     "link": "https://ici.radio-canada.ca/article/info/2306966/enfant-famille-maltraitance-regie-sud-enquete",
+     "angle": "Couverture des dysfonctionnements plus larges que l'enquête a révélés.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ne-protection-enfance.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "winnipeg"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des dizaines de personnes protestent contre un projet d’extraction de silice",
+   "summary": "Des dizaines de personnes se sont rassemblées à l'extérieur de l'édifice législatif du Manitoba pour demander la responsabilisation du gouvernement provincial à l'égard d'un projet d'extraction de silice et la protection des droits territoriaux des Premières Nations. Une pétition a été lancée pour demander l'abandon du projet.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Dozens gather to protest silica mining, urge province to protect water, land rights",
+     "link": "https://winnipeg.citynews.ca/2026/12/12/dozens-gather-to-protest-silica-mining-urge-province-to-protect-water-land-rights/",
+     "angle": "Détails sur la protestation, y compris les inquiétudes liées à la contamination des eaux souterraines soulevées par des scientifiques.",
+     "also_in": [],
+     "image": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/Image-2026-12-12T145400.595-1024x768.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des opposants au projet d’extraction de Sio Silica font pression sur le gouvernement",
+     "link": "https://ici.radio-canada.ca/article/info/2307000/manifestation-sio-silica-simba-ecologie",
+     "angle": "Couverture de la pétition demandant l'abandon du projet.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifestation-sio-silica-simba-ecologie.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "winnipeg"
+   ]
+  }
+ ]
+}

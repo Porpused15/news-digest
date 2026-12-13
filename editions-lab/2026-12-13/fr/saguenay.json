@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-13",
+ "edition": "saguenay",
+ "name": "Saguenay–Lac-Saint-Jean",
+ "scanned": 578,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Sainte-Monique attend toujours le financement de son usine de traitement des eaux",
+   "summary": "Le projet d'usine de traitement des eaux de Sainte-Monique, d'un coût de 15 millions de dollars, n'a toujours pas le financement du Programme d'infrastructures municipales d'eau.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Sainte-Monique toujours en attente de soutien pour son usine de traitement des eaux",
+     "link": "https://ici.radio-canada.ca/article/info/2306931/eaux-usees-village-lac-saint-jean-primeau-quebec",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/emission/16x9/eaux-usees-fleuve-le1518.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La marque Arc'teryx visée par des voleurs au Saguenay–Lac-Saint-Jean",
+   "summary": "Des voleurs ont ciblé la marque Arc'teryx au Saguenay–Lac-Saint-Jean. Selon les autorités, les malfaiteurs font probablement partie d'un réseau organisé.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La marque Arc’teryx convoitée par des voleurs au Saguenay–Lac-Saint-Jean",
+     "link": "https://ici.radio-canada.ca/article/info/2306813/arcteryx-vol-boutique",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vol-manteaux-arcteryx-ultraviolet-saguenay-chicoutimi-plein-air-63753.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  }
+ ]
+}

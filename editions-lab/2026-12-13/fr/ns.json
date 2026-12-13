@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-13",
+ "edition": "ns",
+ "name": "Nova Scotia",
+ "scanned": 578,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Des Néo-Écossais se tournent vers les cliniques privées pour les prélèvements sanguins",
+   "summary": "Après l’installation d’un nouveau logiciel dans le système de santé, le nombre de rendez-vous disponibles a été réduit, poussant certains Néo-Écossais à recourir aux cliniques privées pour leurs prélèvements sanguins.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des Néo-Écossais se tournent vers les cliniques privées pour les prélèvements sanguins",
+     "link": "https://ici.radio-canada.ca/article/info/2306891/prise-sang-rendez-vous-frustration-ne",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lisa-campbell-clinique-oab-sang.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Le Conseil scolaire acadien provincial adopte une vision à plus long terme",
+   "summary": "Le Conseil scolaire acadien provincial (CSAP) a décidé d’adopter une « vision à plus long terme » des infrastructures scolaires, redéfinissant ses priorités en matière de nouvelles écoles.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Nouvelles écoles : le Conseil scolaire acadien provincial redéfinit ses priorités",
+     "link": "https://ici.radio-canada.ca/article/info/2306848/nouvelles-ecoles-csap-priorites",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ecole-baie-sainte-marie-csap-francophone-33094.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

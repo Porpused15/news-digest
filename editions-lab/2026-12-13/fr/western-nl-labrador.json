@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-13",
+ "edition": "western-nl-labrador",
+ "name": "Corner Brook, Western Newfoundland & Labrador",
+ "scanned": 578,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Le centre de Terre-Neuve se déneige après sa première tempête",
+   "summary": "Le centre de Terre-Neuve se déneige après sa première importante tempête hivernale de la saison, la police signalant que l'autoroute Trans-Canada Highway à Grand Falls-Windsor et dans les secteurs environnants est infranchissable. Des milliers de clients dans le centre et le nord-est de Terre-Neuve sont sans électricité, bien que le service soit rétabli graduellement.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Maddie Ryan",
+     "title": "Central Newfoundland begins to shovel out after first winter wallop of the season",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/winter-storm-saturday-dec-12-9.7458935?cmp=rss",
+     "angle": "Offre le plus de détails sur les routes fermées et les avertissements météorologiques hivernaux partout dans l'île.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/23b2adfa-7366-4c7d-b093-e8522b77e576,1797097783759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Beth Fagan",
+     "title": "3,000 Customers Still Without Power Across Central, Northeastern Newfoundland",
+     "link": "https://vocm.com/2026/12/13/319687/",
+     "angle": "Donne le chiffre actuel des clients qui sont encore sans électricité.",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/lewisporte-snow-storm.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Mahalia Ardis",
+     "title": "Stormy Conditions Across Parts of Newfoundland; Power Being Restored Gradually",
+     "link": "https://vocm.com/2026/12/12/thousands-without-electricity-in-central-newfoundland/",
+     "angle": "Rapporte sur le rétablissement graduel de l'électricité.",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/gander-snow-storm.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le centre de Terre-Neuve reçoit sa première tempête de neige de la saison",
+     "link": "https://ici.radio-canada.ca/article/info/2306974/tempete-terre-neuve-pannes",
+     "angle": "Reportage en français confirmant des milliers de personnes sans électricité.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gander-tempete-neige-souffleuse.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "st-johns",
+    "western-nl-labrador"
+   ]
+  }
+ ]
+}

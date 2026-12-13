@@ -1,0 +1,108 @@
+{
+ "format": 4,
+ "date": "2026-12-13",
+ "edition": "hamilton-niagara",
+ "name": "Hamilton, Niagara & Brant",
+ "scanned": 578,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des pompiers de Brantford combattent un important incendie dans une ancienne fonderie",
+   "summary": "Des pompiers de Brantford ont répondu à un important incendie dans une ancienne fonderie vendredi soir et sont demeurés sur les lieux. Des responsables des Six Nations surveillent l'incendie.",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Brantford firefighters battle blaze at former foundry",
+     "link": "https://www.thespec.com/news/hamilton-region/brantford-firefighters-battle-blaze-at-former-foundry/article_21790faa-dd2b-573b-8dcf-35a2cd887587.html",
+     "angle": "Le reportage du Hamilton Spectator sur l'incendie dans l'ancienne fonderie.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Brantford Expositor",
+     "author": "",
+     "title": "Brantford firefighters remain on scene of massive Friday night blaze",
+     "link": "https://www.brantfordexpositor.ca/news/brantford-firefighters-remain-on-scene-of-massive-friday-night-blaze/",
+     "angle": "Le Brantford Expositor rapporte que les pompiers sont demeurés sur les lieux.",
+     "also_in": [],
+     "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/1215-br-firefollo2.br_.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Brantford Expositor",
+     "author": "",
+     "title": "Six Nations officials monitoring massive Brantford fire",
+     "link": "https://www.brantfordexpositor.ca/news/six-nations-officials-monitoring-massive-brantford-fire/",
+     "angle": "Le Brantford Expositor rapporte que des responsables des Six Nations surveillent l'incendie.",
+     "also_in": [],
+     "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/939705839_10163578467887344_2394345162363139683_n_c8c49c.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "À l'intérieur de l'effort industriel de Burlington pour contrer l'insécurité alimentaire croissante",
+   "summary": "Food for Life à Burlington collabore avec des donneurs de nourriture, y compris des détaillants, des fabricants et des agriculteurs, pour récupérer la nourriture en excès et la rediriger vers des personnes qui n'ont pas assez à manger. La directrice Karen Randell dit qu'il faut une opération industrielle pour suivre l'insécurité alimentaire croissante.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Justin Chandler",
+     "title": "Inside the industrial effort to feed Halton and Hamilton residents amid rising food insecurity",
+     "link": "https://www.cbc.ca/news/canada/hamilton/food-for-life-make-the-season-kind-9.7457956?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0130b238-a63b-43c5-80db-8fa8a62b1e14,1797016166169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4240%2C2385%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara",
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Les frais de demande de permis d'aménagement à Fort Erie augmenteront le 1er janvier",
+   "summary": "Les frais de demande de permis d'aménagement à Fort Erie augmenteront le 1er janvier.",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Fort erie planning application fees to increase jan 1",
+     "link": "https://www.stcatharinesstandard.ca/news/council/fort-erie-planning-application-fees-to-increase-jan-1/article_dfffb782-9db4-574d-9640-48524eb86f26.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  }
+ ]
+}

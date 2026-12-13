@@ -1,0 +1,44 @@
+{
+ "format": 4,
+ "date": "2026-12-13",
+ "edition": "nt",
+ "name": "Northwest Territories",
+ "scanned": 578,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le courant électrique est rétabli partout à Yellowknife",
+   "summary": "Des secteurs de Yellowknife sont demeurés sans électricité pendant près de six heures avant que le service ne soit rétabli partout dans la ville.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jessica Davey-Quantick",
+     "title": "Power restored to all areas of Yellowknife",
+     "link": "https://www.cbc.ca/news/canada/north/power-outage-yellowknife-9.7459454?cmp=rss",
+     "angle": "Des secteurs de la ville sont demeurés sans électricité pendant près de six heures.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7397604,1732919139000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C364%2C5184%2C2916%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
