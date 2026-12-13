@@ -1,0 +1,44 @@
+{
+ "format": 4,
+ "date": "2026-12-13",
+ "edition": "ny",
+ "name": "New York",
+ "scanned": 470,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "NY plans to put body cameras on forest rangers",
+   "summary": "New York plans to equip forest rangers with body cameras. One former ranger questioned the need, saying they could think of only about 20 seconds' worth of time where they wished they had a video of an interaction.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Emily Russell",
+     "title": "NY plans to put body cameras on forest rangers. But do they need them?",
+     "link": "https://gothamist.com/news/ny-plans-to-put-body-cameras-on-forest-rangers-but-do-they-need-them",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/ranger_2.png",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

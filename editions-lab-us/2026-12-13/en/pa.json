@@ -1,0 +1,71 @@
+{
+ "format": 4,
+ "date": "2026-12-13",
+ "edition": "pa",
+ "name": "Pennsylvania",
+ "scanned": 470,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "UPMC Children's president says cuts won't hurt care; Uber driver's killing raises bond questions",
+   "summary": "UPMC Children's Hospital president sent a letter to hospital staff Friday asserting that cuts of between $90 million and $110 million won't affect patient care, but offered no update on layoffs. Separately, the murder of a 62-year-old Uber driver in North Versailles has renewed scrutiny of Pennsylvania's non-monetary bond releases, drawing comparisons to the killing of UPMC Children's Dr. Idris Evans — both cases involved defendants previously released on non-monetary bonds.",
+   "articles": [
+    {
+     "outlet": "PublicSource",
+     "author": "Oliver Morrison",
+     "title": "UPMC Children’s president says cuts won’t hurt care, gives no layoff update",
+     "link": "https://www.publicsource.org/upmc-childrens-pittsburgh-president-letter-medicaid-cuts/",
+     "angle": "Details the hospital president's letter to staff and the absence of any layoff update.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.publicsource.org/wp-content/uploads/2026/12/20261203-UPMC-Childrens-Hospital-05.jpg?fit=1024%2C682&ssl=1",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBS Pittsburgh",
+     "author": "CBS Pittsburgh",
+     "title": "Uber driver's killing renews scrutiny of non-monetary bond releases in Pennsylvania",
+     "link": "https://www.cbsnews.com/pittsburgh/video/uber-drivers-killing-renews-scrutiny-of-non-monetary-bond-releases-in-pennsylvania/",
+     "angle": "Reports on the Uber driver murder and includes a whistleblower's claims that non-monetary bond releases are overused.",
+     "also_in": [],
+     "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/6dbb5370-4a88-4864-a1c6-c12785fa9615/thumbnail/1024x576/11984c8360036edd4f7b0d112bf380fa/fe6a79c579670c7729f8204aaeac3f56.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Pennsylvania Democrats face climate opportunity with blue trifecta",
+   "summary": "With Democrats holding all three branches of Pennsylvania state government, environmental advocates see an opening for advancing clean energy policies and reining in data centers. The article examines whether they will pursue those goals.",
+   "articles": [
+    {
+     "outlet": "WESA",
+     "author": "Audrey Carleton | Capital & Main",
+     "title": "Empowered Pennsylvania Democrats have a climate opportunity. Will they seize it?",
+     "link": "https://www.wesanews.org/politics-government/2026-12-12/democrats-climate-opportunity",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/9f3c6fe/2147483647/strip/false/crop/1536x1025+0+0/resize/791x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F08%2F6d%2Ffbfde43b41ff9fc7769112e094a5%2F30267-gov-postelection-001-scaled-1-1536x1025.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
