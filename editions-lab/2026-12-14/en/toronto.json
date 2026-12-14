@@ -1,0 +1,232 @@
+{
+ "format": 4,
+ "date": "2026-12-14",
+ "edition": "toronto",
+ "name": "Greater Toronto Area",
+ "scanned": 537,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Toronto gets flood notice with up to 50 mm of rain forecast",
+   "summary": "The Toronto and Region Conservation Authority has issued a flood advisory as a weather system that could bring up to 50 millimetres of rain moves in. Rain is forecast to begin Monday night and continue until Tuesday morning.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Toronto gets flood notice with up to 50 mm of rain forecast",
+     "link": "https://www.cbc.ca/news/canada/toronto/flood-notice-forecast-50-mm-9.7460137?cmp=rss",
+     "angle": "Brief notice of the flood advisory.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7259421,1720629006000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Joseph Ryan",
+     "title": "Flood warning issued for Toronto with up to 50 mm of rain on Monday",
+     "link": "https://toronto.citynews.ca/2026/12/13/flood-warning-issued-for-toronto-with-up-to-50-mm-of-rain-on-monday/",
+     "angle": "Most detail on timing, including when rain is expected to end.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Toronto receives flood notice, could get up to 50 millimetres of rain",
+     "link": "https://www.theglobeandmail.com/canada/toronto/article-toronto-gets-flood-notice-could-get-up-to-50-millimetres-of-rain/",
+     "angle": "Short summary confirming the Monday-night start.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/OLRWZCINFNGXXCDXMZTYLPU7NI.jpg?auth=c9fd2d92476f871b0fbbb5d8ffbd9d5a40ec9cb28bf423d9f51131e170bffa80&smart=true&width=3367&height=2290",
+     "image_credit": "John Chidley-Hill"
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Toronto get flood notice as forecast calls for up to 50 mm of rain",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/toronto-get-flood-notice-as-forecast-calls-for-up-to-50-mm-of-rain/article_012af2f8-af29-5591-a879-de35dd03e983.html",
+     "angle": "Additional regional coverage of the same advisory.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "Hamilton Spectator",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Ottawa, Queen's Park to pay Stellantis up to $477 million for Brampton plant",
+   "summary": "Ottawa and Ontario will pay Stellantis $477 million over three years to hold on to its dormant plant in Brampton.",
+   "articles": [
+    {
+     "outlet": "The Hub",
+     "author": "The Hub Staff",
+     "title": "Ottawa, Queen’s Park to pay Stellantis up to $477 million to keep idle Brampton plant",
+     "link": "https://thehub.ca/2026/12/13/ottawa-queens-park-to-pay-stellantis-up-to-477-million-to-keep-idle-brampton-plant/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thehub.ca/wp-content/uploads/2026/12/Fig2_FedSupportPerJob_graph_v1.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Fluoride shortage pauses water treatment in Ottawa and Hamilton",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Fluoride shortage what to know about the pause in ottawa and hamilton and whether the toronto area is at risk",
+     "link": "https://www.thestar.com/news/gta/fluoride-shortage-what-to-know-about-the-pause-in-ottawa-and-hamilton-and-whether-the-toronto-area-is-at-risk/article_56b76141-1b64-4c98-8aee-34e373dee7d8.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau",
+    "hamilton-niagara",
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "SIU investigating after police cruiser flips in Brampton crash",
+   "summary": "The Special Investigations Unit is investigating after a two-vehicle crash in Brampton on Saturday evening that left a Peel police cruiser flipped on its roof. Preliminary information shows an officer driving a marked cruiser and a female driver in a car were involved in the collision.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Joseph Ryan",
+     "title": "SIU investigating after police cruiser flips on its roof in Brampton crash",
+     "link": "https://toronto.citynews.ca/2026/12/13/siu-investigating-after-police-cruiser-flips-on-its-back-in-brampton-crash/",
+     "angle": "Details on the crash and preliminary information about those involved.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Siu investigating police collision in brampton",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/siu-investigating-police-collision-in-brampton/article_1486ca1a-01f1-5458-b8c0-787e0f7b8cc0.html",
+     "angle": "Brief confirmation of the investigation.",
+     "also_in": [
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "Hamilton Spectator",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Rural GTA sports dome draws debate among some neighbours",
+   "summary": "The 240,000-square-foot Ballantrae Multi-Sports Complex in Whitchurch-Stouffville recently received $8.75 million in federal funding and is set to be built next year. The federal government has billed it as one of the largest community-oriented sports facilities in the country, but some neighbours are unhappy about the project.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sarah MacMillan",
+     "title": "Sports dome in rural GTA community could be the largest in the country — some neighbours aren't happy",
+     "link": "https://www.cbc.ca/news/canada/toronto/ballantrae-sports-dome-community-opposition-9.7457953?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ce379734-b3d0-46e7-8433-9ab3b58cb0a6,1797017181485/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C56%2C3776%2C2124%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Toronto hospital uses clinic with fake patients to help burned-out doctors",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Why a toronto hospital is using a clinic with fake patients to help burning out doctors",
+     "link": "https://www.thestar.com/news/gta/why-a-toronto-hospital-is-using-a-clinic-with-fake-patients-to-help-burning-out-doctors/article_2e0d22b2-4609-4f49-8c2b-8ba5ad87099c.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "York Region's new CAO axed three senior leaders",
+   "summary": "The corporate services commissioner, regional solicitor and executive director of people, equity and culture have been replaced by York Region's newly appointed CAO, shortly after the previous CAO was ousted.",
+   "articles": [
+    {
+     "outlet": "BarrieToday",
+     "author": "David Yin",
+     "title": "York Region's newly appointed CAO axes 3 senior leaders",
+     "link": "https://www.barrietoday.com/local-news/york-regions-newly-appointed-cao-axes-3-senior-leaders-13126067",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/city/20200109-york-region-admin-centre-1.jpg;w=960",
+     "image_credit": "Supplied photo/Regional Municipality of York"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  }
+ ]
+}

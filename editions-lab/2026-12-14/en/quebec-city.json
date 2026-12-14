@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-14",
+ "edition": "quebec-city",
+ "name": "Québec City & Chaudière-Appalaches",
+ "scanned": 537,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Transit & transportation",
+   "headline": "Québec Bridge closed for three nights for repairs",
+   "summary": "The pavement deformation that forced buses off the bridge will be repaired. The bridge will be closed for three nights.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Réparation de la chaussée : le pont de Québec fermé pour trois nuits",
+     "link": "https://ici.radio-canada.ca/article/info/2307032/pont-quebec-travaux-reparation",
+     "angle": "Pavement deformation that forced buses off the bridge will be repaired",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/deformation-chaussee.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Quebec City families left homeless a week before Christmas after fire",
+   "summary": "Occupants of a triplex in Quebec City had to be evacuated due to a fire that broke out Saturday night. Several families are left homeless, one week before Christmas.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Des familles de Québec à la rue une semaine avant Noël après l’incendie d’un immeuble à logements",
+     "link": "https://www.journaldequebec.com/2026/12/13/des-familles-de-quebec-a-la-rue-une-semaine-avant-noel-apres-lincendie-dun-immeuble-a-logements",
+     "angle": "Occupants of a Quebec City triplex evacuated due to a Saturday night fire",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/fec3b560-f688-11f1-8e3a-8f9f0fa58b50_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=6016&h=4016&width=1440",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Shannon and Lac-Beauport launch on-demand public shuttle service",
+   "summary": "Shannon and Lac-Beauport will offer an on-demand public transit service.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Shannon et Lac-Beauport lancent un service de navette public sur demande",
+     "link": "https://ici.radio-canada.ca/article/info/2307068/transport-shannon-lac-beauport-autobus",
+     "angle": "Shannon and Lac-Beauport to offer on-demand transit service",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/shannon-panneau-accueil-ville.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  }
+ ]
+}
