@@ -1,0 +1,54 @@
+{
+ "format": 4,
+ "date": "2026-12-14",
+ "edition": "nt",
+ "name": "Northwest Territories",
+ "scanned": 537,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Panne de courant à Yellowknife attribuable à une sous-station",
+   "summary": "La compagnie d'électricité dit qu'une panne d'équipement dans une sous-station a causé la panne de courant de cinq heures de samedi dans des secteurs de Yellowknife. Le ministre responsable des services d'électricité dit que le territoire est « bien en retard » pour l'établissement d'un réseau raccordé, tandis que Naka Power dit travailler encore à déterminer la cause profonde de la panne.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jessica Davey-Quantick",
+     "title": "Equipment failure at substation caused Yellowknife power outage: utility company",
+     "link": "https://www.cbc.ca/news/canada/north/equipment-failure-at-substation-caused-yellowknife-power-outage-utility-company-9.7459976?cmp=rss",
+     "angle": "Détaille la panne d'équipement dans une sous-station comme cause et l'appel du ministre à un réseau raccordé.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7544368,1748298404000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C284%2C5797%2C3260%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "Naka Power still seeking root cause of Saturday’s five-hour YK outage",
+     "link": "https://cabinradio.ca/326734/news/yellowknife/naka-power-still-seeking-root-cause-of-saturdays-five-hour-yk-outage/",
+     "angle": "Rapporte l'enquête toujours en cours de Naka Power sur la cause profonde de la panne.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

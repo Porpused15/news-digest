@@ -1,0 +1,109 @@
+{
+ "format": 4,
+ "date": "2026-12-14",
+ "edition": "victoria",
+ "name": "Victoria & Vancouver Island",
+ "scanned": 537,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le courant rétabli dans certaines parties du nord de l'île de Vancouver",
+   "summary": "Le courant a été rétabli dans certaines parties du nord de l'île de Vancouver après une panne généralisée qui a laissé des milliers de résidents sans électricité pendant près de trois jours. B.C. Hydro a fait venir des équipes de partout dans la province pour aider aux travaux de rétablissement.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Power restored to some parts of northern Vancouver Island after nearly 3 days in the dark",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/power-restored-north-vancouver-island-9.7460294?cmp=rss",
+     "angle": "Signale que certains secteurs ont recouvré le courant après près de trois jours.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/c78fdb07-9478-4ee2-9015-6143ccb09cc5,1797219574559/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Lisa Steacy",
+     "title": "Crews from across B.C. working to restore power on northern Vancouver Island",
+     "link": "https://www.ctvnews.ca/vancouver/vancouver-island/article/thousands-without-power-since-friday-on-northern-vancouver-island/",
+     "angle": "Détaille les équipes et l'équipement apportés de l'extérieur de la province par B.C. Hydro.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/3WRA6WSQPZCATEDLU6T4CFXQBE.jpeg?auth=89240323ec3f2fbc8f682bdc3c5891ada70de1de4f1f8d6703a4bb6f89bbd9a3&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "3e jour de coupure d’électricité dans le nord de l’île de Vancouver",
+     "link": "https://ici.radio-canada.ca/article/info/2307058/coupure-electricite-hiver-ile-vancouver",
+     "angle": "Comprend le calendrier de B.C. Hydro quant au moment où le courant pourrait revenir.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/coupure-electricite-bc-hydro-92956.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un oiseau cause des pannes de courant à Saanich et Esquimalt",
+   "summary": "Un oiseau a causé des pannes de courant qui ont touché 2527 clients à Saanich et Esquimalt. Les équipes de B.C. Hydro sont sur place pour rétablir le courant.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "none",
+     "title": "Bird strike causes power outages in Saanich and Esquimalt",
+     "link": "https://vicnews.com/2026/12/13/bird-strike-causes-power-outages-in-saanich-and-esquimalt/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "50 000 $ du ICET pour agrandir le campground de Nitinaht",
+   "summary": "Le campground de Nitinaht sera agrandi grâce à un financement de 50 000 $ du Fonds d'amélioration du tourisme autochtone, dans le cadre d'une vision plus large de l'écotourisme.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "none",
+     "title": "$50K from ICET to expand Nitinaht campground",
+     "link": "https://vicnews.com/2026/12/13/50k-from-icet-to-expand-nitinaht-campground/",
+     "angle": "",
+     "also_in": [
+      "Nanaimo News Bulletin"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "format": 4,
+ "date": "2026-12-14",
+ "edition": "montreal",
+ "name": "Greater Montréal, Montérégie, Laval, Lanaudière & Laurentides",
+ "scanned": 537,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Transports",
+   "headline": "Le tunnel La Fontaine rouvre avec une quatrième voie et un deuxième tube",
+   "summary": "La quatrième voie et le deuxième tube sud du tunnel La Fontaine à Montréal ont rouvert lundi, alors que les travaux de construction se poursuivent. Un porte-parole du Ministry of Transportation a dit que l'effet sur la congestion ne peut être estimé avant le début de 2027.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jacqueline Newsome",
+     "title": "Montreal's La Fontaine tunnel now has 4th lane, 2nd tube open as construction continues",
+     "link": "https://www.cbc.ca/news/canada/montreal/la-fontaine-tunnel-two-more-lanes-9.7459981?cmp=rss",
+     "angle": "Ajoute le calendrier du Ministry of Transportation pour évaluer l'effet sur la congestion.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7014030,1698778863000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C29%2C5300%2C2981%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Second southbound lane of La Fontaine Tunnel reopens Monday",
+     "link": "https://montrealgazette.com/news/la-fontaine-tunnel-second-lane-reopens-south-shore/",
+     "angle": "Confirme la date de la réouverture de la deuxième voie sud.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1214-tunnel.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Étudiante à Dawson College menacée de déportation avant l'obtention de son diplôme",
+   "summary": "Juliana Chaves Munoz, une étudiante à Dawson College à Montréal, fait face à une déportation avant de pouvoir obtenir son diplôme en neuropsychologie. Ses enseignants la décrivent comme une étudiante exemplaire qui a mérité la bourse de l'école pour les étudiants internationaux.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Erika Morris",
+     "title": "Montreal college student to be deported before graduating",
+     "link": "https://www.cbc.ca/news/canada/montreal/montreal-college-student-to-be-deported-before-graduating-9.7459671?cmp=rss",
+     "angle": "Détaille sa situation scolaire et la bourse qu'elle a obtenue à Dawson College.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/6ead8f62-de0c-43c0-94ef-12ca2835833b,1797168355196/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Student at Montreal college to be deported before finishing her degree",
+     "link": "https://www.ctvnews.ca/montreal/article/student-at-montreal-college-to-be-deported-before-finishing-her-degree/",
+     "angle": "Nomme l'étudiante et précise son domaine d'études.",
+     "also_in": [
+      "CityNews",
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/ZXIEA53ZZ4HXQBESGYGL44JMDA.jpg?auth=41d4a60d642fdd96a4afa0815325d9dc58f450df9bf070e251302ae45a891755&smart=true&width=1400&height=933",
+     "image_credit": "Christopher Katsarov"
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Itinérance autochtone : l’aide manque de financement à Montréal",
+   "summary": "Malgré les promesses de Québec, l’aide aux Autochtones sans logement manque de financement à Montréal, alors que l’hiver approche.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Itinérance autochtone : les promesses de Québec face à l’urgence de l’hiver",
+     "link": "https://ici.radio-canada.ca/article/autochtones/2306105/itinerance-autochtones-inuit-montreal",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/itinerance-autochtone-montreal-82364.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le Programme d’acquisition des milieux naturels disparaît du budget de Montréal",
+   "summary": "Ce budget de 200 M$ avait servi notamment à relier des espaces verts et à créer le Grand parc de l’Ouest. Le programme disparaît complètement du budget municipal.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Budget à Montréal : le Programme d’acquisition des milieux naturels disparaît complètement",
+     "link": "https://ici.radio-canada.ca/article/info/2306674/budget-montreal-programme-milieux-naturels-proteges",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sentier-grand-parc-ouest-montreal.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un nouveau site de compostage cherche des milliers de tonnes de matières organiques",
+   "summary": "Le site situé à Salaberry-de-Valleyfield peut traiter annuellement 45 000 tonnes de matières organiques, mais il est en quête de matières pour atteindre sa capacité.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un nouveau site de compostage en quête de milliers de tonnes de matières organiques",
+     "link": "https://ici.radio-canada.ca/article/info/2306811/site-compostage-salaberry-valleyfield-roussillon",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/site-compostage-rivmo-manque-compost.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Un programme de pertes de mémoire à Westmount cherche des financement",
+   "summary": "Le Contactivity Centre à Westmount, un programme de jour pour les pertes de mémoire, cherche des financement pour s'agrandir. L'infirmière retraitée Hazel Blenman dit que le centre lui offre une companionship significative et quelqu'un avec qui parler.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Erin Seize",
+     "title": "Westmount memory-loss day program seeks funding to expand",
+     "link": "https://montreal.citynews.ca/2026/12/13/memory-loss-program-seeks-funding-to-expand/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/Image-2026-12-13T110559.069.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  }
+ ]
+}

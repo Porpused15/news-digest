@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-14",
+ "edition": "halifax",
+ "name": "Halifax & Mainland Nova Scotia",
+ "scanned": 537,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un déversement illégal présumé menacerait les nappes phréatiques à Halifax",
+   "summary": "Un enquêteur du Department of Environment du Nova Scotia affirme qu'un déversement illégal présumé à la périphérie de Halifax menace les nappes phréatiques et les puits d'eau potable du secteur. L'enquêteur a également dit que le site a « grandi de façon exponentielle » au cours des dernières années.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Richard Cuthbertson",
+     "title": "What exactly is buried in this alleged illegal Halifax-area landfill?",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/halifax-illegal-landfill-court-documents-9.7454748?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3ee8b765-e48c-44aa-948e-d7dc31d36f99,1796848577888/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C73%2C731%2C411%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un champignon originaire du sud des États-Unis identifié en Nouvelle-Écosse",
+   "summary": "Le champignon a été retrouvé dans le parc national de Kejimkujik, en Nouvelle-Écosse, une première au Canada.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un champignon originaire du sud des États-Unis identifié en Nouvelle-Écosse",
+     "link": "https://ici.radio-canada.ca/article/info/2307054/champignon-decouverte-nouvelle-ecosse",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/champignon-calostoma-cinnabarinum-nouvelle-ecosse.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "halifax"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "format": 4,
+ "date": "2026-12-14",
+ "edition": "ab",
+ "name": "Alberta",
+ "scanned": 537,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le modèle d'assurance « soins d'abord » de l'Alberta entre en vigueur",
+   "summary": "Le nouveau système d'assurance « soins d'abord » de l'Alberta entre en vigueur le 1er janvier. CTV News explique ce que le changement signifie pour les personnes impliquées dans un accident, de la personne à appeler à la façon dont les blessés accèdent à la physiothérapie.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Hannah Kavanagh",
+     "title": "Alberta’s care-first insurance starts Jan. 1. Here’s what that means if you’re in a crash",
+     "link": "https://www.ctvnews.ca/edmonton/article/albertas-care-first-insurance-starts-jan-1-heres-what-that-means-if-youre-in-a-crash/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QFJIZ74SSBCC3HA3OHBUMWZPAI.jpg?auth=dbb22b7a9ee5a3a67849e206305055823716a2411f17d4a470475f274bb6330d&smart=true&width=1551&height=873",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La première ministre Danielle Smith vise un virage vers les élections de 2027",
+   "summary": "La première ministre de l'Alberta, Danielle Smith, tente de dépasser le débat sur la séparation pour se pencher sur des questions comme l'économie et la sécurité, écrit Jason Markusoff de CBC. Markusoff dit que le public pourrait faire de même, notant le virage semblable de Smith en amont de l'élection de 2023.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jason Markusoff",
+     "title": "Watching for Danielle Smith's pivot to the 2027 election, just like she did in 2023",
+     "link": "https://www.cbc.ca/news/canada/calgary/watching-for-danielle-smith-s-pivot-to-the-2027-election-just-like-she-did-in-2023-9.7458443?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a28ea200-a643-4b90-bd28-532d392b1a02,1797026485739/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C359%2C4500%2C2531%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Un manque de financement rural laisse une ville albertaine sans refuge",
+   "summary": "Le refuge de nuit pour sans-abri de Hinton, en Alberta, a cessé ses opérations en avril. Alors que le gouvernement fédéral vise l'éradication de l'itinérance au Canada au cours de la prochaine décennie, des militants plaident pour des sources de financement plus fiables pour les communautés rurales.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Maggie Kirk",
+     "title": "Rural funding gap left this Alberta town without a homeless shelter",
+     "link": "https://www.cbc.ca/news/canada/edmonton/hinton-shelter-closed-rural-funding-federal-homelessness-9.7458020?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a46f9333-4439-4029-83af-0c6ec447878f,1797017391876/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Faut-il obliger les pneus d'hiver en Alberta?",
+   "summary": "Un ensemble de pneus d'hiver peut coûter au minimum 1000 $ en Alberta, ce qui alimente le débat sur une obligation d'en utiliser.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Faut-il obliger les pneus d’hiver en Alberta?",
+     "link": "https://ici.radio-canada.ca/article/info/2307110/pneus-hiver-obligation-alberta",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pneus-hiver-obligation-alberta-66621.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Des étudiants de Calgary protestent contre la politique du drapeau",
+   "summary": "Quelques douzaines de manifestants se sont rassemblés devant l'hôtel de ville de Calgary vendredi pour protester contre la nouvelle politique de drapeau à l'école de la province.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Stephen Hunt",
+     "title": "Calgary students protest province’s flag policy at rally outside City Hall",
+     "link": "https://www.ctvnews.ca/calgary/article/calgary-students-protest-provinces-flag-policy-at-rally-outside-city-hall/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/PWQ4LJJJY5AWTE45JIDUVFHVWQ.jpeg?auth=455a141b60693367f1668bf6c1db21fc597fa8fd94be3a4bf2272a1ae48a1bed&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
