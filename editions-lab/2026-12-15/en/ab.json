@@ -1,0 +1,173 @@
+{
+ "format": 4,
+ "date": "2026-12-15",
+ "edition": "ab",
+ "name": "Alberta",
+ "scanned": 1238,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "Alberta pediatricians urge province to cut therapy wait times",
+   "summary": "Alberta pediatricians are asking the province to improve access to therapy for children with disabilities through funding in the spring budget. In a report shared with the minister last month, they recommend decreasing wait times from an estimated three years to six months and triaging based on need and urgency.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Elise Stolte",
+     "title": "Alberta pediatricians call on province to slash wait times to help kids with disabilities",
+     "link": "https://www.cbc.ca/news/canada/calgary/pediatricians-disabilities-fscd-report-alberta-9.7458297?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/305b06cb-9722-4cff-beeb-c62fc280eb20,1797025350879/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Alberta tightens rules for data centres",
+   "summary": "Alberta's electricity grid operator wants to protect the grid from the influx of data centre projects in the province.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Électricité : l’Alberta serre la vis aux centres de données",
+     "link": "https://ici.radio-canada.ca/article/info/2307351/electricite-centre-donnees-fiabilite",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/alberta-manifestation-centre-donnees.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Winter tire mandate debate resurfaces in Alberta",
+   "summary": "After the special advisory issued by Environnement et Changement climatique Canada, snow and gusts have reignited the question of whether winter tires should be mandatory in the province. The debate pits the cost of the equipment against road safety concerns.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Faut-il obliger les pneus d’hiver en Alberta?",
+     "link": "https://ici.radio-canada.ca/videos/1-10834945/faut-il-obliger-pneus-hiver-en-alberta",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pneus-usure-rainures.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "CO2 pipeline dangers raise concerns in Alberta",
+   "summary": "Discussions continue between Alberta, the federal government and the Alliance des sables bitumineux to move ahead with the world's largest carbon capture and storage project. The project is raising concerns, particularly about the safety of the pipeline that will transport the captured CO2.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les dangers des pipelines de CO2",
+     "link": "https://ici.radio-canada.ca/videos/1-10834935/dangers-pipelines-co2",
+     "angle": "Provides context on the negotiations and the specific dangers of this type of infrastructure.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pipeline-alberta-projet-stockage-carbone-cold-lake.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les pipelines de CO2 sont-ils dangereux?",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18184/piepelines-co2-capture-carbone-fuite",
+     "angle": "Focuses on the concrete risks of CO2 pipelines in Canada.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alberta-carbone-capture-stockage-sequestration.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "School enrolment stabilizes in Calgary and Edmonton",
+   "summary": "In both Calgary and Edmonton, enrolment is stabilizing and even declining slightly, partly due to the drop in migration to the country. The lack of space that has built up over the years nevertheless remains very real in Alberta school divisions.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les inscriptions scolaires plafonnent, le manque de places persiste",
+     "link": "https://ici.radio-canada.ca/videos/1-10834910/inscriptions-scolaires-plafonnent-manque-places-persiste",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ecole-alberta-salle-classe.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Alberta minister says no evidence of data breach despite theft claims",
+   "summary": "Alberta's technology and innovation minister says there is currently no evidence confirming Albertans' personal information was breached, despite claims by a criminal group that it stole government data.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Manjot Singh",
+     "title": "‘No evidence of data breach’: Alberta minister responds to government data theft claims",
+     "link": "https://www.ctvnews.ca/calgary/article/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/G5EKOKCKGC5TMRIHBO7G2YRBI4.jpg?auth=a2308b2f76cfe9b66287f7cdcbc0f80328b7fa47ca89311192ad110e26fae059&smart=true&width=724&height=483",
+     "image_credit": "scyther5"
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Fatality inquiry hears of not enough beds to clear ER",
+   "summary": "A fatality inquiry into a man who died while waiting for care at an Edmonton hospital emergency room resumed on Monday, hearing that there were not enough beds to clear the ER.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Amanda Anderson, Karyn Mulcahy",
+     "title": "Not enough beds to clear ER, fatality inquiry in emergency room death hears",
+     "link": "https://www.ctvnews.ca/edmonton/article/not-enough-beds-to-clear-er-fatality-inquiry-in-emergency-room-death-hears/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/PUG22I4JZRHNLFB7WE6HJG5QLI.jpeg?auth=b61841730fefa7c7b3a24927ca6eaab38c8c51afcdc97942b9afb32b148daeee&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Alberta paramedicine steps up as emergency rooms overflow",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "With ER’s overflowing, Alberta paramedicine the Swiss Army knife of health care",
+     "link": "https://edmontonjournal.com/news/health/er-alberta-paramedicine-health-care/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/natasha-buchers-banks_community-paramedic_chatham-ken-ems_6.ej_._306763450.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
