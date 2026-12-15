@@ -1,0 +1,176 @@
+{
+ "format": 4,
+ "date": "2026-12-15",
+ "edition": "ns",
+ "name": "Nova Scotia",
+ "scanned": 1238,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "La Nouvelle-Écosse dit que 15 % de ses terres et eaux sont protégées",
+   "summary": "La ministre de l'Environnement Timothy Halman affirme que le gouvernement Nova Scotia a atteint son objectif de protéger 15 % des terres et des eaux de la province contre l'aménagement. La province ajoute 34 nouvelles terres sauvages ou étendues ainsi que des réserves naturelles, augmentant ainsi sa superficie protégée de plus de 10 000 hectares.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Tom Ayers",
+     "title": "N.S. government announces 15% of lands, waters now protected",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/ns-government-15-of-lands-waters-now-protected-9.7461315?cmp=rss",
+     "angle": "Les commentaires de la ministre de l'Environnement Timothy Halman sur l'atteinte de l'objectif de 15 %.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1c7e51f6-1289-417b-a9d4-806d19b15d11,1797280850653/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C67%2C3219%2C1810%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Lauren Roulston",
+     "title": "Nova Scotia expands its list of protected wilderness areas by over 10,000 hectares",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/nova-scotia-expands-its-list-of-protected-wilderness-areas-by-over-10000-hectares/",
+     "angle": "Les détails sur les 34 nouvelles zones protégées ou étendues et les 10 000 hectares ajoutés.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/H5T4J5SRLHEF6EE72B6BU5WVTU.jpg?auth=145264857bb2f0ac82fea0774e6f3cec37bd98dc99d1aa18c02b3e2ecf5ac865&smart=true&width=800&height=450",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Nova Scotia expands protected land, passing 15 per cent goal",
+     "link": "https://halifaxherald.com/news/nova-scotia-news/nova-scotia-expands-protected-land-passing-15-per-cent-goal/",
+     "angle": "La couverture du Chronicle Herald sur le fait que la province a dépassé le seuil de 15 %.",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/tch-rt-110625-halman_299724122-e1797277206850.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le ministre des Toxicomanies de la Nova Scotia seeks information on in-patient addiction treatment",
+   "summary": "Le ministre des Toxicomanies et de la Santé mentale de la Nova Scotia veut savoir à quoi pourraient ressembler les options pour accroître les services de traitement en institution et de rétablissement en matière de toxicomanie dans la province.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Michael Gorman",
+     "title": "N.S. government seeks information on in-patient addiction treatment services",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/mental-health-and-addictions-treatment-recovery-health-care-brian-comer-9.7461277?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7611920,1755544656000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Houston se rend à Paris pour une conférence économique",
+   "summary": "Le premier ministre Nova Scotia Tim Houston est à Paris cette semaine pour y prononcer un discours lors d'une conférence, c'est la deuxième année de suite qu'il fait le voyage.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Michael Gorman",
+     "title": "Houston travels to Paris for economic conference",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/tim-houston-econonmic-development-travel-paris-conference-9.7460965?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/560b4039-430f-412a-b667-17380af8769d,1784235898098/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C7%2C759%2C426%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Le CSAP redéfinit ses priorités pour les nouvelles écoles",
+   "summary": "Le Conseil scolaire acadien provincial a transmis une nouvelle liste de priorités pour la planification de ses infrastructures scolaires, promettant une « vision à plus long terme ».",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Nouvelles écoles : le CSAP redéfinit ses priorités",
+     "link": "https://ici.radio-canada.ca/videos/1-10834197/nouvelles-ecoles-csap-redefinit-ses-priorites",
+     "angle": "Détaille la nouvelle liste de priorités et la vision à plus long terme du CSAP.",
+     "also_in": [],
+     "image": "https://rcavstaticstreaming.akamaized.net/img/be0796de-6039-4320-ba56-39ed155b0e35/HR/2026-1212-1091_01.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les nouvelles priorités du CSAP avec Diane Racette",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/le-reveil-nouvelle-ecosse-et-t-n/segments/rattrapage/2555066/une-nouvelle-liste-priorites-en-infrastructures-pour-csap-diane-racette",
+     "angle": "Entrevue avec Diane Racette sur les nouvelles priorités du CSAP.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/diane-racette-csap-68333.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le homard néo-écossais plus difficile à vendre cette année",
+   "summary": "Les pêcheurs de homard de la Nouvelle-Écosse éprouvent plus de difficulté à écouler leur produit cette année. Malgré des prises de bonne qualité, le prix à quai est plus bas qu'à la même période l'an dernier, selon une porte-parole des pêcheurs.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un homard meilleur… mais plus difficile à vendre",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/le-reveil-nouvelle-ecosse-et-t-n/segments/rattrapage/2555071/homard-belles-prises-en-nouvelle-ecosse-mais-prix-ne-suivent-pas",
+     "angle": "Entrevue avec Luc Leblanc, conseiller aux pêches à l'Union des pêcheurs des Maritimes, sur la situation du marché.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bateau-peche-casiers-homard-nouvelle-ecosse-bilan.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Des bibliothèques régionales réclament un financement durable",
+   "summary": "Des bibliothèques régionales réclament un financement durable face à la hausse des coûts d'exploitation.",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Regional libraries call for sustainable funding in face of rising operating costs",
+     "link": "https://halifaxherald.com/annapolis-valley/regional-libraries-call-for-sustainable-funding-in-face-of-rising-operating-costs/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/1224-AV-Regional-Libraries2.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Nova Scotia établit de nouvelles règles sur la construction en bois massif",
+   "summary": "Nova Scotia impose de nouvelles règles sur la construction en bois massif, soulevant des questions sur ce que cela signifie pour le paysage urbain d'Halifax.",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Nova Scotia is dictating new rules on mass timber construction but what does that mean for Halifax’s skyline?",
+     "link": "https://halifaxherald.com/news/new-rules-mass-timber-construction-buildings/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/feasibility-study.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

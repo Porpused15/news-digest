@@ -1,0 +1,340 @@
+{
+ "format": 4,
+ "date": "2026-12-15",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 1238,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "Le racisme à l'École nationale de police du Québec sous la loupe",
+   "summary": "Des cas de profilage racial et de sexisme chez les aspirants policiers de l'École nationale de police du Québec à Nicolet peuvent mener jusqu'à l'expulsion. Le reportage de Louis Cloutier examine si le racisme est contrôlé à la source.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le racisme est-il contrôlé à la source à l'École nationale de police?",
+     "link": "https://ici.radio-canada.ca/videos/1-10835052/racisme-est-il-controle-a-source-a-ecole-nationale-police",
+     "angle": "Reportage principal de Louis Cloutier sur les sanctions possibles, incluant l'expulsion.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/enpq-formation-police-gestion-risque-2249.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le racisme chez les cadets est-il puni dès l’École nationale de police?",
+     "link": "https://ici.radio-canada.ca/article/info/2307103/ecole-police-nicolet-punition-racisme",
+     "angle": "Précise que de tels cas sont considérés comme rares.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ecole-nationale-police-quebec-nicolet-49476.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Les élèves devront apprendre l'écriture attachée et détachée à l'école",
+   "summary": "Le ministre de l'Éducation Joël Arseneau a tranché : les élèves du primaire devront apprendre à la fois l'écriture cursive et l'écriture attachée.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le retour de l’apprentissage de l’écriture cursive au primaire",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-apres-midi-est-a-nous/segments/rattrapage/2555798/enfants-doivent-apprendre-deux-styles-ecriture",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/michele-minor-corriveau-enseignement-recherches-alphagraphe.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Des communautés des Premières Nations contredisent le cadrage de Kino Aski LNG",
+   "summary": "Kino Aski LNG a été décrit comme un partenariat entre intervenants autochtones et de l'industrie, mais d'autres communautés au-delà de Atikamekw Nation, qui dirige le projet, n'ont pas manifesté ouvertement d'enthousiasme à se joindre à l'initiative.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Marieke Glorieux-Stryckman",
+     "title": "They’re selling it as a First Nations-led LNG project. First Nations disagree.",
+     "link": "https://www.cbc.ca/news/canada/montreal/kino-aski-lng-atikamekw-nation-led-9.7460914?cmp=rss",
+     "angle": "",
+     "also_in": [
+      "CTV News",
+      "Global News",
+      "Toronto Star"
+     ],
+     "image": "https://i.cbc.ca/ais/87f9e7ad-5834-42ec-b646-75515054fa47,1797267355503/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C6500%2C3656%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Des enquêteurs de l'enquêteur déontologue de la police au Québec recourent à la pression",
+   "summary": "Des enquêteurs de l'enquêteur déontologue de la police du Québec recourent à des tactiques de pression en attendant l'adoption de leur première convention collective.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lia Levesque",
+     "title": "Quebec police watchdog staff turn to pressure tactics amid labour dispute",
+     "link": "https://www.cbc.ca/news/canada/montreal/police-watchdog-quebec-9.7461762?cmp=rss",
+     "angle": "Reportage de CBC sur le litige de travail et les tactiques de pression.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/e305e325-ac62-4e3b-9c08-38b8657b9daf,1781201277528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C7%2C1344%2C756%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Quebec police watchdog investigators turn to pressure tactics amid labour dispute",
+     "link": "https://www.thestar.com/news/canada/quebec/quebec-police-watchdog-investigators-turn-to-pressure-tactics-amid-labour-dispute/article_b01bee00-02ef-5584-b23f-c0f8e44848ef.html",
+     "angle": "Couverture du même litige par le Toronto Star.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Le Québec veut faire appel d'une décision sur des règles discriminatoires",
+   "summary": "Le gouvernement du Québec cherche à faire appel d'une décision de la Cour supérieure qui a conclu d'anciennes règles de rente discriminaient les personnes handicapées, une démarche qui pourrait prolonger un combat judiciaire de plusieurs années avec des dizaines de millions de dollars en paiements rétroactifs en jeu.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Isaac Olson",
+     "title": "Quebec looks to appeal ruling that found former disability pension rules discriminatory",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-pension-plan-ruling-9.7461440?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3c827719-c518-4a85-b6fb-9451a3411e3c,1796068194553/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La décision Bill 21 ouvre la voie à un nouveau défi aux lois québécoises",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "How Bill 21 ruling opens door to new challenge of Quebec's secularism laws",
+     "link": "https://www.cbc.ca/news/canada/montreal/bill-21-decision-mean-for-other-secularism-laws-9.7456767?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/57b5bcb0-4dd4-4dda-84ad-5917fa6fd37c,1796940307233/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C4994%2C2809%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Du miel au « Viagra naturel » illégal saisi au Québec",
+   "summary": "Les autorités ont retrouvé dans des sachets de miel vendus au Québec les mêmes ingrédients actifs que dans le Viagra et le Cialis, commercialisés comme un « Viagra naturel ».",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Miel érectile illégal : du « Viagra naturel » vendu au Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2307256/miel-erectile-aphrodisiaque-viagra",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/dossier-sur-certains-produit-de-miel-erectile-sur-la-photo-les-produits-black-bull-extreme-et-royal-honey-vip-photo-prise-a-la-nmrc-a-montreal-quebec-canada-le-08-decembre-2026-20261208-photo-iv-49827.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Fabricant d'une pilule pour la ménopause visé par une poursuite collective",
+   "summary": "Des femmes québécoises qui disent que leurs symptômes de ménopause reviennent après avoir pris une pilule pour la ménopause pourraient avoir un recours juridique, alors que le fabricant de la pilule fait face à une poursuite collective à la suite de plaintes.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Olivia O'Malley",
+     "title": "Maker of menopause pill faces class-action lawsuit in Quebec after complaints",
+     "link": "https://www.ctvnews.ca/montreal/article/maker-of-menopause-pill-faces-class-action-lawsuit-in-quebec-after-complaints/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/BETZMZV5CZALFCU3UFYLAS7L5Q.jpg?auth=7a8a90c382cfdbe81fd17ce3eae1bf4d8427638b8d8b92bd685a819fb2e22f68&smart=true&width=4032&height=3024",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Des éducatrices en garderie au Québec réclament des changements à l'accès",
+   "summary": "Une coalition d'éducatrices en garderie réclame des changements à la façon dont fonctionne la garde éducativa subventionnée publiquement au Québec, y compris limiter l'accès des familles plus fortunées afin que les plus vulnérables soient prioritaires.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Rachel Lau",
+     "title": "Quebec daycare experts push for change, want to prioritize most vulnerable",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-daycare-experts-push-for-change-want-to-prioritize-most-vulnerable/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4YVRDRXFZRETZJZB4D6W3FD6EA.jpg?auth=4498bcce6e16c670cf8b25c741282a11f09d369ae2eb01fbcc5ef89caba7274e&smart=true&width=5192&height=3466",
+     "image_credit": "MAZKO VADIM"
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Des paramédics du Québec voteront sur un deuxième accord de principe",
+   "summary": "Un deuxième accord de principe pour le renouvellement de la convention collective de 3500 paramédics du Québec a été approuvé par les représentants syndicaux et sera soumis à un vote.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec paramedics to vote on second tentative agreement",
+     "link": "https://www.ctvnews.ca/montreal/health/article/quebec-paramedics-to-vote-on-second-tentative-agreement/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KEROG2DW6IFJ55WNTPNK5I5HN4.jpg?auth=dd95bbf03b364c76f18924a883263b3389b52f2a34c3f24be46e5ba22cb2ace0&smart=true&width=1020&height=574",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "De longs temps d'attente au Info-Santé 811 du Québec suscitent des inquiétudes",
+   "summary": "Les appelants à la ligne téléphonique Info-Santé 811 du Québec pourraient attendre des heures avant de parler à un professionnel de la santé, et un médecin dit que les longs temps d'attente signifient que quelque chose ne va pas.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Denise Roberts",
+     "title": "Long Info-Santé 811 wait times mean ‘something is wrong,’ says doctor",
+     "link": "https://www.ctvnews.ca/montreal/health/article/long-info-sante-811-wait-times-mean-something-is-wrong-says-doctor/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/NAACUNERRZBN5PNK7EJV3LIGJM.jpeg?auth=b1b9d52658c43e19b9870717ef778d29f8256334287825611130e21274095ed1&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "La part du Québec dans l'augmentation des dépenses de défense n'est pas",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebec’s slice of Canada’s defence boost is not guaranteed",
+     "link": "https://montrealgazette.com/news/provincial-news/quebec-canada-defence-spending-industrial-strategy-idq/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1215-defence.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Les anglophones du Québec méritent 1,7 milliard en financement fédéral",
+   "summary": "Le TALQ affirme que les anglophones du Québec méritent 1,7 milliard de dollars en financement fédéral sur cinq ans.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebec anglophones deserve $1.7 billion in federal funding over five years, TALQ says",
+     "link": "https://montrealgazette.com/news/provincial-news/talq-federal-funding-anglophones-official-languages/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2025/06/0611-mulcair-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le milieu sylvicole veut accélérer la régénération des forêts",
+   "summary": "Alors que les possibilités forestières diminuent au Québec, le milieu sylvicole se dit prêt à augmenter la cadence de régénération de la forêt.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le milieu sylvicole veut préparer l’avenir de la forêt",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18203/le-milieu-sylvicole-veut-preparer-lavenir-de-la-foret",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/en-bref-sylviculture-reboisement-possibilite-forestiere.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Les sports et jeux en milieu scolaire sous le feu des critiques",
+   "summary": "Un centre de service scolaire du Saguenay–Lac-Saint-Jean a interdit à une école d'utiliser ses pentes pour le ski de fond. Par ailleurs, le gouvernement de Paul St-Pierre Plamondon s'est engagé à ce que les jeunes fassent une heure d'activité sportive chaque jour à l'école.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Apprendre par le sport et les jeux risqué",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/bonjour-la-cote/segments/rattrapage/2555224/sport-et-jeux-risque-pour-mieux-apprendre",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/skate-park-planche-roulettes-sept-iles.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Un avocat met en demeure la ministre Gentilcore",
+   "summary": "Un avocat a mis en demeure la ministre Gentilcore au sujet du report du plan d'immigration. Il lui demande de rassurer les ressortissants étrangers qui souhaitent s'installer au Québec.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plan d’immigration reporté : un avocat met en demeure la ministre Gentilcore",
+     "link": "https://ici.radio-canada.ca/article/info/2307442/ministre-immigration-mise-demeure-peq",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-de-la-periode-des-questions-sur-la-photo-catherine-gentilcore-photo-prise-a-lassemblee-nationale-quebec-canada-le-09-decembre-2026_09122026-photo-sylvain-roy-roussel-c-24971.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Une pétition peut-elle forcer un maire à démissionner?",
+   "summary": "Au Québec, les citoyens n'ont aucun recours légal pour forcer la démission d'un élu municipal, même au moyen d'une pétition. Gali Bonin explique pourquoi.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une pétition peut-elle forcer un maire à démissionner?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10835182/une-petition-peut-elle-forcer-un-maire-a-demissionner",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/rad/article/16x9/rad-vv-maire-petition-demission.png",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

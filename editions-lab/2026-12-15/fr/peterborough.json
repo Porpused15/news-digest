@@ -1,0 +1,160 @@
+{
+ "format": 4,
+ "date": "2026-12-15",
+ "edition": "peterborough",
+ "name": "Peterborough, Kawarthas & Northumberland",
+ "scanned": 1238,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des avis d'inondation partout en Ontario amid de fortes pluies",
+   "summary": "Toronto est visée par un avis d'inondation alors que de fortes pluies traversent la région, la Toronto and Region Conservation Authority invoquant un « risque plus élevé d'inondation ». La Hamilton Conservation Authority a émis une surveillance d'inondation prévoyant 30 à 55 mm de pluie, tandis que des avis de sécurité aquatique ont aussi été émis pour la région de Kingston et l'est de Northumberland.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto under a flood warning as rain hammers the city",
+     "link": "https://www.thestar.com/news/gta/toronto-under-a-flood-warning-as-rain-hammers-the-city/article_6da824d3-e33a-410a-b9ab-37a4152eefa0.html",
+     "angle": "Rapporte l'avis d'inondation pour Toronto.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Risque d’inondation à Toronto : l’équivalent d’un demi-mois de pluie attendu",
+     "link": "https://ici.radio-canada.ca/article/info/2307350/pluie-ontario-toronto",
+     "angle": "Signale que les précipitations équivalent à la moitié de celles habituelles pour décembre.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pluie-decembre-toronto-pietons.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "Aaron D'Andrea",
+     "title": "Rainfall bringing ‘higher potential for flooding’ in Toronto region: TRCA",
+     "link": "https://globalnews.ca/news/12191542/toronto-rainfall-warning-trca/",
+     "angle": "Cite l'Autorité de conservation de la région de Toronto sur le risque plus élevé d'inondation.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/TRCA-flood.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Justin Chandler",
+     "title": "Hamilton Conservation Authority issues flood watch as forecasts predict 30-55 mm of rain",
+     "link": "https://www.cbc.ca/news/canada/hamilton/flood-watch-dec-14-2026-9.7460471?cmp=rss",
+     "angle": "Traite de la surveillance d'inondation de la Hamilton Conservation Authority et de la prévision de précipitations.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a3fc26ae-bb6b-4fcc-800f-41548a7595a1,1781461766519/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5254%2C2955%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Kingston Whig-Standard",
+     "author": "",
+     "title": "Heavy rain prompts water safety warning for Kingston region",
+     "link": "https://www.thewhig.com/news/heavy-rain-prompts-water-safety-warning-for-kingston-region/",
+     "angle": "Rapporte l'avis de sécurité aquatique pour la région de Kingston.",
+     "also_in": [],
+     "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2023/08/pm-491189642.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Safety advisory for all waterways in east northumberland",
+     "link": "https://www.thepeterboroughexaminer.com/news/safety-advisory-for-all-waterways-in-east-northumberland/article_49a7fb43-f4b0-5430-a35b-896281b64665.html",
+     "angle": "Traite de l'avis de sécurité pour les cours d'eau de l'est de Northumberland.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto",
+    "hamilton-niagara",
+    "kingston",
+    "peterborough"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le maire de Cobourg veut nommer un parc pour un pionnier de guerre",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Cobourg mayor wants park named for wartime trailblazer",
+     "link": "https://www.thepeterboroughexaminer.com/news/cobourg-mayor-wants-park-named-for-wartime-trailblazer/article_f969ccf1-a592-55da-a153-9ee442f390d6.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "peterborough"
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Les paramédics ratifient une entente de trois ans avec une hausse de 18,75 %",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Paramedics ratify three year deal with 18 75 raise",
+     "link": "https://www.thepeterboroughexaminer.com/news/paramedics-ratify-three-year-deal-with-18-75-raise/article_522193fa-8243-5d68-8c0d-d97e93ce520e.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "peterborough"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Des changements au transport en commun de Peterborough dès dimanche",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Changes to peterborough transit system take effect sunday",
+     "link": "https://www.thepeterboroughexaminer.com/news/changes-to-peterborough-transit-system-take-effect-sunday/article_6f754462-f714-533c-8116-264d614321cb.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "peterborough"
+   ]
+  }
+ ]
+}

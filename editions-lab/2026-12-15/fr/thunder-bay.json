@@ -1,0 +1,168 @@
+{
+ "format": 4,
+ "date": "2026-12-15",
+ "edition": "thunder-bay",
+ "name": "Thunder Bay & Northwestern Ontario",
+ "scanned": 1238,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique fédérale",
+   "headline": "Windsor pleure l'ancien premier ministre Paul Martin, fils adoptif",
+   "summary": "Windsor pleure la mort de l'ancien premier ministre Paul Martin, né dans la ville en 1938 et y ayant vécu jusqu'en 1946. L'ancien maire et d'autres dirigeants ont rendu hommage à M. Martin, tandis que des dirigeants de Thunder Bay ainsi que des libéraux actuels et anciens ont également évoqué son héritage.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Justin Fiacconi",
+     "title": "Former Windsor mayor remembers Paul Martin as curious, principled leader",
+     "link": "https://www.cbc.ca/news/canada/windsor/paul-martin-death-windsor-mayor-reaction-9.7460578?cmp=rss",
+     "angle": "Cite le maire de Windsor qui parle de « la perte d'un des nôtres » et le décrit comme dirigé par des principes.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.2969697,1424806149000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Chris Campbell",
+     "title": "Windsor remembers former Prime Minister Paul Martin as a hometown son",
+     "link": "https://www.ctvnews.ca/windsor/article/windsor-remembers-former-prime-minister-paul-martin-as-a-hometown-son/",
+     "angle": "Traite du deuil de la ville et des racines de M. Martin à Windsor.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4YE6VPVFNJB47GSOHWMPRZEUNQ.jpg?auth=e92bf6d30a7d9c4d0bed9d90d7517102533e2baf2aef25da2c9a49d2f1e563c5&smart=true&width=2048&height=1536",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Décès de Paul Martin : Windsor « pleure la perte d’un des siens »",
+     "link": "https://ici.radio-canada.ca/article/info/2307267/paul-martin-deces-windsor",
+     "angle": "Couverture en français de la réaction de Windsor.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/politique-federale-canada-deces-11690.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "TBNewsWatch",
+     "author": "TBT News Staff",
+     "title": "VIDEO: Local tributes for former Prime Minister Paul Martin",
+     "link": "https://www.tbnewswatch.com/tbt-news-stories/video-local-tributes-for-former-prime-minister-paul-martin-13131401",
+     "angle": "Présente les hommages de dirigeants de Thunder Bay.",
+     "also_in": [],
+     "image": "https://i.ytimg.com/vi/eOWHuUsL8cg/0.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Matt Prokopchuk",
+     "title": "Former, current Liberals react to Paul Martin’s death",
+     "link": "https://www.tbnewswatch.com/local-news/former-current-liberals-react-to-paul-martins-death-13128828",
+     "angle": "Comprend les réactions d'anciens et de libéraux actuels, notamment Ken Boshcoff.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2024/may/councillor-photos/ken-boshcoff.JPG;w=960",
+     "image_credit": "Katie Nicholls, Local Journalism Initiative Reporter"
+    }
+   ],
+   "regions": [
+    "windsor",
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Thunder Bay envisage un plan d'action pour le logement abordable",
+   "summary": "L'administration de Thunder Bay recommande au comité permanent de l'urbanisme un plan pour encourager les promoteurs logement sans but lucratif à construire des maisons plus abordables. Les options de logement abordable et de dépôts de recyclage sont à l'ordre du jour, mardi, à l'hôtel de ville.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Jessah Clement",
+     "title": "VIDEO: Affordable housing and recycling depots on City Hall agenda",
+     "link": "https://www.tbnewswatch.com/tbt-news-stories/video-affordable-housing-and-recycling-depots-on-city-hall-agenda-13131404",
+     "angle": "Traite de l'ordre du jour complet de l'hôtel de ville, y compris les dépôts de recyclage avec le logement.",
+     "also_in": [],
+     "image": "https://i.ytimg.com/vi/4194VphkM6A/0.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Clint Fleury, Local Journalism Initiative Reporter",
+     "title": "Action plan aims to close gaps in non-market housing sector",
+     "link": "https://www.tbnewswatch.com/local-journalism-initiative-lji/action-plan-aims-to-close-gaps-in-non-market-housing-sector-13130619",
+     "angle": "Détaille le plan d'action recommandé par l'administration pour combler les lacunes du logement non marchand.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/city-hall/city-hall-dec-4-2026.jpg;w=960",
+     "image_credit": "Clint Fleury"
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Thunder Bay lance des appels d'offres pour le projet Central Avenue",
+   "summary": "Les entrepreneurs peuvent maintenant soumissionner pour les prochaines phases du projet de terrain d'aménagement Central Avenue à Thunder Bay, alors que la ville lance des appels d'offres de construction.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "TBT News Staff",
+     "title": "VIDEO: City issues construction tenders for Central Avenue work",
+     "link": "https://www.tbnewswatch.com/tbt-news-stories/video-city-issues-construction-tenders-for-central-avenue-work-13131402",
+     "angle": "Aperçu bref du processus d'appel d'offres.",
+     "also_in": [],
+     "image": "https://i.ytimg.com/vi/dVNGgi3XKgU/0.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Clint Fleury, Local Journalism Initiative Reporter",
+     "title": "Central Avenue development project enters second phase",
+     "link": "https://www.tbnewswatch.com/local-journalism-initiative-lji/central-avenue-development-project-enters-second-phase-13130210",
+     "angle": "Détaille le passage du projet à sa deuxième phase.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/central-avenue-development/central-avenue-development-lands-dec-14-2026.jpg;w=960",
+     "image_credit": "Clint Fleury"
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Des parcs pour chiens sans laisse proposés sur des patinoires de Thunder Bay",
+   "summary": "Jusqu'à neuf patinoires de Thunder Bay auront des usages alternatifs au moins jusqu'au 6 janvier en raison de conditions météorologiques inhabituelles, et des parcs pour chiens sans laisse font partie des solutions de rechange proposées.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Gary Rinne",
+     "title": "Off-leash dog parks proposed for some city ice rinks",
+     "link": "https://www.tbnewswatch.com/local-news/off-leash-dog-parks-proposed-for-some-city-ice-rinks-13127858",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/cory-halvorsen.jpg;w=960",
+     "image_credit": "Holden Dougall/TBT News"
+    }
+   ],
+   "regions": [
+    "thunder-bay"
+   ]
+  }
+ ]
+}

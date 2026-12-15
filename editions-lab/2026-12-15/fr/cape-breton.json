@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-15",
+ "edition": "cape-breton",
+ "name": "Cape Breton",
+ "scanned": 1238,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Une rupture de conduite d'eau à New Waterford cause des problèmes",
+   "summary": "Une rupture de conduite d'eau principale à New Waterford est susceptible de causer des problèmes à grande échelle.",
+   "articles": [
+    {
+     "outlet": "Cape Breton Post",
+     "author": "",
+     "title": "Widespread issues expected after water main break in New Waterford",
+     "link": "https://capebretonpost.com/news/widespread-issues-expected-after-water-main-break-in-new-waterford/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://capebretonpost.com/wp-content/uploads/sites/2/2026/12/1214-cb-water-main-break_306799842.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cape-breton"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Nouveaux programmes en toxicomanie et en santé mentale",
+   "summary": "De nouveaux programmes en toxicomanie et en santé mentale des jeunes ont été lancés dans une communauté du Cap-Breton.",
+   "articles": [
+    {
+     "outlet": "Cape Breton Post",
+     "author": "",
+     "title": "New addictions, youth mental health programs launch in Cape Breton community",
+     "link": "https://capebretonpost.com/news/addictions-recoveryyouth-mental-health-programs-start-in-cape-breton-community/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://capebretonpost.com/wp-content/uploads/sites/2/2026/12/1214-cb-recovery-clinics.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cape-breton"
+   ]
+  }
+ ]
+}
