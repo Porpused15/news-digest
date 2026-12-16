@@ -1,0 +1,98 @@
+{
+ "format": 4,
+ "date": "2026-12-16",
+ "edition": "cote-nord",
+ "name": "Côte-Nord",
+ "scanned": 1224,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique fédérale",
+   "headline": "La fin du « trou noir » en assurance-emploi toujours réclamée",
+   "summary": "Des organismes et syndicats de l'Est-du-Québec ont mené des actions de mobilisation, dont l'installation d'un sapin de Noël devant les bureaux de Service Canada à Rimouski, pour dénoncer le « trou noir » dans lequel tombent des travailleurs saisonniers durant l'hiver et réclamer une refonte du programme d'assurance-emploi. Ces actions visaient aussi à donner de la visibilité à une pétition à la Chambre des communes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La fin du trou noir » en l’assurance-emploi toujours réclamée",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-apres-midi-est-a-nous/segments/rattrapage/2556827/denoncer-precarite-hivernale-imposee-aux-travailleuses-et-travailleurs",
+     "angle": "Description de l'action symbolique du sapin de Noël devant Service Canada à Rimouski.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/conference-de-presse-assurance-emploi-csn-dsc01393copy.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La fin du « trou noir » en assurance-emploi toujours réclamée",
+     "link": "https://ici.radio-canada.ca/videos/1-10836544/fin-trou-noir-en-assurance-emploi-toujours-reclamee",
+     "angle": "Précise que des actions se sont tenues mardi dans l'Est-du-Québec et mentionne la pétition à la Chambre des communes.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/conference-de-presse-assurance-emploi-csn-dsc01379copy.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie",
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Hausse de taxes de 4,9 % adoptée à Baie-Comeau",
+   "summary": "Le budget 2027 de Baie-Comeau prévoit une hausse de taxes de 4,9 %. Le maire invoque les grands besoins en infrastructures.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Budget 2027 : une hausse de taxes de 4,9 % pour les Baie-Comois",
+     "link": "https://ici.radio-canada.ca/article/info/2307413/budget-2027-de-baie-comeau",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/presentation-budget-baie-comeau-2026.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "La route 389 rouverte entre Baie-Comeau et Fermont",
+   "summary": "Les voyageurs peuvent désormais rouler entre Baie-Comeau et Fermont sur la route 389.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La route 389 rouverte à la circulation",
+     "link": "https://ici.radio-canada.ca/article/info/2307468/route-389-fermee-meteo-ouverte",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/route-389-fire-lake-fermont-cote-nord-pick-up.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  }
+ ]
+}

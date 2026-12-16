@@ -1,0 +1,397 @@
+{
+ "format": 4,
+ "date": "2026-12-16",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 1224,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Hydro-Québec dit que la hausse tarifaire pour les centres de données est d'intérêt public",
+   "summary": "Hydro-Québec a dit à un organisme de réglementation que sa proposition d'augmenter les prix de l'énergie pour les centres de données est d'intérêt public, présentant des observations finales dans une audience sur le nouveau tarif d'électricité proposé.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Hydro-Québec says data centre hike is in public interest in final plea to regulator",
+     "link": "https://www.ctvnews.ca/montreal/article/hydro-quebec-says-data-centre-hike-is-in-public-interest-in-final-plea-to-regulator/",
+     "angle": "Sommaire direct des observations finales de Hydro-Québec à l'organisme de réglementation.",
+     "also_in": [
+      "Global News"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/HHMMK7XMIZNKQVGMWSE7QH5L5U.jpg?auth=0bbb4c16c66862b0b1c30199c6f70f79911e37f883c85f54f86c9cda9300ad2b&smart=true&width=1400&height=913",
+     "image_credit": "Graham Hughes"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Marieke Glorieux-Stryckman",
+     "title": "Hydro-Québec says proposed data centre hike is in public interest",
+     "link": "https://www.theglobeandmail.com/business/article-hydro-quebec-says-proposed-data-centre-hike-is-in-public-interest/",
+     "angle": "Cadre l'argument comme une plaidoirie finale dans l'audience sur le tarif.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/QEX5HWVX6NCO3DOD7TCAD42L34.jpg?auth=2992d8f8856bbd2738b5cf46824c8df01df623e7036ca059d7e10203949ccdb4&smart=true&width=4012&height=2619",
+     "image_credit": "Graham Hughes"
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Hydro qu bec says data centre hike is in public interest in final plea to regulator",
+     "link": "https://www.thestar.com/business/hydro-qu-bec-says-data-centre-hike-is-in-public-interest-in-final-plea-to-regulator/article_0f900098-61ce-5a00-9725-589f21572f60.html",
+     "angle": "Couverture supplémentaire de l'agence de presse sur la même plaidoirie finale.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Proposed Hydro-Québec rate hike could jeopardize Google’s data-centre investments, it warns",
+     "link": "https://montrealgazette.com/business/google-data-centres-quebec-hydro-rate/",
+     "angle": "Rapporte un avertissement selon lequel la hausse tarifaire proposée pourrait compromettre les investissements de Google dans des centres de données.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/10/1010-extra-data-centres-field.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "La saison de la grippe au Québec s'intensifie avant les Fêtes",
+   "summary": "Les infections liées à la grippe et au coronavirus continuent d'augmenter au Québec, et malgré une saison grippale précoce, le sommet n'a pas encore été atteint. Le Dr Jesse Papenburg, président du Comité sur l'immunisation du Québec, a présenté un aperçu de la saison de grippe cette année.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec's flu season came early — and continues to ramp up ahead of holidays",
+     "link": "https://www.cbc.ca/player/play/9.7462493?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d987a6e5-5d63-47e4-bcc6-90bea8bb3e83,1797363586468/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C3596%2C2022%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le Québec ordonne le retour de l'étoile au sapin de Noël de la SAAQ",
+   "summary": "Un porte-parole de la SAAQ a confirmé qu'une étoile au sommet d'un arbre décoratif avait été retirée au centre de service de la Société de l'assurance automobile du Québec à Laval, mais a refusé d'expliquer pourquoi. Des dirigeants politiques québécois se sont prononcés après les rapports sur le retrait, et la province a ordonné que l'étoile soit remise en place.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec auto insurance board removes Christmas tree star over religious symbol worries",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-religious-symbol-star-9.7463077?cmp=rss",
+     "angle": "Rapporte la confirmation de la SAAQ du retrait et son refus d'expliquer pourquoi.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f005c421-a627-4a34-8f7a-fab7125add1e,1797372706832/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C166%2C3000%2C1687%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Joe Lofaro",
+     "title": "Quebec orders star to be placed back on top of Christmas tree at auto insurance board office",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-orders-star-to-be-placed-back-on-top-of-christmas-tree-at-auto-insurance-board-office/",
+     "angle": "Rapporte la réaction politique et l'ordre de remettre l'étoile.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/AF5PEXNGDFFNRM7HLM3DRPTJBY.jpg?auth=add24cbe2c9bfeaae4fb7f5c0d54c28b92eb5886fa29a33d508b9d97a36453d0&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La cour maintient la décision permettant aux juges québécois de porter des symboles",
+   "summary": "Une décision de cour récente maintient la notion de l'indépendance judiciaire, disant qu'il incombe aux juges individuels de décider s'ils veulent porter des symboles religieux, malgré les restrictions de Bill 21 sur les fonctionnaires provinciaux.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Steve Rukavina",
+     "title": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "link": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/feceafad-e931-40e8-9469-aa52a6dc27e8,1797001597475/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C259%2C4968%2C2794%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Un organisme d'infrastructure du Québec a coordonné un appel d'offres public",
+   "summary": "La Société québécoise des infrastructures a coordonné un appel d'offres public avec un entrepreneur en technologies de l'information, selon la vérificatrice générale de la province, enfreignant les règles régissant l'attribution d'un appel d'offres.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebec infrastructure agency coordinated public tender with IT contractor, watchdog finds",
+     "link": "https://montrealgazette.com/news/societe-quebecoise-des-infrastructures-edgenda-contract/",
+     "angle": "Rapporte la conclusion de l'office de surveillance selon laquelle l'appel d'offres a été coordonné avec l'entrepreneur.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/amp-vs-sqi.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La SQI épinglée pour avoir favorisé une entreprise en technologies de l’information",
+     "link": "https://ici.radio-canada.ca/article/info/2307555/amp-favoritisme-sqi-edgenda",
+     "angle": "Précise que l'organisme d'État a enfreint les règles d'attribution des marchés publics, selon la vérificatrice.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/technologies-de-linformation.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La population anglophone du Québec a doublé celle francophone",
+   "summary": "La population anglophone du Québec a augmenté deux fois plus rapidement que la population francophone, selon de nouveaux chiffres.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebec anglophone population grew twice as fast as francophone one",
+     "link": "https://montrealgazette.com/news/provincial-news/provincial-politics/quebec-english-french-population-growth-immigration/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1115-city-van-street-5804_306316577.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "L'IA présente dans plus de la moitié des thèses de doctorat au Québec",
+   "summary": "La proportion de thèses et de mémoires rédigés ou retouchés par l'intelligence artificielle est passée de 24 % à 68 % entre 2024 et 2026 au Québec.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Déjà de l’IA dans plus de la moitié des thèses de doctorat au Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2307685/intelligence-artificielle-ia-universite-quebec-doctorat-maitrise",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/detresse-psychologique-sante-mentale-etudiants.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des records de température vieux de décennies battus dans le sud du Québec",
+   "summary": "Les données de Environment and Climate Change Canada montrent qu'un front chaleureux a brisé plus d'une douzaine de records de température élevée lundi et mardi, concentrés dans le sud de la province jusqu'au Bas-Saint-Laurent.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jacqueline Newsome",
+     "title": "Decades-old daily temperature records broken across southern Quebec during warm spell",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-warm-temperature-records-9.7462219?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/765d1fdd-78b8-4bbf-8211-8f24be103899,1797353797372/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C39%2C6665%2C3749%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Évaluation de la qualité des services de garde suspendue au Québec",
+   "summary": "L'évaluation de la qualité des services de garde est suspendue dans tout le Québec, dans l'attente d'une refonte par le gouvernement provincial, selon le Réseau des services à la petite enfance de l'Est du Québec.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des évaluations suspendues dans les milieux de garde",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-apres-midi-est-a-nous/segments/rattrapage/2556812/milieux-garde-sans-evaluation",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/le1518-cpe-enfant-garderie-exode-educatrice-6878.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Alexandre Bissonnette obtient la révision de sa cote de sécurité",
+   "summary": "La Cour supérieure ordonne à Service correctionnel Canada de réévaluer la cote de sécurité d'Alexandre Bissonnette, condamné pour le meurtre de six fidèles lors de la fusillade à la grande mosquée de Québec.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le tueur de la grande mosquée obtient la révision de sa cote de sécurité",
+     "link": "https://ici.radio-canada.ca/article/info/2307709/alexandre-bissonnette-cote-securite-mosquee-quebec",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandre-bissonnette-peine-juge-francois-huot.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Les employés de la SNAP Québec veulent se syndiquer en pleine crise",
+   "summary": "Les employés de la SNAP Québec souhaitent se syndiquer alors que l'organisme traverse une crise déclenchée par le congédiement du directeur général Alain Branchaud.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "En pleine crise, les employés de la SNAP Québec veulent se syndiquer",
+     "link": "https://ici.radio-canada.ca/article/info/2307546/snap-quebec-processus-syndicat-alain-branchaud",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/conference-de-presse-de-snap-societe-pour-la-nature-et-les-parcs-du-canada-section-quebec-sur-la-photo-gauche-a-droite-alain-branchaud-pdg-de-snap-quebec-photo-prise-a-montreal-quebec-le-13-janv-8681.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Un avocat met en demeure la ministre déléguée à l'Immigration",
+   "summary": "L'avocat en droit de l'immigration Me Maxime Lapointe a mis en demeure la ministre Catherine Gentilcore, dénonçant notamment la décision du Parti québécois de retarder le dépôt de son plan annuel d'immigration au retour des Fêtes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Immigration : un avocat met en demeure la ministre Gentilcore",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2556500/plan-immigration-reporte-un-avocat-met-en-demeure-mistre-gentilcore",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/maxime-lapointe-avocat-ph.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "La chambre de commerce de Montréal plaide pour un retrait graduel",
+   "summary": "La Chamber of Commerce of Metropolitan Montreal exhorte le gouvernement provincial à adopter une approche graduelle pour réduire son intervention économique, avertissant qu'un retrait rapide du soutien pourrait mettre en péril des emplois et des industries stratégiques. L'avertissement a été transmis au ministre des Finances Nicolas Marceau alors qu'il présentait les détails des plans du gouvernement.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Montreal chamber of commerce urges Quebec to phase out economic intervention gradually",
+     "link": "https://montreal.citynews.ca/2026/12/15/mtl-chamber-of-commerce-urges-qc-phase-out-economic-intervention/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un miel érectile illégal vendu dans des dépanneurs de la province",
+   "summary": "Des produits illégaux non homologués par Santé Canada, vendus comme un « Viagra naturel », se retrouvent dans des dépanneurs de la province et sur les réseaux sociaux. La journaliste Raphaëlle Drouin en a trouvé dans un dépanneur indépendant de Saint-Jérôme.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Miel érectile : un produit illégal vendu au Québec",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/votre-retour/segments/rattrapage/2556725/miel-erectile-vendu-illegalement-au-quebec-raphaelle-drouin",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/generateur-images/16x9/miel-erectile-votre-retour-ohdio.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Les enquêteurs de l'office des enquêtes du Québec en viennent à la pression",
+   "summary": "Les enquêteurs de l'office des enquêtes policières du Québec ont recours à des tactiques de pression en attendant l'adoption de leur première convention collective.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec police watchdog investigators turn to pressure tactics amid labour dispute",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-police-watchdog-investigators-turn-to-pressure-tactics-amid-labour-dispute/",
+     "angle": "",
+     "also_in": [
+      "Global News"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/FMSP2QGKJIDGXIH3VZP3WM7TMQ.jpg?auth=53351836e8c7ea98459b4a01fab3c7ea93a233db42c3b98b81cf13ecb3c62f42&smart=true&width=1400&height=933",
+     "image_credit": "Christinne Muschi"
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Jean Pellerin veut relancer le dialogue sur la revalorisation du verre",
+   "summary": "Le ministre de l'Environnement Jean Pellerin veut remettre de l'ordre dans le dossier de la revalorisation du verre et fait le point sur la modernisation de la consigne, qui traverse des turbulences avec Consignaction. Le déploiement de la consigne a connu plusieurs ratées, affirme-t-il.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Jean Pellerin veut que les récupérateurs reprennent le dialogue",
+     "link": "https://ici.radio-canada.ca/article/info/2307486/jean-pellerin-recuperateurs-consigne-usine",
+     "angle": "Axé sur la revalorisation du verre et le appel au dialogue des récupérateurs.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-bilan-de-session-pq-sur-la-photo-jean-pellerin-photo-prise-a-lassemblee-nationale-quebec-canada-le-11-decembre-2026_11122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat059.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Jean Pellerin fait le point sur la consigne",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/toujours-le-matin/segments/rattrapage/2556372/consignaction-et-tes-canada-bilan-une-courte-session-avec-jean-pellerin",
+     "angle": "Fait le point sur la modernisation de la consigne et les ratées du déploiement.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/verre-consigne-bouteille-vin-gestion-loi.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Grogne parmi les médecins spécialistes au Québec",
+   "summary": "Des médecins spécialistes déplorent une iniquité entre les spécialités dans la répartition des primes par la FMSQ.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Primes en région : grogne parmi les médecins spécialistes au Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2307502/primes-regions-medecins-specialistes-fmsq-pratique",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/medical-chirurgie-instrument-medecine-sante-quebec.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "L'Alliance des communautés forestières salue un bon entretien avec la ministre des Forêts",
+   "summary": "L'Alliance des communautés forestières (ACF) a jugé l'entretien avec la ministre des Forêts bon. L'ACF demande au gouvernement d'investir massivement en sylviculture.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un bon entretien avec la ministre des Forêts, dit l’Alliance des communautés forestières",
+     "link": "https://ici.radio-canada.ca/article/info/2307662/forets-regime-forestier-possibilites-ministre",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ministre-forets-boisaco.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

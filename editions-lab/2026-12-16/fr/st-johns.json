@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-16",
+ "edition": "st-johns",
+ "name": "St. John's & Eastern Newfoundland",
+ "scanned": 1224,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "St. John's et Conception Bay South présentent leurs budgets pour 2027",
+   "summary": "La City of St. John's maintient ses taxes à un niveau stable dans son budget de 2027, même si certains frais augmentent. Conception Bay South a également présenté un budget de statu quo pour 2027, alors que la croissance d'une année à l'autre est rapide.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Ashley Fitzpatrick",
+     "title": "City of St. John's holds taxes steady in 2027 budget — but some fees are going up",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/city-of-st-john-s-holds-taxes-steady-in-2027-budget-but-some-fees-are-going-up-9.7462615?cmp=rss",
+     "angle": "La couverture du budget de St. John's par CBC, y compris les détails sur les frais qui augmentent.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d5b34126-5b53-4542-9ea5-82539d00c81c,1797362052233/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "St. John’s holds the line for residential taxes in 2027 budget",
+     "link": "https://thetelegram.com/news/st-johns-holds-the-line-for-residents-in-2027-budget/",
+     "angle": "La couverture par The Telegram de la décision de St. John's de maintenir les taxes résidentielles stables.",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2020/01/st-john-s-city-hall-2235000-7.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Ashley Fitzpatrick",
+     "title": "C.B.S. offers 'affordable budget in unaffordable times': deputy mayor",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/c-b-s-offers-affordable-budget-in-unaffordable-times-deputy-mayor-9.7463215?cmp=rss",
+     "angle": "Le reportage de CBC sur le budget de Conception Bay South et sa croissance rapide.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/45922212-e849-4697-9b89-1706aa84d3b0,1797376835763/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "st-johns"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des résidents de Fogo Island entament un 4e jour sans électricité",
+   "summary": "Certains ménages de Fogo Island entament un quatrième jour sans électricité, alors que les îles Change ont retrouvé leur électricité. N.L. Hydro dit que d'autres équipes sont attendues mardi.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Some Fogo Island residents enter 4th day in the dark, while others in Change Islands get power back",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/fogo-change-islands-power-9.7461954?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/6bee1d6b-3906-432a-8ad4-69094ec321a7,1797336009062/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C61%2C1616%2C909%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "st-johns"
+   ]
+  }
+ ]
+}

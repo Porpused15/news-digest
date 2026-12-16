@@ -1,0 +1,77 @@
+{
+ "format": 4,
+ "date": "2026-12-16",
+ "edition": "regina",
+ "name": "Regina & Southern Saskatchewan",
+ "scanned": 1224,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "La police de Regina met en place de nouvelles mesures de protection de la vie privée",
+   "summary": "Le Regina Police Service met en place de nouvelles mesures de protection de la vie privée et de responsabilisation à la suite de préoccupations publiques au sujet de violations de la vie privée au sein de l'organisation. Le service a également renouvelé des recompenses de 50 000 $ dans deux affaires non résolues.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Ardenn Lloyd",
+     "title": "Regina Police Service implementing new privacy safeguards in light of snooping incidents",
+     "link": "https://www.ctvnews.ca/regina/article/regina-police-service-implementing-new-privacy-safeguards-in-light-of-snooping-incidents/",
+     "angle": "Détaille les nouvelles mesures de protection de la vie privée et de responsabilisation qui sont mises en place.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/AY7IQOQ44JDXLNCODTKE4RKCTE.jpg?auth=ef22a94746beb4f86eca618b262520ae77fc4be5daf4245f643fcce973521c4e&smart=true&width=4032&height=2268",
+     "image_credit": ""
+    },
+    {
+     "outlet": "SaskToday",
+     "author": "Dan Sherven",
+     "title": "Regina police tighten privacy safeguards, renew cold case rewards",
+     "link": "https://www.sasktoday.ca/regina-today/regina-news/regina-police-tighten-privacy-safeguards-renew-cold-case-rewards-13134649",
+     "angle": "Ajoute de l'information sur les recompenses renouvelées de 50 000 $ pour des affaires non résolues, en plus des changements touchant la vie privée.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/board-of-police-commissioners-dec-2026/20261215_094205.jpg;w=960",
+     "image_credit": "Dan Sherven"
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Regina ouvre le deuxième Ronald McDonald House de la Saskatchewan",
+   "summary": "Les familles d'enfants qui reçoivent des soins médicaux à Regina auront un endroit où loger près de l'hôpital à la suite de la cérémonie d'ouverture du Ronald McDonald House de la ville, le deuxième de la Saskatchewan.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Wayne Mantyka",
+     "title": "Regina celebrates opening of Saskatchewan’s second Ronald McDonald House",
+     "link": "https://www.ctvnews.ca/regina/article/regina-celebrates-opening-of-saskatchewans-second-ronald-mcdonald-house/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4YLH4PDA3NB4TJJ4ZYOP7JMVIA.jpeg?auth=1ff6f06312b86015bfefc0c3ab493026599877ef19c9e266dd6c9546c31f9cba&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "format": 4,
+ "date": "2026-12-16",
+ "edition": "cape-breton",
+ "name": "Cape Breton",
+ "scanned": 1224,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Économie et commerce",
+   "headline": "À Cape Breton, les résidents questionnent le calendrier de la maison ouverte",
+   "summary": "Les résidents de Cape Breton ont questionné le calendrier d'une maison ouverte portant sur un projet de centre de données, alors que celui-ci avance. Des intervenants de EverWind Fuels étaient présents, mais les représentants de Anthropic étaient visiblement absents.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Mitchell Bailey",
+     "title": "Cape Breton residents question timing of data centre open house as project advances",
+     "link": "https://globalnews.ca/news/12193185/everwind-open-house-data-centre/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/everwind-open-house.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cape-breton"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Temps humide et venteux : traversiers annulés et pannes de courant",
+   "summary": "Un temps pluvieux et venteux perturbe les déplacements et ferme les écoles partout dans les Maritimes mardi, avec des traversiers en ferry annulés et des pannes de courant signalées.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Natalie Lombard",
+     "title": "Wet, windy weather cancels Maritime ferry crossings, causes power outages",
+     "link": "https://www.ctvnews.ca/atlantic/article/wet-windy-weather-cancels-maritime-ferry-crossings/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/6NOGODLJR4IAOUCQE3YZRPNQFI.jpg?auth=d386e7c3a7f1e730fd28a64e198fb5342c9f18f2e0e7d35dc3303fb42a3a9e73&smart=true&width=940&height=528",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cape-breton",
+    "halifax"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "La N.-É. dépense 347 000 $ pour la protection contre les inondations",
+   "summary": "Le gouvernement de la Nouvelle-Écosse dépense plus de 347 000 $ pour la protection contre les inondations des résidents de Whitney Pier et du secteur Rotary Drive de Sydney, à Cape Breton.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Sean Mott",
+     "title": "Nova Scotia spending $347K on flood protections in Sydney, Whitney Pier",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/nova-scotia-spending-347k-on-flood-protections-in-sydney-whitney-pier/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/W5PQXDSY3BCOJI3LZECBNMXEVU.jpeg?auth=4d1c399b7d007f82263a316a522b3dc53ef8fba5787c3104a30ac0a9ce74126e&smart=true&width=4032&height=3024",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cape-breton"
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Eskasoni recherche des propositions pour la conception d'un service d'application des lois",
+   "summary": "Eskasoni recherche des propositions pour la conception d'un service d'application des lois.",
+   "articles": [
+    {
+     "outlet": "Cape Breton Post",
+     "author": "",
+     "title": "Eskasoni seeking proposals for bylaw department design",
+     "link": "https://capebretonpost.com/news/eskasoni-seeking-proposals-for-bylaw-department-design/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://capebretonpost.com/wp-content/uploads/sites/2/2025/04/eskasoni-chief-mulls-appeal-of-cape-breton-federal-boundari_78p4taj-1.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cape-breton"
+   ]
+  }
+ ]
+}

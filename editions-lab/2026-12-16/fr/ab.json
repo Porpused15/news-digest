@@ -1,0 +1,433 @@
+{
+ "format": 4,
+ "date": "2026-12-16",
+ "edition": "ab",
+ "name": "Alberta",
+ "scanned": 1224,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les centres de données de l'Alberta face à des pressions",
+   "summary": "L'Alberta a abaissé le seuil à partir duquel les projets de centres de données doivent produire leur propre électricité, tandis que les projets proposés à travers la province font face à une opposition au sujet de l'utilisation de l'électricité et de l'eau, du bruit et du scepticisme envers les benefits promis. Un contrôle judiciaire par Sturgeon Lake Cree Nation au sujet des droits de l'eau pour un projet de 70 milliards de dollars continue d'avancer, et les élus ruraux sont appelés à débattre d'un permis après l'échec d'une pétition.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Emma Graney",
+     "title": "Alberta lowers threshold at which data-centres must provide their own power generation",
+     "link": "https://www.theglobeandmail.com/business/article-alberta-lowers-threshold-data-centres-power-generation/",
+     "angle": "Détaille le changement réglementaire abaissant le seuil d'autoproduction et le backlash concernant l'électricité, l'eau et le bruit.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/WRMDLCMOS5GFXGNDB6VOWUNJNA.JPG?auth=326fd1c7cc0532852e06f3a19cf574e8e51d0ce21a8a70f1cd59a27596c0ce1b&smart=true&width=3659&height=2211",
+     "image_credit": "Jeff McIntosh"
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Eagle Andersen",
+     "title": "Sturgeon Lake Cree Nation's judicial review around water rights for Wonder Valley project moving ahead",
+     "link": "https://www.cbc.ca/news/canada/edmonton/sturgeon-lake-cree-nation-s-judicial-review-around-water-rights-for-wonder-valley-project-moving-ahead-9.7461794?cmp=rss",
+     "angle": "Couvre le rejet par les juges d'appel de la demande d'O'Leary Digital visant à renverser la décision de la cour inférieure sur le contrôle judiciaire de Sturgeon Lake Cree Nation.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/cc3cb7c6-0e69-4af3-ae11-c27ed74c4f85,1775780625435/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1071%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Leo Ernewein",
+     "title": "Proposed AI data centre near Frank Lake raises concerns for birdwatchers",
+     "link": "https://calgary.citynews.ca/2026/12/15/proposed-ai-data-centre-near-frank-lake-raises-concerns-for-birdwatchers/",
+     "angle": "Rapporte les inquiétudes des observateurs d'oiseaux et des résidents au sujet d'un centre de données proposé près de Frank Lake.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Can data centres get public buy-in? One Alberta farmer thinks he’s found a way",
+     "link": "https://globalnews.ca/news/12193048/data-centres-alberta-farms/",
+     "angle": "Raconte l'histoire d'un fermier de l'Alberta qui a trouvé un moyen d'obtenir l'adhésion de la communauté aux centres de données.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/4625d2658284d0b83c8157226281c666ef86debfb82d0eba0f67e2bc1b9c3a67.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Rural Alberta councillors to debate Malachite One AI data centre permit after petition fails",
+     "link": "https://edmontonjournal.com/whitecourt/alberta-malachite-one-ai-data-centre-debate/",
+     "angle": "Note que les élus ruraux débattront du permis du centre de données Malachite One après l'échec d'une pétition.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/malachite-one_306810008.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La cour de l'Alberta entendra les contestations sur la carte électorale",
+   "summary": "Deux contestations juridiques des nouvelles circonscriptions électorales de l'Alberta seront entendues à la Court of King's Bench d'Edmonton le 22 février. Un avocat de Elections Alberta a dit à la cour que la question doit être résolue d'ici février pour que l'élection provinciale, prévue le 18 octobre 2027, puisse se tenir à temps.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Alberta court to hear legal challenges over new election riding map in February",
+     "link": "https://globalnews.ca/news/12193841/alberta-electoral-boundary-legal-challenge/",
+     "angle": "Comprend l'argument chronologique de Elections Alberta expliquant pourquoi l'affaire doit être résolue d'ici février.",
+     "also_in": [
+      "CTV News"
+     ],
+     "image": "https://globalnews.ca/wp-content/uploads/2025/05/alberta-election_1.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Michelle Bellefontaine",
+     "title": "Constitutional challenges of Alberta's electoral boundaries to be heard in February",
+     "link": "https://www.cbc.ca/news/canada/edmonton/boundaries-court-challenge-date-set-9.7463064?cmp=rss",
+     "angle": "Détaille la décision du juge fixant la date d'audience pour les deux contestations constitutionnelles.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4308575,1506465562000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "L'Alberta étend la limitation à 120 km/h sur la QEII à 74 km",
+   "summary": "Alberta Transportation a étendu le projet pilote de limitation de vitesse à 120 km/h sur l'autoroute QEII au sud d'Edmonton à un total de 74 kilomètres. La zone était d'abord limitée à 22 kilomètres lorsqu'elle a été annoncée en avril, a été doublée en septembre, puis étendue de nouveau maintenant.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "120 km/h speed limit pilot expanded to more of QEII south of Edmonton",
+     "link": "https://globalnews.ca/news/12193375/alberta-highway-2-qeii-speed-limit-pilot-expansion/",
+     "angle": "Note qu'il s'agit de la deuxième extension de la zone pilote depuis avril.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2016/09/qe2-sign.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Alberta government extends speed limit of 120 km/h on QEII",
+     "link": "https://www.cbc.ca/news/canada/edmonton/alberta-government-qe2-9.7461766?cmp=rss",
+     "angle": "Couvre le raisonnement du gouvernement pour l'extension de la limitation après les essais sur un tronçon plus court.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/2b34162d-dfad-4c14-a0f6-b6701359ed03,1790364918659/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C89%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "Susan Zielinski",
+     "title": "120 km/h speed limit pilot now stretches 74 km on QEII",
+     "link": "https://reddeeradvocate.com/2026/12/15/120-km-h-speed-limit-pilot-now-stretches-74-km-on-qeii/",
+     "angle": "Précise le tronçon de 74 kilomètres au sud de Leduc.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La limitation de vitesse à 120 km/h sur l’autoroute Reine Élizabeth II",
+     "link": "https://ici.radio-canada.ca/article/info/2307508/relevement-vitesse-autoroute-projet-pilote",
+     "angle": "Couverture en français de la même extension de la limitation de vitesse.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/_signal-limitation-vitesse-alberta.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Alberta extends 120 km h speed limit pilot to longer section of highway near edmonton",
+     "link": "https://www.thestar.com/news/canada/alberta/alberta-extends-120-km-h-speed-limit-pilot-to-longer-section-of-highway-near-edmonton/article_4ee8c455-6f5d-5b01-b03e-bd9b2e1ecabe.html",
+     "angle": "Bref rapport du Toronto Star sur l'extension.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Les Albertains tentent de réduire les risques piétons liés à l'obscurité",
+   "summary": "Après la mort de deux frères, des Albertains travaillent à réduire les risques pour les piétons posés par l'obscurité matinale. De nombreux enfants doivent marcher dans le noir complet pour se rendre à l'école.",
+   "articles": [
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "After brothers’ deaths, Albertans scramble to lessen pedestrian risks posed by morning darkness",
+     "link": "https://calgaryherald.com/news/albertans-lessen-pedestrian-risks-morning-darkness-brothers-deaths/",
+     "angle": "Couvre l'histoire de la mort de deux frères et les efforts pour réduire les risques piétons.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/dark-mornings-121526-4.Ca-copy.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’obscurité matinale prolongée pose des problèmes de sécurité aux abords des écoles",
+     "link": "https://ici.radio-canada.ca/article/info/2307669/obscurite-matin-ecole-heure-alberta",
+     "angle": "Couverture en français axée sur les problèmes de sécurité pour les enfants marchant à l'école dans le noir.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/changement-heure-noirceur-matin-accidents.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Les banques alimentaires du sud de l'Alberta font preuve de créativité",
+   "summary": "Des banques alimentaires du sud de l'Alberta explorent de nouvelles initiatives pour compenser la baisse des dons du public. Avant la période achalandale des Fêtes, des dirigeants de trois banques alimentaires situées en dehors des plus grandes villes de la province ont discuté des tendances et des défis qu'elles affrontent.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Elise Stolte",
+     "title": "Turning bruised tomatoes into free salsa: With public donations down, these Alberta food banks get creative",
+     "link": "https://www.cbc.ca/news/canada/calgary/food-banks-okotoks-airdrie-lethbridge-9.7434591?cmp=rss",
+     "angle": "Présente des entrevues avec des dirigeants de trois banques alimentaires du sud de l'Alberta sur les tendances et les défis.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/7cfa8c65-c4bc-4d4b-9367-674226df43f9,1796158047642/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les banques alimentaires font preuve de créativité",
+     "link": "https://ici.radio-canada.ca/article/info/2307638/banques-alimentaires-baisse-dons-hausse-demande",
+     "angle": "Couverture en français des réponses créatives des banques alimentaires à la baisse des dons.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/services-aide-alimentaire-banque-nord-ontario.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "L'Alberta déclare décembre Mois du patrimoine chrétien en permanence",
+   "summary": "Le gouvernement de l'Alberta a officiellement reconnu décembre comme le Mois du patrimoine chrétien en permanence. La déclaration survient après le backlash vécu par des municipalités de l'Ontario et de la C.-B. au sujet de désignations similaires.",
+   "articles": [
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "none",
+     "title": "Alberta declares December as Christian Heritage Month",
+     "link": "https://reddeeradvocate.com/2026/12/15/alberta-declares-december-as-christian-heritage-month/",
+     "angle": "Comprend la déclaration conjointe de la ministre Tanya Fir et du député Jennifer Johnson.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Alberta declares Christian Heritage Month after backlash faced by Ontario, B.C. municipalities",
+     "link": "https://nationalpost.com/news/canada/alberta/december-christian-heritage-month-alberta/",
+     "angle": "Situe la déclaration dans le contexte du backlash contre des mesures similaires en Ontario et en C.-B.",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/sb1_2897a.ej_306698219.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Des bibliothèques d'Alberta préparent le retrait d'ouvrages",
+   "summary": "En vertu du projet de loi 28, les bibliothèques albertaines doivent restreindre l'accès aux documents contenant des représentations sexuelles explicites pour les moins de 16 ans d'ici le 1er janvier. Plusieurs titres ont déjà été recensés en vue d'être retirés des sections en libre accès à travers la province.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "En Alberta le retrait d’ouvrages se prépare dans les bibliothèques",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/le-cafe-show/segments/rattrapage/2556301/retrait-ouvrages-se-prepare-dans-bibliotheques-albertaines",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/bibliotheque-gouvernement-alberta-fermeture.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les conservationnistes alertent sur le sort du caribou en Alberta",
+   "summary": "Le gouvernement de l'Alberta entame le nouvel avec une grande vente de développement pétrolier et gazier dans l'habitat du caribou, soulevant de sérieuses inquiétudes chez les conservationnistes qui disent que la situation du caribou est critique.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Brittany Ekelund",
+     "title": "‘Far beyond balance’: Conservationists claim caribou in trouble as Alberta opens up habitat to oil and gas development",
+     "link": "https://www.ctvnews.ca/edmonton/article/far-beyond-balance-conservationists-claim-caribou-in-trouble-as-alberta-opens-up-habitat-to-oil-and-gas-development/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/I7KCQ2RJP2O6G2JSHM22PNUQMU.jpg?auth=8b7734b45055f28ff4e741a7bead7b2b24e0ec07b2f041e86e596b731b1d1d95&smart=true&width=800&height=450",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "L'Alberta investit 3 M$ dans des projets manuels gratuits",
+   "summary": "Le gouvernement de l'Alberta investit 3 millions de dollars dans un nouveau plan pour aider les étudiants postsecondaires à économiser sur les manuels scolaires.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Brittany Ekelund",
+     "title": "$3M going toward free textbook projects for post-secondary students: province",
+     "link": "https://www.ctvnews.ca/edmonton/article/3m-going-toward-free-textbook-projects-for-post-secondary-students-province/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/BTHC26GDCFHZFGAOWHQFZAWFG4.jpg?auth=a889ae196b983a1074c39214b23970be6d14cfb0ae937ba589a72597f3a9f13b&smart=true&width=5760&height=3840",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "L'Alberta étend la limitation de vitesse supérieure sur la route 2",
+   "summary": "L'Alberta relève la limitation de vitesse sur une plus grande portion de la route 2.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Brittany Ekelund",
+     "title": "Alberta expands higher speed limit on Hwy. 2",
+     "link": "https://www.ctvnews.ca/edmonton/article/alberta-expands-higher-speed-limit-on-hwy-2/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/WXWRHUZXVRDGFNTIU6NKEKHNIY.jpg?auth=81e83a3bd39758cad51b283689a92bbe7a2f38f72ac5147ee508297d6cb44a57&smart=true&width=5712&height=3213",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Un nouveau mouvement conservateur en Alberta vise l'enregistrement",
+   "summary": "De nouveaux aspirants parti conservateurs émergent en Alberta en vue de l'élection générale d'octobre 2027, avec un nouveau mouvement qui cherche à s'enregistrer à temps.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Hannah Kavanagh",
+     "title": "Meet the new Alberta conservative movement looking to register in time for next year’s election",
+     "link": "https://www.ctvnews.ca/edmonton/article/meet-the-new-alberta-conservative-movement-looking-to-register-in-time-for-next-years-election/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/6LWBPIEC2ZAM7HXJBA7EJHESYU.jpg?auth=746699723135f0616c9de4d359965aa789bc725c148a65401f92322896bee2b2&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Alberta Liberal Party cherche un nouveau chef après la démission de John Roggeveen",
+   "summary": "Le Alberta Liberal Party cherche un nouveau chef après la démission de John Roggeveen.",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Alberta Liberal Party seeks new leader after John Roggeveen resigns",
+     "link": "https://edmontonjournal.com/news/alberta-politics/alberta-liberal-party-seeks-new-leader-after-john-roggeveen-resigns/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/sb1_2897a.ej_.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Smith dit que le système « inique » de péréquation doit changer",
+   "summary": "Smith dit que le système de péréquation est inique et doit être changé.",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Smith says ‘unfair’ equalization system must be changed",
+     "link": "https://nationalpost.com/news/canadian-politics/smith-says-unfair-equalization-system-must-be-changed/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/cps-budget-city-hall-1201dp23.ca_306749067.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Des participants à une enquête sur décès recommandent l'expansion des espaces de santé",
+   "summary": "Des participants à une enquête sur décès portant sur la mort en 2025 d'un père de famille d'Edmonton recommandent au gouvernement et aux autorités de la santé de construire plus d'espace hospitalier et en soins de continuation, d'ajouter immédiatement des places en formation pour professionnels de la santé et de coordonner provincialement le flux de patients à travers le système de santé.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Janet French",
+     "title": "Fatality inquiry participants want judge to recommend provincial expansion of health-care spaces",
+     "link": "https://www.cbc.ca/news/canada/edmonton/prashant-sreekumar-death-fatality-inquiry-recommendations-health-hospital-9.7463185?cmp=rss",
+     "angle": "Détaille les recommandations spécifiques des participants à l'enquête sur décès.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/fde92600-427b-439c-b1e9-758dddbc9db7,1797381063277/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C289%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "The two-year hunt for more Alberta hospital beds using existing space",
+     "link": "https://edmontonjournal.com/news/health/alberta-hospital-bed-shortage/",
+     "angle": "Couvre l'effort de deux ans pour trouver plus de lits d'hôpital en utilisant l'espace existant.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2023/05/edm-gen-misericodia.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "L'Alberta exhortée à réduire les délais d'attente pour les enfants handicapés",
+   "summary": "Selon ceux qui font ce plaidoyer, une prise en charge tardive fait que certains enfants entrent à la maternelle sans être autonomes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’Alberta exhortée à réduire les délais d’attente pour aider les enfants handicapés",
+     "link": "https://ici.radio-canada.ca/article/info/2307595/handicap-enfants-therapie-retards-rapport",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/le-15-18-enfant-handicapee-fauteuil-roulant.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "L'Alberta devrait-elle rendre les pneus d'hiver obligatoires?",
+   "summary": "Mike Bauman, propriétaire de l'atelier automobile Mike the Mechanic à Edmonton, dit que les hivers plus doux retardent certains automobilistes à passer aux pneus d'hiver. Bauman dit qu'il ne se souvient pas d'un hiver aussi chaud en plusieurs années, ce qui a permis aux gens de retarder et de différer l'installation de leurs pneus d'hiver.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Kelsey Patterson",
+     "title": "Should Alberta make winter tires mandatory?",
+     "link": "https://calgary.citynews.ca/2026/12/15/alberta-winter-tires-mandatory/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
