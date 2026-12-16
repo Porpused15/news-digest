@@ -1,0 +1,88 @@
+{
+ "format": 4,
+ "date": "2026-12-16",
+ "edition": "nv",
+ "name": "Nevada",
+ "scanned": 1094,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "Congress drops public land sales commission from Northern Nevada lands bill",
+   "summary": "Lawmakers removed a controversial provision creating a public land sales commission from a sweeping Northern Nevada public lands bill late Monday, leaving the legislation on a tight timeline. Separately, the BLM is looking to sell about 200 acres of public land in the Las Vegas area, where homebuilders and investors have long bought vacant tracts from the agency.",
+   "articles": [
+    {
+     "outlet": "Nevada Independent",
+     "author": "Mini Racker",
+     "title": "As clock ticks on Nevada lands bill, Congress cuts public land sales commission",
+     "link": "https://thenevadaindependent.com/article/as-clock-ticks-on-nevada-lands-bill-congress-cuts-public-land-sales-commission",
+     "angle": "Covers the congressional move to strip the land sales commission from the bill and the deadline pressure it faces.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Las Vegas Review-Journal",
+     "author": "Eli Segall",
+     "title": "BLM looks to sell 200 acres of public land in Las Vegas area",
+     "link": "https://www.reviewjournal.com/business/housing/blm-looks-to-sell-200-acres-of-public-land-in-las-vegas-area-3927404/",
+     "angle": "Details a separate BLM land sale in the Las Vegas area involving roughly 200 acres.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Nevada Health Link enrollment drops as premiums rise; deadline extended",
+   "summary": "Open enrollment for 2027 coverage through Nevada Health Link is down from last year, which administrators attribute to double-digit average premium increases. Sign-ups were already lagging before a national cybersecurity event last week disrupted state-based Affordable Care Act marketplaces in Nevada and eight other states. The open enrollment deadline has been extended to Jan. 31.",
+   "articles": [
+    {
+     "outlet": "Nevada Current",
+     "author": "April Corbin Girnus",
+     "title": "Nevada Health Link 2027 sign-ups dip as premiums rise; open enrollment extended to Jan. 31",
+     "link": "https://nevadacurrent.com/2026/12/15/nevada-health-link-2027-sign-ups-dip-as-premiums-rise-open-enrollment-extended-to-jan-31/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nevadacurrent.com/wp-content/uploads/2025/10/NVHealthLink-1024x570.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Nevada Democrats consider further election reforms after voter ID approval",
+   "summary": "Nevada Democrats are weighing additional election reforms, many aimed at increasing accessibility and transparency, following the recent approval of voter identification requirements.",
+   "articles": [
+    {
+     "outlet": "Nevada Independent",
+     "author": "Isabella Aldrete",
+     "title": "Nevada aprobó la identificación de votantes. Más cambios electorales se proponen para la sesión legislativa.",
+     "link": "https://thenevadaindependent.com/article/nevada-aprobo-la-identificacion-de-votantes-mas-cambios-electorales-se-proponen-para-la-sesion-legislativa",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
