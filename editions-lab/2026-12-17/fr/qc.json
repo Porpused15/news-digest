@@ -1,0 +1,438 @@
+{
+ "format": 4,
+ "date": "2026-12-17",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 1249,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Anne Nguyen nie avoir embelli son CV",
+   "summary": "Radio-Canada a examiné des CV qui indiquent que la ministre de l'Intelligence artificielle et du Numérique du Québec, Anne Nguyen, a inventé des diplômes et des réalisations. L'opposition demande au DGEQ d'enquêter sur son parcours académique, tandis que Nguyen qualifie les allégations de campagne de diffamation et que le Parti Québécois la soutient.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La ministre Anne Nguyen a menti sur ses formations et expériences",
+     "link": "https://ici.radio-canada.ca/article/info/2307760/anne-nguyen-cv-ministre-diplomes",
+     "angle": "Présente les preuves tirées des CV derrière les allégations",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-bilan-de-session-pq-sur-la-photo-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-11-decembre-2026_11122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat066.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "L'opposition demande une enquête sur les qualifications de la ministre Anne Nguyen",
+     "link": "https://www.journaldequebec.com/2026/12/16/le-pcq-demande-une-enquete-sur-les-qualifications-de-la-ministre-nguyen",
+     "angle": "Détaille la demande de l'opposition d'une enquête formelle",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/71bb4060-cd9e-11f1-97a1-753f94c2deec_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=3000&h=2358&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Caroline Plante",
+     "title": "Quebec minister says allegations she embellished her résumé are a smear campaign",
+     "link": "https://www.cbc.ca/news/canada/montreal/anne-nguyen-parti-quebecois-harvard-resume-9.7464704?cmp=rss",
+     "angle": "Traite le démenti de Nguyen face aux allégations",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8044bc37-84c3-42c2-9389-cbb9b1ce36fc,1797458445915/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C4500%2C2531%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Parti Québécois minister Anne Nguyen denies embellishing her resume",
+     "link": "https://montreal.citynews.ca/2026/12/16/clarification-pq-anne-nguyen-qualifications/",
+     "angle": "Comprend la déclaration complète de Nguyen sur les médias sociaux",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "PSPP stands by AI minister Anne Nguyen despite questions about her qualifications",
+     "link": "https://montrealgazette.com/news/provincial-news/pq-anne-nguyen-qualifications-questions/",
+     "angle": "Rapporte le soutien du Parti Québécois à la ministre",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/paule-gauthier_305888355.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Quebec minister says allegations she embellished her resume are a smear campaign",
+     "link": "https://www.thestar.com/news/canada/quebec/quebec-minister-says-allegations-she-embellished-her-resume-are-a-smear-campaign/article_e5e178d8-9772-5ceb-b06a-592055bace54.html",
+     "angle": "La couverture du démenti de la ministre par un autre média",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La Cour ordonne la révision de la cote de sécurité du tireur",
+   "summary": "Le juge Louis Dionne de la Cour supérieure du Québec a ordonné la révision de la cote de sécurité d'Alexandre Bissonnette, disant que le directeur du pénitencier avait trop insisté sur la gravité de son crime et pas assez sur sa capacité d'adaptation. La révision pourrait voir Bissonnette transféré dans un établissement de sécurité moyenne.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le tueur de la mosquée de Québec verra sa cote de sécurité révisée",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18241/tuerie-grande-mosquee-quebec-bissonnette-code-securite",
+     "angle": "Rapporte l'ordre de la cour de recommencer le processus de révision",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alexandre-bissonnette-peine-2.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "La cote de sécurité d'Alexandre Bissonnette devra être revue, tranche la Cour supérieure",
+     "link": "https://www.journaldequebec.com/2026/12/16/la-cote-de-securite-dalexandre-bissonnette-devra-etre-revue-tranche-la-cour-superieure",
+     "angle": "Explique la décision du directeur du pénitencier qui a été renversée",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/3f93d9ec-bc5e-41f4-9fe8-bedf05141412_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1500&h=844&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec City mosque gunman granted security level review",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-city-mosque-gunman-granted-security-level-review-9.7463576?cmp=rss",
+     "angle": "Détaille le raisonnement du juge Dionne sur la cote de sécurité",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/6de30971-549d-4c81-964c-d6c1ad2fdeff,1797427397654/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4288%2C2412%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Joe Lofaro",
+     "title": "Court orders review of security classification for Quebec City mosque shooter",
+     "link": "https://www.ctvnews.ca/montreal/article/court-orders-review-of-security-classification-for-quebec-city-mosque-shooter/",
+     "angle": "Signale le transfert possible en sécurité moyenne",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/I5GLOTPIANAM4ZYIKVPEU2URFY.jpg?auth=58434eeb27884e25ba5a8c6f605589814730a912c58b2b361b81ad8e72de46db&smart=true&width=1020&height=575",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Judge orders security level review for quebec city mosque shooter",
+     "link": "https://www.thestar.com/news/canada/quebec/judge-orders-security-level-review-for-quebec-city-mosque-shooter/article_d6160850-15c3-5782-b866-bf5abc08ea08.html",
+     "angle": "Couverture supplémentaire de l'ordre de la cour",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La commission d'efficacite du Quebec vise 6 G$ en economies",
+   "summary": "Le gouvernement du Parti Québécois a mis en place une commission d'efficacite qui travaille a reduire la bureaucratie, et le ministre charge de la commission doit trouver environ 6 G$ d'economies gouvernementales sur cinq ans.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Inside Quebec's push to make government more efficient — and save billions in the process",
+     "link": "https://www.cbc.ca/player/play/9.7464732?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/6621f35b-0e20-4ef9-ad10-5970e2c6cc36,1797465000231/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Pres de 400 000 Quebecois ont quitte les urgences sans soins",
+   "summary": "Pres de 400 000 Quebecers ont quitte un departement d'urgences avant de recevoir des soins en 2025, soulevant des preoccupations quant aux soins aux patients dans la province, selon une nouvelle etude publiee jeudi.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Robin Della Corte",
+     "title": "Nearly 400,000 Quebecers left ERs without receiving care in 2025",
+     "link": "https://www.ctvnews.ca/montreal/article/nearly-400000-quebecers-left-ers-without-receiving-care-in-2025/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/BCLKNFBADRCP3LACL33LOBKX7U.jpeg?auth=b231405917d37a45100a78c283abe09d8a97eceff333951061f7ccaeae4625f6&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La cour maintient la decision permettant aux juges quebecois",
+   "summary": "Une cour a maintenu une decision permettant aux juges quebecois de porter des symboles religieux, malgre le Bill 21.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21",
+     "link": "https://www.cbc.ca/news/canada/montreal/court-bill-21-ruling-judges-9.7462161?cmp=rss",
+     "angle": "Rapporte la decision de la cour",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a89a8aa2-61c8-4068-8d9d-981c4d3a640d,1797378312808/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Does Bill 21 apply to Quebec judges? Sort of",
+     "link": "https://montrealgazette.com/news/provincial-news/quebec-bill-21-judges-secularism-ruling-judicial-council/",
+     "angle": "Explore la facon dont le Bill 21 s'applique aux juges",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1217-bill-21.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Google demande au regulateur quebecois de rejeter la hausse tarifaire",
+   "summary": "Google a demande au regulateur energique du Quebec de rejeter une hausse tarifaire proposee qui doublerait effective ment ce que les centres de donnees paient en tant que gros clients en electricite.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Marieke Glorieux-Stryckman",
+     "title": "Google asks Quebec regulator to reject data centre electricity rate hike",
+     "link": "https://www.theglobeandmail.com/business/article-google-asks-quebec-regulator-to-reject-data-centre-electricity-rate/",
+     "angle": "Detaille l'impact du tarif propose",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/H74PPSDHQRHJZCH6NVV374WJI4.jpg?auth=4dbdf06a5a796bd4773582e6b71a606ce8742ab8500ad7ca032227b3b2684e81&smart=true&width=4369&height=2745",
+     "image_credit": "Paul Chiasson"
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Google urges quebec s energy regulator to reject proposed data centre rate hike",
+     "link": "https://www.thestar.com/business/google-urges-quebec-s-energy-regulator-to-reject-proposed-data-centre-rate-hike/article_c8286d3f-16b7-5204-8203-8effe3388615.html",
+     "angle": "Couverture supplementaire de la demande de Google",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Des avocats ont presse les Premieres Nations d'agir rapidement",
+   "summary": "Des avocats du cabinet d'avocats Cain Lamarre ont rencontre des representants de certaines Premieres Nations il y a environ un an pour discuter d'un projet de gazoduc propose, les pressant d'agir rapidement en raison d'un risque majeur lie au projet.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Lawyers urged First Nations to ‘act fast’ on LNG because of major project ‘risk’",
+     "link": "https://www.ctvnews.ca/montreal/article/lawyers-urged-first-nations-to-act-fast-on-lng-because-of-major-project-risk/",
+     "angle": "Traite la rencontre et l'urgence exprimee",
+     "also_in": [
+      "Global News"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/MGJP22DFKESONO6L4VJLZPW43I.jpg?auth=59689e6869d0a97aaecfbb5bbc5cdb6a81082441807ead67a2f420b9c5c30e21&smart=true&width=1400&height=933",
+     "image_credit": "DARRYL DYCK"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Marieke Glorieux-Stryckman",
+     "title": "Lawyers urged Quebec First Nations to ‘act fast’ on LNG because of major project ‘risk’",
+     "link": "https://www.theglobeandmail.com/business/article-lawyers-quebec-first-nations-lng-major-project-risk/",
+     "angle": "Identifie le cabinet d'avocats impliqué",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/DLAAAOIFAJEUPN2H3TTJKY6GOY.jpg?auth=9dff6bb5ada060fedd0f581a8de473dd78cb556fca2d5c3322e6bdcf36e2b100&smart=true&width=6500&height=4333",
+     "image_credit": "DARRYL DYCK"
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Une experte appelle à la prudence face au portrait de la violence à l'école",
+   "summary": "Québec a rendu public un portrait détaillé des incidents de violence recensés dans les écoles québécoises. Une experte estime que ce portrait doit être manipulé avec prudence.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le portrait de la violence à l’école doit être manipulé avec prudence, selon une experte",
+     "link": "https://ici.radio-canada.ca/article/info/2307938/violence-ecole-portrait-ministere-experte",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/violence-ecole-augmentation-nouvelle-ecosse.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Des organismes rejettent les logements abordables intermédiaires",
+   "summary": "Des organismes qualifient d'« aberration » le type d'appartement appelé logement abordable intermédiaire, qui peut être loué à 150 % du prix du loyer médian.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "« Une aberration » : des organismes ne veulent plus de logements abordables intermédiaires",
+     "link": "https://ici.radio-canada.ca/article/info/2307812/logement-crise-intermediaire-abordable-sociaux",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/images-generiques-de-logements-a-louer-a-montreal-crise-logement-itinerance-a-louer-logement-vides-etc-sur-la-photo-photo-prise-a-montreal-quebec-le-26-juin-2026-20260626-photo-ivanoh-demersradi-15214.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La population anglophone croît deux fois plus vite que la francophone au Québec",
+   "summary": "La population anglophone a augmenté plus rapidement que la population francophone au Québec entre 2001 et 2021, selon les données rapportées.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "La population anglophone croît deux fois plus rapidement que la population francophone au Québec",
+     "link": "https://www.journaldequebec.com/2026/12/16/la-population-anglophone-croit-deux-fois-plus-rapidement-que-la-population-francophone-au-quebec",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/ed872397-7c3c-4d89-845d-52b7bd351d95/crowd-of-people-on-the-street_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=4000&h=2756&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Alto assure que le tracé du TGV réduit les expropriations à Mirabel",
+   "summary": "Alto assure que la grande courbe de son tracé dans la région de Mirabel vise justement à éviter au maximum d'empiéter sur des terres agricoles.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Le tracé du TGV contient des courbes pour réduire les expropriations, soutient Alto",
+     "link": "https://www.journaldequebec.com/2026/12/16/le-trace-du-tgv-contient-des-courbes-pour-minimiser-les-expropriations-soutient-alto",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/518994_299061af50452c-634b-4031-8751-91370c945945_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=5000&h=2220&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Lawrence David abandonne sa poursuite contre Droits collectifs Québec",
+   "summary": "Lawrence David abandonne sa poursuite lancée contre Droits collectifs Québec devant la Cour d'appel du Québec.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Serment au roi: Lawrence David abandonne sa poursuite contre Droits collectifs Québec",
+     "link": "https://www.journaldequebec.com/2026/12/16/serment-au-roi--lawrence-david-abandonne-sa-poursuite-contre-droits-collectifs-quebec",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/420345_295285a811deae-1c9b-4897-99e1-74060459efca_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=3818&h=2008&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Les travailleurs de Bombardier au Quebec acceptent une convention collective",
+   "summary": "Les travailleurs de Bombardier au Quebec ont accepte une nouvelle convention collective de cinq ans apres avoir rejete deux ententes prealables.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Bombardier workers in Quebec accept five-year collective agreement",
+     "link": "https://www.ctvnews.ca/montreal/article/bombardier-workers-in-quebec-accept-five-year-collective-agreement/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KCIBIERG4XN3NGKFQ4I4PRFHBY.jpg?auth=69c7197179528515e900770dfd74714df358b5a5d0384e6ad02293b5f34c943e&smart=true&width=1400&height=879",
+     "image_credit": "Christinne Muschi"
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Les Quebecois veulent que le PQ et les Liberaux collaborent",
+   "summary": "Un nouveau sondage suggere que les Quebecois veulent que le Parti Québécois et le Parti liberal travaillent ensemble.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebecers want PQ, Liberals to work together, new poll suggests",
+     "link": "https://montrealgazette.com/news/provincial-news/provincial-politics/parti-quebecois-liberals-tied-poll/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/paule-gauthier_306579795.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le baptême politique « impressionnant » du député Michel Langevin",
+   "summary": "Sur les 127 députés élus le 5 octobre dernier à l'Assemblée nationale du Québec, un nombre record de 99 ont fait leur première entrée au Salon bleu. Michel Langevin, ancien animateur de radio devenu député du Parti libéral du Québec dans Chapleau, discute de cet apprentissage accéléré.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le baptême politique « impressionnant » du député Michel Langevin",
+     "link": "https://ici.radio-canada.ca/videos/1-10837711/bapteme-politique-impressionnant-depute-michel-langevin",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-assermentations-plq-sur-la-photo-michel-langevin-le-19-octobre-2026_19102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat081.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Québec repousse l'échéance pour atteindre 400 lieux de consignation",
+   "summary": "L'organisme aura quatre mois de plus, soit jusqu'au 15 juillet, pour compléter son réseau de 400 lieux de retour.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Consignaction : Québec repousse l’échéance pour atteindre 400 lieux de retour",
+     "link": "https://ici.radio-canada.ca/article/info/2307944/consignaction-report-reseau-lieux-retour",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/consignaction-retour-consigne-recuperatrices.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le DGEQ invite les élus à agir maintenant pour changer les critères de redécoupage",
+   "summary": "Le DGEQ invite les élus à agir maintenant s'ils veulent changer les critères de redécoupage. L'organisme rappelle que les prochaines élections seront suivies d'un autre cycle de révision de la carte électorale.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Redécoupage : le DGEQ invite les élus à agir maintenant s’ils veulent changer les critères",
+     "link": "https://ici.radio-canada.ca/article/info/2307797/carte-electorale-quebec-criteres-cre",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jean-francois-blanchet-dgeq-34448.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

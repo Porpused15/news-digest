@@ -1,0 +1,845 @@
+{
+ "format": 4,
+ "date": "2026-12-17",
+ "edition": "international",
+ "name": "International",
+ "scanned": 1249,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le Sommet du G20 se termine sur des réalignements commerciaux et de l'incertitude",
+   "summary": "Les dirigeants du monde se sont réunis au Sommet du G20 organisé par le président américain Donald Trump en Floride, où le Mexique, le Brésil et le Canada ont resserré leurs liens sans Washington, tandis que les dirigeants occidentaux ont fait pression sur la Russie au sujet de sa guerre en Ukraine. La présidente mexicaine Claudia Sheinbaum a dit que l'entente conclue avec le Brésil et le Canada ne remplacerait pas les liens commerciaux étroits du Mexique avec les États-Unis et que le Mexique continuerait de plaider en faveur d'une entente intérimaire avec Washington. Le ministre du Commerce Canada-États-Unis Dominic LeBlanc a dit que les États-Unis doivent faire un « travail interne » avant qu'une entente commerciale intérimaire puisse être conclue.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Reuters Staff",
+     "title": "G20 leaders diverge from Trump as U.S. and China discuss trade",
+     "link": "https://www.ctvnews.ca/world/trumps-tariffs/article/g20-leaders-diverge-from-trump-as-us-and-china-discuss-trade/",
+     "angle": "Aperçu général du Sommet, y compris les réalignements commerciaux et la pression sur la Russie au sujet de l'Ukraine.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JMXDW2Y36B3CIEGIZCF4CP2I5M.jpg?auth=db9c04defd0c906f4bb2b9549b09e674871cf5fdd231d9627fd23e9e860e060e&smart=true&width=1400&height=933",
+     "image_credit": "Julia Demaree Nikhinson"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "6 choses à retenir sur le Sommet du G20 au domaine de Trump",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18248/sommet-g20-faits-saillants",
+     "angle": "Points saillants du Sommet en français.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/trump-g20-sommeil.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Mexico will continue pushing for trade deal with US after boosting ties with Brazil and Canada",
+     "link": "https://toronto.citynews.ca/2026/12/16/mexico-will-continue-pushing-for-trade-deal-with-us-after-boosting-ties-with-brazil-and-canada/",
+     "angle": "La position du Mexique sur la nouvelle entente commerciale et la poursuite de ses pressions en vue d'une entente avec les États-Unis.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "Mexico will continue pushing for trade deal with U.S. after boosting ties with Brazil and Canada",
+     "link": "https://www.ctvnews.ca/world/trumps-tariffs/article/mexico-will-continue-pushing-for-trade-deal-with-us-after-boosting-ties-with-brazil-and-canada/",
+     "angle": "Bref reportage de l'AP sur les commentaires de Sheinbaum au sujet des relations commerciales entre le Mexique et les États-Unis.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JBAOUK5TKEM6WN44NG42YB22G4.jpg?auth=1214bc4bafea5858406de0a374797697fb736c4519dde79058d20c9b3990f129&smart=true&width=1400&height=933",
+     "image_credit": "Oli Scarff"
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Emma Godmere",
+     "title": "U.S. has 'internal work' to do before interim trade deal can be reached, minister says",
+     "link": "https://www.cbc.ca/news/politics/leblanc-trade-deal-work-miami-9.7464083?cmp=rss",
+     "angle": "L'entrevue de LeBlanc à l'émission The Current de la CBC sur ce que les États-Unis doivent faire avant une entente commerciale.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0db67704-170e-45da-bd8f-b198c19f2e92,1797463232533/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C169%2C4208%2C2367%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Windsor Star",
+     "author": "",
+     "title": "Auto industry braces for potential doubling of U.S. tariffs",
+     "link": "https://windsorstar.com/news/development/auto-industry-braces-for-potential-doubling-of-u-s-tariffs/",
+     "angle": "Les inquiétudes de l'industrie automobile au sujet d'un possible doublement des tarifs douaniers américains.",
+     "also_in": [],
+     "image": "https://windsorstar.com/wp-content/uploads/sites/10/2026/12/bordertrade1.wn_306821128.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Quatre États américains poursuivent de grandes entreprises d'IA pour risques",
+   "summary": "Une coalition de procureurs généraux d'États américains a intenté mercredi une poursuite contre OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba et DeepSeek, les accusant de travailler sciemment à des systèmes d'IA à haut risque dangereux. La poursuite prétend que les systèmes d'IA présentent des risques inacceptables pour les enfants et la sécurité publique et demande à un tribunal d'exiger des mesures de sécurité supplémentaires avant la diffusion de nouveaux modèles d'IA.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Jeff Horwitz",
+     "title": "Four U.S. states sue American, Chinese AI giants, seek order to block new systems without oversight",
+     "link": "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/",
+     "angle": "Détails sur les risques précis invoqués par les États et la liste complète des entreprises nommées.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/AEQP74TPSNGXREXOM5UQD7B4QE.JPG?auth=b1e90a9a7e699b6104f1bf92a6b5db01765ace26a08e5a8ac2e85433f6e76773&smart=true&width=5959&height=3972",
+     "image_credit": "Jeff Chiu"
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "4 U.S. states accuse AI giants of courting 'catastrophe' in new lawsuit",
+     "link": "https://www.cbc.ca/news/world/us-states-sue-ai-9.7463647?cmp=rss",
+     "angle": "Focus sur l'ordonnance judiciaire que les États seeking pour imposer des mesures de sécurité supplémentaires.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/bba3e999-d532-4944-ac42-cd1dca511f35,1797429852614/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C362%2C6048%2C3402%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Modèles «hors de contrôle»: des États américains lancent une poursuite en justice contre des entreprises d’IA",
+     "link": "https://www.journaldequebec.com/2026/12/16/modeles-hors-de-controle-des-etats-americains-lancent-une-poursuite-en-justice-contre-des-entreprises-dia",
+     "angle": "Couverture en français de la poursuite contre les entreprises d'IA.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/68764716_mosaiquebea04cbe-c76e-4403-83ab-76cb7d5b5d18_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1200&h=840&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Trump met son veto à un projet de loi sur les documents Epstein",
+   "summary": "Le président américain Donald Trump a mis son veto à un projet de loi qui aurait forcé son administration à divulguer davantage de documents liés au délinquant sexuel Jeffrey Epstein. Le projet de loi pourrait néanmoins devenir une loi si le Congrès vote pour lever le veto.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "AFP Staff",
+     "title": "Trump faces Epstein files dilemma as deadline looms",
+     "link": "https://www.ctvnews.ca/world/article/trump-faces-epstein-files-dilemma-as-deadline-looms/",
+     "angle": "Contexte sur le dilemme politique que Trump a affronté avant la date limite du veto.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/XIKHTHZWVJDXZBGI6INIEW37IQ.jpg?auth=097f6e47d42367708c2f71c5968405a278cdb40554e595fffd39a93b5d8792a3&smart=true&width=4818&height=3212",
+     "image_credit": "Mariam Zuhaib"
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Trump vetoes Epstein files bill minutes before deadline",
+     "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+     "angle": "Reportage sur le veto lui-même et la voie que le Congrès peut emprunter pour le lever.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Trump met son veto à une loi pour la transparence dans l’affaire Epstein",
+     "link": "https://ici.radio-canada.ca/article/info/2307990/trump-veto-loi-epstein",
+     "angle": "Couverture en français du veto et de ce que le projet de loi exigeait.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trump-maison-blanche-96385.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Singapour ouvrira un haut-commissariat à Ottawa lors de la visite du",
+   "summary": "Le premier ministre singapourien Lawrence Wong a effectué une visite officielle à Ottawa, la première par un premier ministre singapourien depuis 1995, dans le cadre des efforts du Canada pour approfondir ses liens dans la région de l'Indo-Pacifique. Singapour ouvrira un bureau de haut-commissariat à Ottawa, et Wong a tenu une conversation publique de type « fireside chat » avec le premier ministre Mark Carney.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Dylan Robertson and Catherine Morrison",
+     "title": "Singapore to open high commission in Ottawa as Carney works to deepen Indo-Pacific ties",
+     "link": "https://www.theglobeandmail.com/canada/article-singapore-pm-visit-to-canada/",
+     "angle": "Reportage du Globe and Mail sur l'ouverture du haut-commissariat et la stratégie plus large pour l'Indo-Pacifique.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/N3LT6U35VVCDJHRQMUGHBIQY3Q.jpg?auth=ab1d94bbd34cb94d0dc4d47827e9926ed3320a186de7cdb8eb7ad0af26a92709&smart=true&width=7954&height=5064",
+     "image_credit": "The Canadian Press"
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Carney to meet Singapore’s PM as Canada seeks closer trade ties",
+     "link": "https://globalnews.ca/news/12194559/singapore-pm-visit-canada/",
+     "angle": "Couverture de Global News des dimensions commerciales de la visite.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/66ff9be07407de13bf1e5f6d55ac529c3373a16d941a27278aee94cda6b42531_fa3163.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Dylan Robertson and Catherine Morrison, The Canadian Press",
+     "title": "Singapore to open high commission in Ottawa, says country's prime minister",
+     "link": "https://www.guelphtoday.com/national-news/singapore-to-open-high-commission-in-ottawa-says-countrys-prime-minister-13136521",
+     "angle": "Reportage de la Canadian Press axé sur l'annonce du haut-commissariat.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CTV News",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/20ae8dc2e6e4ee704345d007c3a2be413189eb7cc12beb69f469c57d14213109.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Dylan Robertson, The Canadian Press",
+     "title": "Singapore's PM to host 'fireside chat' with Carney today during official visit",
+     "link": "https://www.guelphtoday.com/national-news/singapores-pm-to-host-fireside-chat-with-carney-today-during-official-visit-13141571",
+     "angle": "Détails sur la conversation publique entre Wong et Carney.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star",
+      "Winnipeg Free Press",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/65d7dee46161ce0bf783f20f479237a064abff75d6a78ea3616eaa9c45156f14.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Singapour ouvrira un haut-commissariat à Ottawa",
+     "link": "https://ici.radio-canada.ca/article/info/2307964/singapour-haut-commissariat-canada-ottawa",
+     "angle": "Couverture en français notant qu'il s'agit de la première visite officielle d'un premier ministre singapourien depuis 1995.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/carney-singapour-lawrence-wong.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Singapore s prime minister expected to talk trade during visit to canada",
+     "link": "https://www.thestar.com/news/canada/singapore-s-prime-minister-expected-to-talk-trade-during-visit-to-canada/article_e5d7ce78-f17a-5234-a8c7-d372e9c6995b.html",
+     "angle": "Reportage du Toronto Star sur les discussions commerciales attendues pendant la visite.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Conseil de sécurité de l'ONU échoue pour la 11e fois à choisir le",
+   "summary": "Le Conseil de sécurité de l'ONU a échoué pour la 11e fois mercredi à s'entendre sur un candidat pour succéder à António Guterres, dont le mandat se termine le 31 décembre. Tous les candidats en tête ont été vetoés par au moins un membre permanent, et Guterres a dit qu'un secrétaire général intérimaire est « très probable ».",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "With time running out, UN fails to agree on a successor to Guterres for the 11th time",
+     "link": "https://www.ctvnews.ca/world/article/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time/",
+     "angle": "Reportage sur le 11e vote infructueux et la pression du temps.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/6PO5GPSOOVN4VB53RSBKJGNMKU.jpg?auth=0ea2c85c2fa2cb8ee341e675f5f49db37d51582c89c7e27465118e213f981ab2&smart=true&width=1400&height=1011",
+     "image_credit": "Shelby Lum"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Geoffrey York",
+     "title": "UN could opt for temporary caretaker leader after latest deadlocked vote",
+     "link": "https://www.theglobeandmail.com/world/article-united-nations-temporary-caretaker-leader-deadlock/",
+     "angle": "Analyse des raisons pour lesquelles le vote est bloqué et de l'option intérimaire.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/5WCYOCZN3JCWRJAODSHGCOPX6Q.jpg?auth=9116ed70c97c2c962ab86116fc157bdba8c48ec21643d04da9bfed2abda1bdf6&smart=true&width=7776&height=5187",
+     "image_credit": "CHARLY TRIBALLEAU"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’ONU peine à choisir son prochain chef, voici pourquoi",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18252/conseil-securite-secretaire-general-election",
+     "angle": "Explication en français de pourquoi le Conseil ne parvient pas à se décider parmi les huit candidats.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/onu-assemblee-generale-90531.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Antonio Guterres juge « très probable » un secrétaire général intérimaire à l’ONU",
+     "link": "https://ici.radio-canada.ca/article/info/2307884/election-chef-onu-guterres-interim",
+     "angle": "L'évaluation de Guterres lui-même selon laquelle un dirigeant intérimaire est très probable.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/antonio-guterres-95394.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le secrétaire au Commerce Lutnick comparaîtra devant le Sénat au sujet des",
+   "summary": "Le secrétaire au Commerce des États-Unis Howard Lutnick doit comparaître devant un comité du Sénat jeudi pour déterminer si l'inaction de son ministère a permis à la Chine d'accéder aux puces de pointe de Nvidia utilisées pour alimenter l'intelligence artificielle. Lutnick a insisté pour dire que son ministère n'a pas permis que des puces avancées parviennent en Chine.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Mike Crawley",
+     "title": "Why Howard Lutnick's testimony to Congress about Nvidia will be worth watching",
+     "link": "https://www.cbc.ca/news/world/howard-lutnick-senate-hearing-nvidia-chips-export-controls-9.7460987?cmp=rss",
+     "angle": "Contexte sur l'importance de l'audience et sur son contenu.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/9e1cbb0a-a7be-4351-9079-ace0f16a3fb2,1797442361231/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C92%2C8060%2C4533%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Adrian Morrow",
+     "title": "Howard Lutnick, Trump’s trade enforcer, faces U.S. Senate scrutiny over Nvidia",
+     "link": "https://www.theglobeandmail.com/world/us-politics/article-lutnicks-senate-hearing-should-shed-light-on-his-role-in-the-nvidia/",
+     "angle": "Reportage du Globe and Mail sur la position de Lutnick et sur l'examen critique qu'il subit.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/VARFDZO3GBAJTM5T7ADATQ6E6U.JPG?auth=38deec9d105d59314e104f27b9bf8bd2cbd0f5c5728ce7748e78da88f36296e8&smart=true&width=4579&height=3053",
+     "image_credit": "Julia Demaree Nikhinson"
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+     "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+     "angle": "Les principales questions que les sénateurs s'attendent à poser à Lutnick.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La Cour suprême américaine entendra l'appel de Trump contre le verdict de",
+   "summary": "La Cour suprême des États-Unis a dit mercredi qu'elle entendra l'appel d'un verdict de diffamation de 83 millions $ US obtenu par l'écrivaine E. Jean Carroll après qu'elle a accusé le président Donald Trump de l'avoir agressée sexuellement dans les années 1990. Trump avait contesté le verdict rendu en 2024.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "U.S. Supreme Court will hear appeal of US$83-million verdict won by writer E. Jean Carroll against Trump",
+     "link": "https://www.ctvnews.ca/world/article/us-supreme-court-will-hear-appeal-of-us83-million-verdict-won-by-writer-e-jean-carroll-against-trump/",
+     "angle": "Reportage de l'AP sur la décision de la Cour suprême d'accepter l'affaire.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/22U7GPIB7WDDXRB37YW5E4EC6Q.jpg?auth=bb0f88b7ea85da04da95149cf7cbe9acf1c1b81ffb17d027282abf5587599efa&smart=true&width=1400&height=933",
+     "image_credit": "Eduardo Munoz Alvarez"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Andrew Chung",
+     "title": "U.S. Supreme Court to hear Trump’s bid to throw out E. Jean Carroll defamation verdict",
+     "link": "https://www.theglobeandmail.com/world/article-us-supreme-court-trump-bid-e-jean-carroll-defamation-case/",
+     "angle": "Contexte sur l'affaire, y compris l'extrait des mémoires de Carroll en 2019 qui a déclenché la poursuite.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/HTLB5UPWJFCU3KJJ7HJQQKORXI.jpg?auth=21c148b55b960009e30256af27bc7d4e270d34a66e2e4a1d78ce5e56fc575c96&smart=true&width=4492&height=2995",
+     "image_credit": "LEONARDO MUNOZ"
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Verdict de 83 M$ en faveur d’E. Jean Carroll: la Cour suprême accepte d’examiner l’appel de Trump",
+     "link": "https://www.journaldequebec.com/2026/12/16/verdict-de-83-m-en-faveur-de-jean-carroll-la-cour-supreme-accepte-dexaminer-lappel-de-trump",
+     "angle": "Couverture en français de l'acceptation par la Cour suprême de l'appel de Trump.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/92e388c0-f8f3-11ed-92dc-d1660cdba495_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1200&h=900&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+     "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+     "angle": "Reportage de la BBC notant le montant du verdict original de 2024.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Un échange de prisonniers entre la Russie et l'Ukraine est amorcé",
+   "summary": "Une opération d'échange de prisonniers entre la Russie et l'Ukraine a débuté mardi, avec pour objectif de rapatrier 3 400 soldats. Mercredi matin, 500 prisonniers avaient déjà été échangés. Steve Witkoff et Jared Kushner ont tenu des réunions à huis clos avec les délégations des deux camps.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Prisonniers ukrainiens : « Leur état est effroyable »",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2557301/russie-annonce-avoir-echange-500-prisonniers-guerre-chaque-camp",
+     "angle": "L'état effroyable des prisonniers et l'ampleur de l'opération, avec les chiffres des échanges déjà réalisés.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/echange-prisonnier-guerre-ukraine-russie.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Kiev et Moscou procèdent à la deuxième phase d’un important échange de prisonniers",
+     "link": "https://ici.radio-canada.ca/article/info/2307745/ukraine-russie-echange-prisonniers-phase-deux",
+     "angle": "Le rôle de Steve Witkoff et Jared Kushner et la deuxième phase de l'échange.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prisonnier-guerre-ukrainien-soldat-liberation.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Un tir d'artillerie israélien tue au moins quatre Casques bleus de l'ONU en",
+   "summary": "Un tir d'artillerie israélien a visé une installation de l'ONU en Syrie, tuant au moins quatre Casques bleus. Le nouveau premier ministre israélien, Gadi Eisenkot, a ordonné une enquête, et l'armée israélienne a dit que l'incident serait examiné en profondeur.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Yomna Ehab and Ahmed Tolba",
+     "title": "Israeli artillery fire hits UN facility in Syria, killing at least four peacekeepers",
+     "link": "https://www.theglobeandmail.com/world/article-israeli-un-syria-peacekeepers-eisenkot/",
+     "angle": "Détails sur l'incident et ses implications politiques pour le nouveau premier ministre israélien.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/CPQUGZSGHJGDXE6KF7CI6WKI3Y.jpg?auth=a50b0e82089ba98f1839ac89072cb67d79f01ea69991519341e858569ea3ad24&smart=true&width=5204&height=3469",
+     "image_credit": "Rami Shlush"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Frappe israélienne en Syrie : quatre Casques bleus tués « par erreur »",
+     "link": "https://ici.radio-canada.ca/article/info/2307755/israel-tir-accident-poste-onu-syrie",
+     "angle": "Reportage en français sur la déclaration de l'armée israélienne au sujet de l'enquête.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/poste-onu-casque-bleus-golan-syrie-israel.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Google paiera un milliard $ US dans un règlement avec la FTC au sujet de",
+   "summary": "Google paiera un règlement de 1 milliard $ US avec la Federal Trade Commission des États-Unis à la suite d'allégations selon lesquelles ses fonctions d'IA étaient conçues pour rendre les enfants et les adolescents accrocs. L'entreprise sera tenue de permettre aux parents et aux écoles de passer à un mode de recherche web avec moins de fonctions d'IA.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Jody Godoy",
+     "title": "Google to pay US$1-billion, let schools opt out of AI mode under FTC settlement",
+     "link": "https://www.theglobeandmail.com/business/technology/article-google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-ftc-settlement/",
+     "angle": "Détails sur les conditions du règlement et le mécanisme de retrait pour les écoles.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/TRXZ5OU2DZC3RIBMRCAJJPEXAU.jpg?auth=113828b20933b97c94070ba3eca9019f296dba846461365ec56b3d96bfcbe764&smart=true&width=8451&height=5625",
+     "image_credit": "Scott Olson"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Google solde pour un milliard de dollars des poursuites liées à son IA pour les jeunes",
+     "link": "https://ici.radio-canada.ca/article/info/2307947/google-solde-1-milliard-poursuites-ia-pour-jeunes",
+     "angle": "Couverture en français du règlement et de l'option de recherche avec moins d'IA.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gemini-bard-google-ia-48277.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Les discussions Trump-Xi se terminent sans résolution des enjeux commerciaux",
+   "summary": "Les rencontres entre le président américain Donald Trump et le dirigeant chinois Xi Jinping se sont terminées sans résoudre les différends sur les tarifs douaniers, les minéraux de terres rares et les puces d'IA, laissant les commerçants et les investisseurs face à une incertitude persistante à l'aube de 2027.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Trump-Xi talks end with tariffs, rare earths and chips unresolved",
+     "link": "https://www.theglobeandmail.com/world/video-trump-xi-talks-end-with-tariffs-rare-earths-and-chips-unresolved/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-16-2026%2Ft_dd56c3cf81424bd3b4d65a2a1cc7f78c_name_file_1920x1080_5400_v4_.jpg?auth=800c1ec60e27c10169c16fd6037324add3727d4fae7b41ed5294f7b9d6951353&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Des juges américains découvrent un modèle de tromperie chez les agents de",
+   "summary": "Des juges fédéraux américains découvrent un modèle de tromperie par des agents chargés de l'application de la loi sur l'immigration et leurs superviseurs, qui ont utilisé de faux témoignages et des dossiers fabriqués pour tenter de justifier des arrestations illégales, des recours à la force, des violations d'ordonnances judiciaires et des conditions de détention troublantes.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "False testimony, fabricated records: U.S. judges call out ICE for pattern of deception",
+     "link": "https://www.ctvnews.ca/world/article/false-testimony-fabricated-records-us-judges-call-out-ice-for-pattern-of-deception/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/HF2GVKUJTHKSQNZRPWQLKNIVSM.jpg?auth=92fb9f0d129540e0e281e92a76cf57dea65ecbe11d9f87c340ae5e33ed1e4e2d&smart=true&width=1400&height=933",
+     "image_credit": "Ashlee Rezin"
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des cyberattaques visent les supermarchés et des agences gouvernementales",
+   "summary": "Des pirates informatiques ont augmenté la température de réfrigérateurs dans des supermarchés d'Europe cet automne, Plaçant l'industrie en état d'alerte. Au département de la Justice des États-Unis, une vague d'attaques alimentées par l'IA a exploité des failles de systèmes Microsoft dans plusieurs agences gouvernementales, selon Forbes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les supermarchés en état d’alerte face aux cyberattaques",
+     "link": "https://ici.radio-canada.ca/article/info/2307570/supermarches-alerte-cyberattaques-refrigerateurs",
+     "angle": "L'attaque contre les supermarchés européens et la manipulation des systèmes de réfrigération.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/comptoir-viandes-epicerie-refrigerateur.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "U.S. Justice Department targeted by AI-powered cyberattacks, Forbes reports",
+     "link": "https://www.theglobeandmail.com/world/article-us-justice-department-targeted-by-ai-powered-cyberattacks-forbes/",
+     "angle": "Les cyberattaques contre le département de la Justice américain et les failles Microsoft exploitées.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/ARTECGWFMVDJTBN5G5IXNSVP3U.jpg?auth=907e90b4bce821be75c699e15d57cfd249463cd72a92253e1766790d76bf760d&smart=true&width=4500&height=2817",
+     "image_credit": "Jose Luis Magana"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le premier ministre israélien promet une répression alors que les protestations",
+   "summary": "Le premier ministre israélien Gadi Eisenkot a promis une répression alors que les protestations antigouvernementales sont devenues violentes. L'ancien premier ministre Benjamin Netanyahu avait appelé aux protestations contre le nouveau gouvernement israélien et son recours au soutien de partis menés par les Arabes au parlement.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Maayan Lubell",
+     "title": "Israeli PM Eisenkot vows crackdown as anti-government protests turn violent",
+     "link": "https://www.theglobeandmail.com/world/article-israel-anti-government-protests-eisenkot/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/TS4Y6OKTDJAVBJX45WCR54326Q.JPG?auth=6bcab19701ed56133f11dda9fa7b43ce01aa1104efcba4cdb358a65c0f9aa4d1&smart=true&width=1600&height=1143",
+     "image_credit": "Shir Torem"
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Le Royaume-Uni fera payer chaque foyer pour financer la BBC",
+   "summary": "Le gouvernement du Royaume-Uni a dit mercredi qu'il modifiera la façon dont la BBC est financée, passant à un paiement exigé de chaque foyer plutôt que seulement de ceux possédant un téléviseur. Le changement vise à apporter une stabilité financière au radiodiffuseur public en pleine tourmente dans l'industrie des médias.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "The U.K. plans to charge every household to fund the BBC",
+     "link": "https://www.ctvnews.ca/world/article/the-uk-plans-to-charge-every-household-to-fund-the-bbc/",
+     "angle": "Reportage de l'AP sur le changement de financement et sa justification.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/BO4XNBQSAIYOAWTC3W3VOQQSFQ.jpg?auth=57838fd58f42cf43e097386f33ec6e2a64c19ce3222ae6542d7f784ffe5adbdd&smart=true&width=1400&height=933",
+     "image_credit": "Kin Cheung"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Royaume-Uni prévoit faire payer chaque foyer pour financer la BBC",
+     "link": "https://ici.radio-canada.ca/article/info/2307805/royaume-uni-redevance-financement-bbc",
+     "angle": "Couverture en français expliquant le passage du modèle actuel de redevance télévisuelle.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bbc-londres.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Pentagon veut exclure le Canada des exercices de guerre",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "The Pentagon wants to exclude Canada from war games. Is it self-harm or leverage?",
+     "link": "https://nationalpost.com/news/the-pentagon-wants-to-exclude-canada-from-war-games-is-it-self-harm-or-leverage/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/2309421007_306809926.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Meta lancera des contrôles de sécurité pour les adolescents sur Instagram et Facebook",
+   "summary": "Meta met en œuvre de nouveaux contrôles de sécurité pour les adolescents sur Instagram et Facebook aux États-Unis, à la suite d'une entente conclue en août avec plusieurs États pour régler des allégations selon lesquelles les plateformes étaient conçues pour rendre les enfants et les adolescents accrocs.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Meta launching teen safety controls for Instagram, Facebook in U.S.",
+     "link": "https://www.theglobeandmail.com/business/article-meta-launching-teen-safety-controls-for-instagram-facebook-in-us/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/Z7ETWNAGBJDGZIBP2YDL2GGPSQ.jpg?auth=72a38d210b84e180899044397cb24cab5d9fce9c3f62c70373fdf611340e5ba8&smart=true&width=5294&height=3529",
+     "image_credit": "DAVID GRAY"
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Cuba gracie plus de 700 prisonniers, dont des détenus politiques",
+   "summary": "Le gouvernement cubain a annoncé un pardon présidentiel pour 709 prisonniers, dont plus d'une douzaine de détenus politiques, selon un groupe de défense des droits basé aux États-Unis.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "AFP Staff",
+     "title": "Cuba pardons over 700 prisoners, including political detainees",
+     "link": "https://www.ctvnews.ca/world/article/cuba-pardons-over-700-prisoners-including-political-detainees/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/SBF7OUCIJRGHPG2LIFLKWLCSM4.jpg?auth=a29c97c0caf294ef22cec384b0b1b7dc6d91869fc78b1b24a8b56f1c411cbaa0&smart=true&width=6000&height=4000",
+     "image_credit": "Rebecca Blackwell"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Des sénateurs philippins déclarent la vice-présidente Sara Duterte coupable d'enrichissement",
+   "summary": "Des sénateurs philippins, agissant comme juges en procédure de destitution, ont déclaré la vice-présidente Sara Duterte coupable d'avoir amassé une richesse inexpliquée. Le verdict est passible d'expulsion de son poste et d'une interdiction permanente de exercer une fonction publique.",
+   "articles": [
+    {
+     "outlet": "Times Colonist",
+     "author": "Jim Gomez, The Associated Press",
+     "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
+     "link": "https://www.timescolonist.com/national-business/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial-13141562",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/14cf8c7855870c3fa99eddcdd597faefb788ccd7f292d818128532e0187bc528.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'Arabie saoudite intercepte des missiles tirés par des rebelles houthis",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Saudi arabia intercepts 2 ballistic missiles fired by houthi rebels and other mideast news",
+     "link": "https://www.stcatharinesstandard.ca/news/saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/article_49eef832-2e5f-5878-b565-6521f76af713.html",
+     "angle": "Reportage sur deux missiles balistiques interceptés et autres nouvelles du Moyen-Orient.",
+     "also_in": [
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Saudi arabia intercepts cruise missile fired by houthis and other mideast news",
+     "link": "https://www.stcatharinesstandard.ca/news/saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/article_b0e4f92d-afdc-5933-bebc-cc1807030c6d.html",
+     "angle": "Reportage sur un missile de croisière intercepté et autres nouvelles du Moyen-Orient.",
+     "also_in": [
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "El Niño provoque une sécheresse exceptionnelle dans le Pacifique Sud",
+   "summary": "Le phénomène El Niño cause une sécheresse exceptionnelle dans le Pacifique Sud. Deux millions de personnes ont besoin d'aide humanitaire dans cette région.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "El Niño provoque une sécheresse exceptionnelle dans le Pacifique Sud",
+     "link": "https://ici.radio-canada.ca/article/info/2307970/el-nino-secheresse-pacifique-sud",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/secheresse-el-nino-fidji-pacifique.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Une consule américaine tente de rassurer le Québec sur la relation bilatérale",
+   "summary": "La consule générale des États-Unis à Québec est convaincue que la relation entre le Québec et les États-Unis demeurera solide, malgré les tensions actuelles entre les deux pays.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Tensions avec les États-Unis : une consule américaine tente de rassurer le Québec",
+     "link": "https://www.journaldequebec.com/2026/12/16/nous-vous-adorons-le-quebec---une-consule-americaine-se-distancie-de-trump",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/522018_2991408e232bf0-189f-499f-bb51-e4ed3b45f882_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=4000&h=2252&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "L'accord commercial Canada-Inde décortiqué par un universitaire",
+   "summary": "Yan Cimon, professeur de stratégie à la Faculté des sciences de l'administration de l'Université Laval, a analysé les implications de l'accord commercial Canada-Inde sur les marchés internationaux dans le cadre de l'émission Comprendre, C'est encore mieux l'après-midi.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Accord Canada-Inde : qu’est-ce que ça change réellement?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2557798/comprendre-alliances-commerciales",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/poignee-main.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le Canada multiplie ses partenariats en intelligence artificielle",
+   "summary": "Le Canada a signé des partenariats en intelligence artificielle avec plusieurs pays européens, l'Inde et l'Australie, dans le but de s'émanciper de la Silicon Valley.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "IA : le Canada multiplie les alliances pour s’émanciper de la Silicon Valley",
+     "link": "https://ici.radio-canada.ca/article/info/2307604/canada-partenariats-ia-europe-inde-australie",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-donnees-serveurs-5049.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Un doctorant de l'U de T découvre un candidat planète naine grâce à",
+   "summary": "L'étudiant au doctorat Nolan Koblishcke de University of Toronto a utilisé le système d'IA Claude d'Anthropic pour repérer une nouvelle planète naine potentielle dans une partie difficile à explorer de la Voie lactée.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "U of T PhD student finds new dwarf planet candidate, thanks to Claude",
+     "link": "https://www.cbc.ca/player/play/9.7464181?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8d30e510-1ce0-4852-b775-f2c1019ef7b1,1778774005712/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C502%2C7360%2C4140%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Microsoft et Amazon rejoignent le pacte d'IA de Trump en contexte d'avertissements",
+   "summary": "Microsoft et Amazon ont rejoint un pacte d'IA de l'administration Trump alors que le président de Microsoft, Brad Smith, a dit à la BBC que l'industrie technologique a du mal à composer avec les cyberattaques.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+     "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Un changement de l'administration Trump permet les armes dans les installations des",
+   "summary": "Un changement de politique de l'administration Trump permet maintenant les armes à feu dans les installations des parcs nationaux des États-Unis. Les visiteurs ne peuvent toujours pas utiliser ou décharger une arme à feu dans un parc national, à moins que la loi ne l'autorise explicitement.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Trump administration change allows guns inside US national parks facilities",
+     "link": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/652e/live/0836ce00-f9f1-11f1-b462-6bbda1ac84cb.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Un passeport canadien ne garantit pas une entrée facile aux États-Unis sous les",
+   "summary": "Les citoyens canadiens voyageant avec des passeports canadiens sont exemptés des interdictions de voyage américaines, mais les avocats en immigration disent que les voyageurs nés dans des pays restreints pourraient quand même faire l'objet d'un examen accru à la frontière en vertu des règles de 2027.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Archie Niari",
+     "title": "Why a Canadian passport doesn’t guarantee smooth U.S. entry under 2027 travel bans",
+     "link": "https://www.ctvnews.ca/canada/article/why-a-canadian-passport-doesnt-guarantee-smooth-us-entry-under-2027-travel-bans/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QLYJG7D3PNDONHERL6C6EG4U3Q.jpg?auth=9ad996129f4b543fc43575c9906f27ce411f1c3a3295b15d4e5a87a139e06e94&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Des Gazaouis disent que Hamas vole leur aide et musèle les dissidents",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Gazans say Hamas is stealing their aid — and silencing dissenters",
+     "link": "https://nationalpost.com/news/gazans-say-hamas-is-stealing-their-aid-and-silencing-them/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/gaza.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "La Chine expose des robots et des drones militaires alors que les États-Unis",
+   "summary": "La Chine a présenté des robots militaires humanoïdes et de type chien, des avions furtifs et des drones en essaim à son Exposition internationale de l'aviation et de l'aérospatiale à Zhuhai. Des questions subsistent au sujet de cette technologie de pointe alors que les États-Unis tentent de limiter l'entrée de puces Nvidia dans le pays.",
+   "articles": [
+    {
+     "outlet": "NBC News",
+     "author": "",
+     "title": "China shows off military robots, drones and fighter jets as U.S. tightens grip on chips",
+     "link": "https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797468203357_now_hallie_china_drones_chips_261216_S3_1920x1080-9vt6dw.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

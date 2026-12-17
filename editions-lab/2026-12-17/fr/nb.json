@@ -1,0 +1,178 @@
+{
+ "format": 4,
+ "date": "2026-12-17",
+ "edition": "nb",
+ "name": "New Brunswick",
+ "scanned": 1249,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Économie et commerce",
+   "headline": "Les centres de données ne sont pas au cœur du plan économique du N.-B.",
+   "summary": "La première ministre Susan Holt affirm que les centres de données en intelligence artificielle ne constituent pas une grande partie du plan de croissance économique de son gouvernement. La province n'a pas encore approuvé de projets de centres de données, mais compte 12 propositions à l'étude dans sept communautés, dont Bathurst, Edmundston et Saint-André, selon Énergie NB. Un centre de données proposé à Lorneville, à Saint John, ne sera pas assujetti à une évaluation environnementale fédérale.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Data centres not key to New Brunswick’s economic growth, premier says",
+     "link": "https://globalnews.ca/news/12195015/new-brunswick-data-centres-not-key-economic-growth/",
+     "angle": "Les commentaires directs de la première ministre Holt sur le rôle des centres de données en IA dans son plan économique.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/11/63d86c2f11674521286329dc218b5fb37f743cc9f04b80ddb88f81da1662bf9a.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Eli Ridder",
+     "title": "Data centres not driving New Brunswick’s economic growth strategy, Premier says",
+     "link": "https://www.theglobeandmail.com/business/article-data-centres-not-driving-new-brunswicks-economic-growth-strategy/",
+     "angle": "Ajoute qu'aucun projet n'a encore été approuvé et que 12 propositions sont à l'étude.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/RNAM22UNXNGRXGYJWWRF7QWPZM.JPG?auth=fa041c889a50cf6010456d19c51f1be41f37c70b64b8f483ba829b06fcd062e5&smart=true&width=2976&height=1984",
+     "image_credit": "Chris Young"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "12 centres de données proposés au N.-B. : Bathurst, Edmundston et Saint-André ciblées",
+     "link": "https://ici.radio-canada.ca/article/info/2307229/demandes-centres-donnes-energie-nb",
+     "angle": "Détaille les 12 projets proposés dans sept communautés, y compris des emplacements précis.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/projet-centre-donnees-voltagrid-lorneville-saint-jean-nb.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "Reeti Rohilla",
+     "title": "Proposed Saint John data centre avoids federal impact assessment, prompting concerns",
+     "link": "https://globalnews.ca/news/12195384/saint-john-data-centre-avoids-federal-impact-assessment/",
+     "angle": "Rapporte que le centre de données de Lorneville échappe à une évaluation environnementale fédérale, ce qui soulève des inquiétudes.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/10/lorneville-data-centre.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Sanction royale pour des baccalauréats complets à Edmundston et Shippagan",
+   "summary": "Le projet de loi modifiant la Loi sur l'Université de Moncton a reçu la sanction royale, franchissant une nouvelle étape vers l'offre de baccalauréats complets à Edmundston et à Shippagan.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Nouvelle étape franchie pour des baccalauréats complets à Edmundston et à Shippagan",
+     "link": "https://ici.radio-canada.ca/article/info/2307779/universite-moncton-programme-complets-edmundston-shippagan",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-universite-moncton-edmundston.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Des éditeurs de l'Atlantique s'inquiètent de la plateforme de livres numériques",
+   "summary": "Des éditeurs de livres de la région atlantique soulèvent des inquiétudes au sujet d'une nouvelle plateforme de livres numériques offerte aux élèves du système scolaire anglophone du Nouveau-Brunswick, disant que les livres d'éditeurs locaux n'y sont pas disponibles.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jennifer Sweet",
+     "title": "Books from local N.B. publishers not available on new online reading tool for students",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/rally-reader-new-brunswick-books-not-available-9.7464520?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/c50006e9-04cb-487f-b973-addc724830a8,1789507720709/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C851%2C478%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des jeunes vulnérables victimes d'incidents alarmants dans un établissement sécurisé",
+   "summary": "Des jeunes qui habitaient dans un établissement sécurisé ont été séquestrés, agressés et drogués lors de fugues, mettant leur sécurité en danger.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Séquestrés, agressés, drogués : des jeunes vulnérables victimes d’incidents alarmants",
+     "link": "https://ici.radio-canada.ca/article/info/2307551/moncton-youth-impact-jeunesse-drogue-violence",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeune-itinerance-rue-dpj.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Maine réclame une nouvelle étude sur la santé des soldats à Gagetown",
+   "summary": "Le Maine réclame une nouvelle étude sur les effets à long terme des produits chimiques testés à la base de Gagetown en 1966 et 1967.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Maine veut une nouvelle étude sur la santé de ses soldats à la base de Gagetown",
+     "link": "https://ici.radio-canada.ca/article/info/2307835/demande-etude-maine-agent-orange",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/epandage-agent-orange-militaire-archives.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Bilan de l'année 2026 avec la première ministre Susan Holt",
+   "summary": "La première ministre néo-brunswickoise Susan Holt dresse un bilan de l'année 2026, marquée notamment par les questions d'économie, de langues officielles et de développement énergétique.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Bilan politique de l’année 2026 avec la première ministre Susan Holt",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2557594/premiere-ministre-susan-holt-fait-son-bilan-politique",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/susan-holt-premiere-ministre-nouveau-brunswick-89459.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Quatre hôpitaux régionaux du Nouveau-Brunswick reçoivent de nouveaux noms",
+   "summary": "Quatre hôpitaux régionaux du Nouveau-Brunswick ont de nouveaux noms.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Nick Moore",
+     "title": "Four regional hospitals in N.B. have new ‘university’ names",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/four-regional-hospitals-in-nb-have-new-university-names/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/5CBR4RXY2JEALA2XOYRQGDCFPE.jpeg?auth=ff57b2103b3a9ef1f4a474e599800b3a5fdcc70b13407e3ef473946f1b498ce3&smart=true&width=4032&height=2268",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

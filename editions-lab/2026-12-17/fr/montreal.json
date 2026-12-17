@@ -1,0 +1,319 @@
+{
+ "format": 4,
+ "date": "2026-12-17",
+ "edition": "montreal",
+ "name": "Greater Montréal, Montérégie, Laval, Lanaudière & Laurentides",
+ "scanned": 1249,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de ville de Montréal adopte le budget 2027",
+   "summary": "Le conseil de ville de Montréal a voté pour adopter le budget 2027 proposé par Ensemble Montréal mercredi, avec l'augmentation de la taxe foncière revue à la baisse de 9,8 % à 6,5 %. Des conseillers d'opposition ont mis en garde que la ville est mise sur pause.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le budget de l’administration Martinez Ferrada est adopté",
+     "link": "https://ici.radio-canada.ca/article/info/2307962/montreal-budget-mairesse-martinez-ferrada-vote",
+     "angle": "Signale que l'augmentation de la taxe foncière a été réduite par rapport à la proposition initiale",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-soraya-martinez-ferrada-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0113.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Robin Della Corte",
+     "title": "Montreal city council passes 2027 budget with 6.5% property tax increase",
+     "link": "https://www.ctvnews.ca/montreal/article/montreal-city-council-passes-2027-budget-with-65-property-tax-increase/",
+     "angle": "Identifie le budget comme la proposition de Ensemble Montréal",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/L2I2JHMWL5GHNDX2O6BS6Z3IUY.jpeg?auth=4344f0ade1549f39e13d79d391d5a1776edd15adf345f80771e80fa162a181bd&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "Dan Spector",
+     "title": "Montreal’s controversial budget secures enough support to pass after heated council meeting",
+     "link": "https://globalnews.ca/news/12195517/montreal-budget-tax-increase/",
+     "angle": "Traite les mises en garde de l'opposition sur les impacts du budget",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/7a9b51d6e2dabcc5a39dcc69e5f27557b2e01c3f6b065e736048a5fecc8b959a.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Montreal city council passes controversial budget with steep tax increases",
+     "link": "https://montrealgazette.com/news/local-politics/montreal-city-council-budget-vote/",
+     "angle": "Couverture supplémentaire du vote au conseil",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1125-city-budget-protest_306479679.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Des sans-abri de Montréal construisent des abris precarios",
+   "summary": "Alors que la population de sans-abri de Montréal augmente, certaines personnes disent n'avoir pas le choix de construire leurs propres abris precarios en pleine période de temperatures glaciales et de neige.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Erika Morris",
+     "title": "Inside the makeshift shelters housing Montreal's growing homeless population",
+     "link": "https://www.cbc.ca/news/canada/montreal/makeshift-shelters-house-montreal-s-growing-homeless-population-9.7463930?cmp=rss",
+     "angle": "Offre un regard à l'intérieur des abris precarios",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/dbe12f56-309b-480b-ba23-0dc0d2148571,1797440172424/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Montreal tackles makeshift structures as unhoused people prepare for winter",
+     "link": "https://www.ctvnews.ca/montreal/article/montreal-tackles-makeshift-structures-as-unhoused-people-prepare-for-winter/",
+     "angle": "Traite la reponse de la ville aux structures precarios",
+     "also_in": [
+      "Global News"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/N7BFGOZGL4I4RTLUZUMSMKVQ34.jpg?auth=227fec5ab7961bcac325ad9b4150818d38361066dcbcd3cf8c3dc1d5bcb36d45&smart=true&width=933&height=1400",
+     "image_credit": "Christopher Katsarov"
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Saint-Pie augmente ses taxes de 18 %, sept fois l'inflation",
+   "summary": "Les résidents de Saint-Pie devront absorber une hausse de 18 % en 2027. Des citoyens dénoncent une vision « déconnectée » de leur capacité de payer.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Une ville de la Montérégie augmente les taxes de sept fois l’inflation",
+     "link": "https://www.journaldequebec.com/2026/12/17/une-ville-de-la-monteregie-augmente-les-taxes-de-sept-fois-linflation",
+     "angle": "Compare la hausse de 18 % à l'inflation et situe la décision dans la Montérégie.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/522409_299147_mosaique_copie381bf46a-2b85-4edb-a8ff-8f17fbe03e2c_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=600&h=420&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une ville de la Montérégie hausse ses taxes de 18 %",
+     "link": "https://ici.radio-canada.ca/article/info/2307890/taxes-municipales-saint-pie-monteregie-hausse",
+     "angle": "Rapporte la réaction de citoyens qui qualifient la hausse de « déconnectée ».",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/saint-pie-hausse-taxes-municipales.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Kahnawà:ke serment a ses premiers juges sous la Loi sur la justice",
+   "summary": "Kahnawà:ke a officiellement administer le serment a ses deux premiers juges sous la Loi sur la justice de la communaute. Auparavant, la communaute des Premieres Nations avait un juge de paix federal pour presider les cas.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Chris Kurys",
+     "title": "Kahnawà:ke swears in its 1st judges under Justice Act",
+     "link": "https://www.cbc.ca/news/canada/montreal/kahnawa-ke-judges-justice-act-barnes-sandiford-9.7463929?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/38bf9ef5-9cf5-42a7-b530-c846b391720e,1797439827816/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C800%2C450%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Alain Rayes réagit à l'interdiction de l'argile dans les cours d'arts plastiques",
+   "summary": "Le chroniqueur Alain Rayes réagit à l'interdiction de l'argile dans les cours d'arts plastiques du Centre de services scolaire de Montréal. Il prévient que cette directive a de réelles conséquences sur les élèves, les enseignants, les artistes, ainsi que sur les fabricants et les distributeurs.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Argile : comment en sommes-nous rendus là?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/toujours-le-matin/segments/rattrapage/2557419/chronique-alain-rayes-cas-argile-a-ecole-amene-un-tas-questi",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/alain-reyes-bilan-annee-2022-tum-26458.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Les demandes d'aide alimentaire ont doublé en 18 mois à l'UQAM",
+   "summary": "Les demandes d'aide alimentaire ont doublé en 18 mois à l'UQAM, signe d'une précarité étudiante croissante. Une association étudiante offre un soutien alimentaire pour répondre à ce besoin.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Précarité étudiante à l’UQAM : les demandes d’aide alimentaire ont doublé en 18 mois",
+     "link": "https://ici.radio-canada.ca/article/info/2307904/etudiants-uqam-bac-alimentaire",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bac-alimentaire-precarite-etudiante-uqam-universitaire.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Deuxieme coupure de courant prevue a Montreal egalement evitee",
+   "summary": "Hydro-Québec a evite deux coupures de courant prevues a Notre-Dame-de-Grace et a Cote-Saint-Luc liees aux travaux d'entretien a la sous-station de Hampstead. Les interruptions prevues les 14 et 15 decembre et les 20 et 21 decembre auraient touche environ 7 000 clients.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Second planned Montreal power outage also avoided",
+     "link": "https://montreal.citynews.ca/2026/12/16/second-planned-power-outage-avoided/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des panneaux installes pour dissuader la chasse illegale",
+   "summary": "Des panneaux ont ete installes dans un parc de l'Ouest de l'ile de Montreal pour dissuader la chasse illegale.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Signs installed to discourage illegal hunting in West Island park",
+     "link": "https://montrealgazette.com/news/illegal-hunting-ile-bizard-ste-genevieve/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/firearms-park-1.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La transformation de Bridge-Bonaventure debute sans investissements",
+   "summary": "La transformation de Bridge-Bonaventure a commence, mais sans investissements municipaux.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Transformation of Bridge-Bonaventure has begun, minus municipal investments",
+     "link": "https://montrealgazette.com/news/bridge-bonaventure-transformation-housing-municipal-investments/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1216-city-bridgebonaventure-2.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Un coup de pouce pour créer 327 logements hors marché dans Le Plateau",
+   "summary": "Un nouveau programme de prêts sans intérêt permettra de financer les études, plans, analyses et budgets nécessaires avant de lancer un chantier de 327 logements hors marché dans Le Plateau.",
+   "articles": [
+    {
+     "outlet": "Mon Plateau",
+     "author": "Devin Ashton-Beaucage",
+     "title": "Un coup de pouce pour créer 327 logements hors marché dans Le Plateau",
+     "link": "https://www.monplateau.info/un-coup-de-pouce-pour-creer-327-logements-hors-marche-dans-le-plateau/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://storage.ghost.io/c/f3/82/f38224d3-51c5-4882-bfb5-c6b5606797c8/content/images/2026/12/EscaliersArrieres-2-1.webp",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le Port de Montreal en voie de croissance inattendue",
+   "summary": "Le Port de Montreal connait une croissance inattendue alors que la demande europeenne de transport maritime augmente, avec un bond des volumes de transport alors que les marches europeens se concentrent davantage sur des relations directes avec le Canada, selon le president-directeur du port.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Nicolas Van Praet",
+     "title": "Port of Montreal on track for unexpected growth as European shipping demand surges",
+     "link": "https://www.theglobeandmail.com/business/article-port-of-montreal-unexpected-growth-european-shipping-demand/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/DCB6EQSQYNHVDD4FZT5UMGSHM4.JPG?auth=a5d081bdb11c7edc68c060bd8bbc7e1d068c50a94aaea51ea782ba54f2dc8619&smart=true&width=4000&height=2804",
+     "image_credit": "Graham Hughes"
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le maire de Joliette s'engage à ne pas se présenter jusqu'en janvier",
+   "summary": "Le maire de Joliette s'est engagé à ne pas se présenter à l'hôtel de ville jusqu'en janvier. La Commission municipale souhaite qu'il soit déclaré inhabile à exercer ses fonctions pendant cinq ans.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le maire de Joliette s’engage à ne pas se présenter à l’hôtel de ville jusqu’en janvier",
+     "link": "https://ici.radio-canada.ca/article/info/2307913/maire-joliette-incapacite-cour-pierre-luc-bellerose",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pierre-luc-bellerose-joliette-maire.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  }
+ ]
+}
