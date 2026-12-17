@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-17",
+ "edition": "boston",
+ "name": "Boston-Cambridge-Newton, MA-NH",
+ "scanned": 1215,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Housing",
+   "headline": "Boston plans to permit 12,000 new homes by 2030",
+   "summary": "Boston Mayor Michelle Wu's administration released a plan Wednesday aimed at permitting 12,000 new homes by 2030. The plan outlines new initiatives the city is eyeing to reach that goal, including new rules for student-heavy properties.",
+   "articles": [
+    {
+     "outlet": "WBUR",
+     "author": "WBUR",
+     "title": "Boston outlines plan for 12,000 new homes by 2030 — and new rules for student-heavy properties",
+     "link": "https://www.wbur.org/news/2026/12/16/boston-2030-housing-plan-students",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media.wbur.org/wp/2026/12/0610_wu-presser05.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "boston"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "MBTA subway faces 100 days of shutdowns planned for 2027",
+   "summary": "MBTA riders have muddled through nearly 600 days of planned shutdowns since 2024, and 100 more days of subway closures are planned for 2027. The MBTA says the closures are essential to maintain and improve one of the country's oldest subway systems.",
+   "articles": [
+    {
+     "outlet": "WBUR",
+     "author": "WBUR",
+     "title": "The T has 100 days of subway shutdowns planned for 2027. Here's why",
+     "link": "https://www.wbur.org/news/2026/12/16/boston-mbta-subway-shutdowns",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media.wbur.org/wp/2026/12/0329_garage-collapse08-1.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "boston"
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Everett approves massive battery storage project",
+   "summary": "Everett has signed off on the Trimount battery storage project, clearing the way for what is by far the biggest project selected from a state procurement last year. Trimount is planned to power 500,000 Massachusetts homes for a four-hour period each day once it becomes operational in 2029.",
+   "articles": [
+    {
+     "outlet": "CommonWealth Beacon",
+     "author": "Jordan Wolman",
+     "title": "Massive battery storage project set for takeoff after reaching deal with Everett",
+     "link": "https://commonwealthbeacon.org/energy/massive-battery-storage-project-set-for-takeoff-after-reaching-deal-with-everett/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/commonwealthbeacon.org/wp-content/uploads/2025/12/IMG_9936-scaled.jpg?fit=1024%2C768&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "boston"
+   ]
+  }
+ ]
+}
