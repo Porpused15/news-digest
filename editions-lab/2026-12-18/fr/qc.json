@@ -1,0 +1,575 @@
+{
+ "format": 4,
+ "date": "2026-12-18",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 1322,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "La ministre québécoise de l'IA nie avoir fabriquées ses credentials",
+   "summary": "La ministre déléguée à l'Intelligence artificielle et au Numérique du Québec, Anne Nguyen, fait face à des appels à sa suspension après qu'une enquête de Radio-Canada a allégué qu'elle avait fabriqué des diplômes d'études supérieures et une expérience de gestion pour obtenir des emplois dans des établissements de la santé. Trois partis d'opposition à l'Assemblée nationale du Québec réclament sa suspension immédiate. Mme Nguyen nie avoir embelli son CV, affirme qu'elle est la cible d'une campagne de diffamation et entend demeurer en poste.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une ministre du PQ a menti sur ses diplômes",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10838714/une-ministre-pq-a-menti-sur-ses-diplomes",
+     "angle": "L'enquête originale de Radio-Canada qui allègue que Mme Nguyen a inventé des diplômes et des réalisations d'après des CV consultés par le média.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-nguyen-assermentation.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "«Je n’ai jamais menti sur mon CV»: Anne Nguyen donne sa première entrevue depuis le scandale",
+     "link": "https://www.journaldequebec.com/2026/12/17/je-nai-jamais-menti-sur-mon-cv-anne-nguyen-donne-sa-premiere-entrevue-depuis-le-scandale",
+     "angle": "La première entrevue de Mme Nguyen depuis l'éclatement de l'affaire, dans laquelle elle nie avoir jamais prétendu posséder des qualifications qu'elle n'avait pas.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/9c2106c0-fa6f-11f1-b069-5de9e99b8c58_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=5000&h=3699&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Isaac Olson",
+     "title": "Quebec AI minister defends credentials amid calls for her removal",
+     "link": "https://www.cbc.ca/news/canada/montreal/anne-nguyen-allegations-9.7466804?cmp=rss",
+     "angle": "La couverture en anglais des allégations et du refus de Mme Nguyen de démissionner.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/67c62cfb-9095-4936-94fd-97eb599b8f30,1797555269966/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec opposition calls for minister’s suspension amid claims she embellished her resume",
+     "link": "https://www.ctvnews.ca/montreal/politics/article/quebec-political-parties-call-for-anne-nguyens-suspension-amid-claims-she-embellished-her-resume/",
+     "angle": "Les détails sur les trois partis d'opposition qui réclament conjointement sa suspension immédiate.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/AIGPHNQE3OZBAJVIBDBUDVI634.jpg?auth=6f4e7e14e2130ee16d6563e5d969a8d97263dd8b568da97bb364e457ba1dc9f8&smart=true&width=1400&height=997",
+     "image_credit": "Jacques Boissinot"
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Opposition calls for suspension of Quebec minister pending review of her credentials",
+     "link": "https://globalnews.ca/news/12196735/artificial-intelligence-minister-anne-nguyen/",
+     "angle": "La réponse de Mme Nguyen, y compris sa prétendue campagne de diffamation.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/ddfa18d6d83aaca28ad0285a54a94000513b60f878c79c28c689c2f3284ba2d1.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Despite the opposition wanting her suspended, Quebec’s AI minister says she intends to stay",
+     "link": "https://montrealgazette.com/news/provincial-news/provincial-politics/quebec-ai-minister-cv-investigation-calls-for-suspension/",
+     "angle": "Confirme que Mme Nguyen entend demeurer en poste malgré la pression de l'opposition.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/paule-gauthier_303648154.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Le Québec plafonne les hausses de droits de scolarité à 3 % pour un an",
+   "summary": "Le gouvernement du Parti québécois a renouvelé, avant son expiration, une loi qui plafonne les hausses de droits de scolarité à 3 % par année. Le plafond s'applique aux droits de scolarité de l'enseignement supérieur pour l'année à venir. Certains étudiants de l'Université de Sherbrooke ont qualifié la mesure de bonne nouvelle.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec caps tuition fee increases at 3% for another year",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-caps-tuition-fee-increases-3-per-cent-9.7465987?cmp=rss",
+     "angle": "La couverture de CBC sur la loi de plafonnement renouvelée et son échéancier d'expiration.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.3376046,1450783961000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C635%2C357%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec tuition increases in higher education will be capped at 3%",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-tuition-increases-in-higher-education-will-be-capped-at-3/",
+     "angle": "CTV News présente le plafonnement comme visant spécifiquement les droits de scolarité de l'enseignement supérieur.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/XTRYGRCU27YKAL3SEBJYB6OXM4.jpg?auth=a32e94d4040b6eb344a8a2cad4894dd2e9cff5ecb7693ff1025cff1798c5fabb&smart=true&width=1400&height=936",
+     "image_credit": "Christopher Katsarov"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Québec plafonne l’augmentation des droits de scolarité à 3 %",
+     "link": "https://ici.radio-canada.ca/article/info/2307977/quebec-plafonne-augmentation-droits-scolarite",
+     "angle": "Radio-Canada souligne que le gouvernement a agi avant l'expiration d'une loi adoptée en 2022.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/universite-mcgill-montreal-automne-etudiant-ecole-enseignement-superieur-campus.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le plafonnement des droits de scolarité vu comme un « petit coussin »",
+     "link": "https://ici.radio-canada.ca/article/info/2308194/universite-sherbrooke-plafonnement-droits-scolarite",
+     "angle": "Les réactions d'étudiants de l'Université de Sherbrooke, qui qualifient le plafonnement de « petit coussin ».",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/udes-sherbrooke-universite-campus.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Une cyberattaque touche les données de 100 000 clients d'Énergir",
+   "summary": "Énergir, un distributeur de gaz naturel au Québec, a annoncé avoir été visé par un incident de cybersécurité au début du mois de décembre qui a touché l'information personnelle d'environ 100 000 comptes de clients résidentiels et commerciaux. L'entreprise a attendu deux semaines après avoir confirmé l'accès non autorisé avant d'aviser les clients touchés. Énergir a précisé que l'information bancaire sensible et les mots de passe n'avaient pas été compromis.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Les données de 100 000 clients d'Énergir touchées par une cyberattaque",
+     "link": "https://www.journaldequebec.com/2026/12/17/les-donnees-de-100-000-clients-denergir-touchees-par-une-cyberattaque",
+     "angle": "Met en lumière le délai de deux semaines entre la confirmation de la brèche et l'avis aux clients.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/08290997fdd231-105c-4c9a-b87a-9c03e2259279_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=2442&h=1628&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "About 100,000 Énergir customers affected by cyberattack",
+     "link": "https://www.ctvnews.ca/montreal/article/about-100000-energir-customers-affected-by-cyberattack/",
+     "angle": "CTV News fournit l'annonce de base et la chronologie.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/WKQJJ5ANNQG3T4DAQI2GR56UIA.jpg?auth=998d26c0cd3f2842dacbdef3ebecc79bdf615c822595c16adae1210a0edbfcf4&smart=true&width=1400&height=895",
+     "image_credit": "Ryan Remiorz"
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Alyssiarubertucci",
+     "title": "Around 100,000 Énergir customers affected by a cyberattack",
+     "link": "https://montreal.citynews.ca/2026/12/17/energir-customers-affected-cyberattack/",
+     "angle": "Précise quelles données ont été touchées et lesquelles ne l'ont pas été, y compris que l'information bancaire et les mots de passe n'ont pas été compromis.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La SQ arrête 69 personnes dans des opérations liées au crime organisé",
+   "summary": "La Sûreté du Québec a arrêté 69 personnes dans une série d'opérations amorcées le 15 décembre ciblant la violence liée au trafic de stupéfiants et à des conflits de racket dans le crime organisé. Les opérations ont eu lieu à Val-d'Or, Baie-Comeau, Québec, Rimouski et Boucherville, et 21 personnes ont été détenues en attendant leur comparution. Les personnes arrêtées comptent des membres des Hells Angels et du North Savage Gang.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Amy Luft",
+     "title": "Quebec police make nearly 70 arrests in racketeering dispute operations",
+     "link": "https://www.ctvnews.ca/montreal/article/sq-arrests-69-in-royalty-dispute-operations-across-quebec/",
+     "angle": "CTV News présente les opérations comme ciblant la violence liée au trafic de stupéfiants et au racket.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/5534P7KQ3FDG5GLFC77KZYYZWQ.jpeg?auth=dc9964f1db0e60a43e9e08aa6311595a0742e9106af493050121e334154fd2f4&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "Alessia Maratta",
+     "title": "Quebec provincial police arrest 69 people in connection with organized crime",
+     "link": "https://globalnews.ca/news/12197429/quebec-provincial-police-arrest-69-people-in-connection-with-organized-crime/",
+     "angle": "Global News rapporte la répartition des 69 arrestations, dont 21 personnes détenues en attente de comparution.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/07/SQ-badge-e1784557252309.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Quebec provincial police make 69 arrests in crackdown tied to royalty conflict in organized crime world",
+     "link": "https://montreal.citynews.ca/2026/12/17/sq-quebec-69-arrests-crackdown-royalty-conflict/",
+     "angle": "CityNews identifie les opérations comme découlant d'un conflit de redevances et énumère tous les lieux.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "SQ arrests 69, including Hells Angels and North Savage Gang members",
+     "link": "https://montrealgazette.com/news/sq-arrests-69-including-hells-angels-and-north-savage-gang-members/",
+     "angle": "Montreal Gazette identifie les membres des Hells Angels et du North Savage Gang arrêtés.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1218-city-sq_306834808.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Près de 400 000 Québécois ont quitté les urgences sans soins",
+   "summary": "Près de 400 000 Québécois ont quitté un département d'urgence avant de recevoir des soins en 2025, selon une nouvelle étude publiée jeudi, ce qui soulève des inquiétudes au sujet des soins aux patients dans la province.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Robin Della Corte",
+     "title": "Nearly 400,000 Quebecers left ERs without receiving care in 2025",
+     "link": "https://www.ctvnews.ca/montreal/article/nearly-400000-quebecers-left-ers-without-receiving-care-in-2025/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/BCLKNFBADRCP3LACL33LOBKX7U.jpeg?auth=b231405917d37a45100a78c283abe09d8a97eceff333951061f7ccaeae4625f6&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le PQ fait appel du jugement sur la circonscription de Vachon",
+   "summary": "Le Parti Québécois contestera en appel la décision de la Cour du Québec qui a déclaré le candidat libéral Affine Lwalalika vainqueur dans la circonscription de Vachon. Le PQ affirme que ni la lettre ni l'esprit de la Loi électorale n'ont été respectés.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Le PQ porte en appel le jugement dans la circonscription de Vachon",
+     "link": "https://www.journaldequebec.com/2026/12/17/le-pq-porte-en-appel-le-jugement-dans-la-circonscription-de-vachon",
+     "angle": "Confirme l'annonce officielle de l'appel par le PQ.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/68428934_490928f16dd250-8ca7-4594-9db5-1b258fd089ff_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=4404&h=3525&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le PQ fait appel du jugement donnant la circonscription de Vachon au PLQ",
+     "link": "https://ici.radio-canada.ca/article/info/2308240/pq-appel-jugement-circonscription-vachon-plq",
+     "angle": "Présente les motifs du PQ, qui invoque le non-respect de la Loi électorale.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-de-la-periode-des-questions-sur-la-photo-stephan-fogaing-photo-prise-a-lassemblee-nationale-quebec-canada-le-03-decembre-2026_03122026-photo-sylvain-roy-roussel-cbc-ra-48051.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "PQ appealing court ruling declaring Liberal win Vachon riding",
+     "link": "https://www.ctvnews.ca/montreal/article/pq-appealing-court-ruling-declaring-liberal-win-vachon-riding/",
+     "angle": "Nomme le candidat libéral Affine Lwalalika déclaré vainqueur par la Cour.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/7MHCTFZVR5FLJILL47DU432HUY.jpg?auth=9a21f5d26639afdfded87ea33aad4a6f8420f787c833420775e1f574e8c134aa&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "L'opposition au développement de l'énergie éolienne grandit",
+   "summary": "Une délégation représentant plus de 60 comités citoyens à travers le Québec s'est rendue à Québec le 9 décembre pour s'opposer aux projets de développement éolien à l'approche d'une échéance provinciale.",
+   "articles": [
+    {
+     "outlet": "Sherbrooke Record",
+     "author": "Matthew Mccully",
+     "title": "“We’re like Don Quixote fighting windmills”: Opposition to wind energy development mounts as provincial deadline approaches",
+     "link": "https://www.sherbrookerecord.com/were-like-don-quixote-fighting-windmills-opposition-to-wind-energy-development-mounts-as-provincial-deadline-approaches/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Google demande au regulateur énergétique du Québec de rejeter la hausse",
+   "summary": "Un avocat représentant Google a demandé au regulateur énergétique du Québec de rejeter une proposition qui augmenterait les coûts d'énergie pour les centres de données dans la province.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Google urges Quebec’s energy regulator to reject proposed data centre rate hike",
+     "link": "https://www.ctvnews.ca/montreal/article/google-urges-quebecs-energy-regulator-to-reject-proposed-data-centre-rate-hike/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/TFUFK7SG4GHDQJNPJPUO4RVPR4.jpg?auth=a2ec1e67e4bc57818552641756426642fdc41aed17640b9e485263aba9962a89&smart=true&width=1400&height=989",
+     "image_credit": "Graham Hughes"
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le Québec lance un programme de retraite anticipée pour les dirigeants",
+   "summary": "Le gouvernement du Parti québécois lance un programme de retraite anticipée pour les dirigeants de la fonction publique à partir de juin 2026, dans le cadre de ses efforts pour réduire la taille du service public. The Canadian Press a été le premier à rapporter le plan.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Early retirement for Quebec civil service executives starting June",
+     "link": "https://www.ctvnews.ca/montreal/article/early-retirement-for-quebec-civil-service-executives-starting-june/",
+     "angle": "CTV News et The Canadian Press amènent la nouvelle, rapportant que le programme est prévu pour juin 2026.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/ZYVGLC6D4QAILFFPJQZHF3NO4Y.jpg?auth=21550b9710f61552efe75cb2dc4930861a90722fa418d92796a86cd9b10e3347&smart=true&width=2000&height=1333",
+     "image_credit": "Al Drago"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Québec mise sur des retraites anticipées pour réduire sa fonction publique",
+     "link": "https://ici.radio-canada.ca/article/info/2308036/fonction-publique-quebec-retraite",
+     "angle": "Radio-Canada fournit du contexte supplémentaire sur l'objectif plus large du gouvernement de réduire la fonction publique.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-de-la-periode-des-questions-sur-la-photo-alain-therrien-photo-prise-a-lassemblee-nationale-le-10-decembre-2026-10122026-credit-photo-sylvain-roy-roussel-cbcradio-canad-51102.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "La santé et les services sociaux comptent pour un cinquième des emplois",
+   "summary": "Le secteur de la santé et de l'aide sociale du Québec comptait pour un cinquième des emplois offerts dans la province au troisième trimestre de 2026, ce qui reflète un besoin désespéré de candidats dans le secteur.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "One-fifth of Quebec job openings in health, social services sector",
+     "link": "https://www.ctvnews.ca/montreal/article/one-fifth-of-quebec-job-openings-in-health-social-services-sector/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/WYCEOB7EWNB7BMQMWAIG3YNZYQ.JPG?auth=4d7d2e466d537f9e99509c6ad997c1fc6975e0751510e76d37f48d387a4664c4&smart=true&width=3500&height=2330",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Les plaintes pour congédiement injustifié bondissent de 75 % à la CNESST",
+   "summary": "Les plaintes pour congédiements injustifiés à la CNESST ont augmenté de 75 %. Cette hausse se répercute sur les organismes communautaires de défense des travailleurs.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les plaintes à la CNESST pour congédiements injustifiés bondissent de 75 %",
+     "link": "https://ici.radio-canada.ca/article/info/2308188/congediement-injustifies-cnesst-renvoi-estrie",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/les-bureaux-de-la-cnesst-a-quebec-en-hiver-img0132.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Les ventes de voitures d'occasion en chute libre depuis le report de la TVQ",
+   "summary": "L'abolition de la TVQ sur les biens usagés, dont le report a été annoncé, a entraîné une chute libre des ventes de voitures d'occasion. L'abolition pourrait faire augmenter les prix des voitures d'occasion.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Report de l’abolition des taxes sur les biens usagés : les ventes de voitures d’occasion en chute libre",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2558553/report-abolition-tvq-ventes-voitures-usagees-en-chute-libre",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/achat-voiture-concessionnaire-industrie-automobile.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La facture de la SQ exerce une forte pression sur les finances municipales",
+   "summary": "Aux Îles-de-la-Madeleine, les frais policiers augmenteront de près de 12 % en 2027. L'augmentation de la facture de la Sûreté du Québec pèse fortement sur les budgets municipaux, et Jacques Demers, de la Fédération québécoise des municipalités, fait le point sur les moyens de mieux composer avec ces coûts.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Mieux composer avec la facture de la SQ pour les municipalités?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-escale/segments/rattrapage/2558617/mieux-composer-avec-facture-sq-pour-municipalites",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sq-surete-du-quebec-arrestations-police-generique-stupefiants.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Consultation des Autochtones : les promesses du PQ à l'épreuve des faits",
+   "summary": "La main tendue du gouvernement envers les Autochtones contraste avec l'ère caquiste, mais les Premières Nations attendent des actes concrets.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Consultation des Autochtones : les promesses du PQ à l’épreuve des faits",
+     "link": "https://ici.radio-canada.ca/article/autochtones/2305574/mecanisme-consultation-autochtones-pspp-premieres-nations",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rencontre-pspp-qpnql.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Duhaime revient sur son bilan et se tourne vers la prochaine élection",
+   "summary": "Le chef du Parti conservateur Éric Duhaime a qualifié l'entrée de son parti à l'Assemblée nationale d'historique. Il n'a pas l'intention de faire tomber le gouvernement péquiste, mais commence à préparer la prochaine élection provinciale.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Duhaime : «C’est historique, je pense qu’on peut le dire»",
+     "link": "https://ici.radio-canada.ca/videos/1-10838654/duhaime-c-est-historique-je-pense-qu-on-peut-dire",
+     "angle": "Duhaime revient sur sa première année et l'entrée de son parti à l'Assemblée nationale.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ici-2026-eric-duhaime-guillaume-dumas.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Duhaime a déjà les yeux sur la prochaine élection",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10838643/duhaime-a-deja-yeux-sur-prochaine-election",
+     "angle": "Duhaime détaille sa stratégie pour la prochaine élection provinciale.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-conference-de-presse-pcq-sur-la-photo-eric-duhaime-photo-prise-a-lassemblee-nationale-quebec-canada-le-01-decembre-2026_01122026-photo-sylvain-roy-roussel-cbc-radio-canada-as-5731.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Frédéric Poulin dresse ses priorités après sa première session parlementaire",
+   "summary": "Le député conservateur de Côte-du-Sud, Frédéric Poulin, a présenté sa liste de priorités après avoir vécu sa première session parlementaire.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Première session parlementaire pour Frédéric Poulin",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2558557/premiere-session-parlementaire-pour-conservateur-frederic-poulin",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-assermentations-pcq-sur-la-photo-frederic-poulin-le-22-octobre-2026_22102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0361.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Revenu Québec recommande « temps des Fêtes » plutôt que « joyeux Noël »",
+   "summary": "Revenu Québec a envoyé un courriel à ses employés pour leur recommander de souhaiter un bon « temps des Fêtes » au lieu d'un « joyeux Noël ».",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Revenu Québec recommande de souhaiter un bon «temps des Fêtes» au lieu d’un «joyeux Noël»",
+     "link": "https://www.journaldequebec.com/2026/12/17/revenu-quebec-recommande-de-souhaiter-un-bon-temps-des-fetes-au-lieu-dun-joyeux-noel",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/Crops28fb9b424-4972-4e12-9f9c-0f4fd2fb6f4d_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=2000&h=1331&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un refuge pour oiseaux aquatiques débordé par la grippe aviaire au Québec",
+   "summary": "Un refuge est débordé par l'arrivée d'oiseaux aquatiques malades de la grippe aviaire au Québec. Un hiver doux pourrait avoir un impact sur la mortalité des oiseaux.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "L’hiver doux pourrait avoir un impact sur la mortalité d’oiseaux aquatiques au Québec",
+     "link": "https://www.journaldequebec.com/2026/12/17/lhiver-doux-pourrait-avoir-un-impact-sur-la-mortalite-doiseaux-aquatiques-au-quebec",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/61594156_063549513e2941-fb69-4cce-8026-54653baf8512_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=2307&h=1191&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Gilles Pimparé pourra sortir une fois par mois sans escorte",
+   "summary": "Après 47 ans en prison et neuf refus de libération conditionnelle, le meurtrier Gilles Pimparé aura droit à des sorties mensuelles sans escorte.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Après 47 ans derrière les barreaux, le meurtrier Gilles Pimparé pourra sortir une fois par mois sans escorte",
+     "link": "https://www.journaldequebec.com/2026/12/17/apres-plus-de-50-ans-en-prison-le-meurtrier-gilles-pimpare-pourra-sortir-une-fois-par-mois",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/528031_063541b844546b-729f-4eec-a395-fc05a786348a_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=483&h=607&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La Cour supérieure maintient l'acquittement d'un médecin de Québec",
+   "summary": "La Cour supérieure a maintenu l'acquittement d'un médecin bien connu de Québec, blâmé par le Collège des médecins pour des propos controversés durant la pandémie, puis blanchi par le Tribunal des professions. La décision met fin à une saga de six ans.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Propos controversés durant la pandémie: l’acquittement d'un médecin bien connu de Québec maintenu par la Cour supérieure",
+     "link": "https://www.journaldequebec.com/2026/12/18/propos-controverses-durant-la-pandemie-lacquittement-du-dr-marc-lacroix-maintenu-par-la-cour-superieure",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/709327c01c9db-47bf-443f-915a-0739c2d112b1_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=3000&h=1885&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le transport médical héliporté opérationnel dans 10 régions du Québec",
+   "summary": "Le nouveau service de transport médical héliporté est pleinement opérationnel dans 10 régions de la province, desservies à partir des bases de Québec et de Mirabel.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le transport médical héliporté opérationnel dans 10 régions",
+     "link": "https://ici.radio-canada.ca/videos/1-10838845/transport-medical-heliporte-operationnel-dans-10-regions",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/helicoptere-evac-ambulance-quebec.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le gouvernement repousse une cible de Consignaction au 15 juillet",
+   "summary": "Le gouvernement du Parti québécois a repoussé une autre cible imposée à Consignaction, lui donnant jusqu'au 15 juillet pour compléter son réseau de lieux de retour de contenants consignés. Le directeur général du Front commun québécois pour une gestion écologique des déchets, Karel Ménard, ne croit pas que cet objectif sera atteint dans les prochains mois.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Qu’est-ce qui bloque à Consignaction?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/toujours-le-matin/segments/rattrapage/2558519/retards-chez-consignaction-karel-menard-reagit-et-commente-dossier-verre",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/consignaction-verre-recyclage-usine.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

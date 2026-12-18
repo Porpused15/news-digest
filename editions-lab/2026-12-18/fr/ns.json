@@ -1,0 +1,290 @@
+{
+ "format": 4,
+ "date": "2026-12-18",
+ "edition": "ns",
+ "name": "Nova Scotia",
+ "scanned": 1322,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Un pirate a volé 17 000 fichiers au gouvernement de Nova Scotia",
+   "summary": "Un pirate a volé environ 17 007 fichiers au gouvernement de Nova Scotia, à Nova Scotia Health et à IWK, ont confirmé des responsables. Ces derniers disent enquêter pour savoir si des renseignements de santé ont été emportés, mais affirment qu'aucun système d'information clinique n'a été infiltré. Le gouvernement a confirmé que le groupe de ransomware présumé derrière l'attaque a pris contact avec lui.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Richard Cuthbertson",
+     "title": "Officials with N.S. government, health authority say 17,000 files stolen by hacker",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotia-health-cyber-incident-9.7465708?cmp=rss",
+     "angle": "Décrit l'enquête pour savoir si des renseignements de santé ont été emportés et confirme qu'aucun système clinique n'a été infiltré.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/33079f66-f40a-4115-85d8-f75d098715b5,1797532605504/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "Rebecca Lau",
+     "title": "Nova Scotia says alleged ransomware group behind cyberattack has made contact",
+     "link": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/",
+     "angle": "Rapporte que le groupe de ransomware présumé derrière l'attaque a pris contact avec le gouvernement.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/laplante-and-mckenna.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Lauren Roulston",
+     "title": "17,000 files stolen in Nova Scotia Government cybersecurity breach",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/potential-cybersecurity-breach-on-nova-scotia-health-under-investigation/",
+     "angle": "Confirme le nombre exact de 17 007 fichiers compromis.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/P7EKGHWXNJGSVNRTH6NZ2UYWNQ.jpg?auth=11b619342eafaf98339d1b6471dfae64c89c9e8f7f96c3678522b9e18b3bace2&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Total of 17,007 files breached in Nova Scotia government cyberattack",
+     "link": "https://halifaxherald.com/news/nova-scotia-news/nova-scotia-health-data-breach-cyberattack-hack-investigation/",
+     "angle": "Confirme le nombre total de fichiers compromis.",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2022/08/on-full-alert-newfoundland-and-labradors-cyberattack-prompti_wrkm2yr.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Nova scotia officials say no personal information accessed in government cyberattack",
+     "link": "https://www.thestar.com/news/canada/nova-scotia/nova-scotia-officials-say-no-personal-information-accessed-in-government-cyberattack/article_4ded96d9-dcb2-5210-a57f-a376bc1da6cb.html",
+     "angle": "Rapporte que des responsables disent qu'aucun renseignement personnel n'a été consulté.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le déficit de la Nouvelle-Écosse prévu à un sommet de 1,3 G$",
+   "summary": "Le déficit de la Nouvelle-Écosse est prévu à environ 1,3 billion de dollars dans la plus récente mise à jour financière, soit une baisse d'environ 142,5 millions de dollars par rapport au mois de septembre, mais il s'agit tout de même d'un chiffre record. Le déficit représente une hausse de 53,2 millions de dollars par rapport au budget déposé en février.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Michael Gorman",
+     "title": "N.S. deficit less record-setting today than it was in September",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/n-s-deficit-less-record-setting-today-than-it-was-in-september-9.7465955?cmp=rss",
+     "angle": "Compare la prévision de déficit actuelle au chiffre de septembre, faisant voir une amélioration de 142,5 millions de dollars.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/db2c8d9d-05e6-46d7-beb9-a8ea234b6534,1797533359662/full/max/0/default.jpg?im=Crop%2Crect%3D%28288%2C905%2C2551%2C1434%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Jesse Thomas",
+     "title": "Nova Scotia deficit sits around $1.3 billion, despite moderate economic growth",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/nova-scotia-deficit-sits-around-13-billion-despite-moderate-economic-growth/",
+     "angle": "Situe le déficit par rapport à une croissance économique modérée et au budget de février.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/L5QJV5Z4IVAWDOXLQ62A2WVZUU.jpg?auth=3cbd69d7094cbbc1c4c5337f1563df1cb76ba08405c48f027f0a4434b497a449&smart=true&width=3337&height=1877",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Toujours des dépenses hors budget et un déficit qui frôle 1,3 G$ en Nouvelle-Écosse",
+     "link": "https://ici.radio-canada.ca/article/info/2308152/deficit-nouvelle-ecosse-depenses-hors-budget",
+     "angle": "Coverage en français, y compris les appels de l'opposition à réglementer les dépenses hors budget.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/john-lohr-40306.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "December forecast projects $1.3-billion deficit for Nova Scotia",
+     "link": "https://halifaxherald.com/news/nova-scotia-news/nova-scotia-politics/december-forecast-billion-deficit-nova-scotia-costs-affordability/",
+     "angle": "Se penche plus précisément sur la prévision de décembre.",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/tch-tk121726lohr_306831572.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Nova scotia s improving economy reduces deficit projection to 1 34 billion",
+     "link": "https://www.thestar.com/news/canada/nova-scotia/nova-scotia-s-improving-economy-reduces-deficit-projection-to-1-34-billion/article_a2b89c7b-235a-56ca-9bb7-d1c175a4c7b0.html",
+     "angle": "Relie l'amélioration de l'économie à la prévision de déficit révisée.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Des femmes de la Nouvelle-Écosse attendent des années des soins gynécologiques",
+   "summary": "On dit à de nombreuses femmes de la Nouvelle-Écosse qu'elles doivent attendre de deux à cinq ans pour consulter un gynécologue, certaines décrivant des affections douloureuses et persistantes pendant l'attente. Une femme a dépensé 26 000 $ pour se rendre en Roumanie afin d'y subir une chirurgie, plutôt que de supporter l'attente.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lyndsay Armstrong",
+     "title": "N.S. women desperate for solutions to 'painful,' lengthy wait for gynecology care",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/n-s-women-desperate-for-solutions-to-painful-and-lengthy-wait-for-gynecology-care-9.7465096?cmp=rss",
+     "angle": "Profile d'une femme en particulier qui a payé 26 000 $ pour une chirurgie en Roumanie plutôt que d'attendre.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ee632f3f-8ba0-499f-9187-c0bddf34704d,1797507457457/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5195%2C2922%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "N.S. women desperate for solutions to 'painful' and lengthy wait for gynecology care",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/ns-women-desperate-for-solutions-to-painful-and-lengthy-wait-for-gynecology-care/",
+     "angle": "Reportage plus large sur le vécu des femmes atteintes d'affections douloureuses et les longs délais d'attente.",
+     "also_in": [
+      "Global News",
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/WSQTGN6RFJA5HMWVVY2SMLL7HE.jpg?auth=58f480aa84a5f996408315b0997a443fd303e26e96d1110854c894da181d8253&smart=true&width=1400&height=788",
+     "image_credit": "Darren Calabrese"
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Les coupes à l'aide juridique nuiront aux délais judiciaires, dit un avocat",
+   "summary": "Un avocat de la clinique d'enseignement du droit de l'université Dalhousie University dit que les récentes coupes budgétaires à Nova Scotia Legal Aid ralentissent déjà la processus judiciaire et pourraient finir par avoir des répercussions sur les délais de la règle Jordan.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Tom Ayers",
+     "title": "Concerns raised over N.S. legal aid cuts possibly affecting time limits on cases",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotia-legal-aid-cuts-could-affect-case-time-limits-9.7466138?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8a99da40-c839-4621-9d8e-912aabbd0e65,1796071739157/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C31%2C3128%2C1759%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Nova Scotia renforce la réglementation des maisons funéraires après des crémations erronées",
+   "summary": "Nova Scotia bonifie la réglementation des maisons funéraires et des directeurs funéraires après des incidents qui comprenaient deux crémations erronées et la découverte de nombreux conteneurs de cendres humaines conservés en entreposage pendant des années.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Wrongful cremations, stored ashes lead N.S. to strengthen funeral home regulations",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/wrongful-cremations-stored-ashes-ns-strengthens-funeral-home-regulations-9.7465192?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.2492330,1416328383000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un groupe en cour contre le ministère fédéral des Pêches",
+   "summary": "Nature Nova Scotia en cour contre Department of Fisheries and Oceans au sujet de sa décision de fermer deux installations à Mactaquac, N.-B., et à Coldbrook, N.-É., qui offraient des banques de gènes vivantes pour préserver une espèce de saumon en voie de disparition.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Giuliana Grillo de Lambarri",
+     "title": "N.S. group takes DFO to court over closure of fish research facilities in N.S., N.B.",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/n-s-group-takes-dfo-to-court-over-closure-of-fish-research-facilities-in-n-s-n-b-9.7466260?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.3802383,1476309875000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1472%2C828%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Des intervenants craignent pour les locataires de chambres chez l'habitant",
+   "summary": "Les locataires de chambres — des personnes qui partagent une cuisine ou une salle de bain commune avec leur propriétaire — ont été retirés de la Residential Tenancies Act Loi sur la location de logements de la Nouvelle-Écosse, et des intervenants craignent que ce changement ne les mette en danger.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Angela Capobianco",
+     "title": "Advocates warn Nova Scotia’s new tenancy rules could put boarders at risk",
+     "link": "https://globalnews.ca/news/12197161/residential-tenancies-act-nova-scotia-boarders/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/tenancies-act-update-still-1.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Tarifs sur les pièces d'éoliennes : Houston avait averti Carney l'an dernier",
+   "summary": "La Nouvelle-Écosse compte 900 mégawatts de projets éoliens à différents stades de construction.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Tarifs sur les pièces d’éoliennes : Houston avait averti Carney l’an dernier",
+     "link": "https://ici.radio-canada.ca/article/info/2308043/tarifs-pieces-eoliennes-nouvelle-ecosse",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/construction-eolienne-parc-eolien.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Les députés jugent insuffisantes les modifications à la couverture médicale",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Changes coming to Nova Scotia out-of-province medical coverage, MLAs say it’s not enough",
+     "link": "https://halifaxherald.com/news/nova-scotia-news/changes-coming-to-nova-scotia-out-of-province-medical-coverage-mlas-say-its-not-enough/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/image-5-_306821700.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Second Harvest transforme les surplus alimentaires de la Nouvelle-Écosse en repas",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Second Harvest helping to turn Nova Scotia food waste into meals amid growing food insecurity",
+     "link": "https://halifaxherald.com/news/second-harvest-helping-to-turn-food-waste-into-meals-amid-growing-food-insecurity/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/secondharvest_306819546.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

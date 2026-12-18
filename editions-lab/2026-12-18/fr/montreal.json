@@ -1,0 +1,287 @@
+{
+ "format": 4,
+ "date": "2026-12-18",
+ "edition": "montreal",
+ "name": "Greater Montréal, Montérégie, Laval, Lanaudière & Laurentides",
+ "scanned": 1322,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Des Montréal réagissent à l'adoption du budget 2027 du conseil",
+   "summary": "Les conseillers municipaux de Montréal ont voté 38 contre 24 pour adopter le budget 2027 de la ville et son plan d'investissement en capital de 10 ans, qui comprend une hausse moyenne de 6,5 % de la taxe foncière. La hausse touchera les propriétaires, qui peuvent répercuter une partie du coût supplémentaire sur les locataires. Le budget représente aussi un recul pour les efforts de verdissement de la ville.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Lola Kalder",
+     "title": "‘She has betrayed us’: Montrealers react to city council voting to adopt 2027 budget",
+     "link": "https://montreal.citynews.ca/2026/12/17/reaction-city-council-vote-adopt-budget/",
+     "angle": "Les réactions de Montréalais au vote du budget, y compris des critiques de la hausse fiscale.",
+     "also_in": [],
+     "image": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/Daniel-Tran-1024x768.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "How Montreal's tax hike will trickle down to renters",
+     "link": "https://www.cbc.ca/player/play/9.7466849?cmp=rss",
+     "angle": "CBC explique comment la hausse de 6,5 % de la taxe foncière se répercutera sur les locataires par le biais des propriétaires.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/efa7c450-7817-4878-8e4f-9755a5184778,1797560025758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Greening of Montreal suffers a setback under city’s controversial budget",
+     "link": "https://montrealgazette.com/news/local-politics/montreal-budget-cuts-green-spaces-climate-change-environment/",
+     "angle": "Montreal Gazette fait rapport sur l'impact du budget sur les initiatives de verdissement de la ville.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/0919-city-trees-0013_298793050.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Une mère prend la parole après les accusations contre un pédiatre",
+   "summary": "Le Dr François Raymond, un pédiatre accusé d'agression sexuelle sur un mineur, a travaillé pendant près de 10 ans dans une école primaire à Longueuil, où il interagissait avec des enfants au moins deux fois par semaine. Une mère est prise la parole en réponse aux allégations.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Noovo Info",
+     "title": "Mother speaks out after pediatrician accused of sexual assault",
+     "link": "https://www.ctvnews.ca/montreal/on-patrol/article/mother-speaks-out-after-pediatrician-accused-of-sexual-assault/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VLFT2MT5KRDS7BSKRJNWAWD2XM.jpg?auth=c443fa796db980bdbca709344502f775628213b8d1eed039e46fff01007c1bf5&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un patient montréalais attend un mois pour une procédure au foie",
+   "summary": "Louis-Philip Champagne, un Montréalais atteint d'un cancer colorectal de stade 4, fait face à une attente de plus d'un mois pour une procédure d'ablation par radiofréquence au CHUM afin de traiter une lésion au foie. Sa procédure est prévue pour le 6 janvier.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Gareth Madoc-Jones",
+     "title": "Montreal cancer patient faces month-long wait for liver procedure at CHUM",
+     "link": "https://montreal.citynews.ca/2026/12/17/montreal-cancer-patient-month-wait-chum/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/CHUM-2-1024x768.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Des hôpitaux montréalais toujours sans téléviseurs après une faillite",
+   "summary": "Plusieurs hôpitaux sous l'égide du McGill University Health Centre sont toujours sans téléviseurs au lit après que le fournisseur a fait faillite en août 2025. Aucune solution de rechange n'a été trouvée, laissant des patientes comme une femme de 89 ans au Royal Victoria Hospital sans accès à un téléviseur pendant des séjours prolongés.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Leah Hendry",
+     "title": "Many Montreal-area hospitals still without bedside TVs after supplier’s bankruptcy",
+     "link": "https://www.cbc.ca/news/canada/montreal/many-montreal-area-hospitals-still-without-bedside-tvs-9.7464444?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/4b8cde0f-feb8-4813-9035-efdd04b4aec8,1797450313175/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C890%2C500%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Santa Cabrini Hospital a un nouveau bloc opératoire, mais les chirurgies sont retardées",
+   "summary": "La construction d'un nouveau bloc opératoire au Santa Cabrini Hospital de Montréal est terminée, mais il demeure flou quant au moment où les chirurgies y débuteront réellement.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Matt Gilmour",
+     "title": "Santa Cabrini Hospital has a new operating block, but surgeries have yet to begin",
+     "link": "https://www.ctvnews.ca/montreal/article/santa-cabrini-hospital-has-a-new-operating-block-but-surgeries-have-yet-to-begin/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4KI6O2NVGVQPGKB3FSFJWASPKE.jpg?auth=0ddb7e18ab03dbc9c9e1ced9d58b79153d7f7cbd92d4081480e9982f0ac6bb15&smart=true&width=800&height=449",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Un bailleur montréalais verrouille les employés d'entretien en pleine dispute",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Montreal housing agency locks out maintenance workers amid labour dispute",
+     "link": "https://montrealgazette.com/news/montreal-housing-agency-shdm-labour-dispute/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/0920-city-blue-collar-strike-9660_305301899.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Des déportations croissantes à Park Extension semment la peur chez les demandeurs",
+   "summary": "Plusieurs résidents de Parc-Extension dont le statut d'immigration est précaire disent vivre dans la peur alors que le nombre de déportations depuis le quartier montréalais augmente.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Cassandra Yanez-Leyton, Gabriel Guindi",
+     "title": "Rising deportations in Montreal's Park Ex leave asylum seekers in fear",
+     "link": "https://www.cbc.ca/news/canada/montreal/cbsa-food-bank-visit-deportations-park-ex-asylum-seekers-9.7463956?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/65d31361-5976-4703-ada6-7e3e06e8a73c,1797532463321/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C343%2C1309%2C736%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le nombre de réclamations pour nids-de-poule a doublé à Montréal",
+   "summary": "Le service juridique de la Ville de Montréal a reçu 3351 demandes pour des dommages causés à des véhicules par des nids-de-poule, un chiffre qui a plus que doublé en un an.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Nids-de-poule : le nombre de réclamations a plus que doublé en 1 an à Montréal",
+     "link": "https://ici.radio-canada.ca/article/info/2308216/nid-de-poule-montreal-reclamations-colmatage",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/nids-de-poule-a-montreal-sur-la-photo-un-petit-cratere-de-nids-de-poules-potholes-nid-de-poules-photo-prise-au-coin-des-rues-hochelaga-et-honore-beaugrand-a-montreal-quebec-canada-le-19-mars-202-81196.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La Casa ajoute 12 chambres pour les hommes sans-abri",
+   "summary": "L'organisme La Casa, qui vient en aide aux hommes en situation d'itinérance, ajoute 12 chambres à son offre de services.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Itinérance : « La Casa m’a sauvé la vie »",
+     "link": "https://ici.radio-canada.ca/article/info/2307516/itinerance-hommes-logement-casa-longueuil",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/casa-longueuil-itinerance-logement-hommes-64295.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Saint-Pie augmente la taxe foncière de 18 %",
+   "summary": "La ville de Saint-Pie, dans la région de la Montérégie au Québec, augmente sa taxe foncière de 18 %.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Rachel Lau",
+     "title": "This Quebec town is raising property taxes by 18%",
+     "link": "https://www.ctvnews.ca/montreal/article/this-quebec-town-is-raising-property-taxes-by-18/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/J3U23U7LTTDEZDT3GLLXCKEF34.jpg?auth=3a0106c6c00c348f4f7465218bd7a003371c251527b933d117368fbf5ab10370&smart=true&width=2046&height=1151",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La mairesse de Île-Bizard-Sainte-Geneviève rappelle qu'il est interdit de chasser",
+   "summary": "La mairesse de Île-Bizard-Sainte-Geneviève, Danielle Myrand, a rappelé aux braconniers éventuels qu'il est interdit de chasser dans les Grands Parcs de l'Ouest.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Rachel Lau",
+     "title": "No hunting allowed in Grands Parcs de l’Ouest, reminds mayor",
+     "link": "https://www.ctvnews.ca/montreal/article/no-hunting-allowed-in-grands-parcs-de-louest-reminds-mayor/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/MLKOY3ATXZBZRBKW7VZT4AM3QU.jpeg?auth=21bf8cf16f1d9f8fb23f37091c6c00eaf06368757395b52ba696fcda2625d793&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Un projet de serre-restaurant envisagé près du parc Laurier",
+   "summary": "Un pôle alimentaire associé aux Fermes Lufa, proposant des aliments «de la ferme à la table», a reçu une première approbation du Plateau-Mont-Royal.",
+   "articles": [
+    {
+     "outlet": "Mon Plateau",
+     "author": "Devin Ashton-Beaucage",
+     "title": "Un projet de serre-restaurant est envisagé près du parc Laurier",
+     "link": "https://www.monplateau.info/un-projet-de-serre-restaurant-est-envisage-pres-du-parc-laurier/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://storage.ghost.io/c/f3/82/f38224d3-51c5-4882-bfb5-c6b5606797c8/content/images/2026/12/RenduDeLaRoche-1.webp",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  }
+ ]
+}

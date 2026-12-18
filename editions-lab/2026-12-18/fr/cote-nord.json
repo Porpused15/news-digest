@@ -1,0 +1,97 @@
+{
+ "format": 4,
+ "date": "2026-12-18",
+ "edition": "cote-nord",
+ "name": "Côte-Nord",
+ "scanned": 1322,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique fédérale",
+   "headline": "La loi C-39 adoptée, des réactions sur la Côte-Nord",
+   "summary": "La loi C-39, qui porte officiellement le nom de Loi concernant certaines mesures visant à renforcer l'économie, a reçu l'approbation du Sénat. La législation vise à accélérer la mise en chantier de projets considérés d'intérêt national par le fédéral. La sénatrice Michèle Audette dit que la Côte-Nord risque d'être particulièrement touchée par la loi.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "C-39 est adopté. Qu’est-ce que ça signifie pour la Côte-Nord?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/cote-a-cote/segments/rattrapage/2559325/c-39-est-adopte-qu-est-ce-que-ca-signifie-pour-cote-nord",
+     "angle": "Fait le tour de la situation sur la Côte-Nord et ailleurs dans la province, avec la journaliste Laurana Genest à Baie-Comeau.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/baie-comeau-generique-hiver-saint-george-manicouagan-3.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’adoption de la loi C-39 résonne sur la Côte-Nord",
+     "link": "https://ici.radio-canada.ca/article/info/2308200/loi-projets-interets-nationaux-region",
+     "angle": "Présente les réactions de la Côte-Nord, dont celle de la sénatrice Michèle Audette.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/c39-environnement-manifestation-climat-autochtones.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Les 60 premiers jours de la nouvelle députée de René-Lévesque",
+   "summary": "Parmi les dossiers sur la table de la nouvelle députée de René-Lévesque, celui de la scierie Outardes a occupé une place importante dans son agenda.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les 60 premiers jours de la nouvelle députée de René-Lévesque",
+     "link": "https://ici.radio-canada.ca/article/info/2308209/odette-lavigne-bilan-debut-mandat",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/odette-lavigne-bilan-debut-mandat.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "5e direction en 5 ans dans une école de Fermont",
+   "summary": "La Polyvalente Horizon-Blanc de Fermont vient de recruter une nouvelle directrice, la cinquième en cinq ans. Le personnel espère qu'elle va rester.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "5e direction en 5 ans dans une école de Fermont",
+     "link": "https://ici.radio-canada.ca/article/info/2307876/ecole-secondaire-direction-fermont",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ecole-fermont-decouverte-horizon-blanc-2.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cote-nord"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "format": 4,
+ "date": "2026-12-18",
+ "edition": "pe",
+ "name": "Prince Edward Island",
+ "scanned": 1322,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un plan de réduction des polluants éternels attendu dans les prochains mois",
+   "summary": "Le député Bobby Morrissey dit que le plan visant à régler le problème des polluants éternels dans le réseau d'eau de Slemon Park devrait être finalisé dans les prochains mois. Les résidents ont été avisés pour la première fois de la présence de PFAS dans trois puits il y a presque deux ans et reçoivent des filtres à eau depuis.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Here's an update on Slemon Park's problem with 'forever chemicals'",
+     "link": "https://www.cbc.ca/player/play/9.7466528?cmp=rss",
+     "angle": "Rapporte la chronologie des faits et la situation actuelle des filtres à eau pour les résidents.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/631bc5eb-863a-402d-a1e0-539870355632,1797548029131/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Polluants éternels : vers une solution pour l’eau de Slemon Park",
+     "link": "https://ici.radio-canada.ca/article/info/2308030/plan-pfas-slemon-park",
+     "angle": "Reportage en français confirmant que les résidents pourraient enfin voir la fin de la crise.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/eau-potable-evier-lavabo-cuisine-robinet-aqueduc-verre-19485.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Les pharmaciens de l'Î.-P.-É. peuvent maintenant traiter les infections des oreilles et des sinus",
+   "summary": "Le programme Pharmacy Plus P.E.I. élargi couvre maintenant les infections de l'oreille moyenne, l'otite de baigneur et les infections des sinus dans les pharmacies participantes de la province. Les pharmaciens peuvent maintenant traiter 38 problèmes de santé courants, indique la province dans un communiqué de jeudi.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Thinh Nguyen",
+     "title": "Pharmacists in P.E.I. can now assess and treat ear and sinus infections",
+     "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-ear-sinus-infections-pharmacies-9.7465673?cmp=rss",
+     "angle": "Répertorie les affections nouvellement visées par le programme.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/bcd08bb9-8662-4a51-8545-19cd7d110207,1760988068550/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les pharmaciens de l’Î.‑P.‑É. peuvent maintenant traiter les oreilles et les sinus",
+     "link": "https://ici.radio-canada.ca/article/info/2308202/pharmaciens",
+     "angle": "Reportage en français signalant que les pharmaciens peuvent maintenant traiter 38 problèmes de santé courants.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rhume-grippe-eternuer-allergies-sinusite.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil municipal de Charlottetown rejette le zonage pour maisons unifamiliales",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "author": "",
+     "title": "Charlottetown council votes down rezoning that would have replaced duplexes with single family homes",
+     "link": "https://theguardian.ca/news/charlottetown-council-votes-against-zoning-change/",
+     "angle": "Le reportage du Guardian sur le vote du conseil.",
+     "also_in": [],
+     "image": "https://theguardian.ca/wp-content/uploads/sites/4/2020/10/dsc8071-7.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Charlottetown cède des terrains pour développer le logement abordable",
+   "summary": "Le conseil municipal de Charlottetown a voté à l'unanimité pour céder deux parcelles de terre à l'organisme Habitat for Humanity en vue d'un projet de logements abordables. Matt Pelletier, conseiller du district 1 et président de la commission des finances, de l'audit, des appels d'offres et de l'administration, en a discuté au micro du Réveil Île-du-Prince-Édouard.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Charlottetown cède des terrains pour développer le logement abordable",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/le-reveil-ile-du-prince-edouard/segments/rattrapage/2558383/ville-charlottetown-fait-don-parcelles-pour-un-projet-logement-abord",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/emission/16x9/matt-pelletier-charlottetown-logement.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "P.E.I. Federation of Agriculture exhorte les municipalités à protéger les terres agricoles",
+   "summary": "La P.E.I. Federation of Agriculture dit que le gouvernement devrait exiger par la loi que les municipalités tiennent compte de la protection des terres agricoles dans leurs décisions de planification, les encourageant à construire en hauteur plutôt qu'en étalage.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lucas McInnis",
+     "title": "To protect P.E.I.'s farmland, municipalities urged to build up and not out",
+     "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-farmland-protection-municipal-plans-density-9.7466516?cmp=rss",
+     "angle": "Le reportage de CBC sur la demande de la fédération d'imposer des exigences légales de protection des terres agricoles.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/87f78a4c-4fe8-4031-9ab4-a90b5565d68d,1776190081346/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "L'office de réglementation de l'île approuve l'achat de turbines de Maritime Electric",
+   "summary": "La Island Regulatory and Appeals Commission a donné le feu vert à Maritime Electric pour l'achat d'une paire de turbines de combustion afin de produire plus d'électricité sur l'Î.-P.-É.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lucas McInnis",
+     "title": "Maritime Electric gets the go-ahead to generate power using combustion turbines",
+     "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-irac-maritime-electric-go-ahead-power-combustion-turbines-9.7466272?cmp=rss",
+     "angle": "Le reportage de CBC sur l'approbation réglementaire.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6663655,1755704592000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C375%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Guardian",
+     "author": "",
+     "title": "P.E.I. electricity regulator approves diesel turbine proposal",
+     "link": "https://theguardian.ca/news/pei-electricity-regulator-approves-controversial-diesel-turbine-proposal/",
+     "angle": "Le reportage de The Guardian sur l'approbation de la proposition de turbine diesel.",
+     "also_in": [],
+     "image": "https://theguardian.ca/wp-content/uploads/sites/4/2026/01/0327-qp-energy-distribution-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le chef libéral de l'Î.-P.-É. frustré par la hausse tarifaire et les problèmes de capacité",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "author": "",
+     "title": "P.E.I. Liberal leader frustrated that proposed power rate hike not solving capacity issues",
+     "link": "https://theguardian.ca/news/pei-proposed-power-rate-hike-faces-criticism/",
+     "angle": "Le reportage du Guardian sur la frustration du chef libéral face à la hausse tarifaire proposée.",
+     "also_in": [],
+     "image": "https://theguardian.ca/wp-content/uploads/sites/4/2026/12/1214-gd-me-rate-reaction-1_306793960.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Une vérification juge inadéquate l'application de la pension alimentaire à l'Î.-P.-É.",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "author": "",
+     "title": "Audit finds P.E.I. child support enforcement inadequate, 10 years after previous review",
+     "link": "https://theguardian.ca/news/pei-audit-finds-child-support-enforcement-inadequate/",
+     "angle": "Le reportage du Guardian sur les conclusions de la vérification, une décennie après un examen précédent.",
+     "also_in": [],
+     "image": "https://theguardian.ca/wp-content/uploads/sites/4/2026/12/1215-gd-ag-child-support-care-1_306810568.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Des incidents concernant des enfants signalés trop tard à l'Île-du-Prince-Édouard, selon un rapport",
+   "summary": "Un rapport conclut que des incidents concernant des enfants ont été signalés trop tard à l'Île-du-Prince-Édouard. Au cours de la période de vérification, le ministère a reçu neuf allégations.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des incidents concernant des enfants signalés trop tard à l’Î.-P.-É., selon un rapport",
+     "link": "https://ici.radio-canada.ca/article/info/2307806/rapport-verificateur-signalement-incidents-enfants",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/darren-noonan-verificateur-general-ile-du-prince-edouard-76453.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Elections P.E.I. propose des lois contre l'altération du matériel de campagne",
+   "summary": "Elections P.E.I. propose des modifications qui rendraient illégal le retrait ou l'altération de panneaux et d'affiches électoraux, après qu'un volontaire a été filmé par une sonnette vidéo en train de prendre un dépliant du Green Party l'été dernier. CBC rapporte sur la possibilité que ces modifications soient en place avant la prochaine élection.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Elections P.E.I. wants laws that address tampering with campaign materials",
+     "link": "https://www.cbc.ca/player/play/9.7466520?cmp=rss",
+     "angle": "Le reportage de CBC sur les modifications proposées et le calendrier de leur mise en œuvre.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/95ba9ce7-c99a-4f01-8c3a-d752ba10f89e,1783980279012/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C449%2C3780%2C2126%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Le traversier Nouvelle-Écosse–Î.-P.-É. bat des records de passagers",
+   "summary": "La Northumberland Ferries Limited dit avoir célébré un achalandage record de passagers cette saison, de même qu'une année jalon pour le service.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lucas McInnis",
+     "title": "N.S.-P.E.I. ferry service saw record passenger traffic this season, operator says",
+     "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-northumberland-ferries-limited-record-traffic-9.7466064?cmp=rss",
+     "angle": "Le reportage de CBC sur les chiffres record du traversier et l'année jalon.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0b9bc1e6-5d1a-48fe-8e0c-6362528eea65,1767818139108/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Des services de l'Î.-P.-É. perturbés après l'annonce d'une vulnérabilité de Microsoft",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "author": "",
+     "title": "Some P.E.I. services disrupted after Microsoft announces vulnerability",
+     "link": "https://theguardian.ca/news/some-pei-services-disrupted-after-microsoft-announces-vulnerability/",
+     "angle": "Le reportage de The Guardian sur les perturbations de services liées à une vulnérabilité de Microsoft.",
+     "also_in": [],
+     "image": "https://theguardian.ca/wp-content/uploads/sites/4/2026/12/1114-biz-wire-microsoft_287403376.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

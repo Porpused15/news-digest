@@ -1,0 +1,399 @@
+{
+ "format": 4,
+ "date": "2026-12-18",
+ "edition": "ab",
+ "name": "Alberta",
+ "scanned": 1322,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Cyberattaque en Alberta : NAS et numéros de soins de santé exposés",
+   "summary": "Un groupe criminel a publié en ligne des renseignements personnels d'Albertains, dont des noms, des dates de naissance, des adresses, des numéros de soins de santé et des numéros d'assurance sociale, après une cyberattaque visant un système gouvernemental provincial. La violation a impliqué environ 500 gigaoctets de données, et le gouvernement determine encore combien de personnes sont touchées.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jennifer Keiller",
+     "title": "Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack",
+     "link": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-health-care-numbers-sins-9.7466321?cmp=rss",
+     "angle": "Énumère les types précis de renseignements personnels volés.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/19f8b2a6-5ee9-42cb-8e45-ef875be98adc,1797553799454/full/max/0/default.jpg?im=Crop%2Crect%3D%28528%2C282%2C4653%2C2617%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Social insurance, health-care numbers breached in Alberta government cyberattack",
+     "link": "https://calgary.citynews.ca/2026/12/17/alberta-government-cybersecurity-breach-update/",
+     "angle": "Cite un haut fonctionnaire, Ron Anderson, au sujet des efforts continus pour determiner le nombre de personnes touchées.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Brittany Ekelund",
+     "title": "Cybersecurity breach included Albertans’ social insurance, health-care numbers: province",
+     "link": "https://www.ctvnews.ca/edmonton/article/cybersecurity-breach-included-albertans-social-insurance-health-care-numbers-province/",
+     "angle": "Precise l'ampleur de la violation à 500 gigaoctets de données.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VZD5UU5XRPIMWQ7PUADZDHZDG4.jpg?auth=f693b90c1d095fe4357b9756f269616f8140a50e070ca697a18af175761da381&smart=true&width=1400&height=915",
+     "image_credit": "JONATHAN HAYWARD"
+    },
+    {
+     "outlet": "Global News",
+     "author": "Karen Bartko",
+     "title": "SIN, health-care numbers breached in cyberattack on Alberta government",
+     "link": "https://globalnews.ca/news/12197249/alberta-government-cyberattack-information/",
+     "angle": "Indique que la violation est survenue samedi et qu'elle visait un système de essais contenant des données réelles et fausses.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2014/04/social-insurance-number-e1461629022756.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "Paul Cowley",
+     "title": "Alberta government provides cyber attack update",
+     "link": "https://reddeeradvocate.com/2026/12/17/alberta-government-provides-cyber-attack-update/",
+     "angle": "Identifie le point d'entree comme un programme de formation du gouvernement provincial et relie la mise a jour a une date du 12 decembre.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Criminal group published Albertans’ SINs, names, health care numbers in cyberattack",
+     "link": "https://edmontonjournal.com/news/alberta-politics/alberta-cyberattack-sin-healthcare-number/",
+     "angle": "Confirme que le groupe criminel a publie les données volees.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/1120-sb-ridings.SB_.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "L'Alberta prolonge le plein alitement de la taxe sur le carburant",
+   "summary": "Le gouvernement de l'Alberta continuera son alitement de la taxe sur le carburant de 13 cents par litre jusqu'au 31 mars 2027. Le ministre des Finances Jason Nixon a indique que le surplus projete de 8,5 milliards de dollars de la province est une raison importante de la prolongation, meme si les recents prix du petrole n'ont pas atteint le seuil du gouvernement pour la declencher.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Alberta government extending fuel tax relief through March 2027",
+     "link": "https://www.cbc.ca/news/canada/edmonton/alberta-government-extending-fuel-tax-relief-through-march-2027-9.7466269?cmp=rss",
+     "angle": "Relie la prolongation a la projection de surplus de 8,5 milliards de dollars de la province.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/90944ca4-beb7-4ae3-99a0-174c1627cf50,1797541131334/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Alberta extends fuel tax holiday for 3 more months",
+     "link": "https://globalnews.ca/news/12196919/alberta-fuel-tax-extension/",
+     "angle": "Note que la prolongation survient meme si les prix du petrole n'atteignent pas le seuil du gouvernement.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2025/06/gas-pumps-montreal.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Michael Ranger",
+     "title": "Alberta to renew gas tax holiday for three more months",
+     "link": "https://calgary.citynews.ca/2026/12/17/alberta-to-renew-gas-tax-holiday-for-three-more-months/",
+     "angle": "Fournit le contexte de la decision d'origine en octobre et presente la prolongation comme couvrant les trois premiers mois de 2027.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "Susan Zielinski",
+     "title": "Alberta extends 13 cent fuel tax relief",
+     "link": "https://reddeeradvocate.com/2026/12/17/alberta-extends-13-cent-fuel-tax-relief/",
+     "angle": "Comprend une citation directe du gouvernement expliquant pourquoi l'alitement est prolonge.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Hannah Kavanagh",
+     "title": "Albertans to see relief at the pumps for another 3 months",
+     "link": "https://www.ctvnews.ca/edmonton/article/albertans-to-see-relief-at-the-pumps-for-another-3-months/",
+     "angle": "Confirmation breve du calendrier de la prolongation.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QUF327YBXVFUZJV3XG7K5CNTGE.jpeg?auth=f6a4d2ed809df2338a345397d73b6028fa225a80f3ef5482629ad292053886bb&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Alberta extends full fuel tax relief through end of March",
+     "link": "https://edmontonjournal.com/news/alberta-politics/alberta-extends-full-fuel-tax-relief/",
+     "angle": "Confirme la date limite de fin mars.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/20261126DB014.EJ_.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "L'Alberta et Ottawa prolongent d'un an l'entente des garderies a 15 $",
+   "summary": "L'Alberta et le gouvernement federal ont signe une deuxieme prolongation d'un an de leur entente sur l'apprentissage precoce et les services de garde a l'enfance, maintenant les frais a 15 $ par jour jusqu'au 31 mars 2028. La prolongation maintient l'abordabilite, mais ne resout pas la question d'une entente a plus long terme.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jack Farrell",
+     "title": "Alberta, Ottawa sign second, one-year extension of $15 daycare deal",
+     "link": "https://www.cbc.ca/news/canada/edmonton/alberta-ottawa-extend-daycare-deal-9.7466178?cmp=rss",
+     "angle": "Rapport simple sur la deuxieme prolongation d'un an.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7543907,1795063094362/full/max/0/default.jpg?im=Crop%2Crect%3D%28259%2C44%2C1610%2C905%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Ottawa, Alberta extend child-care fee agreement for 1 year",
+     "link": "https://globalnews.ca/news/12196765/alberta-child-care-fee-agreement-extension/",
+     "angle": "Confirme que les deux ordres de gouvernement sont d'accord pour la prolongation.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2025/07/9f5f6a441a17a67b355e21b967e8cca1c452242ddfec93c7e6a03bf5ec3f43e6.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "none",
+     "title": "Canada–Alberta Early Learning and Child Care Agreement extended through March 2028",
+     "link": "https://reddeeradvocate.com/2026/12/17/canada-alberta-early-learning-and-child-care-agreement-extended-through-march-2028/",
+     "angle": "Precise la date de fin, le 31 mars 2028, et nomme l'entente officielle.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Melissa Gilligan, Mark Villani",
+     "title": "Alberta’s $15-a-day daycare to continue until March 2028",
+     "link": "https://www.ctvnews.ca/calgary/article/albertas-15-a-day-daycare-to-continue-until-march-2028/",
+     "angle": "Met l'accent sur les incidences pour les familles de l'Alberta.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/GH6CPTVOXBAUPLIUVBWNAQ5X74.jpg?auth=85d80188b7f49f9cd97aff3b9c0d32bcb68d860d75726a4c54eeed9ed56595f0&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Alberta and Ottawa sign a second one-year childcare extension agreement",
+     "link": "https://edmontonjournal.com/news/alberta-politics/alberta-and-ottawa-sign-one-year-childcare-agreement/",
+     "angle": "Confirme la signature de la deuxieme entente de prolongation.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/childcare-presser_306834034.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Renouvellement des garderies à 15 $ pour un an, mais pas à long terme",
+     "link": "https://ici.radio-canada.ca/article/info/2308205/garderie-15-dollars-alberta",
+     "angle": "Note qu'aucune entente a plus long terme n'a ete conclue.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/demetrios-nicolaides-corey-hogan-garderie.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "La tribu des Blood accepte un reglement de 842 M$",
+   "summary": "Le chef et le conseil de la Blood Tribe ont accepte l'offre a prendre ou a laisser de 842 millions de dollars d'Ottawa, qui couvre deux litiges fonciers, mettant fin a unelutte qui a dure pres de 50 ans.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Emma Marshall",
+     "title": "Blood Tribe accepts $842M settlement in land claim suit after nearly 50-year fight",
+     "link": "https://www.cbc.ca/news/canada/calgary/blood-tribe-settlement-9.7464744?cmp=rss",
+     "angle": "Decrit l'acceptation de l'offre par le chef et le conseil et les deux litiges en cause.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.2946180,1529627338000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Litige foncier avec Ottawa : la tribu des Blood accepte un accord à l’amiable de 842 M$",
+     "link": "https://ici.radio-canada.ca/article/info/2308032/entente-reglement-differend-terres-premiere-nation-alberta",
+     "angle": "Couverture en francais confirmant le reglement apres 50 ans.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tribu-blood-alberta.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Stephen Hunt",
+     "title": "Blood Tribe settles decades-long land dispute with federal government",
+     "link": "https://www.ctvnews.ca/calgary/article/blood-tribe-settles-decades-long-land-dispute-with-federal-government/",
+     "angle": "Presente le reglement comme resolvant un litige foncier de decennies avec le gouvernement federal.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/REOEDPNSM5FNDP6KGJRHMNZLIM.jpeg?auth=24a29129135b52ebf825303cf42793022eaa3b87a893011aee84dba533c3a125&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "L'Alberta demande a la cour supreme d'examiner la constitutionnalite des cartes",
+   "summary": "Le gouvernement de l'Alberta a demande a la Alberta Court of Appeal d'examiner cinq questions theoriques au sujet des nouvelles cartes electorales de la province, dont de savoir si elles violent le droit a une representation electorable equitable et si elles ont ete creees par un processus legitime.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jack Farrell, Lisa Johnson",
+     "title": "Alberta government asks province's top court to weigh in on constitutionality of new riding maps",
+     "link": "https://www.cbc.ca/news/canada/edmonton/alberta-government-court-riding-maps-constitutionality-9.7466749?cmp=rss",
+     "angle": "Enumere les cinq questions theoriques que le gouvernement veut soumettre a la cour.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/26d36d16-733e-40c7-aae8-1757e264b874,1782882252548/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C25%2C2048%2C1152%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Alberta government asks court to weigh in on constitutionality of new riding maps",
+     "link": "https://calgary.citynews.ca/2026/12/17/alberta-court-constitutionality-new-riding-maps/",
+     "angle": "Presente les cartes comme controverses et relie la demande au gouvernement de la premiere ministre Danielle Smith.",
+     "also_in": [
+      "CTV News"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Alberta government seeks Court of Appeal reference on new electoral map",
+     "link": "https://edmontonjournal.com/news/alberta-politics/alberta-government-court-of-appeal-reference-electoral-map/",
+     "angle": "Confirme que le gouvernement seek une question theorique devant la cour d'appel.",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/20261124DB010.EJ_.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Alberta government asks court to weigh in on constitutionality of new riding maps (Alberta)",
+     "link": "https://www.castanet.net/news/Alberta/641555/Alberta-government-asks-court-to-weigh-in-on-constitutionality-of-new-riding-maps",
+     "angle": "Couverture supplementaire du meme arrete en conseil et des questions theoriques.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Une mine de charbon en Alberta amendee de 132 000 $",
+   "summary": "Un exploitant de mine de charbon a ete amende de 132 000 $ apres avoir rejete des eaux usees dont les niveaux de sediment etaient 17 fois la limite mensuelle permise dans la riviere Lovett, puis avoir attend des semaines pour aviser Alberta Energy Regulator.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Maggie Kirk",
+     "title": "Alberta coal mine fined for releasing wastewater with 17 times the allowed sediment limit",
+     "link": "https://www.cbc.ca/news/canada/edmonton/alberta-coal-mine-operator-fine-aer-9.7465056?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/07828cb1-4d82-41cc-9785-c2f65590d294,1797484423669/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C172%2C4843%2C2724%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Pres de 10 % des Albertains quittent les urgences sans soins",
+   "summary": "Pres de 10 % des plus de 2,3 millions de visites enregistrees aux services d'urgence de l'Alberta sont parties avant de voir un medecin, selon de nouvelles donnees.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Michael Franklin",
+     "title": "‘System has failed them’: Report finds almost 10% of Albertans leaving ERs without receiving care",
+     "link": "https://www.ctvnews.ca/calgary/article/system-has-failed-them-report-finds-almost-10-of-albertans-leaving-ers-without-receiving-care/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QAAMHUTYUBELRFJ3P7475B2KW4.jpg?auth=85fb36536a5b55f714b03d13463875e7dd1a2b99fa7a60e84163c83fdbaaac19&smart=true&width=3597&height=2024",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "L'operateur electrique de l'Alberta modifie ses regles sur les centres",
+   "summary": "Alberta Electric System Operator indique que le reseau actuel ne peut pas supporter la demande des centres de donnees, ce qui pousse a des changements de regles pour les nouveaux centres de donnees dans la province.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Brittany Ekelund",
+     "title": "Current grid can’t support data centre demand, prompting rule changes: AESO",
+     "link": "https://www.ctvnews.ca/edmonton/article/current-grid-cant-support-data-centre-demand-prompting-rule-changes-aeso/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/7LZQMZJAZQRKLVJPOEED52Q5L4.jpg?auth=6424b248566183f8a32017fb9cff933cb5dabf01e99998a777aedf6fd4e41557&smart=true&width=1020&height=576",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Permis de developpement accorde pour un centre de donnees en Alberta",
+   "summary": "Un permis de developpement a ete accorde pour le centre de donnees d'intelligence artificielle Malachite One en region rurale en Alberta.",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Development permit granted for Malachite One AI data centre in rural Alberta",
+     "link": "https://edmontonjournal.com/whitecourt/development-permit-malachite-one-ai-data-centre/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/1218-ej-malachite1-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Nenshi : le référendum « a réveillé les gens » avant 2027",
+   "summary": "Nenshi affirme que le référendum « a réveillé les gens » alors que l'Alberta se tourne vers les élections de 2027.",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Nenshi says referendum ‘woke people up’ as Alberta looks towards 2027 election",
+     "link": "https://edmontonjournal.com/news/alberta-politics/nenshi-says-referendum-woke-people-up-as-alberta-looks-towards-2027-election/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/sb1_2557.ej_-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

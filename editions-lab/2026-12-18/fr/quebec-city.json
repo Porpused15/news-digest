@@ -1,0 +1,77 @@
+{
+ "format": 4,
+ "date": "2026-12-18",
+ "edition": "quebec-city",
+ "name": "Québec City & Chaudière-Appalaches",
+ "scanned": 1322,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Blaney dresse le bilan de sa première année à la mairie de Lévis",
+   "summary": "Un an après son arrivée à la tête de Lévis, le maire Steven Blaney a fait son premier bilan. Il a justifié l'absence de provisions pour des poursuites de 53 M$ et dit espérer la fin du moratoire sur la construction.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Poursuites de 53 M$ : Blaney justifie l’absence de provisions",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2558373/bilan-2026-ville-levis",
+     "angle": "Présente la justification de Blaney sur l'absence de provisions pour les poursuites de 53 M$.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/steven-blaney-prosperite-levis-61413.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le maire de Lévis Steven Blaney espère la fin du moratoire sur la construction",
+     "link": "https://ici.radio-canada.ca/videos/1-10838840/maire-levis-steven-blaney-espere-fin-moratoire-sur-construction",
+     "angle": "Aborde l'espoir de Blaney que le moratoire sur la construction prenne fin.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/steven-blaney-entrevue-bilan-fin-annee-levis.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Plus de 13 G$ d'investissements pour la région de Québec, dit Lightbound",
+   "summary": "En entrevue de fin d'année, le député de Louis-Hébert Joël Lightbound a rappelé plus de 13 G$ d'investissements pour la région de Québec. Il estime avoir « coché beaucoup de cases pour soutenir le développement économique de la région » en 2026.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plus de 13 G$ d’investissements pour la région de Québec, rappelle Joël Lightbound",
+     "link": "https://ici.radio-canada.ca/videos/1-10838463/plus-13-g$-investissements-pour-region-quebec-rappelle-joel-lightbound",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/joel-lightbound-depute-louis-hebert-bilan-2026.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  }
+ ]
+}
