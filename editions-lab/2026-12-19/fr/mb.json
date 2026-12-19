@@ -1,0 +1,115 @@
+{
+ "format": 4,
+ "date": "2026-12-19",
+ "edition": "mb",
+ "name": "Manitoba",
+ "scanned": 1226,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le Manitoba légifère pour la suspension d'élus accusés de crimes graves",
+   "summary": "Le conseil municipal de Winnipeg a appuyé à l'unanimité une motion en faveur d'une modification de la charte municipale visant les élusmaking face à de graves accusations criminelles. Le Manitoba veut dorénavant permettre la suspension des élus municipaux accusés de tels crimes, à la suite de l'affaire Russ Wyatt.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Manitoba veut permettre de suspendre les élus municipaux accusés de crimes graves",
+     "link": "https://ici.radio-canada.ca/article/info/2308377/suspension-elus-crimes-graves",
+     "angle": "Explique le contexte de l'affaire Russ Wyatt qui a motivé la demande de Winnipeg à la province.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/palais-legislatif-manitoba-hiver.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Charles Lefebvre",
+     "title": "Council approves motion supporting city charter amendment for councillors facing legal issues",
+     "link": "https://www.ctvnews.ca/winnipeg/article/council-approves-motion-supporting-city-charter-amendment-for-councillors-facing-legal-issues/",
+     "angle": "Rapporte l'unanimité du vote du conseil municipal sur la motion.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/RDS54W5KBJEQTNMUTFXQR4WKGM.jpeg?auth=67da3b412579151f8b5f5bbb1769a97b1fe9ce8454b9d5de6118e775c8086792&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des revendications pour réduire les limites de vitesse autour des écoles",
+   "summary": "Depuis la fin du changement d'heure au Manitoba, trois élèves de la plus grande division scolaire de Winnipeg ont été percutés par des voitures. La Winnipeg School Division réclame à la Ville une réduction permanente des limites de vitesse autour de toutes ses écoles.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Fin du changement d'heure : des revendications pour la sécurité des élèves",
+     "link": "https://ici.radio-canada.ca/videos/1-10839140/fin-changement-heure-revendications-pour-securite-eleves",
+     "angle": "Contextualise les inquiétudes liées à l'obscurité matinale et mentionne deux accidents récents.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/brigadier-ecole-nuit.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Winnipeg School Division calls on City to permanently lower speed limits",
+     "link": "https://winnipeg.citynews.ca/2026/12/18/winnipeg-school-division-calls-on-city-to-permanently-lower-speed-limits/",
+     "angle": "Rapporte l'appel formel de la division scolaire et le nombre d'élèves percutés.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "De nombreux aigles intoxiqués au plomb aux centres de réhabilitation du Manitoba",
+   "summary": "Le Wildlife Haven Rehabilitation Centre au Manitoba prend soin de nombreux aigles souffrant d'un empoisonnement sévère au plomb, causé par des balles en ce métal. Un expert qualifie cette réalité évitable de menace pour la population nationale de ces oiseaux migratoires.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les aigles intoxiqués au plomb sont nombreux aux centres de réhabilitation du Manitoba",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-actuel/segments/rattrapage/2560325/impacts-negatifs-plomb-sur-aigles",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aigle-plomb-intoxication-wildlife-haven.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "La MMF offre désormais ses propres services généalogiques",
+   "summary": "La Manitoba Métis Federation prendra le relais de la Société historique de Saint-Boniface pour offrir les services de généalogie des Métis de la rivière Rouge, afin de protéger ses droits d'autonomie gouvernementale. La MMF publiera au début de janvier 2027 des précisions sur le processus de demande de généalogie aux fins de citoyenneté.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La MMF offre ses propres services généalogiques",
+     "link": "https://ici.radio-canada.ca/videos/1-10839717/mmf-offre-ses-propres-services-genealogiques",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mmf-federation-metis-manitoba.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

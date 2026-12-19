@@ -1,0 +1,132 @@
+{
+ "format": 4,
+ "date": "2026-12-19",
+ "edition": "pe",
+ "name": "Prince Edward Island",
+ "scanned": 1226,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Maritime Electric reçoit le feu vert pour acheter deux turbines de combustion",
+   "summary": "La Island Regulatory and Appeals Commission a statué jeudi pour permettre à Maritime Electric d'acheter deux turbines de combustion afin de produire plus d'électricité. Des militants ont dénoncé la décision, affirmant qu'elle est néfaste pour les Insulaires et pour l'environnement. Les deux turbines de 50 mégawatts chacune devraient être en service d'ici octobre 2029.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lucas McInnis",
+     "title": "Maritime Electric's turbine plan is bad for Islanders and the environment, advocates argue",
+     "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-irac-ruling-maritime-electric-combustion-turbines-reaction-9.7468039?cmp=rss",
+     "angle": "Détaille les objections des militants à la décision.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5866900e-2490-4208-a2c8-f624e2955a26,1795473292716/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Maritime Electric reçoit le feu vert pour acheter et installer deux turbines diesel",
+     "link": "https://ici.radio-canada.ca/article/info/2308388/approbation-turbines-diesel-maritime-electric",
+     "angle": "Fournit la capacité des turbines et la date d'entrée en service prévue.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/consommation-maritime-electric-fortis-inc-camion-logo-ipe.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "L'Île-du-Prince-Édouard élargit l'interdiction des cellulaires aux élèves du secondaire",
+   "summary": "Le gouvernement de l'P.E.I. a émis une directive mise à jour interdisant les cellulaires, les ordinateurs portables, les montres intelligentes, les lunettes intelligentes, les tablettes, les appareils de jeu et les écouteurs sans fil d'un bout à l'autre de la journée scolaire aux élèves de la 7e à la 9e année. L'interdiction entre en vigueur le 2 février 2027.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Taylor O'Brien",
+     "title": "Phones, smartwatches, wireless headphones part of tech ban for P.E.I. junior high students",
+     "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-schools-cellphone-ban-details-9.7467103?cmp=rss",
+     "angle": "Répertorie tous les appareils visés par l'interdiction élargie.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7306581,1724803026000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C59%2C3300%2C1856%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Cellulaires, montres intelligentes et tablettes interdits de la 7e à la 9e année",
+     "link": "https://ici.radio-canada.ca/article/info/2308398/durcissement-interdiction-cellulaire-ecole-ipe",
+     "angle": "Indique la date d'entrée en vigueur de l'interdiction.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/affiche-ecole-cellulaire-estrie-sherbrooke.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Des progrès signalés dans la lutte contre la galle des pommes de terre de l'P.E.I.",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "author": "",
+     "title": "Progress being made in combating P.E.I. potato wart",
+     "link": "https://theguardian.ca/news/progress-being-made-in-combating-pei-potato-wart/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://theguardian.ca/wp-content/uploads/sites/4/2026/12/1217-gd-potato-wart_306817272.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Charlottetown fait don de terrain à Habitat for Humanity",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Guardian",
+     "author": "",
+     "title": "Charlottetown donates land to Habitat for Humanity",
+     "link": "https://theguardian.ca/news/charlottetown-donates-land-to-habitat-for-humanity/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://theguardian.ca/wp-content/uploads/sites/4/2026/12/1215-gd-habitat-donation_306817920.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Tignish Seniors Home recherche des bénévoles en pleine flambée épidémique",
+   "summary": "La Tignish Seniors Home recherche des bénévoles pour aider à livrer des repas aux résidents alors que le personnel fait face à une flambée de coronavirus.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Thinh Nguyen",
+     "title": "Tignish Seniors Home looking for volunteers to serve meals amid COVID-19 outbreak",
+     "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-tignish-seniors-home-seeks-volunteers-serve-meals-9.7466959?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7554786,1749236602000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

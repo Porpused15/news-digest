@@ -1,0 +1,454 @@
+{
+ "format": 4,
+ "date": "2026-12-19",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 1226,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le premier ministre suspend la ministre de l'Intelligence artificielle",
+   "summary": "Le premier ministre du Québec, Paul St-Pierre Plamondon, a suspendu Anne Nguyen de ses fonctions de ministre de l'Intelligence artificielle, en milieu d'allégations selon lesquelles elle aurait exagéré ses credentials. Radio-Canada rapporte que Nguyen, qui détient également le portefeuille des affaires numériques, aurait inventé des diplômes et des réalisations, selon des CV qu'il a consultés. Le directeur général des élections du Québec dit ouvrir une enquête.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une ministre du PQ a menti sur ses diplômes",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10838714/une-ministre-pq-a-menti-sur-ses-diplomes",
+     "angle": "Détaille les allégations précises : que Nguyen aurait fabriquée des diplômes et des réalisations d'après des CV consultés par Radio-Canada.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-nguyen-assermentation.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Paul St-Pierre Plamondon suspend la ministre Anne Nguyen",
+     "link": "https://www.journaldequebec.com/2026/12/18/paul-st-pierre-plamondon-suspend-la-ministre-anne-nguyen",
+     "angle": "Récit en français de la suspension et de la raison invoquée par le premier ministre.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/ISO_ANNE_NGUYEN_frame_202204783c2a7-4cd5-4429-993d-24bd33a1061b_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1920&h=1080&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Hayley Carolan",
+     "title": "Quebec premier suspends Anne Nguyen from ministerial duties after résumé controversy",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-ai-minister-anne-nguyen-suspended-9.7466933?cmp=rss",
+     "angle": "Comprend les réactions des chefs d'opposition et la déclaration écrite du premier ministre.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/50ce49f6-bc79-46c4-a0d9-bab32ebf51de,1797631050900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5128%2C2884%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Rachel Lau",
+     "title": "Anne Nguyen suspended as investigation opens into allegations she embellished her resume",
+     "link": "https://www.ctvnews.ca/montreal/politics/article/anne-nguyen-suspended-until-allegations-she-embellished-her-resume-are-resolved/",
+     "angle": "Rapporte l'ouverture d'une enquête par le directeur général des élections au sujet des allégations.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/NHE6OQGAKUDQXHOOTLU2XZT44U.jpg?auth=1ca13f115a96a58e3d44128bca7257d90182828e8607fb20a1665c068600734a&smart=true&width=1400&height=997",
+     "image_credit": "Jacques Boissinot"
+    },
+    {
+     "outlet": "Global News",
+     "author": "Alessia Maratta",
+     "title": "Quebec premier suspends AI minister amid allegations she overstated credentials",
+     "link": "https://globalnews.ca/news/12198101/quebec-anne-nguyen-suspendend/",
+     "angle": "Aperçu bref de la suspension et des allégations concernant les credentials.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/ddfa18d6d83aaca28ad0285a54a94000513b60f878c79c28c689c2f3284ba2d1.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebec premier bows to opposition pressure to suspend minister of AI",
+     "link": "https://montrealgazette.com/news/provincial-news/provincial-politics/quebec-premier-bows-to-opposition-pressure-to-suspend-minister-of-ai/",
+     "angle": "Présente la suspension comme une réponse à la pression de l'opposition.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/paule-gauthier_305888355.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La Cour suprême invalidée une loi québécoise sur les interceptions routières",
+   "summary": "La Supreme Court of Canada a statué qu'une section du Code de la sécurité routière du Québec permettant aux policiers d'intercepter arbitrairement des automobilistes est inconstitutionnelle, concluant qu'elle mène au profilage racial et qu'elle porte gravement préjudice aux Noirs canadiens. La cour a conclu que les avantages pour la sécurité sont éclipsés par les préjudices subis par les personnes noires.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’interception routière sans motif mène au profilage racial, confirme la Cour suprême",
+     "link": "https://ici.radio-canada.ca/article/info/2308275/cour-supreme-interpellations-aleatoires-droit",
+     "angle": "Récit en français axé sur le raisonnement de la cour selon lequel les préjudices aux personnes noires l'emportent sur les avantages pour la sécurité.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cour-supreme-canada-23920.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Fini les interceptions «aléatoires» sans motifs par les policiers en raison du profilage racial",
+     "link": "https://www.journaldequebec.com/2026/12/18/fini-les-interceptions-aleatoires-sans-motifs-par-les-policiers-en-raison-du-profilage-racial",
+     "angle": "Sommaire en français de l'effet pratique de la décision sur les policiers québécois.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/Barrage_routier_Saguenay_02_2998575a440636-2c3c-44ce-ab2f-a298cd2c77a3_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=2250&h=2073&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Supreme Court strikes down Quebec traffic law, says it ‘severely harms’ Black Canadians",
+     "link": "https://www.ctvnews.ca/montreal/article/supreme-court-says-traffic-stops-unconstitutional-and-lead-to-racial-profiling/",
+     "angle": "Comprend la réaction de groupes de droits de la personne qui saluent la décision.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/5FQPZ3GHCMAP62AJIAE2OKI7TQ.jpg?auth=db9820e24e66a7f611465e7e61201bdb94f212eaeea45e66eb1855cc114e346a&smart=true&width=1400&height=1002",
+     "image_credit": "Ryan Remiorz"
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Reaction to Supreme Court’s ruling on random police stops in Quebec",
+     "link": "https://montreal.citynews.ca/2026/12/18/reaction-supreme-court-random-police-stops-quebec/",
+     "angle": "Réunit des réactions plus larges à la décision de diverses parties.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "'I just wanted to make a change,' says Montrealer after Supreme Court win on random police stops",
+     "link": "https://www.cbc.ca/news/canada/montreal/montreal-man-luamba-reaction-9.7468064?cmp=rss",
+     "angle": "Récit personnel d'un Montréalais directement touché par la loi.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f7d0453c-cbc6-4b5e-9522-f3000ddd3736,1797633285045/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "L'IA utilisée dans plus de la moitié des thèses de doctorat au Québec",
+   "summary": "Une étude de la TÉLUQ portant sur 50 000 mémoires et thèses produit dans les dernières années révèle que l'intelligence artificielle y laisse au moins la trace de son utilisation. Les documents rédigés ou retouchés par l'IA sont passés de 24 % en 2024 à 68 % en 2026. Adel O. Dahmane, vice-recteur à la formation et à la recherche à l'UQAR, affirme que ce constat amène les universités à réfléchir à la façon d'évaluer les étudiants.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’IA utilisée dans plus de la moitié des thèses de doctorat au Québec",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-apres-midi-est-a-nous/segments/rattrapage/2560341/deja-ia-dans-plus-moitie-theses-doctorat-au-quebec",
+     "angle": "Le constat général de l'étude et la réaction des universités, avec la voix d'Adel O. Dahmane.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/intelligence-artificielle-ai-ia.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Comment composer avec l’IA dans les thèses et les mémoires?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/cest-jamais-pareil/segments/rattrapage/2559759/evaluation-doctorants-a-ere-intelligence-artificielle",
+     "angle": "Le méthodologie de l'étude et les signes concrets de l'utilisation de l'IA dans les textes, selon Manu Tranquard.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/erasmus.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’IA à la maîtrise et au doctorat : un virage déjà bien visible à l’UQAC",
+     "link": "https://ici.radio-canada.ca/article/info/2308518/intelligence-artificielle-theses-etudes-superieures",
+     "angle": "La progression de l'utilisation de l'IA à l'UQAC, avec des chiffres par année.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pavillon-principal-uqac-chicoutimi.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "L'actrice Geneviève Bujold est morte à 84 ans",
+   "summary": "L'actrice montréalaise Geneviève Bujold est décédée vendredi matin à Los Angeles à l'âge de 84 ans. Elle avait notamment obtenu des éloges pour son rôle principal dans le drama historique «Anne of the Thousand Days» en 1969.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "L’actrice montréalaise Geneviève Bujold meurt à 84 ans",
+     "link": "https://www.journaldequebec.com/2026/12/18/lactrice-montrealaise-genevieve-bujold-meurt-a-84-ans",
+     "angle": "Le fait en lui-même : le décès et les circonstances.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/Bujold_Family_Genevieve_Bujold_19694276c63f-12d6-4595-80d8-96437ef59bae_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=799&h=1130&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Geneviève Bujold 1942-2026: «On a perdu notre belle Saya»",
+     "link": "https://www.journaldequebec.com/2026/12/18/genevieve-bujold-1942-2026---on-a-perdu-notre-belle-saya",
+     "angle": "Un regard sur sa carrière, dont sa contribution à un film d'animation 3D canadien.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/Saya9701e85c-725c-4ce1-bb74-7e620391c887_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=2048&h=1156&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Acclaimed Montreal-born actress Geneviève Bujold dies at 84",
+     "link": "https://www.cbc.ca/news/canada/montreal/montreal-actor-genevieve-bujold-dies-9.7467580?cmp=rss",
+     "angle": "La couverture en anglais de CBC, avec la confirmation du décès.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8049f1ac-a7a2-4149-bfc1-fea849f8d76b,1797618516458/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C290%2C5568%2C3132%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Montreal-born screen star Geneviève Bujold dies at age 84",
+     "link": "https://www.ctvnews.ca/montreal/article/montreal-born-screen-star-genevieve-bujold-dies-at-age-84/",
+     "angle": "Un portrait de carrière signé La Presse canadienne, avec le rappel de ses distinctions.",
+     "also_in": [
+      "Global News"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/2LG3EN4IXGLUF73TONGCWJTIQI.jpg?auth=6af036765c5513433cbcf283ad8f862c0f0ca9b44356b33b59857ceb28418b6d&smart=true&width=1400&height=933",
+     "image_credit": "Justin Tang"
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Hausse des demandes d'aide alimentaire à la veille des Fêtes",
+   "summary": "De plus en plus de citoyens avec un emploi ont recours à l'aide alimentaire parce qu'ils n'arrivent plus à boucler leur fin de mois. À Laval, qui présente le taux d'insécurité alimentaire le plus élevé de la province selon un rapport publié cette année, des organismes communautaires cherchent à mieux coordonner leurs efforts.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "«J’ai un travail correct, mais avec l’inflation, je n’ai pas le choix de venir ici» : Hausse des demandes d’aide alimentaire à la veille du temps des Fêtes",
+     "link": "https://www.journaldequebec.com/2026/12/18/jai-un-travail-correct-mais-avec-linflation-je-nai-pas-le-choix-de-venir-ici--hausse-des-demandes-daide-alimentaire-a-la-veille-du-temps-des-fetes",
+     "angle": "Les témoignages de personnes qui travaillent tout en ayant recours à l'aide alimentaire.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/531389_2998371fc2ab66-41d0-4622-94aa-1d926ca5b2ee_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=2048&h=1536&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Ainslie MacLellan",
+     "title": "Food insecurity has been rising in Laval, Que. These groups are trying to tackle it",
+     "link": "https://www.cbc.ca/news/canada/montreal/food-insecurity-laval-groups-relais-communautaire-au-panier-9.7463864?cmp=rss",
+     "angle": "La situation à Laval et la réponse des organismes communautaires.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1992b1d5-c44b-4bed-ac14-2cb223b780f7,1797443020562/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C124%2C2048%2C1152%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La commission de dérégulation du Québec trouve un « consensus alarmant »",
+   "summary": "Sébastien D'Astous, ministre délégué du Québec à l'efficacité gouvernementale et à la simplification réglementaire de l'État, dit que la commission consultative sur l'allègement réglementaire a trouvé un consensus « quite alarming » après trois semaines de travaux. D'Astous a dit à The Canadian Press que les Québécois sont « exaspérés » et « prêts » pour la dérégulation qui est annoncée.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Quebecers ‘exasperated’ and ‘ripe’ for deregulation, according to D’Astous",
+     "link": "https://montreal.citynews.ca/2026/12/18/quebec-deregulation-dastous/",
+     "angle": "Entrevue en anglais avec D'Astous détaillant sa characterization des conclusions et de l'humeur publique.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Commission D’Astous : les 12 travaux du ministre ne font que commencer",
+     "link": "https://ici.radio-canada.ca/article/info/2308482/commission-dastous-reglementation-absurde-alarmant",
+     "angle": "Couverture en français présentant les 12 travaux comme ne faisant que commencer.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-commission-dastous-sur-la-photo-sebastien-dastous-le-16-decembre-2026_16122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat029.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un patient d'urgence sur 10 au Québec part sans voir un médecin",
+   "summary": "Une nouvelle étude a constaté qu'un patient sur 10 dans les salles d'urgence du Québec part sans voir un médecin. Des militants avisent que la surpopulation et les longs temps d'attente pourraient se détériorer sans action immédiate.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Timothy Sargeant",
+     "title": "1 in 10 Quebec ER patients leave without seeing a doctor, study finds",
+     "link": "https://globalnews.ca/news/12197757/quebec-emergency-rooms-patients-leave-without-seeing-doctor/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/08/isolation-room-hospital-e1786648171458.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le Parti québécois fera appel d'une décision en circonscription de Vachon",
+   "summary": "Le Parti québécois dit fera appel d'une décision d'un tribunal québécois au sujet des bulletins de vote rejetés dans la circonscription de Vachon. Dans un communiqué de presse, le parti a dit que la décision soulève des questions fondamentales sur l'interprétation de la loi électorale et la cohérence de son application lors des élections provinciales.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Parti Québécois to appeal Quebec court ruling, extending Vachon riding saga",
+     "link": "https://www.cbc.ca/news/canada/montreal/parti-quebecois-ruling-appeal-9.7466961?cmp=rss",
+     "angle": "Comprend le raisonnement invoqué par le PQ au sujet de la loi électorale et de son application incohérente.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/559cec7f-bff4-476f-ac4a-b1856be2dbbc,1791388650184/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "The election that won’t end: PQ appeals court ruling on rejected ballots in Vachon riding",
+     "link": "https://montrealgazette.com/news/provincial-news/provincial-politics/quebec-election-vachon-pq-liberal-appeal/",
+     "angle": "Titre encadrant la saga juridique continue au sujet des bulletins rejetés.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/10/vachon-recount.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Le plafond de 3 % sur les droits de scolarité salué à l'UQTR",
+   "summary": "L'augmentation des droits de scolarité est plafonnée à 3 % dans les universités du Québec. Le recteur de l'Université du Québec à Trois-Rivières, Christian Blanchette, se réjouit de l'annonce du Parti québécois et n'y voit pas un enjeu pour le budget de l'université, les droits de scolarité étant un enjeu distinct.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Frais de scolarité : un plafond qui réjouit à l’UQTR",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/toujours-le-matin/segments/rattrapage/2559602/frais-scolarite-recteur-uqtr-heureux-que-hausse-soit-plafonnee",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/christian-blanchette-recteur-uqtr-universite-quebec-trois-rivieres-escaliers-93507.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Le Québec veut que les élèves apprennent l'écriture cursives et moulées",
+   "summary": "Le gouvernement provincial du Québec veut que les élèves du primaire apprennent à la fois l'écriture cursive et l'écriture moulée, à partir de septembre 2027. Certains experts et enseignants affirment que l'approche的双重 est un défi inutile pour certains élèves.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec wants students to learn cursive and print writing. Is that too confusing?",
+     "link": "https://www.cbc.ca/player/play/9.7467608?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/273801a7-8585-4319-ae12-1878b5aa984f,1797617904610/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Santé Québec a recours à l'IA pour accélérer le service téléphonique 811",
+   "summary": "Santé Québec espère améliorer la performance de la ligne santé 811 de la province en utilisant l'intelligence artificielle, visant trois appels par heure par infirmière. Environ 6 000 appels arrivent quotidiennement à la ligne, qui présente souvent de longs temps d'attente avant que les appelants ne joignent une infirmière.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Tinatenneriello",
+     "title": "AI at 811: Santé Québec aims for three calls per hour per nurse",
+     "link": "https://montreal.citynews.ca/2026/12/18/ai-811-sante-quebec-three-calls-per-hour-per-nurse/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les émissions de GES au Québec augmentent légèrement, selon l'inventaire",
+   "summary": "Les émissions de gaz à effet de serre du Québec ont augmenté de 0,4 % en 2024, atteignant 76,6 millions de tonnes d'équivalent dioxyde de carbone, selon l'inventaire annuel de la province. Le total de l'année précédente était de 76,28 millions de tonnes.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Greenhouse gas emissions increase slightly in Quebec",
+     "link": "https://montreal.citynews.ca/2026/12/18/quebec-greenhouse-gas-emissions-increase-slightly/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Avis défavorable au projet éolien Ndakina en zone agricole",
+   "summary": "La Commission de protection du territoire agricole du Québec produit un avis défavorable au projet de parc éolien Ndakina, conçu en zone agricole et acéricole.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Nouveau coup de frein à l’éolien en zone agricole et acéricole",
+     "link": "https://ici.radio-canada.ca/article/info/2308286/ndakina-decision-cptaq-eolien-lotbiniere",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/la-semaine-verte-eoliennes-terres-agricoles-hydro-quebec-39402.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le recours d'un homme à l'AID alimente les demandes d'améliorer les soins à domicile",
+   "summary": "La décision d'un homme du Québec de recourir à l'aide médicale à mourir a suscité des demandes d'un meilleur accès aux soins à domicile pour les personnes handicapées dans la province.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Man’s MAID recourse ignites demands to improve home care access for disabled Quebecers",
+     "link": "https://montrealgazette.com/news/provincial-news/quebec-chslds-people-with-disabilities-home-care/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-3.52.50-PM.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Le Dr Mounir Bashour suspendu de la pratique de la médecine au Québec",
+   "summary": "Le Dr Mounir Bashour ne peut plus exercer la médecine au Québec en raison de son recrutement d'escortes. L'émission Enquête avait dévoilé en octobre son implication dans l'industrie de la prostitution de luxe.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Recrutement d’escortes : le Dr Mounir Bashour ne peut plus exercer la médecine au Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2308356/escortes-bashour-prostitution-lasik-enquete",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/mounir-bashour-lasik-escorte.png",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

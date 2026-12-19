@@ -1,0 +1,179 @@
+{
+ "format": 4,
+ "date": "2026-12-19",
+ "edition": "calgary",
+ "name": "Calgary & Southern Alberta",
+ "scanned": 1226,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Strathmore émet une alerte d’urgence sur l’eau après une rupture de tuyau",
+   "summary": "La Ville de Strathmore a émis une alerte sur l’approvisionnement en eau après la rupture d’un tuyau qui achemine sa seule source d’eau. Les résidents sont priés de réduire leur consommation d’eau pendant qu’équipes et ouvriers travaillent à une remplaçante temporaire au-dessus du sol au cours des prochains jours.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Break to pipe supplying sole water source to Alberta town prompts alert",
+     "link": "https://www.ctvnews.ca/calgary/article/break-to-pipe-supplying-sole-water-source-to-alberta-town-prompts-alert/",
+     "angle": "Rapporte la rupture et la réaction de la ville.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/3AIQK4XR3CIFISG2ZEPK5SLALM.jpg?auth=07aed0300e0c44b37d973fb6e944395ed164985e15b3e29aec49cec5e9f6e365&smart=true&width=1400&height=936",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Town of Strathmore issues emergency water supply alert",
+     "link": "https://calgaryherald.com/news/town-of-strathmore-issues-emergency-water-supply-alert/",
+     "angle": "Confirme que Strathmore est la ville visée et le caractère d’urgence de l’alerte.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/strathmore-water-main-break.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Break to pipe supplying sole water source to Alberta town prompts alert (Alberta)",
+     "link": "https://www.castanet.net/news/Alberta/641654/Break-to-pipe-supplying-sole-water-source-to-Alberta-town-prompts-alert",
+     "angle": "Ajoute des détails sur le plan de réparation temporaire et le calendrier.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Les stations du train léger du centre-ville de Calgary fermées vendredi soir pour des réparations",
+   "summary": "Le service de CTrain ne circulera pas dans le centre-ville de Calgary vendredi soir en raison de réparations d’urgence. Le service devrait reprendre samedi matin.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Downtown LRT stations to close Friday night for emergency repairs",
+     "link": "https://www.cbc.ca/news/canada/calgary/downtown-lrt-stations-to-close-friday-night-for-emergency-repairs-9.7467531?cmp=rss",
+     "angle": "Rapporte la fermeture et la raison des réparations d’urgence.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/c23969ec-eca5-41c9-a985-f6bab4d23d2d,1778262137829/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C335%2C5552%2C3123%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Réparations d’urgence : pas de train léger au centre-ville de Calgary vendredi soir",
+     "link": "https://ici.radio-canada.ca/article/info/2308400/train-leger-calgary-fermeture-reparations",
+     "angle": "Reportage en français confirmant que le service devrait reprendre samedi matin.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/train-leger-rail-calgary-passagers-79723.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "L’avenir du McMahon Stadium au radar d’un comité du conseil de Calgary",
+   "summary": "Un comité du conseil municipal cherche à élarger son mandat pour inclure l’avenir du McMahon Stadium.",
+   "articles": [
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "McMahon Stadium’s future on radar as city hall committee aims to expand mandate",
+     "link": "https://calgaryherald.com/news/mcmahon-stadiums-future-on-radar-as-city-hall-committee-aims-to-expand-mandate/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2023/04/fieldhouseX3.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Les organismes de lutte contre la faim à Calgary s’attendent à un besoin croissant",
+   "summary": "Les organismes qui luttent contre la faim à Calgary disent que le besoin va augmenter.",
+   "articles": [
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "‘The reality is the need will grow’: Battling hunger in Calgary",
+     "link": "https://calgaryherald.com/news/the-reality-is-the-need-will-grow-battling-hunger-in-calgary/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/1219-main-photo.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Une fille de Calgary visée par un 3e cancer cherche des fonds",
+   "summary": "Sloane Masikewich, la fille derrière la Fondation « Strong like Sloane », a vu son neuroblastome de stade 4 rechuter pour la deuxième fois. Elle amasse des fonds pour des essais cliniques à l'extérieur du Canada.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Tyler Barrow",
+     "title": "Calgary girl facing third bout of deadly cancer seeking funding for out of country treatment",
+     "link": "https://www.ctvnews.ca/calgary/article/calgary-girl-facing-third-bout-with-deadly-cancer-seeking-funding-for-out-of-country-clinical-treatment/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/2YMTVHMBVJF6JMBG5V6HOK5YDI.jpeg?auth=ac33e6b5d3b8f7beb10d1f2b6271240fa175aa2af86c9b5090cf76ca0633922f&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Un nouveau panneau jette un éclairage sur l'histoire des pensionnats de Calgary",
+   "summary": "Calgary commémore l'histoire des pensionnats de la ville au moyen d'une nouvelle initiative artistique, avec un nouveau panneau qui marque ce chapitre du passé de la cité.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Timm Bruch",
+     "title": "New sign sheds light on Calgary’s residential school history",
+     "link": "https://www.ctvnews.ca/calgary/article/new-sign-sheds-light-on-calgarys-residential-school-history/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DWWZX7I235B4VO2L4V3SG4KOFA.jpeg?auth=e002a2458dc6b3b920310dc64348286cfc2229d642f9d614d1a3f04aa335b08d&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,813 @@
+{
+ "format": 4,
+ "date": "2026-12-19",
+ "edition": "international",
+ "name": "International",
+ "scanned": 1226,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Économie et commerce",
+   "headline": "Carney : le Canada est presque en accord commercial avec les États-Unis",
+   "summary": "Le premier ministre Mark Carney a déclaré vendredi que le Canada est presque parvenu à un accord commercial avec les États-Unis afin d'obtenir un certain allègement des droits de douane, et qu'il travaillera pendant les Fêtes de Noël pour régler les questions en suspens. Carney a également dit que le président américain Donald Trump avait plus de respect pour le Canada depuis son discours à Davos.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "John Paul Tasker",
+     "title": "Carney says he will be working on U.S. trade deal over the holidays",
+     "link": "https://www.cbc.ca/news/politics/carney-trump-trade-negotiations-interview-9.7467811?cmp=rss",
+     "angle": "Les commentaires de Carney sur l'accord presque finalisé et son plan de travailler pendant les Fêtes.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3e844b41-41fa-4e77-a26a-82e4d4b3b635,1797623186464/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C236%2C7501%2C4219%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "«Il respecte l’indépendance et la force»: Donald Trump a plus d’estime envers le Canada depuis le discours de Davos, selon Mark Carney",
+     "link": "https://www.journaldequebec.com/2026/12/18/il-respecte-lindependance-et-la-force-donald-trump-a-plus-destime-envers-le-canada-depuis-le-discours-de-davos-selon-mark-carney",
+     "angle": "Les remarques de Carney sur le changement d'attitude de Trump envers le Canada depuis son discours de Davos.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/ENTREVUE_CARNEY_ISO_CARNEY_frame_75421458c40fb-1ed3-4800-b3f0-d549c1a501c5_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=0&h=0&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Canada u s relations neared a breaking point in 2026 the u s ambassador thinks they can recover",
+     "link": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html",
+     "angle": "Le point de vue de l'ambassadeur américain sur la façon dont les relations ont frôlé la rupture et peuvent se rétablir.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Luigi Mangione condamné à plus de 35 ans de prison pour le meurtre du PDG de UnitedHealthcare",
+   "summary": "Luigi Mangione a été condamné à plus de 35 ans de prison fédérale aux États-Unis pour having harcelé et abattu le PDG de UnitedHealthcare, Brian Thompson, sur un trottoir de Manhattan en décembre 2024. M. Mangione s'est excusé en cour, disant espérer que sa plaidoirie donnerait à la famille de M. Thompson une certaine mesure de paix et de guérison.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+     "link": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss",
+     "angle": "La peine, les excuses de Mangione et son espoir pour la famille de Thompson.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/e12a9233-c8a0-46b0-b966-d82457f34b08,1797598956293/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C343%2C7776%2C4374%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "angle": "Aperçu de l'audience, y compris le témoignage de la famille avant la peine.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
+     "link": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
+     "angle": "Les émouvantes déclarations d'impact sur les victimes prononcées par la famille de Thompson.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2829/live/bf2e7e20-fb1b-11f1-83aa-1be806eb3ef7.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Meurtre d'un patron d'assurance à New York: Luigi Mangione condamné à 35 ans de prison",
+     "link": "https://www.journaldequebec.com/2026/12/18/meurtre-dun-patron-dassurance-a-new-york-luigi-mangione-connaitra-sa-peine-aujourdhui",
+     "angle": "La couverture en français de la peine.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/2be3f540-faf4-11f1-b069-5de9e99b8c58_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=5201&h=3468&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Luigi Mangione condamné à 35 années de prison",
+     "link": "https://ici.radio-canada.ca/article/info/2308355/jugement-luigi-mangione-meurtre-proces-federal",
+     "angle": "La couverture en français avec des détails sur le meurtre de décembre 2024.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/luigi-mangione-43324.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Trump menace de retirer les troupes américaines de Corée du Sud",
+   "summary": "Le président Donald Trump a dit vendredi, lors d'une rencontre avec le président sud-coréen Lee Jae Myung, qu'il pourrait retirer les troupes américaines de la péninsule coréenne à moins que Séoul ne conclue un accord avec son administration sur le commerce et les coûts militaires. Trump a aussi dit qu'il prévoit de rencontrer l'année prochaine le dirigeant de la Corée du Nord.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+     "link": "https://toronto.citynews.ca/2026/12/18/trump-threatens-to-pull-us-troops-from-south-korea-unless-the-two-countries-reach-a-deal-on-trade/",
+     "angle": "Comprend le plan déclaré de Trump de rencontrer le dirigeant de la Corée du Nord l'an prochain.",
+     "also_in": [
+      "CTV News"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Julia Demaree-nikhinson, The Associated Press",
+     "title": "Trump threatens to pull US troops from South Korea unless the two countries reach a deal on trade",
+     "link": "https://www.guelphtoday.com/world-news/trump-threatens-to-pull-us-troops-from-south-korea-unless-the-two-countries-reach-a-deal-on-trade-13150809",
+     "angle": "Portée sur la condition de l'accord commercial liée à la menace de retrait des troupes.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "Prince George Citizen",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f917e3680ad52fe410d5cef5e65897ec828fe3b76f2d984dfb5b74da1b2d85a8.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Trump threatens to pull US troops from South Korea unless the two countries reach a deal on trade (World)",
+     "link": "https://www.castanet.net/news/World/641679/Trump-threatens-to-pull-US-troops-from-South-Korea-unless-the-two-countries-reach-a-deal-on-trade",
+     "angle": "Comprend la plainte de Trump selon laquelle la Corée du Sud a essentiellement bénéficié d'une protection militaire gratuite.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Le Canada rejette la demande d'extradition de la France visant Hassan Diab",
+   "summary": "Le Canada a refusé la demande d'extradition de la France visant Hassan Diab, trois ans après que l'homme d'Ottawa a été déclaré coupable par contumace de l'attentat à la bombe contre une synagogue en 1980 à Paris, qui a tué quatre personnes, indique le parquet national antiterroriste français. M. Diab, qui a toujours affirmé son innocence, a été extradé vers la France en 2014, mais il est revenu au Canada après que les accusations ont été abandonnées en 2018.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jim Bronskill",
+     "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
+     "link": "https://www.cbc.ca/news/canada/ottawa/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing-9.7468037?cmp=rss",
+     "angle": "L'annonce du refus par le parquet.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "https://i.cbc.ca/ais/9b56d2af-acd9-4e2c-964d-b1ef9b1360f7,1797627769264/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C226%2C5080%2C2857%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Canada refuses extradition request for Hassan Diab, French prosecutors say",
+     "link": "https://www.ctvnews.ca/canada/article/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/",
+     "angle": "Des détails sur le verdict de culpabilité et le refus d'extradition.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/6ZW5GEXSOCZRG3Z4R5NB3ZKIVY.jpg?auth=cdd609f7ace477210d5998ae9821e8591ef98435ef290faae9a99bcfc7c377bd&smart=true&width=1400&height=1027",
+     "image_credit": "Adrian Wyld"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Jim Bronskill",
+     "title": "Canada declines France’s extradition request for Hassan Diab over 1980 Paris synagogue bombing",
+     "link": "https://www.theglobeandmail.com/canada/article-extradition-request-hassan-diab-1980-paris-synagogue-bombing/",
+     "angle": "Le contexte de l'attaque à la bombe de 1980 contre la synagogue et le procès de Diab par contumace.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/E3DYJAHMYZFIFPCM6PYMRCU6XQ.jpg?auth=0fedd2cef53975d099a2b9c2167b6a0bfb7c88ac4b168c79afc5e3b715ffb4d8&smart=true&width=5356&height=3932",
+     "image_credit": "Adrian Wyld"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Canada rejette la demande d’extradition de la France visant Hassan Diab",
+     "link": "https://ici.radio-canada.ca/article/info/2308511/canada-rejet-demande-extradition-hassan-diab-attentat-copernic",
+     "angle": "La couverture en français avec des détails sur l'extradition de Diab en 2014 et son retour en 2018.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manif-hassan-diab-condamne-attentat-france.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Conseil de sécurité de l'ONU s'entend sur un intérimaire",
+   "summary": "Le Conseil de sécurité de l'ONU a accepté vendredi de confier la direction de l'organisation à un haut fonctionnaire de l'ONU à titre intérimaire pour une courte période, après avoir échoué à choisir un nouveau secrétaire général pour la première fois depuis 1961.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader",
+     "link": "https://toronto.citynews.ca/2026/12/18/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader/",
+     "angle": "Des détails sur l'entente intérimaire conclue par les diplomates du Conseil.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Edith M. Lederer",
+     "title": "UN Security Council agrees on temporary caretaker after failure to pick new secretary-general",
+     "link": "https://www.theglobeandmail.com/world/article-un-security-council-caretaker-secretary-general/",
+     "angle": "Portée sur le caractère historique de l'échec à choisir un secrétaire général.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/DQOUO6DOOVHAJER6FX22YHC7PE.jpg?auth=6fe12ce7351b460f4bc45c3aef7815b9a67d1e81eeb9c345d6654033ea7733ae&smart=true&width=5821&height=3881",
+     "image_credit": "ANGELA WEISS"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Burnham nie une mésentente avec le roi Charles III sur House of Lords",
+   "summary": "Le premier ministre britannique Andy Burnham a nié avoir ouvert une mésentente avec le roi Charles III au sujet de son plan d'abolir la non élue House of Lords pour la remplacer par un Sénat élu. M. Burnham a dit vendredi qu'il tirait compte de toute préoccupation que le monarque pourrait avoir et a promis une réforme consensuelle en collaboration avec le roi et les partis d'opposition.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "Burnham denies rift with King Charles III over U.K. leader’s plan to replace House of Lords",
+     "link": "https://www.ctvnews.ca/world/article/burnham-denies-rift-with-king-charles-iii-over-uk-leaders-plan-to-replace-house-of-lords/",
+     "angle": "Le démenti de Burnham et son insistance qu'il tiendrait compte des préoccupations du roi.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/MVOVTLE5D4VXCUCZFOIKT2IDII.jpg?auth=dfd647514f41add6c9026308b70d6a758e7cc6bb5fe18a2d78e19a49632198d7&smart=true&width=1400&height=933",
+     "image_credit": "Kirsty Wigglesworth"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "British PM Burnham’s plan to scrap House of Lords prompts rare intervention by King",
+     "link": "https://www.theglobeandmail.com/world/article-uk-burnham-house-of-lords-senate-king-concerns/",
+     "angle": "Des détails sur le plan de remplacer la House of Lords par un Sénat élu.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/BWCHSUVKGRAKRB4K3CXJXWGW74.JPG?auth=36b90b734031ae34db49e92d0e8de875b27eba2e65897a837792c851c2f84dcc&smart=true&width=3657&height=2438",
+     "image_credit": "Thomas Krych"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Au Royaume-Uni, le premier ministre veut abolir la Chambre des lords",
+     "link": "https://ici.radio-canada.ca/article/info/2308284/chambre-lords-andy-burnham",
+     "angle": "La couverture en français de la promesse de réforme consensuelle de Burnham.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chambre-lords-30789.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Une juge fédérale américaine interdit la détention de migrants à Guantanamo",
+   "summary": "Une juge fédérale américaine a statué vendredi que l'administration Trump ne pouvait pas utiliser la base navale de la baie de Guantanamo, à Cuba, pour retenir des personnes détenues par le Service de l'immigration et du contrôle des frontières des États-Unis (ICE) qui ont fait l'objet d'une ordonnance d'expulsion. Trump avait annoncé qu'il voulait retenir jusqu'à 30 000 migrants à cette base.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
+     "link": "https://toronto.citynews.ca/2026/12/18/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/",
+     "angle": "La décision et sa portée, qui vise les détenus de l'ICE expulsables.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "CNN Staff",
+     "title": "U.S. judge strikes down Trump policy to hold ICE detainees in Guantanamo",
+     "link": "https://www.ctvnews.ca/world/article/us-judge-strikes-down-trump-policy-to-hold-ice-detainees-in-guantanamo/",
+     "angle": "Portée sur l'annulation par la juge de la politique précise.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/NQCT4ROSJNAPLEVYHFQIMH2AUU.JPG?auth=2d5e92e17e43f4d65aaf7c628e057e179ed6c32b7e8c465eaa4bfb8babc52392&smart=true&width=2400&height=1600",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’administration Trump ne peut pas détenir des migrants à Guantanamo, tranche une juge",
+     "link": "https://ici.radio-canada.ca/article/info/2308550/administration-trump-detention-migrants-guantanamo-juge",
+     "angle": "La couverture en français signalant le plan de Trump de retenir jusqu'à 30 000 migrants.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/camp-delta-base-navale-americaine-guantanamo-bay.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le Canada s'engagera à investir 250 milliards de dollars en Inde",
+   "summary": "Le Canada a accepté 250 milliards de dollars en investissements directs étrangers en Inde sur 15 ans, dans le cadre d'un accord commercial entre les deux pays, a dit vendredi le ministre indien du Commerce Piyush Goyal.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Reuters Staff",
+     "title": "Canada to commit $250 billion in India investments under trade deal, minister says",
+     "link": "https://www.ctvnews.ca/world/trumps-tariffs/article/canada-to-commit-250-billion-in-india-investments-under-trade-deal-minister-says/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JAI3ELIARBFABK7N4MKTJEJ43M.JPG?auth=77ffb05a0970eb97077140556acfb9a6a54e20a0f2043686d7e575b4b1ed7ffb&smart=true&width=7648&height=5383",
+     "image_credit": "Justin Tang"
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Une nouvelle règle américaine d'étiquetage imposerait des prix moindres au bœuf canadien",
+   "summary": "Une nouvelle loi agricole américaine récemment adoptée comprend des règles d'étiquetage de la viande de bœuf qui, selon les transformateurs canadiens, nuira aux exportations en forçant les magasins à vendre le bœuf canadien à un prix moindre, même si ce n'est pas aussi grave qu'un système antérieur qui a entraîné des pertes de plusieurs milliards de dollars pour les éleveurs et les abattoirs.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jason Markusoff",
+     "title": "New U.S. beef label rule would make stores sell Canadian beef for less, packers warn",
+     "link": "https://www.cbc.ca/news/world/us-beef-label-canadian-impact-9.7467853?cmp=rss",
+     "angle": "Les règles d'étiquetage et leur incidence prévue sur les exportations canadiennes.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/842813db-b057-41a5-bbd3-e08ca93e8793,1797621816681/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C202%2C5064%2C2848%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Winnipeg Free Press",
+     "author": "Laura Rance-Unger",
+     "title": "U.S. farm policy stability adds needed certainty",
+     "link": "https://www.winnipegfreepress.com/business/2026/12/19/u-s-farm-policy-stability-adds-needed-certainty",
+     "angle": "Le rôle des agriculteurs canadiens dans le processus de la loi agricole américaine et la stabilité politique qu'elle ajoute.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'ONU approuve les conditions du retrait des Casques bleus au Liban",
+   "summary": "Le Conseil de sécurité de l'ONU a approuvé vendredi une résolution permettant à la force de maintien de la paix de l'ONU au Liban de continuer une partie de son travail le long de la volatile frontière libano-israélienne tout en mettant fin à une mission de près de 50 ans. Le retrait de la force commence le 31 décembre et comprendra l'escorte de convois humanitaires.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon",
+     "link": "https://www.ctvnews.ca/world/mideast-conflict/article/un-approves-conditions-for-the-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon/",
+     "angle": "Des détails sur la résolution et la poursuite du travail de la force à la frontière pendant le retrait.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4V6GTDNECUC34MNRNRQ4Z4BQW4.jpg?auth=6d9481c123db9c1ef550038ed3f047d73b17803e4dbd48d7427ae57b4a3b835b&smart=true&width=1400&height=933",
+     "image_credit": "Hassan Ammar"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’ONU approuve les conditions du retrait des Casques bleus du Liban",
+     "link": "https://ici.radio-canada.ca/article/info/2308402/onu-liban-conditions-retrait-casques-bleus",
+     "angle": "La couverture en français signalant la date de début du 31 décembre et le rôle d'escorte des convois humanitaires.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/casques-bleus-liban.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Une frappe russe tue 72 personnes dans un abri en Ukraine",
+   "summary": "Un abri souterrain dans le sud-est de l'Ukraine qui servait de centre pour la communauté de Komyshuvakha a été visé par une attaque russe le 2 novembre, tuant 72 personnes dans la deuxième frappe la plus meurtrière de l'invasion à grande échelle de la Russie. Pendant ce temps, le métro de Kyiv, qui est devenu des abris au début de la guerre, est devenu un refuge plus permanent cinq ans plus tard, et certains Canadiens vivant près de la ligne de front décrivent une normale ajustée sous une menace constante.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "A Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72 people",
+     "link": "https://www.theglobeandmail.com/canada/video-a-ukrainian-shelter-was-the-pulse-of-the-community-then-a-russian/",
+     "angle": "La frappe du 2 novembre sur l'abri de Komyshuvakha et sa portée.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-18-2026%2Ft_ad9e3809f3f44bf48e751fb82238f119_name_7248b6c51dff481996957b8772b6abad_thumbnail.jpg?auth=3fc58b96df530248079046e062490a494f465062547b95eaf2cd6c38fb7e3b6b&smart=true&width=1280&height=720",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "‘Air raid sirens sound like home:’ Calgarians near fifth Christmas under fire in Ukraine",
+     "link": "https://calgaryherald.com/news/calgarians-fifth-christmas-kharkiv-ukraine-war/",
+     "angle": "Les perspectives de Calgariens vivant près de la ligne de front en Ukraine.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/kharkiv-ukraine-war-1.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Dans le métro de Kiev devenu refuge permanent face aux frappes russes",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10839090/dans-metro-kiev-devenu-refuge-permanent-face-aux-frappes-russes",
+     "angle": "La façon dont le métro de Kyiv est devenu un refuge permanent plutôt que temporaire.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marie-eve-bedard-correspondante-internationale-ukraine-kiev-metro.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le nouveau gouvernement israélien n'a pas encore assoupli les restrictions sur l'aide à Gaza",
+   "summary": "Le premier ministre Gadi Eisenkot a affiché un ton plus modéré, ce qui a suscité des espoirs de changements politiques pour améliorer les conditions de vie à Gaza, selon des groupes. Israël a déplacé la quasi-totalité des Palestiniens et pilonne le territoire depuis 2023. Une enquête de Reuters révèle par ailleurs comment Israël forme des milices palestiniennes à Gaza.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Emma Farge and Olivia Le Poidevin",
+     "title": "Israel’s new government has yet to ease restrictions on Gaza aid, groups say",
+     "link": "https://www.theglobeandmail.com/world/article-gadi-eisenkot-israel-government-restrictions-gaza-aid/",
+     "angle": "Le point de vue de groupes selon lesquels les restrictions sur l'aide humanitaire ne sont pas encore levées malgré le nouveau ton du premier ministre Eisenkot.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/RMV22COC6FHQDAJYKPUVKG435E.JPG?auth=0a960ecdd9c3b6df0718c40b4bf506b7831187bb6611726ddf9d2156729fe33e&smart=true&width=6000&height=4099",
+     "image_credit": "Ramadan Abed"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Gadi Eisenkot affirme qu’Israël ne quittera pas Gaza dans un « avenir proche »",
+     "link": "https://ici.radio-canada.ca/article/info/2308452/gadi-eisenkot-israel-bande-gaza",
+     "angle": "Les déclarations d'Eisenkot affirmant qu'Israël ne quittera pas Gaza dans un avenir proche.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gadi-eisenkot-68298.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Voici comment Israël forme des milices palestiniennes à Gaza",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18279/gaza-hamas-palestine-israel-milices",
+     "angle": "L'enquête de Reuters sur les opérations de milices palestiniennes formées par Israël contre le Hamas à Gaza.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/popular-defense-forces-israel-gaza-milice-palestinienne.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Au moins trois bébés meurent de froid extrême à Gaza",
+   "summary": "Au moins trois enfants sont morts de froid extrême dans la bande de Gaza depuis le début de l'hiver, selon le ministère palestinien de la Santé. Parmi eux se trouvait le nourrisson d'un mois Raja Abu Hatab, qui est mort après avoir passé six jours aux soins intensifs au Nasser Medical Complex.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Anya Zoledziowski",
+     "title": "At least 3 infants in Gaza have died from extreme cold since winter began, officials say",
+     "link": "https://www.cbc.ca/news/world/children-die-cold-gaza-strip-9.7467761?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/605fb088-e65b-4d5f-bf73-2ca45e923d46,1797619102592/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Nouvelle attaque ukrainienne contre le pont de Crimée",
+   "summary": "L'Ukraine a frappé le pont de Crimée, une infrastructure hautement symbolique que Kiev avait déjà visée à de nombreuses reprises le mois dernier.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Nouvelle attaque de l’Ukraine contre le pont de Crimée",
+     "link": "https://ici.radio-canada.ca/article/info/2308279/guerre-ukraine-pont-crimee-russie",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pont-de-crimee.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'ONU prolonge d'un an la mission de maintien de la paix au Congo",
+   "summary": "Le Conseil de sécurité de l'ONU a prolongé d'un an la mission de maintien de la paix en République démocratique du Congo, soulignant que ses principales priorités doivent être la protection des civils dans l'est volatile et la conduite d'opérations ciblées pour neutraliser les groupes armés.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "UN extends peacekeeping mission in Congo for a year",
+     "link": "https://www.ctvnews.ca/world/article/un-extends-peacekeeping-mission-in-congo-for-a-year/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/OGG3POJLKDPCYAYRYCXPLXVGVM.jpg?auth=be7b096697d8669095f143a84fe1044b3f3bfa073352179ca109a787de70ac56&smart=true&width=1400&height=933",
+     "image_credit": "Dieudonne Dirole"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'ONU appelle à ouvrir un accès humanitaire en Haïti",
+   "summary": "Près de 300 personnes ont été tuées en deux semaines en Haïti. L'ONU appelle à ouvrir un accès humanitaire face à « l'étau de la violence ».",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Haïti : face à « l’étau de la violence », l’ONU appelle à ouvrir un accès humanitaire",
+     "link": "https://ici.radio-canada.ca/article/info/2308552/haiti-violence-onu-carrefour-ouvrir-acces-humanitaire",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/haiti-35645.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Une frappe aérienne au Yémen tue deux enfants, disent les Houthis",
+   "summary": "Les rebelles houthis soutenus par l'Iran au Yémen ont dit qu'une frappe aérienne qu'ils ont attribuée à l'Arabie saoudite a tué deux enfants dans la province sud-ouest de Taiz.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news",
+     "link": "https://www.ctvnews.ca/world/mideast-conflict/article/iran-backed-houthi-rebels-say-an-airstrike-in-yemen-killed-2-children-and-other-mideast-news/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/ASQPMJBQBCPUEUHET7QTIGQT5I.jpg?auth=3a911cf01e8bbfb495ddba7c689bc6523a45a6bc9080674980083a180dbbb1c6&smart=true&width=1400&height=933",
+     "image_credit": "Abdel Kareem Hana"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Congrès renverse le veto de Trump sur un projet de loi sur Epstein",
+   "summary": "Le Congrès a renversé le veto du président Trump sur un projet de loi touchant les dossiers Epstein, une rare réprimande survenue quelques heures après que Trump a affirmé que le projet de loi mettait en danger la vie privée des victimes et exposait les fonctionnaires à des attaques judiciaires. Trump a dit qu'il n'a rien à cacher.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Washington ouvre la voie à l'expulsion des réfugiés somaliens sans résidence permanente",
+   "summary": "Washington a ouvert la voie à l'expulsion des réfugiés somaliens qui ne détiennent pas de résidence permanente. Depuis 2025, le président américain multiplie les attaques contre les Somaliens vivant aux États-Unis.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Washington ouvre la voie à l’expulsion des réfugiés somaliens sans résidence permanente",
+     "link": "https://ici.radio-canada.ca/article/info/2308564/washington-expulsion-refugies-somaliens-sans-residence-permanente",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ice-agents-etats-unis.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Cinq personnes inculpées dans un alleged réseau de vente d'habilitations",
+   "summary": "Les procureurs ont dit jeudi qu'ils avaient découvert une vaste violation de la sécurité nationale américaine qui permettait à des gens de payer pour avoir accès à de l'information classifiée et d'obtenir des emplois dans l'ensemble du gouvernement fédéral. Cinq personnes ont été inculpées.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "5 charged in alleged scheme to sell U.S. security clearances",
+     "link": "https://www.ctvnews.ca/world/article/5-charged-in-alleged-scheme-to-sell-us-security-clearances/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4F3DKNWBOZAJXI4P6SXCGJ22IE.jpg?auth=2816f6298d3485b5b7d52205903f14a0a56d2e61596c28eda28981c00257d36b&smart=true&width=1400&height=933",
+     "image_credit": "Annie Mulligan"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'ancienne vice-présidente philippine Sara Duterte accepte son retrait du pouvoir",
+   "summary": "L'ancienne vice-présidente des Philippines Sara Duterte a dit vendredi qu'elle se conformerait à une décision de la cour de destitution qui l'a retirée de ses fonctions. Elle a demandé à ses partisans de ne pas organiser de protestations pour éviter les violences qui pourraient nuire au pays.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "Ex-Philippine vice-president accepts her removal from office and asks followers not to protest",
+     "link": "https://www.ctvnews.ca/world/article/ex-philippine-vice-president-accepts-her-removal-from-office-and-asks-followers-not-to-protest/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/GUFDN3UK7BAQ3ASVCKYIWRAUBM.jpg?auth=41f2ab5cb6e2d25cbcafe6d68d6034837488b57d2385df43ca1e95bb2a8cbd9b&smart=true&width=1400&height=933",
+     "image_credit": "Jeoffrey Maitem"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'Allemagne réforme ses services de renseignements face aux menaces russes",
+   "summary": "Le Bundesrat allemand a adopté vendredi le projet de loi de réforme du renseignement, qui transforme en profondeur les services de renseignements du pays en réponse aux menaces russes et extrémistes. Le projet de loi avait été présenté par le cabinet allemand en août et avait déjà été adopté par la chambre basse.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Germany overhauls intelligence services amid Russian and extremist threats",
+     "link": "https://globalnews.ca/news/12198508/germany-intelligence-russian-threats/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/Germany-intelligence-Russia.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Ottawa applaudit la décision de l'UE d'interdire aux athlètes de représenter la Russie",
+   "summary": "Le gouvernement fédéral canadien a salué la décision de l'UE d'interdire aux athlètes de représenter la Russie. Le Canada a imposé une interdiction semblable aux athlètes russes et biélorusses de concourir dans le pays, y compris pour le prochain World Junior Ice Hockey Championships.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Ari Rabinovitch",
+     "title": "Ottawa applauds EU decision to ban athletes from representing Russia",
+     "link": "https://globalnews.ca/news/12198133/canada-eu-russian-athletes/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177194859-e1797605588778.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'ambassade chinoise a courtisé des dirigeants de l'ANAC avant Shen Yun",
+   "summary": "Des courriels montrent que l'ambassade de Chine a courtisé des dirigeants de National Arts Centre avant que l'ANAC ne retire le groupe de spectacle Shen Yun. Une correspondance d'un fonctionnaire de l'ANAC se plaignait des problèmes persistants de Shen Yun quant au respect de leurs ententes contractuelles.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Jeff Semple",
+     "title": "Chinese embassy courted NAC executives before they dropped Shen Yun, emails show",
+     "link": "https://globalnews.ca/news/12196855/chinese-embassy-courted-national-arts-centre-executives-before-shen-yun-was-dropped-emails-show/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/Shen-Yun-shenyun-audience-2019-12-26-730pm-Otta.jpeg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Un Canadien plaide pour le retour de son épouse détenue en Chine",
+   "summary": "Un homme canadien a publiquement plaidé pour le retour de son épouse, qui est détenue en Chine.",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Canadian man pleads for return of wife detained in China",
+     "link": "https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/hcp_politics_12182026_007.ph_306842218.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Canada et l'Italie s'unissent en défense pour atteindre les cibles de NATO",
+   "summary": "Le Canada et l'Italie approfondissent leur partenariat en défense par le truchement d'un nombre croissant d'initiatives communes, alors que les deux pays s'efforcent d'atteindre les cibles de dépenses de NATO, ce qui reflète leurs liens étroits et leur engagement.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Rita Trichur",
+     "title": "Canada and Italy are partnering on defence as they strive to achieve NATO spending targets",
+     "link": "https://www.theglobeandmail.com/business/commentary/article-canada-italy-partnering-on-defence-nato-spending-targets/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/75V6C4EGLJAMXB4L4P4ON6FMCI.jpg?auth=248e36cf76c544b771d6d503bfe7edcd8f57f2381e729e2a34f63ede86b045f5&smart=true&width=8256&height=5504",
+     "image_credit": "NIKOLAY DOYCHINOV"
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Brésil et Canada explorent les gains au-delà des tarifs dans un accord",
+   "summary": "Le Brésil et le Canada négocient un nouvel accord commercial dans une période de commerce bilatéral record. Beatriz Calegare, gestionnaire commerciale exécutive à la Chamber of Commerce Brazil-Canada, a dit que le commerce entre les deux pays bat un record après l'autre depuis trois ou quatre ans, et l'organisation s'attend à ce que 2026 se termine avec un nouveau record du flux commercial total.",
+   "articles": [
+    {
+     "outlet": "iPolitics",
+     "author": "Barbara Patrocinio",
+     "title": "Beyond tariffs: what Brazil and Canada hope to gain from a new trade agreement",
+     "link": "https://ipolitics.ca/2026/12/18/beyond-tariffs-what-brazil-and-canada-hope-to-gain-from-a-new-trade-agreement/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ipolitics.ca/wp-content/uploads/2026/12/Beatriz-Calegare-gerente-executiva-de-Negocios-da-CCBC-1.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Cuba : sous pression américaine, un recul économique pire que pendant la pandémie",
+   "summary": "Les sanctions américaines ont ébranlé l'économie cubaine, déjà fragilisée par des années de crise, provoquant un recul pire que celui vécu pendant la pandémie de COVID.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Cuba : sous pression américaine, un recul économique pire que pendant la COVID",
+     "link": "https://ici.radio-canada.ca/article/info/2308545/cuba-pression-americaine-recul-economique-covid",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/la-havane-1264.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Accident de funiculaire à Lisbonne : la société de transports mise en examen",
+   "summary": "La société de transports responsable de l'accident de funiculaire survenu le 3 septembre 2025 à Lisbonne, qui a fait 16 morts et une vingtaine de blessés, a été mise en examen.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Accident de funiculaire à Lisbonne : la société de transports mise en examen",
+     "link": "https://ici.radio-canada.ca/article/info/2308476/accident-funiculaire-lisbonne-societe-transports-examen",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funiculaire-lisbone-accident-pente.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Nouvelles manifestations contre la vie chère en France",
+   "summary": "De nouvelles manifestations contre « la vie chère » ont mobilisé en France, avec une forte présence policière. Des commerçants ont fait appel à des sociétés de sécurité privées.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "France : nouvelles manifestations contre « la vie chère », forte mobilisation policière",
+     "link": "https://ici.radio-canada.ca/article/info/2308543/france-nouvelles-manifestations-vie-chere-forte-mobilisation-policiere",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/france-manifestations-etudiantes-paris-lycee.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "OpenAI conteste des poursuites déposées en Californie",
+   "summary": "OpenAI conteste des poursuites déposées en Californie. La juge Jacqueline Scott Corley n'a pas rendu de décision à la suite de l'audience.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Tumbler Ridge : OpenAI conteste des poursuites déposées en Californie",
+     "link": "https://ici.radio-canada.ca/article/info/2308226/open-ai-tumbler-ridge-poursuite",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/open-ai-ia.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Des contrôleurs suspendus, non congédiés, avant un accident d'Air Canada",
+   "summary": "Deux contrôleurs de la circulation aérienne ont été suspendus plutôt que congédiés pour avoir quitté la tour de l'aéroport LaGuardia de New York une heure trop tôt dans la nuit d'un accident aérien mortel d'un Air Canada, a dit une personne au fait de la question jeudi.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "LaGuardia controllers suspended, not fired, for leaving early before Air Canada crash: AP",
+     "link": "https://www.ctvnews.ca/world/article/laguardia-controllers-suspended-not-fired-for-leaving-early-before-air-canada-crash-ap/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DQFESZ753RDKDEH5IK3TOK534A.jpg?auth=1e1058969ff4596a513d6dc636fd0663fdbb055a0155eb5425e7eabbc07b85a9&smart=true&width=2678&height=1785",
+     "image_credit": "Yuki Iwamura"
+    }
+   ]
+  }
+ ]
+}
