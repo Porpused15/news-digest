@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-20",
+ "edition": "trois-rivieres",
+ "name": "Trois-Rivières, Mauricie & Centre-du-Québec",
+ "scanned": 547,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Un incendie ravage trois commerces de Victoriaville",
+   "summary": "Un incendie s'est déclaré dans la nuit de vendredi à samedi dans un bâtiment du boulevard des Bois-Francs Sud à Victoriaville, ravageant trois commerces.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un incendie ravage trois commerces de Victoriaville",
+     "link": "https://ici.radio-canada.ca/article/info/2308570/incendie-commerces-victoriaville",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/incendie-victoriaville-28379.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Panne des réseaux cellulaire et internet à Bécancour et Nicolet",
+   "summary": "Une panne des réseaux cellulaire et internet a débuté vendredi soir à Bécancour et Nicolet.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une panne des réseaux cellulaire et internet à Bécancour et Nicolet",
+     "link": "https://ici.radio-canada.ca/article/info/2308589/panne-cellulaire-internet-becancour-nicolet",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/panne-cellulaire-fibre-optique.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  }
+ ]
+}

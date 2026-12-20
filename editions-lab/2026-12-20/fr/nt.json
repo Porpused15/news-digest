@@ -1,0 +1,54 @@
+{
+ "format": 4,
+ "date": "2026-12-20",
+ "edition": "nt",
+ "name": "Northwest Territories",
+ "scanned": 547,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Retour partiel de l'électricité à Aklavik après une panne prolongée",
+   "summary": "Certaines maisons d'Aklavik qui étaient sans électricité depuis jeudi ont été réapprovisionnées samedi soir, selon NTPC, alors que les autres ne pourront être reconnectées que dimanche. Un vol affrété transportant des équipements et du personnel de maintenance avait quitté Yellowknife samedi matin en direction de la communauté, où des dizaines de résidents étaient demeurés sans électricité pendant deux jours.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "Power restored to some Aklavik homes, others face day four of blackout",
+     "link": "https://cabinradio.ca/328062/news/beaufort-delta/aklavik/power-restored-to-some-aklavik-homes-others-face-day-four-of-blackout/",
+     "angle": "Détaille la chronologie du rétablissement de l'électricité et la mise à jour de NTPC sur le moment où les maisons restantes seront reconnectées.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Jessica Davey-Quantick",
+     "title": "Flight headed to Aklavik, N.W.T., to fix power after 2-day outage",
+     "link": "https://www.cbc.ca/news/canada/aklavik-nwt-power-outage-9.7468831?cmp=rss",
+     "angle": "Rapporte sur le vol affrété et les équipements envoyés de Yellowknife pour aider à rétablir l'électricité.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/51b8203e-e956-4a39-b80e-2ce44eeb4e71,1797702150477/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C117%2C1265%2C711%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

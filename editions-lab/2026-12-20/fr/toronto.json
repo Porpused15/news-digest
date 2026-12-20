@@ -1,0 +1,212 @@
+{
+ "format": 4,
+ "date": "2026-12-20",
+ "edition": "toronto",
+ "name": "Greater Toronto Area",
+ "scanned": 547,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Transports",
+   "headline": "Le chef de direction de la TTC Mandeep Lali quitte; un intérimaire nommé",
+   "summary": "Mandeep Lali a quitté son poste de chef de la direction de la TTC, et l'ingénieur Fortunato Monaco a été nommé chef de la direction par intérim pour gérer la transition. M. Monaco travaille à la TTC depuis 1998.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Ttc ceo mandeep lali is gone now comes the hard part",
+     "link": "https://www.thestar.com/news/gta/ttc-ceo-mandeep-lali-is-gone-now-comes-the-hard-part/article_01e2a90c-fe76-4530-938d-4bc4052b0341.html",
+     "angle": "Examine les défis qui attendent la TTC après le départ de M. Lali.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Qui est le nouveau chef de la direction par intérim de la CTT, Fortunato Monaco?",
+     "link": "https://ici.radio-canada.ca/article/info/2308584/ctt-fortunato-monaco-toronto-transport",
+     "angle": "Présente Fortunato Monaco, le nouveau chef de la direction par intérim, et sa longue carrière à la TTC.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/toronto-ctt-fortunato-monaco-transport.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Présence policière accrue au Toronto police après des publications sur les réseaux sociaux",
+   "summary": "La police de Toronto dit qu'elle accroîtra sa présence au Yorkdale Shopping Centre ce week-end, après avoir pris connaissance de publications sur les réseaux sociaux encourageant des comportements perturbateurs.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Rachel Morgan",
+     "title": "Increased police presence at Yorkdale after social media posts encourage disruption",
+     "link": "https://globalnews.ca/news/12199694/toronto-police-incrased-presence-yorkdale/",
+     "angle": "Traite de la réponse policière aux publications sur les réseaux sociaux encourageant la perturbation.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/Yorkdale-shopping-e1797709532985.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Chris Fox",
+     "title": "Increased police presence at Yorkdale mall this weekend due to ‘Yorkdale Jam Day’",
+     "link": "https://www.ctvnews.ca/toronto/article/police-say-they-are-aware-of-planned-disruptive-behaviour-at-yorkdale-mall-this-weekend/",
+     "angle": "Relie la présence policière accrue à un événement précis, le « Yorkdale Jam Day ».",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KG5FT2SYUCPK74P5DVBSP6JMS4.jpg?auth=32936b83a9bc96d4760a3a7fe8c623e2d8f3329582e0865a6f2e29ea57c983d3&smart=true&width=1020&height=574",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "La banque alimentaire de Caledon accueille 20 nouvelles familles par mois",
+   "summary": "Caledon Community Services, le plus grand organisme de services sociaux de la ville de l'Ontario, dit que sa banque alimentaire accueille environ 20 nouvelles familles chaque mois, alors que l'insécurité alimentaire augmente. L'organisme a lancé une campagne de financement avec Mars Canada, qui assortira don pour don les dons de la communauté jusqu'à 25 000 $.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Isha Bhargava",
+     "title": "Caledon food bank faces pressure as approximately 20 new families seek support every month",
+     "link": "https://www.cbc.ca/news/canada/toronto/caledon-food-bank-pressure-food-insecurity-9.7448820?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/13ffd34c-4e5e-41ec-93d6-e7e3b79ae15a,1796512077676/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "University of Toronto demande au personnel de se préparer à travailler hors ligne",
+   "summary": "L'University of Toronto demande aux professeurs et aux dirigeants académiques de se préparer à travailler hors ligne advenant une cyberattaque au cours des 60 prochains jours.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Alex Arsenych",
+     "title": "U of T instructs staff to prepare to work offline in event of cyberattack within next 60 days",
+     "link": "https://www.ctvnews.ca/toronto/article/u-of-t-instructing-staff-to-prepare-to-work-offline-in-event-of-cyberattack/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/E2XZSVI3HU5TRC4DHWOZGMPYTY.jpg?auth=c2eed0752a37ded3c9e8136fe3fb3069292b04711afd7de3c99b8073803987e2&smart=true&width=1400&height=985",
+     "image_credit": "Nathan Denette"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des résidents de St. James Town craignent pour leur sécurité face aux incendies de batteries",
+   "summary": "Les trottinettes électriques et les vélos électriques sont une bouffée d'oxygène économique pour de nombreux résidents de St. James Town, mais ils posent un danger d'incendie croissant dans ce quartier densément peuplé de Toronto, alors que les incidents liés aux batteries lithium-ion augmentent.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Joe Friesen",
+     "title": "As lithium-ion battery fires rise, this Toronto neighbourhood fears the worst is yet to come",
+     "link": "https://www.theglobeandmail.com/canada/article-lithium-ion-battery-fires-toronto-ebikes-electric-scooters-risk/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/CZ2THTLMRJCGHANDYTJ6BWP6XE.JPG?auth=1de73d4964a9644ce1ecf1394158599de4718ea79e0c23667d15c0fbb12f73b0&smart=true&width=4500&height=3000",
+     "image_credit": "EDUARDO LIMA"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Des sœurs carmélites et une conseillère s'opposent à une garderie",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Their toronto daycare is next to a planned shelter why carmelite sisters and a councillor oppose the move",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/their-toronto-daycare-is-next-to-a-planned-shelter-why-carmelite-sisters-and-a-councillor-oppose-the-move/article_0a7bdd1c-9f69-5a09-b8f3-90c5541e13e4.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un enseignant de Peel acquitté d'avoir agressé des élèves autistes non verbels",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Peel teacher acquitted of assaulting non verbal autistic students forcibly confining them to padded room",
+     "link": "https://www.thestar.com/news/gta/peel-teacher-acquitted-of-assaulting-non-verbal-autistic-students-forcibly-confining-them-to-padded-room/article_47792680-91bb-4b9e-b688-c9e0903f2b1f.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Des professeurs questionnent l'approche de YRP sur la culture populaire",
+   "summary": "La police régionale de York affirme qu'une vidéo d'arrestation sur le thème de Grand Theft Auto a élargi sa portée, tandis qu'un professeur de University of Toronto dit que la confiance du public exige des changements opérationnels et de reddition de comptes plus profonds.",
+   "articles": [
+    {
+     "outlet": "BayToday",
+     "author": "Alex Hunt",
+     "title": "Can pop culture build trust in police? Professors question YRP approach",
+     "link": "https://www.baytoday.ca/local-news/can-pop-culture-build-trust-in-police-professors-question-yrp-approach-13136728",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.ytimg.com/vi/ORgTBhxkIVc/0.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  }
+ ]
+}
