@@ -1,0 +1,105 @@
+{
+ "format": 4,
+ "date": "2026-12-20",
+ "edition": "tx",
+ "name": "Texas",
+ "scanned": 456,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Economy & trade",
+   "headline": "Texas data centers to receive $6.6 billion in sales tax breaks over two years",
+   "summary": "Texas data centers are projected to receive $6.6 billion in sales tax breaks for 2027 and 2028, double the comptroller's office estimate from two years ago, as the industry grows faster than previously expected. Meanwhile, data center operators are changing their public relations strategies in response to community backlash.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "Paul Cobler",
+     "title": "Texas data centers to receive $6.6 billion in sales tax breaks over the next two years",
+     "link": "https://feeds.texastribune.org/link/16799/17572976/texas-data-centers-sales-tax-exemption-estimate-2027-2028",
+     "angle": "Details the tax break projections and how they compare to earlier estimates.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20260910-Data-Center-Tax-JL-98.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "Jacob Lujan/The Texas Tribune"
+    },
+    {
+     "outlet": "San Antonio Report",
+     "author": "Jasper Kenzo Sundeen",
+     "title": "‘You have to be up-front’: Data centers change PR strategy in the face of public backlash",
+     "link": "https://sanantonioreport.org/texas-data-centers-business-pr-strategy-public-backlash-san-antonio/",
+     "angle": "Explores how data center companies are adjusting their communication strategies amid public backlash in Texas.",
+     "also_in": [],
+     "image": "https://i0.wp.com/sanantonioreport.org/wp-content/uploads/2026/09/CyrusOne_Vantage_DataCenters_TexasResearchParkway_OmicronDrive_ConstructionDevelopment_WaterEnergyPower_InfrastructureHousing05_09.29.2026_AmberEsparza-scaled.jpg?fit=1024%2C576&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Comptroller-elect Eckhardt says she'll undo Huffines' rules and audit Operation Lone Star grants",
+   "summary": "Comptroller-elect Sarah Eckhardt says she plans to restore Texas' Historically Underutilized Business program, undo rules set by Huffines, and audit Operation Lone Star grants.",
+   "articles": [
+    {
+     "outlet": "San Antonio Report",
+     "author": "Alejandro Serrano, The Texas Tribune",
+     "title": "Comptroller-elect Sarah Eckhardt says she’ll undo Huffines’ rules and audit Operation Lone Star grants",
+     "link": "https://sanantonioreport.org/texas-comptroller-elect-sarah-eckhardt-priorities-qa/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/sanantonioreport.org/wp-content/uploads/2026/12/image-82.png?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Lawsuit over Texas abortion ban in San Antonio woman's death can continue, judge rules",
+   "summary": "A judge ruled Friday that a lawsuit can proceed in the case of Tierra Walker, a San Antonio woman who died from preeclampsia at 20 weeks pregnant. Walker's family sued the state and doctors involved, blaming Texas' abortion ban.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "Terri Langford",
+     "title": "Lawsuit blaming Texas’ abortion ban for San Antonio woman’s death can continue, judge rules",
+     "link": "https://feeds.texastribune.org/link/16799/17572958/texas-abortion-ban-lawsuit-tierra-walker-san-antonio-bexar-county",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/IMG_0385-scaled.png?fit=1024%2C683&ssl=1",
+     "image_credit": "Social media"
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Texas Legislature to consider bill requiring EMS crews to carry communication boards",
+   "summary": "In 2027, the Texas Legislature will consider a bill requiring EMS crews to carry communication boards for those who have trouble speaking. The push comes from a Tarrant County mother.",
+   "articles": [
+    {
+     "outlet": "Fort Worth Report",
+     "author": "Jacob Sanchez",
+     "title": "Tarrant County mom wants this simple tool for every Texas first responder",
+     "link": "https://fortworthreport.org/2026/12/19/tarrant-county-mom-wants-this-simple-tool-for-every-texas-first-responder/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://fortworthreport.org/wp-content/uploads/2026/12/20260701_Sanchez_CutsFolo-1-300x200.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

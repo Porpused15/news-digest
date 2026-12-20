@@ -1,0 +1,54 @@
+{
+ "format": 4,
+ "date": "2026-12-20",
+ "edition": "oh",
+ "name": "Ohio",
+ "scanned": 456,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Ohio Supreme Court upholds ban on gender-affirming care for trans youth",
+   "summary": "Ohio's Supreme Court voted 6-1 to uphold HB 68, the state's ban on gender-affirming care for minors and prohibition on trans girls participating in girls' sports, reversing a lower court's ruling that found it unconstitutional. The ACLU called the decision \"devastating.\"",
+   "articles": [
+    {
+     "outlet": "Local 12",
+     "author": "",
+     "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+     "link": "https://local12.com/news/local/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+     "angle": "Adds the 6-1 vote breakdown, the sports provision, and the ACLU's response.",
+     "also_in": [],
+     "image": "https://local12.com/resources/media2/16x9/4032/986/0x299/90/6ca470a3-116e-42c5-85ca-9c770f515678-AP26353766917561.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "TribLive",
+     "author": "Associated Press",
+     "title": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth",
+     "link": "https://triblive.com/news/world/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth/",
+     "angle": "Provides the Associated Press account and the Saturday ruling date.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

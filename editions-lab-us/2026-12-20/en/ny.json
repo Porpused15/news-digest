@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-20",
+ "edition": "ny",
+ "name": "New York",
+ "scanned": 456,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Gov. Hochul vetoes balcony solar and surveillance pricing bills",
+   "summary": "Gov. Kathy Hochul vetoed bills on balcony solar and surveillance pricing, among nearly 200 bills she had to sign or veto by Saturday night.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Brigid Bergin",
+     "title": "NY Gov. Hochul vetoes balcony solar and surveillance pricing bills",
+     "link": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/54209986822_c698b7649e_k.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Rochester sues Trump over renaming of Lake Ontario",
+   "summary": "The city of Rochester, N.Y., filed a suit arguing that President Trump's executive order renaming Lake Ontario as Lake America was illegal.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Christopher Maag",
+     "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+     "link": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
+     "angle": "",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-lake-ontario-lawsuit-01-wgjl/18met-lake-ontario-lawsuit-01-wgjl-mediumSquareAt3X.jpg",
+     "image_credit": "Demetrius Freeman for The New York Times"
+    }
+   ]
+  }
+ ]
+}
