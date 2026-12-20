@@ -1,0 +1,77 @@
+{
+ "format": 4,
+ "date": "2026-12-20",
+ "edition": "moncton",
+ "name": "Moncton & Eastern/Northern New Brunswick",
+ "scanned": 547,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Fire destroys family-owned sawmill near Bathurst",
+   "summary": "Junction Lumber Products' facilities in Gloucester Junction, N.B., were destroyed in a fire on Saturday morning. The 40-year-old family-owned mill employs up to 30 people, and the cause remains unknown.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Polina Kozlova",
+     "title": "Fire destroys family-owned sawmill near Bathurst",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/fire-destroys-sawmill-bathurst-nb-9.7468797?cmp=rss",
+     "angle": "Identifies the business, gives details on employment and notes the cause is unknown.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1fc59fac-5ec3-4c75-9f39-5970b621959c,1797696813122/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1200%2C675%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une scierie de la région de Bathurst ravagée par un incendie",
+     "link": "https://ici.radio-canada.ca/article/info/2308575/incendie-juction-lumber-products",
+     "angle": "Reports that multiple fire brigades are on scene fighting the fire.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/incendie-bathurst-lumber.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "moncton"
+   ]
+  },
+  {
+   "topic": "Housing",
+   "headline": "Minister holds tense information session on proposed Moncton motel project",
+   "summary": "Residents of Moncton's west end voiced their concerns Saturday at an information session about a proposed housing project in their neighbourhood.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Derek Haggett",
+     "title": "‘It was tense’: Minister holds information session on proposed motel project",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/it-was-tense-minister-holds-information-session-on-proposed-motel-project/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/3NVNOX3OXFBTLEPGYJAQBKT6P4.jpeg?auth=f5c1cb8c8e1f8e8bc984e862abda51aec2829b00ada1fb7bbc6b6665625e52d6&smart=true&width=5712&height=4284",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "moncton"
+   ]
+  }
+ ]
+}

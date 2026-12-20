@@ -1,0 +1,54 @@
+{
+ "format": 4,
+ "date": "2026-12-20",
+ "edition": "nt",
+ "name": "Northwest Territories",
+ "scanned": 547,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "Power partially restored in Aklavik after multi-day blackout",
+   "summary": "Some Aklavik homes that had been without power since Thursday were brought back online on Saturday evening, according to NTPC, while others can only be reconnected on Sunday. A charter flight carrying equipment and maintenance personnel had left Yellowknife on Saturday morning bound for the community, where dozens of residents were without power for two days.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "Power restored to some Aklavik homes, others face day four of blackout",
+     "link": "https://cabinradio.ca/328062/news/beaufort-delta/aklavik/power-restored-to-some-aklavik-homes-others-face-day-four-of-blackout/",
+     "angle": "Details the timeline of restoration and NTPC's update on when remaining homes will be reconnected.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Jessica Davey-Quantick",
+     "title": "Flight headed to Aklavik, N.W.T., to fix power after 2-day outage",
+     "link": "https://www.cbc.ca/news/canada/aklavik-nwt-power-outage-9.7468831?cmp=rss",
+     "angle": "Reports on the charter flight and equipment sent from Yellowknife to help restore power.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/51b8203e-e956-4a39-b80e-2ce44eeb4e71,1797702150477/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C117%2C1265%2C711%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
