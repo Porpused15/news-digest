@@ -1,0 +1,111 @@
+{
+ "format": 4,
+ "date": "2026-12-21",
+ "edition": "victoria",
+ "name": "Victoria & Vancouver Island",
+ "scanned": 582,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Incendie à l'ancien hôtel Ramada de Duncan jugé suspect",
+   "summary": "Un incendie qui a dévoré l'ancien Ramada Inn de Duncan, en Colombie-Britannique, de samedi soir à dimanche matin, a été jugé suspect. Le bâtiment censé être vacant abritait pourtant des personnes qui y habitaient sans permission. Le Service d'incendie de Duncan a combattu le brasier pendant 18 heures.",
+   "articles": [
+    {
+     "outlet": "Times Colonist",
+     "author": "Hannah Link",
+     "title": "Fire that engulfed former Ramada hotel in Duncan deemed suspicious",
+     "link": "https://www.timescolonist.com/local-news/fire-that-engulfed-former-ramada-hotel-in-duncan-deemed-suspicious-13153290",
+     "angle": "Rapporte que l'incendie est jugé suspect et que des occupants sans permission y vivaient.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/victoriatimescolonist/json/2026/12/web1_12222026-fire2.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Victoria News",
+     "author": "none",
+     "title": "Suspicious fire claims former Ramada hotel in Duncan",
+     "link": "https://vicnews.com/2026/12/20/former-ramada-in-duncan-burns-to-the-ground/",
+     "angle": "Signale que les interventions ont duré 18 heures.",
+     "also_in": [
+      "Nanaimo News Bulletin"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Arden McLeod",
+     "title": "Fire rips through former Ramada Inn in Duncan, B.C., overnight into Sunday morning",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/ramada-inn-catches-fire-dec-20-9.7469534?cmp=rss",
+     "angle": "Décrit le brasier et son emplacement sur la route Transcanadienne.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f6aedae4-9a27-4037-ae19-fb30dc62694b,1797807755772/full/max/0/default.jpg?im=Crop%2Crect%3D%28340%2C0%2C3320%2C1867%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Coût et calendrier du laboratoire cardiaque de Nanaimo en été",
+   "summary": "Le gouvernement de la Colombie-Britannique dit que le coût et le calendrier d'un laboratoire de cathétérisme cardiaque prévu à Nanaimo seront annoncés en été, après des pressions de députés de l'île centrale.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "Jessica Durling",
+     "title": "Cost and timeline for Nanaimo cardiac cath lab planned for summer, says B.C. government",
+     "link": "https://vicnews.com/2026/12/20/cost-and-timeline-for-nanaimo-cardiac-cath-lab-planned-for-summer-says-b-c-government/",
+     "angle": "",
+     "also_in": [
+      "Nanaimo News Bulletin"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des autobus comme abris d'urgence à Nanaimo? Des obstacles, disent les employés",
+   "summary": "Les employés de la Ville disent que le coût, le personnel et le repérage de prestataires de services font partie des défis de l'utilisation d'autobus comme abris d'urgence par temps extrême à Nanaimo.",
+   "articles": [
+    {
+     "outlet": "Nanaimo News Bulletin",
+     "author": "Robert Barron",
+     "title": "Buses used as emergency-weather shelters in Nanaimo would face many challenges, say city staff",
+     "link": "https://nanaimobulletin.com/2026/12/20/buses-used-as-emergency-weather-shelters-in-nanaimo-would-face-many-challenges-say-city-staff/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  }
+ ]
+}

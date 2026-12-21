@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-21",
+ "edition": "nb",
+ "name": "New Brunswick",
+ "scanned": 582,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Ottawa dit que le temps presse pour le projet de la mine Sisson",
+   "summary": "Le projet de mine de tungstène Sisson pourrait perdre son designation d'intérêt national si le dossier ne progresse pas, a dit Ottawa.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le temps presse pour le projet de la mine Sisson, dit Ottawa",
+     "link": "https://ici.radio-canada.ca/article/info/2308617/mine-sisson-projet-interet-national",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/site-mine-sisson-northcliff-resources.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Une patiente traitée par la thérapie CAR-T nouvellement offerte au Nouveau-Brunswick",
+   "summary": "Une femme de Fredericton fait partie des premières patientes au Nouveau-Brunswick à avoir reçu la thérapie CAR-T, un traitement contre le cancer nouvellement offert dans la province. Elle dit se sentir revivre grâce à ce traitement.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Elle se sent revivre grâce à un traitement contre le cancer nouvellement offert au N.-B.",
+     "link": "https://ici.radio-canada.ca/article/info/2308510/therapie-cart-cancer-leucemie-lymphome",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leucemie-sarah-robichaud-therapie-cart.jpeg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

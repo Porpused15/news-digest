@@ -1,0 +1,225 @@
+{
+ "format": 4,
+ "date": "2026-12-21",
+ "edition": "toronto",
+ "name": "Greater Toronto Area",
+ "scanned": 582,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Transports",
+   "headline": "Le PDG de la TTC destitué, des questions persistent",
+   "summary": "Le PDG de la Toronto Transit Commission a été destitué, soulevant des questions difficiles pour l'office des transports, rapporte The Globe and Mail. Un membre du conseil d'administration de la TTC dit que l'office doit regagner la confiance du public envers sa direction. La mairesse de Toronto a également dit que la TTC pourrait être forcée de fermer deux lignes de train léger, ce qui soulève la question de savoir si elle peut le faire.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto s mayor says the ttc could be forced to shut down two lrt lines can she do that",
+     "link": "https://www.thestar.com/news/gta/city-hall/toronto-s-mayor-says-the-ttc-could-be-forced-to-shut-down-two-lrt-lines-can-she-do-that/article_a7662b53-d670-4abc-9857-61e84c7537e4.html",
+     "angle": "Examine si la mairesse de Toronto a le pouvoir de forcer la TTC à fermer deux lignes de train léger.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "James Bradshaw",
+     "title": "With ouster of TTC CEO, tough questions remain for transit authority",
+     "link": "https://www.theglobeandmail.com/canada/article-ttc-ceo-ouster-tough-questions-remain/",
+     "angle": "Examine les questions sur la direction laissées après le renvoi du PDG de la TTC, dont un appel d'un membre du conseil à rebâtir la confiance du public.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/XSPVJQDAQRGRJABEHWKFFNPVYE.JPG?auth=6d0e4c75b5465aac897b8ea5bf7e7c992ddceee54359445693239aef7678e16b&smart=true&width=6232&height=4155",
+     "image_credit": "Chris Young"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "University of Toronto et York demandent au personnel de se préparer aux cyberattaques",
+   "summary": "La University of Toronto et York University ont demandé à leur personnel de se préparer à basculer les cours hors ligne et à sécuriser leurs systèmes en cas de cyberattaques.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Arrthy Thayaparan",
+     "title": "UofT, York University warn staff to prepare for offline work in case of cyberattacks",
+     "link": "https://www.cbc.ca/news/canada/toronto/cyber-attacks-university-of-toronto-york-9.7469688?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/efe9e8c8-a1b0-4518-8f1c-f33e4a948ffb,1797795730149/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C88%2C5616%2C3159%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un policier de Toronto innocenté dans un tir à North York, dit la SIU",
+   "summary": "L'organisme de surveillance policière de l'Ontario, la Special Investigations Unit, a innocenté un policier de Toronto de tout manquement dans un tir survenu à North York en août, qui a tué un homme de 26 ans. La SIU a conclu que le policier n'avait pas d'autre choix dans cet incident.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Officer cleared of wrongdoing over lethal North York shooting: SIU",
+     "link": "https://www.cbc.ca/news/canada/toronto/officer-cleared-north-york-shooting-man-dead-siu-9.7469720?cmp=rss",
+     "angle": "Détaille la décision de la SIU d'innocenter le policier de tout manquement.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/6dd0223f-4e59-4ae8-9d3f-fe4be08c79f8,1786379061580/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6000%2C3375%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Toronto officer had no choice in shooting incident that left a man dead siu",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/toronto-officer-had-no-choice-in-shooting-incident-that-left-a-man-dead-siu/article_d3c0c67a-0c6b-5f3a-8bc4-c1261f995992.html",
+     "angle": "Met l'accent sur la conclusion de la SIU selon laquelle le policier n'avait pas d'autre choix dans le tir.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "CityNews",
+      "Collingwood Today",
+      "GuelphToday",
+      "Hamilton Spectator",
+      "OrilliaMatters",
+      "SooToday",
+      "St. Catharines Standard",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Seulement 98 places en français pour les poupons dans une ville de 3 millions d'habitants",
+   "summary": "Des mères francophones doivent retarder leur retour au travail ou se tourner vers des garderies anglophones, faute de places suffisantes en français.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "À peine 98 places en français pour les poupons dans une ville de 3 millions d’habitants",
+     "link": "https://ici.radio-canada.ca/article/info/2304454/garderies-francophones-toronto-penurie-places",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bebe-surpris-place-garderie-francophone.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La mairesse d'Oshawa veut la dissolution de la région de Durham",
+   "summary": "La mairesse d'Oshawa Tito-Dante Marimpietri a dit, dans une entrevue de fin d'année avec CBC News, que la ville profiterait « énormément » si la région de Durham était dissoute. Elle a dit qu'elle plaiderait plutôt en faveur d'un partage tripartite du financement direct entre les gouvernements fédéral et provincial, et elle a tracé une vision visant à « restaurer la présence d'Oshawa » sur la scène nationale.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Christian D'Avino",
+     "title": "Oshawa's new mayor says city would benefit 'tremendously' if Durham region disbanded",
+     "link": "https://www.cbc.ca/news/canada/toronto/oshawas-new-mayor-sets-sights-on-regional-reform-and-funding-redistribution-in-first-year-of-office-9.7463051?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5be8075f-b883-4162-a6b6-f4431b4a77d9,1797443950464/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Caledon fait face à une hausse de l'insécurité alimentaire",
+   "summary": "L'organisme Caledon Community Services lance sa campagne de financement annuelle pour répondre à la hausse de l'insécurité alimentaire dans la ville.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Caledon fait face à une hausse de l’insécurité alimentaire",
+     "link": "https://ici.radio-canada.ca/article/info/2308674/caledon-banque-alimentaire-insecurite-precarite",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/banques-alimentaires-insecurite-alimentaire-le-depot-produits.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Un scellant défectueux jonche l'autoroute 12 d'Atherley à Whitby",
+   "summary": "Le maire de Brock demande au ministre des Transports de nettoyer ce qu'il décrit comme un scellant défectueux qui jonche l'autoroute 12. « J'ai servi à Kandahar, en Afghanistan, et je pense qu'on avait de meilleures routes là-bas que ce à quoi ça ressemble maintenant », a-t-il dit.",
+   "articles": [
+    {
+     "outlet": "BarrieToday",
+     "author": "Dave Dawson",
+     "title": "'Shoddy work': Failed sealant litters Hwy. 12 from Atherley to Whitby",
+     "link": "https://www.barrietoday.com/local-news/shoddy-work-failed-sealant-litters-hwy-12-from-atherley-to-whitby-13153185",
+     "angle": "",
+     "also_in": [
+      "OrilliaMatters"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/transportation/2026-12-20-highway-12-tar.jpg;w=960",
+     "image_credit": "Screenshot"
+    }
+   ],
+   "regions": [
+    "barrie",
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Milton envisage des mesures supplémentaires alors que les visites aux urgences augmentent",
+   "summary": "Les visites aux urgences liées aux trottinettes électriques augmentent à Milton, et le conseil municipal cherche des moyens de répondre aux préoccupations en matière de sécurité dans les installations et les parcs municipaux.",
+   "articles": [
+    {
+     "outlet": "BayToday",
+     "author": "Bambang Sadewo",
+     "title": "‘Not acceptable’: E-scooter ER visits on the rise as Milton weighs further action",
+     "link": "https://www.baytoday.ca/local-news/not-acceptable-e-scooter-er-visits-on-the-rise-as-milton-weighs-further-action-13143998",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/miltontoday/images/street-signs/e-scoooter.jpg;w=960",
+     "image_credit": "Pexels image"
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  }
+ ]
+}

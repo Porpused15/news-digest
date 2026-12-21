@@ -1,0 +1,88 @@
+{
+ "format": 4,
+ "date": "2026-12-21",
+ "edition": "nt",
+ "name": "Northwest Territories",
+ "scanned": 582,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "La panne d'électricité à Aklavik entre dans son cinquième jour",
+   "summary": "La municipalité de Aklavik, dans les T.N.-O., fait face à une panne d'électricité qui entre dans son cinquième jour et a lancé un appel urgent à l'aide alors que les membres de la communauté épuisent leurs ressources. Une réunion communautaire a été tenue dimanche soir pour discuter de la situation.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "Aklavik appeals for help with outage heading into fifth day",
+     "link": "https://cabinradio.ca/328092/news/beaufort-delta/aklavik/aklavik-appeals-for-help-with-outage-heading-into-fifth-day/",
+     "angle": "Traite de la réunion communautaire de dimanche soir et de l'appel formel d'aide.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Jessica Davey-Quantick",
+     "title": "Aklavik, N.W.T. power outage will continue into next week",
+     "link": "https://www.cbc.ca/news/canada/aklavik-n-w-t-power-outage-will-continue-into-next-week-9.7469888?cmp=rss",
+     "angle": "Comprend les commentaires d'un membre de la communauté sur les coûts croissants liés au maintien du fonctionnement des maisons et de la sécurité des personnes pendant la panne.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/26a736ea-758d-4cb2-88df-7329d37f3507,1789589701936/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "GNWT, universités et Beaufort Delta s'associent pour un programme de vaccination contre la rage",
+   "summary": "Le GNWT, des universités et la région du Beaufort Delta se sont associés dans un programme de vaccination contre la rage. Une initiative de recherche à Tuktoyaktuk et Sachs Harbour examinera la déclaration des cas de rage, la sensibilisation et l'éducation, tout en renforçant les programmes communautaires de vaccination.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Alice Twa",
+     "title": "GNWT, universities, Beaufort Delta partner on rabies vaccine program",
+     "link": "https://cabinradio.ca/327989/news/beaufort-delta/gnwt-universities-beaufort-delta-partner-on-rabies-vaccine-program/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "NWT s'achemine vers l'introduction de Adult Secondary School Diploma",
+   "summary": "Le GNWT recueille des commentaires sur les obstacles à l'apprentissage et les priorités communautaires tout en élaborant un Adult Secondary School Diploma.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Alice Twa",
+     "title": "NWT taking steps toward introducing Adult Secondary School Diploma",
+     "link": "https://cabinradio.ca/327850/news/education/nwt-taking-steps-toward-introducing-adult-secondary-school-diploma/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

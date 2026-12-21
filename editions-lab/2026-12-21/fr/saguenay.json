@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-21",
+ "edition": "saguenay",
+ "name": "Saguenay–Lac-Saint-Jean",
+ "scanned": 582,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Des repas gratuits pour les patients en hémodialyse qui se déplacent à Chicoutimi",
+   "summary": "Depuis la fermeture du service d'hémodialyse à l'hôpital de Dolbeau-Mistassini, les patients doivent se rendre à Chicoutimi pour leurs traitements.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Hémodialyse : des repas gratuits pour les patients qui doivent se déplacer à Chicoutimi",
+     "link": "https://ici.radio-canada.ca/article/info/2308703/comite-usagers-maria-chapdelaine-fermeture-hemodialyse-dolbeau-mistassini",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gaspesie-hemodialyse-90739.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Trois bris d'aqueduc en 48 heures à Saint-Ambroise",
+   "summary": "Les équipes ont commencé les travaux de colmatage vendredi soir après trois bris d'aqueduc survenus en moins de 48 heures.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Trois bris d’aqueduc en moins de 48 h à Saint-Ambroise",
+     "link": "https://ici.radio-canada.ca/article/info/2308697/fuite-eau-potable-region-saguenay-infrastructures-vieillissantes",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fuite-travaux-saint-ambroise.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Des municipalités du Lac-Saint-Jean déplorent le partage des frais ferroviaires avec le CN",
+   "summary": "C'est notamment le cas de Roberval, où les trains traversent une rue à huit endroits différents.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des municipalités du Lac-Saint-Jean déplorent le partage des frais ferroviaires avec le CN",
+     "link": "https://ici.radio-canada.ca/article/info/2308688/traverse-ferroviaire-region-roberval-saint-prime-canadien-national-travaux-factures",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/collision-train-camionnette-roberval.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  }
+ ]
+}
