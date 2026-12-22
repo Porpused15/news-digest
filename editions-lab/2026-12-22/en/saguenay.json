@@ -1,0 +1,170 @@
+{
+ "format": 4,
+ "date": "2026-12-22",
+ "edition": "saguenay",
+ "name": "Saguenay–Lac-Saint-Jean",
+ "scanned": 1078,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Municipal politics",
+   "headline": "Property tax hikes across Quebec in 2027",
+   "summary": "Taxpayers in several Quebec municipalities are facing property tax increases for 2027, with variations from city to city. In Montreal, the average increase will reach 6.5%, while the suburbs show increases ranging from under 1% to more than 7%. Val-d'Or, Dolbeau-Mistassini and Ville-Marie have announced their budgets, while Saint-Paul-de-la-Croix is showing a decrease.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Amy Luft",
+     "title": "How much more will you pay? 2027 property tax hikes in Montreal suburbs",
+     "link": "https://www.ctvnews.ca/montreal/article/how-much-more-will-you-pay-2027-property-tax-hikes-in-montreal-suburbs/",
+     "angle": "Overview of increases in Montreal and its suburbs, with percentages by municipality.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/2A532XL7PJEELLUNLFMR7BH6CU.jpg?auth=bfcefa4aa8b8c659eb19daf3715018242d39d42f8a2cc176d4e2c0ac27cf5c28&smart=true&width=5840&height=3893",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Val-d’Or limite la hausse de taxes à 4,3 %",
+     "link": "https://ici.radio-canada.ca/article/info/2308785/budget-valdor-taxes-politique-municipale",
+     "angle": "Details of Val-d'Or's 2027 budget, in which the tax bill will increase by 4.3%.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/serge-allard-ville-val-dor-budget-politique-municipale.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une augmentation de près de 5 % du compte de taxes à Dolbeau-Mistassini",
+     "link": "https://ici.radio-canada.ca/article/info/2308953/avis-imposition-infrastructures-taxes",
+     "angle": "Explanation of the increase of about 5% in Dolbeau-Mistassini, linked to the property tax and a new infrastructure fund.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/budget-dolbeau-mistassini.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les taxes municipales augmentent de 3,2 % à Ville-Marie",
+     "link": "https://ici.radio-canada.ca/article/info/2308926/budget-ville-marie-temiscamingue-politique-municipale",
+     "angle": "Concrete figures for Ville-Marie, where a property worth $250,000 will pay $96 more.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sebastien-lebel-maire-ville-marie.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Pourquoi les taxes sont en baisse à Saint-Paul-de-la-Croix?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10841338/pourquoi-taxes-sont-en-baisse-a-saint-paul-croix",
+     "angle": "Unusual case of a tax decrease in Saint-Paul-de-la-Croix, unlike the big cities.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/saint-paul-de-la-croix-village-elizabeth-lavoie-mairesse-saintpauldelacroix05007.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal",
+    "abitibi",
+    "saguenay",
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Food insecurity hit 21% of adults in Saguenay–Lac-Saint-Jean",
+   "summary": "According to a regional survey on housing, living environments and well-being, food insecurity hit 21% of adults in Saguenay–Lac-Saint-Jean in 2025.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’insécurité alimentaire a touché 21 % des adultes du Saguenay–Lac-Saint-Jean en 2025",
+     "link": "https://ici.radio-canada.ca/article/info/2308915/enquete-sante-publique-logement-precarite",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/orange-banque-alimentaire-denrees-moisson.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Indigenous affairs",
+   "headline": "Mashteuiatsh councillors oppose loi C-39",
+   "summary": "Elected officials of the Première Nation ilnue of Mashteuiatsh say federal bill C-39 infringes on their ancestral rights and are standing against its application.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les élus de Mashteuiatsh se dressent contre la loi C-39",
+     "link": "https://ici.radio-canada.ca/article/info/2308954/projets-interet-national-jonathan-germain-pekuakamiulnuatsh",
+     "angle": "The Ilnue First Nation says the bill violates ancestral rights.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mashteuiatsh-sculpture-lac-innu-autochtone.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "First cell coverage tower put in service on Route 172",
+   "summary": "One of the four new cell coverage towers on Route 172 has been put in service. The other three towers will be operational by March.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Couverture cellulaire sur la route 172 : une des quatre nouvelles tours mise en service",
+     "link": "https://ici.radio-canada.ca/article/info/2308916/tour-cellulaire-route-172-sacre-coeur",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tour-cellulaire-route-172.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Sherbrooke merchant calls online vaping rules unfair",
+   "summary": "The owner of La Vape du fjord, Denis Racine, considers the rules on the online sale of vaping products unfair and is calling for tighter regulations.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un commerçant estime inéquitables les règles sur la vente en ligne de produits de vapotage",
+     "link": "https://ici.radio-canada.ca/article/info/2308937/vapotage-nicotine-internet-achat-produits",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vape-fjord-denis-racine.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saguenay"
+   ]
+  }
+ ]
+}
