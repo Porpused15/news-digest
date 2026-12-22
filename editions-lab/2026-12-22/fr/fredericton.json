@@ -1,0 +1,57 @@
+{
+ "format": 4,
+ "date": "2026-12-22",
+ "edition": "fredericton",
+ "name": "Fredericton & Western New Brunswick",
+ "scanned": 1078,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Fredericton: impasse sur l'expropriation, puis entente acceptée",
+   "summary": "Fredericton Exhibition Ltd. s'est retirée d'une entente de règlement proposée quelques minutes seulement avant que le conseil municipal ne soit sur le point de la mettre aux voix, lundi, making efforts to resolve an expropriation dispute with the City of Fredericton pointless. Le conseil a néanmoins accepté l'offre, un mois après avoir voté pour renvoyer le différend sur l'indemnisation à l'arbitrage.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Aidan Cox",
+     "title": "N.B. Ex reneges on proposed deal minutes before vote by Fredericton city council",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/fredericton-exhibition-city-expropriation-9.7470763?cmp=rss",
+     "angle": "Décrit comment la entente a échoué à la dernière minute, avant le vote du conseil.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6943317,1692695962000/full/max/0/default.jpg?im=Crop%2Crect%3D%28213%2C466%2C3328%2C1872%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Anna Mandin",
+     "title": "NBEX revokes own compensation offer, Fredericton council accepts it anyway",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/nbex-revokes-own-compensation-offer-fredericton-council-accepts-it-anyway/",
+     "angle": "Traite de la décision du conseil d'accepter l'offre malgré le retrait de NBEX.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/R7RGYA4NEVAJHECSEN5DHYGZQA.jpg?auth=c680ac148c18d5da751bde5424d6150d14f67d7f645f7082d8eede8b2e8dc8d2&smart=true&width=4080&height=2295",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "fredericton"
+   ]
+  }
+ ]
+}

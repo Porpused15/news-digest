@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-22",
+ "edition": "st-johns",
+ "name": "St. John's & Eastern Newfoundland",
+ "scanned": 1078,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Une entreprise de St. John's fabrique des satellites pour le ministère de la Défense",
+   "summary": "Une entreprise de St. John's met au point de minuscules satellites, dont certains sont aussi petits qu'une boîte de lait de deux litres, et le ministère de la Défense du Canada en achète deux.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Laura Howells",
+     "title": "This N.L. company is making tiny satellites for Canada's defence department",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/c-core-satellites-9.7465124?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/b76ecc1b-390d-462d-bd1c-20b1b2a6ff31,1797523988725/full/max/0/default.jpg?im=Crop%2Crect%3D%2844%2C159%2C5596%2C3147%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "st-johns"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Torbay privée d'eau après un problème au tuyau d'aduction",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "VOCM",
+     "author": "Zack Power",
+     "title": "Town of Torbay Without Water Following Water Intake Pipe Issue",
+     "link": "https://vocm.com/2026/12/21/town-of-torbay-without-water-following-water-intake-pipe-issue/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/02/tap-water-sink-closed.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "st-johns"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Gander présente un budget de fonctionnement équilibré pour 2027",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "Gander holds the line with 2027 operating budget",
+     "link": "https://thetelegram.com/news/newfoundland-labrador-news/gander-holds-the-line-with-2027-operating-budget/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2019/12/sw_04122017_town_hall_gander-1.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "st-johns"
+   ]
+  }
+ ]
+}

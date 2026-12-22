@@ -1,0 +1,783 @@
+{
+ "format": 4,
+ "date": "2026-12-22",
+ "edition": "international",
+ "name": "International",
+ "scanned": 1078,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Congrès américain approuve la vente de 16 hélicoptères Black Hawk au Canada",
+   "summary": "Le Congrès américain a approuvé la demande du Canada d'acheter 16 hélicoptères Black Hawk dans le cadre d'un ensemble d'équipement militaire d'environ 1,8 billion de dollars. Le gouvernement Carney avait suspendu l'achat l'été dernier en raison de tensions commerciales avec Washington.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Murray Brewster, Daniel Leblanc",
+     "title": "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay",
+     "link": "https://www.cbc.ca/news/politics/helicopters-special-forces-us-congress-canada-military-9.7470317?cmp=rss",
+     "angle": "Rapporte que la transaction avait été bloquée par la guerre commerciale et note qu'elle continue malgré l'engagement d'Ottawa à réduire sa dépendance aux équipements militaires de fabrication américaine.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7231653,1718132106000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4236%2C2382%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
+     "link": "https://toronto.citynews.ca/2026/12/21/u-s-approves-sale-of-16-black-hawk-helicopters-to-canada-in-1-8-billion-package/",
+     "angle": "Brève compte rendu de l'approbation et de l'ensemble de 1,8 billion de dollars.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CTV News",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package (Canada)",
+     "link": "https://www.castanet.net/news/Canada/641877/U-S-approves-sale-of-16-Black-Hawk-helicopters-to-Canada-in-1-8-billion-package",
+     "angle": "Précise que l'approbation ne constitue pas un contrat final et identifie les hélicoptères comme des UH-60M Black Hawk fabriqués par la division Sikorsky de Lockheed Martin.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Kyle Duggan",
+     "title": "U.S. approves sale of Black Hawk helicopters to Canada as part of $1.8-billion equipment package",
+     "link": "https://www.theglobeandmail.com/canada/article-us-canada-black-hawk-helicopters-sale/",
+     "angle": "Note que CBC News avait rapporté que l'acquisition était bloquée depuis des mois par la guerre commerciale.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/SAA5NITIPVGUNIOGCVNNFBCDKA.jpg?auth=8911371291c729701ccb7b36ff531c0820a6e3eb2fcd6a7faaa5e27afbbc9201&smart=true&width=3930&height=2620",
+     "image_credit": "Mark Schiefelbein"
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
+     "link": "https://globalnews.ca/news/12201753/us-black-hawk-helicopter-sale-canada-approval/",
+     "angle": "Souligne que l'approbation n'est pas un contrat final et identifie le modèle d'hélicoptère et le fabricant.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/759931a7daa103a7b24a2db8416a8d8b8689b1be9cb35376bcf07ef6e85bc683.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Congrès américain approuve l’achat d’hélicoptères Black Hawk par le Canada",
+     "link": "https://ici.radio-canada.ca/article/info/2308846/congres-achat-delicopteres-black-hawk-canada",
+     "angle": "Rapport en français confirmant que le Congrès a approuvé l'achat après qu'il eut été mis sur glace l'été dernier en contexte de guerre commerciale.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/defense-militaire-helicoptere-black-hawk-31208.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le Congrès américain adopte des contrôles plus stricts sur l'exportation de puces IA",
+   "summary": "Le Congrès américain a adopté une loi resserrant les contrôles à l'exportation de puces avancées pour l'intelligence artificielle, le Sénat ayant approuvé le projet de loi dimanche. La Chine et la Commission européenne ont critiqué le projet de loi, le ministère du Commerce de Pékin avisant qu'il prendrait des contre-mesures.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Kevin Freking",
+     "title": "U.S. House passes stricter AI chip export controls in wake of Nvidia hearings",
+     "link": "https://www.theglobeandmail.com/world/us-politics/article-us-house-passes-bill-for-stricter-ai-export-controls-nvidia-hearings/",
+     "angle": "Se concentre sur le passage à la Chambre des représentants et note que la loi pourrait accroître le risque de mesures de représailles de la Chine.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/IL2INUZ7FNB3PFTZMCTUU2YCJ4.jpg?auth=fd257535f9123ddc2c46d9efd8baed78d9031b4759e667ec8e5dae20522fa98c&smart=true&width=7961&height=5310",
+     "image_credit": "Chip Somodevilla"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "David Shepardson",
+     "title": "U.S. Senate passes export-control legislation amid Nvidia concerns",
+     "link": "https://www.theglobeandmail.com/business/international-business/us-business/article-us-senate-passes-export-control-legislation-amid-nvidia-concerns/",
+     "angle": "Traite du passage au Sénat et de la pression sur les législateurs pour restreindre l'accès de la Chine aux technologies américaines sensibles.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/EGSSKOUTWNHSVGNIC7TCHEIUPQ.jpg?auth=9d978c965ea4333aa9f1dbb5f0611185b563844fb2f0442e0e235bce9e304e31&smart=true&width=7620&height=5080",
+     "image_credit": "Mark Schiefelbein"
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "angle": "Rapporte que la Chine et la Commission européenne ont critiqué le projet de loi, Pékin avisant de contre-mesures.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+     "link": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307?cmp=rss",
+     "angle": "Détaille ce que la loi pourrait exiger, notamment des mécanismes de vérification géographique sur les puces exportées et des peines plus sévères pour les violations des contrôles à l'exportation.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/bfb7995c-ec90-4251-b042-9f3f23ff696a,1797932666279/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Congrès américain adopte une loi pour limiter l’exportation de puces informatiques",
+     "link": "https://ici.radio-canada.ca/article/info/2308803/loi-congres-etats-unis-puces-informatique",
+     "angle": "Rapport en français confirmant que le Sénat a approuvé le projet de loi dimanche et qu'il a maintenant l'acceptation du Congrès.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Des Canadiens d'origine cubaine pressent Ottawa d'agir face à la crise humanitaire",
+   "summary": "Des Canadiens d'origine cubaine pressent Ottawa de bonifier sa réponse à la crise humanitaire désastreuse dans la nation caraïbe, bien qu'ils ne s'entendent pas tous sur ce qui devrait être fait.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Dylan Robertson, The Canadian Press",
+     "title": "Cuban Canadians urge Ottawa to do more to tackle suffering in the Caribbean nation",
+     "link": "https://www.guelphtoday.com/national-news/cuban-canadians-urge-ottawa-to-do-more-to-tackle-suffering-in-the-caribbean-nation-13155703",
+     "angle": "Rapport d'agence sur l'appel de la communauté à une réponse canadienne plus forte, en contexte de désaccord sur la façon d'aider.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0d3fe9972c37cfb3df1e09cf1ff5fbdda893f9314ccd1d8124cc04598305213d.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Cuban Canadians urge Ottawa to do more to tackle suffering in Caribbean nation",
+     "link": "https://www.ctvnews.ca/world/article/cuban-canadians-urge-ottawa-to-do-more-to-tackle-suffering-in-caribbean-nation/",
+     "angle": "Couverture d'agence similaire de l'appel et de l'absence de consensus sur la meilleure approche.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/ROF37OGYAQPN2CLS6752F7SB6E.jpg?auth=8fdb446e15ee75276f208b0ec6d90c186e04eb14277af4814867846a404c68c0&smart=true&width=1400&height=933",
+     "image_credit": "Ramon Espinosa"
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Cuban Canadians urge Ottawa to do more to tackle suffering in the Caribbean nation (Canada)",
+     "link": "https://www.castanet.net/news/Canada/641904/Cuban-Canadians-urge-Ottawa-to-do-more-to-tackle-suffering-in-the-Caribbean-nation",
+     "angle": "Comprend une citation directe d'un membre de la communauté exprimant le désespoir des personnes à Cuba.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Trillium",
+     "author": "Irem Koca",
+     "title": "Cuban-Canadian group calls on feds to take firmer stance against Havana regime",
+     "link": "https://www.thetrillium.ca/news/politics/cuban-canadian-group-calls-on-feds-to-take-firmer-stance-against-havana-regime-13157967",
+     "angle": "Rapporte qu'un groupe de Canadiens d'origine cubaine réclame une position fédérale plus ferme, un membre disant que la relation du Canada avec La Havane « favorise » le régime.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/trillium/cp177416424.JPG;w=960",
+     "image_credit": "Justin Tang/The Canadian Press"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le nouveau premier ministre israélien rencontrera Trump en contexte de pourparlers sur Gaza",
+   "summary": "Le nouveau premier ministre israélien Gadi Eisenkot se rendra en Floride pour rencontrer le président américain Donald Trump à Mar-a-Lago, sa première rencontre avec le président. Le voyage a lieu en contexte de importantes protestations en Israël et de conflits en cours à Gaza et en Iran.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "Israel’s new prime minister discusses Gaza peace plan before trip to U.S. for a meeting with Trump",
+     "link": "https://www.ctvnews.ca/world/mideast-conflict/article/frances-foreign-minister-visits-gaza-crossing-as-israeli-strikes-kill-7-and-other-mideast-news/",
+     "angle": "Note l'activité diplomatique, dont la visite du ministre français des Affaires étrangères à un point de contrôle clé de Gaza, et encadre le voyage dans le plan de paix pour Gaza.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/WVOXV2JSP53TCV4W2VM6ARO4JU.jpg?auth=be79075d6a7bf788e15e378f1a6242b49d80aa9cc54fa2b1d52704bcd084f41f&smart=true&width=1400&height=933",
+     "image_credit": "Maya Levin"
+    },
+    {
+     "outlet": "NBC News",
+     "author": "",
+     "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war",
+     "link": "https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799",
+     "angle": "Comprend des commentaires de l'ambassadeur américain en Israël Mike Huckabee, qui déclare à NBC News qu'il s'attend à une transition harmonieuse, et soulève des questions sur ce que la nouvelle relation signifie pour les conflits en Iran et à Gaza.",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896519888_now_hallie_mbr_trump_eisenkot_261221_S3_1920x1080-mvt81q.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le nouveau premier ministre israélien va rencontrer Donald Trump mardi",
+     "link": "https://ici.radio-canada.ca/article/info/2308966/rencontre-gadi-eisenkot-israel-donald-trump",
+     "angle": "Rapport en français confirmant qu'Eisenkot se rendra aux États-Unis pour sa première rencontre avec Trump mardi.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gadi-eisenkot-premier-ministre-israel.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Pakistan affirme que l'enquête lie l'Inde et l'Afghanistan à une attaque mortelle",
+   "summary": "Des responsables pakistanais affirment que leur enquête sur une attaque contre un camp minier cuivre et or exploité par une entreprise canadienne, qui a tué huit otages dont trois étrangers, a trouvé des « preuves concrètes » d'une implication directe de l'Inde. Les responsables ont dit que l'assaut avait été orchestré depuis l'Afghanistan.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "Pakistan says probe links India and Afghanistan to attack on Canadian-run mine that killed 8",
+     "link": "https://www.ctvnews.ca/world/article/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages/",
+     "angle": "Rapport d'agence détaillant les allégations du Pakistan d'une implication directe de l'Inde et d'un orchestration depuis l'Afghanistan.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/7LZKAYDMDGHBMKSDOW2WCBTT2Q.jpg?auth=9322b0c8f5faf88c60f474194c627e88ed432c33becd3d2c7faea2694f73be01&smart=true&width=1400&height=933",
+     "image_credit": "Uncredited"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Munir Ahmed",
+     "title": "Investigation links deadly Barrick mining camp attack to India, Pakistan says",
+     "link": "https://www.theglobeandmail.com/world/article-pakistan-investigation-links-barrick-mining-camp-attack-to-india/",
+     "angle": "Note que le ministère des Affaires étrangères de l'Inde a rejeté les allégations comme étant infondées.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/Y6UCVUUOZZCSVMBTLWD5NXVIVQ.jpg?auth=5cf8fd8bc0aedb573843a91ce5fec335bbfb7cb0ae5ee4d19bcec36dedcc6cbd&smart=true&width=8154&height=5436",
+     "image_credit": "Anjum Naveed"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le premier ministre du Groenland craignait d'être capturé par les États-Unis",
+   "summary": "Le premier ministre du Groenland Jens-Frederik Nielsen dit avoir craignu début cette année qu'il puisse être capturé lors d'une attaque militaire américaine. Nielsen dit qu'un plan a été mis en place après la capture du dirigeant vénézuélien par les États-Unis, ce qui a soulevé des craintes d'une opération semblable.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Reuters Staff",
+     "title": "Greenland leader says he feared U.S. military capture amid Trump interest",
+     "link": "https://www.ctvnews.ca/world/article/greenland-leader-says-he-feared-us-military-capture-amid-trump-interest/",
+     "angle": "Rapport d'agence sur la crainte du dirigeant groenlandais d'une attaque militaire américaine.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/VP2P5YKWMNCXBMCY77ZRVX5DOU.jpg?auth=a6fa9c59fa1104ad336ebb8a1c33126d9b6d04b0e494e5b918631618f3638d4d&smart=true&width=6000&height=4000",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Greenland’s PM feared capture by U.S. amid Trump’s annexation threat",
+     "link": "https://globalnews.ca/news/12201003/greenland-prime-minister-feared-capture-trump-annexation-threat/",
+     "angle": "Note que Trump dit depuis 2019 que les États-Unis devraient acheter ou prendre le Groenland pour des raisons de sécurité.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/greenland-pm.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Greenland's PM says plan made in case he was seized by US",
+     "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+     "angle": "Ajoute que Nielsen a mis en place un plan après que la capture du dirigeant vénézuélien par les États-Unis a soulevé des craintes d'une opération semblable.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35cc/live/78cb51f0-fdd8-11f1-b462-6bbda1ac84cb.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Le pape Léon XIV presse le Vatican de transparence et de soutien aux survivants",
+   "summary": "Le pape Léon XIV a dit aux cardinaux, aux évêques et aux prêtres lundi qu'ils doivent en faire davantage pour aider les survivants d'abus à guérir, utilisant ses vœux annuels de Noël pour exiger que le gouvernement central de l'Église catholique fasse mieux pour traiter les abus.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Associated Press",
+     "title": "Pope Leo XIV presses Vatican to show transparency and help abuse survivors heal",
+     "link": "https://www.ctvnews.ca/world/article/pope-leo-xiv-presses-vatican-to-show-humility-and-act-faster-for-abuse-survivors/",
+     "angle": "Rapport de CTV sur le message de Noël du pape appelant à une plus grande transparence du Vatican et à des actions contre les abus.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/CQV5J3KTXD46RYBCV476R25Z4Y.jpg?auth=313825efc45bb9b20edf687349fa532595864a37a7d9f8b78029f6ee9a32edcc&smart=true&width=1400&height=933",
+     "image_credit": "Andrew Medichini"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Pope Leo urges Vatican to address abuses in the church during Christmas message",
+     "link": "https://www.theglobeandmail.com/world/video-pope-leo-urges-vatican-to-address-abuses-in-the-church-during/",
+     "angle": "Couverture du Globe and Mail du même discours lors des vœux annuels de Noël du pape.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-21-2026%2Ft_08326e243bf148e1be5bfef96400b27e_name_7e891a1b167d4567a87419865060fa00_thumbnail.jpg?auth=68fd74015b5044aec95d268571a8f63102288ae441448a7819af427aec251b23&smart=true&width=1280&height=720",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Des fabricants canadiens d'appareils médicaux touchés par des droits de douane américains de 50 %",
+   "summary": "Des fabricants canadiens d'appareils médicaux et de technologie sont touchés par des droits de douane américains de 50 % imposés sans préavis.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Canadian medical device and technology makers reel from surprise 50 u s tariffs",
+     "link": "https://www.thestar.com/business/technology/canadian-medical-device-and-technology-makers-reel-from-surprise-50-u-s-tariffs/article_59f2d1af-e7e8-4214-a26f-8494fa5aa7d8.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Un nouveau pacte migratoire Canada-Inde accélérera le traitement des visas, dit IRCC",
+   "summary": "Le gouvernement fédéral dit qu'un nouveau pacte migratoire avec l'Inde accélérera le traitement des demandes de visa pour les professionnels et les étudiants. Les partis d'opposition disent que l'ampleur de l'impact de l'entente n'est pas claire faute de détails.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Raffy Boudjikanian",
+     "title": "New Canada-India immigration pact will enable faster visa processing: IRCC",
+     "link": "https://www.cbc.ca/news/politics/modi-carney-9.7470827?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/30c28a42-5710-4200-a37d-832a8850ceb5,1797899069635/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C769%2C7648%2C4302%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Singapour élargit l'enquête sur Megaspeed à trois autres entreprises",
+   "summary": "Singapour a élargi son enquête sur Megaspeed, accusée d'être impliquée dans la contrebande de puces Nvidia vers la Chine en violation des contrôles à l'exportation américains, à trois entreprises supplémentaires.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Singapore widens Megaspeed probe to three more companies amid Nvidia chip scandal",
+     "link": "https://www.theglobeandmail.com/business/international-business/article-singapore-widens-megaspeed-probe-chips-us-export-controls/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/AI3YPT6I5VDLZEWNMKYAKJYQ6E.jpg?auth=fd9c748b5198ace56736f3a0371be18b351ecc550c62d71bd400cc4130169aac&smart=true&width=5214&height=3476",
+     "image_credit": "TARYN NG"
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le Canada prudent face à un accord commercial avec Taïwan",
+   "summary": "Le cabinet du ministre canadien du Commerce international a récemment qualifié un accord commercial avec Taïwan, inactif depuis près de deux ans, d'entente « potentielle ».",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Steven Chase",
+     "title": "Canada tentative on Taiwan trade deal amid Beijing lobbying",
+     "link": "https://www.theglobeandmail.com/politics/article-canada-more-tentative-about-taiwan-trade-deal-amid-beijing-lobbying/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/VR6QJ7OBVFEHFPBJRPPHR5B7YU.jpg?auth=f9dcd27114ed6156a41f16832baffe94ea9e0d82bbe26bc803dd730a84110338&smart=true&width=7379&height=5062",
+     "image_credit": "Adrian Wyld"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le Conseil de sécurité de l'ONU recommande Catherine Pollard comme secrétaire générale par intérim",
+   "summary": "Le Conseil de sécurité de l'ONU a recommandé la haute fonctionnaire Catherine Pollard comme secrétaire générale par intérim. Pollard, qui serait la première femme à diriger l'ONU, servirait un mandat de deux mois du 1er janvier au 28 février.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Edith M. Lederer",
+     "title": "UN Security Council recommends senior official Catherine Pollard as caretaker secretary-general",
+     "link": "https://www.theglobeandmail.com/world/article-un-security-council-recommends-catherine-pollard-caretaker-secretary/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/IPC2FCIR7NH3RG7Y6Q3F5AV2HA.jpg?auth=3b665431517bdb40a76eea0d7358f665fe6c47b7b1759bef92b5d065f732af34&smart=true&width=4025&height=2483",
+     "image_credit": "Bebeto Matthews"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Un juge libanais inculpe de hauts responsables dans l'explosion du port de Beyrouth",
+   "summary": "Un juge libanais a émis lundi des inculpations et des mandats d'arrêt contre d'anciens hauts responsables gouvernementaux au sujet de l'explosion du port de Beyrouth en 2020, qui a tué plus de 200 personnes et dévasté la capitale.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sheena Goodyear",
+     "title": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
+     "link": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986?cmp=rss",
+     "angle": "Rapporte la vague d'inculpations et de mandats d'arrêt et note les réactions des familles en deuil.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/84f27878-d4c3-4931-95ad-152e50296b80,1797891385016/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Six ans après l’explosion au port de Beyrouth : arrestations de hauts responsables",
+     "link": "https://ici.radio-canada.ca/article/info/2308864/explosion-port-beyrouth-arrestations-responsables",
+     "angle": "Rapport en français décrivant l'action judiciaire comme sans précédent dans un pays miné par l'impunité.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/port-beyrouth-devaste.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le chef de l'OMS dit que la violence en RDC pourrait prolonger l'épidémie d'Ebola",
+   "summary": "Le directeur général de l'Organisation mondiale de la Santé a dit à la Associated Press que la violence dans l'est de la RDC a alimenté l'épidémie d'Ebola à la croissance la plus rapide jamais enregistrée et pourrait la maintenir en cours au moins jusqu'à ce que les vaccins et les traitements soient prêts. Le chef de l'OMS a plaidé en faveur d'une série de trêves.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Chinedu Asadu",
+     "title": "Violence in Congo means Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+     "link": "https://www.cbc.ca/news/health/ebola-outbreak-congo-9.7470086?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/42ab5e86-29ed-4ce7-8e6e-95a98a5531ed,1797862971725/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C276%2C5307%2C2985%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'ambassadeur américain envoie un message conciliateur au Canada après une année difficile",
+   "summary": "Après une année de relations tendues entre le Canada et les États-Unis, l'ambassadeur américain au Canada Pete Hoekstra a partagé un message conciliateur au sujet du commerce et du partenariat. Le premier ministre Carney a dit que Trump a fait preuve d'un « plus grand respect pour le Canada » depuis son discours de Davos.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Kayla Thompson",
+     "title": "‘Good neighbours, they don’t always agree’: U.S. ambassador sends message to Canada after turbulent year",
+     "link": "https://www.ctvnews.ca/world/trumps-tariffs/article/good-neighbours-they-dont-always-agree-us-ambassador-shares-year-end-message-on-canada-us-trade-relations/",
+     "angle": "Détaille le message de l'ambassadeur sur le commerce et le partenariat entre les deux pays en vue de 2027.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/US4UZHAKNZDEBDAS5ZC4ZFRODE.jpg?auth=931e737943ec733199f6ecac3f39bdf7c7a9cbc83084cb539207f93a64f42751&smart=true&width=940&height=528",
+     "image_credit": ""
+    },
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Carney says Trump has shown ‘greater respect for Canada’ since Davos speech",
+     "link": "https://nationalpost.com/news/canadian-politics/carney-says-trump-has-shown-greater-respect-for-canada-since-davos-speech/",
+     "angle": "Rapporte les commentaires de Carney disant que Trump a fait preuve d'un plus grand respect pour le Canada depuis son discours de Davos.",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/2256683307_300848669.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le ministre israélien des Affaires étrangères rencontrera Anita Anand à Jérusalem",
+   "summary": "Le ministre israélien des Affaires étrangères dit qu'il rencontrera bientôt la ministre canadienne des Affaires étrangères Anita Anand à Jérusalem.",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Israel’s foreign minister says he’ll meet Anita Anand in Jerusalem ‘soon’",
+     "link": "https://nationalpost.com/news/canadian-politics/israels-foreign-minister-says-anita-anand-meeting-jerusalem/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/08/HCP_Politics_06152026_015.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "L'entente de police du Canada avec la Chine pourrait intimider la diaspora, avise McCuaig-Johnston",
+   "summary": "Margaret McCuaig-Johnston a averti que l'entente de police du Canada avec la Chine pourrait être utilisée pour intimider la diaspora chinoise.",
+   "articles": [
+    {
+     "outlet": "The Hub",
+     "author": "The Hub Staff",
+     "title": "Canada’s policing deal with China could be used to intimidate the diaspora: 5 takeaways from Margaret McCuaig-Johnston",
+     "link": "https://thehub.ca/2026/12/21/canadas-policing-deal-with-china-could-be-used-to-intimidate-the-diaspora-5-takeaways-from-margaret-mccuaig-johnston/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Des voix s'élèvent contre une intervention américaine possible à Cuba pendant les Fêtes",
+   "summary": "Des craintes circulent quant à une opération militaire américaine possible à Cuba semblable à celle au Venezuela pendant la période des Fêtes. Le président entrant du Comité des forces armées du Sénat a dit à la BBC que l'action militaire pourrait mener à une occupation coûteuse et serait une « invitation au désastre ». Le dirigeant autoritaire de Cuba a juré de déclencher « l'enfer sur terre » si les États-Unis envahissaient l'île.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des voix s’élèvent contre une intervention américaine à Cuba pendant les Fêtes",
+     "link": "https://ici.radio-canada.ca/article/info/2308955/intervention-etats-unis-cuba-trump",
+     "angle": "Rapport en français sur les craintes d'une opération américaine à Cuba pendant les Fêtes, semblable à l'opération au Venezuela.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/crise-humanitaire-cuba-havane.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+     "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
+     "angle": "Cite le président entrant du Comité des forces armées du Sénat qui avertit que l'action militaire pourrait mener à une occupation coûteuse.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a884/live/6ee46040-fd8e-11f1-a7a5-0965963a8806.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "NBC News",
+     "author": "",
+     "title": "Cuban regime’s new threats to U.S.",
+     "link": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
+     "angle": "Rapporte le serment du dirigeant autoritaire de Cuba de déclencher « l'enfer sur terre » si les États-Unis envahissaient l'île.",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "La fusée Starship de SpaceX décolle avec succès, propulseur rattrapé",
+   "summary": "La fusée Starship de SpaceX a décollé du Texas lundi, le propulseur étant revenu avec succès sur le pas de tir pour y être rattrapé. Le lancement avait été reporté la veille, dimanche, en raison de fuites de propergol sur le pas de tir.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+     "link": "https://kitchener.citynews.ca/2026/12/21/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time/",
+     "angle": "Note qu'Elon Musk est plus que jamais proche de réaliser un double rattrapage sur le pas de tir.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "SpaceX successfully catches booster after Starship rocket launch",
+     "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+     "angle": "Met en évidence le rattrapage réussi du propulseur et note que le lancement avait été reporté d'un jour à cause de fuites de propergol.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Décollage réussi pour une fusée de SpaceX qui doit faire un double rattrapage",
+     "link": "https://ici.radio-canada.ca/article/info/2308927/decollage-fusee-spacex",
+     "angle": "Rapport en français confirmant le lancement réussi depuis le Texas et le double rattrapage prévu.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/spacex-starship-fusee-decollage-musk.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'Ukraine a repris 100 km² sur le front est, selon un haut responsable militaire",
+   "summary": "Selon un haut responsable militaire, l'Ukraine a repris environ 100 km² de territoire dans les régions de Donetsk et de Louhansk, qui forment le Donbass.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’Ukraine a repris 100 km² sur le front est, dit un haut responsable militaire",
+     "link": "https://ici.radio-canada.ca/article/info/2308754/urkraine-territoire-guerre-donbass-russie",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-obusier.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Médaille posthume décernée à un Acadien tombé au combat en Ukraine",
+   "summary": "Une médaille posthume a été décernée à Patrick Mazerolle, un Acadien tué au combat en Ukraine en 2025, lors d'une cérémonie à Inkerman, dans la Péninsule acadienne. L'hommage a été rendu conjointement par le Congrès ukrainien du Canada et l'Association canadienne des vétérans ukrainiens. Marc Mazerolle, le père de Patrick et fondateur de la Ligue internationale des familles de prisonniers de guerre et de disparus de la guerre en Ukraine, est aussi de passage pour parler de la cérémonie.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ukraine : médaille posthume pour un Acadien mort au combat",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2561318/un-acadien-mort-au-combat-en-ukraine-recoit-une-medaille-posthume",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/patrick-marc-mazerolle-deces-ukraine-guerre-peninsule-acadienne.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'ancien attaché de défense en Ukraine exhorte le Canada à « apprendre de l'échec »",
+   "summary": "Un ancien attaché de défense en Ukraine dit que l'équipe de défense à l'ambassade du Canada à Kyiv est lamentablement sous-effectuée, même si le Canada est en mesure de profiter du savoir-faire partagé et des ventures communes avec l'Ukraine.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Pippa Norman",
+     "title": "Former defence attaché to Ukraine urges Canada to ‘fail forward’",
+     "link": "https://www.theglobeandmail.com/business/economy/article-former-defence-attache-to-ukraine-urges-canada-to-fail-forward/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/WA2KFFSNAJBB7CZTSKATZME5RM.JPG?auth=4e272de5c4898eb2c6953b3a9427d979cf8491cf6bb0e5f42a43d40d33eac2d4&smart=true&width=5816&height=3862",
+     "image_credit": "Fred Lum"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Accord entre la droite et l'extrême droite pour diriger le Parlement espagnol",
+   "summary": "En Espagne, la droite et l'extrême droite sont parvenues à un accord pour diriger le Parlement. Les deux formations poursuivent parallèlement les négociations en vue de former un gouvernement.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "En Espagne, accord entre droite et extrême droite pour diriger le Parlement",
+     "link": "https://ici.radio-canada.ca/article/info/2308882/espagne-accord-droite-vox-parlement",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/feijoo-sanchez-pp-espagne.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Une ambulance aérienne disparue a subi un problème électrique, dit le BST",
+   "summary": "Selon le Bureau de la sécurité des transports, l'avion impliqué dans la disparition de l'ambulance aérienne a subi un problème électrique. L'appareil transportait six personnes, dont quatre Canadiens.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ambulance aérienne disparue : l’appareil a subi un problème électrique, selon le BST",
+     "link": "https://ici.radio-canada.ca/article/info/2308751/ambulance-aerienne-rescapes-nantucket-hamilton",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/garde-cotiere-coast-guard-avion-disparu.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des centaines de milliers de personnes privées d'électricité aux États-Unis",
+   "summary": "Des centaines de milliers de personnes ont perdu l'électricité à travers les États-Unis alors qu'une tempête hivernale menace les déplacements pendant la période des Fêtes. Plus de pluie, de neige et de vents puissants sont attendus cette semaine alors que des millions de personnes voyagent.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+     "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3275/live/c4a998f0-fdd0-11f1-83aa-1be806eb3ef7.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Le tireur supermarché de Buffalo reconnu coupable de crimes de haine",
+   "summary": "Payton Gendron, 23 ans, a été reconnu coupable de crimes de haine pour la fusillade de 2020 qui a tué 10 personnes noires dans un supermarché à Buffalo, New York. Un jury fédéral décidera au début de l'année prochaine s'il doit être condamné à la peine de mort.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
+     "link": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d112/live/9abfbe40-fd7e-11f1-b2e6-7709823a694a.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le rebaptisme du lac Ontario en « lac America » par Trump contesté en justice",
+   "summary": "La ville de Rochester et le comté de Monroe ont intenté une contestation juridique contre le rebaptisme du lac Ontario en « lac America » par Trump, affirmant que cela a été fait sans autorité et a nui au tourisme canadien.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+     "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Frankie Valli, chanteur des Four Seasons, est mort à 92 ans",
+   "summary": "Frankie Valli, le chanteur américain qui s'est fait connaître dans les années 1960 et 1970 avec des succès dont « Oh What a Night » et « Can't Take My Eyes Off You », est mort à 92 ans.",
+   "articles": [
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Four Seasons frontman Frankie Valli dies aged 92",
+     "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "La Chine confirme ses premiers cas de SRGM depuis 2015, dont un décès",
+   "summary": "La Chine a confirmé trois cas de syndrome respiratoire du Moyen-Orient dans la région du Xinjiang, les premiers du pays depuis 2015, avec un décès d'une femme âgée.",
+   "articles": [
+    {
+     "outlet": "NBC News",
+     "author": "",
+     "title": "Health officials investigate first MERS cases in China since 2015, including one death",
+     "link": "https://www.nbcnews.com/video/china-confirms-first-mers-cases-since-2015-with-one-death-275684933726",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896112055_now_hallie_jto_mers_china_261221_S3_1920x1080-n9yczb.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

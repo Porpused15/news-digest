@@ -1,0 +1,89 @@
+{
+ "format": 4,
+ "date": "2026-12-22",
+ "edition": "red-deer",
+ "name": "Red Deer & Central Alberta",
+ "scanned": 1078,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Interdiction de remorquage sur la route QEII en Alberta après forte neige",
+   "summary": "Une forte neige, commencée dimanche soir et intensifiée pendant la nuit, a poussé la RCMP à imposer une interdiction de remorquage sur un tronçon de la route QEII en Alberta, entre Calgary et Leduc. La police dit qu'il y a eu plusieurs collisions et que la route n'est pas praticable. Environment and Climate Change Canada s'attend à 20 à 30 centimètres de neige avant que les conditions ne s'atténuent lundi soir.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Karen Bartko",
+     "title": "Treacherous conditions across Alberta, heavy snowfall triggers QEII tow ban",
+     "link": "https://globalnews.ca/news/12201808/alberta-snowfall-qeii-tow-ban-december-21/",
+     "angle": "Décrit la chronologie des chutes de neige et les avertissements qui en ont découlé.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/QEII-tow-ban.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Michael Ranger",
+     "title": "RCMP issue tow ban, advise motorists to stay off QEII between Calgary and Leduc",
+     "link": "https://calgary.citynews.ca/2026/12/21/qeii-highway-calgary-edmonton-snow/",
+     "angle": "Cite la RCMP au sujet des collisions et de l'interdiction de remorquage.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Tow ban in effect for the QEII highway from Leduc to Calgary due to multiple collisions",
+     "link": "https://www.cbc.ca/news/canada/calgary/calgary-snow-9.7469955?cmp=rss",
+     "angle": "Présente les totaux de neige attendus selon l'avertissement météorologique.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/6da9b600-0683-4e27-9a74-e9d6daf63319,1797886121917/full/max/0/default.jpg?im=Crop%2Crect%3D%28154%2C230%2C1171%2C658%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary",
+    "red-deer",
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Red Deer Polytechnic ajoute des programmes de formation de paramédics",
+   "summary": "Red Deer Polytechnic élargit sa programmation en soins de santé avec trois nouveaux programmes de paramédics conçus pour renforcer la main-d'œuvre de santé de l'Alberta, y compris un certificat de répondant médical d'urgence.",
+   "articles": [
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "none",
+     "title": "More paramedic training options coming to Red Deer Polytechnic",
+     "link": "https://reddeeradvocate.com/2026/12/21/more-paramedic-training-options-coming-to-red-deer-polytechnic/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "red-deer"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "format": 4,
+ "date": "2026-12-22",
+ "edition": "nl",
+ "name": "Newfoundland and Labrador",
+ "scanned": 1078,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Une tempête hivernale prive de courant Terre-Neuve-et-Labrador",
+   "summary": "Des vents forts, de la neige et de la pluie ont endommagé l'infrastructure électrique dans tout l'île de Terre-Neuve et jusqu'au sud du Labrador, privant de courant des dizaines de milliers de personnes. À St. John's, des vents forts ont fait tomber des lignes électriques, forcé certains résidents à quitter leur domicile et entraîné des évacuations et des ferures de routes dans toute l'île. Des équipes d'entretien travaillent en conditions difficiles pour rétablir le service.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Abby Cole",
+     "title": "Power outages continue through the night in N.L. in wake of storm",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-storm-9.7469928?cmp=rss",
+     "angle": "Le portrait le plus complet des dégâts, de Terre-Neuve au sud du Labrador, et les conditions que les équipes doivent affronter.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/e84538f3-d9a6-4eaa-babf-d755874ee03e,1797867122163/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Sara Strickland",
+     "title": "Thousands Without Power Overnight as Powerful Winds Wreak Havoc on Infrastructure",
+     "link": "https://vocm.com/2026/12/22/thousands-without-power-overnight-as-wind-wreaks-havoc-on-infrastructure/",
+     "angle": "Des détails sur une ligne électrique tombée dans l'est de St. John's.",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/downed-line-east-end.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Zack Power",
+     "title": "UPADTE: Homes Evacuated, Multiple Road Closures Island-Wide in Fierce Winter Storm",
+     "link": "https://vocm.com/2026/12/21/multiple-road-closures-island-wide/",
+     "angle": "Les répercussions propres à St. John's : évacuations, ferures de routes et l'implication de RNC.",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/paradise-downed-power-line.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "Winter storm leaves tens of thousands in the dark in Newfoundland",
+     "link": "https://thetelegram.com/news/newfoundland-labrador-news/winter-storm-leaves-tens-of-thousands-in-the-dark-in-newfoundland/",
+     "angle": "L'ampleur de la panne, avec des dizaines de milliers de personnes touchées.",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2026/12/stj-weather-warning_306874616.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une importante tempête hivernale s’abat sur Terre-Neuve",
+     "link": "https://ici.radio-canada.ca/article/info/2308750/tempete-hivernale-terre-neuve-sud-labrador",
+     "angle": "Les chiffres de la prévision météorologique, y compris jusqu'à 70 cm de neige au centre de l'île et des vents de 140 km/h à l'est.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-neige-terre-neuve-janvier-2024.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Highways across B.C.’s southern Interior report winter driving conditions, more snow on the way",
+     "link": "https://www.theglobeandmail.com/canada/article-snow-winter-conditions-bc-highways/",
+     "angle": "Fait le lien entre la tempête et les conditions hivernales de conduite ainsi que les chutes de neige supplémentaires sur les autoroutes du sud de l'intérieur de la C.-B.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/EZ36V36675H3DIQ2BN76USHQAA.jpg?auth=47d527bc2a97e2fc0da76f29199b33772c2ed022d85d6bf8007359a910277dbe&smart=true&width=4000&height=2595",
+     "image_credit": "The Canadian Press"
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "La centrale de Holyrood restera en service jusqu'en 2033 au moins",
+   "summary": "Newfoundland and Labrador Hydro indique que la vieille centrale de Holyrood, très polluante, doit demeurer en ligne jusqu'en 2033 au moins, selon la Société d'État. La centrale est ciblée pour la fermeture depuis des années.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Patrick Butler",
+     "title": "Aging, heavily polluting Holyrood power plant to stay open until at least 2033",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/holyrood-thermal-generating-station-staying-open-until-2033-9.7470684?cmp=rss",
+     "angle": "Indique l'échéance de 2033 et que la décision provient de la Société d'État.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6950862,1693332859000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C2768%2C1557%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La vieille centrale polluante de Holyrood restera en service jusqu’en 2033",
+     "link": "https://ici.radio-canada.ca/article/info/2308769/centrale-holyrood-restera-en-service-2033",
+     "angle": "Récit en français de la fermeture de longue date de la centrale.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centrale-holyrood-electricite.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le morse de l'Atlantique et le rorqual gris de l'Atlantique déclarés disparus",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "VOCM",
+     "author": "Beth Fagan",
+     "title": "Atlantic Walrus, Atlantic Grey Whale Declared Extinct",
+     "link": "https://vocm.com/2026/12/22/320651/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2022/01/walrus-grates-cove.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Le différend sur le déneigement avec NAPE se poursuit alors que la neige tombe",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "NL government, NAPE snow clearing feud ongoing as snow blankets the province",
+     "link": "https://thetelegram.com/news/newfoundland-labrador-news/newfoundland-labrador-politics/nl-government-nape-snow-clearing-feud-ongoing-as-snow-begins-to-blanket-the-province/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2026/11/1204-tg-petten-snow-clearing-1_306502005.jpeg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,858 @@
+{
+ "format": 4,
+ "date": "2026-12-22",
+ "edition": "canada",
+ "name": "Canada",
+ "scanned": 1078,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Transports",
+   "headline": "Des travailleurs protestent contre la privatisation de quatre grands aéroports",
+   "summary": "Des travailleurs d'aéroport syndiqués ont tenu une journée d'action lundi dans quatre grands aéroports canadiens, y Montreal-Trudeau, contre un plan fédéral qui pourrait voir des investisseurs privés prendre la gestion des aéroports. Les travailleurs disent que le plan pourrait entraîner une hausse des prix à la consommation et des impacts négatifs sur le personnel.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Workers at 4 major Canadian airports protest privatization plans",
+     "link": "https://www.cbc.ca/news/canada/montreal/federal-privatization-plan-canadian-airports-protests-9.7470593?cmp=rss",
+     "angle": "Couverture de base des protestations dans les aéroports les plus achalandés du Canada",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/29a9e6a0-435c-42f9-ba18-8d77029c5b01,1797885566487/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C6720%2C3780%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Airport workers protest privatization at 4 major Canadian airports, including Montreal-Trudeau",
+     "link": "https://montreal.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
+     "angle": "Focus sur Montreal-Trudeau et le message syndical selon lequel les aéroports ne sont pas à vendre",
+     "also_in": [],
+     "image": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/Image-14-4-1024x576.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Elianna Lev, Katie Griffin",
+     "title": "Workers at 4 major airports hold day of action. Here’s what to expect.",
+     "link": "https://www.ctvnews.ca/canada/article/workers-at-4-major-airports-hold-day-of-action-heres-what-to-expect/",
+     "angle": "Détails sur ce que les travailleurs s'attendent de la privatisation, dont une hausse des prix",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JVM3ML5WFDCHB3KGRD6MPVDR7I.jpg?auth=f1bf9215b615facc6bf0a585628280ddb24033a0f1aeeb193184e51145c16da3&smart=true&width=1400&height=933",
+     "image_credit": "Arlyn McAdorey"
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Airport workers to protest privatization at four major canadian airports today",
+     "link": "https://www.thestar.com/business/airport-workers-to-protest-privatization-at-four-major-canadian-airports-today/article_d42cb692-2065-5f98-9e24-f6d7d269eb52.html",
+     "angle": "Couverture de Toronto Star des protestations de la journée d'action",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Groups rally against prime minister’s airport privatization plan",
+     "link": "https://calgaryherald.com/news/rally-against-mark-carney-airport-privatization-plan/",
+     "angle": "Cadrage par Calgary Herald des protestations contre le plan du premier ministre",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/Airport-privatization-122126-2.Ca-copy.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Privatisation des aéroports : la grogne monte",
+     "link": "https://ici.radio-canada.ca/article/info/2308942/manif-vancouver-privatisation-yvr",
+     "angle": "Reportage de Radio-Canada sur l'opposition croissante au plan",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifestation-aeroports-privatisation.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des Canadiens amassent des liquidités après des mises en garde cyber",
+   "summary": "Le gouvernement fédéral a conseillé aux Canadiens de garder suffisamment d'argent comptant pour couvrir 72 heures de besoins essentiels, après des mises en garde cyber publiées le 15 décembre. Certains Canadiens agissent selon ce conseil, alors que d'autres y sont sceptiques, et le chef conservateur Pierre Poilievre affirme que le message du gouvernement a semé la panique et la peur.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Ottawa advises Canadians to keep cash reserve to cover 72 hours’ worth of essentials",
+     "link": "https://montreal.citynews.ca/2026/12/21/ottawa-advises-canadians-to-keep-cash-reserve-to-cover-72-hours-worth-of-essentials/",
+     "angle": "Reportage factuel sur le conseil fédéral de garder 72 heures de liquidités",
+     "also_in": [
+      "GuelphToday",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Dee Burman",
+     "title": "Are you stocking up on cash after recent cyberattack warnings?",
+     "link": "https://toronto.citynews.ca/2026/12/21/cyberattack-warning-cash-withdrawal/",
+     "angle": "Explore la façon dont les Canadiens réagissent et s'ils amassent des liquidités",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BarrieToday",
+     "author": "Brittany Hobson, The Canadian Press",
+     "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
+     "link": "https://www.barrietoday.com/local-news/some-canadians-stocking-up-on-cash-others-shrug-at-cyberattack-warnings-13156385",
+     "angle": "Profils de Canadiens qui suivent ou ignorent les mises en garde",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c07aaf40cb1e468fb90bdde5df98dc7a93ebda1e23554307126fa5db06075d25.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Brock Wilson",
+     "title": "Liberals' cyberattack messaging 'caused more panic and fear,' Poilievre says",
+     "link": "https://www.cbc.ca/news/politics/poilievre-criticizes-liberal-cyberattack-messaging-9.7470944?cmp=rss",
+     "angle": "Critique de Pierre Poilievre du message du gouvernement et de la confusion sur la couverture des pertes",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0ec4d1e7-314e-4645-b641-a41c9a362190,1797894088717/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C638%2C7899%2C4443%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "Ari Rabinovitch",
+     "title": "As AI bank fears surge, is your retirement fund protected from cyberattack?",
+     "link": "https://globalnews.ca/news/12201182/cyberattacks-retirement-cdic/",
+     "angle": "Focus sur la protection des fonds de retraite et des placements contre les cyberattaques",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP173971603-e1797877765121.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Why Canada is asking citizens to keep cash on hand",
+     "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+     "angle": "Explication de la BBC sur pourquoi le Canada demande aux citoyens de garder des liquidités et le contexte des attaques propulsées par l'IA",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Funérailles d'État pour l'ancien premier ministre Paul Martin le 30 janvier",
+   "summary": "Le premier ministre Mark Carney a annoncé que les funérailles d'État de l'ancien premier ministre Paul Martin se tiendront à Ottawa le 30 janvier, précédées d'une période de dépossession. Martin, qui a été 21e premier ministre du Canada de 2003 à 2004 et le ministre des Finances ayant servi le plus longtemps, est mort à 88 ans.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Uday Rana",
+     "title": "Paul Martin state funeral details set for next month, Carney says",
+     "link": "https://globalnews.ca/news/12201253/paul-martin-state-funeral-mark-carney/",
+     "angle": "Reportage de Global News sur les détails des funérailles annoncés par Carney",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/Paul-Martin-state-funeral.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "State funeral for former PM Paul Martin to be held on Jan. 30 in Ottawa",
+     "link": "https://montreal.citynews.ca/2026/12/21/paul-martin-state-funeral/",
+     "angle": "Détails sur la dépossession et l'annonce du Bureau du premier ministre",
+     "also_in": [
+      "CTV News"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Peter Zimonjic",
+     "title": "State funeral for former prime minister Paul Martin to be held Jan. 30",
+     "link": "https://www.cbc.ca/news/politics/paul-martin-state-funeral-jan-30-9.7470468?cmp=rss",
+     "angle": "Couverture de CBC incluant l'annonce de Carney lundi",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/e5c4064c-db16-42f2-b0aa-4539c34e21a1,1797874353534/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C153%2C4098%2C2305%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Stephanie Levitz",
+     "title": "State funeral set for former prime minister Paul Martin on Jan. 30",
+     "link": "https://www.theglobeandmail.com/politics/article-state-funeral-set-for-former-prime-minister-paul-martin/",
+     "angle": "Globe and Mail confirme que les funérailles et la dépossession auront lieu à Ottawa",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/XKHU32O4ZZCCVE3PST5WCX6TMA.JPG?auth=a8dc0ccf83fbac014b1c1fa98576e94cbbd647b4091dd5ff8b547b32acd2cddd&smart=true&width=8489&height=5659",
+     "image_credit": "Justin Tang"
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "State funeral to be held for Paul Martin in January",
+     "link": "https://montrealgazette.com/news/canada/canadian-politics/paul-martin-state-funeral-ottawa/",
+     "angle": "Brève de la Montreal Gazette sur les funérailles en janvier",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1214-na-martin-tribute_306794574.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Cp newsalert state funeral for former pm paul martin to be held on jan 30 in ottawa",
+     "link": "https://www.thestar.com/politics/federal/cp-newsalert-state-funeral-for-former-pm-paul-martin-to-be-held-on-jan-30-in-ottawa/article_cdccdd88-c759-555a-9072-f170ebf88b4a.html",
+     "angle": "Reportage d'agence de Toronto Star sur la date et le lieu des funérailles",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Le ministre de la Justice ordonne un nouveau procès dans une condamnation de 1988",
+   "summary": "Le ministre de la Justice Sean Fraser a ordonné un nouveau procès pour John Brady Dovak, qui a été reconnu coupable d'homicide involontaire en 1988 dans la mort de son fils de neuf semaines. La décision fait suite à un examen des condamnations criminelles au cours duquel de nouveaux renseignements sont venus à la lumière, et constitue la dernière affaire liée au pédiatre Charles Smith.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Justice minister orders new trial for man in 1988 manslaughter conviction in Ontario",
+     "link": "https://montreal.citynews.ca/2026/12/21/john-brady-dovak-new-trial-manslaughter-conviction-ontario/",
+     "angle": "Reportage de CityNews sur l'ordonnance de nouveau procès et le communiqué du ministère",
+     "also_in": [
+      "CTV News",
+      "Global News",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Catherine Morrison",
+     "title": "Justice minister orders new trial for Welland, Ont., man's 1988 'shaken baby' conviction",
+     "link": "https://www.cbc.ca/news/canada/hamilton/john-brady-dovak-welland-9.7471255?cmp=rss",
+     "angle": "Détails de CBC sur la condamnation pour « bébé secoué » et les nouveaux renseignements de l'examen",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/dbb412c7-b23c-47f3-9ce6-07cc004e2a28,1797906384709/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C8114%2C4564%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Meredith Bond",
+     "title": "Justice minister orders new trial for Ontario man convicted of manslaughter in death of 9-week-old son",
+     "link": "https://toronto.citynews.ca/2026/12/21/john-brady-dovak-new-trial-manslaughter-conviction-ontario/",
+     "angle": "CityNews met l'emphasis sur la victime de neuf semaines et le processus d'examen des condamnations",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Catherine Morrison, The Canadian Press",
+     "title": "Justice minister orders new trial for Ontario man's 1988 'shaken baby' conviction",
+     "link": "https://www.guelphtoday.com/national-news/justice-minister-orders-new-trial-for-ontario-mans-1988-shaken-baby-conviction-13156735",
+     "angle": "Reportage d'agence Canadienne Press sur l'ordonnance de nouveau procès",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f70393e622ea066ec45239c3d942d9a05504ab1b291881567ab9e3746a14c08f.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Justice minister orders new trial for Ontario man's 1988 'shaken baby' conviction (Canada)",
+     "link": "https://www.castanet.net/news/Canada/641902/Justice-minister-orders-new-trial-for-Ontario-man-s-1988-shaken-baby-conviction",
+     "angle": "Castanet relie l'affaire au Charles Smith et au patron général de condamnations",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Ottawa a remboursé 307 M$ en cannabis médical aux vétérans",
+   "summary": "Ottawa a remboursé 307 millions de dollars en cannabis médical aux vétérans canadiens au cours de l'année 2025-2026, soit plus du double de ce qui avait été remboursé en 2021. Les vétérans sont par ailleurs 50 fois plus nombreux à consommer du cannabis médical qu'il y a une décennie.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ottawa a remboursé 307 M$ pour des tonnes de cannabis médical aux vétérans",
+     "link": "https://ici.radio-canada.ca/article/info/2308333/veterans-remboursement-cannabis-medical",
+     "angle": "Met l'accent sur la hausse de la consommation chez les vétérans au fil des dix dernières années.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/midinfo-legalisation-cannabis-drapeau-parlement-canada-4.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Ottawa a remboursé plus de 300 M$ de cannabis aux vétérans l’an dernier",
+     "link": "https://ici.radio-canada.ca/en-bref/90-18305/cannabis-medicinal-ottawa-veterans-armee",
+     "angle": "Présente les chiffres détaillés des remboursements et la comparaison avec 2021.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cultures-seaweed-gaspesie-carleton-fleurs-cannabis.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le financement fédéral pour la conservation s'éteint discrètement",
+   "summary": "Le gouvernement fédéral met fin graduellement au principal vecteur de financement des travaux de conservation au Canada, ce qui laisse certaines organisations de conservation des Maritimes incertaines quant à leur capacité de continuer leurs travaux d'ici 2027.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Moira Donovan",
+     "title": "Work with at-risk species in limbo as federal funding stream quietly winds down",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/conservation-funding-federal-government-9.7470198?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4908793,1717014135000/full/max/0/default.jpg?im=Crop%2Crect%3D%28269%2C284%2C1691%2C951%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Six réseaux de désinformation ciblaient les Canadiens en 2026",
+   "summary": "Selon un rapport de l'Observatoire de l'écosystème médiatique, six réseaux de désinformation étaient actifs au Canada en 2026. Ces comptes variés créent du contenu canadien pour rediriger un auditoire vers des sites frauduleux.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des réseaux de désinformation ciblent les Canadiens",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/votre-retour/segments/rattrapage/2561700/desinformation-au-canada-en-2026-fanny-tan",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cellulaire-main-reseaux-sociaux.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Une étude de McGill relie des tendances des médias sociaux à 45 décès, 142 blessures",
+   "summary": "Une étude de McGill a recensé au moins 45 décès et 142 blessures chez des enfants et des adolescents à travers le monde, associés à des tendances dangereuses sur les médias sociaux qui encouragent les jeunes à prendre des risques pour obtenir des vues.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Jessica Barile",
+     "title": "McGill study finds 45 deaths and 142 injuries worldwide linked to social media trends",
+     "link": "https://montreal.citynews.ca/2026/12/21/mcgill-study-45-deaths-142-injuries-worldwide-social-media-trends/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Une vérification révèle une lacune majeure à la protection des collections du Musée de la nature",
+   "summary": "Le vérificateur général du Canada a constaté que le Canadian Museum of Nature ne dispose pas d'un processus formel de gestion des inventaires pour protéger ses 15 millions de spécimens, et que son évaluation des risques date de 20 ans.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Arthur White-Crummey",
+     "title": "Audit finds 'significant deficiency' in how Museum of Nature protects collection",
+     "link": "https://www.cbc.ca/news/canada/ottawa/audit-finds-significant-deficiency-in-how-museum-of-nature-protects-collection-9.7470904?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/bd495bf8-cebc-461d-9b49-8eebb9978d13,1797891506581/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C394%2C3024%2C1701%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Carney nomme un nouveau statisticien en chef et un commissaire à la concurrence",
+   "summary": "Le premier ministre Mark Carney a nommé un directeur du International Monetary Fund comme statisticien en chef du Canada et la fonctionnaire Isabelle Jacques comme commissaire à la concurrence, dans le cadre d'un plus vaste remaniement au sommet de la fonction publique. Jacques prendra le poste de commissaire le 11 janvier.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Carney names new chief statistician, competition commissioner",
+     "link": "https://ottawa.citynews.ca/2026/12/21/carney-names-new-chief-statistician-competition-commissioner/",
+     "angle": "Reportage de CityNews sur la nomination du statisticien en chef et le remaniement de la fonction publique",
+     "also_in": [
+      "CTV News",
+      "GuelphToday",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Alexandra Posadzki",
+     "title": "Civil servant Isabelle Jacques appointed Competition Commissioner",
+     "link": "https://www.theglobeandmail.com/business/article-isabelle-jacques-canada-commissioner-of-competition-bureau-december-21/",
+     "angle": "Détails de Globe and Mail sur Isabelle Jacques et un éventuel dossier de fusion télécom devant elle",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/DJVFESHTRJPJVPIHJ4QFRQIMXM.JPG?auth=66eef2a7fceed434387a12a564cc9285ac1caf377f4f83103d03bae2c429f109&smart=true&width=5526&height=3382",
+     "image_credit": "Adrian Wyld"
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "L'industrie automobile canadienne face aux tarifs américains de 25 %",
+   "summary": "L'industrie automobile canadienne a connu une année 2026 mouvementée sous le coup des tarifs américains de 25 %.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Que reste-t-il de l’industrie automobile canadienne?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10841363/que-reste-t-il-industrie-automobile-canadienne",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vus-rav4-toyota-2399.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Le terrorisme d'acteur isolé au Canada devrait persister, dit un historien",
+   "summary": "La violence politique et idéologique commise par des individus seuls est devenue la forme dominante de terrorisme au Canada au cours des dernières décennies, et l'historien Steve Hewitt s'attend à ce que la tendance se poursuive en raison d'une hausse de la désinformation.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Jim Bronskill, The Canadian Press",
+     "title": "Lone-actor terrorism in Canada driven by isolation likely to persist, historian says",
+     "link": "https://www.guelphtoday.com/national-news/lone-actor-terrorism-in-canada-driven-by-isolation-likely-to-persist-historian-says-13159028",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cf09ac8e9cdcea80183a78a601ac0df8b7d652b6e3901c95ada3e4fadf3217d9.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Santé mentale, changement climatique et rougeole : les priorités du chef médecin",
+   "summary": "Le chef médecin du Canada a identifié la santé mentale, le changement climatique et la rougeole comme des préoccupations majeures dans les premières semaines de son mandat.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Nicole Ireland, The Canadian Press",
+     "title": "Mental health, climate change, measles on the mind of Canada's top doctor",
+     "link": "https://www.guelphtoday.com/national-news/mental-health-climate-change-measles-on-the-mind-of-canadas-top-doctor-13159029",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a88d1a51cb5d0c56742cb6d186f8e5e35471bd40d4f0d7cd9e6baa42525dcbd3.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "L'armée a passé 2026 en « mode construction », dit le chef de la Défense",
+   "summary": "L'armée canadienne a passé 2026 dans une période de transition et de mise en place alors qu'elle commence à absorber des milliards de dollars d'un gouvernement fédéral qui redirige rapidement des fonds vers la défense, selon le chef d'état-major de la Canadian Armed Forces. Des analystes ont signalé un manque de personnel.",
+   "articles": [
+    {
+     "outlet": "Sudbury.com",
+     "author": "Kyle Duggan, The Canadian Press",
+     "title": "Flush with cash, Canada's military spent 2026 in 'construction mode': defence chief",
+     "link": "https://www.sudbury.com/beyond-local/flush-with-cash-canadas-military-spent-2026-in-construction-mode-defence-chief-13154421",
+     "angle": "Reportage de Sudbury.com sur la description par le chef de la Défense de 2026 comme une année de transition",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/b9ef24fddadb0c19dea0fe18211424d17b16a257a87cf40468577cf84c0ecf13.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Hub",
+     "author": "The Hub Staff",
+     "title": "Top general says military spent 2026 on foundations as analysts flag personnel gap",
+     "link": "https://thehub.ca/2026/12/21/top-general-says-military-spent-2026-on-foundations-as-analysts-flag-personnel-gap/",
+     "angle": "The Hub ajoute des commentaires d'analystes sur le manque de personnel",
+     "also_in": [],
+     "image": "https://thehub.ca/wp-content/uploads/2026/09/CdnMilitarySpending_ShareofGDP_graph_v1-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "La révision de la tarification carbone industrielle reste un chantier lent",
+   "summary": "Près de deux ans après que le premier ministre Mark Carney a fait campagne sur la promesse de renforcer le système de tarification carbone industrielle du Canada, l'effort est demeuré un chantier lent. L'article tire des leçons d'autres marchés du carbone.",
+   "articles": [
+    {
+     "outlet": "Sudbury.com",
+     "author": "Nick Murray, The Canadian Press",
+     "title": "As Canada works on industrial carbon pricing, it can draw lessons from other markets",
+     "link": "https://www.sudbury.com/beyond-local/as-canada-works-on-industrial-carbon-pricing-it-can-draw-lessons-from-other-markets-13154438",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e8fd767971fbe38d15df99bf24348d6f30a274711014925f90cde839b620f0b3.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Interdiction des fourrures par Etsy menace les trappeurs autochtones, disent des artisans",
+   "summary": "Des trappeurs et artisans canadiens disent qu'une récente politique de Etsy interdisant les fourrures menace leurs moyens de subsistance.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Timm Bruch",
+     "title": "Etsy fur ban taking its toll on Indigenous Canadian trappers",
+     "link": "https://www.ctvnews.ca/calgary/article/etsy-fur-ban-taking-its-toll-on-indigenous-canadian-trappers/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4IJW6ECRV5GQNB44FY5Y3JQBQQ.jpeg?auth=2cfdd5ad18afb466ec34119267b8c9dd9124456865054ba465d430c5531c24a4&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Les producteurs canadiens de bois d'ingénierie disent que la paperasse freine",
+   "summary": "Des producteurs canadiens de bois d'ingénierie disent que les obstacles réglementaires ralentissent leurs travaux, une entreprise notant qu'un nouveau produit de l'usine de l'Alberta du Nord de Tolko Industries Ltd. a été approuvé pour usage aux États-Unis en seulement deux mois.",
+   "articles": [
+    {
+     "outlet": "Times Colonist",
+     "author": "Brett Bundale, The Canadian Press",
+     "title": "Forget tinsel: Canadian engineered wood producers say trees are covered in red tape",
+     "link": "https://www.timescolonist.com/national-business/forget-tinsel-canadian-engineered-wood-producers-say-trees-are-covered-in-red-tape-13159017",
+     "angle": "",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/af0f144d86879d0054b9b90bd3e59cfaf43d15d8285e947a768438baceec477d.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des règles de projet demandent si l'énergie fossile peut être un placement durable",
+   "summary": "On demande aux Canadiens si l'énergie produite par combustibles fossiles devrait être considérée comme un placement respectueux du climat, alors qu'une période de consultation publique s'ouvre sur de longue attendues lignes directrices sur la finance durable.",
+   "articles": [
+    {
+     "outlet": "Times Colonist",
+     "author": "Lauren Krugel, The Canadian Press",
+     "title": "Could fossil fuel power be a sustainable investment? Draft rules up for public input",
+     "link": "https://www.timescolonist.com/national-business/could-fossil-fuel-power-be-a-sustainable-investment-draft-rules-up-for-public-input-13159019",
+     "angle": "",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ec9c5f264431366d558499306e28dbe8e8956de0095e4fe1c94199943eece6dc.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Une femme d'Ottawa struggle toujours à réparer son crédit après un vol d'identité",
+   "summary": "Une femme d'Ottawa a du mal à retrouver son score de crédit après que des comptes frauduleux ont été ouverts en son nom chez Canadian Tire et Fido, presque doublant le coût de l'achat d'une auto d'occasion et compromettant le renouvellement de son hypothèque. Des experts disent que les entreprises devraient être tenues responsables de leur échec à prévenir la fraude d'identité.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Philippe de Montigny",
+     "title": "Her identity was stolen to open Fido, Canadian Tire accounts. She's still trying to fix her credit years later",
+     "link": "https://www.cbc.ca/news/business/identity-fraud-credit-score-recovery-9.7469987?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8b2dc446-c793-4b96-abe1-449e47ea5bb5,1797869086373/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Des compagnies aériennes refusent de rembourser des valeurs volées",
+   "summary": "Plusieurs Canadiens sont frustrés après que des compagnies aériennes ont refusé de rembourser des valeurs volées dans leurs bagages enregistrés, selon une enquête de W5.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Jack Hauen",
+     "title": "W5 investigates: Victims say airlines refused to pay after thieves stole valuables from their checked bags",
+     "link": "https://www.ctvnews.ca/canada/article/exclusive-victims-say-airlines-refused-to-pay-after-thieves-stole-valuables-from-their-checked-bags/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4KTRERWKGBEVLEVULXJ5MTUQYQ.png?auth=72fabb2e7fff717a9a5fc927db061ab2dae9c65bef4e40b820541f0c16ea6192&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Carney fait face à une controverse après avoir coupé une politique climatique",
+   "summary": "Le premier ministre Mark Carney a fait face à des critiques de la part d'environnementalistes pour des changements en politique climatique, certains disant que 2026 a été l'année où le Canada a tourné le dos à l'action climatique.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Reuters Staff",
+     "title": "Mark Carney faces backlash after cutting Trudeau-era climate policy",
+     "link": "https://www.ctvnews.ca/politics/article/mark-carney-faces-backlash-after-cutting-trudeau-era-climate-policy/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QQLUSAL3WNFT5OUNJDO6KQXCRY.JPG?auth=0a5bb6fa8dd1d9b7d01a34864ac9d322d9df2f625ffa54556948a0d9768e515d&smart=true&width=7916&height=4453",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Health Canada a censuré des conclusions négatives dans des rapports sur Grifols",
+   "summary": "Health Canada a utilisé une disposition de la Access to Information Act pour censurer des détails de rapports sur Grifols, invoquant une perte financière potentielle pour un tiers.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Chris Hannay",
+     "title": "Health Canada redacts negative findings in Grifols reports because of potential ‘financial loss’",
+     "link": "https://www.theglobeandmail.com/canada/article-health-canada-foi-grifols-report-redactions/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/BBM7LYZTRZBPXALN6LBDBG725U.JPG?auth=1bc672aef00ba29e89b62bb4ef7928b4dbfc8bcb0e93ab20d660d68b5d04ab04&smart=true&width=3632&height=2421",
+     "image_credit": "Danielle Tocker"
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Les hôpitaux canadiens luttent contre la grippe et la COVID-19",
+   "summary": "La grippe et la COVID-19 sont en hausse à travers le Canada, exerçant une pression sur les hôpitaux à l'approche des Fêtes.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Ha Tu Thanh, Alanna Smith",
+     "title": "Canadian hospitals struggling with flu and COVID-19 as holidays approach",
+     "link": "https://www.theglobeandmail.com/canada/article-hospitals-flu-covid-season-holidays/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/Z742VBYA3FA45DCJNII7IH73RU.jpg?auth=e62d0c5b0387663bd277b6da53916a74081a9698af919ec6444582fcdd659b71&smart=true&width=4406&height=3115",
+     "image_credit": "Jeff McIntosh"
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Health Canada enquête sur des rapports de baisse d'efficacité du médicament Prometrium",
+   "summary": "Health Canada enquête après que certaines femmes prenant le médicament hormonal pour la ménopause Prometrium ont signalé un changement dans son efficacité. On dit aux patientes de consulter un professionnel de la santé si leurs symptômes reviennent.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Kristy Kirkup",
+     "title": "Patients taking menopause hormone drug told to seek medical advice if symptoms return",
+     "link": "https://www.theglobeandmail.com/canada/article-prometrium-menopause-hormone-drug-seek-medical-advice-symptoms-return/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/5HIKMHSJ7RFLPANNLRHS6MRFRM.jpg?auth=983f571915bc5789607aa12746a26415fa7c95a9eca24fc47a1fa846ab4892dd&smart=true&width=3387&height=2637",
+     "image_credit": "Ryan Remiorz"
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Ottawa promet 200 millions de dollars de plus au calcul quantique",
+   "summary": "Le gouvernement fédéral promet 200 millions de dollars supplémentaires pour retenir les entreprises de calcul quantique au Canada, la deuxième phase du programme fédéral de champions devant débuter l'an prochain.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Murad Hemmadi",
+     "title": "Ottawa pledges additional $200-million to keep quantum computing companies in Canada",
+     "link": "https://www.theglobeandmail.com/business/technology/article-ottawa-pledges-200-million-canadian-quantum-champions-program/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/W2BUNA4OK5HNBKY275WQKIRPEU.JPG?auth=5384f57e9ea39a93956fecd4ac15a569465d620f25183c395c68bc3073f90fab&smart=true&width=3000&height=2000",
+     "image_credit": "Eduardo Lima"
+    }
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Carney élu personnalité de l'année 2026 par la majorité des rédacteurs",
+   "summary": "Le premier ministre Mark Carney a été choisi comme personnalité de l'année 2026 par plus de la moitié des rédacteurs en chef et directeurs de l'information des principaux médias canadiens, marquant une deuxième année consécutive receiving cet honneur.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Carney chosen by more than half of editors for cp s newsmaker of 2026",
+     "link": "https://www.thestar.com/news/canada/carney-chosen-by-more-than-half-of-editors-for-cp-s-newsmaker-of-2026/article_f05da73e-e5ad-5df9-afd3-3b4945f88807.html",
+     "angle": "Reportage de Toronto Star sur la sélection de Carney comme personnalité de l'année",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Mark Carney élu personnalité médiatique de l’année pour la 2e année de suite",
+     "link": "https://ici.radio-canada.ca/article/info/2308798/mark-carney-personnalite-mediatique-2026",
+     "angle": "Reportage de Radio-Canada confirmant la deuxième année consécutive",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-20094.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le Canada obtient près de trois pour un sur l'investissement pétrolier et gazier",
+   "summary": "Une étude a constaté que le Canada obtient près d'un rendement de trois pour un sur l'investissement dans le pétrole et le gaz.",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Canada sees nearly 3-to-1 return on oil and gas investment, study says",
+     "link": "https://nationalpost.com/news/canada/canada-sees-nearly-3-to-1-return-on-oil-and-gas-investment-study-says/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/0710-trade-barriers_300077840.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Le loyer moyen réellement payé atteint 1710 $ par mois au Canada",
+   "summary": "Le loyer moyen que les locataires canadiens paient réellement est passé à 1710 $ par mois.",
+   "articles": [
+    {
+     "outlet": "The Hub",
+     "author": "The Hub Staff",
+     "title": "Average rent Canadians actually pay climbs to $1,710 a month",
+     "link": "https://thehub.ca/2026/12/21/average-rent-canadians-actually-pay-climbs-to-1710-a-month/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thehub.ca/wp-content/uploads/2024/09/Fig2_Housing-CompletionsIncreasePop1970-2023_graph_v1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Joël Lightbound fait le bilan de son mandat dans une entrevue de iPolitics",
+   "summary": "Le ministre canadien de la Transformation gouvernementale, des Travaux publics et des Approvisionnements gouvernementaux, Joël Lightbound, s'entretient avec la reporter Sydney Ko de iPolitics dans le cadre d'une entrevue de fin d'année.",
+   "articles": [
+    {
+     "outlet": "iPolitics",
+     "author": "iPolitics Podcasts",
+     "title": "Unfiltered: Joël Lightbound, Minister of Government Transformation, Public Works and Procurement",
+     "link": "https://ipolitics.ca/2026/12/21/unfiltered-joel-lightbound-minister-of-government-transformation-public-works-and-procurement/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ipolitics.ca/wp-content/uploads/2026/12/NTP-Podcast-Feature-Image-1-2.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Carney annonce la création d'un service canadien de renseignement étranger",
+   "summary": "Le premier ministre Mark Carney a annoncé la création du premier service canadien de renseignement étranger. Ce service permettra aux agents du SCRS de mieux protéger les intérêts économiques du Canada à l'étranger.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Que font les nouveaux espions canadiens à l’étranger?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10841387/que-font-nouveaux-espions-canadiens-a-etranger",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/canada-surveillance.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique fédérale",
+   "headline": "Des journalistes visitent les entrailles du parlement en réhabilitation",
+   "summary": "La réhabilitation de l'édifice du Centre sur la colline du Parlement à Ottawa se poursuit avec environ 800 travailleurs sur place chaque jour. Pour la première fois, des journalistes ont pu marcher au premier étage du futur centre des visiteurs, aménagé sous l'édifice.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Visite dans les entrailles du parlement en construction",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10837150/visite-dans-entrailles-parlement-en-construction",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/parlement-canada-colline-parlementaire-ottawa-drapeau-edifice-centre-grues-travaux.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un rappel de Cadbury Costco est émis au Canada",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Costco cadbury recall canada",
+     "link": "https://www.thepeterboroughexaminer.com/news/costco-cadbury-recall-canada/article_ecabe79e-89df-5719-9a1a-7bcb067d7411.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

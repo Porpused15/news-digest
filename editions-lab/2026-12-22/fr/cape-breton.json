@@ -1,0 +1,97 @@
+{
+ "format": 4,
+ "date": "2026-12-22",
+ "edition": "cape-breton",
+ "name": "Cape Breton",
+ "scanned": 1078,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Une tempête cause des pannes de courant et de fortes chutes de neige",
+   "summary": "Une importante tempête a laissé des milliers de clients de Nova Scotia Power sans électricité partout dans le Cap-Breton, alors que Environment Canada prévoyait jusqu'à 25 centimètres de neige. Le Cape Breton Regional Municipality a conseillé aux résidents de rester chez eux.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Major storm leaves Cape Breton with outages, messy roads",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/winter-storm-cape-breton-outages-messy-roads-9.7470133?cmp=rss",
+     "angle": "Fait état de l'état des routes et de la prévision de Environment Canada jusqu'à 25 centimètres de neige.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/9f7a6a30-0a94-4f36-b01e-379655adb239,1797868069366/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C850%2C3787%2C2130%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Lauren Roulston",
+     "title": "‘It could be worse’: Thousands lose power in Cape Breton amid snowfall advisory",
+     "link": "https://www.ctvnews.ca/atlantic/nova-scotia/article/snowfall-advisory-for-parts-of-cape-breton-schools-closed-in-region/",
+     "angle": "Couvre l'ampleur des pannes de courant et l'avertissement de neige en vigueur dans une partie de la Nouvelle-Écosse.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LUUZEYPVCBEQXLYJOPIBREXKEI.jpeg?auth=2c2f3c4e8f1fa8e52fe83e6031eaba96d6204c12428a393e837f12a3c7944b71&smart=true&width=4032&height=2268",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Cape Breton Post",
+     "author": "",
+     "title": "Stay off the roads, CBRM advises",
+     "link": "https://capebretonpost.com/news/stay-off-the-roads-cbrm-advises/",
+     "angle": "Détaille la mise en garde du CBRM invitant les résidents à rester chez eux.",
+     "also_in": [],
+     "image": "https://capebretonpost.com/wp-content/uploads/sites/2/2016/05/cbrm-logo-2883392_medium-4.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Cape Breton Post",
+     "author": "",
+     "title": "Thousands of Nova Scotia Power customers in the dark across Cape Breton",
+     "link": "https://capebretonpost.com/news/thousands-of-nova-scotia-power-customers-in-the-dark-across-cape-breton/",
+     "angle": "Fait état du nombre de clients de Nova Scotia Power touchés par les pannes.",
+     "also_in": [],
+     "image": "https://capebretonpost.com/wp-content/uploads/sites/2/2026/12/cb-outage-map-1221_306870246.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cape-breton"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Le Cap-Breton obtient une nouvelle équipe de drones de recherche",
+   "summary": "La Civil Air Search and Rescue Association dispose maintenant d'une équipe de drones dans l'île du Cap-Breton, ajoutant un nouvel outil aux opérations de recherche et de sauvetage dans la région.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Holly Conners",
+     "title": "Cape Breton has new search and rescue drone team",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/casara-drone-team-search-and-rescue-9.7458069?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a43d4207-1b62-4969-a5d2-97b6fa156c01,1797018853525/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C399%2C1896%2C1066%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "cape-breton"
+   ]
+  }
+ ]
+}
