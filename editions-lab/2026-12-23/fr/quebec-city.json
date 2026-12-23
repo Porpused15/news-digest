@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "quebec-city",
+ "name": "Québec City & Chaudière-Appalaches",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de quartier veut revoir le plan de mobilité du Marché de Noël",
+   "summary": "Le conseil de quartier du Vieux-Québec–Cap-Blanc–Colline parlementaire veut que le plan de mobilité pour le Marché de Noël allemand soit revu avant le retour de l'événement en 2027. Des résidents espèrent des solutions pour améliorer la fluidité dans le secteur.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La congestion liée au Marché de Noël dans le viseur du conseil de quartier",
+     "link": "https://ici.radio-canada.ca/videos/1-10842377/congestion-liee-au-marche-noel-dans-viseur-conseil-quartier",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marche-de-noel-quebec-spvq-police-trafic.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "L'Isle-aux-Coudres attend un plan de relève bonifié de la STQ",
+   "summary": "L'Isle-aux-Coudres veut que la Société des traversiers du Québec bonifie son plan d'urgence.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’Isle-aux-Coudres attend toujours un plan de relève bonifié",
+     "link": "https://ici.radio-canada.ca/article/info/2308979/isle-aux-coudres-plan-releve",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/stq-nm-joseph-savard-lisle-aux-coudres-saint-joseph-de-la-rive-charlevoix.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "L'Isle-aux-Grues passera un autre hiver sans services de soutien à domicile",
+   "summary": "Les résidents de L'Isle-aux-Grues s'apprêtent à passer un autre hiver sans services de soutien à domicile, unis par l'entraide.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Seuls sur une île, mais unis par l’entraide",
+     "link": "https://ici.radio-canada.ca/article/info/2309025/isles-grues-dernier-bateau-soutien-domicile",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/isles-aux-grues-dernier-bateau.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  }
+ ]
+}

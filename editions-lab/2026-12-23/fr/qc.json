@@ -1,0 +1,428 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le premier ministre veut remplacer « Je me souviens » par « Maîtres chez nous »",
+   "summary": "Le premier ministre du Québec, Paul St-Pierre Plamondon, a exprimé le souhait de remplacer la devise des plaques d'immatriculation « Je me souviens » par « Maîtres chez nous » dans une entrevue accordée à TV5 Monde le mois dernier. La SAAQ dit n'avoir pas encore reçu de demande formelle du gouvernement. La devise actuelle figure sur les plaques depuis 1978.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
+     "link": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres",
+     "angle": "Reportage en français sur le souhait du premier ministre de modifier la devise.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paul-st-pierre-plamondon-pspp-45701.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "PSPP aimerait un jour que «Maîtres chez nous» soit inscrit sur les plaques d’immatriculation du Québec",
+     "link": "https://www.journaldequebec.com/2026/12/22/pspp-aimerait-un-jour-que-maitres-chez-nous-soit-inscrit-sur-les-plaques-dimmatriculation-du-quebec",
+     "angle": "Présente le changement comme quelque chose que le premier ministre aimerait faire « un jour », et non un plan immédiat.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/85b4c1f0-ef3f-11f1-bda2-51a3cea500f4_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=3000&h=2499&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Caroline Plante",
+     "title": "'Je me souviens' to 'Maîtres chez nous': Quebec premier wants licence plate change",
+     "link": "https://www.cbc.ca/news/canada/montreal/je-me-souviens-license-plate-change-9.7471327?cmp=rss",
+     "angle": "Signale que la SAAQ n'a pas reçu de demande formelle du gouvernement.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/2414a8e3-dbc9-4061-b79c-bcf6ab6cf4fd,1795786497019/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5000%2C2812%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec premier wants to replace ‘Je me souviens’ licence plate motto",
+     "link": "https://www.ctvnews.ca/montreal/politics/article/quebec-premier-wants-to-replace-je-me-souviens-licence-plate-motto/",
+     "angle": "Donne du contexte sur l'histoire de la devise depuis 1978.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/ZE35M2HLE5H4LARTGXE2QWIWHI.jpg?auth=b9e8127258613677191c3e4120050989cd3a7b4371e9c2e3e9cd8a982f6672db&smart=true&width=674&height=379",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "Dan Spector",
+     "title": "Quebec premier floats changing licence plate slogan from ‘Je me souviens’ to ‘Maîtres chez nous’",
+     "link": "https://globalnews.ca/news/12203290/quebec-licence-plates-je-me-souviens-maitres-chez-nous/",
+     "angle": "Ajoute du contexte historique sur le dernier changement sous le Parti Québécois de René Lévesque.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/11/a77b3a2657cdfd02919f85c9cb987c3f09684340433855a20f38a734090c1c4e.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebec premier’s musings about putting ‘Maîtres chez nous’ on licence plates stir debate",
+     "link": "https://montrealgazette.com/news/canada/quebec-premiers-musings-about-putting-maitres-chez-nous-on-licence-plates-stirs-debate/",
+     "angle": "Traite du débat soulevé par les commentaires du premier ministre.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1223-city-maitres.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Les ambulanciers du Québec adoptent une entente de principe après trois ans sans convention",
+   "summary": "Les membres du plus grand syndicat d'ambulanciers du Québec ont voté à 55 % en faveur d'une entente de principe conclue avec le gouvernement du Québec le 10 décembre. L'entente comprend une augmentation salariale de 17,4 % sur cinq ans, ainsi que des améliorations aux primes et au régime de retraite.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec paramedics accept agreement in principle after more than 3 years without contract",
+     "link": "https://www.cbc.ca/news/canada/montreal/agreement-in-principle-quebec-paramedics-contract-9.7471747?cmp=rss",
+     "angle": "Détaille les conditions de l'entente, y compris les améliorations au régime de retraite et aux primes.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f2d78b5f-62aa-4deb-aa30-e05e00ba215c,1781722857326/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Paramedics reach tentative agreement with Quebec government",
+     "link": "https://www.ctvnews.ca/montreal/article/paramedics-reach-tentative-agreement-with-quebec-government/",
+     "angle": "Confirme le vote de mardi approuvant l'entente de principe.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/IBL5WTW2GEA3FGKKATM5OOMAOI.jpg?auth=80c558e5fca7d41ed0dfaa3ebc2c8e2f3bd675b0ab3a48c84077715c659a4e21&smart=true&width=1020&height=573",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Paramedics adopt agreement in principle reached with Quebec government",
+     "link": "https://montreal.citynews.ca/2026/12/22/paramedics-agreement-in-principle-reached-quebec-government/",
+     "angle": "Nomme les ententes gouvernementales impliquées dans la négociation et donne la répartition du vote.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Paramédicaux de la CSN : l’entente de principe est finalement adoptée",
+     "link": "https://ici.radio-canada.ca/article/info/2309026/paramedics-csn-concention-collective-adopte",
+     "angle": "Couverture en français de l'adoption de l'entente.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paramedics.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Maigre soutien pour l’entente de principe des ambulanciers de la CSN",
+     "link": "https://ici.radio-canada.ca/article/info/2309151/ambulancier-paramedical-csn-estrie-entente-principe",
+     "angle": "Met l'accent sur le caractère étroit du soutien de 55 %, y compris en Estrie.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manitoba-ambulanciers-paramedical-violence-enquete.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le Québec dit que les buildings municipaux ne peuvent afficher de menorah",
+   "summary": "Le ministère québécois de la laïcité affirme que l'affichage d'une menorah sur un building municipal est interdit par la loi provinciale, statuant sur un litige au sujet des décorations de fête dans l'hôtel de ville de Montréal-Ouest.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Isaac Olson",
+     "title": "Quebec says municipal buildings cannot display menorahs",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-menorahs-buildings-9.7472675?cmp=rss",
+     "angle": "Rapporte la décision du ministère et son fondement juridique.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/7c5a2eea-598a-4e95-b585-479f96101a2b,1797986577527/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebec says Montreal West defied secularism law by displaying menorah at city hall",
+     "link": "https://montrealgazette.com/news/provincial-news/provincial-politics/quebec-says-montreal-west-defied-secularism-law-by-displaying-menorah-at-city-hall/",
+     "angle": "Présente la décision comme montrant que Montréal-Ouest a enfreint la loi sur la laïcité.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1223-city-menorah_306879870.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Menaces de mort envers des journalistes, la FPJQ s'inquiète",
+   "summary": "Les journalistes Thomas Gerbet, de Radio-Canada, et Tommy Chouinard, de La Presse, ont reçu des menaces de mort après la publication d'articles concernant l'affaire Anne Nguyen. Selon Éric-Pierre Champagne, président de la Fédération professionnelle des journalistes du Québec, les propos haineux envers les journalistes sont en augmentation, même si ce genre de menaces demeure l'exception.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une recrudescence de propos haineux envers les journalistes",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/toujours-le-matin/segments/rattrapage/2562112/fpjq-se-prononcent-sur-intimination-journalistes",
+     "angle": "Nomme les journalistes visés et le contexte de l'affaire Anne Nguyen.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/internet-troll-intimidation-discrimination-haine-propos-haineux-reseaux-sociaux-facebook.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Journalistes menacés de mort, la FPJQ s’inquiète",
+     "link": "https://ici.radio-canada.ca/article/info/2309108/fpjq-reaction-menace-mort-journaliste",
+     "angle": "Prise de position de la FPJQ sur la recrudescence des menaces.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/logo-radio-canada-cbc-nmrc-69537.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Anne Nguyen devrait-elle démissionner? Jacinthe Campagna y répond",
+   "summary": "Anne Nguyen est suspendue de ses fonctions de ministre déléguée. Jacinthe Campagna estime que la présomption d'innocence devrait s'appliquer dans ce cas.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Anne Nguyen devrait-elle démissionner?",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10842032/anne-nguyen-devrait-elle-demissionner",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anne-nguyen-assermentation.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Au moins cinq mois d'attente pour obtenir son dossier médical",
+   "summary": "Selon Santé Québec, les délais d'attente d'au moins cinq mois pour obtenir son dossier médical touchent tous les établissements de santé.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Au moins cinq mois d’attente pour obtenir son dossier médical",
+     "link": "https://ici.radio-canada.ca/article/info/2308879/dossier-medical-cinq-mois-chu-quebec",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/midinfo-dossiers-medicaux.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le site québécois de facturation médicale toujours hors ligne après une cyberattaque",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebec medical billing website still shut down a week after cyberattack",
+     "link": "https://montrealgazette.com/news/health/quebec-medical-billing-website-still-shut-down-a-week-after-cyberattack/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/xacte_306882632_cf7343.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "L'économie du Québec stagnante au troisième trimestre",
+   "summary": "Le produit intérieur brut réel du Québec est demeuré inchangé par rapport au trimestre précédent, laissant l'économie de la province stagnante au troisième trimestre.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec’s economy stagnated in third quarter",
+     "link": "https://www.ctvnews.ca/montreal/article/quebecs-economy-stagnated-in-third-quarter/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/RLER2SUR4NTSO37YUNC3AUNXIA.jpg?auth=c9efdec88498d73a1319e1d103fa0e31b5218fcc205376d0b9353a602ccf5ebf&smart=true&width=4000&height=2667",
+     "image_credit": "Brent Lewin"
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "120 emplois menacés à la SAQ, le syndicat propose une solution",
+   "summary": "L'avenir est incertain pour plusieurs employés de la SAQ, avec 120 emplois menacés. Le syndicat a sorti une solution de son sac pour répondre à cette situation.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "120 emplois menacés: le syndicat de la SAQ sort une solution de son sac",
+     "link": "https://www.journaldequebec.com/2026/12/22/120-emplois-menaces-le-syndicat-de-la-saq-sort-une-solution-de-son-sac",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/CLIP_SAQ_WEB_CRANE_frame_2171d52f3709-6fbb-42db-9329-bc01bc57d8ff_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1920&h=1080&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Le premier ministre du Québec se rendra à Paris en janvier pour rencontrer Macron",
+   "summary": "Le premier ministre Paul St-Pierre Plamondon se rendra en France à la mi-janvier pour rencontrer le président français Emmanuel Macron lors de sa première visite officielle dans ce pays.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec premier travelling to Paris in January to visit Macron",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-premier-travelling-to-paris-in-january-to-visit-macron/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/65XROZL6QZGS7L6QO2XK3UC264.JPG?auth=0c2c2dc903209747b5b8292d902e762fa13f50825e2eb9fb4d0ddcfe64cd5d17&smart=true&width=4500&height=3049",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "La baisse de la taxe sur l'essence au Québec procure des économies jusqu'en 2027",
+   "summary": "Les automobilistes québécois obtiennent un répit à la pompe dès cette semaine grâce à une baisse de la taxe provinciale sur l'essence qui demeurera en place jusqu'à la fin de 2027.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Kimberley Fowler",
+     "title": "Quebec gas tax cut could mean savings for cross-border drivers",
+     "link": "https://www.ctvnews.ca/ottawa/article/quebec-gas-tax-cut-could-mean-savings-for-cross-border-drivers/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JPS6S6PCMECUQYQXNVHBHJ4LXA.jpg?auth=3662c7050899ae9e62696c9a78dc17afe2f43f6c7f0da5c7afc44917070e98a8&smart=true&width=1400&height=975",
+     "image_credit": "Christinne Muschi"
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un hôpital a mis plus d'une demi-heure à répondre à un arrêt cardiaque fatal",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Hospital took over half an hour to respond to fatal cardiac arrest in its ER, Quebec coroner says",
+     "link": "https://montrealgazette.com/news/health/hospital-took-over-half-an-hour-to-respond-to-fatal-cardiac-arrest-quebec-coroner-says/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/turcotte-reaction_96183268.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Une étude remet en question l'approche du Québec envers les anglophones",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Consulted but little say: Study questions Quebec’s approach to anglophones",
+     "link": "https://montrealgazette.com/news/provincial-news/provincial-politics/quebec-anglophone-educators-history-curriculum/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1222-history.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Le réseau de véhicules électriques du Québec signale une hausse des vols de câbles de cuivre",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Quebec electric vehicle network reports rise in copper cable thefts",
+     "link": "https://montrealgazette.com/news/electric-vehicle-ev-charging-station-cable-thefts-copper-quebec/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1129-city-charging-stations_280793850.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "La commissaire à l'enfance du Québec exhorte les parents à ranger leurs téléphone",
+   "summary": "La commissaire à la wellbeing et aux droits de l'enfant du Québec exhorte les parents à ranger leurs cellulaires pendant les Fêtes et à écouter leurs enfants, alors qu'on observe un net déclin de la santé mentale des jeunes.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "‘They’re on their phones’: Commissioner says parents aren’t listening to their children",
+     "link": "https://www.ctvnews.ca/montreal/article/theyre-on-their-phones-parents-arent-listening-to-their-children/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/M2LOSUETBVFJJOMIEOBSF4S3FQ.jpg?auth=fd00b8f2257e35eae59e879cfee85c12e18a7618facf11ef8cc234e96b23a6f8&smart=true&width=5760&height=3840",
+     "image_credit": "Banque d'images Envato"
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Charles Milliard revient sur son année politique dans Par ici l'info",
+   "summary": "Charles Milliard, député d'Orford et chef de l'opposition officielle, revient sur son année politique au micro de Par ici l'info, à l'approche des Fêtes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "À l’approche des Fêtes, tête-à-tête radiophonique avec Charles Milliard",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/par-ici-l-info/segments/rattrapage/2562079/bilan-2026-et-objectifs-2027-avec-chef-plq-charles-milliard",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/charles-milliard-parti-liberal-quebec-13955.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Bilan de fin d'année du député Pascal Bérubé",
+   "summary": "Pascal Bérubé, député de Matane-Matapédia-Mitis et ministre de la Culture, du Patrimoine, des Communications, de la Langue française et ministre du Bas-Saint-Laurent, dresse le bilan de son année.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Bilan de fin d’année du député Pascal Bérubé",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-escale/segments/rattrapage/2562664/bilan-fin-annee-depute-pascal-berube",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pascal-berube-depute-matane-matapedia-studio-radio-canada-30757.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

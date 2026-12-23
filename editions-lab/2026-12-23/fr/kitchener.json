@@ -1,0 +1,172 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "kitchener",
+ "name": "Kitchener-Waterloo, Guelph & Midwestern Ontario",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Autres sujets",
+   "headline": "Sault Ste. Marie retire un service fiscal en ligne après une attaque",
+   "summary": "La City of Sault Ste. Marie a retiré hors ligne son service de taxe foncière Virtual City Hall après qu'un incident de cybersécurité a exposé les renseignements personnels de certains utilisateurs et laissé un message de rançongiciel sur un serveur. Un tiers inconnu a exploité une vulnérabilité de Microsoft dimanche. La ville a également avisé les résidents de Cambridge après une brèche distincte involving son ancien système de calendrier en ligne.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Dan Bertrand",
+     "title": "Ransomware attack forces City of Sault Ste. Marie to take online property tax service offline",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/ransomware-attack-forces-city-of-sault-ste-marie-to-take-online-property-tax-service-offline/",
+     "angle": "Détaille l'attaque par rançongiciel et le Virtual City Hall service retiré hors ligne",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KLRXPWWW5VAHBH6WFABNUAXQN4.jpg?auth=f775e10a41caed41a5eedb6e43fe34e64116cc6d2f9e42336b473a62e0c333fb&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "SooToday",
+     "author": "SooToday Staff",
+     "title": "City of Sault Ste. Marie hit by cybersecurity breach",
+     "link": "https://www.sootoday.com/local-news/city-of-sault-ste-marie-hit-by-cybersecurity-breach-13163184",
+     "angle": "Rapporte qu'une vulnérabilité de Microsoft a été exploitée dimanche",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sootoday/images/city-of-sault-ste-marie/city-hall/new-stairs-2024/08-06-2024-cityhallnewstairs-af-03.JPG;w=960",
+     "image_credit": "Alex Flood/SooToday"
+    },
+    {
+     "outlet": "SooToday",
+     "author": "SooToday Staff",
+     "title": "City says it 'took immediate action' following cybersecurity breach",
+     "link": "https://www.sootoday.com/local-news/city-says-it-took-immediate-action-following-cybersecurity-breach-13163478",
+     "angle": "Traite de la réaction de la ville et des conseils aux résidents qui avaient réutilisé des mots de passe",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sootoday/images/city-of-sault-ste-marie/city-hall/20230725-ssm-city-hall-dmh1.jpg;w=960",
+     "image_credit": "Donna Hopper/SooToday"
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto universities hospitals prepare for a wary christmas amid cybersecurity threats",
+     "link": "https://www.thestar.com/news/gta/toronto-universities-hospitals-prepare-for-a-wary-christmas-amid-cybersecurity-threats/article_88aff1fe-3225-4b64-94c3-34506833809b.html",
+     "angle": "Signale que des universités et des hôpitaux de Toronto se préparent aux menaces cybernétiques",
+     "also_in": [
+      "St. Catharines Standard"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Waterloo Region Record",
+     "author": "",
+     "title": "University of waterloo readies for age of cyberattacks",
+     "link": "https://www.therecord.com/news/waterloo-region/university-of-waterloo-readies-for-age-of-cyberattacks/article_0a545a19-8bfb-526d-9532-f0defe91cde3.html",
+     "angle": "Traite des préparatifs de la University of Waterloo en matière de cybersécurité",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Erin Anderson",
+     "title": "City of Cambridge also impacted by calendar system data breach",
+     "link": "https://kitchener.citynews.ca/2026/12/22/city-of-cambridge-also-impacted-by-calendar-system-data-breach/",
+     "angle": "Rapporte une brèche de données distincte touchant le système de calendrier de la City of Cambridge",
+     "also_in": [],
+     "image": "https://kitchener.citynews.ca/wp-content/blogs.dir/sites/3/2026/04/fdd30f42cad1c98530290183c754cc477be39eb2c70593d04b8d4faa72510fb4-1024x619.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario",
+    "toronto",
+    "hamilton-niagara",
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Travailleurs de la santé mentale de Kitchener menacés de verrouillage",
+   "summary": "Des travailleurs syndiqués de la Canadian Mental Health Association Waterloo Wellington ont tenu un piquet d'information dans le centre-ville de Kitchener lundi, disant qu'ils pourraient être verrouillés dès le 2 janvier après l'échec des négociations contractuelles. La CMHA Waterloo Wellington dit travailler à conclure une entente « juste et durable ».",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Kate Bueckert",
+     "title": "Mental health workers hold picket in Kitchener, say they could be locked out early next month",
+     "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/cmha-waterloo-wellington-opseu-lockout-possible-9.7470830?cmp=rss",
+     "angle": "Détaille le piquet et la date possible du verrouillage",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/da63d857-7ad5-4eb8-9cb2-64be208c5209,1797886007485/full/max/0/default.jpg?im=Crop%2Crect%3D%281436%2C1721%2C1825%2C1026%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Waterloo Region Record",
+     "author": "",
+     "title": "Cmha waterloo wellington lockout looms as talks stall",
+     "link": "https://www.therecord.com/news/waterloo-region/cmha-waterloo-wellington-lockout-looms-as-talks-stall/article_8393015b-7970-5715-a07e-67b58114b5c3.html",
+     "angle": "Couverture de Waterloo Region Record du verrouillage qui se profile",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "L'UEO enquête sur une blessure après un contrôle routier",
+   "summary": "L'Special Investigations Unit de l'Ontario mène une enquête après qu'une personne a signalé une blessure à la suite d'une arrestation par la police provinciale à Puslinch Township.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Hannah Schmidt",
+     "title": "SIU investigating after injury reported following OPP traffic stop in Puslinch",
+     "link": "https://www.ctvnews.ca/kitchener/article/siu-investigating-after-injury-reported-following-opp-traffic-stop-in-puslinch/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/5X7NVANO3X5CYAQOZMFRGCNN44.jpg?auth=b80993c96076acb9744d4c3f16ee07651727f1e5eadf641363eabdae4e69587a&smart=true&width=1400&height=865",
+     "image_credit": "Arlyn McAdorey"
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Le délinquant à haut risque Kevin Koehler encore une fois libéré",
+   "summary": "Kevin Koehler, un délinquant à haut risque qui a passé du temps derrière les barreaux pour la mort de son colocataire, circule de nouveau dans les rues.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Shelby Knox",
+     "title": "High-risk offender Kevin Koehler once again released from custody",
+     "link": "https://www.ctvnews.ca/kitchener/article/high-risk-offender-kevin-koehler-once-again-released-from-custody/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DZBAWMZHFFAZ5FYPMB3P2ISOXI.png?auth=a21447dea48b3ad57d2751a600981db770353304ab83d3a2223362696eb6f92f&smart=true&width=873&height=518",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  }
+ ]
+}

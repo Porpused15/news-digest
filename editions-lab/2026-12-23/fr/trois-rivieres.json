@@ -1,0 +1,118 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "trois-rivieres",
+ "name": "Trois-Rivières, Mauricie & Centre-du-Québec",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Deuxièmes découvertes en obstétrique durant les Fêtes à Gaspé et La Tuque",
+   "summary": "Il ne sera pas possible d'accoucher à l'hôpital de Gaspé entre le 23 et le 28 décembre en raison de deuxièmes découvertes en obstétrique. À La Tuque, aucune Latuquoise n'aura à se déplacer pour accoucher pendant les fêtes, les femmes dont l'accouchement était prévu en décembre ayant déjà accouché.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une deuxième découverture en obstétrique durant les Fêtes",
+     "link": "https://ici.radio-canada.ca/article/info/2309100/decouverture-services-accouchement-obstetrique",
+     "angle": "Détaille les dates exactes de l'indisponibilité à l'hôpital de Gaspé.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/femme-enceinte-ventre-bebe-33672.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Aucune Latuquoise n’aura à se déplacer pour accoucher pendant les fêtes",
+     "link": "https://ici.radio-canada.ca/article/info/2309058/accouchement-la-tuque-periode-fetes",
+     "angle": "Situation à La Tuque, où les femmes ont déjà accouché avant les Fêtes.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hopital-la-tuque-hiver-haute-mauricie.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie",
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Le député fédéral demande au MTQ de repousser son appel d'offre",
+   "summary": "Le député fédéral demande au MTQ de repousser son appel d'offre. D'autres appuis s'ajoutent à l'opposition de Daveluyville au plan actuel de remplacement du pont d'étagement.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le député fédéral demande au MTQ de repousser son appel d’offre",
+     "link": "https://ici.radio-canada.ca/article/info/2309104/pont-daveluyville-appuis",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pont-davelyuville-passage-centre-du-quebec-mtq.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le service d'urgence de Nicolet réduit à l'approche des Fêtes",
+   "summary": "L'urgence de Nicolet traitera seulement les cas dont la prise en charge ne peut être reportée à l'approche des Fêtes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le service d’urgence de Nicolet réduit à l’approche des Fêtes",
+     "link": "https://ici.radio-canada.ca/article/info/2309093/urgence-nicolet-service-reduit-fetes",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hopital-christ-roi-nicolet-hiver.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Une perte de contrôle à l'origine de l'écrasement d'avion à Victoriaville",
+   "summary": "Le Bureau de la sécurité des transports a dévoilé son rapport concernant l'écrasement mortel d'aéronef à Victoriaville, survenu en juillet dernier. Une perte de contrôle est à l'origine de l'accident.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une perte de contrôle à l’origine de l’écrasement d’avion à Victoriaville",
+     "link": "https://ici.radio-canada.ca/article/info/2309013/ecrasement-avion-victoriaville-rapport-bst",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aeronef-accident-victoriaville-34712.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  }
+ ]
+}

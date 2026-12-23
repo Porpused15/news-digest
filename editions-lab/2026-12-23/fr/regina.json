@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "regina",
+ "name": "Regina & Southern Saskatchewan",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Autres sujets",
+   "headline": "La pression budgétaire sur les bibliothèques entraîne des changements de services",
+   "summary": "Le manque de financement des bibliothèques à travers la Saskatchewan soulève des inquiétudes et entraîne des changements de services dans le sud-ouest de la province.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Shaynee Modien",
+     "title": "Library funding pressures prompt service changes across southwest Saskatchewan",
+     "link": "https://www.sasktoday.ca/swift-current-today/swift-current-news/library-funding-pressures-prompt-service-changes-across-southwest-saskatchewan-13163139",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/southwest-photos/swift-current/library/public-library-of-swift-current.jpg;w=960",
+     "image_credit": "Photo by Shaynee Modien"
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La mairesse de Kamsack Beth Dix démissionne; élection partielle prévue le 17 mars",
+   "summary": "La mairesse de Kamsack Beth Dix a démissionné. Une élection partielle aura lieu le 17 mars.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "William Koreluik / Local Journalism Initiative Reporter / Kamsack Times",
+     "title": "Kamsack Mayor Beth Dix resigns",
+     "link": "https://www.sasktoday.ca/kamsack-today/kamsack-news/kamsack-mayor-beth-dix-resigns-13163075",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/politics-local/beth-dix.jpg;w=960",
+     "image_credit": "Photo courtesy of Beth Dix"
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  }
+ ]
+}

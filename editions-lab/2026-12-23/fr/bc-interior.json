@@ -1,0 +1,77 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "bc-interior",
+ "name": "Okanagan, Kamloops & Kootenays",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des fermiers de l'Okanagan s'attendent à une récolte réduite",
+   "summary": "Les producteurs de fruits et de légumes de la vallée de l'Okanagan, en Colombie-Britannique, se préparent à une autre saison difficile alors que la sécheresse menace les approvisionnements en eau et la production agricole. Le lac Okanagan est à ses niveaux les plus bas jamais enregistrés, et un expert affirme que les systèmes hydriques régionaux sont mal gérés depuis plus de 100 ans.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Catherine Zhu",
+     "title": "Okanagan farmers prepare to scale back next year's harvest as drought conditions persist",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/drought-okanagan-food-loss-fruit-vegetables-farmer-9.7471127?cmp=rss",
+     "angle": "Se penche sur les producteurs qui s'attendent à une saison difficile et aux pressions financières.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.5209234,1562897540000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1600%2C900%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Tyee",
+     "author": "Aaron Hemens",
+     "title": "Okanagan Lake Is at Record Lows as Drought Grips Region",
+     "link": "https://thetyee.ca/News/2026/12/22/Okanagan-Lake-Record-Low-Water-Levels-Drought-Grips-Region/",
+     "angle": "Rapporte les niveaux record bas du lac Okanagan et l'appel d'un expert à une nouvelle approche de la gestion de l'eau.",
+     "also_in": [],
+     "image": "https://thetyee.ca/News/2026/12/22/OkanaganLakeDrought.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "L'histoire d'un ranch de la région de North Okanagan mise en vente",
+   "summary": "La O'Keefe Society est obligée de vendre certains artefacts, équipements et meubles pour rembourser une dette envers la City of Vernon.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "none",
+     "title": "North Okanagan ranch history up for sale to pay off debt to City of Vernon",
+     "link": "https://vicnews.com/2026/12/22/north-okanagan-ranch-history-up-for-sale-to-pay-off-debt-to-city-of-vernon/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  }
+ ]
+}

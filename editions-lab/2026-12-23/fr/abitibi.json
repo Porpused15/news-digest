@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "abitibi",
+ "name": "Abitibi-Témiscamingue & Nord-du-Québec",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Senneterre impose une hausse de taxes de 4,1 %",
+   "summary": "La ville de Senneterre a adopté un budget de 8,8 millions $, en hausse de 2,6 % par rapport à celui de 2026. La taxe foncière augmentera de 4,1 %.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Senneterre impose une hausse de taxes de 4,1 %",
+     "link": "https://ici.radio-canada.ca/article/info/2309145/taxes-municipales-budget-senneterre-politique",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nathalie-ann-pelchat-senneterre-91358.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "La CSN salue la fin des horaires de faction pour les ambulanciers de Barraute",
+   "summary": "La CSN a salué la fin des horaires de faction pour les ambulanciers de Barraute. Au total, 8760 heures de garde sur appel ont été remplacées par un nombre égal d'heures de présence active.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La CSN salue la fin des horaires de faction pour les ambulanciers de Barraute",
+     "link": "https://ici.radio-canada.ca/article/info/2309091/ambulance-barraute-horaires-faction-abitibi-csn",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sante-abitibi-ambulance.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  }
+ ]
+}

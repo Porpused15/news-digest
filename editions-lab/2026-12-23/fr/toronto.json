@@ -1,0 +1,357 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "toronto",
+ "name": "Greater Toronto Area",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Femme déclarée morte après une explosion à un campement de Richmond Hill",
+   "summary": "Une femme de 25 ans est morte dans une explosion et un incendie dimanche dans un secteur de Richmond Hill que l'on croit être un campement, selon York police.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Woman found dead after explosion at Richmond Hill believed to be encampment site: police",
+     "link": "https://www.cbc.ca/news/canada/toronto/woman-dead-richmond-hill-explosion-9.7471554?cmp=rss",
+     "angle": "Comprend la confirmation de York police et les détails sur le site de l'explosion",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f356cb50-cd8f-4032-96e9-87515bf6230b,1796865882295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C1790%2C1006%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Alex Arsenych",
+     "title": "25-year-old woman found dead after weekend fire at Richmond Hill encampment",
+     "link": "https://www.ctvnews.ca/toronto/local/york/article/25-year-old-woman-found-dead-after-weekend-fire-at-richmond-hill-encampment/",
+     "angle": "Signale que l'incendie s'est produit au cours du congé de fin de semaine",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QJWOH2TJBNZ64M4S7XV3PQKQOU.jpg?auth=9588c0cbc61864606577e398b17da80f638c0e963c142968d7267f914b5ba0bf&smart=true&width=1400&height=933",
+     "image_credit": "Arlyn McAdorey"
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Woman found dead following explosion fire at richmond hill encampment police say",
+     "link": "https://www.thestar.com/news/gta/woman-found-dead-following-explosion-fire-at-richmond-hill-encampment-police-say/article_5c73b677-edb1-445d-87e2-7b221880b4cc.html",
+     "angle": "Couverture de Toronto Star",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Woman 25 dead after fire at likely encampment site in richmond hill ont",
+     "link": "https://www.thepeterboroughexaminer.com/news/ontario/woman-25-dead-after-fire-at-likely-encampment-site-in-richmond-hill-ont/article_6ed53fb0-a979-5b30-8330-43938773401c.html",
+     "angle": "Couverture de Peterborough Examiner",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Toronto Star",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Sault Ste. Marie retire un service fiscal en ligne après une attaque",
+   "summary": "La City of Sault Ste. Marie a retiré hors ligne son service de taxe foncière Virtual City Hall après qu'un incident de cybersécurité a exposé les renseignements personnels de certains utilisateurs et laissé un message de rançongiciel sur un serveur. Un tiers inconnu a exploité une vulnérabilité de Microsoft dimanche. La ville a également avisé les résidents de Cambridge après une brèche distincte involving son ancien système de calendrier en ligne.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Dan Bertrand",
+     "title": "Ransomware attack forces City of Sault Ste. Marie to take online property tax service offline",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/ransomware-attack-forces-city-of-sault-ste-marie-to-take-online-property-tax-service-offline/",
+     "angle": "Détaille l'attaque par rançongiciel et le Virtual City Hall service retiré hors ligne",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KLRXPWWW5VAHBH6WFABNUAXQN4.jpg?auth=f775e10a41caed41a5eedb6e43fe34e64116cc6d2f9e42336b473a62e0c333fb&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "SooToday",
+     "author": "SooToday Staff",
+     "title": "City of Sault Ste. Marie hit by cybersecurity breach",
+     "link": "https://www.sootoday.com/local-news/city-of-sault-ste-marie-hit-by-cybersecurity-breach-13163184",
+     "angle": "Rapporte qu'une vulnérabilité de Microsoft a été exploitée dimanche",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sootoday/images/city-of-sault-ste-marie/city-hall/new-stairs-2024/08-06-2024-cityhallnewstairs-af-03.JPG;w=960",
+     "image_credit": "Alex Flood/SooToday"
+    },
+    {
+     "outlet": "SooToday",
+     "author": "SooToday Staff",
+     "title": "City says it 'took immediate action' following cybersecurity breach",
+     "link": "https://www.sootoday.com/local-news/city-says-it-took-immediate-action-following-cybersecurity-breach-13163478",
+     "angle": "Traite de la réaction de la ville et des conseils aux résidents qui avaient réutilisé des mots de passe",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sootoday/images/city-of-sault-ste-marie/city-hall/20230725-ssm-city-hall-dmh1.jpg;w=960",
+     "image_credit": "Donna Hopper/SooToday"
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto universities hospitals prepare for a wary christmas amid cybersecurity threats",
+     "link": "https://www.thestar.com/news/gta/toronto-universities-hospitals-prepare-for-a-wary-christmas-amid-cybersecurity-threats/article_88aff1fe-3225-4b64-94c3-34506833809b.html",
+     "angle": "Signale que des universités et des hôpitaux de Toronto se préparent aux menaces cybernétiques",
+     "also_in": [
+      "St. Catharines Standard"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Waterloo Region Record",
+     "author": "",
+     "title": "University of waterloo readies for age of cyberattacks",
+     "link": "https://www.therecord.com/news/waterloo-region/university-of-waterloo-readies-for-age-of-cyberattacks/article_0a545a19-8bfb-526d-9532-f0defe91cde3.html",
+     "angle": "Traite des préparatifs de la University of Waterloo en matière de cybersécurité",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Erin Anderson",
+     "title": "City of Cambridge also impacted by calendar system data breach",
+     "link": "https://kitchener.citynews.ca/2026/12/22/city-of-cambridge-also-impacted-by-calendar-system-data-breach/",
+     "angle": "Rapporte une brèche de données distincte touchant le système de calendrier de la City of Cambridge",
+     "also_in": [],
+     "image": "https://kitchener.citynews.ca/wp-content/blogs.dir/sites/3/2026/04/fdd30f42cad1c98530290183c754cc477be39eb2c70593d04b8d4faa72510fb4-1024x619.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario",
+    "toronto",
+    "hamilton-niagara",
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Le chef de police de Toronto se penche sur une année ébranlée par le scandale Project South",
+   "summary": "Le chef de police de Toronto a parlé d'une année marquée par la colère, la déception et la frustration causées par le scandale Project South.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto police chief talks about a year rocked by the project south scandal anger disappointment frustration",
+     "link": "https://www.thestar.com/news/gta/toronto-police-chief-talks-about-a-year-rocked-by-the-project-south-scandal-anger-disappointment-frustration/article_6bb8eeb3-8a5a-4b26-a2f5-a456a8acdd95.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Le chef de police de Peel se penche sur une année de progrès",
+   "summary": "Dans une entrevue de fin d'année avec CBC News Peel, le chef de police régionale Nishan Duraiappah a dit que 2026 a connu des progrès importants, dont une baisse des vols de voitures, tout en ajoutant que les policiers ont tiré des leçons sur la façon de répondre à certains des plus grands problèmes de criminalité de la région.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Dana Roberts",
+     "title": "Auto thefts down, safety concerns persist: Peel's police chief reflects on 2026",
+     "link": "https://www.cbc.ca/news/canada/toronto/peel-police-chief-year-ender-2026-2027-9.7469480?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/9b160ed1-daa8-4312-aee2-8500262b00c2,1797776925382/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Metrolinx envisage des ouvertures par phases pour 4 grands projets de transport",
+   "summary": "Le Michael Lindsay, chef de la direction de Metrolinx, dit que l'agence envisage d'ouvrir par phases quatre grands projets d'expansion du transport en commun une fois la construction terminée. Les travaux sont bien en cours, mais l'achèvement des projets est encore à plusieurs années d'ici.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Isaac Callan",
+     "title": "Metrolinx considering phased openings for 4 major GTA transit projects, CEO says",
+     "link": "https://www.cbc.ca/news/canada/toronto/toronto-transit-projects-latest-9.7470756?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/81e08c23-e1ed-460d-8f1e-1e187bc5e1c2,1797959052927/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "La Toronto Transit Commission fermera les stationnements de 2 stations de North York",
+   "summary": "La Toronto Transit Commission fermera près de 3000 places de stationnement pour navetteurs dans deux stations du nord de Toronto au cours du prochain mois.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Alina Snisarenko",
+     "title": "TTC to close parking lots at 2 North York stations",
+     "link": "https://www.cbc.ca/news/canada/toronto/ttc-commuter-parking-lots-closing-9.7471893?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0631a964-d8cb-4576-883a-bc226cdfbabd,1797967913653/full/max/0/default.jpg?im=Crop%2Crect%3D%28285%2C126%2C1601%2C900%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Plus de 8 millions de trajets en vélopartage à Toronto en 2026",
+   "summary": "Plus de 8 millions de voyages ont été effectués en vélopartage à Toronto au cours de l'année, soit une hausse de 13,7 % par rapport à l'année précédente.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les vélopartages très populaires en 2026 à Toronto",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10842291/velopartages-tres-populaires-en-2026-a-toronto",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bike-share-toronto-velo-partage-velos-65549.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Pourquoi les pompiers de Toronto répondent plus souvent aux appels médicaux",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Why toronto s firefighters are answering medical calls meant for paramedics more often",
+     "link": "https://www.thestar.com/news/gta/why-toronto-s-firefighters-are-answering-medical-calls-meant-for-paramedics-more-often/article_72adcdb9-be89-4073-88da-6836237a48ee.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "10 micro-abris en construction à Scarborough, un conseiller inquiet",
+   "summary": "Dix micro-abris pour des personnes sans abri sont en construction à Scarborough, mais un conseiller local n'est pas convaincu que leur emplacement soit le plus adapté pour le quartier.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Muriel Draaisma, Dale Manucdoc",
+     "title": "10 micro-shelters under construction in Scarborough, but local councillor concerned about project",
+     "link": "https://www.cbc.ca/news/canada/toronto/tiny-tiny-homes-micro-shelters-unhoused-people-scarborough-site-9.7472430?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/e1551fc2-88d4-4979-89c9-fcab7dfcee00,1797977119333/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C708%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Le projet de cabines de Clarington reçoit un coup de pouce de 1 million $",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Transformational clarington cabins project gets 1m boost",
+     "link": "https://www.thepeterboroughexaminer.com/news/transformational-clarington-cabins-project-gets-1m-boost/article_084d949b-9071-5791-a9fb-470f519e7bf9.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Une ville ontarienne veut limiter les drapeaux autorisés sur l'hôtel de ville",
+   "summary": "Une municipalité ontarienne a déposé un avis de motion pour n'autoriser que les drapeaux du Canada, de l'Ontario et de la ville sur l'hôtel de ville. L'avis survient après la levée du drapeau palestinien devant l'édifice.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une ville ontarienne ne veut autoriser que les drapeaux du Canada, de l’Ontario et le sien",
+     "link": "https://ici.radio-canada.ca/article/info/2308973/ontario-niagara-falls-drapeau-palestine",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/grande-roue-niagara-falls-vv.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Toronto veut plus de résidences musicales pour stimuler le tourisme",
+   "summary": "Alors que The Backstreet Boys se préparent à donner 12 spectacles au Rogers Centre en février, la City of Toronto dit vouloir que davantage de musiciens s'installent en résidence dans la ville, surtout pendant les périodes creuses, afin de stimuler l'industrie touristique locale.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Kirthana Sasitharan",
+     "title": "Should Toronto host more music residencies? This is why the city says yes",
+     "link": "https://www.cbc.ca/news/canada/toronto/toronto-support-musician-residencies-backstreet-boys-boost-tourism-9.7460637?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a0df5c01-5bcf-4fc4-a511-305184e7d2d3,1792018100069/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C318%2C3741%2C2104%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  }
+ ]
+}

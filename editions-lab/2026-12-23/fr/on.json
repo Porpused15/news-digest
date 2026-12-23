@@ -1,0 +1,166 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "on",
+ "name": "Ontario",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Logement",
+   "headline": "Un groupe de l'industrie réclame l'élargissement de la ristourne HST",
+   "summary": "La Building Industry and Land Development Association demande des ajustements au programme de ristourne de la HST de l'Ontario afin que les acheteurs de logements en tour d'avant-construction puissent en profiter, affirmant que les restrictions actuelles créent un « conte de deux marchés ». Un rapport commandité par l'association a constaté que les ventes de condos neufs dans le Grand Toronto continuent de languir, les transactions de novembre étant 88 % sous la moyenne de 10 ans pour le mois.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Is the HST rebate creating a 'tale of two markets'? An industry group says condo buyers left out",
+     "link": "https://www.cbc.ca/news/canada/toronto/hst-rebate-9.7472647?cmp=rss",
+     "angle": "Se penche sur la demande du groupe de l'industrie de modifier le programme de ristourne",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/ccbb754c-79ba-40cb-b0df-77e46a87ea16,1797983970725/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C8064%2C4536%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Codi Wilson",
+     "title": "HST rebate rules remain ‘too narrow’ to boost new condo sales in GTA, report suggests",
+     "link": "https://www.ctvnews.ca/toronto/article/hst-rebate-rules-remain-too-narrow-to-boost-new-condo-sales-in-gta-report-suggests/",
+     "angle": "Détaille les conclusions du rapport commandité par l'association sur le marché des tours dans le Grand Toronto",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/UZVCAIZ3VZDGRJNQTQ6NLIQCFM.JPG?auth=a384d2e73b6f91a34e968e981a03f74861a513f79a8aaa2c3bda717f25de3b82&smart=true&width=8210&height=5473",
+     "image_credit": "Chris Young"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Rachelle Younglai",
+     "title": "New-build condo sales continue to lag in Toronto region despite HST rebate",
+     "link": "https://www.theglobeandmail.com/business/article-new-build-condo-sales-lag-in-toronto-despite-hst-rebate/",
+     "angle": "Rapporte des données de vente précises montrant que les transactions de novembre étaient 88 % sous la moyenne de 10 ans",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/XFGOWZQAAZESLPZ6RV7C6HYVDA.JPG?auth=4849728d17aebfa0fe83ab9bbb8124af1af87f6acfa6ec8342573fff5609d9b0&smart=true&width=4500&height=3000",
+     "image_credit": "EDUARDO LIMA"
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Les changements de pension proposés par LiUNA Canada suscitent la réfaction",
+   "summary": "Des plans qui pourraient retarder de plusieurs années la retraite des travailleurs de la construction ont suscité une réfaction de la part des membres à l'égard de LiUNA Canada, un syndicat qui a été un allié clé des PCs de Doug Ford.",
+   "articles": [
+    {
+     "outlet": "The Trillium",
+     "author": "Charlie Pinkerton",
+     "title": "LiUNA Canada’s proposed pension changes spark backlash from members",
+     "link": "https://www.thetrillium.ca/news/education-and-training/liuna-canadas-proposed-pension-changes-spark-backlash-from-members-13161195",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/trillium/images/55195959567_89739d84ff_o.jpg;w=960",
+     "image_credit": "Premier of Ontario Photography (Flickr)"
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le réacteur nucléaire de Darlington retiré pour entretien",
+   "summary": "Le réacteur nucléaire de Darlington en Ontario a été retiré pour entretien. Les centrales nucléaires de l'Ontario produisent moins d'électricité en raison de rénovations à grande échelle et d'un nombre accru de jours d'arrêt.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Matthew McClearn",
+     "title": "Darlington nuclear reactor taken offline for maintenance",
+     "link": "https://www.theglobeandmail.com/business/article-darlington-nuclear-reactor-taken-offline-for-maintenance/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/FZH7DSFM4ZFEXCEBTHBSI3MFEU.JPG?auth=b45854c1c3ab1e68d46f0ab1df58a0b29ddb273e80ddc6d48c07f59cabac6123&smart=true&width=6000&height=4500",
+     "image_credit": "Sammy Kogan"
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "L'alcool américain demeurera banni des tablettes ontariennes",
+   "summary": "Le ministre des Finances de l'Ontario reste catégorique : l'alcool américain continuera d'être retiré des tablettes de la province, peu importe la possibilité d'un accord commercial à court terme.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’alcool américain continuera d’être banni des tablettes ontariennes",
+     "link": "https://ici.radio-canada.ca/article/info/2308813/ontario-lcbo-bethlenfalvy-guerre-commerciale",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lcbo-tarif-alcool-etats-unis-ontario.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Répercussion des frais de recyclage sur les pneus malgré la promesse",
+   "summary": "Les fabricants de pneus répercuteront l'augmentation des frais de recyclage malgré une promesse de 30 millions de dollars de la province.",
+   "articles": [
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Tire companies to pass on higher recycling fees despite 30 million pledge from province",
+     "link": "https://www.thestar.com/business/tire-companies-to-pass-on-higher-recycling-fees-despite-30-million-pledge-from-province/article_d85facb1-b69f-41e8-9a7d-519f127cfd40.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Des patients du cancer se battent contre le refus de traitement",
+   "summary": "Sabrina Apitz-Grossman et Kevin Nash se battent pour leur vie, à l'hôpital comme en cour, après avoir reçu un refus du programme de prise en charge hors province de l'Ontario pour un traitement vital. Ils ont perdu leurs recours judiciaires contre les décisions de la province.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Patricia D'Cunha",
+     "title": "The political price of fighting cancer",
+     "link": "https://ottawa.citynews.ca/2026/12/22/cancer-treatment-ontario-big-story-podcast/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Des familles de l'Ontario créent des « micro-conseils » pour soutenir",
+   "summary": "Les micro-conseils sont des organismes sans but lucratif conçus pour aider les personnes handicapées à maintenir leur soutien et leur défense lorsqu leurs principaux aidants ne peuvent plus les aider. Le concept gagne en popularité en Ontario, l'une des deux provinces dotées d'un programme de micro-conseils, selon Karen Bell, directrice générale de Microboards Ontario.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jessica Singer",
+     "title": "Ontario families create non-profit 'microboards' to support loved ones with disabilities",
+     "link": "https://www.cbc.ca/news/canada/london/ontario-microboards-adult-disabled-children-9.7471210?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/b0f2a7e9-8c50-4f19-8677-72e9c54ec5af,1797899507917/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C663%2C4283%2C2409%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

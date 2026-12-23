@@ -1,0 +1,57 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "kingston",
+ "name": "Kingston & Quinte",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Transports",
+   "headline": "Le traversier Wolfe Islander IV retiré du service en raison d'intempéries",
+   "summary": "Le Ontario's Ministry of Transportation a retiré le traversier Wolfe Islander IV du service, invoquant des prévisions de temps violent avec des rafales jusqu'à 90 km/h attendues près des Grands Lacs. Par ailleurs, des inspecteurs ont constaté que de légères vibrations suffisaient à faire vaciller des commutateurs « défectueux » à bord du traversier, déclenchant des arrêts de système comme celui qui avait laissé le traversier avec la moitié de sa puissance et de sa direction juste avant Noël l'an dernier.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Dan Taekema",
+     "title": "The Wolfe Island ferry failed last Christmas. Reports show even minor vibrations caused shutdowns",
+     "link": "https://www.cbc.ca/news/canada/ottawa/wolfe-islander-iv-ferry-outage-december-2025-9.7466066?cmp=rss",
+     "angle": "Rapporte les conclusions des inspecteurs au sujet de commutateurs défectueux causant des arrêts",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/12a1c041-b355-41ee-81df-8ec6b31c3224,1797537610700/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6000%2C3375%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Cassandra Bellefeuille",
+     "title": "Wolfe Islander IV pulled out of service over severe weather concerns",
+     "link": "https://www.cbc.ca/news/canada/ottawa/wolfe-islander-iv-pulled-out-of-service-over-severe-weather-concerns-9.7472523?cmp=rss",
+     "angle": "Traite du retrait du traversier du service en raison du temps violent",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5d1c4baa-b7d7-4779-8a73-860cb609cb08,1765649691479/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3520%2C1980%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kingston"
+   ]
+  }
+ ]
+}

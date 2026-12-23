@@ -1,0 +1,222 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "hamilton-niagara",
+ "name": "Hamilton, Niagara & Brant",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Autres sujets",
+   "headline": "Sault Ste. Marie retire un service fiscal en ligne après une attaque",
+   "summary": "La City of Sault Ste. Marie a retiré hors ligne son service de taxe foncière Virtual City Hall après qu'un incident de cybersécurité a exposé les renseignements personnels de certains utilisateurs et laissé un message de rançongiciel sur un serveur. Un tiers inconnu a exploité une vulnérabilité de Microsoft dimanche. La ville a également avisé les résidents de Cambridge après une brèche distincte involving son ancien système de calendrier en ligne.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Dan Bertrand",
+     "title": "Ransomware attack forces City of Sault Ste. Marie to take online property tax service offline",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/ransomware-attack-forces-city-of-sault-ste-marie-to-take-online-property-tax-service-offline/",
+     "angle": "Détaille l'attaque par rançongiciel et le Virtual City Hall service retiré hors ligne",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KLRXPWWW5VAHBH6WFABNUAXQN4.jpg?auth=f775e10a41caed41a5eedb6e43fe34e64116cc6d2f9e42336b473a62e0c333fb&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "SooToday",
+     "author": "SooToday Staff",
+     "title": "City of Sault Ste. Marie hit by cybersecurity breach",
+     "link": "https://www.sootoday.com/local-news/city-of-sault-ste-marie-hit-by-cybersecurity-breach-13163184",
+     "angle": "Rapporte qu'une vulnérabilité de Microsoft a été exploitée dimanche",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sootoday/images/city-of-sault-ste-marie/city-hall/new-stairs-2024/08-06-2024-cityhallnewstairs-af-03.JPG;w=960",
+     "image_credit": "Alex Flood/SooToday"
+    },
+    {
+     "outlet": "SooToday",
+     "author": "SooToday Staff",
+     "title": "City says it 'took immediate action' following cybersecurity breach",
+     "link": "https://www.sootoday.com/local-news/city-says-it-took-immediate-action-following-cybersecurity-breach-13163478",
+     "angle": "Traite de la réaction de la ville et des conseils aux résidents qui avaient réutilisé des mots de passe",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sootoday/images/city-of-sault-ste-marie/city-hall/20230725-ssm-city-hall-dmh1.jpg;w=960",
+     "image_credit": "Donna Hopper/SooToday"
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Toronto universities hospitals prepare for a wary christmas amid cybersecurity threats",
+     "link": "https://www.thestar.com/news/gta/toronto-universities-hospitals-prepare-for-a-wary-christmas-amid-cybersecurity-threats/article_88aff1fe-3225-4b64-94c3-34506833809b.html",
+     "angle": "Signale que des universités et des hôpitaux de Toronto se préparent aux menaces cybernétiques",
+     "also_in": [
+      "St. Catharines Standard"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Waterloo Region Record",
+     "author": "",
+     "title": "University of waterloo readies for age of cyberattacks",
+     "link": "https://www.therecord.com/news/waterloo-region/university-of-waterloo-readies-for-age-of-cyberattacks/article_0a545a19-8bfb-526d-9532-f0defe91cde3.html",
+     "angle": "Traite des préparatifs de la University of Waterloo en matière de cybersécurité",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Erin Anderson",
+     "title": "City of Cambridge also impacted by calendar system data breach",
+     "link": "https://kitchener.citynews.ca/2026/12/22/city-of-cambridge-also-impacted-by-calendar-system-data-breach/",
+     "angle": "Rapporte une brèche de données distincte touchant le système de calendrier de la City of Cambridge",
+     "also_in": [],
+     "image": "https://kitchener.citynews.ca/wp-content/blogs.dir/sites/3/2026/04/fdd30f42cad1c98530290183c754cc477be39eb2c70593d04b8d4faa72510fb4-1024x619.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario",
+    "toronto",
+    "hamilton-niagara",
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Une ville de la région de Niagara lance un jeu vidéo",
+   "summary": "Des mois après que des tempêtes successives ont causé des inondations généralisées à Niagara, la ville de Lincoln, en Ontario, a lancé un jeu vidéo mis au point par des étudiants d'un collège qui apprend aux familles comment réagir aux événements météorologiques violents qui touchent principalement la région.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Diona Macalinga",
+     "title": "Niagara town overwhelmed in summer floods releases video game teaching families to become StormSmart",
+     "link": "https://www.cbc.ca/news/canada/hamilton/stormsmart-lincoln-video-game-weather-storm-emergencies-9.7471023?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/e01a5465-c4a2-4d71-ae3c-5b5babd0b79b,1797968126704/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1951%2C1097%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "La Hamilton Conservation Authority lance un avis d'observation pour mercredi",
+   "summary": "Un avis d'observation d'inondation a été lancé pour Hamilton mercredi 22 décembre, selon la Hamilton Conservation Authority.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jessica Maxwell",
+     "title": "Hamilton Conservation Authority issues flood watch for Wednesday",
+     "link": "https://www.cbc.ca/news/canada/hamilton/december-flood-watch-hamilton-9.7471990?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f6030ce6-0c62-474c-a393-64df91b4e7ad,1783625262723/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le budget de Burlington prévoit une hausse des taxes foncières",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Burlington budget property tax increase",
+     "link": "https://www.thespec.com/news/burlington-budget-property-tax-increase/article_c52e71d0-dd61-5f9b-b367-b6203f75f4a1.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Niagara-on-the-Lake vise l'absence de hausse fiscale pour 2027",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Niagara on the lake target no tax increase 2027",
+     "link": "https://www.stcatharinesstandard.ca/news/council/niagara-on-the-lake-target-no-tax-increase-2027/article_3a05cb30-7088-5599-ac5d-42585f0f2c69.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Les membres du conseil de police régionale de Niagara nommés",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Niagara regional police board members",
+     "link": "https://www.stcatharinesstandard.ca/news/niagara-region/niagara-regional-police-board-members/article_049190dd-bdef-5eb9-ac93-536fe892ba6f.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de Welland approuve de nouveaux panneaux de stop à trois voies",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Welland council new three way stop signs",
+     "link": "https://www.stcatharinesstandard.ca/news/council/welland-council-new-three-way-stop-signs/article_c51cb35c-c461-5e57-b3aa-f415681f4cc4.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "hamilton-niagara"
+   ]
+  }
+ ]
+}

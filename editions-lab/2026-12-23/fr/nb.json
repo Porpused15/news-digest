@@ -1,0 +1,108 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "nb",
+ "name": "New Brunswick",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les réponses à l’examen sur le fracturage soulèvent plus de questions",
+   "summary": "New Brunswick a publié des réponses aux principales préoccupations au sujet d’un éventuel nouveau développement gazier, mais plusieurs questions demeurent à la suite de cet examen qui a duré des mois. Le premier ministre dit que les gens devraient avoir des discussions animées au sujet du fracturage hydraulique à table pendant les Fêtes.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Oliver Pearson",
+     "title": "Province's answers to major fracking concerns lead to more questions",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/nb-fracking-holt-natural-gas-review-9.7472328?cmp=rss",
+     "angle": "Détaille les réponses de la province et les questions non résolues qu’elles laissent.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/c3f33baf-1bbd-4bd0-8ab8-67bb0f0fad4d,1788456180264/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C258%2C4762%2C2678%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Nick Moore",
+     "title": "New Brunswick premier wants fracking review to be part of holiday conversations",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/new-brunswick-premier-wants-fracking-review-to-be-part-of-holiday-conversations/",
+     "angle": "L’appel du premier ministre à un débat public pendant la saison des Fêtes.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/G7N34HSHWFDNTPBYOST3FT73A4.jpg?auth=665f2b0b13284f7f2319d0e9fd2d2577cc41a61cb06e75c42f2a82e5e9852cf6&smart=true&width=1440&height=822",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "NB Power haussera une redevance sur les factures d’électricité",
+   "summary": "NB Power veut augmenter une redevance sur les factures d’électricité l’an prochain, invoquant une production nucléaire et hydroélectrique plus faible.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "NB Power says less nuclear and hydro production requires increased charges",
+     "link": "https://www.ctvnews.ca/atlantic/article/nb-power-says-less-nuclear-and-hydro-production-requires-increased-charges/",
+     "angle": "",
+     "also_in": [
+      "Global News",
+      "Toronto Star"
+     ],
+     "image": "https://www.ctvnews.ca/resizer/v2/4VBPFU77L4QN5SQTVCNSAHRNLU.jpg?auth=8d18bf6637d27aec018a11d2aaed3fd6b52eb1f7420c89b38b358b3845ce7f7a&smart=true&width=1400&height=1050",
+     "image_credit": "Eli J. Ridder"
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Dominic LeBlanc presse le Nouveau-Brunswick de moderniser l'urgence du CHU Dumont",
+   "summary": "Le ministre fédéral Dominic LeBlanc a de nouveau fait pression sur le gouvernement du Nouveau-Brunswick pour que l'urgence du CHU Dumont soit modernisée.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Dominic LeBlanc « très impatient » de voir l’urgence du CHU Dumont modernisée",
+     "link": "https://ici.radio-canada.ca/article/info/2308820/urgence-chu-dumont-dominic-leblanc",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hopital-chu-georges-dumont-monton.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "La SNA présente ses priorités pour les langues officielles",
+   "summary": "La Société nationale de l'Acadie a exposé ses attentes à l'approche du prochain Plan d'action pour les langues officielles, qui couvrira la période 2028-2033.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La SNA dévoile ses priorités pour les langues officielles",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2562350/acadie-se-positionne-pour-prochain-plan-pour-langues-officielles",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/eric-dow-sna-president-societe-nationale-acadie-84517.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

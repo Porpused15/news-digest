@@ -1,0 +1,197 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "calgary",
+ "name": "Calgary & Southern Alberta",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "La police de Calgary met en garde contre des escroqueries vocales alimentées par l'IA",
+   "summary": "La Calgary Police Service dit que des escrocs utilisent des voix générées par l'IA pour imiter des policiers locaux, dont la cheffe Katie McLellan, afin d'escroquer des victimes. La police a reçu 61 rapports d'escroqueries involving une usurpation d'identité policière depuis janvier, pour des pertes totalisant environ 1,1 million de dollars.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Leo Ernewein",
+     "title": "Calgary police warn of scammers using AI voices of officers",
+     "link": "https://calgary.citynews.ca/2026/12/22/calgary-police-warn-of-scammers-using-ai-voices-of-officers/",
+     "angle": "Récit le plus détaillé : nomme la cheffe Katie McLellan, fournit les totaux des escroqueries et les chiffres des pertes.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Manjot Singh",
+     "title": "Calgary police warn of AI scam using officers’ voices to defraud victims",
+     "link": "https://www.ctvnews.ca/calgary/article/calgary-police-warn-of-ai-scam-using-officers-voices-to-defraud-victims/",
+     "angle": "La couverture de CTV du même avis d'escroquerie.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/K35QW32R4NAYTO3RXPRV7SPIX4.jpg?auth=daed012314742bca75d7008a6aea1c847137736119200e991a9d4a6631801c22&smart=true&width=1400&height=788",
+     "image_credit": "Jeff McIntosh"
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "AI-generated voice impersonations of Calgary’s police chief used by fraudsters, say CPS",
+     "link": "https://calgaryherald.com/news/crime/fraud-ai-generated-voice-calgary-police-chief/",
+     "angle": "Bref reportage de Calgary Herald sur le problème d'usurpation d'identité par l'IA.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/11/Operation_Restore047.Ca-copy.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Incendie à East Calgary Landfill; cause en cours d'enquête",
+   "summary": "Des équipes d'incendie sont intervenues lors d'un incendie à East Calgary Landfill qui a commencé peu avant 3 h mardi. La cause est inconnue et une enquête est en cours.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Damien Wood",
+     "title": "Cause unclear, investigation ongoing in aftermath of East Calgary Landfill fire",
+     "link": "https://www.ctvnews.ca/calgary/article/cause-unclear-investigation-ongoing-in-aftermath-of-east-calgary-landfill-fire/",
+     "angle": "Reportage de CTV notant que la cause est inconnue et que l'enquête est en cours.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/TWP5ATWHMZGRJPRTG27JYTLMLA.jpeg?auth=7ee077a40a494d9f2342ad57687328e721fb215cf50301b02dc4674c7dc02e38&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Fire crews respond to overnight landfill fire in southeast Calgary",
+     "link": "https://calgaryherald.com/news/fire-crews-respond-to-overnight-landfill-fire/",
+     "angle": "Bref couverture par Calgary Herald de l'intervention nocturne.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/east-calgary-waste-management-facility.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Les organismes sans but lucratif de Calgary voient une demande accrue malgré un hiver doux",
+   "summary": "Les organismes de soutien à travers Calgary constatent une demande accrue d'aide malgré un hiver doux avec de la neige tardive, et ont du mis à suivre le rythme des demandes des Fêtes.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Emma Marshall",
+     "title": "Calgary non-profits struggle to keep up with holiday requests",
+     "link": "https://www.cbc.ca/news/canada/calgary/winter-cost-of-living-9.7437575?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/9edae797-f2c5-47a7-918f-8c6576e6a976,1795721329865/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C568%2C6016%2C3384%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Calgary démolira l'ancien terminal Greyhound au début de l'année",
+   "summary": "La City of Calgary a confirmé qu'elle démolira l'ancien terminal d'autobus Greyhound à West Village. La ville n'a pas encore attribué de contrat, mais s'attend à ce que la démolition commence au début de l'année et se termine au début de 2028.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Former Greyhound terminal to be demolished in new year, says city",
+     "link": "https://www.cbc.ca/news/canada/calgary/greyhound-bus-terminal-calgary-west-village-contamination-9.7471096?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.3128491,1435275956000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C556%2C312%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La mairesse de Medicine Hat mise sur des gains en 2027",
+   "summary": "La mairesse de Medicine Hat, Linnsie Clark, dit que la ville du sud de l'Alberta est prête à réaliser des gains en 2027, invoquant la croissance de la population, un secteur de la contracting de la défense en expansion et des progrès sur les questions de logement, après des années de luttes internes au conseil.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Collin Gallant",
+     "title": "Medicine Hat mayor ready to flip the script in 2027",
+     "link": "https://www.cbc.ca/news/canada/calgary/linnsie-clark-year-ender-2026-9.7470995?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5289a778-d82b-4081-876c-c6f3411ffbd2,1797896154723/full/max/0/default.jpg?im=Crop%2Crect%3D%28161%2C167%2C1717%2C965%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "L'association étudiante de l'U de C milite pour la fin des travaux à accès payant",
+   "summary": "Une association étudiante de University of Calgary mène une campagne pour mettre fin aux travaux payants dans les cours.",
+   "articles": [
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "U of C student association pushes to end ‘paywalled assignments’",
+     "link": "https://calgaryherald.com/news/u-of-c-student-association-president-combats-fees-for-paywalled-assignments/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/04/university-of-calgary.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La construction de Scotia Place entame sa dernière ligne droite",
+   "summary": "La construction de Scotia Place à Calgary est entrée dans sa phase finale.",
+   "articles": [
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Construction of Scotia Place enters final stretch",
+     "link": "https://calgaryherald.com/news/scotia-place-event-centre-construction-final-stretch/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/Robert-Hayes-122226-4.Ca-copy.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  }
+ ]
+}

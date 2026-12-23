@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "yt",
+ "name": "Yukon",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Le gouvernement publie de nouvelles cartes d'inondation pour Ross River et Mayo",
+   "summary": "Le gouvernement a publié de nouvelles cartes d'inondation pour les régions de Ross River et de Mayo. Les nouvelles cartes tiennent compte des connaissances traditionnelles et des observations locales recueillies lors d'inondations précédentes.",
+   "articles": [
+    {
+     "outlet": "Yukon News",
+     "author": "Noah Korver, Local Journalism Initiative",
+     "title": "Government releases updated flood maps for Ross River and Mayo regions",
+     "link": "https://yukon-news.com/2026/12/22/government-releases-updated-flood-maps-for-ross-river-and-mayo-regions/",
+     "angle": "Les cartes mises à jour intègrent le savoir traditionnel et les observations locales des événements d'inondation passés",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un tribunal du Yukon rejette les dommages punitifs dans une poursuite liée à un refuge de Whitehorse",
+   "summary": "Un tribunal du Yukon a statué contre les dommages punitifs dans une poursuite pour mort violente liée à un refuge de Whitehorse. La décision limite l'exposition financière du gouvernement aux versements prévus par la loi, et tout changement législatif est laissé aux législateurs.",
+   "articles": [
+    {
+     "outlet": "Yukon News",
+     "author": "Jake Howarth",
+     "title": "Yukon court bars punitive damages in Whitehorse shelter wrongful death suit",
+     "link": "https://yukon-news.com/2026/12/22/yukon-court-bars-punitive-damages-in-whitehorse-shelter-wrongful-death-suit/",
+     "angle": "La décision laisse la responsabilité du gouvernement aux versements statutaires et laisse tout changement de loi aux législateurs",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "victoria",
+ "name": "Victoria & Vancouver Island",
+ "scanned": 1131,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Un hélicoptère militaire endommagé gravement lors d'un atterrissage d'urgence",
+   "summary": "Un hélicoptère CH-148 Cyclone des Forces armées canadiennes a subi des dommages importants après une perte soudaine de puissance moteur au décollage, forçant un atterrissage d'urgence dans une installation navale de Vancouver en octobre. Le pilote a réussi un atterrissage à un seul moteur.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Todd Coyne",
+     "title": "Canadian military helicopter ‘sustained serious damage’ in Vancouver incident: safety report",
+     "link": "https://www.ctvnews.ca/vancouver/article/canadian-military-helicopter-sustained-serious-damage-in-vancouver-incident-safety-report/",
+     "angle": "Traite du rapport de sécurité aérienne nouvellement publié sur l'incident.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/FD2GYX66YFA7RCYDWIX2OLKMHM.jpg?auth=953878312b769e529808d8b158f06d86716681a7b09c6fbe11bb41caedf44cec&smart=true&width=900&height=600",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "Emma Crawford",
+     "title": "RCAF helicopter sustained serious damage after emergency landing at Vancouver naval facility: report",
+     "link": "https://vancouver.citynews.ca/2026/12/22/rcaf-helicopter-sustains-serious-damage-after-emergency-landing-at-vancouver-naval-facility/",
+     "angle": "Précise que l'incident s'est produit dans une installation navale en octobre.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Times Colonist",
+     "author": "Canadian Press",
+     "title": "Military helicopter en route from Victoria suffered serious damage in emergency landing",
+     "link": "https://www.timescolonist.com/local-news/military-helicopter-en-route-from-victoria-suffered-serious-damage-in-emergency-landing-13161755",
+     "angle": "Identifie l'hélicoptère comme un CH-148 Cyclone en provenance de Victoria.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a54cfa7006f3e682394dea32bd26f0fe5b245fdc1d02056c941db08300c4a82c.jpg;w=960",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver",
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Des défis cumulés perturbent le transport en commun de Victoria",
+   "summary": "Le service de transport en commun de Victoria fait face à des défis cumulés causant des retards d'autobus répétés, et il se pourrait que le service ne redevienne pas normal avant plusieurs mois.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Josh Hylden",
+     "title": "‘A perfect storm’: Compounding challenges to impact Victoria transit service well into new year",
+     "link": "https://www.ctvnews.ca/vancouver/vancouver-island/article/a-perfect-storm-compounding-challenges-to-impact-victoria-transit-service-well-into-new-year/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/O5YJD5N44ZD6FNP3QPBXD5ACW4.jpeg?auth=e8a7cd9154b671c7b12079e98a88a0bf4746c68dc576afe29c54e5bdd126ed84&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Des groupes de l'île Vancouver réclament de nouvelles arènes",
+   "summary": "Des associations de hockey mineur de Nanaimo et de Victoria disent qu'elles doivent refuser des enfants faute de temps de glace et réclament de nouvelles arènes. Cette pression survient alors que le gouvernement fédéral a mis 750 millions de dollars de disponible pour la mise à niveau et la construction d'infrastructures d'arènes.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Claire Palmer",
+     "title": "Vancouver Island groups call for new arenas as push for federal funding heats up",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-island-call-new-arenas-apush-federal-funding-heats-up-9.7471027?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/8ff31b82-e807-42c5-b3d8-f6c955ca4088,1797899828432/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C26%2C2004%2C1127%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Victoria ouvre une tente d'urgence et un bus chauffés par temps froid",
+   "summary": "Victoria a ouvert un espace chauffé près du Victoria Curling Club et un bus chauffé mardi soir alors que les températures devraient descendre à 2 °C. La tente d'urgence fonctionne de 20 h à 7 h.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "Tony Trozzo",
+     "title": "Victoria opens emergency warming tent and bus Tuesday night amid cold, rain",
+     "link": "https://vicnews.com/2026/12/22/victoria-opens-emergency-warming-tent-and-bus-tuesday-night-amid-cold-rain/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Rafales de 100 km/h et fortes pluies pour l'ouest de l'île Vancouver",
+   "summary": "Environment Canada met en garde contre des rafales de 100 km/h et de fortes pluies pour Sooke et la côte ouest de l'île de Vancouver, avec des pannes de courant possibles.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "Ben Fenlon",
+     "title": "100 km/h gusts, heavy rain forecast for Sooke, Island west coast",
+     "link": "https://vicnews.com/2026/12/22/100-km-h-gusts-heavy-rain-forecast-for-sooke-island-west-coast/",
+     "angle": "Se penche sur Sooke et la côte ouest de l'île.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Nanaimo News Bulletin",
+     "author": "Ben Fenlon",
+     "title": "100 km/h gusts, heavy rain forecast for West Vancouver Island",
+     "link": "https://nanaimobulletin.com/2026/12/22/100-km-h-gusts-heavy-rain-forecast-for-west-vancouver-island/",
+     "angle": "Traite de la même prévision pour l'ouest de l'île de Vancouver.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le RDN promet des protocoles d'urgence avant les travaux d'égout",
+   "summary": "Le Regional District of Nanaimo affirme que des protocoles d'urgence seront en place avant le début de la construction d'un égout sur le chemin Hammond Bay. Un superintendent retraité de la RCMP a qualifié le plan d'urgence de « désastre annoncé ».",
+   "articles": [
+    {
+     "outlet": "Nanaimo News Bulletin",
+     "author": "Robert Barron",
+     "title": "Emergency protocols will be in place before sewer construction begins on Hammond Bay Road, says RDN",
+     "link": "https://nanaimobulletin.com/2026/12/22/emergency-protocols-will-be-in-place-before-sewer-construction-begins-on-hammond-bay-road-says-rdn/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  }
+ ]
+}
