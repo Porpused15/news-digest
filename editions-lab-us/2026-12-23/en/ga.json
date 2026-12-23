@@ -1,0 +1,83 @@
+{
+ "format": 4,
+ "date": "2026-12-23",
+ "edition": "ga",
+ "name": "Georgia",
+ "scanned": 980,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Georgia judge overturns Democratic victory in state House race",
+   "summary": "An Effingham County Superior Court judge ruled Tuesday that David Dillie, the Democratic candidate who won the race for House District 161 in the Savannah area, was not qualified for the seat, handing it to Republican incumbent. The ruling narrows Democrats' majority in the state House to a one-seat advantage.",
+   "articles": [
+    {
+     "outlet": "Georgia Recorder",
+     "author": "Maya Homan",
+     "title": "Democratic victory in Savannah-area House seat overturned by Effingham County judge",
+     "link": "https://georgiarecorder.com/2026/12/22/democratic-victory-in-savannah-area-house-seat-overturned-by-effingham-county-judge/",
+     "angle": "Provides the fullest account of the ruling and the candidates involved.",
+     "also_in": [],
+     "image": "https://georgiarecorder.com/wp-content/uploads/2026/12/1-1024x737.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "ABC News",
+     "author": "",
+     "title": "Georgia judge overturns victory of state House candidate after eligibility challenge",
+     "link": "https://abcnews.com/Politics/wireStory/georgia-judge-overturns-victory-democratic-state-house-candidate-139124802",
+     "angle": "Focuses on the eligibility challenge at the center of the case.",
+     "also_in": [],
+     "image": "https://s.abcnews.com/images/US/wirestory_31337806f2564703ba51a1827926a8dc_4x3_384.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "NBC News",
+     "author": "Joe Kottke",
+     "title": "Georgia judge overturns a Democrat’s state House victory, narrowing the party’s majority",
+     "link": "https://www.nbcnews.com/politics/2026-election/georgia-judge-overturns-democrats-state-house-victory-narrow-majority-rcna615985",
+     "angle": "Highlights the impact on the Democrats' chamber majority.",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2022-03/220310-georgia-state-capitol-se-555p-25cb31.jpg",
+     "image_credit": "Michael M. Santiago"
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Federal officials deny Georgia's request for extra Medicaid funds",
+   "summary": "Federal officials denied Georgia's request for additional Medicaid money to support its Pathways program, even as new federal rules could open the program to more Georgians starting Jan. 1.",
+   "articles": [
+    {
+     "outlet": "Rough Draft Atlanta",
+     "author": "Ariel Hart | Georgia Recorder",
+     "title": "More Georgians poised to gain Medicaid coverage, but feds deny request for extra funds",
+     "link": "https://roughdraftatlanta.com/2026/12/22/georgia-pathways-medicaid-federal-funding-denied/",
+     "angle": "",
+     "also_in": [
+      "Georgia Recorder"
+     ],
+     "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/georgia-pathways-medicaid-gov-brian-kemp-2026-600x400.webp",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
