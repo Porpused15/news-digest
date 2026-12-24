@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-24",
+ "edition": "saskatoon",
+ "name": "Saskatoon & Northern Saskatchewan",
+ "scanned": 1093,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Logement",
+   "headline": "Des sans-abri luttent pour survivre à la tempête hivernale à Saskatoon",
+   "summary": "Des sans-abri à Saskatoon font face à de graves défis lors des tempêtes hivernales, les refuges étant souvent à pleine capacité et les températures rendant impossible de se réchauffer. Crystal Arcand, qui vit à l'extérieur pour son cinquième hiver, a décrit les conditions.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Laura Gillis",
+     "title": "Unhoused people struggle to survive winter storm in Saskatoon",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/winter-storm-freezing-temperatures-dangerous-for-unhoused-people-in-saskatoon-9.7473934?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/54c0d24f-6de0-48a3-95b9-b91b7723165c,1798072407767/full/max/0/default.jpg?im=Crop%2Crect%3D%28486%2C458%2C1004%2C564%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Une femme de Saskatoon en lutte un an contre Mainstreet Equity à cause de cambriolages",
+   "summary": "Une femme de Saskatoon dit qu'un programme municipal conçu pour réduire la criminalité liée aux propriétés dans le logement locatif aide certains propriétaires, dont Mainstreet Equity, à échapper à leurs responsabilités quant à la sécurité des locataires. Elle a enduré un an de cambriolages nocturnes avant d'agir.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Rory MacLean",
+     "title": "This Saskatoon woman spent a year fighting Mainstreet Equity over nightly break-ins",
+     "link": "https://www.ctvnews.ca/saskatoon/article/this-saskatoon-woman-spent-a-year-fighting-mainstreet-equity-over-nightly-break-ins/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/2ALZO2YCIZF5DPGU6HVGBRAHNA.png?auth=f05435ed6d7a461880deb64b7ad936238c2ccd436e57822c0508b8d0673c4145&smart=true&width=5184&height=2916",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Des scientifiques de l'USask développent des vaccins sans aiguille contre les",
+   "summary": "Des chercheurs du VIDO développent des poudres vaccinales stables à la température qui pourraient être plus faciles et moins coûteuses à transporter, à entreposer et à administrer comme alternative sans aiguille pour les maladies respiratoires.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Globe and Mail",
+     "title": "USask scientists explore needle-free vaccines for respiratory diseases",
+     "link": "https://www.sasktoday.ca/saskatoon-today/saskatoon-news/usask-scientists-explore-needle-free-vaccines-for-respiratory-diseases-13164472",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/usask/accelerating-vaccine-development.jpg;w=960",
+     "image_credit": "Photo courtesy USask"
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  }
+ ]
+}

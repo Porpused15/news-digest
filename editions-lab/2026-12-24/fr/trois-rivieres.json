@@ -1,0 +1,108 @@
+{
+ "format": 4,
+ "date": "2026-12-24",
+ "edition": "trois-rivieres",
+ "name": "Trois-Rivières, Mauricie & Centre-du-Québec",
+ "scanned": 1093,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Prolifération de taxis illégaux à Drummondville",
+   "summary": "Des taxis illégaux se multiplient à Drummondville. Les citoyens sont invités à utiliser de véritables taxis pour leurs raccompagnements durant les Fêtes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Prolifération de taxis illégaux à Drummondville",
+     "link": "https://ici.radio-canada.ca/article/info/2309304/taxis-illegaux-drummondville-centre-du-quebec",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/taxi-central-drummondville-voiture.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Services réduits à l'urgence de Nicolet et Forestville pour le Nouvel An",
+   "summary": "Le service d'urgence de Nicolet réduira ses activités à l'approche des Fêtes et ne traitera que les cas dont la prise en charge ne peut être reportée. À Forestville, les services seront réduits de nuit entre le 29 et le 31 décembre en raison d'un manque d'effectif.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le service d’urgence de Nicolet réduit à l’approche des Fêtes",
+     "link": "https://ici.radio-canada.ca/article/info/2309093/urgence-nicolet-service-reduit-fetes",
+     "angle": "Détails sur la réduction du service d'urgence à Nicolet.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hopital-christ-roi-nicolet-hiver.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Service réduit à l’urgence de Forestville à l’approche du Nouvel An",
+     "link": "https://ici.radio-canada.ca/article/info/2309323/services-reduits-hopital-urgence-forestville",
+     "angle": "Situation à Forestville, avec les dates précises de réduction du service.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/imagerie/16x9/clsc-forestville-cisss-cote-nord-sante.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres",
+    "cote-nord"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "La Maison Carignan de Trois-Rivières menacée par la précarité financière",
+   "summary": "Les équipes de la Maison Carignan, à Trois-Rivières, continuent d'accompagner leurs usagers pendant la période des fêtes sans prendre de vacances. La directrice générale Valérie Piché affirme que, si rien ne change, le centre de lutte contre les dépendances ne pourra pas opérer pendant encore plusieurs années et pourrait fermer au cours des prochaines années.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "De grands besoins à la Maison Carignan",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/toujours-le-matin/segments/rattrapage/2563224/temps-fetes-autrement-a-maison-carignan",
+     "angle": "Entrevue avec la directrice générale Valérie Piché sur le défi de pérennité du centre.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/maison-carignan-manque-financement-therapies.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La Maison Carignan fête Noël, même à bout de souffle",
+     "link": "https://ici.radio-canada.ca/article/info/2309266/maison-carignan-noel-financement-mauricie",
+     "angle": "Reportage sur les activités de Noël du centre et les risques de fermeture.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/maison-carignan-manque-financement-therapies-47021.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  }
+ ]
+}

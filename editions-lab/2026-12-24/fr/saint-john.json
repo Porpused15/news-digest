@@ -1,0 +1,68 @@
+{
+ "format": 4,
+ "date": "2026-12-24",
+ "edition": "saint-john",
+ "name": "Saint John & Southern New Brunswick",
+ "scanned": 1093,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des marées élevées inondent des communautés côtières de New Brunswick et de l'Î.-P.-É.",
+   "summary": "Des marées plus élevées qu'à l'ordinaire ont causé des inondations dans plusieurs communautés côtières de New Brunswick et de l'Prince Edward Island mardi, et on s'attend à un temps plus instable au cours des fêtes de Noël.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Josh Smith",
+     "title": "High tides flood coastal communities in New Brunswick, P.E.I.",
+     "link": "https://www.ctvnews.ca/atlantic/article/high-tides-flood-coastal-communities-in-new-brunswick-pei/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/BTRQ7WAI2NBNVMNIMXKUBFGLPM.png?auth=760e941d2e1a93e45d3ee7c12f36e974118e3a6eb38158cc6387593363f4aa89&smart=true&width=1717&height=966",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saint-john",
+    "moncton"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Saint John : des résistants à deux projets de logement sans but lucratif",
+   "summary": "Deux groupes sans but lucratif veulent convertir des propriétés de la même rue, dans l'ouest de Saint John, en logement avec soutien : Kaleidoscope Social Impact veut convertir un motel, et Rehabitat Inc. veut convertir un ancien hôtel en logement avec soutien, en installation de soins de crise et en logement abordable. Des résidents de l'ouest de la ville s'opposent aux deux projets.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Nipun Tiwari",
+     "title": "Saint John community pushes back against 2 non-profit housing projects",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/saint-john-manawagonish-road-motel-hotel-housing-kaliedoscope-9.7471972?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/c9baef1f-8532-4b30-8a24-3fffb818e26b,1798036481084/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C95%2C2048%2C1152%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saint-john"
+   ]
+  }
+ ]
+}

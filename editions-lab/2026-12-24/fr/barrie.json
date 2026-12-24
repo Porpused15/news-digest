@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-24",
+ "edition": "barrie",
+ "name": "Barrie, Simcoe, Muskoka & Georgian Bay",
+ "scanned": 1093,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Un hôpital impose le port du masque pour protéger les patients vulnérables",
+   "summary": "Le port du masque est désormais obligatoire dans toutes les salles de patients et les zones de traitement du Royal Victoria Regional Health Centre, alors que les infections respiratoires, tant à l'hôpital que dans la communauté, continuent d'augmenter.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Jack Morse",
+     "title": "Hospital says masking rules are there to protect vulnerable patients",
+     "link": "https://www.ctvnews.ca/barrie/article/hospital-says-masking-rules-are-there-to-protect-vulnerable-patients/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/ACC7ZN2UB5CHHNKQSYD4EMARPY.jpg?auth=729633f3ac6f9b751b4e7c166aa836b85d8cac518cd296ab2e71a8bae529b34f&smart=true&width=5867&height=3911",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Grande explosion dans un lot d'entreposage à Innisfil, maisons ébranlées",
+   "summary": "Le maire d'Innisfil dit que des maisons ont été ébranlées lors d'une « très grande explosion » dans un lot d'entreposage. La police dit avoir trouvé un camion pris dans les flammes à son arrivée.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Moosa Imran",
+     "title": "Innisfil mayor says houses shook in ‘very large explosion’ at storage lot",
+     "link": "https://www.ctvnews.ca/barrie/article/innisfil-mayor-says-houses-shook-in-very-large-explosion-at-storage-lot/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DZHPII5BZFE6HEGAOUY7LJMROI.jpeg?auth=c8f02c1845c40973083ef235aa719f34a6d3ab9cdddd0d05e09697c142c22b38&smart=true&width=4032&height=3024",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Une famille d'Orillia opte pour la vie multigénérationnelle pour survivre",
+   "summary": "Une femme d'Orillia dit que sa famille a opté pour la vie multigénérationnelle pour joindre les deux bouts, décrivant une situation où ils vivent d'argent en argent.",
+   "articles": [
+    {
+     "outlet": "BarrieToday",
+     "author": "Gisele Winton Sarvis",
+     "title": "SERIES: Family turns to multi-generational living to survive",
+     "link": "https://www.barrietoday.com/local-news/series-family-turns-to-multi-generational-living-to-survive-13158515",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/health/20261217alicekeith.jpeg;w=960",
+     "image_credit": "Gisele Winton Sarvis/OrilliaMatters"
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  }
+ ]
+}

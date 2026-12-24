@@ -1,0 +1,107 @@
+{
+ "format": 4,
+ "date": "2026-12-24",
+ "edition": "quebec-city",
+ "name": "Québec City & Chaudière-Appalaches",
+ "scanned": 1093,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Autres sujets",
+   "headline": "Six heures d'attente pour un panier de Noël à Québec",
+   "summary": "Une file record s'est formée mercredi matin à Québec pour les 1600 paniers de Noël distribués par La Bouchée Généreuse, près de Fleur de Lys. Environ 600 personnes attendaient, pour une attente d'au moins six heures.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "6h d’attente à Québec pour un panier de Noël",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2563826/aide-alimentaire-six-heures-attente-pour-obtenir-denrees-a-quebec",
+     "angle": "Entrevue avec Marie-Pier Gravel, directrice adjointe de La Bouchée Généreuse, sur les circonstances de la file.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aide-alimentaire-bouchee-genereuse-paniers-dinde-file-4642.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Aide alimentaire : six heures d’attente pour obtenir des denrées à Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2309222/aide-alimentaire-bouche-genereuse-record",
+     "angle": "Confirmation que les 1600 paniers ne seront distribués que dans la journée du 23 décembre.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/aide-alimentaire-bouchee-genereuse-paniers-dinde-file.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Dépossession et misère : la conseillère Lepage sonne l'alarme à Saint-Roch",
+   "summary": "La conseillère municipale Élainie Lepage déclare que le quartier Saint-Roch n'a jamais été confronté à autant de misère humaine. Elle se dit consciente des difficultés liées à l'itinérance en Basse-Ville et qualifie la situation de symptôme d'une crise de société.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Saint-Roch : «Le sentiment de dépossession est énorme»",
+     "link": "https://ici.radio-canada.ca/en-bref/1-10842692/saint-roch-sentiment-depossession-est-enorme",
+     "angle": "Entrevue approfondie sur la situation dans le quartier, avec les propos de la conseillère sur le sentiment de dépossession.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/itinerance-sans-abri-local-centre-ville-saint-roch-eglise.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Saint-Roch n’est pas le problème, mais « le symptôme d’une crise de société »",
+     "link": "https://ici.radio-canada.ca/article/info/2305843/itinerance-saint-roch-elainie-lepage",
+     "angle": "Prise de position de la conseillère Lepage sur l'itinérance en Basse-Ville et la crise de société.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/refuge-nuit-repit-basse-ville-itinerance-quebec.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Inondations possibles à Noël à Saint-Raymond, craint le maire",
+   "summary": "Entre 60 et 110 mm de pluie sont attendus à Saint-Raymond. Le maire Duplain craint des crues majeures et un coût de près d'un demi-million de dollars, tout en admettant que la ville commence à être habituée à ce genre de situation.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Inondations possibles à Noël à Saint-Raymond: «On commence à être habitués», admet le maire",
+     "link": "https://www.journaldequebec.com/2026/12/23/inondations-possibles-a-noel-a-saint-raymond-on-commence-a-etre-habitues-admet-le-maire-duplain",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/Capture_d_e_cran_le_2026_12_23_a_13.33.489f124e99-7a8d-4510-839f-9cb63c80f89a_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=2350&h=1150&width=1440",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "quebec-city"
+   ]
+  }
+ ]
+}

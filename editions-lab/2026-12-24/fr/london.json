@@ -1,0 +1,148 @@
+{
+ "format": 4,
+ "date": "2026-12-24",
+ "edition": "london",
+ "name": "London & Southwestern Ontario",
+ "scanned": 1093,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "Deux policiers de haut rang en Ontario suspendus ou inculpés",
+   "summary": "Un policier de Peterborough a été suspendu avec paye après avoir été arrêté et inculpé par la police de Kawartha Lakes pour une infraction présumée commise hors service. Par ailleurs, un surintendant de police de London fait face à des accusations d'agression sexuelle et de séquestration forcée.",
+   "articles": [
+    {
+     "outlet": "kawarthaNOW",
+     "author": "kawarthaNOW",
+     "title": "Peterborough police officer suspended with pay after being arrested and charged by Kawartha Lakes police",
+     "link": "https://kawarthanow.com/2026/12/23/peterborough-police-officer-suspended-with-pay-after-being-arrested-and-charged-by-kawartha-lakes-police/",
+     "angle": "Détails sur la suspension du policier de Peterborough et les accusations portées par la police de Kawartha Lakes.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Peterborough police officer suspended with pay after charges",
+     "link": "https://www.thepeterboroughexaminer.com/news/crime/peterborough-police-officer-suspended-with-pay-after-charges/article_3f31813d-edee-5919-a131-295a59d86af8.html",
+     "angle": "Reportage supplémentaire sur la suspension du policier de Peterborough.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "London police superintendent facing sex assault, forcible confinement charges",
+     "link": "https://lfpress.com/news/crime-courts/london-police-superintendent-facing-sex-assault-forcible-confinement-charges/",
+     "angle": "Reportage sur le surintendant de police de London qui fait face à des accusations d'agression sexuelle et de séquestration forcée.",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2019/05/lfp20190429dr005-e1556814362413.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "peterborough",
+    "london"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Un homme politique de London relance la poussée pour un pôle de transport",
+   "summary": "Un homme politique de la Ville de London relance la poussée en faveur d'un pôle de transport en commun au centre-ville.",
+   "articles": [
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "London city politician revives push for downtown transit hub",
+     "link": "https://lfpress.com/news/london-city-hall/london-city-politician-revives-push-for-downtown-transit-hub/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/06/Ldn20260210MH0028-copy.LF_.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Santé Canada et la police de London démentent une visite à un commerce de peptides",
+   "summary": "Santé Canada et la police de London ont déclaré qu'ils n'avaient pas visité un commerce de peptides à London, en Ontario.",
+   "articles": [
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "Health Canada, London police said they didn’t visit London peptides store",
+     "link": "https://lfpress.com/news/health-canada-london-police-said-they-didnt-visit-london-peptides-store/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/ldn20261221gr_013.lf_.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "South Huron réaffirme son soutien à un éventuel casino à Grand Bend",
+   "summary": "Le conseil de South Huron a réaffirmé son soutien à un éventuel casino à Grand Bend, en Ontario.",
+   "articles": [
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "South Huron reaffirms support of potential Grand Bend casino",
+     "link": "https://lfpress.com/exeter-lakeshore/south-huron-reaffirms-support-of-potential-grand-bend-casino/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/south-huron-town-hall-cropped-4.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Boler Mountain retardé dans la fabrication de neige par une approbation en attente",
+   "summary": "Boler Mountain attend l'approbation municipale du plan de construction d'une nouvelle station de pompage sur place, qui doublement de la capacité de pompage de l'eau de la station, ce qui ajoute aux défis de la fabrication de neige cette saison, en plus des températures douces.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Andrew Lupton",
+     "title": "Why the snow is slow: Boler Mountain waits on city approval for new pump house",
+     "link": "https://www.cbc.ca/news/canada/london/boler-mountain-9.7470878?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.5805846,1605655840000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1166%2C3024%2C1701%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  }
+ ]
+}

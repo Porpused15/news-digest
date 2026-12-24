@@ -1,0 +1,207 @@
+{
+ "format": 4,
+ "date": "2026-12-24",
+ "edition": "northern-ontario",
+ "name": "Sudbury, North Bay, Timmins & Sault Ste. Marie",
+ "scanned": 1093,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Huit morts en une journée sur les autoroutes du nord de l'Ontario",
+   "summary": "La police provinciale enquête sur trois collisions distinctes sur les autoroutes du nord de l'Ontario qui ont fait huit morts jeudi. Des intervenants en matière de sécurité réclament une meilleure application de la loi concernant les véhicules motorisés commerciaux et de meilleures normes d'entretien hivernal.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sarah Law",
+     "title": "8 deaths in 1 day on northern Ontario highways prompt calls for urgent action",
+     "link": "https://www.cbc.ca/news/canada/thunder-bay/northern-ontario-highway-fatalities-follow-9.7472176?cmp=rss",
+     "angle": "Précise ce que les intervenants en matière de sécurité veulent voir fait différemment cet hiver pour prévenir d'autres décès.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0b84821e-2bc2-4c77-9489-d5172ff20d09,1797972458528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4031%2C2267%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "« Tant de tragédies » : 8 morts sur les routes du Nord en un jour",
+     "link": "https://ici.radio-canada.ca/article/info/2309245/8-morts-routes-nord-ontario-un-seul-jour",
+     "angle": "Reportage en français sur les collisions et les revendications d'une meilleure application de la loi et d'un meilleur entretien hivernal.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/tttt-routes-11-17-accidents-deces.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Une cyberattaque vise le service de taxe foncière de Sault-Sainte-Marie",
+   "summary": "La Ville de Sault-Sainte-Marie a isolé un serveur après qu'une cyberattaque a touché son service de taxe foncière en ligne. Les résidents sont invités à prendre des précautions de sécurité.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Martha Dillman",
+     "title": "City of Sault Ste. Marie isolates server after cyberattack",
+     "link": "https://www.cbc.ca/news/canada/sudbury/ssm-city-cyberattack-9.7472855?cmp=rss",
+     "angle": "Détails sur la réaction de la ville, y compris l'isolement du serveur après l'attaque.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0d4d7b4f-84f7-433f-b904-b42e4bd2e025,1797544627304/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La Ville de Sault-Sainte-Marie visée par une cyberattaque",
+     "link": "https://ici.radio-canada.ca/article/info/2309198/cyberattaque-rancongiciel-donnees-personnelles-sault-sainte-marie",
+     "angle": "Reportage en français, y compris les mesures de sécurité que les résidents sont priés de prendre.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ne-ns-power-cyberattaque-96946.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Flambée des surdoses à North Bay",
+   "summary": "North Bay fait face à une flambée des surdoses. Selon la police, l'approvisionnement en drogues non réglementées pourrait être contaminé.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "North Bay fait face à une flambée des surdoses",
+     "link": "https://ici.radio-canada.ca/article/info/2309227/hausse-surdose-north-bay-ontario",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/personnes-accroupies-rue-crise-drogues-opioides.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le groupe BMI achète deux scieries à l'arrêt dans le Nord de l'Ontario",
+   "summary": "Le groupe BMI a acheté deux scieries d'Interfor à Nairn Centre et à Gogama, à l'arrêt depuis quelque temps en grande partie à cause de la guerre commerciale déclenchée par les États-Unis. L'acquisition s'inscrit dans une vision durable pour la région, selon Radio-Canada.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le groupe BMI achète les scieries à l’arrêt de Nairn Centre et de Gogama",
+     "link": "https://ici.radio-canada.ca/article/info/2309258/groupe-bmi-achat-scieries-nairn-centre-gogama",
+     "angle": "Radio-Canada souligne la portée régionale de l'acquisition et la vision durable qui l'accompagne.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/groupe-bmi-achat-scieries-nairn-gogama.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Darren MacDonald",
+     "title": "Group purchases idled sawmills in Nairn Centre, Gogama",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/group-purchases-idled-sawmills-in-nairn-centre-gogama/",
+     "angle": "CTV News précise que les scieries appartenaient à Interfor et explique le lien avec la guerre commerciale américaine.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/IXF4AJHZ2VEO7J6XDLBEHA57WQ.jpg?auth=47c9271c444a83ece2e9440f93e254f2bd0b3879ec8de4e4504814b9ba5848c6&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Sault-Sainte-Marie regarde vers l'avenir après une année difficile",
+   "summary": "Le maire de Sault-Sainte-Marie Matthew Shoemaker dit que l'économie de la ville se stabilise après que plus de 1000 personnes ont été congédiées à Algoma Steel, mais un déficit hospitalier de 20 millions de dollars demeure une préoccupation majeure pour le nouveau conseil municipal.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Amanda Pride-Beagan",
+     "title": "Sault Ste. Marie looks ahead after challenging year",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/sault-ste-marie-looks-ahead-after-challenging-year/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/JQICN5DOHBEWVFEMYHP3Q5NIQA.jpeg?auth=3aae57b5a8a2db298dc756dfffd03275eed50cf7143ed847383f02989da1b5fb&smart=true&width=3840&height=2160",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Infestation de rats signalée dans un campement de sans-abri à Sudbury",
+   "summary": "Le Grand Sudbury a confirmé avoir reçu des signalements d'une possible infestation de rats au Energy Court, de la part des personnes qui y vivent et des prestataires de services.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Alana Everson",
+     "title": "Rat infestation reported at Sudbury homeless encampment",
+     "link": "https://www.ctvnews.ca/northern-ontario/article/rat-infestation-reported-at-sudbury-homeless-encampment/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/5DMITUS6YVEZHG6IWHGD2ZXNMY.jpg?auth=99d24c54597f154e0208110b6ebb0a6b2beaa16637fbe93d83462ec86cbce47b&smart=true&width=1351&height=760",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des subventions provinciales ciblent les risques de cancer et les incendies de batteries",
+   "summary": "Les services de pompiers municipaux d'Algoma reçoivent des fonds par l'entremise du programme Fire Protection Grant, qui vise à réduire les risques de cancer chez les pompiers et les incendies de batteries. Le Sables-Spanish Rivers Fire Department a également reçu des fonds.",
+   "articles": [
+    {
+     "outlet": "SooToday",
+     "author": "SooToday Staff",
+     "title": "Provincial grants target firefighter cancer risks, battery fires",
+     "link": "https://www.sootoday.com/local-news/provincial-grants-target-firefighter-cancer-risks-battery-fires-13137173",
+     "angle": "Traite du programme provincial de subventions et de son accent sur les risques de cancer et les incendies de batteries partout en Algoma.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sootoday/images/government/20261216rosenbergfireprotectiongrant.jpg;w=960",
+     "image_credit": "Photo supplied by MPP Bill Rosenberg"
+    },
+    {
+     "outlet": "Sudbury Star",
+     "author": "",
+     "title": "Sables-Spanish Rivers Fire Dept. gets funding",
+     "link": "https://www.thesudburystar.com/mid-north/sables-spanish-rivers-fire-dept-gets-funding/",
+     "angle": "Détaille le financement spécifiquement destiné au Sables-Spanish Rivers Fire Department.",
+     "also_in": [],
+     "image": "https://www.thesudburystar.com/wp-content/uploads/sites/12/2026/12/Sables-Spanish-Rivers-Fire-Protection-Grant.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-ontario"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "format": 4,
+ "date": "2026-12-24",
+ "edition": "fredericton",
+ "name": "Fredericton & Western New Brunswick",
+ "scanned": 1093,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "NBEX et Fredericton règlent leur litige de compensation",
+   "summary": "Le New Brunswick Provincial Exhibition a signé une entente avec la City of Fredericton pour mettre fin à un litige de compensation découlant de l'expropriation de son droit de bail sur les terrains d'exposition par la municipalité.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Anna Mandin",
+     "title": "NBEX, Fredericton sign deal on exhibition ground compensation after pivot",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/nbex-fredericton-sign-deal-on-exhibition-ground-compensation-after-pivot/",
+     "angle": "Note le virage qui a précédé le règlement.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/B5U7UZQKOJEVHNSBTO6ARMDBQE.jpeg?auth=8b0bf84c91ae759b9ef925b0f00d1e18bd7ae15034a1fb1cbc6e5db6d054946b&smart=true&width=1261&height=712",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Aidan Cox",
+     "title": "N.B. Ex follows through with deal to settle compensation dispute with Fredericton",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/fredericton-exhibition-city-9.7473251?cmp=rss",
+     "angle": "Détaille l'entente au moyen de la Fredericton Exhibition Ltd.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/7826d3e5-96b8-45ad-9960-9430679af5fe,1778356064383/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1355%2C762%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "fredericton"
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Bilijk First Nation embauche des agents de sécurité supplémentaires pour les fêtes",
+   "summary": "Le Bilijk First Nation a embauché des agents de sécurité supplémentaires pour la saison des fêtes. Le chef Justice Gruben a dit que les nouvelles mesures répondent à une augmentation de la consommation de drogues et à une hausse des overdoses dans la communauté.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Oliver Pearson",
+     "title": "Bilijk First Nation hires extra security for holiday season",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/bilijk-kingsclear-private-security-fentanyl-9.7473549?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/45b359ab-49ee-408e-aa18-76e51ff2f297,1798057679173/full/max/0/default.jpg?im=Crop%2Crect%3D%28316%2C198%2C3683%2C2071%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "fredericton"
+   ]
+  }
+ ]
+}
