@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-24",
+ "edition": "ks",
+ "name": "Kansas",
+ "scanned": 916,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Kansas data breach delays unemployment payments ahead of holidays",
+   "summary": "Kansans are going without unemployment payments as the state's unemployment system recovers from an AI-powered cyberattack that affected public digital systems across the country. Gov. Laura Kelly's office said Monday that claimants' personal data was likely breached, a step beyond the state's initial description of the incident as a system outage.",
+   "articles": [
+    {
+     "outlet": "Kansas Reflector",
+     "author": "Anna Kaminski",
+     "title": "Some Kansans go without unemployment payments ahead of holidays as state recovers from data breach",
+     "link": "https://kansasreflector.com/2026/12/23/some-kansans-go-without-unemployment-payments-ahead-of-holidays-as-state-recovers-from-data-breach/",
+     "angle": "Details the recovery timeline and the governor's acknowledgment that personal data was likely breached.",
+     "also_in": [],
+     "image": "https://kansasreflector.com/wp-content/uploads/2024/11/241122_unempP-01-1024x576.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Kansas judge dismisses lawsuit over Wichita traffic surveillance cameras",
+   "summary": "A Sedgwick County judge dismissed a lawsuit challenging police use of license-plate cameras in Wichita, finding the plaintiff had not convinced the court that the system violates the state constitution.",
+   "articles": [
+    {
+     "outlet": "Kansas Reflector",
+     "author": "Tim Carpenter",
+     "title": "Kansas judge dismisses lawsuit challenging Wichita’s use of traffic surveillance cameras",
+     "link": "https://kansasreflector.com/2026/12/23/kansas-judge-dismisses-lawsuit-challenging-wichitas-use-of-traffic-surveillance-cameras/",
+     "angle": "Covers the judge's ruling and reasoning on the constitutional challenge.",
+     "also_in": [],
+     "image": "https://kansasreflector.com/wp-content/uploads/2026/12/Mason-Grimmett-camera-suit-2-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

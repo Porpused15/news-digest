@@ -1,0 +1,71 @@
+{
+ "format": 4,
+ "date": "2026-12-24",
+ "edition": "wy",
+ "name": "Wyoming",
+ "scanned": 916,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "Wyoming study challenges cougars' role in curbing chronic wasting disease",
+   "summary": "University of Wyoming researchers found that mountain lions have a 34% greater chance of targeting CWD-stricken mule deer, a much weaker preference for diseased animals than earlier studies had suggested. A companion study found that scavengers across multiple species showed an aversion to CWD-infected carcasses, preferring clean meat instead.",
+   "articles": [
+    {
+     "outlet": "WyoFile",
+     "author": "Mike Koshmrl",
+     "title": "Wyoming study muddies notion that cougars can curb chronic wasting disease",
+     "link": "https://wyofile.com/wyoming-study-muddies-notion-that-cougars-can-curb-chronic-wasting-disease/",
+     "angle": "Focuses on mountain lions' preference for diseased mule deer and how it compares to earlier findings.",
+     "also_in": [],
+     "image": "https://wyofile.com/wp-content/uploads/2025/10/Copy-of-IMG_5108-1-1-300x214.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "WyoFile",
+     "author": "Mike Koshmrl",
+     "title": "Do scavengers sense chronic wasting disease? Wyoming study finds they do, preferring CWD-free meat",
+     "link": "https://wyofile.com/do-scavengers-sense-chronic-wasting-disease-wyoming-study-finds-they-do-preferring-cwd-free-meat/",
+     "angle": "Covers the scavenger side of the research, including the cross-species aversion to infected carcasses.",
+     "also_in": [],
+     "image": "https://wyofile.com/wp-content/uploads/UW-Clapp-CWD-scavenger-eagle-300x184.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Wyoming election recount exposes gaps in state law",
+   "summary": "Electronic tabulators misread folded ballots in a Wyoming election, producing three different results from three counts. State law does not allow for additional recounts to resolve the discrepancy.",
+   "articles": [
+    {
+     "outlet": "WyoFile",
+     "author": "CJ Baker",
+     "title": "Three counts yielded three results in one Wyoming election, revealing limits of state law",
+     "link": "https://wyofile.com/three-counts-yielded-three-results-in-one-wyoming-election-revealing-limits-of-state-law/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://wyofile.com/wp-content/uploads/20260818_primaryelection_laramielibrary_053-300x200.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
