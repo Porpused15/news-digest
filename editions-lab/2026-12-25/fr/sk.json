@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-25",
+ "edition": "sk",
+ "name": "Saskatchewan",
+ "scanned": 769,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Moe dit qu'aucune élection anticipée n'est prévue au Saskatchewan",
+   "summary": "Le premier ministre de la Saskatchewan Scott Moe dit qu'aucune élection anticipée n'est prévue, indiquant à Global News que son parti se prépare tôt à rassembler du soutien à travers la province en vue de l'élection de l'automne 2028.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Vanessa Tiberio",
+     "title": "Moe says no early election planned as Sask. Party starts lining up candidates",
+     "link": "https://globalnews.ca/news/12202810/moe-says-no-early-election-planned-as-sask-party-starts-lining-up-candidates/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/STILL1.bmp",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "6 bibliothèques de municipalités rurales fermeront d'ici quelques jours",
+   "summary": "Le réseau de bibliothèques a annoncé la fermeture de six succursales situées dans des municipalités rurales, en raison de contraintes budgétaires. Les fermetures prendront effet d'ici quelques jours.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "6 bibliothèques de municipalités rurales fermeront leurs portes d’ici quelques jours",
+     "link": "https://ici.radio-canada.ca/article/info/2309456/bibliotheque-fermeture-rurale-gronlid",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bibliotheque-yorkton-saskatchewan.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "200 patients profitent de la couverture de Dupixent en Saskatchewan",
+   "summary": "Environ 200 patients ont profité de la couverture du médicament Dupixent, qui traite les affections inflammatoires.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "SaskToday",
+     "title": "200 patients benefit from coverage of Dupixent",
+     "link": "https://www.sasktoday.ca/provincial-news/200-patients-benefit-from-coverage-of-dupixent-13169610",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/health/medication-0225.jpg;w=960",
+     "image_credit": "Photo by Pixabay/Pexels"
+    }
+   ]
+  }
+ ]
+}

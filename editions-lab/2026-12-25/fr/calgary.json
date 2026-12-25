@@ -1,0 +1,127 @@
+{
+ "format": 4,
+ "date": "2026-12-25",
+ "edition": "calgary",
+ "name": "Calgary & Southern Alberta",
+ "scanned": 769,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Avis spécial d'avalanche pour l'arrière-pays des Rocheuses aux Fêtes",
+   "summary": "Avalanche Canada a émis un avis public spécial d'avalanche pour Kananaskis Country, Banff National Park, Jasper National Park et des parties de l'est de la C.-B., y compris Quartz Creek, où un Calgarien de 14 ans est récemment décédé. Des conditions neigeuses dangereuses se forment dans l'arrière-pays, et on s'attend à plus de neige et de vent.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Leo Ernewein",
+     "title": "Special avalanche warning issued for Rockies backcountry over Christmas break",
+     "link": "https://calgary.citynews.ca/2026/12/24/special-avalanche-warning-issued-for-rockies-backcountry-over-christmas-break/",
+     "angle": "Détaille les zones visées par l'avis et l'avalanche mortelle récente à Quartz Creek.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Jodi Hughes",
+     "title": "Dangerous avalanche conditions across the Rockies, more snow and wind coming",
+     "link": "https://www.ctvnews.ca/calgary/article/dangerous-avalanche-conditions-across-the-rockies-more-snow-and-wind-coming/",
+     "angle": "Fait état des conditions actuelles et de la situation de Jasper National Park, relativement achalandée, pendant le congé des Fêtes.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/KRFQBNICUZDIDMXFTMDACVS77A.jpeg?auth=67af0150c0b261ad7cf835a837370be989146b9c1c0041b02747c95dc0e84c9d&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le conseil de Calgary divisé sur l'approche à la croissance rapide",
+   "summary": "La stratégie de croissance de Calgary tente de répartir les investissements entre les quartiers intérieurs déjà établis et les nouveaux développements en périphérie, mais les conseillers sont divisés sur l'approche qui sert le mieux les contribuables.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Emma Marshall",
+     "title": "Outward sprawl or inward focus? Calgary debates the best approach to rapid growth",
+     "link": "https://www.cbc.ca/news/canada/calgary/sprawl-versus-densification-9.7458779?cmp=rss",
+     "angle": "Explore le débat entre l'étalement vers l'extérieur et le resserrement vers le centre dans la stratégie de croissance de la ville.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/34988acf-7ec8-4a08-9d4f-c110703ce2fe,1769479555922/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "‘Got to hit the ground running in January’: Calgary’s interim CAO, top lawyer talks city budget and the allure of municipal law",
+     "link": "https://calgaryherald.com/news/calgary-city-hall/meet-jill-floen-city-of-calgary-interim-cao/",
+     "angle": "S'entretient avec la directrice générale par intérim et la principale avocate de Calgary du budget municipal et du droit municipal.",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/chief-administrative-officer-jill-floen.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Ancien maire de Grande Prairie nommé nouveau DGG de la Ville de Calgary",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Former Grande Prairie mayor named City of Calgary’s new CAO",
+     "link": "https://edmontonjournal.com/news/grande-prairie-bill-given-calgary-cao/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2026/12/20171016kh6496_59806362.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Un incident de cybersécurité à Bow Valley College met les données des étudiants en péril",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Calgary Herald",
+     "author": "",
+     "title": "Bow Valley College cybersecurity incident leaves student data vulnerable",
+     "link": "https://calgaryherald.com/news/bow-valley-college-cybersecurity-incident-leaves-student-data-vulnerable/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://calgaryherald.com/wp-content/uploads/sites/2/2026/12/bow-valley-college-1.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "calgary"
+   ]
+  }
+ ]
+}

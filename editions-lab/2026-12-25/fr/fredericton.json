@@ -1,0 +1,69 @@
+{
+ "format": 4,
+ "date": "2026-12-25",
+ "edition": "fredericton",
+ "name": "Fredericton & Western New Brunswick",
+ "scanned": 769,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Avis de pluie, de vent et d'inondation côtière pour le Réveillon",
+   "summary": "Environment Canada a émis des avis de temps sévère pour le sud du Nouveau-Brunswick, du jeudi soir au vendredi, couvrant la pluie, le vent et les inondations côtières attendus au cours de la période de Noël.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Rain, wind, coastal flooding warnings in effect for Christmas Eve, Christmas",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/holiday-weather-warnings-nb-9.7474684?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f1c60c6b-41b7-41b1-8eb4-6235b5186cfa,1798151442380/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C46%2C487%2C273%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "fredericton",
+    "moncton",
+    "saint-john"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "La banque de couches de Fredericton fermera malgré une demande croissante",
+   "summary": "La fondatrice d'une banque de fournitures pour bébés et de couches à Fredericton a annoncé son intention de fermer l'organisation malgré une forte demande et une série d'incidents préoccupants.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Anna Mandin",
+     "title": "Fredericton diaper bank to close amidst growing demand",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/fredericton-diaper-bank-to-close-amidst-growing-demand/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/7BGQZ2SVJBAE7BBLRRCRLXMSAE.jpeg?auth=f5e50caf91d68456d7119f20480f7823ff569ab1b4966b21c89d81a4f2f9cb41&smart=true&width=5699&height=3206",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "fredericton"
+   ]
+  }
+ ]
+}

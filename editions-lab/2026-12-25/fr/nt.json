@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-25",
+ "edition": "nt",
+ "name": "Northwest Territories",
+ "scanned": 769,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "La NTPC veut faire mieux après la panne de six jours de Aklavik",
+   "summary": "La NWT Power Corporation dit travailler à tirer des leçons de la panne de courant de six jours qu'a connue Aklavik, mais croit avoir répondu « aussi rapidement et efficacement » que possible.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "NTPC ‘wants to do better’ after Aklavik’s six-day outage",
+     "link": "https://cabinradio.ca/328772/news/beaufort-delta/aklavik/ntpc-wants-to-do-better-after-aklaviks-six-day-outage/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "George Wrigley élu maire de Tulita",
+   "summary": "George Wrigley, 31 ans, a été élu maire de Tulita et croit être le plus jeune de la communauté. L'ancien sous-chef de la Tulita Dene Band dit vouloir créer plus d'occasions pour les jeunes.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Claire McFarlane",
+     "title": "George Wrigley has ‘stronger, more united’ vision for Tulita",
+     "link": "https://cabinradio.ca/328604/news/sahtu/tulita/build-a-stronger-more-united-community-george-wrigleys-vision-for-tulita/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

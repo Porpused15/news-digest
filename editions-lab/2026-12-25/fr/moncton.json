@@ -1,0 +1,49 @@
+{
+ "format": 4,
+ "date": "2026-12-25",
+ "edition": "moncton",
+ "name": "Moncton & Eastern/Northern New Brunswick",
+ "scanned": 769,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Avis de pluie, de vent et d'inondation côtière pour le Réveillon",
+   "summary": "Environment Canada a émis des avis de temps sévère pour le sud du Nouveau-Brunswick, du jeudi soir au vendredi, couvrant la pluie, le vent et les inondations côtières attendus au cours de la période de Noël.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Rain, wind, coastal flooding warnings in effect for Christmas Eve, Christmas",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/holiday-weather-warnings-nb-9.7474684?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f1c60c6b-41b7-41b1-8eb4-6235b5186cfa,1798151442380/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C46%2C487%2C273%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "fredericton",
+    "moncton",
+    "saint-john"
+   ]
+  }
+ ]
+}
