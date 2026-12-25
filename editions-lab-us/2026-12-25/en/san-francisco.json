@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-25",
+ "edition": "san-francisco",
+ "name": "San Francisco-Oakland-Fremont, CA",
+ "scanned": 636,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Immigration",
+   "headline": "ICE targets Bay Area delivery drivers through license plate scans",
+   "summary": "Attorneys say ICE's license plate scans are putting people who drive for DoorDash, Uber and Amazon at greater risk. One driver described being loading pizzas into his trunk when approached.",
+   "articles": [
+    {
+     "outlet": "Mission Local",
+     "author": "Clara-Sophia Daly",
+     "title": "DoorDash, Uber, Amazon: ICE’s latest targets are Bay Area delivery drivers",
+     "link": "https://missionlocal.org/2026/12/ice-license-plate-readers-delivery-drivers-bay-area/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/missionlocal.org/wp-content/uploads/2026/12/IMG_8446-scaled.jpg?fit=1024%2C768&ssl=1",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "san-francisco"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Muni fare inspectors play an important role despite rider dislike",
+   "summary": "Muni fare inspectors, often dreaded by riders, play an important role on public transit in San Francisco.",
+   "articles": [
+    {
+     "outlet": "San Francisco Standard",
+     "author": "Garrett Leahy",
+     "title": "Muni’s most feared and loathed workers are pretty nice, actually",
+     "link": "https://sfstandard.com/2026/12/24/muni-fare-inspectors-ride-along/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "san-francisco"
+   ]
+  }
+ ]
+}

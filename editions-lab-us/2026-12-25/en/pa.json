@@ -1,0 +1,54 @@
+{
+ "format": 4,
+ "date": "2026-12-25",
+ "edition": "pa",
+ "name": "Pennsylvania",
+ "scanned": 636,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "Pittsburgh food banks feel pinch from SNAP cuts this holiday season",
+   "summary": "The number of Pittsburghers facing food insecurity over the holidays is higher than in previous years. Separately, Pennsylvania food banks have received revived federal funding after the latest farm bill was signed into law, bringing relief for food banks and the farmers that supply them.",
+   "articles": [
+    {
+     "outlet": "WESA",
+     "author": "Nicole Fallert",
+     "title": "Pittsburghers, food banks feel effects of SNAP cuts this holiday season",
+     "link": "https://www.wesanews.org/politics-government/2026-12-24/pittsburgh-food-bank-hunger-holidays",
+     "angle": "Reports on the increased food insecurity facing Pittsburgh residents over the holidays.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/5af7b9f/2147483647/strip/false/crop/1360x765+0+0/resize/792x446!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2F9e%2F8d082faf498dbbaeb11652345806%2Fd5a4734b-0a99-4e93-b5f1-b173f26c0f77.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Pennsylvania Capital-Star",
+     "author": "Ian Karbal",
+     "title": "Amid holiday demand surge, Pa. food banks get good news with revived federal funding program",
+     "link": "https://penncapital-star.com/food-insecurity/amid-holiday-demand-surge-pa-food-banks-get-good-news-with-revived-federal-funding-program/",
+     "angle": "Covers the revived federal funding program for Pennsylvania food banks following the farm bill signing.",
+     "also_in": [],
+     "image": "https://penncapital-star.com/wp-content/uploads/2025/10/farm-along-the-turnpike-1024x683.jpeg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
