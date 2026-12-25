@@ -1,0 +1,132 @@
+{
+ "format": 4,
+ "date": "2026-12-25",
+ "edition": "toronto",
+ "name": "Greater Toronto Area",
+ "scanned": 769,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Other public interest",
+   "headline": "Food banks report record holiday demand across Ontario",
+   "summary": "Toronto's Daily Bread food bank is seeing record-high demand during the holiday season, according to its CEO. In Hamilton, Mission Services of Hamilton says more people are coming to their door seeking help, while in Barrie, a couple living on a single disability income has only $32 a month left after bills.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Joe Van Wonderen",
+     "title": "Record high holiday food bank demand: Daily Bread CEO",
+     "link": "https://www.ctvnews.ca/toronto/article/record-high-holiday-food-bank-demand-daily-bread-ceo/",
+     "angle": "Reports record demand at Toronto's Daily Bread food bank, citing the CEO.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/4DEB2MW3U5HCXAWGLLDBSJJI3E.jpg?auth=a6843cce9806d31b75ef2dac4da1714650fb9457c95b86d7774fef48c0609d73&smart=true&width=1652&height=929",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Jeffery Tram",
+     "title": "'At some point in everybody's life, we need help:' how food banks help Hamiltonians put food on the table",
+     "link": "https://www.cbc.ca/news/canada/hamilton/hamilton-mission-services-food-insecurity-second-harvest-9.7473773?cmp=rss",
+     "angle": "Hamilton-area perspective, with Jim O'Keefe of Mission Services describing growing need.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1253c1f9-a423-411e-947a-6b565853c0b1,1798062292236/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C704%2C5712%2C3213%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BarrieToday",
+     "author": "Monika Rekola",
+     "title": "‘Christmas dinner is not happening’: Couple left with $32 a month after bills",
+     "link": "https://www.barrietoday.com/local-news/waubaushene-couple-struggles-to-afford-groceries-at-christmas-13169589",
+     "angle": "Profile of a Barrie couple struggling on disability income with only $32 left after bills.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/2026-12-24deanbelleghemtammyfloodmr.jpg;w=960",
+     "image_credit": "Monika Rekola/MidlandToday"
+    }
+   ],
+   "regions": [
+    "toronto",
+    "hamilton-niagara",
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Experts say driverless cars face challenge in Toronto winters",
+   "summary": "As Waymo begins expanding its autonomous vehicle service into Toronto, experts say snowy winter conditions will be a challenge for the technology. The company is experimenting to prepare its self-driving cars for winter weather.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Olivia Piercey",
+     "title": "Will driverless cars work in Toronto winters? Experts say it'll be a challenge",
+     "link": "https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a639fa97-1c49-4ed6-82da-29bab0642467,1797437821330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Work against measles continues in Toronto despite few cases",
+   "summary": "Confirmed measles cases in the city of Toronto remain low, despite a marked rise in cases across the country. Work is nevertheless continuing at Santé publique Toronto.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Malgré peu de cas de rougeole, le travail ne s’arrête pas à Santé publique Toronto",
+     "link": "https://ici.radio-canada.ca/article/info/2309439/toronto-sante-publique-rougeole",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rougeole-6893.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  },
+  {
+   "topic": "Municipal politics",
+   "headline": "Proposed industrial development in Brampton",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Proposed industrial development brampton",
+     "link": "https://www.thepeterboroughexaminer.com/news/proposed-industrial-development-brampton/article_75e53e43-8371-5cab-b1ad-caa14e3cdb31.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "toronto"
+   ]
+  }
+ ]
+}

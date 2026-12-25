@@ -1,0 +1,253 @@
+{
+ "format": 4,
+ "date": "2026-12-25",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 769,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Thousands of Quebec homes lose power on Christmas Eve as windstorm hits",
+   "summary": "Strong winds and heavy rain knocked out electricity for tens of thousands of Hydro-Québec customers across Quebec on Christmas Eve, with CityNews reporting more than 55,000 service interruptions by Thursday morning. Environment Canada issued yellow-level rainfall warnings for parts of the province, including the Quebec City area, the Laurentians and the Mauricie.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Thousands of Quebec families face Christmas Eve power disruptions as windstorm sweeps province",
+     "link": "https://montreal.citynews.ca/2026/12/24/quebec-families-christmas-eve-power-disruptions/",
+     "angle": "Highest outage count reported and quotes from Hydro-Québec.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "More than 40,000 without electricity as strong winds, heavy rain hit Quebec",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-rain-warning-christmas-eve-9.7474301?cmp=rss",
+     "angle": "Details the Environment Canada rainfall warnings issued for affected regions.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f8a21abd-5361-4e93-9b6d-4a9528eaf7f4,1798130116733/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C83%2C3000%2C1687%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Forts vents: plus de 30 000 foyers sans électricité, majoritairement en Montérégie",
+     "link": "https://www.journaldequebec.com/2026/12/24/forts-vents-plus-de-40-000-foyers-sans-electricite",
+     "angle": "French-language report identifying the Montérégie as the hardest-hit area.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/15429_276637880bd0b6-be43-477e-9d0e-639d2c9418b6_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=3700&h=2463&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "Rachel Morgan",
+     "title": "More than 38,000 without power as high winds, heavy rain rip across Quebec",
+     "link": "https://globalnews.ca/news/12206396/quebec-christmas-eve-power-outage/",
+     "angle": "Explains the cause of outages: trees and branches fallen on power lines.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/Montreal-weather-e1798152258715.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Robin Della Corte",
+     "title": "Thousands in Quebec without power on Christmas Eve",
+     "link": "https://www.ctvnews.ca/montreal/article/nearly-50000-quebecers-without-power-on-christmas-eve/",
+     "angle": "General overview of the storm's impact across the province.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QW3TNVSLFRFHND4EXPLZ6T3DDA.JPG?auth=1de3f9a92aa2c269ef7a54b92737d676b03951b3810f51e524589a23864fafc5&smart=true&width=7462&height=4850",
+     "image_credit": "Christinne Muschi"
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Pannes de courant dans plusieurs régions du Québec à la veille de Noël",
+     "link": "https://ici.radio-canada.ca/article/info/2309517/pannes-courant-reveillon-quebec",
+     "angle": "French-language report specifying the Montérégie and Estrie as the main regions affected.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/meteo-noel-hiver-verglas-pluie-verglacante-gel-sapin.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Quebec police watchdog investigates fatal shooting during theft operation",
+   "summary": "Quebec's Independent Investigations Bureau (BEI) is examining the circumstances surrounding the death of a person shot and killed during a Sûreté du Québec operation in Sainte-Sophie-de-Lévrard, in the Centre-du-Québec region, on Thursday morning. The incident occurred during an alleged vehicle theft.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec’s police watchdog to investigate after fatal alleged vehicle theft",
+     "link": "https://www.ctvnews.ca/montreal/article/quebecs-police-watchdog-to-investigate-after-fatal-alleged-vehicle-theft/",
+     "angle": "Most detailed account, naming the municipality, its size and the region.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/GA62RI2NYKFV7GTRYLL33UEWXU.jpg?auth=6f4b751ba29aa215263350eed221c85ff0972b78272f7b18e1819c7d9874480e&smart=true&width=1400&height=932",
+     "image_credit": "Spencer Colby"
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec's police watchdog to investigate after fatal police intervention in alleged vehicle theft",
+     "link": "https://www.cbc.ca/news/canada/quebec/bei-quebec-police-watchdog-surete-du-quebec-9.7474683?cmp=rss",
+     "angle": "Concise summary of the incident and the investigation.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/bb84047a-68e9-4e60-b9f4-8d902371b79a,1798149328501/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1501%2C844%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Le BEI enquête sur le décès d’une personne lors d’une intervention de la SQ",
+     "link": "https://www.journaldequebec.com/2026/12/24/le-bei-enquete-sur-le-deces-dune-personne-lors-dune-intervention-de-la-sq",
+     "angle": "French-language report on the BEI investigation.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/35f8f0f0-c7f7-11ed-af1f-efaa4046cbd6_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1200&h=900&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Electric vehicle charging cable thefts on the rise in Quebec",
+   "summary": "Hydro-Québec has recorded nearly 350 thefts of cables from electric vehicle charging stations in Quebec this year, roughly seven times more cases than in 2026. Copper remains in high demand among resellers.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Vols de câbles de recharge: près de sept fois plus de cas en 2026 au Québec",
+     "link": "https://www.journaldequebec.com/2026/12/24/vols-de-cables-de-recharge-pres-de-sept-fois-plus-de-cas-en-2026-au-quebec",
+     "angle": "Puts the thefts at nearly 350 cases and mentions the increase compared to 2026.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/547062_300447aff023a5-2f23-4093-a506-2aa2bf2441eb_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1536&h=2048&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les bornes de recharge visées par les voleurs de cuivre",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/des-matins-en-or/segments/rattrapage/2564289/planifiez-vos-deplacements-electriques",
+     "angle": "Highlights the role of copper resellers in the phenomenon.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vol-fils-cuivre-generique.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Quebec-made products gain ground at SAQ",
+   "summary": "Quebec-made products are popular at SAQ, where American alcohol has been pulled from shelves, leading to a 14 per cent increase. LS Cream, a company based in Laval, had to adapt to sell its Haitian-inspired liqueur on the local market again.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Hausse de 14%: les produits québécois ont la cote à la SAQ",
+     "link": "https://www.journaldequebec.com/2026/12/24/hausse-de-14-les-produits-quebecois-ont-la-cote-a-la-saq",
+     "angle": "Reports the 14 per cent increase in Quebec-made products at SAQ.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/c328f120_694d_11ea_8718_d3acb20da9b0a4795b9b-e05a-4808-9251-0f673c45f086_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=2027&h=1693&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "How this Quebec liqueur company got around the U.S. alcohol ban and returned to local shelves",
+     "link": "https://www.cbc.ca/player/play/9.7473988?cmp=rss",
+     "angle": "Profile of LS Cream and its workarounds for the removal of American alcohol.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/e56a1685-6207-42cf-b99c-a6f777d201ef,1798117281652/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Quebec auto insurance board warns of fake text message tickets",
+   "summary": "The Société de l'assurance automobile du Québec is warning the public about a wave of fraudulent text messages posing as the agency and demanding payment for alleged Highway Safety Code violations under threat of penalties.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec auto insurance board (SAAQ) warns public about fake text message tickets",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-auto-insurance-board-saaq-warns-public-about-fake-text-message-tickets/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/WYYNXGBC2NFMRM7B5XY4ABVCIQ.JPG?auth=b88f9cf341b005b7ac7f0eab2ed2f53180d047dc1ed685d8b38f00fd4689e6a3&smart=true&width=4476&height=2984",
+     "image_credit": "Christopher Katsarov"
+    }
+   ]
+  },
+  {
+   "topic": "Provincial politics",
+   "headline": "Quebec businesses can use holiday-season extended hours pilot program",
+   "summary": "Businesses in Quebec can take advantage of the government's pilot program allowing them to open every day from 6 a.m. to 9 p.m., except on statutory holidays, during the holiday season.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec businesses able to use the holiday season hours of operation pilot program",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-businesses-able-to-use-the-holiday-season-hours-of-operation-pilot-program/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/SQSRKJPNABASHHDACR4LIGV4IQ.jpg?auth=2368d6caadc4fc34d011f9d3ba1d730f3dc4e042905abe7383db403c266da003&smart=true&width=3732&height=2544",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Quebec holiday shoppers spending more than last year but less than rest of Canada",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Holiday shoppers in Quebec are spending more than in 2025, but less than the rest of Canada",
+     "link": "https://montrealgazette.com/news/christmas-shopping-consumer-spending-quebec/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1224-city-holiday-shopping-8818_306893298.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Labour",
+   "headline": "Strike ends for lawyers at Société québécoise des infrastructures",
+   "summary": "The strike by roughly 20 lawyers and notaries employed by the Société québécoise des infrastructures, which had lasted more than a month, is over after union members unanimously approved a settlement, their union announced Thursday.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Cole Fortner",
+     "title": "Strike ends for Société québécoise des infrastructures lawyers",
+     "link": "https://montreal.citynews.ca/2026/12/24/end-strike-lawyers-societe-quebecoise-des-infrastructures/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "format": 4,
+ "date": "2026-12-25",
+ "edition": "cote-nord",
+ "name": "Côte-Nord",
+ "scanned": 769,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "High tides and freezing rain threaten holidays on the Côte-Nord",
+   "summary": "Civil Security is monitoring the situation closely, particularly in Gaspé and Percé, where high tides could complicate Christmas celebrations. Freezing rain and coastal surges are expected in several areas of the Côte-Nord.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les hautes marées pourraient jouer les trouble-fêtes à Noël",
+     "link": "https://ici.radio-canada.ca/article/info/2309471/deferlements-cotiers-surveillance-prevention",
+     "angle": "Focus on high tides in Gaspé and Percé for Christmas.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/route-132-paysage-gaspesie-petit-cap-gaspe-hiver.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des avertissements météo aux 4 coins de la Côte-Nord",
+     "link": "https://ici.radio-canada.ca/article/info/2309446/meteo-cote-nord-route-138",
+     "angle": "Covers weather warnings across the Côte-Nord, including freezing rain.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/imagerie/16x9/accident-138-sept-iles-maliotenam.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie",
+    "cote-nord"
+   ]
+  }
+ ]
+}
