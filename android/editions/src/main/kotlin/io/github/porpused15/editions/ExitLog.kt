@@ -13,13 +13,42 @@ import java.util.Locale
  * Android 11+). Shown in Settings → About so a disappearing app can be traced without adb.
  * Null below Android 11 or if the system has no records.
  */
+/**
+ * Writes the stack trace of an uncaught exception to a file before the app dies, then hands the
+ * exception on to Android as usual. ApplicationExitInfo records only "crash", not the exception.
+ */
+fun recordCrashes(ctx: Context) {
+    val previous = Thread.getDefaultUncaughtExceptionHandler()
+    if (previous is CrashRecorder) return
+    Thread.setDefaultUncaughtExceptionHandler(CrashRecorder(java.io.File(ctx.filesDir, CRASH_FILE), previous))
+}
+
+private const val CRASH_FILE = "last-crash.txt"
+
+private class CrashRecorder(val file: java.io.File, val previous: Thread.UncaughtExceptionHandler?) :
+    Thread.UncaughtExceptionHandler {
+    override fun uncaughtException(t: Thread, e: Throwable) {
+        runCatching {
+            val time = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.CANADA).format(Date())
+            file.writeText("$time  thread ${t.name}\n" + e.stackTraceToString().take(12_000))
+        }
+        previous?.uncaughtException(t, e)
+    }
+}
+
+/** The last recorded crash's stack trace, if any. */
+fun lastCrash(ctx: Context): String? =
+    runCatching { java.io.File(ctx.filesDir, CRASH_FILE).takeIf { it.exists() }?.readText() }.getOrNull()
+
 fun recentExits(ctx: Context, count: Int = 5): String? {
     if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) return null
     val am = ctx.getSystemService(ActivityManager::class.java) ?: return null
     val exits = runCatching { am.getHistoricalProcessExitReasons(null, 0, count) }.getOrNull()
-    if (exits.isNullOrEmpty()) return null
+    if (exits.isNullOrEmpty()) return lastCrash(ctx)
     val time = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.CANADA)
+    val crash = lastCrash(ctx)
     return buildString {
+        if (crash != null) append("Last crash:\n").append(crash).append("\n\n")
         append("${Build.MANUFACTURER} ${Build.MODEL}, Android ${Build.VERSION.RELEASE}\n")
         exits.forEach { e ->
             append("\n${time.format(Date(e.timestamp))}  ${reasonName(e.reason)}")

@@ -34,6 +34,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        recordCrashes(applicationContext)
         Net.init(this)
         MorningCheck.arm(this)
 
