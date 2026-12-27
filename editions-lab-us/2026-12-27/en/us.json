@@ -1,0 +1,568 @@
+{
+ "format": 4,
+ "date": "2026-12-27",
+ "edition": "us",
+ "name": "United States",
+ "scanned": 381,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Transit & transportation",
+   "headline": "Winter storm disrupts holiday travel with cancellations and power outages",
+   "summary": "A cross-country winter storm buried the Seattle area in snow, spawned a tornado in Texas, caused hundreds of crashes in Minnesota, and brought flooding and power outages to the Northeast. More than 300 Christmas flights were canceled as of Saturday afternoon, and disruptions continue into the holiday weekend.",
+   "articles": [
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide",
+     "link": "https://kesq.com/cnn-weather-environment/2026/12/26/winter-storm-wallops-the-northeast-wiping-out-power-and-stranding-holiday-travelers-nationwide/",
+     "angle": "English-language account with the latest cancellation count and crash details from multiple states.",
+     "also_in": [],
+     "image": "https://kesq.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXkyMjhzaWEwMDBsM2I2dGc2cWQ0enN6-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTF0aGs1ZzAwOXUyOXA5YTNycjJvam8-scaled.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Tormenta invernal altera los planes de Navidad en EE.UU. con inundaciones y vuelos cancelados",
+     "link": "https://kesq.com/kunamundo/noticias-cnn/cnn-spanish/2026/12/26/el-noreste-de-ee-uu-se-prepara-para-inundaciones-producto-de-una-potente-tormenta-mientras-se-cancelan-cientos-de-vuelos/",
+     "angle": "Spanish-language version of the same CNN report.",
+     "also_in": [],
+     "image": "https://kesq.b-cdn.net/2025/04/Telemundo-15_Palm-Springs_.png",
+     "image_credit": ""
+    },
+    {
+     "outlet": "OPB",
+     "author": "The Associated Press",
+     "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+     "link": "https://www.opb.org/article/2026/12/26/winter-storms-continue-to-disrupt-holiday-travel/",
+     "angle": "AP coverage focusing on how disruptions are expected to continue through the long weekend.",
+     "also_in": [],
+     "image": "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/IJCYVTGTBRJYZBI2ABC3AEVUTE.png?auth=3d5ac7ea422496423f09cd2089f74653f93a87102208b7b593059753fc91150a&smart=true&width=8276&height=5517",
+     "image_credit": "Yuki Iwamura"
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "US storm continues to disrupt holiday travel",
+     "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "angle": "BBC report on the Northeast being hardest hit on Christmas and ongoing delays into Saturday.",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "Lawmakers raise alarm as Trump weighs military intervention in Cuba",
+   "summary": "Lawmakers are sounding the alarm over escalating threats from the Trump administration to launch a military intervention against Cuba, which cut off the island's fuel supply earlier this year. Michigan Sen.-elect Abdul El-Sayed (D) called the rising tensions a diversion from domestic cost-of-living concerns.",
+   "articles": [
+    {
+     "outlet": "The Hill",
+     "author": "Sarah Davis",
+     "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
+     "link": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
+     "angle": "Sunday shows preview covering what lawmakers are saying about the Cuba situation and other leadership changes.",
+     "also_in": [],
+     "image": "https://thehill.com/wp-content/uploads/sites/2/2026/09/CubaTensions_Beitsch_AP_JuliaDemareeNikhinson.jpg?w=900",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Hill",
+     "author": "Sarah Davis",
+     "title": "El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues",
+     "link": "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/",
+     "angle": "El-Sayed's specific critique of the administration using Cuba as a distraction from affordability issues.",
+     "also_in": [],
+     "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/elsayedabdul_110926gn02_w.jpg?w=900",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "End of an era as House GOP leadership changes after midterms",
+   "summary": "The 119th Congress ended with Speaker Mike Johnson and Majority Leader Steve Scalise losing their top positions after a Democratic landslide in the midterm elections. The outgoing Congress also saw the retirements of Rep. Nancy Pelosi and Sen. Mitch McConnell and passed a unanimous chips export bill.",
+   "articles": [
+    {
+     "outlet": "The Hill",
+     "author": "Emily Brooks",
+     "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
+     "link": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
+     "angle": "Focus on Johnson and Scalise's departure and the end of their particular partnership in House GOP leadership.",
+     "also_in": [],
+     "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/JohnsonScalise_Brooks_illo_SamanthaWong_GregNash.jpg?w=900",
+     "image_credit": ""
+    },
+    {
+     "outlet": "NPR",
+     "author": "Scott Simon",
+     "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+     "angle": "Broader week-in-politics wrap-up covering the chips export bill and the retirements of Pelosi and McConnell.",
+     "also_in": [],
+     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088738",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The New York Times",
+     "author": "Michael Gold",
+     "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+     "link": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+     "angle": "Account of how Democrats and rogue Republicans used a record number of floor votes to force legislation the GOP tried to avoid.",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00dc-petitions-zkbg/00dc-petitions-zkbg-mediumSquareAt3X.jpg",
+     "image_credit": "Alex Kent/The New York Times"
+    }
+   ]
+  },
+  {
+   "topic": "Immigration",
+   "headline": "Incoming Democratic Congress raises hopes for bipartisan immigration package",
+   "summary": "A bipartisan pair of House members plan to reintroduce their comprehensive immigration package in the new Congress next month. While Democratic majorities make passage more likely, the measure faces a difficult path while President Trump is in office.",
+   "articles": [
+    {
+     "outlet": "North Dakota Monitor",
+     "author": "Ariana Figueroa",
+     "title": "Incoming Democratic Congress raises hopes for bipartisan immigration package",
+     "link": "https://northdakotamonitor.com/2026/12/26/repub/incoming-democratic-congress-raises-hopes-for-bipartisan-immigration-package/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://northdakotamonitor.com/wp-content/uploads/2026/12/borderwall-2048x1202_0-1024x601.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Immigration",
+   "headline": "November set a new monthly high for ICE deportation flights",
+   "summary": "ICE conducted more than 320 deportation flights to 42 countries in November, according to the group's ICE Flight Monitor, the highest monthly total on record. More than 1,100 flights departed from 51 U.S. cities that month.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Alisa Reznick",
+     "title": "November data shows new monthly high for ICE deportation flights",
+     "link": "https://www.kjzz.org/fronteras-desk/2026-12-26/november-data-shows-new-monthly-high-for-ice-deportation-flights",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/9dcfeda/2147483647/strip/false/crop/2048x1365+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F9e%2Fa0%2F9197afe04ad7b9d7ce55637e1cbb%2Fdeportation-flight-20250203.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Farmers squeezed by tariffs and rising costs want Congress to rein in Trump",
+   "summary": "President Trump's tariffs and war with Iran have pushed up inflation as well as fertilizer and diesel prices. Many farmers want the new Congress to rein in some of Trump's authority on farm policy.",
+   "articles": [
+    {
+     "outlet": "NPR",
+     "author": "Kirk Siegler",
+     "title": "Squeezed by tariffs and rising costs, farmers want Congress to rein in Trump",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6065502/squeezed-by-tariffs-and-rising-costs-farmers-want-congress-to-rein-in-trump",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065502",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Trump officials advance effort to disempower inspectors general",
+   "summary": "The Trump administration is accused of meddling in an election for leadership of a body that oversees inspectors general, who are charged with rooting out internal fraud and waste.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Luke Broadwater",
+     "title": "Trump Officials Advance Effort to Disempower Inspectors General",
+     "link": "https://www.nytimes.com/2026/12/27/us/politics/inspectors-general-trump-mason.html",
+     "angle": "",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/26/us/26DC-IGs/26DC-IGs-mediumSquareAt3X.jpg",
+     "image_credit": "Department of Veterans Affairs, Farm Credit Administration"
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Trump's Epstein veto signals broader fight over executive power",
+   "summary": "President Trump claimed broad authority to withhold records related to Epstein, a position that could be tested as Democrats plan investigations of the executive branch.",
+   "articles": [
+    {
+     "outlet": "The Washington Post",
+     "author": "Jacob Bogage",
+     "title": "Trump’s Epstein veto signals broader fight over executive power",
+     "link": "https://www.washingtonpost.com/national-security/2026/12/27/new-epstein-files-law-could-turn-into-test-executive-privilege/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Foreign affairs & defense",
+   "headline": "Pentagon struggles to pay for recruiting boom amid Iran war costs",
+   "summary": "Defense Secretary Hegseth touted a recruiting boom, but the cost of the Iran war and renewed interest in joining the military have taxed the Pentagon's budget and fueled Democrats' accusations of mismanagement.",
+   "articles": [
+    {
+     "outlet": "The Washington Post",
+     "author": "Noah Robertson",
+     "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
+     "link": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "DOJ asks for new judge in lawsuit over Trump's D.C. projects",
+   "summary": "The Justice Department asked that a new judge take over a case determining whether construction plans from President Trump at several Washington, D.C., locations are approved before Democrats take over a majority in Congress. The request seeks to steer the case away from U.S. District Judge Ana Reyes, who has previously clashed with Justice Department lawyers.",
+   "articles": [
+    {
+     "outlet": "NBC News",
+     "author": "Kyla Guilfoil",
+     "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+     "link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+     "angle": "NBC News framing emphasizing the timing question around Democrats taking Congress.",
+     "also_in": [],
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251211-Lincoln-Memorial-Promenade-rendering-vsb-2151-033e99.jpg",
+     "image_credit": "National Capital Planning Commission"
+    },
+    {
+     "outlet": "The Washington Post",
+     "author": "Pranshu Verma, Dan Diamond",
+     "title": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
+     "link": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
+     "angle": "Washington Post detail on Judge Reyes's prior clashes with Justice Department lawyers.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "States scramble to protect hemp industry after federal ban takes effect",
+   "summary": "A federal ban on most intoxicating hemp products went into effect Dec. 11, setting off confusion as several states look to keep the multibillion-dollar industry afloat. Many retailers have pulled hemp seltzers, gummies, and oils from their shelves.",
+   "articles": [
+    {
+     "outlet": "Kansas Reflector",
+     "author": "Kevin Hardy",
+     "title": "Confusion reigns as some states try to protect hemp following federal ban",
+     "link": "https://kansasreflector.com/2026/12/26/repub/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/",
+     "angle": "",
+     "also_in": [
+      "Nebraska Examiner"
+     ],
+     "image": "https://kansasreflector.com/wp-content/uploads/2026/12/IMG_7612-1024x758-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Public safety",
+   "headline": "Emergency managers seek more state funding as federal disaster support wanes",
+   "summary": "As the Trump administration pulls back federal support for disaster response, emergency managers are pushing for more state funding to keep their agencies and recovery programs afloat. Marc Pappas, director of the Rhode Island Emergency Management Agency, said these conversations are happening across the country.",
+   "articles": [
+    {
+     "outlet": "Iowa Capital Dispatch",
+     "author": "Alex Brown",
+     "title": "As federal disaster support wanes, emergency managers seek more state money",
+     "link": "https://iowacapitaldispatch.com/2026/12/26/repub/as-federal-disaster-support-wanes-emergency-managers-seek-more-state-money/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://iowacapitaldispatch.com/wp-content/uploads/2026/12/gettyimages-1219555003-1024x6831797941291-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Vance navigates the vice presidency ahead of 2028",
+   "summary": "Vice President JD Vance is finding some space to differentiate from Trump heading into the 2028 presidential race, according to reporting on his position after the midterms.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "Danielle Kurtzleben",
+     "title": "Ahead of 2028, Vance navigates the VP trap",
+     "link": "https://www.mprnews.org/story/2026/12/26/npr-ahead-of-2028-vance-navigates-the-vp-trap",
+     "angle": "MPR News profile of how Vance is managing the constraints of the vice presidency.",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/600/quality/100/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "NPR",
+     "author": "Danielle Kurtzleben",
+     "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+     "angle": "NPR report on Vance showing signs of independence from Trump post-midterms.",
+     "also_in": [],
+     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081328",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Small-government Republicans push back as Vance makes populist turn",
+   "summary": "Old-school, small-government Republicans who were marginalized during the Trump era are hoping to wrest back influence before the 2028 presidential election as Vice President Vance makes a populist push on economic policy.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Bayliss Wagner",
+     "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+     "link": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+     "angle": "",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26pol-gop-econ-01-gwcq/26pol-gop-econ-01-gwcq-mediumSquareAt3X.jpg",
+     "image_credit": "Alex Kent/The New York Times"
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Outgoing Speaker Johnson elevated a Christian worldview in his role",
+   "summary": "Outgoing Republican Speaker Mike Johnson, an evangelical Christian, used his post to advance a worldview that some call Christian nationalism.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Annie Karni",
+     "title": "How Mike Johnson Elevated a Christian Worldview",
+     "link": "https://www.nytimes.com/2026/12/27/us/politics/how-mike-johnson-elevated-a-christian-worldview.html",
+     "angle": "",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/00dc-Johnson-Christianity-vbpl/00dc-Johnson-Christianity-vbpl-mediumSquareAt3X.jpg",
+     "image_credit": "Alex Kent for The New York Times"
+    }
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "Trump administration appeals ruling on Medicaid work requirements for frail patients",
+   "summary": "The Trump administration appealed a federal judge's decision that struck down requirements compelling some of the sickest Medicaid patients to prove they were too medically frail to meet work requirements.",
+   "articles": [
+    {
+     "outlet": "Maryland Matters",
+     "author": "Shalina Chatlani",
+     "title": "Administration goes to court to restore work rule for ‘medically frail’ on Medicaid",
+     "link": "https://marylandmatters.org/2026/12/26/repub/administration-goes-to-court-to-restore-work-rule-for-medically-frail-on-medicaid/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://marylandmatters.org/wp-content/uploads/2026/12/img_4953-scaled-1-1024x6831795446298-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Democrat vows scrutiny of Trump's National Park Service reshuffle",
+   "summary": "A key House Democrat vowed Congress would review the Trump administration's plans to close several offices across Interior Department agencies, a proposal environmental groups are broadly opposing.",
+   "articles": [
+    {
+     "outlet": "Maryland Matters",
+     "author": "Jacob Fischler",
+     "title": "Trump reshuffle of National Park Service draws promise of Dem scrutiny",
+     "link": "https://marylandmatters.org/2026/12/26/repub/trump-reshuffle-of-national-park-service-draws-promise-of-dem-scrutiny/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://marylandmatters.org/wp-content/uploads/2026/12/yellowstone2026-1024x683.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "President now picks head of Copyright Office, raising politicization concerns",
+   "summary": "The president is now in charge of selecting the head of the Copyright Office. Some copyright insiders worry the change might politicize the usually even-handed office amid ongoing legal questions about copyright and AI.",
+   "articles": [
+    {
+     "outlet": "NPR",
+     "author": "Andrew Limbong",
+     "title": "The president is now in charge of picking the head of the Copyright Office",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4245x2830+0+0/resize/4245x2830!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fef%2F04abe640484e9e5e2af1eeb2a7ee%2Fap24318749787861.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Kratom lobbyists win influence over statehouses and the White House",
+   "summary": "Kratom lobbyists are gaining influence as state legislatures consider regulation of the plant-derived substance. American Kratom Association lobbyist Mac Haddow said legislators have pulled out their phones to Google kratom just before voting on bills.",
+   "articles": [
+    {
+     "outlet": "Arkansas Advocate",
+     "author": "Claire Cleary, OpenSecrets",
+     "title": "How kratom lobbyists are winning over statehouses – and the White House",
+     "link": "https://arkansasadvocate.com/2026/12/26/how-kratom-lobbyists-are-winning-over-statehouses-and-the-white-house/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://arkansasadvocate.com/wp-content/uploads/2026/10/IMG_1068-1024x813.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "America's death penalty faces a new reckoning in the states",
+   "summary": "Fifty years after the Supreme Court cleared the way for executions to resume, states are seeing new developments including a woman who survived an execution attempt in Tennessee, Florida executing an 80-year-old prisoner, and federal consideration of broadcasting a death.",
+   "articles": [
+    {
+     "outlet": "Washington State Standard",
+     "author": "Amanda Watford",
+     "title": "America’s death penalty faces a new reckoning in the states",
+     "link": "https://washingtonstatestandard.com/2026/12/26/repub/americas-death-penalty-faces-a-new-reckoning-in-the-states/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://washingtonstatestandard.com/wp-content/uploads/2026/12/execution-table1-700x465-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Poll: 40% of Americans prefer presidential candidate who doesn't use AI",
+   "summary": "A Politico poll found that 40 percent of respondents would prefer a 2028 presidential candidate who has never used artificial intelligence, compared to someone who regularly uses the technology.",
+   "articles": [
+    {
+     "outlet": "The Hill",
+     "author": "Suryatapa Chakraborty",
+     "title": "40 percent of Americans would prefer a presidential candidate who doesn't use AI: Poll",
+     "link": "https://thehill.com/blogs/ballot-box/polls/6302781-americans-prefer-non-ai-presidential-candidates/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thehill.com/wp-content/uploads/sites/2/2023/11/QUIZ-AI_112923_AP_Michael-Dwyer_AP.jpg?w=900",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "School screen time laws shift focus from duration to content type",
+   "summary": "After several states passed new laws this year restricting how long students can look at screens in school, the focus is expected to shift in future statehouses toward what kind of content students are viewing.",
+   "articles": [
+    {
+     "outlet": "Oklahoma Voice",
+     "author": "Robbie Sequeira",
+     "title": "School screen time laws are evolving from ‘how much?’ to ‘what kind of content?’",
+     "link": "https://oklahomavoice.com/2026/12/26/repub/school-screen-time-laws-are-evolving-from-how-much-to-what-kind-of-content/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://oklahomavoice.com/wp-content/uploads/2026/12/PB136573-2048x1536-1-1-1024x768-1.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "ROTOR Act would temporarily change rules for airport landing fee collection",
+   "summary": "The ROTOR Act would temporarily alter how airports collect landing fees using data from safety-required technology. Many pilot organizations say they are not opposed to landing fees but object to how the safety data is being used to collect them.",
+   "articles": [
+    {
+     "outlet": "KJZZ",
+     "author": "Connor Greenwall",
+     "title": "ROTOR Act would temporarily change rules for landing fee collection",
+     "link": "https://www.kjzz.org/politics/2026-12-26/rotor-act-would-temporarily-change-rules-for-landing-fee-collection",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/6a75bdc/2147483647/strip/false/crop/4032x3024+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F88%2F8e%2F8eca926f48bf9610978f254d6d07%2Fimg-1866.JPG",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "At least 14 people charged for allegedly testing election security with fraud",
+   "summary": "At least 14 people who claimed to be testing election security have been charged with crimes since 2020 for allegedly committing voter fraud.",
+   "articles": [
+    {
+     "outlet": "WESA",
+     "author": "Carter Walker | Votebeat",
+     "title": "Some voters are allegedly committing voter fraud to test the system",
+     "link": "https://www.wesanews.org/politics-government/2026-12-26/pa-voter-fraud-testing-election-security-charges",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims4/default/c84c6da/2147483647/strip/false/crop/3000x2000+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Ff9%2F77%2F3c48c80b479bb7672e55a7014ab5%2Fimage.jpeg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Federal X-Labs program may shape the future of U.S. science",
+   "summary": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome it as an alternative to the status quo, despite the administration's record.",
+   "articles": [
+    {
+     "outlet": "The New York Times",
+     "author": "Eric Boodman and Adam Sella",
+     "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+     "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+     "angle": "",
+     "also_in": [],
+     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg",
+     "image_credit": "Sophie Park for The New York Times"
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "'Love thy neighbor' becomes political rallying cry at immigration rally",
+   "summary": "The phrase \"Love thy neighbor ~ Jesus\" appeared on a protest sign at a rally against federal immigration enforcement in Minneapolis in January 2026. MPR News examines how the biblical message became a political rallying cry.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "Jack Jenkins",
+     "title": "How 'love thy neighbor' became a political rallying cry",
+     "link": "https://www.mprnews.org/story/2026/12/26/npr-how-love-thy-neighbor-became-a-political-rallying-cry",
+     "angle": "",
+     "also_in": [],
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/600/quality/100/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F04%2F744254944f35af29179ea3a5e3a7%2Fap26023858892576.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Federal politics",
+   "headline": "Carville says Rubio has 'more skill' than he thought",
+   "summary": "Democratic strategist James Carville praised Secretary of State Marco Rubio on the \"Politics War Room\" podcast, saying Rubio has \"a little more skill\" than he predicted. Carville also weighed in on who the Republican presidential nominee in 2028 could be.",
+   "articles": [
+    {
+     "outlet": "The Hill",
+     "author": "Suryatapa Chakraborty",
+     "title": "Carville says Rubio has 'more skill' than he thought",
+     "link": "https://thehill.com/homenews/campaign/6302754-carville-praises-rubio-skill/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://thehill.com/wp-content/uploads/sites/2/2026/01/AP18141477963624-e1768493180494.jpg?w=900",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

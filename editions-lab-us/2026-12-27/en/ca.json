@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-27",
+ "edition": "ca",
+ "name": "California",
+ "scanned": 381,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Gun rights groups sue to challenge California short-barreled rifle ban",
+   "summary": "A lawsuit filed in federal court seeks to overturn California's ban on short-barreled rifles, arguing that recent Supreme Court rulings show the ban is unconstitutional. Gun control groups say the weapons are dangerous because they are powerful and easily concealed.",
+   "articles": [
+    {
+     "outlet": "Los Angeles Times",
+     "author": "Kevin Rector",
+     "title": "Gun rights groups file lawsuit challenging California ban on short-barreled rifles",
+     "link": "https://www.latimes.com/california/story/2026-12-26/california-short-barreled-rifles-ban-lawsuit-challenge",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "California bill would lower legal drinking and driving limit",
+   "summary": "Sen. Caroline Menjivar wants to lower California's legal blood-alcohol limit from 0.08% to 0.05%, citing DUI fatalities in her Valley district.",
+   "articles": [
+    {
+     "outlet": "Los Angeles Times",
+     "author": "Nicole Nixon, Andrew J. Campa",
+     "title": "Should California lower the drinking and driving limit? A new bill aims to reduce DUIs",
+     "link": "https://www.latimes.com/politics/story/2026-12-26/should-california-lower-drinking-driving-limit",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ca-times.brightspotcdn.com/dims4/default/c527ec0/2147483647/strip/false/crop/6000x4000+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F3f%2F70%2F82a289e64982bef1322763fb0711%2F1565312-me-lapd-traffic-stops-7-gmf.jpg",
+     "image_credit": "Gina Ferazzi / Los Angeles Times"
+    }
+   ]
+  }
+ ]
+}
