@@ -1,0 +1,47 @@
+{
+ "format": 4,
+ "date": "2026-12-27",
+ "edition": "vancouver",
+ "name": "Metro Vancouver, Fraser Valley & Sea-to-Sky",
+ "scanned": 452,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Un sergent de police de Vancouver reçoit une implant cérébral",
+   "summary": "LeSergent Lee Marten de la police de Vancouver est devenu l'un des premiers patients canadiens atteints d'ELA à recevoir un implant cérébral Neuralink mis au point par la société de Elon Musk. Il est la 26e personne au monde à recevoir cet implant, qui est mis à l'essai chez des personnes incapables de bouger à cause de l'ELA.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lyndsay Duncombe",
+     "title": "Vancouver 'RoboCop' is one of 1st Canadian ALS patients to receive Elon Musk's Neuralink brain implant",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-neuralink-patient-als-vpd-sergeant-9.7253579?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5ab47509-2325-4661-b1df-54be3d2bfe31,1783025539905/full/max/0/default.jpg?im=Crop%2Crect%3D%28178%2C314%2C5533%2C3112%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  }
+ ]
+}

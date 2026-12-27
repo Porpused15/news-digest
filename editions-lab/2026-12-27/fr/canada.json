@@ -1,0 +1,467 @@
+{
+ "format": 4,
+ "date": "2026-12-27",
+ "edition": "canada",
+ "name": "Canada",
+ "scanned": 452,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Rogers : des données de clients pourraient avoir été accédées",
+   "summary": "Rogers affirme qu'un tiers a eu un accès non autorisé à un système interne utilisé par des employés qui servent des clients en Ontario, au Nouveau-Brunswick et à Terre-Neuve-et-Labrador. L'entreprise dit que l'incident pourrait toucher certains de ses clients en matière d'internet et de télévision.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Rachel Morgan",
+     "title": "Rogers says customer data may have been accessed in cyberattack",
+     "link": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/",
+     "angle": "Nomme les provinces touchées et le système interne en cause.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/b12a979a8f5c72254b32186d4f31cac1862625289673597e2b9b9de6a1b97424.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Rogers warns New Brunswick, Ontario and N.L. customers of data breach in cybersecurity incident",
+     "link": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997?cmp=rss",
+     "angle": "Présente la violation comme un incident de cybersécurité touchant des clients en internet et en télévision.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1eb7a96e-443e-4db9-b38e-b50b2b520db2,1798295266176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "What to know after Rogers reports recent cybersecurity incident",
+     "link": "https://www.ctvnews.ca/canada/article/what-to-know-after-rogers-reports-recent-cybersecurity-incident/",
+     "angle": "Explique ce que les clients doivent savoir après l'incident.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/7656QGWOQELJ4HY7NRKQNLJ45I.jpg?auth=ef175ba118e5f3d382e9e90d0d7e949d70a98d7da0f6cb26c36e31e7f9afa70e&smart=true&width=1400&height=933",
+     "image_credit": "Tijana Martin"
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
+     "link": "https://ottawa.citynews.ca/2026/12/26/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/",
+     "angle": "Reportage direct sur l'incident et l'accès possible aux données.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "OrilliaMatters",
+     "author": "Eli Ridder, The Canadian Press",
+     "title": "Rogers reports cyber security breach; customer data may have been accessed",
+     "link": "https://www.orilliamatters.com/local-news/rogers-reports-cyber-security-breach-customer-data-may-have-been-accessed-13172502",
+     "angle": "Angle régional sur la violation.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/96b35ff79b663c23f5a6cc790feb61d41e2b03531eadc71300a8c40930903a1b.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Rogers reports cyber security incident, warns customer data may have been accessed (Canada)",
+     "link": "https://www.castanet.net/news/Canada/642250/Rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed",
+     "angle": "Combine le détail provincial avec l'impact plus large sur les clients.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Le courant revient partout au Canada atlantique après les tempêtes",
+   "summary": "Les tempêtes du jour de Noël ont coupé le courant à plus de 70 000 clients dans les quatre provinces atlantiques. L'électricité a depuis été rétablie pour la plupart des clients, même si des milliers de foyers étaient encore sans courant.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Rachel Morgan",
+     "title": "Cleanup continues nationwide following Christmas Day storms",
+     "link": "https://globalnews.ca/news/12207228/atlantic-canada-chrirtmas-storms-power-returns/",
+     "angle": "Traite des efforts de nettoyage à l'échelle nationale, pas seulement dans les provinces atlantiques.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/BC-storm-e1798316347630.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Eli Ridder",
+     "title": "Power slowly returning in Atlantic Canada after Christmas Day storms",
+     "link": "https://www.theglobeandmail.com/canada/article-power-slowly-returning-atlantic-canada-christmas-day-storms/",
+     "angle": "Rapporte le rythme du rétablissement du courant au Canada atlantique.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/RKSQW7E2ARD3HG5C2MS2X24POE.jpg?auth=6d5ca08edc90665807c1377cbdf0c712025b33b3120fd522aef8ba316b85f851&smart=true&width=2048&height=1536",
+     "image_credit": "Facebook, NB Power"
+    },
+    {
+     "outlet": "CTV News",
+     "author": "CTVNewsAtlantic.ca Staff, Daniel J. Rowe",
+     "title": "Thousands of Maritimers still without power after Christmas wind storm",
+     "link": "https://www.ctvnews.ca/atlantic/article/thousands-of-maritimers-still-without-power-after-christmas-wind-storm/",
+     "angle": "Se penche sur des milliers d'Acadiens qui sont encore sans électricité.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/3MTW4V4X65HNPIJKCTJZF5D5IE.jpeg?auth=7c02e2670add1e977393aee0fc41ed60644a2c5d3d062ede4b4b4872f075d004&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Winnipeg Free Press",
+     "author": "The Canadian Press",
+     "title": "Power restored for most Atlantic Canadians after holiday storm",
+     "link": "https://www.winnipegfreepress.com/uncategorized/2026/12/27/power-restored-for-most-atlantic-canadians-after-holiday-storm",
+     "angle": "Rapporte que l'électricité a été rétablie pour la plupart des Canadiens atlantiques.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Des Canadiennes et Canadiens ont réclamé 460 M$ en primes VE",
+   "summary": "Des Canadiennes et des Canadiens ont réclamé plus de 460 millions de dollars en primes pour véhicules électriques depuis qu'Ottawa a rétabli son programme de subvention, avec des primes accordées pour 105 451 véhicules à la fin novembre, selon une base de données de Transport Canada. Malgré les demandes de primes, les ventes de véhicules électriques demeurent lentes en 2026.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Nick Murray",
+     "title": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
+     "link": "https://www.cbc.ca/news/politics/canadians-claim-ev-rebates-november-9.7474995?cmp=rss",
+     "angle": "Rapporte les totaux des primes et les chiffres lents des ventes.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5b4e4f5f-4507-4d47-bb25-67bd93956b59,1798295274246/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "$460 million in EV rebates claimed this year but Canadian sales still lag",
+     "link": "https://globalnews.ca/news/12207231/canadian-ev-sales-rebates/",
+     "angle": "Fournit le nombre précis de véhicules tiré de la base de données de Transport Canada.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/electric-vehicle-e1798299471889.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
+     "link": "https://ottawa.citynews.ca/2026/12/26/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/",
+     "angle": "Reportage direct sur les chiffres des primes et les ventes atones.",
+     "also_in": [
+      "BayToday",
+      "CTV News",
+      "Collingwood Today",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Canadians claimed $460 million in EV rebates through November but EV sales still lag (Business)",
+     "link": "https://www.castanet.net/news/Business/642248/Canadians-claimed-460-million-in-EV-rebates-through-November-but-EV-sales-still-lag",
+     "angle": "Ajoute le détail de la base de données de Transport Canada à l'histoire plus large.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+     "link": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026",
+     "angle": "Coverage en français avec les mêmes chiffres de primes.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/fin-subventions-vehicules-electriques-voitures-zero-emission.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des Canadiens se préparent à une cyberattaque éventuelle",
+   "summary": "The Globe and Mail rapporte que des lecteurs reviennent au téléphone filaire et amassent du papier toilette et d'autres articles de première nécessité en prévision d'une cyberattaque éventuelle.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Sarah Wallace",
+     "title": "Here’s how Canadians are preparing for a potential cyberattack",
+     "link": "https://www.theglobeandmail.com/canada/article-how-are-canadians-preparing-for-cyberattack/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/7CSPHL564BGSBMIJVLHXYY5OJA.jpg?auth=5edf24e14666dec57efa0d58b5048635cdb9e9c186791437773477adb83081ec&smart=true&width=2119&height=1414",
+     "image_credit": "tadamichi"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "55 % des Canadiens veulent retarder un accord commercial",
+   "summary": "Un sondage révèle que 55 % des Canadiens veulent retarder un accord commercial avec les États-Unis jusqu'à la fin de l'administration Trump, alors que le Canada se prépare à de nouveaux tarifs américains en début d'année.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Saba Aziz",
+     "title": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
+     "link": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-trade-deal.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le gouverneur de Bank of Canada : chaque décision sur les taux est ouverte",
+   "summary": "Le gouverneur de Bank of Canada, Tiff Macklem, dit que chaque décision touchant les taux d'intérêt demeure ouverte alors qu'il dresse le bilan d'une année de chocs pétroliers et de hausses de taux d'intérêt.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Mark Rendell",
+     "title": "‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world",
+     "link": "https://www.theglobeandmail.com/business/article-tiff-macklem-bank-of-canada-2026-monetary-policy-interest-rates/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/BMAH6UZCPFGONBJ7FS4RIXFA4U.JPG?auth=1626a1f0cf343d3a0ac1d45c4cd00d5e348f7468d51dc75afba026948730658c&smart=true&width=7412&height=5251",
+     "image_credit": "Spencer Colby"
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le pari d'Ottawa sur l'entreprise d'IA Cohere soulève des doutes",
+   "summary": "Le premier ministre Mark Carney affirme que l'entreprise d'intelligence artificielle Cohere donne au Canada une « place à la table » lorsque les règles internationales sur l'IA sont établies et qu'elle aidera à renforcer la souveraineté numérique du Canada. Certains disent que l'investissement d'Ottawa dans l'entreprise soulève des inquiétudes.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Anja Karadeglija, The Canadian Press",
+     "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags",
+     "link": "https://www.guelphtoday.com/national-news/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags-13173124",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star",
+      "Winnipeg Free Press",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Canadian Army teste des chiens robotiques pour la désamorcage de bombes",
+   "summary": "L'Canadian Army teste l'utilisation de chiens robotiques pour le désamorçage de bombes, Spot le chien robot démontrant des habiletés lors d'un exercice en octobre à CFB Gagetown, dans le centre du Nouveau-Brunswick.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Chris Rands",
+     "title": "Canadian Army testing use of robot dogs for bomb disposal",
+     "link": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/25ceecd1-e48a-4494-aa77-f9ebf1a76e79,1797975628167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Des hôpitaux intègrent l'IA tout en protégeant la vie privée",
+   "summary": "À l'hôpital pour enfants le plus grand au Canada, une IA conçue localement aide à réduire des temps d'attente dangereux pour les patients, en radiologie et aux urgences. Les médecins disent qu'ils peuvent le faire tout en making la vie privée des patients une priorité, alors qu'une vague de cyberattaques alimentées par l'IA se déploie.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Alexandra Mae Jones",
+     "title": "Radiology, ER wait times: How hospitals are integrating AI while trying to protect privacy",
+     "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/52ac5068-267b-4199-a4c5-25c941c21cab,1797961736276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C228%2C3600%2C2025%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Des dirigeants autochtones veulent des recherches communautaires",
+   "summary": "Des dirigeants autochtones plaident pour des approches communautaires dans la recherche de personnes portées disparues. Un ancien policier provincial dit que l'enquête de pistes non conventionnelles l'a aidé à résoudre des dossiers où la police avait de la difficulté.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Willow Fiddler",
+     "title": "Indigenous leaders push for community-based missing-person searches",
+     "link": "https://www.theglobeandmail.com/canada/article-indigenous-missing-person-searches-community-based-northwestern/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/ZJSILDCMP5FOVIFN53U5YQJ2GI.jpg?auth=8e71d09273b6136c09a51f24a487fa286c1d512174a64067e30016dcb9b3a6d7&smart=true&width=5823&height=3882",
+     "image_credit": "Willow Fiddler"
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "L'astronaute canadien Joshua Kutryk effectuera une quatrième sortie spatiale",
+   "summary": "L'astronaute canadien Joshua Kutryk doit effectuer sa quatrième sortie spatiale, trois jours après avoir établi un record canadien pour le temps passé à marcher dans l'espace.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
+     "link": "https://www.guelphtoday.com/national-news/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-13173123",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "Brandon Sun",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "Times Colonist",
+      "TimminsToday",
+      "Toronto Star",
+      "Winnipeg Free Press",
+      "rdnewsNOW"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9df5a624a64e8cd9982640ca50c73227c49d5222530ccb35ba5a5e206fb3dd55.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Des vidéos d'IA utilisent de faux artisans canadiens",
+   "summary": "Une série de publicités vidéo utilise du contenu généré par l'IA pour représenter de faux artisans canadiens qui vendent des produits artisanaux, comme des tambours qui jouent de la musique sous la pluie et des paniers de laine.",
+   "articles": [
+    {
+     "outlet": "Sudbury.com",
+     "author": "Marissa Birnie and Timon Johnson, The Canadian Press",
+     "title": "Fact File: AI videos use fake Canadian artisans to sell misleading products",
+     "link": "https://www.sudbury.com/beyond-local/fact-file-ai-videos-use-fake-canadian-artisans-to-sell-misleading-products-13169296",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c7c417bf4767f94c1700401f67fe46d067ab16f461274b6a38204256e380d613.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un juge conclut à une culpabilité morale réduite",
+   "summary": "Un juge a statué qu'un homme métis qui a agressé sexuellement un ami a une culpabilité morale réduite parce que ses grands-parents ont fréquenté un pensionnat autochtone.",
+   "articles": [
+    {
+     "outlet": "National Post",
+     "author": "",
+     "title": "Métis man who sexually assaulted friend has reduced moral culpability because grandparents went to residential school: judge",
+     "link": "https://nationalpost.com/news/canada/metis-man-who-sexually-assaulted-friend-has-reduced-moral-culpability-because-grandparents-went-to-residential-school-judge/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/r0044231_295607577.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Transport Canada émet des avis de rappel de véhicules",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Peterborough Examiner",
+     "author": "",
+     "title": "Transport canada vehicle recall alerts",
+     "link": "https://www.thepeterboroughexaminer.com/news/transport-canada-vehicle-recall-alerts/article_299c0d4a-8c89-59aa-bfe6-cd6eae8fd8a0.html",
+     "angle": "",
+     "also_in": [
+      "Hamilton Spectator",
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les producteurs canadiens de pétrole visent la croissance",
+   "summary": "Les producteurs canadiens de pétrole regardent vers la croissance en 2027, malgré les prévisions de prix plus bas du pétrole brut.",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Canadian oil producers eye growth in 2027 despite forecasts of lower crude prices",
+     "link": "https://edmontonjournal.com/business/canadian-oil-producers-eye-growth-in-2027-despite-forecasts-of-lower-crude-prices/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2020/10/vw1014pumpjacks.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Les centres de prévention du suicide restent ouverts pendant les Fêtes",
+   "summary": "Les centres de prévention du suicide demeurent accessibles en tout temps, y compris pendant la période des Fêtes. L'écoute peut faire une différence cruciale pour des personnes en détresse.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Quand écouter sauve des vies",
+     "link": "https://ici.radio-canada.ca/article/info/2304505/centre-prevention-suicide-intervenantes-rimouski",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/jacinthe-levesque-intervenante-centre-prevention-du-suicide-rimouski-dsc01006copy.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

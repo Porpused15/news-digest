@@ -1,0 +1,127 @@
+{
+ "format": 4,
+ "date": "2026-12-27",
+ "edition": "barrie",
+ "name": "Barrie, Simcoe, Muskoka & Georgian Bay",
+ "scanned": 452,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Une femme d'Orillia conteste un constat de stationnement nocturne",
+   "summary": "Une femme d'Orillia a reçu un constat de stationnement nocturne malgré l'absence de neige et un ciel dégagé, mais l'agent des règlements municipaux de la ville affirme que les règles interdisant le stationnement en rue de minuit à 7 h sont appliquées, quelles que soient les conditions météorologiques, afin de permettre un déneigement sécuritaire.",
+   "articles": [
+    {
+     "outlet": "OrilliaMatters",
+     "author": "Rick Vanderlinde",
+     "title": "No snow, clear skies — so why did this woman get an overnight parking ticket?",
+     "link": "https://www.orilliamatters.com/local-news/no-snow-clear-skies-so-why-did-this-woman-get-an-overnight-parking-ticket-13168461",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/innisfiltoday/parkingherman.jpg;w=960",
+     "image_credit": "Chris Simon/InnisfilToday"
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Les pompiers d'Orillia dénoncent un sous-effectif après un incident récent",
+   "summary": "Les pompiers d'Orillia disent qu'un incident récent a révélé un sous-effectif, le président du syndicat affirmant qu'« il y a eu beaucoup de moments où les choses auraient pu très, très mal tourner » et réclamant plus de pompiers dans la ville.",
+   "articles": [
+    {
+     "outlet": "OrilliaMatters",
+     "author": "Jessica Owen",
+     "title": "Town's firefighters say recent incident exposes insufficient staffing",
+     "link": "https://www.orilliamatters.com/local-news/towns-firefighters-say-recent-incident-exposes-insufficient-staffing-13150513",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/landmarks/2026-12-17cwoodfirejo-001.jpg;w=960",
+     "image_credit": "Jessica Owen/CollingwoodToday"
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "La demande en soins de longue durée à Collingwood égale la moyenne",
+   "summary": "Selon un rapport montrant que la demande correspond à la moyenne de l'Ontario, les listes d'attente des trois foyers de soins de longue durée de Collingwood comptent de 240 à 386 inscriptions, bien que certaines puissent être des doublons.",
+   "articles": [
+    {
+     "outlet": "Collingwood Today",
+     "author": "CollingwoodToday Staff",
+     "title": "Demand for long-term care in Collingwood even with Ontario average: report",
+     "link": "https://www.collingwoodtoday.ca/local-news/demand-for-long-term-care-in-collingwood-even-with-ontario-average-report-13166020",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/health/2022-06-27-sunset-jo-001.JPG;w=960",
+     "image_credit": "Jessica Owen/CollingwoodToday"
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Une famille du comté de Simcoe vit au rythme du multigénérationnel",
+   "summary": "Une famille du comté de Simcoe a recours à la cohabitation multigénérationnelle pour subvenir à ses besoins financièrement, une femme d'Orillia décrivant leur situation comme un « vivre au jour le jour » et un « voler pour payer ».",
+   "articles": [
+    {
+     "outlet": "Collingwood Today",
+     "author": "Gisele Winton Sarvis",
+     "title": "Simcoe County family turns to multi-generational living to survive",
+     "link": "https://www.collingwoodtoday.ca/local-news/simcoe-county-family-turns-to-multi-generational-living-to-survive-13169050",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/health/20261217alicekeith.jpeg;w=960",
+     "image_credit": "Gisele Winton Sarvis/OrilliaMatters"
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Un activiste de la réforme démocratique prend un siège au Grey Highlands",
+   "summary": "Dave Meslin, un activiste prolifique de la réforme démocratique, compte maintenant mettre ses idées en action à titre de conseiller municipal pour Grey Highlands.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Patrick White",
+     "title": "Does Dave Meslin have the recipe to turn a small Ontario municipality into a model of democratic innovation?",
+     "link": "https://www.theglobeandmail.com/canada/article-does-dave-meslin-have-the-recipe-to-turn-a-small-ontario-municipality/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/DOEL77PEZVHH7EY7AEDHFRWL3Y.JPG?auth=96ee05e73a23becbd85570157f69df784819b80dc515fa4253e6c59496f322a3&smart=true&width=4000&height=2773",
+     "image_credit": "Laura Proctor"
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  }
+ ]
+}
