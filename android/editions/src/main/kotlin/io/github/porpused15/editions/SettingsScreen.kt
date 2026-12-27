@@ -147,6 +147,20 @@ fun SettingsScreen(
                         Spacer(Modifier.height(12.dp))
                         Text(version, style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
+                    // Diagnostics: why the app's process last ended, as Android recorded it. Tap to copy.
+                    val exits = remember { recentExits(ctx) }
+                    if (exits != null) {
+                        Spacer(Modifier.height(12.dp))
+                        Text(
+                            "Last app exits (tap to copy)", style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.clickable {
+                                ctx.getSystemService(android.content.ClipboardManager::class.java)
+                                    ?.setPrimaryClip(android.content.ClipData.newPlainText("App exits", exits))
+                            }.padding(vertical = 4.dp),
+                        )
+                        Text(exits, style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
                 }
             }
         }
