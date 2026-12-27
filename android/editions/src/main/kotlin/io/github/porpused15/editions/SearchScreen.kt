@@ -66,6 +66,7 @@ fun SearchScreen(days: List<Edition>?, reading: Reading, onOpen: (String) -> Uni
     val context = LocalContext.current
 
     Scaffold(
+        contentWindowInsets = ContentInsets,
         topBar = {
             TopAppBar(
                 title = {

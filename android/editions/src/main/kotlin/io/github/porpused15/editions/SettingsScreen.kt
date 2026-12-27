@@ -51,6 +51,7 @@ fun SettingsScreen(
     onPrivacy: () -> Unit = {},
 ) {
     Scaffold(
+        contentWindowInsets = ContentInsets,
         topBar = {
             TopAppBar(
                 title = {},

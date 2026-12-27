@@ -55,6 +55,7 @@ fun SavedScreen(reading: Reading, onOpen: (String) -> Unit, onBack: () -> Unit) 
         }
     }
     Scaffold(
+        contentWindowInsets = ContentInsets,
         topBar = {
             TopAppBar(
                 title = { Text("Read later") },
