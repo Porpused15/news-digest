@@ -38,6 +38,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.width
@@ -163,7 +164,6 @@ fun EditionScreen(
         if (from < 0f) animate(from, 0f) { v, _ -> collapse.state.heightOffset = v }
     }
     Scaffold(
-        contentWindowInsets = ContentInsets,
         modifier = Modifier.nestedScroll(collapse.nestedScrollConnection),
         topBar = {
             Column {
@@ -389,7 +389,8 @@ private fun SectionPage(
             Text(
                 "About this edition",
                 style = Type.meta, color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.fillMaxWidth().clickable(onClick = onInfo).padding(vertical = 20.dp),
+                modifier = Modifier.fillMaxWidth().clickable(onClick = onInfo).padding(vertical = 20.dp)
+                    .navigationBarsPadding(),
                 textAlign = TextAlign.Center,
             )
         }

@@ -1,12 +1,6 @@
 package io.github.porpused15.editions
 
 import androidx.compose.foundation.isSystemInDarkTheme
-import androidx.compose.foundation.layout.WindowInsets
-import androidx.compose.foundation.layout.WindowInsetsSides
-import androidx.compose.foundation.layout.mandatorySystemGestures
-import androidx.compose.foundation.layout.only
-import androidx.compose.foundation.layout.systemBars
-import androidx.compose.foundation.layout.union
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
@@ -17,16 +11,6 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
-
-/**
- * Where a screen's scrolling content may start: inside the system bars and, at the bottom, above
- * the phone's home-gesture zone. A swipe that starts in that zone belongs to the system (Android
- * won't let an app take it) and sends the app home. On some phones (the OnePlus 12R among them)
- * the zone is taller than the navigation bar, so a list that stopped at the bar still had a strip
- * where scrolling minimized the app. The union takes the larger of the two on each side.
- */
-val ContentInsets: WindowInsets
-    @Composable get() = WindowInsets.systemBars.union(WindowInsets.mandatorySystemGestures.only(WindowInsetsSides.Bottom))
 
 // Newspaper look: monochrome, serif headlines and summaries, sans-serif for everything
 // that's navigation or metadata (tabs, bylines, section headings, buttons).
