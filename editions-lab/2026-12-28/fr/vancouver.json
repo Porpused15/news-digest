@@ -1,0 +1,47 @@
+{
+ "format": 4,
+ "date": "2026-12-28",
+ "edition": "vancouver",
+ "name": "Metro Vancouver, Fraser Valley & Sea-to-Sky",
+ "scanned": 459,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un militant suit les déversements d'eaux usées à Vancouver",
+   "summary": "Le système d'égout désuet de Vancouver continue de déverser des eaux usées brutes dans les cours d'eau locaux les jours de pluie. Le militant Sam Kohlmann a lancé un projet de plaidoyer en faveur d'une infrastructure verte accrue pour réduire la charge sur les égouts, et ses vidéos d'eaux usées tourbillonnant dans False Creek sont devenues virales depuis la marée de king tide de novembre.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Lauren Vanderdeen",
+     "title": "Raw sewage spills into Vancouver waterways when it rains — this advocate is tracking the flow",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/combined-sewer-overflows-green-infrastructure-vancouver-bc-9.7465939?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/2d128d07-3728-48ce-a26e-67ae8e2570cd,1798132167892/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1159%2C651%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  }
+ ]
+}

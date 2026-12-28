@@ -1,0 +1,71 @@
+{
+ "format": 4,
+ "date": "2026-12-28",
+ "edition": "ns",
+ "name": "Nova Scotia",
+ "scanned": 459,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "L'Atlantique se prépare à de nouvelles pannes après la tempête du jour de Noël",
+   "summary": "Une tempête a coupé l'électricité à des dizaines de milliers de clients dans les Maritimes le jour de Noël, et Environment Canada a émis des avis de niveau jaune concernant les précipitations et le vent pour des parties du Nouveau-Brunswick et de la Nouvelle-Écosse. On s'attend à un temps plus humide et plus venteux.",
+   "articles": [
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "More outages likely for Atlantic Canadians (Canada)",
+     "link": "https://www.castanet.net/news/Canada/642293/More-outages-likely-for-Atlantic-Canadians",
+     "angle": "Comprend les avis de Environment Canada et la plus récente mise à jour sur la situation.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Maritimes brace for potential power outages as more stormy weather approaches",
+     "link": "https://www.theglobeandmail.com/canada/article-maritime-provinces-weather-power/",
+     "angle": "Bref résumé des impacts de la tempête dans la région.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/MJJZ7RAXO5F37LKMAHPLHKV5K4.jpg?auth=522cbc9c5a3978f44fef2f2c49ad3d2616eadb6a831a5ec6f338565539fd40b6&smart=true&width=6016&height=4016",
+     "image_credit": "Stephen MacGillivray"
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Nouvelles règles pour les directeurs et maisons funéraires en Nouvelle-Écosse",
+   "summary": "En Nouvelle-Écosse, deux défunts ont été incinérés par erreur et des cendres n'ont jamais été remises. De nouvelles règles ont été mises en place pour les directeurs et maisons funéraires de la province.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Après plusieurs incidents, de nouvelles règles pour les directeurs et maisons funéraires",
+     "link": "https://ici.radio-canada.ca/article/info/2309715/erreur-salon-funeraire-nouvelle-ecosse-loi",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/urne-cendres-defunt-salon-maison-funeraire.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-28",
+ "edition": "abitibi",
+ "name": "Abitibi-Témiscamingue & Nord-du-Québec",
+ "scanned": 459,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "La SQI cherche un entrepreneur pour le nouveau palais de justice de Rouyn-Noranda",
+   "summary": "La Société québécoise des infrastructures lance un appel de qualification pour la construction du nouveau palais de justice de Rouyn-Noranda. Les entreprises intéressées ont jusqu'au 19 janvier pour soumettre leur candidature.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Nouveau palais de justice de Rouyn-Noranda : la SQI cherche un entrepreneur",
+     "link": "https://ici.radio-canada.ca/article/info/2307836/justice-nouveau-palais-construction",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/futur-palais-de-justice-rouyn-noranda.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les résidus de la mine Beattie ont tous été relocalisés à Duparquet",
+   "summary": "L'ensemble des résidus de la mine Beattie a été transféré à Duparquet dans 177 conteneurs maritimes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les résidus de la mine Beattie ont tous été relocalisés à Duparquet",
+     "link": "https://ici.radio-canada.ca/article/info/2309666/duparquet-mine-beattie-residus-environnement",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/first-mining-gold-duparquet-conteneurs.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  }
+ ]
+}

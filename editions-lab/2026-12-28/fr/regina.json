@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-28",
+ "edition": "regina",
+ "name": "Regina & Southern Saskatchewan",
+ "scanned": 459,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Des perturbations de service touchent toujours les urgences du sud-est de la Saskatchewan",
+   "summary": "Plusieurs salles d'urgence du sud-est de la Saskatchewan font face à des perturbations de service persistantes au 27 décembre.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "SaskToday",
+     "title": "Update: Service disruptions continue to impact SE emergency rooms",
+     "link": "https://www.sasktoday.ca/southeast/estevan-mercury/update-service-disruptions-continue-to-impact-se-emergency-rooms-13165251",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/health/arcola-health-centre-2024.jpg;w=960",
+     "image_credit": "Photo by Stephanie Zoer"
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Le maire d'Estevan fait le bilan des réalisations de l'année",
+   "summary": "Le maire d'Estevan, Tony Sernick, fait le point sur les réalisations pour la ville et la communauté au cours des 12 derniers mois et regarde vers 2026.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "David Willberg",
+     "title": "From optimism to opportunity – Estevan mayor reflects on 2026",
+     "link": "https://www.sasktoday.ca/southeast/estevan-mercury/from-optimism-to-opportunity-estevan-mayor-reflects-on-2026-13136748",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/politics-local/estevan-mayors-address-2026.JPG;w=960",
+     "image_credit": "David Willberg"
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  }
+ ]
+}

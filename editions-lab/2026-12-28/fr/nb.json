@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-28",
+ "edition": "nb",
+ "name": "New Brunswick",
+ "scanned": 459,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Plus de 1000 clients de NB Power encore sans électricité après la tempête de Noël",
+   "summary": "Plus de 1000 clients de NB Power étaient encore privés d'électricité quelques jours après qu'une tempête, le jour de Noël, ait coupé le courant à des milliers de personnes à travers les Maritimes. Une autre salve de vents forts est maintenant en approche.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Nick Moore",
+     "title": "Over 1,000 NB Power customers still off the grid from Christmas, with new storm on the way",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/nb-power-customers-enter-third-day-off-the-grid-daytime-warming-centres-open/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/BTVMZ53JA5HQVKMMAKC4NFXY74.jpg?auth=2a44c65efa73a8fcf31ce989f8036d5c9e377718e6bbc2a3b77f33ed41cef543&smart=true&width=1317&height=721",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le New Brunswick ajoute 200 000 $ par an aux subventions littéraires",
+   "summary": "Le gouvernement du New Brunswick a ajouté 200 000 $ par an à un programme de subventions destiné aux éditeurs de livres et de magazines de la province. Cette augmentation signifie que trois éditeurs de plus recevront des finances au cours des trois prochaines années.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Erica Butler",
+     "title": "‘Long overdue’ increase to N.B. literary funding makes way for new publishers",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/increase-nb-literary-funding-new-publishers-9.7434362?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/cdab2a06-d5f6-46c4-87f2-91652fcb87be,1795547873266/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C2048%2C1152%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

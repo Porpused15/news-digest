@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2026-12-28",
+ "edition": "nl",
+ "name": "Newfoundland and Labrador",
+ "scanned": 459,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Retour à l'électricité pour les foyers des provinces de l'Atlantique",
+   "summary": "Plus de 70 000 résidents des provinces de l'Atlantique ont été touchés par une panne de courant le 25 décembre. L'électricité est maintenant rétablie dans les foyers concernés.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les foyers des provinces de l’Atlantique retrouvent l’électricité",
+     "link": "https://ici.radio-canada.ca/article/info/2309668/meteo-electricite-atlantique-tempete",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pannes-courant-hydro-quebec-tempete-neige-ligne.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Rogers signale un incident de cybersécurité touchant des clients à Terre-Neuve et au Nouveau-Brunswick",
+   "summary": "Rogers a signalé un incident de cybersécurité susceptible d'avoir des conséquences pour certains clients de Terre-Neuve-et-Labrador et du Nouveau-Brunswick.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Incident de cybersécurité : des clients de Rogers de T.-N.-L et du N.-B. touchés",
+     "link": "https://ici.radio-canada.ca/article/info/2309675/cybersecurite-rogers-clients-nb-tnl",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rogers-bureaux.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Plus de 65 000 Néo-Écossais affiliés à des équipes de soins de famille",
+   "summary": "Un ministre dit que plus de 65 000 personnes à Terre-Neuve-et-Labrador sont affiliées à des équipes de soins de famille.",
+   "articles": [
+    {
+     "outlet": "VOCM",
+     "author": "Sara Strickland",
+     "title": "More Than 65K NLers Attached to Family Care Team, says Minister",
+     "link": "https://vocm.com/2026/12/28/more-than-65k-nlers-attached-to-family-care-team/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/05/east-end-old-costco-urgent-care-clinic-medical-health-care.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

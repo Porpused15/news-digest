@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-28",
+ "edition": "montreal",
+ "name": "Greater Montréal, Montérégie, Laval, Lanaudière & Laurentides",
+ "scanned": 459,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Un laboratoire montréalais prépare le Canada aux prochaines pandémies",
+   "summary": "Un laboratoire de biomédecine de Polytechnique Montréal travaille à préparer le Canada aux prochaines pandémies en réaction à la pandémie. La recherche fait partie de l'initiative fédérale canadienne Ramp Up, qui vise à accélérer les vaccins et les processus biomédicaux.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "This Montreal lab is preparing Canada for the next pandemic",
+     "link": "https://www.cbc.ca/player/play/9.7454145?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1366a001-22c5-43b0-9533-9cc9c3aa77bf,1797533390586/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Un couple montréalais achète sa première maison après des années d'économies",
+   "summary": "Un homme de Montréal a passé des années à économiser pour une mise de fonds, mais il avait besoin du revenu de sa petite amie pour pouvoir acheter une première maison. Le couple a acheté un duplex des années 1950 transformé en maison unifamiliale pour 583 000 $ en 2024.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Zahra Khozema",
+     "title": "Montreal man spent years saving for a down payment but needed his girlfriend to afford first home",
+     "link": "https://www.theglobeandmail.com/investing/personal-finance/article-montreal-man-saving-down-payment-needed-girlfriend-to-afford-home/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/EFCLXT64FBBQHFTEW7TJA7IVYY.jpg?auth=bed16aa75e2a1587260b5ed1df3b05c914caf55b42d229ca62a25f9d45bba030&smart=true&width=2835&height=1890",
+     "image_credit": "Diana Bolton"
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-28",
+ "edition": "st-johns",
+ "name": "St. John's & Eastern Newfoundland",
+ "scanned": 459,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Fuite de propane au terminal de Oceanex maîtrisée à downtown St. John's",
+   "summary": "Des équipes ont transféré en toute sécurité le propane d'un réservoir qui fuit à la propriété de Oceanex, rue Water, à downtown St. John's, ce qui a entraîné la fermeture d'une section de la rue. Le secteur pourrait rouvrir d'ici minuit.",
+   "articles": [
+    {
+     "outlet": "The Telegram",
+     "author": "",
+     "title": "Propane from leaking tank at Oceanex safely transferred, area may reopen by midnight",
+     "link": "https://thetelegram.com/news/gas-leak-from-large-propane-shipping-container-forces-evacuation-and-closure-of-oceanex-terminal-saturday-night/",
+     "angle": "Rapporte que le propane a été transféré en toute sécurité et donne un calendrier pour la réouverture.",
+     "also_in": [],
+     "image": "https://thetelegram.com/wp-content/uploads/sites/5/2026/12/1227-tg-propane-kg10.tg_306908486.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "VOCM",
+     "author": "Sara Strickland",
+     "title": "Crews Successfully Contain Propane Leak at Oceanex",
+     "link": "https://vocm.com/2026/12/28/376302/",
+     "angle": "Traite de la maîtrise réussie de la fuite.",
+     "also_in": [],
+     "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/oceanex-propane-leak.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Maddie Ryan",
+     "title": "Oceanex propane leak shuts down section of Water Street in St. John's",
+     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/oceanex-propane-leak-9.7475299?cmp=rss",
+     "angle": "Signale que les services d'urgence sont sur place et que le public a été invité à éviter le secteur.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/542de001-2f05-4fe9-8a6a-26f85fd1af85,1798388489811/full/max/0/default.jpg?im=Crop%2Crect%3D%28168%2C317%2C5543%2C3117%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "st-johns"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-28",
+ "edition": "ottawa-gatineau",
+ "name": "Ottawa–Gatineau & Eastern Ontario",
+ "scanned": 459,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Une résidente d'Ottawa crée une ressource en ligne pour trouver un médecin",
+   "summary": "Anh Nguyen, qui travaille à devenir médecin de famille à Ottawa, a créé une ressource en ligne pour aider les résidents à naviguer dans le système de santé et à se connecter avec des fournisseurs de soins primaires. Certaines personnes du secteur disent que ses efforts et d'autres initiatives aident à combler la pénurie de médecins de la ville.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Anchal Sharma",
+     "title": "Need a family doctor in Ottawa? Some say finding one is easier than you think",
+     "link": "https://www.cbc.ca/news/canada/ottawa/need-a-family-doctor-in-ottawa-some-say-finding-one-is-easier-than-you-think-9.7464486?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d7b2bbba-e1b0-4904-8d60-3e7be841cee7,1797452268052/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4000%2C2250%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "La crise du logement continue de sévir à Ottawa",
+   "summary": "La crise du logement continue de se faire sentir à Ottawa, où des ménages demeurent sur la liste d'attente.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Logement : les promesses suffiront-elles pour résoudre la crise à Ottawa?",
+     "link": "https://ici.radio-canada.ca/article/info/2308731/promesses-construction-logement-ottawa-crise",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chantier-logement-nepean-ottawa.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "ottawa-gatineau"
+   ]
+  }
+ ]
+}
