@@ -1,0 +1,54 @@
+{
+ "format": 4,
+ "date": "2026-12-28",
+ "edition": "ca",
+ "name": "California",
+ "scanned": 436,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "California bans fees for VA disability claims assistance, prompting lawsuits",
+   "summary": "A new California law makes it illegal for businesses to charge veterans fees for help obtaining VA disability benefits. Two companies are suing to overturn the law.",
+   "articles": [
+    {
+     "outlet": "CalMatters",
+     "author": "Adam Ashton",
+     "title": "California bans fees for VA disability assistance, targeting veterans ‘claim sharks’",
+     "link": "https://calmatters.org/economy/2026/12/new-law-bans-fees-for-veterans-benefits/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "angle": "Reports on the two companies suing to overturn the new law.",
+     "also_in": [],
+     "image": "https://i0.wp.com/calmatters.org/wp-content/uploads/2025/03/111123-Veterans-Day-AP-CM.jpg?fit=1024%2C682&ssl=1",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Los Angeles Times",
+     "author": "Adam Ashton",
+     "title": "New California law targets veterans 'claim sharks,' bans fees for VA",
+     "link": "https://www.latimes.com/california/story/2026-12-27/new-california-law-targets-veterans-claim-sharks-bans-fees-for-va",
+     "angle": "Provides background on what the law prohibits and the context of veterans' earned benefits.",
+     "also_in": [],
+     "image": "https://ca-times.brightspotcdn.com/dims4/default/9a554d8/2147483647/strip/false/crop/4723x3149+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F18%2Fa8%2Fb37bf3de466998bdace57f374a94%2F1243127-me-veterans-protest-artist-for-mural-jja-0009.jpg",
+     "image_credit": "Jason Armond / Los Angeles Times"
+    }
+   ]
+  }
+ ]
+}
