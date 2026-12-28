@@ -1,0 +1,71 @@
+{
+ "format": 4,
+ "date": "2026-12-28",
+ "edition": "ns",
+ "name": "Nova Scotia",
+ "scanned": 459,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Atlantic Canada braces for more outages after Christmas Day storm",
+   "summary": "A storm knocked out power for tens of thousands of customers across the Maritimes on Christmas Day, and Environment Canada has issued yellow-level rainfall and wind warnings for parts of New Brunswick and Nova Scotia. More wet and windy weather is expected.",
+   "articles": [
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "More outages likely for Atlantic Canadians (Canada)",
+     "link": "https://www.castanet.net/news/Canada/642293/More-outages-likely-for-Atlantic-Canadians",
+     "angle": "Includes Environment Canada warnings and the latest update on conditions.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Maritimes brace for potential power outages as more stormy weather approaches",
+     "link": "https://www.theglobeandmail.com/canada/article-maritime-provinces-weather-power/",
+     "angle": "Brief summary of the storm's impact across the region.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/MJJZ7RAXO5F37LKMAHPLHKV5K4.jpg?auth=522cbc9c5a3978f44fef2f2c49ad3d2616eadb6a831a5ec6f338565539fd40b6&smart=true&width=6016&height=4016",
+     "image_credit": "Stephen MacGillivray"
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "New rules for funeral home directors and funeral homes in Nouvelle-Écosse",
+   "summary": "In Nouvelle-Écosse, two deceased persons were cremated in error and ashes were never returned. New rules have been put in place for funeral home directors and funeral homes in the province.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Après plusieurs incidents, de nouvelles règles pour les directeurs et maisons funéraires",
+     "link": "https://ici.radio-canada.ca/article/info/2309715/erreur-salon-funeraire-nouvelle-ecosse-loi",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/urne-cendres-defunt-salon-maison-funeraire.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
