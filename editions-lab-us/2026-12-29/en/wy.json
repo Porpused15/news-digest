@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-29",
+ "edition": "wy",
+ "name": "Wyoming",
+ "scanned": 855,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Personal data compromised in cyberattacks on Wyoming state servers",
+   "summary": "Recent cyberattacks on Wyoming's state servers have compromised personal data, and the full extent of the breach remains unknown as investigators work to determine it. Under a state of emergency, top state officials are responding with an all-hands-on-deck approach.",
+   "articles": [
+    {
+     "outlet": "WyoFile",
+     "author": "Maggie Mullen",
+     "title": "Personal data compromised in recent cyberattacks on Wyoming’s state servers",
+     "link": "https://wyofile.com/wyoming-governor-readies-national-guard-under-cyberattack-state-of-emergency/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://wyofile.com/wp-content/uploads/2026/02/Mark-Gordon-2026-01-300x200.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Wyoming voters defeat Proposition 1, a measure to cut property taxes",
+   "summary": "Wyoming voters rejected Proposition 1, the state's first citizens' initiative to reach the ballot in 30 years, which proposed major property tax cuts. The measure spurred debate around local control and raised questions about how much is too much when it comes to tax cuts.",
+   "articles": [
+    {
+     "outlet": "WyoFile",
+     "author": "Katie Klingsporn",
+     "title": "A tax test: In conservative Wyoming, voters defeated Proposition 1",
+     "link": "https://wyofile.com/in-conservative-wyoming-voters-defeated-major-property-tax-cut/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://wyofile.com/wp-content/uploads/GS-AH-Prop1-Protest-Shell-Canyon-300x212.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
