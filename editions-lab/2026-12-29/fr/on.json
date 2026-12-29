@@ -1,0 +1,218 @@
+{
+ "format": 4,
+ "date": "2026-12-29",
+ "edition": "on",
+ "name": "Ontario",
+ "scanned": 701,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le ministre des Finances de l'Ontario exhorte les municipalités à freiner les dépenses",
+   "summary": "Le ministre des Finances de l'Ontario dit que Toronto et toutes les municipalités devront serrer la ceinture dans la nouvelle année, alors que la province laisse entendre qu'aucune nouvelle aide financière n'est prévue.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Shawn Jeffords",
+     "title": "Finance minister urges Ontario municipalities to rein in their spending",
+     "link": "https://www.cbc.ca/news/canada/toronto/bethlenfalvy-year-end-interview-9.7471161?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/7266909a-8e6e-4f6b-b524-319eb51c7478,1797896657568/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C354%2C6801%2C3825%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Des documents filtrés montrent que Metrolinx s'auto-enquête discrètement sur les incidents",
+   "summary": "Des documents filtrés révèlent que Metrolinx s'auto-enquête discrètement presque chaque fois que des trains GO excèdent la vitesse permise, franchissent des signaux d'arrêt ou entrent dans des zones de travaux, gardant les enquêtes secrètes du public.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Jack Hauen",
+     "title": "Trillium’s Top 26: When GO trains break ‘cardinal rules,’ Ontario keeps investigations secret",
+     "link": "https://www.tbnewswatch.com/the-trillium/trilliums-top-26-when-go-trains-break-cardinal-rules-ontario-keeps-investigations-secret-13172964",
+     "angle": "",
+     "also_in": [
+      "The Trillium"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/trillium/mx-investigation-report.PNG;w=960",
+     "image_credit": "Metrolinx"
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Firme d'architecture disqualifiée de l'appel d'offres de Ontario Place",
+   "summary": "Une firme d'architecture de Toronto a affirmé dans des documents judiciaires qu'elle avait été disqualifiée de l'appel d'offres pour la réaménagement de Ontario Place après avoir montré au premier ministre Ford une maquette 3D à sa demande.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Jessica Smith Cross and Charlie Pinkerton",
+     "title": "Trillium’s Top 26: Architecture firm disqualified from Ontario Place bidding after showing 3D model to Ford at Ford’s request: court docs",
+     "link": "https://www.guelphtoday.com/the-trillium/trilliums-top-26-architecture-firm-disqualified-from-ontario-place-bidding-after-showing-3d-model-to-ford-at-fords-request-court-docs-13172966",
+     "angle": "",
+     "also_in": [
+      "CambridgeToday",
+      "Collingwood Today",
+      "TBNewsWatch",
+      "The Trillium",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/trillium/cp174699733.JPG;w=960",
+     "image_credit": "Chris Young/The Canadian Press"
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Des députés provinciaux de la région de Toronto ont facturé 100 000 $",
+   "summary": "Des députés provinciaux progressiste-conservateurs de la région de Toronto ont facturé aux contribuables plus de 100 000 $ pour des hébergements à Toronto. Le bureau du premier ministre dit que les dépenses qui ne respectaient pas l'esprit des règles seront remboursées.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Jack Hauen and Steve Cornwell",
+     "title": "Trillium’s Top 26: Toronto-area PC MPPs have billed taxpayers over $100K for Toronto overnight stays",
+     "link": "https://www.guelphtoday.com/the-trillium/trilliums-top-26-toronto-area-pc-mpps-have-billed-taxpayers-over-100k-for-toronto-overnight-stays-13172969",
+     "angle": "",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "Sudbury.com",
+      "TBNewsWatch",
+      "The Trillium",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/trillium/hardeep-grewal-1.png;w=960",
+     "image_credit": "Hardeep Grewal/ X photo"
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Nouvelle loi : règles de dépassement étendues aux véhicules avec lumières ambre",
+   "summary": "Une nouvelle loi couvre maintenant les véhicules d'entretien routier, d'utilité publique et d'assistance routière munis de lumières ambre clignotantes, les ajoutant aux protections existantes pour les voitures de police, les camions-pompiers et les ambulances.",
+   "articles": [
+    {
+     "outlet": "TBNewsWatch",
+     "author": "Newswatch Staff",
+     "title": "Slow down, move over: new law covers work vehicles with flashing amber lights",
+     "link": "https://www.tbnewswatch.com/local-news/slow-down-move-over-new-law-covers-work-vehicles-with-flashing-amber-lights-13174514",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/emergency-amber-lights.jpg;w=960",
+     "image_credit": "iStock"
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "L'Ontario envisage de rouvrir la prison de Brantford avec quatre détenus par cellule",
+   "summary": "L'Ontario envisage de mettre quatre détenus par cellule pour rouvrir la prison de Brantford, construite dans les années 1850 et fermée en 2017.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’Ontario envisage de mettre quatre détenus par cellule pour rouvrir une prison",
+     "link": "https://ici.radio-canada.ca/article/info/2309881/prison-ontario-cellule-surpopulation-justice",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cellule-prison-centre-correctionnel-saskatoon-68612.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un Ontarien espère être blanchi pour la mort de son bébé",
+   "summary": "Ottawa a récemment ordonné la tenue d'un nouveau procès pour homicide involontaire contre Brady Dovak, dont la condamnation reposait sur les erreurs du Dr Charles Smith.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Erreur du Dr Charles Smith : un Ontarien espère être blanchi pour la mort de son bébé",
+     "link": "https://ici.radio-canada.ca/article/info/2309796/brady-dovak-homicide-bebe-dr-smith",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/brady-dovak-proces-homicide-bebe-secoue-dr-smith.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un hôpital de l'Ontario a ignoré la leçon de la Pennsylvanie",
+   "summary": "La Pennsylvanie a cessé d'enfermer des patients atteints de maladies mentales en isolement et est devenue plus sûre, mais un hôpital de l'Ontario a ignoré cette leçon.",
+   "articles": [
+    {
+     "outlet": "St. Catharines Standard",
+     "author": "",
+     "title": "Pennsylvania stopped locking up mentally ill patients in isolation and got safer this ontario hospital ignored the lesson",
+     "link": "https://www.stcatharinesstandard.ca/news/ontario/pennsylvania-stopped-locking-up-mentally-ill-patients-in-isolation-and-got-safer-this-ontario-hospital-ignored-the-lesson/article_405adc24-1c37-50a2-b942-0ab4f0194139.html",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le gouvernement provincial remanie les autorités de conservation",
+   "summary": "De nouvelles autorités régionales de conservation prendront le relais au début de 2027 dans le cadre d'un remaniement provincial.",
+   "articles": [
+    {
+     "outlet": "Collingwood Today",
+     "author": "Chris Fell",
+     "title": "2026 Newsmakers: Provincial government upends Conservation Authorities",
+     "link": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/2026-newsmakers-provincial-government-upends-conservation-authorities-13110967",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/grey-sauble-admin-centre.jpg;w=960",
+     "image_credit": "Chris Fell/CollingwoodToday"
+    }
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Des changements de loi en Ontario touchant 407 entrent en vigueur en janvier",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Hamilton Spectator",
+     "author": "",
+     "title": "Ontario laws fees 407 january",
+     "link": "https://www.thespec.com/news/ontario-laws-fees-407-january/article_2d251cce-f4f2-5286-af97-216827227d3c.html",
+     "angle": "Des changements de loi en Ontario touchant la 407 entrent en vigueur en janvier",
+     "also_in": [
+      "St. Catharines Standard",
+      "Waterloo Region Record"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

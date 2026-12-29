@@ -1,0 +1,98 @@
+{
+ "format": 4,
+ "date": "2026-12-29",
+ "edition": "northern-bc",
+ "name": "Prince George & Northern BC",
+ "scanned": 701,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "L’avis d’avalanche pour l’intérieur de la C.-B. et l’Alberta prolongé jusqu’au 4 janvier",
+   "summary": "Avalanche Canada prolonge un avis spécial d’avalanche du public pour l’intérieur de la C.-B. et une partie de l’Alberta jusqu’au 4 janvier. L’avis, initialement lancé le 23 décembre, devait expirer, mais il reste en vigueur pour les personnes qui font des loisirs de plein air en zone d’arrière-pays.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Steven Chua",
+     "title": "Avalanche warning for B.C., Alta. extended into new year",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/avalanche-bc-alberta-extended-coastal-flood-warning-9.7476124?cmp=rss",
+     "angle": "Reportage de base sur l’avis prolongé pour l’intérieur de la C.-B. et l’Alberta.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/370339c9-c05c-46fe-bebb-56020c1e9dcd,1798511921290/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C145%2C4031%2C2267%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Lisa Steacy",
+     "title": "‘Tricky avalanche problem’: Public warning for B.C., Alberta backcountry extended",
+     "link": "https://www.ctvnews.ca/vancouver/article/tricky-avalanche-problem-public-warning-for-bc-alberta-backcountry-extended/",
+     "angle": "Ajoute le rappel des météorologues aux utilisateurs de l’arrière-pays de faire preuve de prudence.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/SZTMS6XHSVFKTKLV3FDXC3US5U.png?auth=c37ec884fa0f3554f3c81b0f6c8c97a32bdf50dd9fcf0d708f5897024de639fb&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Special avalanche warning for B.C. Interior, parts of Alberta extended to Jan. 4 (BC)",
+     "link": "https://www.castanet.net/news/BC/642334/Special-avalanche-warning-for-B-C-Interior-parts-of-Alberta-extended-to-Jan-4",
+     "angle": "Explique le lancement initial le 23 décembre et le fait que l’avis était sur le point d’expirer.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Prince George Citizen",
+     "author": "Colin Slark",
+     "title": "Special avalanche warning extended into new year",
+     "link": "https://www.princegeorgecitizen.com/local-news/special-avalanche-warning-extended-into-new-year-13175518",
+     "angle": "Précise que les zones visées par l’avis s’étendent dans et autour des Rocheuses, y compris Prince George.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/princegeorgematters/pgc-2026-12-23-avalanche.jpg;w=960",
+     "image_credit": "Avalanche Canada / snowgrouse"
+    }
+   ],
+   "regions": [
+    "bc-interior",
+    "northern-bc"
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Des employés de labo de Prince Rupert signent une convention avec SGS Minerals",
+   "summary": "Quatre employés de SGS Minerals et un employé occasionnel à Prince Rupert, en C.-B., ont signé leur première convention collective avec l’entreprise sous International Longshore and Warehouse Union Local 505.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Carolina de Ryk",
+     "title": "Prince Rupert, B.C., lab workers sign first collective agreement with SGS Minerals",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/prince-rupert-lab-workers-collective-agreement-sgs-minerals-9.7476010?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/28c4b1ef-d7eb-415f-b2ac-55d0cd07e66e,1798501952294/full/max/0/default.jpg?im=Crop%2Crect%3D%28490%2C1247%2C4382%2C2464%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "northern-bc"
+   ]
+  }
+ ]
+}
