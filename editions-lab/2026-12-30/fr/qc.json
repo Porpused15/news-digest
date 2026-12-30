@@ -1,0 +1,218 @@
+{
+ "format": 4,
+ "date": "2026-12-30",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 902,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Tempête de neige prive plus de 100 000 foyers québécois d'électricité",
+   "summary": "De la neige et de fortes rafales de vent ont balayé le Québec mardi, privant plus de 100 000 foyers d'électricité et fermant des autoroutes. Le ministère des Transports du Québec a conseillé aux automobilistes de faire preuve de prudence sur la route.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "Alessia Maratta",
+     "title": "Power outages and road closures after snowstorm sweeps through Quebec",
+     "link": "https://globalnews.ca/news/12209058/power-outages-que-snow-storm/",
+     "angle": "Rapporte les plus récents chiffres sur les pannes de courant, avec plus de 120 000 foyers touchés en fin de matinée.",
+     "also_in": [
+      "Toronto Star"
+     ],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/ca01e0451e06236eb048aa7917de58d58b6175f1107fc046decd6869f373739f_9e7410.jpg?quality=65&strip=all",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Joe Lofaro",
+     "title": "Nearly 100,000 Quebec households without power after winter snowstorm",
+     "link": "https://www.ctvnews.ca/montreal/article/more-than-70000-quebec-households-without-power-rem-shut-down-during-winter-storm/",
+     "angle": "Fournit les chiffres du début de la journée et des détails sur les rafales de vent qui ont frappé des parties de la province.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/OTFW4ZRQNZEEZN7WFPTXUDTXCM.jpg?auth=a3c90af36b0719f9df6d975ac6d6de2104c1a4791717fc7595ee617572b9a27e&smart=true&width=4080&height=3072",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec’s 1st big snow storm of the season triggers power outages, highway closures",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-snow-storm-power-outage-traffic-9.7476169?cmp=rss",
+     "angle": "Précise qu'il s'agissait de la première grande tempête de neige de la saison au Québec.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/37af850a-48df-4ecc-90c5-31f591acc039,1798552286197/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C281%2C5394%2C3034%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Neige et vents violents: près de 32 000 foyers québécois privés d’électricité",
+     "link": "https://www.journaldequebec.com/2026/12/29/plus-de-44-000-foyers-quebecois-prives-delectricite",
+     "angle": "Reportage en français avec un chiffre précédent de près de 32 000 foyers privés d'électricité.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/0902218e88b4a2be979949a7-dc31-4035-8e9f-f9c94e5a937a_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=3960&h=2379&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une tempête balaie le Québec et cause de nombreuses pannes de courant",
+     "link": "https://ici.radio-canada.ca/article/info/2310031/tempete-neige-hivernale-pannes-courant-electricite",
+     "angle": "Reportage en français incluant l'avertissement du ministère des Transports aux automobilistes.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-neige-quebec-29-decembre.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Winter storm slams into Quebec, knocking out power to tens of thousands",
+     "link": "https://montrealgazette.com/news/weather/montreal-weather-rem-closure-hydro-quebec-outages/",
+     "angle": "Couverture supplémentaire des impacts de la tempête à travers le Québec.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/xxxxx-3173_306920152.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "La BEI enquête sur une intervention fatale de la Sûreté du Québec en Roxton Pond",
+   "summary": "Le Bureau of Independent Investigations (BEI) enquêtera sur une intervention de la Sûreté du Québec en Roxton Pond, dans les Eastern Townships, au cours de laquelle une personne est décédée. Des policiers sont intervenus vers 17 h 20 lundi soir.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "BEI investigating SQ intervention in Eastern Townships",
+     "link": "https://montreal.citynews.ca/2026/12/29/bei-investigating-suspected-femicide-eastern-townships/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le taux d'occupation des civières a atteint 132 % dans les urgences québécoises",
+   "summary": "Le pic d'achalandage des urgences québécoises devrait survenir dans les prochains jours, selon Radio-Canada. L'urgence de Sept-Îles affiche le taux le plus élevé de la province, à 270 %, suivie de Baie-Comeau à 220 %.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Les urgences du Québec devraient connaître leur pic d’achalandage dans les prochains jours",
+     "link": "https://ici.radio-canada.ca/article/info/2310340/urgences-quebec-achalandage-civiere-congestion-hopitaux",
+     "angle": "Bilan provincial du taux d'occupation des civières et prévisions pour les prochains jours.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/urgence-chum-montreal-votre-retour-ohdio.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "À 270 %, l’urgence de Sept-Îles est la plus engorgée du Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2310279/urgences-cote-nord-achalandage-civieres",
+     "angle": "Classement des urgences les plus engorgées, avec Sept-Îles en tête à 270 % et Baie-Comeau au 220 %.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tout-terrain-cote-nord-urgences-sept-iles.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un projet pilote suisse sur la prescription de cocaïne intéresse des experts québécois",
+   "summary": "Un projet pilote lancé en Suisse en novembre dernier, qui permet à des médecins de prescrire de la cocaïne aux personnes dépendantes au crack, suscite l'intérêt d'experts au Québec.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Dépendance au crack : les médecins devraient-ils pouvoir prescrire de la cocaïne?",
+     "link": "https://ici.radio-canada.ca/article/info/2309995/prescription-cocaine-suisse-traitement-dependance",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fumer-crack-drogue-toronto.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "L'intelligence artificielle force les enseignants du supérieur à revoir leurs méthodes",
+   "summary": "La facilité de recourir à des outils d'intelligence artificielle pour préparer des travaux scolaires force des enseignants au collégial et à l'université à revoir leurs méthodes d'enseignement et d'évaluation des apprentissages.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "L’IA au CÉGEP et à l’Université",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2565923/ia-au-cegep-et-a-universite",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ordinateur-ia-classe-cegep-etudiants.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Le secteur touristique du Québec vise plus haut après une année record",
+   "summary": "Après une année record, l'industrie touristique du Québec vise encore plus haut pour 2027. La province a été incluse dans le classement « Best in Travel 2027 » de Lonely Planet, où elle est décrite comme la meilleure destination pour vivre la culture francophone en Amérique du Nord parmi 25 destinations.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "After record year, Quebec tourism industry aiming even higher for 2027",
+     "link": "https://www.ctvnews.ca/montreal/article/after-record-year-quebec-tourism-industry-aiming-even-higher-for-2027/",
+     "angle": "Aperçu bref des objectifs de l'industrie pour 2027.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QXYZLDWJXNFAPBYF467PYUV6JU.jpg?auth=fb7562bc15448f75ff8c4718e7b0efda0ccdda6958556fb4c28d71b54f9887f2&smart=true&width=4700&height=3133",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "After a record year, Quebec tourism sector is aiming even higher for 2027",
+     "link": "https://montreal.citynews.ca/2026/12/29/record-year-quebec-tourism/",
+     "angle": "Détaille l'inclusion du Québec dans le classement « Best in Travel 2027 » de Lonely Planet et la réaction de l'industrie.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Nez rouge offre un service de taxi aux consommateurs de cannabis pendant les Fêtes",
+   "summary": "Nez rouge, surtout connue pour aider les automobilistes québécois à rentrer chez eux en sécurité après avoir bu pendant les Fêtes, rappelle aux automobilistes que ses services sont aussi offerts aux personnes qui consomment du cannabis.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Hénia Ould-Hammou",
+     "title": "Consuming cannabis over the holidays in Quebec? Nez rouge wants to get you home safe",
+     "link": "https://www.cbc.ca/news/canada/montreal/saaq-cannabis-alcohol-nez-rouge-holidays-yeux-rouges-9.7476432?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3f050ec0-790e-4080-a0cf-7709468cb2f9,1798562114624/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C104%2C2000%2C1125%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

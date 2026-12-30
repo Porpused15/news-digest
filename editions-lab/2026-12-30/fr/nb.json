@@ -1,0 +1,112 @@
+{
+ "format": 4,
+ "date": "2026-12-30",
+ "edition": "nb",
+ "name": "New Brunswick",
+ "scanned": 902,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Le régulateur nucléaire ordonne à NB Power d'agir d'ici février",
+   "summary": "La Canadian Nuclear Safety Commission a ordonné à NB Power d'agir pour réduire ses niveaux de tritium d'ici février, menaçant de prendre des mesures au sujet de la contamination radioactive au Nouveau-Brunswick.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Matthew McClearn",
+     "title": "Nuclear regulator threatens action over radioactive contamination in New Brunswick",
+     "link": "https://www.theglobeandmail.com/business/article-nuclear-regulator-radioactive-contamination-new-brunswick/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/5HIA3JGYWVM4RIV4HJH6ZLQPIA.jpg?auth=3bd91f0c0a55d57ec1aa0d599120b855b3b192fae309356296b2f0fc1f6d847c&smart=true&width=3614&height=2451",
+     "image_credit": "Kevin Bissett"
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des milliers de Néo-Brunswickois toujours sans électricité après la tempête",
+   "summary": "Près de 6 000 clients de NB Power étaient toujours sans électricité à 17 h mardi, après qu'un système météorologique a coupé l'électricité pendant la nuit, principalement dans le comté de Carleton et la région de St. Martins.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Oliver Pearson",
+     "title": "Thousands of New Brunswickers still without power after Monday night storm",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/december-29-storm-power-outages-9.7476194?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/926c7dd6-f6f2-4df2-a254-fd1b9cbeb55a,1798586175319/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C167%2C1203%2C676%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Un sondage néo-brunswickois révèle que plusieurs jugent le salaire minimum trop bas",
+   "summary": "Le gouvernement Holt a sondé ce que certains Néo-Brunswickois, syndicats et employeurs pensent du salaire minimum. Plusieurs répondants, y compris certains employeurs, disent qu'il est trop bas.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Oliver Pearson",
+     "title": "Is minimum wage too low? N.B. survey shows some want major increase",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/minimum-wage-survey-results-new-brunswick-9.7476665?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/be073e47-8087-4841-b36d-b772f85d3e58,1790813425721/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5182%2C2914%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Wolastoqey deviendra une exigence d'emploi pour une Première Nation du N.-B.",
+   "summary": "Avec environ 100 locuteurs fluents de Wolastoqey restants, une communauté du Nouveau-Brunswick prend la revitalisation linguistique au sérieux. Dès 2034, les employés de la bande devront être en mesure de parler Wolastoqey, au moins conversationnellement.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sis'moqon",
+     "title": "Speaking Wolastoqey will soon be a job requirement for one First Nation in N.B.",
+     "link": "https://www.cbc.ca/news/indigenous/neqotkuk-wolastoqey-language-jobs-9.7465989?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/101429ce-c14d-4690-a763-3dd66bfe7912,1797533837450/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Un rapport conclut que les commissions régionales de services du N.-B. fonctionnent",
+   "summary": "Un examen des commissions régionales de services du Nouveau-Brunswick conclut qu'elles fonctionnent généralement bien, mais que des défis demeurent quant au partage des coûts.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Shane Magee",
+     "title": "N.B.'s regional service commissions working, but there's room to improve, report finds",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/regional-commissions-review-report-9.7476563?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/940c2dae-4771-4e5d-b6bd-57bd9c58c47d,1798571971389/full/max/0/default.jpg?im=Crop%2Crect%3D%2852%2C259%2C3920%2C2205%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

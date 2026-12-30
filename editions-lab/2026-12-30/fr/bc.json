@@ -1,0 +1,131 @@
+{
+ "format": 4,
+ "date": "2026-12-30",
+ "edition": "bc",
+ "name": "British Columbia",
+ "scanned": 902,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Éducation",
+   "headline": "Le gel des prêts étudiants de la C.-B. défendu malgré des fraudes présumées de 30 $M",
+   "summary": "Des documents judiciaires défendant le gel des prêts étudiants pour les établissements privés du gouvernement de la B.C. indiquent qu'environ 30 millions de dollars en fraudes présumées étaient liés au programme l'an dernier et suggèrent que certains emprunteurs ignorent peut-être qu'ils sont inscrits comme étudiants dans des établissements privés. Certains collèges affichaient des taux de croissance dépassant 3 000 %. Des étudiants et des représentants d'établissements privés de formation ont porté l'affaire en justice.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "",
+     "title": "Roughly $30-million in alleged fraud tied to B.C. student loan program last year, court documents say",
+     "link": "https://www.theglobeandmail.com/canada/article-bc-student-loans-fraud-court-documents/",
+     "angle": "Met l'accent sur le chiffre de 30 millions de dollars en fraudes et sur les emprunteurs qui pourraient ignorer être inscrits dans des établissements privés.",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/4JBX7WVUIBHERBS5XHUTIYSUGA.JPG?auth=93398844459dfa86ffaa1f51fb64f50241476cd874b8d42c2ab40ce4c5639c7b&smart=true&width=6500&height=4383",
+     "image_credit": "ETHAN CAIRNS"
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "New details on B.C. student loan freeze revealed in court documents",
+     "link": "https://toronto.citynews.ca/2026/12/29/b-c-government-defends-student-loan-freeze-citing-30m-lost-to-fraud-last-year/",
+     "angle": "Détaille les documents judiciaires, y compris des collèges dont les taux de croissance dépassent 3 000 % et les fraudeurs qui se font passer pour des étudiants.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CTV News",
+      "CambridgeToday",
+      "Collingwood Today",
+      "GuelphToday",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "B c government defends student loan freeze citing 30m lost to fraud last year",
+     "link": "https://www.thestar.com/news/canada/british-columbia/b-c-government-defends-student-loan-freeze-citing-30m-lost-to-fraud-last-year/article_b2179d21-4481-56f7-9493-8b59c461f3b9.html",
+     "angle": "Traite de la défense du gel par le gouvernement de la B.C., qui invoque le chiffre de 30 millions de dollars en fraudes.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La Colombie-Britannique défend le gel des prêts étudiants, invoquant des fraudes",
+     "link": "https://ici.radio-canada.ca/article/info/2310241/gouvernement-cb-fraudes-prets-etudiants",
+     "angle": "Rapporte que des étudiants et des représentants d'établissements privés ont porté la question en justice.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/etudiants-87223.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La cheffe par intérim de B.C. NDP tente de stabiliser le parti après des élections anticipées",
+   "summary": "La cheffe par intérim de B.C. NDP, Jennifer Whiteside, travaille à stabiliser le parti après une catastrophic appel à des élections anticipées, tandis que Jagrup Kahlon envisage de se lancer dans une course à la chefferie. Dans une interview au Tyee, Whiteside dit que l'effort de reconstruction est « un marathon, pas un sprint ».",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "Mark Page",
+     "title": "Whiteside works to stabilize B.C. NDP while Kahlon mulls leadership run",
+     "link": "https://vicnews.com/2026/12/29/whiteside-works-to-stabilize-b-c-ndp-while-kahlon-mulls-leadership-run/",
+     "angle": "Couvre à la fois les efforts de stabilisation de Whiteside et la course possible de Kahlon à la chefferie.",
+     "also_in": [
+      "Nanaimo News Bulletin"
+     ],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "The Tyee",
+     "author": "Andrew MacLeod",
+     "title": "Jennifer Whiteside: ‘This Is a Marathon, Not a Sprint’",
+     "link": "https://thetyee.ca/News/2026/12/30/Jennifer-Whiteside-Marathon-Not-Sprint/",
+     "angle": "Entrevue en profondeur avec Whiteside sur la reconstruction du parti.",
+     "also_in": [],
+     "image": "https://thetyee.ca/News/2026/10/29/SharmaWhitesideFarnworth.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des experts disent que B.C. est une cible de choix pour les cybercriminels",
+   "summary": "Alors qu'Ottawa met en œuvre un nouveau plan d'action en cybersécurité invoquant une hausse de l'utilisation malveillante de l'IA, des experts mettent en garde que B.C. pourrait être une cible de choix pour les cybercriminels en raison de son rôle dans le commerce international et les industries technologiques.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Arden McLeod",
+     "title": "Experts warn B.C. is a prime target for cybercriminals. Here's what you should know",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/bc-prime-target-for-cybercrime-9.7469177?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0d680b3e-05aa-4c26-9bb7-fc827ff508f1,1761925963835/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

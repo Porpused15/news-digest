@@ -1,0 +1,95 @@
+{
+ "format": 4,
+ "date": "2026-12-30",
+ "edition": "yt",
+ "name": "Yukon",
+ "scanned": 902,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les défis énergétiques du Yukon : de la planification à l'exécution",
+   "summary": "La première année au pouvoir du gouvernement Yukon Party a été marquée par des mises en garde sur les pannes de courant, des revirements de politique et un appui fédéral au réseau électrique.",
+   "articles": [
+    {
+     "outlet": "Yukon News",
+     "author": "Jake Howarth",
+     "title": "Year in review: Yukon’s energy woes move from planning to execution",
+     "link": "https://yukon-news.com/2026/12/29/year-in-review-yukons-energy-woes-move-from-planning-to-execution/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un potentiel géothermique supérieur à la moyenne au Yukon",
+   "summary": "La chercheuse Jasmin Raymond dit que le Yukon possède un grand potentiel géothermique, la région de Whitehorse en particulier semblant prometteuse. Le ministre de l'Énergie du territoire dit que le gouvernement mettra au point une législation pour les projets géothermiques au cours des deux prochaines années.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Nancy Thomson",
+     "title": "Expert sees 'higher than average' potential for geothermal energy in the Yukon",
+     "link": "https://www.cbc.ca/news/canada/north/whitehorse-most-promising-for-development-9.7475745?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.7151411,1712689977000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C375%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "L'avenir d'un foyer d'hébergement à Whitehorse demeure incertain",
+   "summary": "Des différends contractuels, un prolongement jusqu'à mars 2027 et la recherche d'un opérateur façonnent les plans relatifs au foyer d'hébergement de Whitehorse.",
+   "articles": [
+    {
+     "outlet": "Yukon News",
+     "author": "Jake Howarth",
+     "title": "Year in review: Whitehorse shelter future remains unsettled ahead of 2027",
+     "link": "https://yukon-news.com/2026/12/29/year-in-review-whitehorse-shelter-future-remains-unsettled-ahead-of-2027/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Le Yukon annule la décision de subdiviser un lot de Ten Mile",
+   "summary": "La décision de la juge Karen Wenckebach, rendue le 14 décembre, invoque la santé du troupeau de caribous Southern Lakes comme l'une des principales raisons du renversement de la décision.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Julien Greene",
+     "title": "Yukon judge tosses decision to subdivide Ten Mile lot",
+     "link": "https://www.cbc.ca/news/canada/north/yukon-first-nation-carcross-tagish-development-subdivision-environment-9.7476789?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/63188f86-a64c-4a64-9dba-0b72f861c594,1772562755028/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C144%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

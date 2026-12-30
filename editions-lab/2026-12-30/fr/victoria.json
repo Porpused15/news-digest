@@ -1,0 +1,171 @@
+{
+ "format": 4,
+ "date": "2026-12-30",
+ "edition": "victoria",
+ "name": "Victoria & Vancouver Island",
+ "scanned": 902,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des tempêtes frappent la côte de la C.-B. de vents de 100 km/h",
+   "summary": "Des vents puissants dépassant 100 km/h, des inondations côtières et des risques d'avalanches frappent des parties de la C.-B. alors qu'une autre tempête approche. Environment Canada indique que la surcote cyclonique produira de grandes vagues qui, combinées aux marées hautes, entraîneront des inondations modérées à importantes sur la côte Sud de la C.-B., y compris l'est de l'île de Vancouver, le Grand Victoria et les régions côtières du Grand Vancouver. B.C. Ferries a annulé plusieurs traversiers, et deux traversées supplémentaires entre Swartz Bay et Tsawwassen risquent d'être annulées le 30 décembre.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Another storm to hit B.C. coast battered by 100 km/h wind gusts",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/bc-coast-weather-warnings-avalanche-9.7476658?cmp=rss",
+     "angle": "Les prévisions de Environment Canada sur la surcote cyclonique, les grandes vagues et les inondations partout sur la côte Sud.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0fd4fb2f-e9dd-40f4-83fb-8e302a4a762f,1798577856545/full/max/0/default.jpg?im=Crop%2Crect%3D%282036%2C2007%2C6239%2C3509%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "Storm whips B.C. coast with winds in excess of 100 km/h as another approaches",
+     "link": "https://www.guelphtoday.com/national-news/storm-whips-bc-coast-with-winds-in-excess-of-100-kmh-as-another-approaches-13177556",
+     "angle": "Aperçu plus général des vents, des inondations côtières et des risques d'avalanches à travers la C.-B., avec d'autres tempêtes au programme.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CTV News",
+      "CambridgeToday",
+      "Collingwood Today",
+      "Global News",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c685f1595c04b48483e3816f9fe8e465d618d241e735ddf3831641ebb0417e57.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Kaija Jussinoja",
+     "title": "Some roads closing in Vancouver amid coastal flooding warning",
+     "link": "https://www.ctvnews.ca/vancouver/article/some-roads-closing-in-vancouver-amid-coastal-flooding-warning/",
+     "angle": "Fermetures de routes dans le centre-ville et le sud de Vancouver alors que l'avertissement d'inondation côtière reste en vigueur.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/TBJRSWKR4VDJ7C74VN7UIPYXIE.jpeg?auth=d213b33a03bb0bcb015c9591a8b4f2146a283881566ff199500d0f3afb35263b&smart=true&width=2000&height=1500",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Steven Chua",
+     "title": "B.C. Ferries cancels Haida Gwaii sailings due to hurricane-force winds",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/gale-warning-ferry-cancellations-bc-9.7476906?cmp=rss",
+     "angle": "Annulations de B.C. Ferries pour les traversées vers Haida Gwaii en raison de vents de force ouragan.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4123270,1495200316000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C620%2C348%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Victoria News",
+     "author": "Tony Trozzo",
+     "title": "2 Swartz Bay-Tsawwassen sailings at risk of cancellation Wednesday",
+     "link": "https://vicnews.com/2026/12/29/2-swartz-bay-tsawwassen-sailings-at-risk-of-cancellation-wednesday/",
+     "angle": "Deux traversées entre Swartz Bay et Tsawwassen risquent d'être annulées le 30 décembre.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver",
+    "victoria",
+    "northern-bc"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "La vallée de Comox recrute plus de 100 professionnels de la médecine familiale depuis 2020",
+   "summary": "Plus de 100 médecins de famille et infirmières praticiennes spécialisées se sont installés dans la région de la Comox Valley depuis 2020, selon la présidente d'un comité de recrutement de médecins de famille dans la région centrale de l'île de Vancouver. Le nombre de personnes sans médecin de famille attitré a diminué de plus de moitié.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Maryse Zeidler",
+     "title": "B.C.'s Comox Valley region has recruited more than 100 primary care providers since 2020",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/comox-valley-doctors-nurse-practitioners-9.7467939?cmp=rss",
+     "angle": "Détails fournis par la présidente du comité de recrutement, dont la baisse des patients sans médecin attitré.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/bc4b624e-e14f-4505-923a-7906f5699ac7,1792714363259/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C2048%2C1152%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plus de 100 professionnels de santé recrutés dans la vallée de Comox depuis 2020",
+     "link": "https://ici.radio-canada.ca/article/info/2310187/recrutement-medecins-famille-comox-vallee",
+     "angle": "Couverture en français des mêmes gains de recrutement.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/recrutement-medecins-famille-comox-vallee.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Les blessures d'une femme de Victoria ne constituent pas un « préjudice grave » : l'IIO",
+   "summary": "L'Independent Investigations Office a conclu que les blessures subies par une femme lors d'une encounter avec la police le 25 novembre à Victoria ne répondent pas au seuil du « préjudice grave ». L'incident a entraîné le déploiement de l'Équipe d'intervention d'urgence, du service cynophile et de négociateurs en gestion de crise.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "Tony Trozzo",
+     "title": "Woman’s injuries fall short of ‘serious harm’ after police encounter in Victoria: IIO",
+     "link": "https://vicnews.com/2026/12/29/womans-injuries-fall-short-of-serious-harm-after-police-encounter-in-victoria-iio/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Les heures de service du bus de Nanaimo prolongées pour le Réveillon avec patrouilles de la RCMP",
+   "summary": "Les heures de service du transport en commun de Nanaimo seront prolongées pour le Réveillon, et la RCMP dit aux automobilistes de s'attendre à des patrouilles policières supplémentaires et à des points de contrôle routier.",
+   "articles": [
+    {
+     "outlet": "Nanaimo News Bulletin",
+     "author": "Robert Barron",
+     "title": "Nanaimo bus hours extended for New Year’s Eve, RCMP say they will be vigilant",
+     "link": "https://nanaimobulletin.com/2026/12/29/nanaimo-bus-hours-extended-for-new-years-eve-rcmp-say-they-will-be-vigilant/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "victoria"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2026-12-30",
+ "edition": "bc-interior",
+ "name": "Okanagan, Kamloops & Kootenays",
+ "scanned": 902,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Un avertissement spécial d'avalanche prolongé dans l'Ouest canadien",
+   "summary": "Un avertissement spécial d'avalanche demeure en vigueur pour une vaste partie de l'intérieur de la Colombie-Britannique et des Rocheuses.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Un avertissement spécial d’avalanche prolongé dans l’Ouest canadien",
+     "link": "https://ici.radio-canada.ca/article/info/2310140/avertissement-avalanche-cb-alberta-prolongation",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/avalanche-moto-neige-pine-pass-danger-canada.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Vernon soumet son budget préliminaire de 2027 à la consultation publique",
+   "summary": "La City of Vernon a publié son projet de budget de 2027 et son plan financier de 2027 à 2031 pour examen public avant les délibérations de janvier. Le plan expose les priorités de la ville, les coûts fixes et les changements budgétaires proposés.",
+   "articles": [
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "City of Vernon asking for input into 2027 budget and financial plan (Vernon)",
+     "link": "https://www.castanet.net/news/Vernon/642497/City-of-Vernon-asking-for-input-into-2027-budget-and-financial-plan",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  },
+  {
+   "topic": "Éducation",
+   "headline": "Le conseil scolaire Kamloops-Thompson approuve un plan de dépenses de 4,9 millions de dollars",
+   "summary": "Les conseillers scolaires de Kamloops-Thompson ont approuvé un plan de dépenses de 4,87 millions de dollars tiré de la subvention destinée aux installations pour l'année scolaire 2027-2028, afin de financer des améliorations et des réparations, alors que le district lutte avec un fossé de financement croissant pour maintenir ses bâtiments vieillissants.",
+   "articles": [
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "SD73 board approves $4.9M spending plan for school upgrades, repair work (Kamloops)",
+     "link": "https://www.castanet.net/news/Kamloops/642361/SD73-board-approves-4-9M-spending-plan-for-school-upgrades-repair-work",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bc-interior"
+   ]
+  }
+ ]
+}

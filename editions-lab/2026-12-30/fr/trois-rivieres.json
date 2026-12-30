@@ -1,0 +1,57 @@
+{
+ "format": 4,
+ "date": "2026-12-30",
+ "edition": "trois-rivieres",
+ "name": "Trois-Rivières, Mauricie & Centre-du-Québec",
+ "scanned": 902,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Des pannes de courant privent des milliers de foyers d'électricité",
+   "summary": "Plus de la moitié de Trois-Rivières est restée sans électricité, la Mauricie étant particulièrement touchée. Plusieurs centaines de pannes ont aussi été recensées au Centre-du-Québec, et Hydro-Québec indique que le rétablissement pourrait se faire attendre jusqu'à 16 h.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plus de la moitié de Trois-Rivières est plongée dans le noir",
+     "link": "https://ici.radio-canada.ca/article/info/2310062/tempete-neige-panne-electrique-route",
+     "angle": "Situation à Trois-Rivières et en Mauricie, où plus de la moitié de la ville est sans électricité.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neige-tempete-parc-champlain-trois-rivieres.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plusieurs centaines de pannes de courant au Centre-du-Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2310161/tempete-panne-electricite-gleason-ski",
+     "angle": "Pannes au Centre-du-Québec et délai de rétablissement indiqué par Hydro-Québec.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-victoriaville.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  }
+ ]
+}

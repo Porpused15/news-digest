@@ -1,0 +1,88 @@
+{
+ "format": 4,
+ "date": "2026-12-30",
+ "edition": "mb",
+ "name": "Manitoba",
+ "scanned": 902,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Wab Kinew dresse le bilan et parle des élections dans une interview de fin d'année",
+   "summary": "Le premier ministre Wab Kinew dit que les Manitobains devraient voir des progrès dans le système de santé de la province et dans les délais d'attente l'an prochain. Il a aussi parlé du changement d'heure dans son entrevue de fin d'année, alors qu'une élection provinciale est attendue.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Charles Lefebvre",
+     "title": "Kinew talks health care, time change and next election in year-end interview",
+     "link": "https://www.ctvnews.ca/winnipeg/article/kinew-talks-health-care-time-change-and-next-election-in-year-end-interview/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/2FXWYVJQDBEX5FJ4SQBRDXWVVI.jpeg?auth=0f28eca355b069826ba2c5e768a86441807d7e5fdbff3ee4ed5d9f339433e18d&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Le député progressiste-conservateur Rick Wowchuk ne se représentera pas au Manitoba",
+   "summary": "Rick Wowchuk, le député Progressive Conservative de Swan River, a annoncé qu'il ne se représentera pas lors de l'élection provinciale de l'an prochain. Il a représenté la circonscription pendant 10 ans.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Ian Froese",
+     "title": "Rick Wowchuk latest Tory MLA to bow out ahead of Manitoba's 2027 election",
+     "link": "https://www.cbc.ca/news/canada/manitoba/rick-wowchuk-tory-mla-will-not-seek-reelection-9.7476642?cmp=rss",
+     "angle": "Situe l'annonce dans une série de députés progressistes-conservateurs qui se retirent.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.3723850,1471385040000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Devon McKendrick",
+     "title": "Rick Wowchuk latest PC MLA to not seek re-election next year",
+     "link": "https://www.ctvnews.ca/winnipeg/article/rick-wowchuk-latest-pc-mla-to-not-seek-re-election-next-year/",
+     "angle": "Ajoute que M. Wowchuk a représenté Swan River pendant 10 ans.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/SQZZL6JVHFFXRLEMOMSZ7UTEWY.jpeg?auth=b1eb3c5e6cb44d1e2d9af19cdae219224a430e41718fee0b723429a14a5560dd&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "La douceur et le manque de neige retardent les activités hivernales au Manitoba",
+   "summary": "La douceur inhabituelle et le manque de neige au Manitoba retardent le patinage et les activités de motoneige, ce qui menace les revenus de l'industrie hivernale.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Sans froid ni neige, la saison hivernale patine au Manitoba",
+     "link": "https://ici.radio-canada.ca/article/info/2310174/patinage-motoneige-manque-neige-manitoba",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/videojournal/16x9/sentier-glace-nestaweya-la-fourche-winnipeg-patin.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

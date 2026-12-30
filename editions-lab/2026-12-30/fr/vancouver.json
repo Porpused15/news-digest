@@ -1,0 +1,121 @@
+{
+ "format": 4,
+ "date": "2026-12-30",
+ "edition": "vancouver",
+ "name": "Metro Vancouver, Fraser Valley & Sea-to-Sky",
+ "scanned": 902,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des tempêtes frappent la côte de la C.-B. de vents de 100 km/h",
+   "summary": "Des vents puissants dépassant 100 km/h, des inondations côtières et des risques d'avalanches frappent des parties de la C.-B. alors qu'une autre tempête approche. Environment Canada indique que la surcote cyclonique produira de grandes vagues qui, combinées aux marées hautes, entraîneront des inondations modérées à importantes sur la côte Sud de la C.-B., y compris l'est de l'île de Vancouver, le Grand Victoria et les régions côtières du Grand Vancouver. B.C. Ferries a annulé plusieurs traversiers, et deux traversées supplémentaires entre Swartz Bay et Tsawwassen risquent d'être annulées le 30 décembre.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Another storm to hit B.C. coast battered by 100 km/h wind gusts",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/bc-coast-weather-warnings-avalanche-9.7476658?cmp=rss",
+     "angle": "Les prévisions de Environment Canada sur la surcote cyclonique, les grandes vagues et les inondations partout sur la côte Sud.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/0fd4fb2f-e9dd-40f4-83fb-8e302a4a762f,1798577856545/full/max/0/default.jpg?im=Crop%2Crect%3D%282036%2C2007%2C6239%2C3509%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "GuelphToday",
+     "author": "Canadian Press",
+     "title": "Storm whips B.C. coast with winds in excess of 100 km/h as another approaches",
+     "link": "https://www.guelphtoday.com/national-news/storm-whips-bc-coast-with-winds-in-excess-of-100-kmh-as-another-approaches-13177556",
+     "angle": "Aperçu plus général des vents, des inondations côtières et des risques d'avalanches à travers la C.-B., avec d'autres tempêtes au programme.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CTV News",
+      "CambridgeToday",
+      "Collingwood Today",
+      "Global News",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday",
+      "Toronto Star"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c685f1595c04b48483e3816f9fe8e465d618d241e735ddf3831641ebb0417e57.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Kaija Jussinoja",
+     "title": "Some roads closing in Vancouver amid coastal flooding warning",
+     "link": "https://www.ctvnews.ca/vancouver/article/some-roads-closing-in-vancouver-amid-coastal-flooding-warning/",
+     "angle": "Fermetures de routes dans le centre-ville et le sud de Vancouver alors que l'avertissement d'inondation côtière reste en vigueur.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/TBJRSWKR4VDJ7C74VN7UIPYXIE.jpeg?auth=d213b33a03bb0bcb015c9591a8b4f2146a283881566ff199500d0f3afb35263b&smart=true&width=2000&height=1500",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Steven Chua",
+     "title": "B.C. Ferries cancels Haida Gwaii sailings due to hurricane-force winds",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/gale-warning-ferry-cancellations-bc-9.7476906?cmp=rss",
+     "angle": "Annulations de B.C. Ferries pour les traversées vers Haida Gwaii en raison de vents de force ouragan.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4123270,1495200316000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C620%2C348%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Victoria News",
+     "author": "Tony Trozzo",
+     "title": "2 Swartz Bay-Tsawwassen sailings at risk of cancellation Wednesday",
+     "link": "https://vicnews.com/2026/12/29/2-swartz-bay-tsawwassen-sailings-at-risk-of-cancellation-wednesday/",
+     "angle": "Deux traversées entre Swartz Bay et Tsawwassen risquent d'être annulées le 30 décembre.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver",
+    "victoria",
+    "northern-bc"
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Des centaines de personnes manifestent devant le consulat des U.S. à Vancouver",
+   "summary": "Une foule de centaines de personnes a envahi la rue devant le consulat des U.S. dans le centre-ville de Vancouver lundi soir en réponse aux frappes aériennes américaines sur Cuba.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Ian Holliday",
+     "title": "Large crowd rallies at U.S. consulate in Vancouver after Cuba airstrike",
+     "link": "https://www.ctvnews.ca/vancouver/article/large-crowd-rallies-at-us-consulate-in-vancouver-after-cuba-airstrike/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/HI2K2AQDIBGVNC576JBDHZYLGU.png?auth=0022681a9dfc425777c500240ead7b1915cf89d15fd6689443a982327a8f3513&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "vancouver"
+   ]
+  }
+ ]
+}
