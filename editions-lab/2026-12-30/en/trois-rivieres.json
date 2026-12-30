@@ -1,0 +1,57 @@
+{
+ "format": 4,
+ "date": "2026-12-30",
+ "edition": "trois-rivieres",
+ "name": "Trois-Rivières, Mauricie & Centre-du-Québec",
+ "scanned": 902,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "Power outages leave thousands of homes without electricity",
+   "summary": "More than half of Trois-Rivières was left without electricity, with the Mauricie region particularly hard hit. Several hundred outages were also reported in Centre-du-Québec, and Hydro-Québec says restoration could take until 4 p.m.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plus de la moitié de Trois-Rivières est plongée dans le noir",
+     "link": "https://ici.radio-canada.ca/article/info/2310062/tempete-neige-panne-electrique-route",
+     "angle": "Situation in Trois-Rivières and the Mauricie, where more than half the city is without electricity.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neige-tempete-parc-champlain-trois-rivieres.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Plusieurs centaines de pannes de courant au Centre-du-Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2310161/tempete-panne-electricite-gleason-ski",
+     "angle": "Outages in Centre-du-Québec and the restoration timeline indicated by Hydro-Québec.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-victoriaville.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres"
+   ]
+  }
+ ]
+}
