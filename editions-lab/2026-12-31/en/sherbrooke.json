@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-31",
+ "edition": "sherbrooke",
+ "name": "Sherbrooke & Eastern Townships",
+ "scanned": 909,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Saint-Romain church destroyed by fire last April",
+   "summary": "The mayor of Saint-Romain, Amélie Isabel, described the fire that destroyed the village church last April as the loss of the \"heart of the village.\"",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Incendie de l’église de Saint-Romain: « C’était le cœur du village »",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/par-ici-l-info/segments/rattrapage/2566361/retour-sur-incendie-eglise-municipalite-saint-romain",
+     "angle": "The mayor's description of the church fire as the loss of the village's heart.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/incendie-eglise-saint-romain-recul.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "sherbrooke"
+   ]
+  },
+  {
+   "topic": "Health",
+   "headline": "No break for blood collections during the holidays",
+   "summary": "Héma-Québec expects about 90 donors on Wednesday at the Centre Julien-Ducharme in Sherbrooke, with blood collections continuing without interruption during the holidays.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Pas de pause pendant les Fêtes pour les collectes de sang",
+     "link": "https://ici.radio-canada.ca/article/info/2310489/collecte-sang-fete-hema-quebec",
+     "angle": "Collections continue without pause during the holidays.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/collecte-sang-hema-quebec-fetes.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "sherbrooke"
+   ]
+  }
+ ]
+}
