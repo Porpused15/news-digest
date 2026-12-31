@@ -1,0 +1,105 @@
+{
+ "format": 4,
+ "date": "2026-12-31",
+ "edition": "nb",
+ "name": "New Brunswick",
+ "scanned": 909,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Susan Holt annoncera un remaniement ministériel",
+   "summary": "La première ministre du Nouveau-Brunswick, Susan Holt, a confirmé dans des entrevues de fin d'année qu'elle procédera à un remaniement ministériel. Elle a indiqué que ce remaniement aura lieu « probablement » en janvier.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Susan Holt fera bientôt un remaniement ministériel",
+     "link": "https://ici.radio-canada.ca/article/info/2310476/susan-holt-remaniement-ministeriel-ministre",
+     "angle": "Précise que le remaniement aura lieu probablement en janvier.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/susan-holt-18946.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Remaniement ministériel à venir à Fredericton?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2566564/remaniement-ministeriel-debut-2007-on-en-parle-avec-politologue-roger-ouellet",
+     "angle": "Ajoute que le remaniement est attendu en 2027 et que la confirmation est survenue dans plusieurs entrevues de fin d'année.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/susan-holt-premiere-ministre-nb-30719.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Première tempête de neige majeure de la saison au N.-B.",
+   "summary": "Une grande partie du Nouveau-Brunswick a reçu la première chute de neige importante de l'hiver, mercredi. La tempête a causé des routes en désordre et des pannes de courant à travers la province.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sam Farley",
+     "title": "First major snowstorm of season for N.B. brings messy roads, power outages",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-snowstorm-december-30-9.7477461?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/f6569347-3e1f-4632-8f76-a3555953d82b,1798673281257/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C150%2C1600%2C900%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Les rivières du Nouveau-Brunswick atteignent un sommet historique",
+   "summary": "Les rivières, ruisseaux et cours d'eau du Nouveau-Brunswick ont atteint des niveaux d'eau historiquement hauts le 30 décembre, par rapport au même jour du calendrier au cours des années précédentes.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Anna Mandin",
+     "title": "New Brunswick rivers hit all-time high for late December",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/new-brunswick-rivers-hit-all-time-high-for-late-december/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/3LCSDQSZAVBYBNFJJJ4LPWJMYI.bmp?auth=605d15d5e2c86ab074b92e14e0ef606dab6edb7ce765f1ca94ac13f0400655f7&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La première ministre du N.-B. voit des raisons d'espérer",
+   "summary": "Alors que le Nouveau-Brunswick se prépare à entrer en 2027 sous l'ombre des tarifs et de la crise du coût de la vie, la première ministre Susan Holt voit des raisons d'espérer.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Sean Mott",
+     "title": "New Brunswick premier sees reasons for hope in 2027",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/new-brunswick-premier-sees-reasons-for-hope-in-2027/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/NBCT4W43SJHIZED3G3WUMPP3OM.jpeg?auth=72c80d99bec2159458c68a8ceb38b142f0a147287226dc5cb930feb8c81ba70a&smart=true&width=4032&height=2268",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

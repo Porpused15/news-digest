@@ -1,0 +1,95 @@
+{
+ "format": 4,
+ "date": "2026-12-31",
+ "edition": "sk",
+ "name": "Saskatchewan",
+ "scanned": 909,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique provinciale",
+   "headline": "Nucléaire, guerre commerciale et polémiques ont dominé la politique Saskatchewane en 2026",
+   "summary": "Radio-Canada dresse le bilan des quatre sujets qui ont marqué l'actualité politique saskatchewanaise au cours de l'année 2026, dont le nucléaire et la guerre commerciale.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Nucléaire, guerre commerciale et polémiques ont marqué l’année politique 2026",
+     "link": "https://ici.radio-canada.ca/article/info/2307357/bilan-politique-saskatchewan-2026",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bilan-politique-saskatchewan-2026.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "L'investissement minier en Saskatchewan devrait dépasser 7,2 G$ en 2026",
+   "summary": "L'investissement minier en Saskatchewan devrait dépasser 7,2 G$ en 2026, stimulé par l'approbation de projets d'uranium et l'augmentation de l'exploration aurifère qui appuient de nouveaux projets de développement.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Nicole Goldsworthy, Local Journalism Initiative Reporter, SaskToday",
+     "title": "Uranium, gold exploration drive Saskatchewan resource activity",
+     "link": "https://www.sasktoday.ca/business/uranium-gold-exploration-drive-saskatchewan-resource-activity-13146621",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/k-s-potash-canada.jpg;w=960",
+     "image_credit": "Courtesy of Chris Beaudry- Kelvington/Wadena Facebook"
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "SaskEnergy met fin à son programme de subvention en efficacité énergétique",
+   "summary": "Un groupe de constructeurs de maisons de la Saskatchewan dit être déçu par la décision de SaskEnergy de mettre fin à un programme de subvention qui aidait à compenser le coût de la construction de maisons économes en énergie.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Stacey Hein",
+     "title": "Sask. builders disappointed as SaskEnergy winds down energy efficiency rebate program",
+     "link": "https://www.ctvnews.ca/saskatoon/article/sask-builders-disappointed-as-saskenergy-winds-down-energy-efficiency-rebate-program/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/J77W63SQ2VHLJDOKLWJPWA5VHE.jpg?auth=0c40881e73ee60ca0beb8b8d0189dd40f5e35b5e11a1e7bae4c75b7d7fcc6f8f&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La députée Lori Carr fait le bilan d'une année chargée à la circonscription et au cabinet",
+   "summary": "La députée de Estevan-Big Muddy Lori Carr fait le bilan de l'ouverture d'un appareil d'IRM, des progrès d'une nouvelle maison pour aînés et des répercussions que ceux-ci pourraient avoir à l'échelle provinciale.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "SaskToday",
+     "title": "A busy year in the constituency and cabinet for MLA Lori Carr",
+     "link": "https://www.sasktoday.ca/southeast/estevan-mercury/a-busy-year-in-the-constituency-and-cabinet-for-mla-lori-carr-13149359",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/politics-provincial/carrnov16.jpeg;w=960",
+     "image_credit": "John Cairns"
+    }
+   ]
+  }
+ ]
+}

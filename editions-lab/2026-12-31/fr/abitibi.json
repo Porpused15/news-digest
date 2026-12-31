@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-31",
+ "edition": "abitibi",
+ "name": "Abitibi-Témiscamingue & Nord-du-Québec",
+ "scanned": 909,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Santé Québec ne dévoile pas les secteurs touchés par un bris ambulancier",
+   "summary": "Santé Québec ne révèle pas quels secteurs sont visés par un bris de service ambulancier. La CSN y voit le signe d'une crise qui perdure.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Bris de service ambulancier : Santé Québec ne dévoile pas les secteurs touchés",
+     "link": "https://ici.radio-canada.ca/article/info/2310411/abitibi-temiscamingue-services-sante-ambulance",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/videojournal/16x9/vjat-ambulances-decouverture-abitibi.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Huit pairs aidants autistes formés par un programme structuré",
+   "summary": "Un enseignement de 19 séances théoriques et 70 heures de stage a permis de former huit pairs aidants qui aident leurs pairs dans le domaine de la santé mentale.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Santé mentale : quand des personnes autistes aident leurs pairs",
+     "link": "https://ici.radio-canada.ca/article/info/2310265/autisme-pairs-aidants-formation-uqat",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/uqat-universite-campus-rouyn-noranda.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "abitibi"
+   ]
+  }
+ ]
+}

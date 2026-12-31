@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-31",
+ "edition": "saint-john",
+ "name": "Saint John & Southern New Brunswick",
+ "scanned": 909,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Une mère de Saint John s'inquiète pour l'avenir d'un centre",
+   "summary": "Hidden Secret Recovery Centre, un centre privé de traitement des dépendances à Hampton, a suspendu son programme de soins résidentiels et fait face à un avenir incertain. Une mère de Saint John dont le fils y a été traité a affirmé qu'une fermeture éventuelle serait une grande perte.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Nipun Tiwari",
+     "title": "Saint John mother of man helped by Hampton recovery centre worries for its future",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/hampton-hidden-secret-recovery-centre-9.7477552?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/18463ddb-7158-4315-92d6-4b5db5ce8614,1798666605730/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C352%2C1461%2C821%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saint-john"
+   ]
+  },
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des services d'incendie aident une station rurale après un cambriolage",
+   "summary": "Cela fait près d'un mois que le Elmsville Fire Department a été fracassé et qu'il a vu des équipements d'une valeur de plusieurs milliers de dollars volés du hall. D'autres services d'incendie aident maintenant la station à se réapprovisionner.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Avery MacRae",
+     "title": "N.B. fire departments helping rural station restock equipment following break-in",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/nb-fire-departments-helping-rural-station-restock-equipment-following-break-in/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/526OVKGZQVCL5H66CHCAU6CMHY.jpeg?auth=0519ad41d747fd7920acc0691acfe1b03b00692a52989f49ddf594e47b08244a&smart=true&width=4032&height=2268",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saint-john"
+   ]
+  }
+ ]
+}

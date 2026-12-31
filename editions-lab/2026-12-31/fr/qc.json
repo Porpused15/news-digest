@@ -1,0 +1,213 @@
+{
+ "format": 4,
+ "date": "2026-12-31",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 909,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "18 féminicides conjugaux au Québec en 2026, un bilan record",
+   "summary": "Selon une compilation du Journal de Québec, 18 femmes auraient été tuées par un conjoint ou un ex-conjoint en 2026, dépassant le bilan de 2021. En Estrie, l'ex-conjoint de Raphael Desrochers, tuée présumément par Maxime Tremblay, portait un bracelet antirapprochement. Des experts mettent en garde contre le risque accru de violence domestique pendant les Fêtes.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Record de féminicides conjugaux au Québec: 18 femmes auraient été tuées par un conjoint ou ex en 2026",
+     "link": "https://www.journaldequebec.com/2026/12/31/feminicides-au-quebec--18-femmes-auraient-ete-tuees-en-contexte-conjugal-en-2026",
+     "angle": "La compilation complète du Journal de Québec avec le bilan annuel record.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/42d5a920-d737-11e5-afde-77be285203c1_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1200&h=827&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Féminicide en Estrie: le suspect n’aurait « jamais dû être en liberté »",
+     "link": "https://www.journaldequebec.com/2026/12/31/feminicide-en-estrie-le-suspect-naurait--jamais-du-etre-en-liberte",
+     "angle": "Le lien entre le bracelet antirapprochement et le suspect en Estrie.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/558621_3008328456af04-babb-4154-8412-f658776ec111_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=2048&h=1153&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Jacqueline Newsome",
+     "title": "Quebec man suspected of killing ex-partner was wearing ankle monitor",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-suspected-femicide-ankle-monitor-release-9.7477544?cmp=rss",
+     "angle": "Le détail des 10 accusations contre Tremblay et le contexte de la libération avec conditions.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5134b059-33dd-4552-b144-c5beb753cf37,1785524393109/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C212%2C4071%2C2289%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Quebec politicians offer condolences to family of woman killed in possible femicide",
+     "link": "https://globalnews.ca/news/12210546/quebec-politicians-condolences-woman-killed-femicide/",
+     "angle": "Les réactions politiques et l'avertissement des experts sur les Fêtes.",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/005d8afb41f24c509c5bd7f33ce7b163901bca0935daae798d2ca2e132ce1a6c_890fab.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "L'épuisement professionnel des médecins québécois atteint 80 %",
+   "summary": "Huit médecins sur 10 au Québec ont vécu de l'épuisement professionnel en 2026, selon de nouvelles données d'enquête de l'Canadian Medical Association, en forte hausse par rapport à 48 % en 2025. L'AMC relie ce bond à la Bill 2 du Québec, une loi de santé controversée adoptée en octobre 2025.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Alyssiarubertucci",
+     "title": "Quebec doctor burnout soars to 80%, CMA survey finds",
+     "link": "https://montreal.citynews.ca/2026/12/30/quebec-doctor-burnout/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Autres sujets",
+   "headline": "Le site de la SQDC hors ligne après un incident de cybersécurité",
+   "summary": "Le site web de la SQDC a été mis hors ligne le 27 décembre en raison d'un incident de cybersécurité et demeure inaccessible depuis des jours. Les consommateurs québécois qui commandent du cannabis en ligne sont incapables de passer des commandes entre-temps.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Incident de cybersécurité : le site web de la SQDC est en panne depuis 3 jours",
+     "link": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web",
+     "angle": "Précise que la SQDC est une société d'État et donne la date exacte du début de l'incident.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sqdc-cannabis-rimouski.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Quebec's cannabis retailer suspends website after cybersecurity incident",
+     "link": "https://www.cbc.ca/news/canada/montreal/cannabis-sqdc-website-9.7477520?cmp=rss",
+     "angle": "Détaille les répercussions sur les consommateurs qui comptent sur les commandes en ligne.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4864739,1539795605000/full/max/0/default.jpg?im=Crop%2Crect%3D%2813%2C7%2C991%2C557%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "SQDC website down after cybersecurity incident with supplier",
+     "link": "https://montrealgazette.com/news/provincial-news/sqdc-website-down-after-cybersecurity-incident-with-supplier/",
+     "angle": "Signale que l'incident était lié à un fournisseur.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/Untitled-Design-30.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La restructuration du réseau de la santé au cœur des discussions pour 2027",
+   "summary": "L'abolition de Santé Québec est au cœur des discussions pour 2027, et l'année pourrait être marquée par une restructuration du réseau de la santé.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Voici ce qui attend le réseau de la santé en 2027",
+     "link": "https://www.journaldequebec.com/2026/12/31/ce-que-nous-reserve-2027",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/TN2_A_VENIR_CHUM_frame_20ebd41a15-1a8b-433f-8aa4-148528a4ab5f_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1920&h=1080&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Guerre aux contrats en ligne et hausse des saisies d'armes en 2026",
+   "summary": "Les forces policières ont déclaré la guerre en 2026 aux contrats donnés en ligne à de jeunes criminels, avec une hausse marquée des saisies d'armes à feu.",
+   "articles": [
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Crime organisé 2026 : guerre ouverte aux contrats en ligne et hausse marquée des saisies d’armes à feu",
+     "link": "https://www.journaldequebec.com/2026/12/31/crime-organise-a-montreal--guerre-ouverte-aux-contrats-en-ligne-et-hausse-marquee-des-saisies-darmes-a-feu",
+     "angle": "",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/63612990-f4c6-11f1-8e3a-8f9f0fa58b50_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=4250&h=2833&width=1440",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Soins involontaires pour mineurs : un appel à la prudence",
+   "summary": "L'Association canadienne pour la santé mentale conseille de privilégier les soins volontaires pour les mineurs.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Soins involontaires pour mineurs : un appel à la prudence",
+     "link": "https://ici.radio-canada.ca/article/info/2310543/soins-involontaires-mineurs-jeunes-doerkson",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jonny-morris-association-canadienne-pour-sante-mentale-colombie-britannique.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Encourager le vélo utilitaire pour se rendre au travail",
+   "summary": "Des mesures à l'étranger, comme la location de vélos électriques et des réductions d'impôts, encouragent le vélo comme mode de transport. Radio-Canada explore ce que font les entreprises du Québec en la matière.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Encourager le vélo utilitaire pour se rendre au travail en 2027?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/votre-retour/segments/rattrapage/2566788/chronique-velo-gabrielle-anctil",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/generateur-images/16x9/velo-travail-bicylette-votre-retour.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Les dossiers politiques à surveiller au Québec en 2027",
+   "summary": "La chroniqueuse politique Fanny Lévesque dresse le palmarès des dossiers politiques à suivre à compter de janvier 2027 au Québec, dans le cadre de l'émission Tout un matin.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Politique québécoise : quoi surveiller en 2027?",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/tout-un-matin/segments/rattrapage/2566452/politique-provinciale-quoi-surveiller-en-2027-avec-fanny-levesque",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alto-tgv-train-canada.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "format": 4,
+ "date": "2026-12-31",
+ "edition": "yt",
+ "name": "Yukon",
+ "scanned": 909,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "La liste d'attente de médecins au Yukon raccourcit, mais les centres ruraux peinent",
+   "summary": "Le gouvernement du Yukon met en avant sa réussite à jumeler les résidents avec des médecins de famille et des infirmières-praticiennes, alors même que plusieurs centres de santé ruraux font face à des fermetures temporaires ou à des réductions de services pendant la période des fêtes et au début de l'année. Le recrutement de médecins a permis de réduire les listes d'attente, alors que le territoire a suspendu son autorité de la santé et a fait du lobbying auprès du gouvernement fédéral.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Dana Hatherly, Paul Tukker",
+     "title": "Yukon’s find-a-doctor waitlist keeps shrinking while rural health centres struggle to stay open",
+     "link": "https://www.cbc.ca/news/canada/north/yukon-find-a-doctor-waitlist-falls-as-health-centre-disruptions-persist-9.7476723?cmp=rss",
+     "angle": "Détaille les fermetures de centres de santé ruraux et les réductions de services, y compris les communautés touchées.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/d324e576-dbb5-4e50-8aad-dfc8c2cc2929,1777330004161/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Yukon News",
+     "author": "Jake Howarth",
+     "title": "Year in review: Yukon waitlists drop as Whitehorse General expansion remains in the works",
+     "link": "https://yukon-news.com/2026/12/30/year-in-review-yukon-waitlists-drop-as-whitehorse-general-expansion-remains-in-the-works/",
+     "angle": "Perspective de bilan annuel couvrant la suspension de l'autorité de la santé et les efforts de lobbying auprès du gouvernement fédéral.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Une collaboration de recherche pour étudier la fonte des glaciers à la source du Yukon River",
+   "summary": "Un glacier en recul qui alimente la source du Yukon River est au cœur d'un projet de recherche en cours mené par des collaborateurs de Yukon University, de l'University of Ottawa et des gardiens du territoire de la Taku River Tlingit First Nation, qui cherchent à déterminer comment la fonte aura des répercussions sur le bassin versant.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Cara Gordon",
+     "title": "Research collaboration aims to uncover impacts of glacier melt on Yukon River headwaters",
+     "link": "https://www.cbc.ca/news/canada/north/research-collaboration-aims-to-uncover-impacts-of-glacier-melt-on-yukon-river-headwaters-9.7476677?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1671f732-bf9f-4497-b1d8-038e1c90a4ba,1798578067044/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

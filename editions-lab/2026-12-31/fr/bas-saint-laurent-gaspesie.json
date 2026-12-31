@@ -1,0 +1,118 @@
+{
+ "format": 4,
+ "date": "2026-12-31",
+ "edition": "bas-saint-laurent-gaspesie",
+ "name": "Bas-Saint-Laurent & Gaspésie",
+ "scanned": 909,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "La majorité des adresses rebranchées après la tempête hivernale",
+   "summary": "Plus de 120 000 adresses avaient été privées d'électricité au plus fort de la tempête de mardi. La majorité des adresses touchées se trouvaient en Mauricie, et Hydro-Québec prévoyait le rétablissement complet vers 18 h mercredi. Trois-Rivières a ouvert un centre d'accueil pour les ménages sans courant.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Au lendemain d’une tempête, la grande majorité des adresses rebranchées au Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2310451/pannes-hydro-retablissement-courant-tempete",
+     "angle": "Le bilan global du rétablissement des adresses rebranchées.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-neige-quebec-29-decembre-20939.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Thousands of Quebecers still without power after snowstorm sweeps across province",
+     "link": "https://www.cbc.ca/news/canada/montreal/quebec-snowstorm-aftermath-power-outages-9.7476976?cmp=rss",
+     "angle": "L'état des lieux à midi mercredi et la concentration en Mauricie.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/5d115432-825a-4cf6-8c7f-3406e88dd25e,1798632993323/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2048%2C1152%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Hydro-Québec restores power to most hit by winter’s first major storm",
+     "link": "https://montrealgazette.com/news/weather/hydro-quebec-scrambles-to-restore-power-to-thousands-after-winters-first-major-storm/",
+     "angle": "Le point de vue d'Hydro-Québec sur le rétablissement.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/xxxxx-3852_306921684.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Des centaines de familles attendent encore l’électricité au Centre-du-Québec",
+     "link": "https://ici.radio-canada.ca/article/info/2310161/tempete-panne-electricite-hydro-neige",
+     "angle": "La situation au Centre-du-Québec et l'heure cible de rétablissement.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-neige-drummondville-circulation-auto.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Trois-Rivières ouvre un centre pour les ménages sans courant",
+     "link": "https://ici.radio-canada.ca/article/info/2310402/panne-electricite-tempete-hydro-mauricie",
+     "angle": "L'ouverture d'un centre d'accueil à Trois-Rivières.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-neige-trois-rivieres-centre-ville-80679.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Une tempête qui chambarde les Fêtes en Mauricie",
+     "link": "https://ici.radio-canada.ca/article/info/2310487/tempete-trois-rivieres-pannes-neige",
+     "angle": "L'impact de la tempête sur les activités des Fêtes en Mauricie.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/motoneige-branche-saint-louis-france.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "trois-rivieres",
+    "bas-saint-laurent-gaspesie"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Fermeture temporaire du bloc opératoire à Sainte-Anne-des-Monts",
+   "summary": "Le bloc opératoire de Sainte-Anne-des-Monts a été fermé temporairement. Santé Québec Gaspésie précise qu'aucune chirurgie élective n'était à l'horaire durant cette période.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Fermeture temporaire du bloc opératoire à Sainte-Anne-des-Monts",
+     "link": "https://ici.radio-canada.ca/article/info/2310503/bloc-operatoire-hopital-sainteannedesmonts-fermeture",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/urgence-hopital-ste-sainte-anne-des-monts-hiver-neige.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "bas-saint-laurent-gaspesie"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2026-12-31",
+ "edition": "sherbrooke",
+ "name": "Sherbrooke & Eastern Townships",
+ "scanned": 909,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "L'église de Saint-Romain détruite par un incendie en avril dernier",
+   "summary": "La mairesse de Saint-Romain, Amélie Isabel, a décrit l'incendie de l'église du village en avril dernier comme la perte du « cœur du village ».",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Incendie de l’église de Saint-Romain: « C’était le cœur du village »",
+     "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/par-ici-l-info/segments/rattrapage/2566361/retour-sur-incendie-eglise-municipalite-saint-romain",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/incendie-eglise-saint-romain-recul.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "sherbrooke"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Pas de pause pendant les Fêtes pour les collectes de sang",
+   "summary": "Héma-Québec attend environ 90 donneurs mercredi au Centre Julien-Ducharme à Sherbrooke, sans interruption des collectes pendant les Fêtes.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Pas de pause pendant les Fêtes pour les collectes de sang",
+     "link": "https://ici.radio-canada.ca/article/info/2310489/collecte-sang-fete-hema-quebec",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/collecte-sang-hema-quebec-fetes.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "sherbrooke"
+   ]
+  }
+ ]
+}
