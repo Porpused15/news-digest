@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2026-12-31",
+ "edition": "tx",
+ "name": "Texas",
+ "scanned": 871,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Immigration",
+   "headline": "Texas landowners push back against Trump administration's border wall plans",
+   "summary": "The Trump administration wants to build border wall through landowners' property in south Texas, and those landowners are pushing back.",
+   "articles": [
+    {
+     "outlet": "Houston Public Media",
+     "author": "",
+     "title": "Texas landowners push back against the Trump administration’s border wall plans",
+     "link": "https://www.houstonpublicmedia.org/articles/news/politics/immigration/2026/12/30/569858/texas-landowners-push-back-against-the-trump-administrations-border-wall-plans/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "Texas private school network created its own accrediting agency",
+   "summary": "Accreditation is considered a stamp of legitimacy, but the process is getting faster and more flexible as more private schools open in Texas and across the country.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "ProPublica",
+     "title": "How a Texas private school network created its own accrediting agency",
+     "link": "https://feeds.texastribune.org/link/16799/17578692/private-schools-accreditation-conflicts-acton-academies",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20261111-Gordon-vouchers-accreditation-opener_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95-scaled.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "Illustration by Shoshana Gordon/ProPublica"
+    }
+   ]
+  }
+ ]
+}
