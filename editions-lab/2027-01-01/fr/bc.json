@@ -1,0 +1,134 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "bc",
+ "name": "British Columbia",
+ "scanned": 835,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "Les vols de catalyseurs en hausse dans le Grand Vancouver",
+   "summary": "La police de Vancouver, de New Westminster et de Richmond ont mis en garde contre une forte flambée de vols de catalyseurs de véhicules dans tout le Grand Vancouver, lançant des avis aux automobilistes en décembre. Un expert cité dans le reportage dit qu'une solution réglementaire est peu susceptible d'arriver de sitôt.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Chuck Chiang, The Canadian Press",
+     "title": "Surge in catalytic converter thefts in B.C., with few regulations to stop the problem",
+     "link": "https://www.guelphtoday.com/national-news/surge-in-catalytic-converter-thefts-in-bc-with-few-regulations-to-stop-the-problem-13185784",
+     "angle": "Le reportage de The Canadian Press sur la flambée des vols et la lacune réglementaire.",
+     "also_in": [
+      "BarrieToday",
+      "BayToday",
+      "CTV News",
+      "CambridgeToday",
+      "Collingwood Today",
+      "OrilliaMatters",
+      "SooToday",
+      "Sudbury.com",
+      "TimminsToday"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/f9bd0986b48b92451fa9035e6004bf6956fa0b105779bf537f751aabae2cc981.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Castanet",
+     "author": "",
+     "title": "Surge in catalytic converter thefts in B.C., with few regulations to stop the problem (Metro Vancouver)",
+     "link": "https://www.castanet.net/news/Metro-Vancouver/642689/Surge-in-catalytic-converter-thefts-in-B-C-with-few-regulations-to-stop-the-problem",
+     "angle": "Le même reportage via Castanet, axé sur le Grand Vancouver.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Travail",
+   "headline": "Le régulateur du transport routier portuaire de la C.-B. vu comme modèle",
+   "summary": "Des défenseurs disent que le commissaire indépendant du transport routier portuaire de la Colombie-Britannique, qui a des pouvoirs uniques pour établir des taux minimaux, protéger contre le vol de salaires et pénaliser les entreprises, sert de modèle pour le recouvrement des salaires et les conditions de travail.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Sara Mojtehedzadeh",
+     "title": "B.C. port trucking regulator a model for wage recovery, working conditions, advocates say",
+     "link": "https://www.theglobeandmail.com/canada/article-bc-port-trucking-regulator-wages-working-conditions/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/XEBHW6TXZFCEPNJ6SYUDLEATTM.JPG?auth=f043048816779bb9d7c07ff0e817f2547b381d36baf4995fc79ac9de772e06eb&smart=true&width=7827&height=5218",
+     "image_credit": "Jennifer Gauthier"
+    }
+   ]
+  },
+  {
+   "topic": "Affaires autochtones",
+   "headline": "Des crédits de carbone pourraient financer la gestion du feu des Premières Nations",
+   "summary": "La Nation Yunesit'in s'est associée à des chercheurs de l'Université de la Colombie-Britannique pour explorer les crédits de carbone comme moyen de surmonter les obstacles de financement à long terme auxquels font face les projets autochtones de gestion du feu.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Edzi'u Loverin",
+     "title": "Carbon credits could help fund First Nations' fire stewardship programs: UBC research",
+     "link": "https://www.cbc.ca/news/indigenous/carbon-credits-fire-stewardship-program-9.7477626?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3ee2a170-8fca-469b-9502-29183f005752,1798677052960/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C71%2C1365%2C767%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La C.-B. n'est pas prête aux menaces de l'IA, disent opposition et anciens députés",
+   "summary": "L'opposition de la Colombie-Britannique et d'anciens députés disent que la province n'est pas prête aux menaces cybernétiques émergentes de l'intelligence artificielle, ce qui s'ajoute à une liste grandissante de préoccupations au sujet des répercussions de l'IA.",
+   "articles": [
+    {
+     "outlet": "Victoria News",
+     "author": "Mark Page",
+     "title": "‘Not prepared’: B.C. not ready for AI threats, opposition, former MLAs say",
+     "link": "https://vicnews.com/2026/12/31/not-prepared-b-c-not-ready-for-ai-threats-opposition-former-mlas-say/",
+     "angle": "",
+     "also_in": [
+      "Nanaimo News Bulletin"
+     ],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "Ce qui change en Colombie-Britannique en 2027",
+   "summary": "Au début de 2027, plusieurs changements financiers et politiques entrent en vigueur en Colombie-Britannique que les résidents se pourraient voudraient noter au-delà de leurs résolutions du Nouvel An.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Emma Crawford",
+     "title": "New year, new rules: What’s changing in B.C. in 2027?",
+     "link": "https://vancouver.citynews.ca/2026/12/31/new-year-new-rules-whats-changing-in-b-c-in-2027/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

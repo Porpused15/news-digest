@@ -1,0 +1,128 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 835,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Autres sujets",
+   "headline": "Marie-Philip Poulin nommée compagne de l'Order of Canada",
+   "summary": "La hockeyeuse québécoise vedette Marie-Philip Poulin a été nommée compagne de l'Order of Canada, la plus importante distinction honorifique du pays. Elle compte parmi les 79 nouvelles nominations, y compris 13 autres Montréalaises et Montréalais.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La hockeyeuse québécoise Marie-Philip Poulin accède à l’Ordre du Canada",
+     "link": "https://ici.radio-canada.ca/article/sports/2310597/marie-philip-poulin-accede-ordre-du-canada",
+     "angle": "Le reportage de Radio-Canada sur la décoration, la plus importante distinction honorifique du Canada.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/marie-philip-poulin-ordre-canada.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Journal de Québec",
+     "author": "",
+     "title": "Prestigieux honneur pour Marie-Philip Poulin",
+     "link": "https://www.journaldequebec.com/2026/12/31/prestigieux-honneur-pour-marie-philip-poulin",
+     "angle": "Précise le rang de Poulin, soit celui de compagne de l'Ordre.",
+     "also_in": [],
+     "image": "https://m1.quebecormedia.com/emp/emp/a9dee7b0-f10e-11f1-bda2-51a3cea500f4_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=4331&h=5414&width=1440",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "Racy Rafique",
+     "title": "Hockey star Marie-Philip Poulin among those appointed to Order of Canada's highest level",
+     "link": "https://www.cbc.ca/news/politics/marie-philip-poulin-appointed-order-of-canada-9.7473676?cmp=rss",
+     "angle": "Signale les 79 nominations totales au plus haut niveau de l'Ordre.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/bca0b396-ae13-4672-b8b9-f29ccc6dbc2f,1798067681184/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C245%2C4701%2C2644%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Quebec hockey star Marie-Philip Poulin to be inducted into the Order of Canada",
+     "link": "https://www.ctvnews.ca/montreal/article/quebec-hockey-star-marie-philip-poulin-to-be-inducted-into-the-order-of-canada/",
+     "angle": "Confirme qu'elle sera intronisée avec 78 autres Canadiens remarquables.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/7WSATTW6BJDPNG63VNKZ75B5GY.jpg?auth=f0c5c7190d09d448dafb337eb2ea5c2bfbd2ae621256047d2d8f14d79ae4479c&smart=true&width=4499&height=3000",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Marie-Philip Poulin, 13 other Montrealers named to Order of Canada",
+     "link": "https://montrealgazette.com/news/marie-philip-poulin-order-of-canada-montrealers/",
+     "angle": "Rapporte que 13 autres Montréalaises et Montréalais ont été nommés avec Poulin.",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/0101-order.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Des experts réclament une révision du régime québécois de coverage de médicaments",
+   "summary": "Trente ans après que le Québec est devenu la première province canadienne à mettre en œuvre une couverture universelle de médicaments sur ordonnance, des experts disent que le régime nécessite une révision dans un contexte de population vieillissante, de consommation de médicaments en hausse et de prix qui flambent. L'ancien premier ministre Philippe Couillard, qui a dirigé la politique des médicaments, partage ce point de vue.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "The Canadian Press",
+     "title": "Experts say Quebec’s prescription drug coverage system needs to be reviewed",
+     "link": "https://www.ctvnews.ca/montreal/article/experts-say-quebecs-prescription-drug-coverage-system-needs-to-be-reviewed/",
+     "angle": "Le reportage de The Canadian Press sur la demande des experts de procéder à une révision.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/YYNLHCFDPZF6HJN6YHO4SAJ64Y.JPG?auth=5e58fbde98b9d0613b0bfcb3f0de602be443e41347c80a9c6843fc86a3980c0b&smart=true&width=3854&height=2805",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CityNews",
+     "author": "News Staff",
+     "title": "Drug insurance: experts deem it necessary to review the Quebec system",
+     "link": "https://montreal.citynews.ca/2026/12/31/drug-insurance-experts-review-quebec-system/",
+     "angle": "Ajoute des détails sur la population vieillissante, la consommation en hausse et la position de Couillard.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le Québec a besoin de plus de familles d'accueil pour des enfants à besoins spéciaux",
+   "summary": "L'autorité de la santé publique du Québec dit qu'il y a un besoin croissant de familles d'accueil disposées à accueillir des enfants à besoins spéciaux.",
+   "articles": [
+    {
+     "outlet": "Global News",
+     "author": "globalnewsdigital",
+     "title": "Quebec needs more foster families for children with special needs",
+     "link": "https://globalnews.ca/news/12211256/quebec-foster-families-special-needs/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://globalnews.ca/wp-content/uploads/2026/12/d0b5ad919a404cc75f2da67025f3033fa06e5e42809720f12b170b12ca89d05c.jpg?quality=65&strip=all",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "ns",
+ "name": "Nova Scotia",
+ "scanned": 835,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "La hausse des tarifs d'électricité entre en vigueur en Nouvelle-Écosse",
+   "summary": "Une nouvelle hausse des tarifs résidentiels d'électricité est entrée en vigueur en Nouvelle-Écosse, et un groupe de défense des locataires met en garde : des factures plus élevées en 2027 pousseront certains résidents « au-delà de leur limite ».",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Giuliana Grillo de Lambarri",
+     "title": "As latest N.S. power rate increase takes effect, tenants group raises alarm on cost of living",
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/breaking-point-tenants-group-slams-power-rate-hike-9.7476730?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6917559,1765304805405/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5322%2C2993%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Logement",
+   "headline": "Des changements attendus pour certains locataires de la Nouvelle-Écosse le 31 décembre",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Chronicle Herald",
+     "author": "",
+     "title": "Changes coming for some Nova Scotia renters Dec. 31",
+     "link": "https://halifaxherald.com/news/nova-scotia-news/changes-coming-for-some-nova-scotia-renters-dec-31/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://halifaxherald.com/wp-content/uploads/sites/3/2026/12/tch-tk091526blser2_305235041.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Politique provinciale",
+   "headline": "La Nouvelle-Écosse abroge discrètement une loi sur les vigiles de bar",
+   "summary": "La Nouvelle-Écosse a discrètement abrogé une loi qui aurait réglementé les vigiles de bar. Les familles d'hommes morts après des altercations avec des vigiles disent que les politiciens auraient dû être transparents au sujet de l'abrogation de cette loi dormante.",
+   "articles": [
+    {
+     "outlet": "The Globe and Mail",
+     "author": "Colin Freeze",
+     "title": "Nova Scotia quietly eliminates law that would have regulated bar bouncers",
+     "link": "https://www.theglobeandmail.com/canada/article-nova-scotia-quietly-eliminates-security-and-investigative-services-act/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.theglobeandmail.com/resizer/v2/KNGNFZIS45HW7PZU5OAMQLK7BI.JPG?auth=4ded1b22cd5342913259f0ab6cf0f6fe0fe16dc37729b1a7ad1470f19b3c184c&smart=true&width=6943&height=4628",
+     "image_credit": "Darren Calabrese"
+    }
+   ]
+  }
+ ]
+}

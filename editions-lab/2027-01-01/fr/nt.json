@@ -1,0 +1,88 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "nt",
+ "name": "Northwest Territories",
+ "scanned": 835,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Sécurité publique",
+   "headline": "Des résidents de Aklavik racontent leur survie après une panne de courant",
+   "summary": "Une panne de courant prolongée a privé certains résidents de Aklavik, dans N.W.T., de chauffage et d'eau potable par des températures glaciales à la fin décembre. Les résidents disent que l'aide de leurs voisins et le courage depuis longtemps ancré dans la communauté ont aidé le hameau à traverser cette urgence de six jours.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Luke Carroll",
+     "title": "'Never say die': How Aklavik’s resiliency led the N.W.T. community through a prolonged power outage",
+     "link": "https://www.cbc.ca/news/canada/north/aklavik-resiliency-prolonged-outage-9.7477213?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/3c655ea4-1990-460c-bf79-fbd853cbb8c0,1798649563024/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C245%2C4713%2C2651%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Belinda Whitford devient dirigeante par intérim de NWT Power Corporation",
+   "summary": "NWT Power Corporation a promu Belinda Whitford au poste de première dirigeante par intérim, alors que Cory Strang quitte ce rôle. Le président du conseil d'administration de l'utilitaire dit que le recrutement d'un remplaçant permanent est en cours.",
+   "articles": [
+    {
+     "outlet": "Cabin Radio",
+     "author": "Ollie Williams",
+     "title": "Belinda Whitford becomes power corporation’s interim leader",
+     "link": "https://cabinradio.ca/328923/news/economy/infrastructure/energy/belinda-whitford-becomes-power-corporations-interim-leader/",
+     "angle": "Confirme la promotion de Whitford et le départ de Strang du poste de dirigeant.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "NNSL",
+     "author": "none",
+     "title": "Belinda Whitford to serve as interim president, CEO of NWT Power Corporation",
+     "link": "https://yellowknifer.com/2026/12/31/belinda-whitford-to-serve-as-interim-president-ceo-of-nwt-power-corporation/",
+     "angle": "Ajoute que le président du conseil d'administration dit que le recrutement d'un remplaçant permanent est en cours.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Un épicerie en ligne dit que la règle d'emballage de Nutrition North hausse",
+   "summary": "Tara Tootoo Fotheringham d'un service d'épicerie en ligne dit qu'une règle d'emballage de Nutrition North, qui exige des cartons et un emballage de protection, a augmenté les prix des denrées, parce que ces matériaux ne sont pas subventionnés.",
+   "articles": [
+    {
+     "outlet": "NNSL",
+     "author": "none",
+     "title": "Online grocer says Nutrition North packaging rule increases food prices",
+     "link": "https://yellowknifer.com/2026/12/31/online-grocer-says-nutrition-north-packaging-rule-increases-food-prices/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

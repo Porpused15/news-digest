@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "kitchener",
+ "name": "Kitchener-Waterloo, Guelph & Midwestern Ontario",
+ "scanned": 835,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Des centaines de propriétés de Guelph retirées du registre du patrimoine",
+   "summary": "Les changements provinciaux aux protections patrimoniales entrant en vigueur le 1er janvier entraîneront le retrait de centaines de propriétés du registre du patrimoine de Guelph.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Richard Vivian",
+     "title": "Hundreds of properties to be pulled from Guelph’s heritage register",
+     "link": "https://www.guelphtoday.com/following-up/hundreds-of-properties-to-be-pulled-from-guelphs-heritage-register-13177936",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/guelphtoday/images/city-of-guelph/20190716-john-galt-tree-ka.jpg;w=960",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Affaires étrangères et défense",
+   "headline": "Étudiant de Guelph inquiet pour sa famille à Cuba après les frappes",
+   "summary": "Un étudiant de 3e année de University of Guelph dit que sa famille à Cuba « se prépare au pire » après les frappes aériennes américaines.",
+   "articles": [
+    {
+     "outlet": "GuelphToday",
+     "author": "Taylor Pace",
+     "title": "U of G student concerned for family in Cuba following U.S. airstrikes",
+     "link": "https://www.guelphtoday.com/local-news/u-of-g-student-concerned-for-family-in-cuba-following-us-airstrikes-13184695",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/guelphtoday/images/miscellaneous-feature-images/tp1231261.jpg;w=960",
+     "image_credit": "Photo supplied by Luciano Cruz-Vizueta"
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "L'eau du robinet de Cambridge classée parmi les plus dures en Ontario",
+   "summary": "L'eau du robinet de Cambridge, puisée dans les eaux souterraines, est parmi les plus dures parmi les grandes municipalités suivies par un registre et un publisher de données basé en Ontario.",
+   "articles": [
+    {
+     "outlet": "CambridgeToday",
+     "author": "CambridgeToday Staff",
+     "title": "New report ranks Cambridge’s tap water among the hardest in Ontario",
+     "link": "https://www.cambridgetoday.ca/local-news/new-report-ranks-cambridges-tap-water-among-the-hardest-in-ontario-13184201",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/shared/good-morning/cambridge/20261029-pumping-station.jpg;w=960",
+     "image_credit": "Doug Coxson/CambridgeToday"
+    }
+   ],
+   "regions": [
+    "kitchener"
+   ]
+  }
+ ]
+}

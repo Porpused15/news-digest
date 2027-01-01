@@ -1,0 +1,77 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "saskatoon",
+ "name": "Saskatoon & Northern Saskatchewan",
+ "scanned": 835,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "Saskatoon termine 2026 avec 15 homicides, presque un total record",
+   "summary": "Saskatoon a terminé 2026 avec 15 homicides, presque le double du total de 2025 et un seul de moins que le record de 2019. Le chef de police de la ville dit que les appels au sujet du désordre social ont tenu les agents occupés tout au long de l'année.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Aishwarya Dudha",
+     "title": "Neighbour describes scene before Saskatoon’s 15th homicide of 2026",
+     "link": "https://www.cbc.ca/news/canada/saskatoon/saskatoon-15th-homicide-of-2026-neighbour-9.7478446?cmp=rss",
+     "angle": "Un voisin décrit la scène précédant le 15e homicide de l'année dans la ville.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1ea54cb1-c4ea-48bb-91a4-ad49488ef203,1798751983198/full/max/0/default.jpg?im=Crop%2Crect%3D%28772%2C1000%2C4939%2C2778%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "StarPhoenix",
+     "author": "",
+     "title": "Q&A: Saskatoon’s police chief says ‘social disorder’ calls kept officers busy in 2026",
+     "link": "https://thestarphoenix.com/news/qa-saskatoons-police-chief-says-social-disorder-calls-kept-officers-busy-in-2026/",
+     "angle": "Un问答 avec le chef de police au sujet des appels liés au désordre social et de la façon dont ils ont façonné la police en 2026.",
+     "also_in": [],
+     "image": "https://thestarphoenix.com/wp-content/uploads/sites/3/2026/12/img_0007-2_306279391.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Femme abattue par la GRC était illégalement en fuite, dit le SIRT",
+   "summary": "Le SIRT a publié de plus amples renseignements sur l'incident au cours duquel des agents de la GRC ont abattu une femme de 31 ans à Christopher Lake, lundi. Le SIRT dit que la femme était recherchée pour avoir été illégalement en fuite.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Alex Kozroski",
+     "title": "Woman injured in Sask. RCMP shooting was wanted for being unlawfully at large: SIRT",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/sask-serious-incident-response-team-sirt-christopher-lake-rcmp-shooting-woman-9.7478419?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.3599521,1677683604000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C401%2C225%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "saskatoon"
+   ]
+  }
+ ]
+}

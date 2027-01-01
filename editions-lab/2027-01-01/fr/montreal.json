@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "montreal",
+ "name": "Greater Montréal, Montérégie, Laval, Lanaudière & Laurentides",
+ "scanned": 835,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Des virus respiratoires surchargent les urgences montréalaises pendant les Fêtes",
+   "summary": "Les urgences de Montréal fonctionnent à un taux moyen de 138 % de leur capacité au matin de jeudi, en raison de la circulation de virus respiratoires pendant les Fêtes. Au Jewish General Hospital, le taux d'occupation des brancards a atteint 198 %, selon le site Web du Index Santé.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Gareth Madoc-Jones",
+     "title": "Respiratory viruses put added pressure on Montreal emergency rooms",
+     "link": "https://montreal.citynews.ca/2026/12/31/respiratory-viruses-pressure-montreal-emergency-rooms/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/Jewish-General-Hospital-2-1024x768.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Montréal en voie d'un minimum historique d'homicides, mais les meurtres conjugaux en hausse",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "Montreal on track for historic low in homicides, but intimate-partner killings rose in 2026",
+     "link": "https://montrealgazette.com/news/local-crime/montreal-police-homicides-record-low/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2026/12/1225-hoho-homicide-7590_306821392.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  }
+ ]
+}

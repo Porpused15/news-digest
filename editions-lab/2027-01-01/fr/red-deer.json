@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "red-deer",
+ "name": "Red Deer & Central Alberta",
+ "scanned": 835,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Un centre de données proposé en Alberta empiéterait sur des zones humides",
+   "summary": "Le centre de données Malachite One proposé de Tourmaline Oil Corporation dans l'ouest centre de l'Alberta empiéterait sur plus de cinq hectares de zones humides provinciales. Le site se trouve sur des terres de la Couronne près du hameau de Robb, à environ 62 kilomètres à l'ouest d'Edson.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Katie Teeling",
+     "title": "Proposed west-central Alberta data centre would encroach on wetlands",
+     "link": "https://www.cbc.ca/news/canada/edmonton/proposed-west-central-data-centre-would-encroach-on-wetlands-9.7474535?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/68c599d7-bbfe-437f-a9e0-b0ef66959ff9,1798138934174/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C402%2C226%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "red-deer"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "La réouverture de Innisfail Aquatic Centre qualifiée de réalisation importante par la mairesse",
+   "summary": "La mairesse Jean Barclay a qualifié la grande réouverture de Innisfail Aquatic Centre d'étape importante pour la ville en 2026, la décrivant comme le plus grand projet capital de mémoire récente.",
+   "articles": [
+    {
+     "outlet": "Red Deer Advocate",
+     "author": "Sean McIntosh",
+     "title": "Innisfail Aquatic Centre’s re-opening a significant achievement in 2026, says mayor",
+     "link": "https://reddeeradvocate.com/2026/12/31/innisfail-aquatic-centres-re-opening-a-significant-achievement-in-2026-says-mayor/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "red-deer"
+   ]
+  }
+ ]
+}
