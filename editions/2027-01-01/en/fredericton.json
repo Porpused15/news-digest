@@ -1,0 +1,68 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "fredericton",
+ "name": "Fredericton & Western New Brunswick",
+ "scanned": 835,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": null,
+ "stories": [
+  {
+   "topic": "Transit & transportation",
+   "headline": "Diesel spill closes lane on Route 7 after transport truck crash",
+   "summary": "A transport truck crash caused a diesel fuel spill along Route 7 in New Brunswick, prompting a lane closure while cleanup crews work to contain the spill. The southbound lane is closed near Petersville toward Saint John.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Lauren Roulston",
+     "title": "Crews cleaning diesel spill after transport truck accident: N.B. government",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/crews-cleaning-diesel-spill-after-transport-truck-accident-nb-government/",
+     "angle": "Covers the government's official response to the spill.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LOBWVJLR3JRUOZ42FZ7UKNHWPE.jpg?auth=c2e326330f291fbdd91a08412ad1905d41c4fc21cf809d8df218022238552da7&smart=true&width=1020&height=574",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Diesel fuel spill cleanup underway after transport-truck crash on Route 7",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/diesel-spill-truck-crash-route-7-9.7478280?cmp=rss",
+     "angle": "Adds detail on the lane closure along the highway.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/e3813f20-a5e3-4172-bc38-e877aeba858d,1798740930222/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1216%2C4365%2C2455%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Déversement de diesel sur la 7 en direction de Saint-Jean à la suite d’un accident",
+     "link": "https://ici.radio-canada.ca/article/info/2310634/diesel-accident-route-7-deversement",
+     "angle": "French-language report with detail on the southbound lane closure near Petersville.",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/deversement-diesel-route-7-nettoyage.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "fredericton",
+    "saint-john"
+   ]
+  }
+ ]
+}
