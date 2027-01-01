@@ -1,0 +1,59 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "barrie",
+ "name": "Barrie, Simcoe, Muskoka & Georgian Bay",
+ "scanned": 835,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "SIU investigates Orillia OPP's Christmas Eve arrest",
+   "summary": "The Special Investigations Unit is investigating an arrest made by Orillia OPP on Christmas Eve, after the detachment learned on Dec. 30 that the person arrested six days earlier had reported an injury. The person was transported to the Orillia detachment and later released.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Cheryl Browne",
+     "title": "SIU investigates Orillia OPP’s Christmas Eve arrest",
+     "link": "https://www.ctvnews.ca/barrie/article/siu-investigates-orillia-opps-christmas-eve-arrest/",
+     "angle": "Confirms the person was arrested, taken to the Orillia detachment and later released.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/QE3TIGC5YVCVRDZDJOPGFJ2K3Q.JPG?auth=045ce6d3a65079959f035ad2779f586ed297286965046910bf296966953be9b3&smart=true&width=4992&height=3485",
+     "image_credit": "Arlyn McAdorey"
+    },
+    {
+     "outlet": "BarrieToday",
+     "author": "BarrieToday Staff",
+     "title": "SIU invokes mandate following Christmas Eve arrest in Orillia",
+     "link": "https://www.barrietoday.com/police-beat/siu-invokes-mandiate-following-arrest-made-by-orillia-opp-13186085",
+     "angle": "Details how the SIU probe began: OPP learned of the injury complaint on Dec. 30.",
+     "also_in": [
+      "OrilliaMatters"
+     ],
+     "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/police/2026siu.jpeg;w=960",
+     "image_credit": "File photo/NewmarketToday"
+    }
+   ],
+   "regions": [
+    "barrie"
+   ]
+  }
+ ]
+}

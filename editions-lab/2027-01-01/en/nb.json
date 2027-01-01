@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "nb",
+ "name": "New Brunswick",
+ "scanned": 835,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "NB Power restores service after widespread holiday storm outages",
+   "summary": "NB Power has restored electricity to thousands of customers affected by a storm at the start of the week.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Anna Mandin",
+     "title": "NB Power concerns grow after widespread holiday outages",
+     "link": "https://www.ctvnews.ca/atlantic/new-brunswick/article/nb-power-concerns-grow-after-widespread-holiday-outages/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/NJKREDEGOFFA5ED26LZ6H2PTPI.bmp?auth=b03fb6bb8c2e0a77ab657e1cb813e4f2d0b13924c4ef7861089dafdaa4f871a6&smart=true&width=1920&height=1080",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Other public interest",
+   "headline": "Frank McKenna promoted to highest level of Order of Canada",
+   "summary": "Frank McKenna has been promoted to the highest level of the Order of Canada, cited for his leadership in business, public policy and philanthropy.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Sam Farley",
+     "title": "Frank McKenna promoted to highest level of Order of Canada",
+     "link": "https://www.cbc.ca/news/canada/new-brunswick/frank-mckenna-order-of-canada-9.7478492?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.6944369,1729973202000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C262%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Education",
+   "headline": "The Centre d'appui à la petite enfance could receive new funding",
+   "summary": "The Agence de la santé publique du Canada is planning funding aimed at supporting children and families through the Centre d'appui à la petite enfance.",
+   "articles": [
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "Le Centre d’appui à la petite enfance pourrait avoir accès à un nouveau financement",
+     "link": "https://ici.radio-canada.ca/article/info/2309895/entente-programme-capene",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/service-garde-garderie-payer-rembourser-covid-19-coronavirus-la-facture.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
