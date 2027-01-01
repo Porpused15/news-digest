@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "ct",
+ "name": "Connecticut",
+ "scanned": 764,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Immigration",
+   "headline": "Danbury residents prepare for possible ICE presence",
+   "summary": "Members of Danbury Unites for Immigrants have spent the past year preparing for a worst-case scenario that unfolded last week involving ICE activity in the community.",
+   "articles": [
+    {
+     "outlet": "CT Mirror",
+     "author": "Sasha Allen",
+     "title": "BEST OF 2026: In Danbury, some are hiding from ICE. Others are following them.",
+     "link": "https://ctmirror.org/2027/01/01/danbury-ct-ice-immigration-hiding-following-best-of-2026/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ctmirror.org/wp-content/uploads/2026/08/Danbury-ICE-0827-SG-06-1024x768.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Connecticut invests millions to build quantum computing sector",
+   "summary": "The state is pouring millions of dollars into the emerging quantum industry in hopes of unlocking new economic growth and becoming a global leader in the field.",
+   "articles": [
+    {
+     "outlet": "CT Mirror",
+     "author": "P.R. Lockhart",
+     "title": "BEST OF 2026: CT is trying to kickstart a quantum computing sector",
+     "link": "https://ctmirror.org/2026/12/31/ct-quantum-computing-sector-best-of-2026/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://ctmirror.org/wp-content/uploads/2026/06/INNOVATION-CLUSTERS-7-1024x768.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

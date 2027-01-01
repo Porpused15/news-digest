@@ -1,0 +1,63 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "il",
+ "name": "Illinois",
+ "scanned": 764,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Transit & transportation",
+   "headline": "New Illinois e-bike, toll and school bus laws take effect Jan. 1",
+   "summary": "New Illinois laws take effect Friday, Jan. 1, changing e-bike and e-scooter regulations, raising tollway fees and increasing fines for passing stopped school buses. The law creates three tiers of e-bikes capped at 28 mph; devices that go faster than 28 mph or are more powerful than 750 watts must be registered as motor vehicles, with operators required to carry a license and insurance.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "David Struett",
+     "title": "E-bike rules among several Illinois transit laws taking effect Jan. 1",
+     "link": "https://chicago.suntimes.com/transportation/2026/12/31/illinois-transit-law-ebike",
+     "angle": "",
+     "also_in": [],
+     "image": "https://cst.brightspotcdn.com/dims4/default/776f80e/2147483647/strip/true/crop/6161x4107+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2Fc5%2Fdf90df474364ad87b11d9ad3661f%2Floopjoyride-261218-9.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environment & energy",
+   "headline": "Residents raise concerns over plan to bury 90 million tons of CO2 in Illinois",
+   "summary": "Residents near Anchor, Illinois, are raising concerns about a plan to bury 90 million tons of CO2 in the area. Jeremy Meiners, whose family farms corn near the site, pointed to St. John's Lutheran Church, which has stood on a hill above the area for 149 years, as part of the landscape affected by the plan.",
+   "articles": [
+    {
+     "outlet": "Chicago Sun-Times",
+     "author": "Juanpablo Ramirez-Franco",
+     "title": "Residents warn Illinois has a literal hole in a plan to bury 90 million tons of CO2",
+     "link": "https://chicago.suntimes.com/environment/2026/12/31/illinois-co2-carbon-capture-plan",
+     "angle": "",
+     "also_in": [
+      "WBEZ"
+     ],
+     "image": "https://cst.brightspotcdn.com/dims4/default/077273e/2147483647/strip/true/crop/8192x5464+0+0/resize/840x560!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F73%2F90%2F15a26dae4532af2ac28d9bad4319%2Fabandonedoilwell-260930-001.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

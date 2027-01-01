@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2027-01-01",
+ "edition": "ny",
+ "name": "New York",
+ "scanned": 764,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "New York shelters must provide high-speed internet in 2027 under new law",
+   "summary": "Gov. Kathy Hochul signed legislation requiring high-speed internet access across all state homeless facilities, with the mandate taking effect in 2027.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Karen Yi",
+     "title": "New York shelters must provide residents with high-speed internet in 2027 under new law",
+     "link": "https://gothamist.com/news/new-york-shelters-must-provide-residents-with-high-speed-internet-in-2027-under-new-law",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/GettyImages-2284214132.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Taxes, housing and AI top Albany's agenda for 2027 session",
+   "summary": "Taxes, housing and affordability are among the top issues on Albany's agenda as the legislative session kicks off Wednesday.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Jon Campbell",
+     "title": "Taxes, more housing and AI: The issues topping Albany’s agenda in 2027",
+     "link": "https://gothamist.com/news/taxes-more-housing-and-ai-the-issues-topping-albanys-agenda-in-2027",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/GettyImages-2310419945.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
