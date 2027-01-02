@@ -1,0 +1,44 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "ny",
+ "name": "New York",
+ "scanned": 554,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Environment & energy",
+   "headline": "New York plans to expand striped bass commercial fishing despite population decline",
+   "summary": "State officials plan to open striped bass to commercial fishing even as the fish population faces a steep decline, raising alarm among conservationists.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Rosemary Misdary",
+     "title": "NY plans to open striped bass to commercial fishing as alarm grows over fish’s future",
+     "link": "https://gothamist.com/news/ny-plans-to-open-striped-bass-to-commercial-fishing-as-alarm-grows-over-fishs-future",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/GettyImages-2271466439.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

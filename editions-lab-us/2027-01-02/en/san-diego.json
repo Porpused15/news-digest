@@ -1,0 +1,104 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "san-diego",
+ "name": "San Diego-Chula Vista-Carlsbad, CA",
+ "scanned": 554,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Life-threatening flooding rain spreads across Southern California",
+   "summary": "A storm hit Southern California with flooding rain and severe thunderstorms, shutting roads and forcing water rescues as flash flood warnings were issued for San Bernardino, Riverside and Orange counties. The storm followed a week of destructive flooding and heavy mountain snow across the state. Sacramento County officials urged residents to clear storm drains ahead of another round of storms expected this weekend.",
+   "articles": [
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Life-threatening flooding rain spreading across Southern California",
+     "link": "https://kesq.com/news/national-world/cnn-national/2027/01/01/rare-tornado-threat-for-los-angeles-as-dangerous-storm-escalates-in-southern-california/",
+     "angle": "CNN's account of the storm's impact, including road closures and water rescues across Southern California.",
+     "also_in": [],
+     "image": "https://kesq.com/wp-content/uploads/2027/01/stormsforjan1california.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Los Angeles Times",
+     "author": "Taryn Luna, Hannah Fry, Grace Toohey, Itzel Luna, Katerina Portela",
+     "title": "Flooding, rescues, mud as Southern California bears brunt of storm",
+     "link": "https://www.latimes.com/california/story/2027-01-01/la-me-storm-hits-socal",
+     "angle": "Focuses on emergency rescue operations and flash flood warnings across three Southern California counties.",
+     "also_in": [],
+     "image": "https://ca-times.brightspotcdn.com/dims4/default/3123f44/2147483647/strip/false/crop/6000x4000+0+0/resize/1500x1000!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F90%2Fc1%2F44b688494533bbdd8a531d131f23%2F1583580-me-new-years-storm-ajs-05.jpg",
+     "image_credit": "Allen J. Schaben / Los Angeles Times"
+    },
+    {
+     "outlet": "KPBS",
+     "author": "The Associated Press",
+     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+     "link": "https://www.kpbs.org/news/national/2027/01/01/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains",
+     "angle": "Covers both the Southern California flooding and the blizzard conditions in California mountains.",
+     "also_in": [
+      "NPR",
+      "TribLive"
+     ],
+     "image": "https://cdn.kpbs.org/dims4/default/e970964/2147483647/strip/false/crop/8000x5333+0+0/resize/792x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2Fe6%2F93d71aa148e0918350903b5d3819%2Fap26365779066793.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Honolulu Star-Advertiser",
+     "author": "New York Times",
+     "title": "Massive storm brings floods, snow and tornado threat to California",
+     "link": "https://www.staradvertiser.com/2027/01/01/breaking-news/massive-storm-brings-floods-snow-and-tornado-threat-to-california/",
+     "angle": "Highlights the storm battering the Los Angeles region and forecaster warnings of flood and tornado threats.",
+     "also_in": [],
+     "image": "https://www.staradvertiser.com/wp-content/uploads/2027/01/web1_2027010_WEB_WEATHER-CALIFORNIA.jpeg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "KQED",
+     "author": "Bryan Vo",
+     "title": "1 Million Gallons of Raw Sewage Gushed Into San Mateo Creek Following Storms",
+     "link": "https://ww2.kqed.org/news/2027/01/01/1-million-gallons-of-raw-sewage-gushed-into-san-mateo-creek-following-storms/",
+     "angle": "Reports that storms caused an overflow of roughly 1 million gallons of raw sewage into San Mateo Creek.",
+     "also_in": [],
+     "image": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/GettyImages-2230843988-300f907b-2000x1333.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CBS Sacramento",
+     "author": "Melissa May",
+     "title": "Sacramento County urges residents to clear storm drains ahead of weekend rain",
+     "link": "https://www.cbsnews.com/sacramento/news/sacramento-county-officials-urge-storm-prep/",
+     "angle": "Sacramento County's preparation advice ahead of expected weekend storms.",
+     "also_in": [],
+     "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/02/89b0ac99-dc1b-4065-949f-3b19e71e741e/thumbnail/1024x576/acd1ddf810bf827cd132a0ad783f877b/snapshot.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "los-angeles",
+    "riverside",
+    "san-diego",
+    "san-francisco",
+    "sacramento"
+   ]
+  }
+ ]
+}

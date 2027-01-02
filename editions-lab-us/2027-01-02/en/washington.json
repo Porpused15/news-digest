@@ -1,0 +1,57 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "washington",
+ "name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+ "scanned": 554,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Local politics",
+   "headline": "Planning commission approves Trump's DC golf course project despite public opposition",
+   "summary": "The National Capital Planning Commission voted to approve President Donald Trump's plans to convert a historic public park and golf courses into a championship-level golf course, despite overwhelming public comment opposing the project. The decision came during a marathon last-minute New Year's Eve meeting after hours of testimony, as the commission also advanced three other controversial Trump projects in Washington.",
+   "articles": [
+    {
+     "outlet": "ABC News",
+     "author": "",
+     "title": "Planning commission approves Trump's DC golf course project despite public opposition",
+     "link": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120",
+     "angle": "Focuses on the DC golf course conversion specifically and the volume of public opposition",
+     "also_in": [],
+     "image": "https://s.abcnews.com/images/US/wirestory_983b58e2c0804322a55a67d811a949cb_4x3_384.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "KESQ",
+     "author": "CNN Newsource",
+     "title": "Una comisión aprueba los polémicos proyectos de Trump en Washington durante una reunión de última hora en Nochevieja",
+     "link": "https://kesq.com/kunamundo/noticias-cnn/cnn-spanish/2027/01/01/proyectos-de-trump-podrian-aprobarse-en-reunion-de-ultima-hora-en-nochevieja-antes-de-que-democratas-controlen-el-congreso/",
+     "angle": "Details the marathon New Year's Eve meeting and notes the commission approved four controversial projects in total",
+     "also_in": [],
+     "image": "https://kesq.b-cdn.net/2025/04/Telemundo-15_Palm-Springs_.png",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "washington"
+   ]
+  }
+ ]
+}

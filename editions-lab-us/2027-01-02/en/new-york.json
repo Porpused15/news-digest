@@ -1,0 +1,87 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "new-york",
+ "name": "New York-Newark-Jersey City, NY-NJ",
+ "scanned": 554,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Public safety",
+   "headline": "Preliminary findings suggest NYC truck explosion was accidental",
+   "summary": "A truck exploded in Manhattan's East Village around 11:30 a.m. on Friday, injuring eight people. Mayor Zohran Mamdani said preliminary findings indicate the blast was likely caused by a propane tank in the truck.",
+   "articles": [
+    {
+     "outlet": "The Hill",
+     "author": "Sarah Davis",
+     "title": "Mamdani: Preliminary findings show NYC explosion was accidental",
+     "link": "https://thehill.com/homenews/state-watch/6312118-manhattan-truck-explosion-accidental-findings-mamdani/",
+     "angle": "Mamdani's statement and the propane tank detail",
+     "also_in": [],
+     "image": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP27001753668813-e1798844511173.jpg?w=900",
+     "image_credit": ""
+    },
+    {
+     "outlet": "BBC",
+     "author": "",
+     "title": "Truck explosion in New York City injures eight people",
+     "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+     "angle": "Brief account placing the blast at Second Avenue and 10th Street",
+     "also_in": [],
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Gothamist",
+     "author": "Ramsey Khalifeh, Jessica Gould, Charles Lane",
+     "title": "Officials investigate East Village truck explosion that injured 8",
+     "link": "https://gothamist.com/news/police-are-investigating-a-truck-explosion-in-east-village",
+     "angle": "Police on-scene details and exact timing",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/IMG_8228_kTHc0OH.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "new-york"
+   ]
+  },
+  {
+   "topic": "Transit & transportation",
+   "headline": "Subway, bus fares and bridge and tunnel tolls to rise in 2027",
+   "summary": "Subway and bus fares are expected to increase by roughly 4% in 2027, along with higher tolls for drivers and PATH fares.",
+   "articles": [
+    {
+     "outlet": "Gothamist",
+     "author": "Ramsey Khalifeh",
+     "title": "Tolls for drivers, fares for MTA and PATH riders going up in 2027",
+     "link": "https://gothamist.com/news/tolls-for-drivers-fares-for-mta-and-path-riders-going-up-in-2027",
+     "angle": "",
+     "also_in": [],
+     "image": "https://images-prod.gothamist.com/original_images/53073564238_354b73e959_o.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "new-york"
+   ]
+  }
+ ]
+}

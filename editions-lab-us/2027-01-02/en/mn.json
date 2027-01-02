@@ -1,0 +1,61 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "mn",
+ "name": "Minnesota",
+ "scanned": 554,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "Health",
+   "headline": "Minnesota measles cases grow to 457",
+   "summary": "Minnesota has reported 457 measles cases. The U.S. has lost its measles elimination status after 26 years amid a resurgence of the disease.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "Erica Zurek",
+     "title": "Minnesota measles cases grow to 457",
+     "link": "https://www.mprnews.org/story/2026/12/31/measles-numbers-in-minnesota-grow-to-457",
+     "angle": "",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/b1601a09415750b05f791177ac043b651c092ee8/uncropped/8cb556-20261203-measles-vial-600.jpg",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Economy & trade",
+   "headline": "Outlook for the agricultural economy in 2027",
+   "summary": "MPR News looks at what 2027 may hold for the agricultural economy.",
+   "articles": [
+    {
+     "outlet": "MPR News",
+     "author": "Tadeo Ruiz Sandoval",
+     "title": "What will 2027 hold for the ag economy?",
+     "link": "https://www.mprnews.org/story/2027/01/04/2026-was-a-tough-year-for-the-agriculture-economy-what-will-this-year-hold",
+     "angle": "",
+     "also_in": [],
+     "image": "https://img.apmcdn.org/4cf6cb99657e0abd8f692a5dca5d28dae44804eb/uncropped/ad780c-20261224-farm-economy03-600.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

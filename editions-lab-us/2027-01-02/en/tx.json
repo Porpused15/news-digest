@@ -1,0 +1,107 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "tx",
+ "name": "Texas",
+ "scanned": 554,
+ "topic_order": [
+  "Federal politics",
+  "State politics",
+  "Local politics",
+  "Foreign affairs & defense",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labor",
+  "Immigration",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next/us",
+ "stories": [
+  {
+   "topic": "State politics",
+   "headline": "Texas policy battles to watch as Democrats take power in 2027",
+   "summary": "As Democrats assume control in Texas, the 2027 legislative session will bring fights over school vouchers, immigration enforcement, data centers, and water policy. Texas Democrats have vowed to cut the state's billion-dollar voucher program and redirect the money to public schools, though NPR reports that trimming a benefit thousands of families currently receive could prove unpopular.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "Stephen Simpson",
+     "title": "How Texas’ biggest policy battles could change under Democratic leadership in 2027",
+     "link": "https://feeds.texastribune.org/link/16799/17580300/texas-education-data-centers-flock-politics-2026-2027",
+     "angle": "Lays out 10 specific Texas policy fights to watch in 2027 under Democratic leadership.",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/2027-Issues.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "The Texas Tribune"
+    },
+    {
+     "outlet": "NPR",
+     "author": "Blaise Gainey",
+     "title": "The challenges ahead of Texas Democrats vowing to cut school vouchers",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6072152/the-challenges-ahead-of-texas-democrats-vowing-to-cut-school-vouchers",
+     "angle": "Examines the challenges Democrats face in fulfilling their pledge to cut the school voucher program.",
+     "also_in": [],
+     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6072152",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Blue wave in Texas reopens push for independent redistricting",
+   "summary": "A Republican attempt to redraw Texas political maps further in the party's favor collapsed during the election's blue wave. Some Democratic state lawmakers told KXAN the results may create an opening to work across the aisle toward changing how the redistricting process works.",
+   "articles": [
+    {
+     "outlet": "KXAN",
+     "author": "Will DuPree",
+     "title": "After blue wave, new session revives push for independent redistricting in Texas",
+     "link": "https://www.kxan.com/news/texas-politics/after-blue-wave-new-session-revives-push-for-independent-redistricting-in-texas/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.kxan.com/wp-content/uploads/sites/40/2025/11/SCOTUS_Schonfeld_Getty-Bloomberg_EliHartman.jpg?w=900",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Immigration",
+   "headline": "Paxton reaches 30-year deal to expand border floating barriers",
+   "summary": "On his last day in office, outgoing Attorney General Ken Paxton announced a legal settlement with Trump officials that could expand the use of floating barriers in the Rio Grande. Incoming Attorney General Nathan Johnson said he will review the deal.",
+   "articles": [
+    {
+     "outlet": "Texas Tribune",
+     "author": "Eleanor Klibanoff",
+     "title": "Ken Paxton reaches 30-year deal with Trump officials to expand use of floating barriers on border",
+     "link": "https://feeds.texastribune.org/link/16799/17583192/texas-immigration-trump-river-buoys-border-rio-grande-paxton",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2027/01/0207-Eagle-Pass-OLS-File-EL-22.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": "Eli Hartman for The Texas Tribune"
+    }
+   ]
+  },
+  {
+   "topic": "State politics",
+   "headline": "Key dates to watch in Texas politics for 2027",
+   "summary": "Texas lawmakers are about to begin their 140-day legislative session, a city bond election is in preparation, and candidates will begin filing for the 2028 primaries by Thanksgiving.",
+   "articles": [
+    {
+     "outlet": "San Antonio Report",
+     "author": "Andrea Drusch",
+     "title": "Key dates to watch in Texas politics for 2027",
+     "link": "https://sanantonioreport.org/key-dates-to-watch-in-texas-politics-for-2027/",
+     "angle": "",
+     "also_in": [
+      "Texas Public Radio"
+     ],
+     "image": "https://i0.wp.com/sanantonioreport.org/wp-content/uploads/2026/10/EarlyVoting_PollingLocationSites_PollsVotersBallots_GeneralElection_LinesWaitTimes03_10.19.2026_AmberEsparza-scaled.jpg?fit=1024%2C683&ssl=1",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
