@@ -1,0 +1,71 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "qc",
+ "name": "Quebec",
+ "scanned": 587,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Provincial politics",
+   "headline": "Quebec PQ immigration plan to cut temporary intake, prioritizing permanent residency",
+   "summary": "The Parti Québécois government's 2027 immigration plan will seek to reduce temporary immigration while addressing Quebec's economic needs by prioritizing permanent residency for people already working and studying in the province. Some immigrants now face new demands for proof they will leave Quebec.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Zachary Cheung",
+     "title": "What can foreign workers in Quebec expect from the PQ’s upcoming immigration plan?",
+     "link": "https://montreal.citynews.ca/2027/01/01/foreign-workers-quebec-pq-immigration-plan/",
+     "angle": "Examines what foreign workers with expiring permits can expect under the plan.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Toronto Star",
+     "author": "",
+     "title": "Why some canadian immigrants face new demands for proof they will leave quebec",
+     "link": "https://www.thestar.com/news/canada/why-some-canadian-immigrants-face-new-demands-for-proof-they-will-leave-quebec/article_89b64791-a8fd-4db5-9a3d-111446e67e72.html",
+     "angle": "Reports on new requirements for immigrants to prove they will leave Quebec.",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Justice & policing",
+   "headline": "Quebec watchdog finds St. John Ambulance gave certificates to people who failed courses",
+   "summary": "A Quebec watchdog has found that St. John Ambulance issued first-aid certificates to people who had failed their courses.",
+   "articles": [
+    {
+     "outlet": "Montreal Gazette",
+     "author": "",
+     "title": "St. John Ambulance gave first-aid certificates to people who failed courses, Quebec watchdog finds",
+     "link": "https://montrealgazette.com/news/st-john-ambulance-first-aid-certificates-failed-quebec-watchdog/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montrealgazette.com/wp-content/uploads/sites/2/2027/01/heart-attack-getty_295253824.jpg",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "regina",
+ "name": "Regina & Southern Saskatchewan",
+ "scanned": 587,
+ "topic_order": [
+  "Federal politics",
+  "Provincial politics",
+  "Municipal politics",
+  "Foreign affairs & defence",
+  "Economy & trade",
+  "Housing",
+  "Transit & transportation",
+  "Health",
+  "Education",
+  "Justice & policing",
+  "Environment & energy",
+  "Labour",
+  "Indigenous affairs",
+  "Public safety",
+  "Other public interest"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice & policing",
+   "headline": "Man dies in RCMP custody in Punnichy, Saskatchewan",
+   "summary": "A 36-year-old man died after being arrested by RCMP at a home on George Gordon First Nation on New Year's Eve and taken to the Punnichy RCMP detachment. Saskatchewan's Serious Incident Response Team is investigating the in-custody death.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Shawn Mullin",
+     "title": "Man dies in Sask. RCMP custody on New Year's Eve",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/new-years-eve-sask-rcmp-custody-death-9.7479024?cmp=rss",
+     "angle": "Provides the most detail on the circumstances, including the arrest location and transfer to the detachment.",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.3699541,1798835597450/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C620%2C348%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "SaskToday",
+     "author": "SaskToday",
+     "title": "Independent investigation launched after man dies in Punnichy RCMP custody",
+     "link": "https://www.sasktoday.ca/central/local-news/independent-investigation-launched-after-man-dies-in-punnichy-rcmp-custody-13187324",
+     "angle": "Confirms the independent investigation by Saskatchewan's police oversight agency.",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/a-thumbs/sirt-logo-new.jpg;w=960",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Caitlin Brezinski",
+     "title": "Serious Incident Response Team deployed to in-custody death in Punnichy",
+     "link": "https://www.ctvnews.ca/regina/article/serious-incident-response-team-deployed-to-in-custody-death-in-punnichy/",
+     "angle": "Focuses on the deployment of the Serious Incident Response Team.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/LGQDS7MSWNCPPGCQM5BYBUN4N4.JPG?auth=18cf2f82f561b965f93613ba000bd18c849c320c36ee3130b6ff8c4d9adc4f00&smart=true&width=3000&height=1688",
+     "image_credit": "Andrew Vaughan"
+    }
+   ],
+   "regions": [
+    "regina"
+   ]
+  }
+ ]
+}
