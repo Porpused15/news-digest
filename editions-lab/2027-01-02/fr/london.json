@@ -1,0 +1,107 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "london",
+ "name": "London & Southwestern Ontario",
+ "scanned": 587,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "L'UES clôture son enquête à Huron-Kinloss",
+   "summary": "Une Special Investigations Unit sur les blessures de deux personnes à la municipalité de Huron-Kinloss a été close.",
+   "articles": [
+    {
+     "outlet": "CTV News",
+     "author": "Melanie Kentner",
+     "title": "SIU closes Huron-Kinloss Township investigation",
+     "link": "https://www.ctvnews.ca/london/article/siu-closes-huron-kinloss-township-investigation/",
+     "angle": "Détails sur l'enquête et sur la décision de l'UES de la clore.",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/PDZQLAA7JR5UWBFDNNHPJEOR2Q.jpg?auth=c2eca0defd06c10fae0ac57a74fa3a03c05c47f22294150fbbf8cdf5df421460&smart=true&width=1400&height=865",
+     "image_credit": "Arlyn McAdorey"
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Inculpations dans tous les homicides de London en 2026",
+   "summary": "La police a porté des inculpations dans tous les homicides à London en 2026, ce qui constitue la huitième année consécutive où toutes les affaires ont mené à des inculpations.",
+   "articles": [
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "Charges laid in all London homicides in 2026, for 8th straight year",
+     "link": "https://lfpress.com/news/crime-courts/charges-laid-in-all-london-homicides-in-2026-for-8th-straight-year/",
+     "angle": "Détails sur les inculpations portées pour les homicides à London.",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/09/ldn20260930gr_003.lf_.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Un centre de désintoxication à Woodstock s'agrandira",
+   "summary": "Un centre de désintoxication et de traitement de la dépendance à Woodstock s'agrandira.",
+   "articles": [
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "Woodstock detox, addiction treatment centre set to expand",
+     "link": "https://lfpress.com/woodstock/woodstock-detox-addiction-treatment-centre-set-to-expand/",
+     "angle": "Détails sur l'expansion prévue du centre de traitement.",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2024/10/WoodstockHospital2.WD_.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  },
+  {
+   "topic": "Politique municipale",
+   "headline": "Les principales questions du conseil municipal de London pour 2027",
+   "summary": "Le conseil municipal de London fait face à des hausses de taxes et au logement, among ses principales questions pour 2027.",
+   "articles": [
+    {
+     "outlet": "London Free Press",
+     "author": "",
+     "title": "From tax hikes to housing, these are London city council’s top 2027 issues",
+     "link": "https://lfpress.com/news/london-city-hall/from-tax-hikes-to-housing-these-are-london-city-councils-top-2027-issues/",
+     "angle": "Aperçu des principaux défis à l'ordre du jour du conseil pour l'année.",
+     "also_in": [],
+     "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/10/ldn20261026gr_005.lf_.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "london"
+   ]
+  }
+ ]
+}

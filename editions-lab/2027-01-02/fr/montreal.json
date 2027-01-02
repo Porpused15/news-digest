@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "montreal",
+ "name": "Greater Montréal, Montérégie, Laval, Lanaudière & Laurentides",
+ "scanned": 587,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Santé",
+   "headline": "Sainte-Justine Hospital adhère à un réseau national de santé mentale périnatale",
+   "summary": "Des chercheurs du Sainte-Justine Hospital de Montréal participent à un nouveau réseau pancanadien de santé mentale périnatale, le premier du genre, qui compte six pôles régionaux, dont un au Québec.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Alyssiarubertucci",
+     "title": "Sainte-Justine Hospital part of national initiative to improve perinatal mental health care",
+     "link": "https://montreal.citynews.ca/2027/01/01/sainte-justine-hospital-national-initiative-perinatal-mental-health-care/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/IMG_6524-1024x768.jpeg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  },
+  {
+   "topic": "Transports",
+   "headline": "Un additif à base d'étoile de mer testé pour dégivrer à Montréal",
+   "summary": "Un additif à base d'étoile de mer est mis à l'essai comme nouvelle solution de rechange au sel de déglaçage pour les routes hivernales à Montréal, après des essais antérieurs avec le jus de betterave et la saumure de mozzarella. Le Québec utilise toujours 1,5 million de tonnes métriques de sel de déglaçage par année.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "Salt with your starfish? New way of de-icing Montreal’s winter roads put to the test",
+     "link": "https://www.cbc.ca/player/play/9.7433888?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/a5e83cac-d7c4-41fb-9a41-e4941c946172,1795536986299/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "montreal"
+   ]
+  }
+ ]
+}

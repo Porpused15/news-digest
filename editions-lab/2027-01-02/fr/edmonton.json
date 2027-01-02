@@ -1,0 +1,67 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "edmonton",
+ "name": "Edmonton & Northern Alberta",
+ "scanned": 587,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Politique municipale",
+   "headline": "Le maire d'Edmonton s'attend à une pétition de destitution contre lui",
+   "summary": "Le maire d'Edmonton Andrew Knack affirme être certain qu'une pétition de destitution contre lui sera déposée à un moment donné. En vertu de la Municipal Government Act de l'Alberta, un avis de pétition de destitution peut être déposé à compter du 20 avril, les pétitionnaires se voyant ensuite accorder 60 jours pour recueillir des signatures.",
+   "articles": [
+    {
+     "outlet": "CityNews",
+     "author": "Kelsey Patterson",
+     "title": "Edmonton mayor ‘certain there will be’ recall petition against him at some point",
+     "link": "https://edmonton.citynews.ca/2027/01/01/mayor-andrew-knack-certain-recall-petition/",
+     "angle": "",
+     "also_in": [],
+     "image": "",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "edmonton"
+   ]
+  },
+  {
+   "topic": "Justice et police",
+   "headline": "Un bâtiment patrimonial d'Edmonton passera de prison d'hommes à prison de femmes",
+   "summary": "",
+   "articles": [
+    {
+     "outlet": "Edmonton Journal",
+     "author": "",
+     "title": "Edmonton heritage building switching from men’s to women’s prison this spring",
+     "link": "https://edmontonjournal.com/news/alberta-politics/edmonton-heritage-building-switching-from-mens-to-womens-prison-this-spring/",
+     "angle": "",
+     "also_in": [],
+     "image": "https://edmontonjournal.com/wp-content/uploads/sites/3/2027/01/2022-Exterior_0-1.jpg",
+     "image_credit": ""
+    }
+   ],
+   "regions": [
+    "edmonton"
+   ]
+  }
+ ]
+}

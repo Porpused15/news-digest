@@ -1,0 +1,78 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "sk",
+ "name": "Saskatchewan",
+ "scanned": 587,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Justice et police",
+   "headline": "Saskatchewan Marshals Service mise sur le policière proactive en 2026",
+   "summary": "Le Saskatchewan Marshals Service offre une capacité policière supplémentaire partout dans la province, en appuyant les services de police pour l'arrestation de délinquants prolifiques et de personnes recherchées pour des mandats non exécutés, et en bonifiant les activités de réponse aux crimes en milieu rural.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "SaskToday",
+     "title": "Saskatchewan Marshals Service focuses on proactive policing, partnerships in 2026",
+     "link": "https://www.sasktoday.ca/provincial-news/saskatchewan-marshals-service-focuses-on-proactive-policing-partnerships-in-2026-13165203",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/police/zsaskmarshalsservice.jpg;w=960",
+     "image_credit": "Saskatchewan Marshals Service"
+    }
+   ]
+  },
+  {
+   "topic": "Économie et commerce",
+   "headline": "Liste de services Saskatchewan dont le coût augmentera en 2027",
+   "summary": "CBC a compilé un aperçu partiel des dépenses qui augmenteront en 2027, y compris l'assurance automobile et le transport en commun.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Jeremy Warren",
+     "title": "Here's a list of Sask. services that will cost you more in 2027",
+     "link": "https://www.cbc.ca/news/canada/saskatchewan/list-of-services-sask-cost-increasing-2027-9.7478238?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4358989,1791490718334/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C397%2C4032%2C2268%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "Plus d'appareils électroniques et électroménagers admissibles au recyclage en 2027",
+   "summary": "Plus d'appareils électroniques, d'électroménagers et d'autres articles domestiques seront admissibles au recyclage par l'entremise des programmes de Saskatchewan à compter du 1er février 2027.",
+   "articles": [
+    {
+     "outlet": "SaskToday",
+     "author": "Carol Baldwin, Local Journalism Initiative Reporter, Wakaw Recorder",
+     "title": "More available to recycle in the new year",
+     "link": "https://www.sasktoday.ca/saskatchewan-living/more-available-to-recycle-in-the-new-year-13146599",
+     "angle": "",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/sasktoday/images/7afc8d9baf48015cb65227a7eceae536318435aadc05fe8dfc540cb17d878f19.jpg;w=960",
+     "image_credit": "Photo submitted"
+    }
+   ]
+  }
+ ]
+}

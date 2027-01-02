@@ -1,0 +1,125 @@
+{
+ "format": 4,
+ "date": "2027-01-02",
+ "edition": "bc",
+ "name": "British Columbia",
+ "scanned": 587,
+ "topic_order": [
+  "Politique fédérale",
+  "Politique provinciale",
+  "Politique municipale",
+  "Affaires étrangères et défense",
+  "Économie et commerce",
+  "Logement",
+  "Transports",
+  "Santé",
+  "Éducation",
+  "Justice et police",
+  "Environnement et énergie",
+  "Travail",
+  "Affaires autochtones",
+  "Sécurité publique",
+  "Autres sujets"
+ ],
+ "test": "Lab: summaries written with prompts/editions/next",
+ "stories": [
+  {
+   "topic": "Économie et commerce",
+   "headline": "Ce qui va coûter plus cher aux Britanniques-Columbiens en 2027",
+   "summary": "Plusieurs prix augmentent en Colombie-Britannique en 2027, y compris ceux de l'énergie, de l'alimentation et du timbre-poste. La CBC rapporte que le loyer, le transport en commun et les traversiers augmenteront aussi, tandis que CTV News signale une nouvelle taxe sur les logements vacants qui entre en vigueur.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "",
+     "title": "What's going to cost more for British Columbians in 2027",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/what-will-cost-more-in-2027-9.7458596?cmp=rss",
+     "angle": "Répertorie les catégories dont les prix augmentent, y compris le loyer, le transport en commun et les traversiers",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.2151509,1382421836000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "CTV News",
+     "author": "Andrew Weichel",
+     "title": "From natural gas to vacancy tax: Here are some changes taking effect in B.C. in 2027",
+     "link": "https://www.ctvnews.ca/vancouver/article/from-natural-gas-to-vacancy-tax-here-are-some-changes-taking-effect-in-bc-in-2027/",
+     "angle": "Ajoute la taxe sur les logements vacants parmi les changements qui entrent en vigueur",
+     "also_in": [],
+     "image": "https://www.ctvnews.ca/resizer/v2/DBBWDW7WHFIVSYJ3WX5WZPTQLE.jpg?auth=de585ad846f005eff8bcc5ef1905b13040ab281b141bc4108cb5a16d54f8b170&smart=true&width=891&height=501",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Times Colonist",
+     "author": "Glenda Luymes, Vancouver Sun",
+     "title": "Here’s what will cost you more in B.C. in 2027",
+     "link": "https://www.timescolonist.com/local-news/heres-what-will-cost-you-more-in-bc-in-2027-13186673",
+     "angle": "Signale au moins un coût qui demeurera le même",
+     "also_in": [],
+     "image": "https://www.vmcdn.ca/f/files/victoriatimescolonist/json/2027/01/web1_6ac68d8c702e64a5737b1d00jpeg.jpg;w=960",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Environnement et énergie",
+   "headline": "La Colombie-Britannique commence à tirer profit des nouvelles redevances pétro-gazières",
+   "summary": "La Colombie-Britannique a commencé à percevoir des montants en vertu de son nouveau régime de redevances pétro-gazières, un système de tarification qui a pris des années à mettre au point et qui promet d'être plus simple et plus transparent que l'ancien. Radio-Canada rapporte que les redevances énergétiques devraient rapporter à la province 500 millions de dollars en cinq ans. Un économiste cité par la CBC dit que la province doit être responsable des dispositions qu'elle a prises et de sa promesse de réviser le régime.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Georgie Smyth",
+     "title": "B.C. starts cashing in on new oil and gas royalty regime",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/oil-gas-royalty-regime-british-columbia-9.7469792?cmp=rss",
+     "angle": "Ajoute l'appel de l'économiste à la responsabilisation et à la révision",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/9b6330b9-c626-46ff-af16-3001ae513250,1798043429963/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C179%2C3900%2C2193%29%3B",
+     "image_credit": ""
+    },
+    {
+     "outlet": "Radio-Canada",
+     "author": "",
+     "title": "La Colombie-Britannique commence à tirer profit des nouvelles redevances pétro-gazières",
+     "link": "https://ici.radio-canada.ca/article/info/2310868/redevances-petrole-gaz-finances-publiques-provinciales",
+     "angle": "Donne l'estimation des revenus de 500 millions de dollars en cinq ans",
+     "also_in": [],
+     "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/navire-gaz-vancouver.png",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Le premier ministre de la C.-B. appuie l'expansion des soins involontaires",
+   "summary": "Le premier ministre Lorne Doerkson dit qu'il appuie l'expansion du recours aux soins involontaires et que l'amélioration du système de santé mentale et de toxicomanie de la Colombie-Britannique est l'une de ses priorités pour l'année à venir. Doerkson a dit qu'il s'agit d'un besoin particulièrement urgent pour les personnes qui vivent dans les régions rurales et éloignées de la province.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Katie DeRosa",
+     "title": "B.C. premier says he supports expanding the use of involuntary care",
+     "link": "https://www.cbc.ca/news/canada/british-columbia/b-c-premier-says-he-supports-expanding-the-use-of-involuntary-care-9.7472048?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/736e2a48-e588-46e1-b118-62439f078c16,1797965516455/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+     "image_credit": ""
+    }
+   ]
+  },
+  {
+   "topic": "Santé",
+   "headline": "Une chercheuse en sommeil met en garde contre la décision de la C.-B.",
+   "summary": "Des scientifiques qui étudient le sommeil mettent en garde contre le fait que la décision de la Colombie-Britannique d'adopter l'heure avancée de façon permanente perturbera les habitudes de sommeil et nuira à la santé générale, surtout chez les enfants, chez qui un sommeil suffisant est essentiel au développement du cerveau. La CBC a parlé à une chercheuse dont les travaux ont éclairé la décision; elle a dit que, d'un point de vue scientifique, ce n'est pas une bonne idée.",
+   "articles": [
+    {
+     "outlet": "CBC News",
+     "author": "Tara Carman",
+     "title": "'Scientifically not a good idea,' says researcher whose work informed B.C.'s daylight-time decision",
+     "link": "https://www.cbc.ca/news/canada/bc-daylight-saving-health-concerns-9.7114947?cmp=rss",
+     "angle": "",
+     "also_in": [],
+     "image": "https://i.cbc.ca/ais/1.4304043,1797446663677/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B",
+     "image_credit": ""
+    }
+   ]
+  }
+ ]
+}
